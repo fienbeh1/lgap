@@ -1,0 +1,1200 @@
+PROPUESTA DE UNIDADES, TEMAS Y BIBLIOGRAFÍA
+Licenciatura en Gestión y Administración de PyME - 46 asignaturas x 4 unidades
+================================================================
+ESTADO: PROPUESTA PARA VALIDAR. Nada de esto es oficial hasta que lo confirmes.
+
+CÓMO LEER ESTE ARCHIVO
+- Parte 1: tus 15 libros (con ajustes de cita APA) y su mapeo por materia.
+- Parte 2: cobertura (qué materias tienen libro y cuáles necesitan más).
+- Parte 3: las 46 asignaturas con competencia general sugerida, 4 unidades y 3 temas por unidad,
+  libros tuyos aplicables y libros sugeridos a agregar.
+- Parte 4: pendientes de validación.
+Los subtemas (N.1.1, N.2.1, N.3.1) se redactan en el paso siguiente, al generar cada planificación.
+
+AVISO SOBRE LOS LIBROS SUGERIDOS
+Los títulos y autores sugeridos son obras conocidas, pero NO verifiqué edición, año, ISBN ni disponibilidad
+en la Biblioteca Digital de la UnADM. Antes de citarlos en un material oficial, confirma cada ficha
+bibliográfica. Las leyes y normas se citan siempre en su versión vigente publicada en el DOF o en el sitio
+oficial, porque cambian con frecuencia.
+
+================================================================
+PARTE 1. TUS 15 LIBROS Y A QUÉ MATERIAS APOYAN
+================================================================
+(Ajustes de cita APA 7 recomendados: incluir todos los autores y la editorial correcta.)
+
+ 1. Tobar et al. (2023). Contabilidad de costos. Ciladi.
+      -> Contabilidad de costos (23).
+ 2. IMNC (2015). NMX-CC-9001-IMNC-2015 Sistemas de gestión de la calidad - Requisitos.
+      -> Calidad en procesos (33); Administración de la producción (29, apoyo); Auditoría administrativa (25, apoyo).
+ 3. Parkin (2010). Microeconomía (9.ª ed.). Pearson.
+      -> Microeconomía (09).
+ 4. Vidaurri (2017). Matemáticas financieras (6.ª ed.). Cengage.
+      -> Matemáticas financieras (14); Formulación y evaluación de proyectos (42, apoyo).
+ 5. Quiroz (2016). Microeconomía (1.ª ed.). Utex.
+      -> Microeconomía (09).
+ 6. Reyes (2012). Introducción al estudio del derecho (2.ª ed.). Red Tercer Milenio.
+      -> Introducción al derecho (12).
+ 7. Rodríguez Franco et al. (2016). Estadística para la administración (2.ª ed.). Patria.
+      -> Estadística básica (01); Inteligencia de negocios (36, apoyo); Estudios de mercado (20, apoyo).
+ 8. Lind et al. (2012). Estadística aplicada a los negocios y la economía (15.ª ed.). McGraw-Hill.
+      -> Estadística básica (01); Estudios de mercado (20, apoyo); Análisis e interpretación financiera (22, apoyo).
+ 9. Kotler (2016). Dirección de marketing (15.ª ed.). Pearson.
+      [Ajuste APA: Kotler, P., & Keller, K. L.]
+      -> Fundamentos de mercadotecnia (10); Canales de venta (27); Estudios de mercado (20);
+         Desarrollo e innovación de productos (37).
+10. Guajardo Cantú (2014). Contabilidad financiera (6.ª ed.). McGraw-Hill.
+      [Ajuste APA: Guajardo Cantú, G., & Andrade de Guajardo, N. E., si la edición lo indica.]
+      -> Contabilidad financiera (19); Introducción a la contabilidad (06); Análisis e interpretación financiera (22).
+11. Robbins (2017). Comportamiento organizacional (17.ª ed.). Pearson.
+      [Ajuste APA: Robbins, S. P., & Judge, T. A.]
+      -> Comportamiento organizacional (08); Cultura empresarial (40); Habilidades directivas (28);
+         Administración del capital humano (17, apoyo); Negociación empresarial (32, apoyo).
+12. Osterwalder (s.f.). Business Model Generation. [Falta año y editorial: completar la ficha.]
+      [Ajuste APA: Osterwalder, A., & Pigneur, Y. En español: Generación de modelos de negocio.]
+      -> Plan de negocios (44); Desarrollo e innovación de productos (37); Creatividad e innovación
+         empresarial (45); Planeación estratégica (21, apoyo); Proyecto terminal I y II (41, 46).
+13. Robbins (2010). Administración (10.ª ed.). Pearson.
+      [Ajuste APA: Robbins, S. P., & Coulter, M.]
+      -> Fundamentos de administración (05); Administración activa (13); Habilidades directivas (28, apoyo);
+         Planeación estratégica (21, apoyo).
+14. Hill (2011). Administración estratégica: un enfoque integral (9.ª ed.). Cengage.
+      [Ajuste APA: Hill, C. W. L., & Jones, G. R.]
+      -> Planeación estratégica (21).
+15. Rivera (2010). Administración de proyectos: guía para el aprendizaje (4.ª ed.). Pearson.
+      -> Formulación y evaluación de proyectos (42); Plan de negocios (44); Proyecto terminal I y II (41, 46).
+16. Münch (2007). Administración: escuelas, proceso administrativo, áreas funcionales y desarrollo
+    emprendedor (1.ª ed.). Prentice Hall.
+      -> Fundamentos de administración (05); Administración activa (13); Auditoría administrativa (25, apoyo);
+         Planeación estratégica (21, apoyo).
+(Nota: tu lista dice 15 libros pero enumera 16 filas contando IMNC y Osterwalder; la numeración de arriba
+ sigue tu lista completa.)
+
+Observaciones sobre los libros que tienes:
+- Varios son de 2010 a 2014. Para materias con datos cambiantes (macro, fiscal, laboral, TIC, mercadotecnia
+  digital) agrega fuentes recientes (INEGI, Banxico, SAT, IMSS, DOF).
+- Kotler (Dirección de marketing) es de nivel avanzado; para Fundamentos de mercadotecnia conviene un
+  texto introductorio (ver sugerencias).
+
+================================================================
+PARTE 2. COBERTURA DE BIBLIOGRAFÍA
+================================================================
+A) CON LIBRO SUFICIENTE EN TU LISTA (9)
+   01 Estadística básica | 05 Fundamentos de administración | 08 Comportamiento organizacional |
+   09 Microeconomía | 12 Introducción al derecho | 14 Matemáticas financieras |
+   19 Contabilidad financiera | 21 Planeación estratégica | 23 Contabilidad de costos
+
+B) COBERTURA PARCIAL: conviene agregar al menos 1 a 2 libros (15)
+   06 Introducción a la contabilidad | 10 Fundamentos de mercadotecnia | 13 Administración activa |
+   22 Análisis e interpretación financiera | 25 Auditoría administrativa | 27 Canales de venta |
+   28 Habilidades directivas | 33 Calidad en procesos | 37 Desarrollo e innovación de productos |
+   40 Cultura empresarial | 41 Proyecto terminal I | 42 Formulación y evaluación de proyectos |
+   44 Plan de negocios | 45 Creatividad e innovación empresarial | 46 Proyecto terminal II
+
+C) SIN LIBRO EN TU LISTA: FALTAN FUENTES (22)
+   02 Contexto socioeconómico de México | 03 Fundamentos de investigación | 04 Desarrollo humano |
+   07 Matemáticas administrativas | 11 Ética | 15 Macroeconomía | 16 Metodología de la investigación |
+   17 Administración del capital humano | 18 Normatividad laboral | 20 Estudios de mercado |
+   24 Normatividad corporativa | 26 Desarrollo sustentable | 29 Administración de la producción |
+   30 Normatividad fiscal | 31 Planeación de la logística | 32 Negociación empresarial |
+   34 Tecnologías de la información y las comunicaciones | 35 Consultoría y gestión de financiamiento |
+   36 Inteligencia de negocios | 38 Responsabilidad social y ética empresarial | 39 Franquicias |
+   43 Comercio internacional y plan de exportación
+
+================================================================
+PARTE 3. LAS 46 ASIGNATURAS
+================================================================
+Formato por asignatura:
+  [clave] NOMBRE (Semestre | Módulo | créditos) - Siglas sugeridas
+  Competencia general sugerida
+  Libros tuyos aplicables / Libros sugeridos a agregar
+  U1-U4 con 3 temas cada una
+
+----------------------------------------------------------------
+MÓDULO 1 - FORMACIÓN BÁSICA
+----------------------------------------------------------------
+
+[07141101] 01. ESTADÍSTICA BÁSICA (Sem 1 | M1 | 6.5) - EBAS
+Competencia general: Aplica técnicas de estadística descriptiva e inferencial básica mediante el análisis de
+  datos empresariales para sustentar decisiones de gestión en la PyME.
+Tus libros: Rodríguez Franco (2016); Lind et al. (2012).
+Sugerido (opcional): Levin, R., & Rubin, D. Estadística para administración y economía (Pearson).
+U1. Fundamentos y organización de datos
+    1.1 Conceptos básicos, variables y escalas de medición
+    1.2 Fuentes de datos y muestreo (INEGI, DENUE)
+    1.3 Tablas de frecuencia y representación gráfica
+U2. Medidas descriptivas
+    2.1 Medidas de tendencia central
+    2.2 Medidas de dispersión y posición
+    2.3 Forma de la distribución y análisis exploratorio
+U3. Probabilidad y distribuciones
+    3.1 Probabilidad básica y reglas
+    3.2 Distribuciones discretas (binomial, Poisson)
+    3.3 Distribución normal y distribuciones muestrales
+U4. Inferencia y relación entre variables
+    4.1 Estimación por intervalos de confianza
+    4.2 Pruebas de hipótesis
+    4.3 Correlación y regresión lineal simple
+
+[07141102] 02. CONTEXTO SOCIOECONÓMICO DE MÉXICO (Sem 1 | M1 | 6.5) - CSEM
+Competencia general: Analiza el contexto histórico, económico y social de México mediante indicadores
+  oficiales para identificar su efecto en la operación de las PyME.
+Tus libros: ninguno.
+Sugeridos: Moreno-Brid, J. C., & Ros, J. Desarrollo y crecimiento en la economía mexicana: una perspectiva
+  histórica (FCE); Tello, C. Estado y desarrollo económico: México 1920-2006 (UNAM); publicaciones y bases
+  de INEGI, Banxico y Secretaría de Economía; texto vigente del T-MEC.
+U1. Marco histórico y modelos de desarrollo
+    1.1 De la economía agroexportadora a la industrialización
+    1.2 Crisis, apertura comercial y reformas estructurales
+    1.3 Integración regional y T-MEC
+U2. Estructura económica y sectores
+    2.1 Sectores primario, secundario y terciario
+    2.2 Regiones y desarrollo regional
+    2.3 Empleo, informalidad y productividad
+U3. Población, desigualdad y desarrollo social
+    3.1 Demografía, migración y urbanización
+    3.2 Pobreza, desigualdad y distribución del ingreso
+    3.3 Educación, salud y seguridad social
+U4. Las PyME en la economía mexicana
+    4.1 Estratificación y aportación económica (Censos Económicos)
+    4.2 Problemática y políticas de fomento
+    4.3 Retos actuales: digitalización, sustentabilidad y reubicación de cadenas productivas
+
+[07141103] 03. FUNDAMENTOS DE INVESTIGACIÓN (Sem 1 | M1 | 6.5) - FINV
+Competencia general: Distingue los elementos del conocimiento científico y del proceso de investigación
+  mediante la revisión de fuentes confiables para elaborar planteamientos básicos de problemas
+  administrativos.
+Tus libros: ninguno.
+Sugeridos: Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación (McGraw-Hill);
+  Bernal, C. Metodología de la investigación (Pearson); Tamayo y Tamayo, M. El proceso de la
+  investigación científica (Limusa).
+U1. Ciencia y conocimiento
+    1.1 Tipos de conocimiento
+    1.2 El método científico
+    1.3 La investigación en administración
+U2. Planteamiento del problema
+    2.1 Problema, preguntas y objetivos
+    2.2 Justificación e hipótesis
+    2.3 Revisión de literatura y marco teórico
+U3. Enfoques y diseños
+    3.1 Enfoques cuantitativo, cualitativo y mixto
+    3.2 Técnicas e instrumentos de recolección
+    3.3 Población y muestra
+U4. Comunicación de resultados
+    4.1 Organización y análisis básico de datos
+    4.2 Estructura del reporte
+    4.3 Citas y referencias APA 7 e integridad académica
+
+[07141104] 04. DESARROLLO HUMANO (Sem 1 | M1 | 6.5) - DHUM
+Competencia general: Reconoce sus capacidades personales y sociales mediante herramientas de autoconocimiento
+  y comunicación para fortalecer su desarrollo profesional.
+Tus libros: ninguno.
+Sugeridos: Goleman, D. Inteligencia emocional (Kairós); Covey, S. Los 7 hábitos de la gente altamente
+  efectiva (Paidós); Sen, A. Desarrollo y libertad (Planeta); Max-Neef, M. Desarrollo a escala humana.
+U1. Autoconocimiento y proyecto de vida
+    1.1 Identidad, valores y fortalezas
+    1.2 Metas personales y profesionales
+    1.3 Autoestima y autoeficacia
+U2. Inteligencia emocional y comunicación
+    2.1 Reconocimiento y regulación emocional
+    2.2 Comunicación asertiva y escucha activa
+    2.3 Empatía y relaciones interpersonales
+U3. Trabajo en equipo y liderazgo
+    3.1 Equipos y roles
+    3.2 Liderazgo personal
+    3.3 Manejo constructivo de conflictos
+U4. Bienestar y desarrollo humano sostenible
+    4.1 Hábitos, gestión del tiempo y bienestar
+    4.2 Desarrollo humano y libertades (enfoque de capacidades)
+    4.3 Compromiso social y profesional
+
+[07141105] 05. FUNDAMENTOS DE ADMINISTRACIÓN (Sem 1 | M1 | 6.5) - FADM
+Competencia general: Explica los principios y el proceso administrativo mediante el análisis de enfoques
+  teóricos para su aplicación en la gestión de una PyME.
+Tus libros: Robbins y Coulter (2010); Münch (2007).
+Sugeridos (opcional): Koontz, H., Weihrich, H., & Cannice, M. Administración, una perspectiva global y
+  empresarial (McGraw-Hill); Chiavenato, I. Introducción a la teoría general de la administración.
+U1. La administración y su evolución
+    1.1 Concepto, importancia y niveles directivos
+    1.2 Escuelas y enfoques del pensamiento administrativo
+    1.3 La empresa y su entorno
+U2. Planeación y organización
+    2.1 Planeación y toma de decisiones
+    2.2 Estructuras y departamentalización
+    2.3 Autoridad, delegación y descentralización
+U3. Dirección y control
+    3.1 Liderazgo y motivación
+    3.2 Comunicación y trabajo en equipo
+    3.3 Control, indicadores y retroalimentación
+U4. Áreas funcionales y emprendimiento
+    4.1 Áreas funcionales de la PyME
+    4.2 Tipos de empresas y clasificación
+    4.3 Espíritu emprendedor
+
+[07141106] 06. INTRODUCCIÓN A LA CONTABILIDAD (Sem 1 | M1 | 6.5) - ICON
+Competencia general: Registra operaciones económicas básicas mediante la técnica de partida doble para
+  elaborar información financiera elemental de una PyME.
+Tus libros: Guajardo Cantú (2014) (parcial).
+Sugeridos: Romero López, J. Principios de contabilidad (McGraw-Hill); Elizondo López, A. Proceso contable
+  (Thomson/Cengage); Normas de Información Financiera (CINIF).
+U1. La contabilidad y su entorno
+    1.1 Concepto, objetivos y usuarios de la información
+    1.2 Marco normativo: NIF y CINIF
+    1.3 Entidad económica y postulados básicos
+U2. Ecuación contable y cuentas
+    2.1 Activo, pasivo y capital
+    2.2 Cuentas, naturaleza y catálogo
+    2.3 Partida doble
+U3. Registro contable
+    3.1 Libro diario y mayor
+    3.2 Balanza de comprobación
+    3.3 Ajustes y comprobación de saldos
+U4. Estados financieros básicos y ciclo contable
+    4.1 Balance general
+    4.2 Estado de resultados
+    4.3 Ciclo contable completo (caso de PyME)
+
+[07141207] 07. MATEMÁTICAS ADMINISTRATIVAS (Sem 2 | M1 | 6.5) - MATA
+Competencia general: Resuelve problemas empresariales mediante modelos algebraicos y cálculo básico para
+  apoyar decisiones de costos, precios y operación.
+Tus libros: ninguno.
+Sugeridos: Haeussler, E. F., Paul, R. S., & Wood, R. J. Matemáticas para administración y economía (Pearson);
+  Budnick, F. S. Matemáticas aplicadas para administración y economía (Prentice Hall).
+U1. Álgebra y funciones aplicadas
+    1.1 Números, razones y porcentajes en la empresa
+    1.2 Funciones lineales (costo, ingreso, utilidad)
+    1.3 Funciones no lineales (cuadráticas, exponenciales)
+U2. Ecuaciones, sistemas y punto de equilibrio
+    2.1 Ecuaciones e inecuaciones
+    2.2 Sistemas de ecuaciones
+    2.3 Punto de equilibrio y análisis marginal
+U3. Matrices y programación lineal
+    3.1 Matrices y operaciones
+    3.2 Planteamiento de modelos de programación lineal
+    3.3 Solución gráfica e interpretación
+U4. Cálculo diferencial aplicado
+    4.1 Límites y razones de cambio
+    4.2 Derivadas y costo marginal
+    4.3 Optimización de utilidades y costos
+
+[07141208] 08. COMPORTAMIENTO ORGANIZACIONAL (Sem 2 | M1 | 6.5) - COOR
+Competencia general: Analiza el comportamiento individual, grupal y organizacional mediante teorías y casos
+  para mejorar el clima y el desempeño en la PyME.
+Tus libros: Robbins y Judge (2017).
+U1. Fundamentos del comportamiento organizacional
+    1.1 Concepto, disciplinas y modelos
+    1.2 Diversidad, actitudes y satisfacción laboral
+    1.3 Personalidad y valores
+U2. Percepción, motivación y decisiones
+    2.1 Percepción y toma de decisiones individuales
+    2.2 Teorías de la motivación
+    2.3 Aplicación de la motivación en la PyME
+U3. Grupos, comunicación y liderazgo
+    3.1 Grupos y equipos de trabajo
+    3.2 Comunicación organizacional
+    3.3 Liderazgo
+U4. Poder, conflicto, cultura y cambio
+    4.1 Poder y política en las organizaciones
+    4.2 Conflicto y negociación
+    4.3 Cultura y cambio organizacional
+
+[07141209] 09. MICROECONOMÍA (Sem 2 | M1 | 6.5) - MICR
+Competencia general: Explica el funcionamiento de los mercados y la conducta de consumidores y empresas
+  mediante modelos microeconómicos para interpretar decisiones de precios y producción.
+Tus libros: Parkin (2010); Quiroz (2016).
+U1. El problema económico y los mercados
+    1.1 Escasez, costo de oportunidad y frontera de posibilidades
+    1.2 Demanda y oferta
+    1.3 Equilibrio y alteraciones del mercado
+U2. Elasticidad y consumidor
+    2.1 Elasticidad precio, ingreso y cruzada
+    2.2 Utilidad y elección del consumidor
+    2.3 Excedente del consumidor y del productor
+U3. Producción y costos
+    3.1 Producción a corto y largo plazo
+    3.2 Costos de producción
+    3.3 Economías y deseconomías de escala
+U4. Estructuras de mercado y fallas
+    4.1 Competencia perfecta y monopolio
+    4.2 Competencia monopolística y oligopolio
+    4.3 Externalidades y bienes públicos
+
+[07141210] 10. FUNDAMENTOS DE MERCADOTECNIA (Sem 2 | M1 | 6.5) - FMER
+Competencia general: Identifica los elementos de la mercadotecnia mediante el análisis del mercado y del
+  consumidor para diseñar acciones básicas de posicionamiento de una PyME.
+Tus libros: Kotler y Keller (2016) (nivel avanzado).
+Sugeridos: Kotler, P., & Armstrong, G. Fundamentos de marketing (Pearson); Lamb, C., Hair, J., &
+  McDaniel, C. Marketing (Cengage); Fischer, L., & Espejo, J. Mercadotecnia (McGraw-Hill).
+U1. Marketing y su entorno
+    1.1 Concepto y evolución del marketing
+    1.2 Macroentorno y microentorno
+    1.3 Sistema de información de mercadotecnia
+U2. Mercado y consumidor
+    2.1 Comportamiento del consumidor
+    2.2 Segmentación, mercado meta y posicionamiento
+    2.3 Investigación de mercados básica
+U3. Producto y precio
+    3.1 Producto, marca y ciclo de vida
+    3.2 Estrategias de precio
+    3.3 Empaque y valor para el cliente
+U4. Plaza, promoción y marketing digital
+    4.1 Canales de distribución
+    4.2 Comunicación integral de marketing
+    4.3 Marketing digital y redes sociales para la PyME
+
+[07141211] 11. ÉTICA (Sem 2 | M1 | 6.5) - ETIC
+Competencia general: Analiza dilemas morales mediante teorías éticas para fundamentar decisiones
+  responsables en su vida personal y profesional.
+Tus libros: ninguno.
+Sugeridos: Cortina, A., & Martínez, E. Ética (Akal); Sánchez Vázquez, A. Ética (Grijalbo);
+  Savater, F. Ética para Amador (Ariel).
+U1. Fundamentos de ética y moral
+    1.1 Ética, moral y valores
+    1.2 Libertad y responsabilidad
+    1.3 Conciencia moral
+U2. Teorías éticas
+    2.1 Ética de virtudes y deontología
+    2.2 Utilitarismo y justicia
+    2.3 Ética del discurso
+U3. Ética profesional
+    3.1 Códigos de ética
+    3.2 Dilemas éticos en la administración
+    3.3 Conflicto de intereses y corrupción
+U4. Ética y sociedad
+    4.1 Ética en la PyME y en la empresa familiar
+    4.2 Derechos humanos y dignidad
+    4.3 Ciudadanía y compromiso social
+
+[07141212] 12. INTRODUCCIÓN AL DERECHO (Sem 2 | M1 | 6.5) - IDER
+Competencia general: Reconoce los fundamentos del orden jurídico mexicano mediante el estudio de normas y
+  fuentes para comprender el marco legal de la actividad empresarial.
+Tus libros: Reyes (2012).
+Sugeridos: García Máynez, E. Introducción al estudio del derecho (Porrúa); Constitución Política de los
+  Estados Unidos Mexicanos (texto vigente).
+U1. Concepto y fuentes del derecho
+    1.1 Derecho, norma jurídica y sociedad
+    1.2 Fuentes formales del derecho
+    1.3 Jerarquía normativa
+U2. Constitución y Estado
+    2.1 Estructura del Estado mexicano
+    2.2 Derechos humanos y garantías
+    2.3 Poderes y órdenes de gobierno
+U3. Ramas del derecho
+    3.1 Derecho civil y mercantil
+    3.2 Derecho laboral y fiscal
+    3.3 Derecho administrativo y penal
+U4. Personas, obligaciones y contratos
+    4.1 Personas físicas y morales
+    4.2 Obligaciones
+    4.3 Contratos básicos para la PyME
+
+----------------------------------------------------------------
+MÓDULO 2 - FORMACIÓN DISCIPLINAR
+----------------------------------------------------------------
+
+[07142313] 13. ADMINISTRACIÓN ACTIVA (Sem 3 | M2 | 6) - AADM
+Nota: el nombre es ambiguo; se interpretó como administración operativa y gestión del día a día. CONFIRMAR
+  contra el programa oficial.
+Competencia general: Gestiona los recursos y procesos operativos de una PyME mediante herramientas de
+  planeación, organización y control para lograr resultados eficientes.
+Tus libros: Robbins y Coulter (2010); Münch (2007).
+Sugeridos: Hellriegel, D., Jackson, S., & Slocum, J. Administración: un enfoque basado en competencias
+  (Cengage); Drucker, P. La gerencia efectiva.
+U1. Gestión operativa en la PyME
+    1.1 Funciones del administrador operativo
+    1.2 Planes y objetivos operativos
+    1.3 Toma de decisiones diarias
+U2. Procesos y organización del trabajo
+    2.1 Mapeo y estandarización de procesos
+    2.2 Asignación de recursos y responsabilidades
+    2.3 Manuales y procedimientos
+U3. Liderazgo y dirección de equipos
+    3.1 Delegación y supervisión
+    3.2 Comunicación y reuniones efectivas
+    3.3 Motivación del personal
+U4. Control y mejora
+    4.1 Indicadores de desempeño
+    4.2 Tablero de control
+    4.3 Acciones correctivas y mejora continua
+
+[07142314] 14. MATEMÁTICAS FINANCIERAS (Sem 3 | M2 | 6) - MFIN
+Competencia general: Calcula el valor del dinero en el tiempo mediante modelos de interés y anualidades para
+  evaluar alternativas de financiamiento e inversión en la PyME.
+Tus libros: Vidaurri (2017).
+Sugeridos (opcional): Díaz Mata, A., & Aguilera, V. Matemáticas financieras (McGraw-Hill);
+  Villalobos, J. L. Matemáticas financieras (Pearson).
+U1. Interés simple y descuento
+    1.1 Interés simple y monto
+    1.2 Descuento comercial y racional
+    1.3 Ecuaciones de valor
+U2. Interés compuesto
+    2.1 Monto y capitalización
+    2.2 Tasas nominal, efectiva y equivalentes
+    2.3 Inflación y tasa real
+U3. Anualidades y amortización
+    3.1 Anualidades vencidas y anticipadas
+    3.2 Amortización de créditos
+    3.3 Fondos de amortización
+U4. Evaluación de inversiones
+    4.1 Valor presente neto
+    4.2 Tasa interna de retorno
+    4.3 Depreciación y decisiones de crédito
+
+[07142315] 15. MACROECONOMÍA (Sem 3 | M2 | 6) - MACR
+Competencia general: Interpreta el comportamiento de los agregados económicos mediante modelos y datos
+  oficiales para anticipar su efecto en las decisiones de la PyME.
+Tus libros: ninguno.
+Sugeridos: Parkin, M. Macroeconomía (Pearson); Mankiw, N. G. Macroeconomía (Antoni Bosch);
+  Blanchard, O. Macroeconomía (Pearson); datos de INEGI y Banxico.
+U1. Agregados económicos
+    1.1 PIB y medición de la actividad económica
+    1.2 Inflación y precios
+    1.3 Empleo y desempleo
+U2. Demanda y oferta agregadas
+    2.1 Consumo, inversión y gasto
+    2.2 Modelo de demanda y oferta agregadas
+    2.3 Ciclos económicos
+U3. Políticas macroeconómicas
+    3.1 Política fiscal
+    3.2 Política monetaria y Banxico
+    3.3 Tasas de interés y crédito
+U4. Economía abierta
+    4.1 Balanza de pagos
+    4.2 Tipo de cambio
+    4.3 Comercio internacional y crecimiento
+
+[07142316] 16. METODOLOGÍA DE LA INVESTIGACIÓN (Sem 3 | M2 | 6) - METI
+Competencia general: Diseña un proceso de investigación mediante métodos y técnicas formales para generar
+  conocimiento aplicable a problemas de la PyME.
+Tus libros: ninguno.
+Sugeridos: Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación: las rutas cuantitativa,
+  cualitativa y mixta (McGraw-Hill); Bernal, C. Metodología de la investigación (Pearson).
+U1. Diseño y planteamiento
+    1.1 Idea, problema y objetivos
+    1.2 Alcance de la investigación
+    1.3 Hipótesis y variables
+U2. Marco teórico y diseño
+    2.1 Revisión de literatura y bases de datos académicas
+    2.2 Diseños experimentales y no experimentales
+    2.3 Diseños cualitativos y mixtos
+U3. Recolección y análisis
+    3.1 Instrumentos, validez y confiabilidad
+    3.2 Muestreo
+    3.3 Análisis cuantitativo y cualitativo
+U4. Resultados y reporte
+    4.1 Interpretación de resultados
+    4.2 Redacción del informe
+    4.3 Ética de la investigación y APA 7
+
+[07142317] 17. ADMINISTRACIÓN DEL CAPITAL HUMANO (Sem 3 | M2 | 6) - ACHU
+Competencia general: Administra los procesos de gestión del talento mediante políticas y herramientas de
+  recursos humanos para fortalecer el desempeño de la PyME.
+Tus libros: Robbins y Judge (2017) (apoyo); Münch (2007) (apoyo).
+Sugeridos: Chiavenato, I. Administración de recursos humanos: el capital humano de las organizaciones
+  (McGraw-Hill); Dessler, G. Administración de recursos humanos (Pearson); Werther, W., & Davis, K.
+  Administración de recursos humanos (McGraw-Hill).
+U1. Gestión estratégica del talento
+    1.1 Evolución de la función de RH
+    1.2 Planeación de recursos humanos
+    1.3 Análisis y descripción de puestos
+U2. Integración del personal
+    2.1 Reclutamiento
+    2.2 Selección y contratación
+    2.3 Inducción
+U3. Desarrollo y compensación
+    3.1 Capacitación y desarrollo
+    3.2 Evaluación del desempeño
+    3.3 Sueldos, salarios y prestaciones
+U4. Relaciones laborales y bienestar
+    4.1 Clima y cultura laboral
+    4.2 Seguridad e higiene
+    4.3 Retención y administración del cambio
+
+[07142318] 18. NORMATIVIDAD LABORAL (Sem 3 | M2 | 6) - NLAB
+Competencia general: Aplica la legislación laboral y de seguridad social mediante el análisis de normas y
+  casos para cumplir las obligaciones del patrón en una PyME.
+Tus libros: ninguno.
+Sugeridos: Ley Federal del Trabajo, Ley del Seguro Social, Ley del INFONAVIT (textos vigentes, DOF);
+  Dávalos, J. Derecho del trabajo I (Porrúa).
+U1. Derecho del trabajo y relación laboral
+    1.1 Principios y sujetos de la relación de trabajo
+    1.2 Contratos individuales de trabajo
+    1.3 Modalidades y subcontratación de servicios especializados
+U2. Condiciones de trabajo
+    2.1 Jornada, descansos y vacaciones
+    2.2 Salario, aguinaldo y prestaciones
+    2.3 Reparto de utilidades
+U3. Seguridad social
+    3.1 IMSS: afiliación y cuotas
+    3.2 INFONAVIT y SAR
+    3.3 Riesgos de trabajo
+U4. Terminación y relaciones colectivas
+    4.1 Rescisión y terminación
+    4.2 Finiquito, liquidación y conflictos
+    4.3 Sindicatos, contratos colectivos y NOM laborales
+
+[07142419] 19. CONTABILIDAD FINANCIERA (Sem 4 | M2 | 6) - CFIN
+Competencia general: Elabora y presenta estados financieros mediante las Normas de Información Financiera
+  para reflejar la situación de una PyME.
+Tus libros: Guajardo Cantú (2014).
+Sugerido: Normas de Información Financiera vigentes (CINIF).
+U1. Marco conceptual
+    1.1 NIF A (marco conceptual)
+    1.2 Características de la información financiera
+    1.3 Estados financieros básicos
+U2. Activo circulante
+    2.1 Efectivo y equivalentes
+    2.2 Cuentas por cobrar y estimaciones
+    2.3 Inventarios
+U3. Activo no circulante, pasivo y capital
+    3.1 Propiedad, planta y equipo
+    3.2 Pasivos
+    3.3 Capital contable
+U4. Estados financieros completos
+    4.1 Estado de resultados
+    4.2 Estado de flujos de efectivo y cambios en el capital
+    4.3 Notas y presentación
+
+[07142420] 20. ESTUDIOS DE MERCADO (Sem 4 | M2 | 6) - EMER
+Competencia general: Diseña y aplica estudios de mercado mediante métodos de investigación para identificar
+  oportunidades comerciales de la PyME.
+Tus libros: Kotler y Keller (2016) (apoyo); Lind et al. (2012) y Rodríguez Franco (2016) (apoyo estadístico).
+Sugeridos: Malhotra, N. Investigación de mercados (Pearson); Kinnear, T., & Taylor, J. Investigación de
+  mercados (McGraw-Hill); Benassini, M. Introducción a la investigación de mercados (Pearson).
+U1. Fundamentos de la investigación de mercados
+    1.1 Concepto y proceso
+    1.2 Objetivos y diseño de investigación
+    1.3 Fuentes de información primaria y secundaria
+U2. Instrumentos y muestreo
+    2.1 Cuestionarios y entrevistas
+    2.2 Observación y grupos focales
+    2.3 Tamaño y tipos de muestra
+U3. Trabajo de campo y análisis
+    3.1 Aplicación y control de calidad
+    3.2 Análisis estadístico de datos
+    3.3 Interpretación de resultados
+U4. Demanda, oferta y reporte
+    4.1 Análisis de demanda y oferta
+    4.2 Segmentación y perfil del consumidor
+    4.3 Informe de investigación
+
+[07142421] 21. PLANEACIÓN ESTRATÉGICA (Sem 4 | M2 | 6) - PEST
+Competencia general: Formula planes estratégicos mediante diagnósticos y herramientas de análisis para
+  orientar el crecimiento de una PyME.
+Tus libros: Hill y Jones (2011); Osterwalder y Pigneur; Münch (2007); Robbins y Coulter (2010).
+Sugeridos: David, F. R. Conceptos de administración estratégica (Pearson); Kaplan, R., & Norton, D. Cuadro de
+  mando integral (Gestión 2000); Porter, M. Estrategia competitiva.
+U1. Fundamentos de la estrategia
+    1.1 Concepto y niveles de estrategia
+    1.2 Proceso de planeación estratégica
+    1.3 Misión, visión y valores
+U2. Diagnóstico estratégico
+    2.1 Análisis externo (PESTEL, cinco fuerzas)
+    2.2 Análisis interno (cadena de valor, recursos)
+    2.3 FODA y matrices de decisión
+U3. Formulación de estrategias
+    3.1 Objetivos estratégicos
+    3.2 Estrategias genéricas y de crecimiento
+    3.3 Modelo de negocio y propuesta de valor
+U4. Implementación y control
+    4.1 Plan de acción y presupuesto
+    4.2 Cuadro de mando integral
+    4.3 Evaluación y ajuste
+
+[07142422] 22. ANÁLISIS E INTERPRETACIÓN FINANCIERA (Sem 4 | M2 | 6) - AIFI
+Competencia general: Interpreta estados financieros mediante métodos de análisis para diagnosticar la
+  situación financiera y apoyar decisiones de la PyME.
+Tus libros: Guajardo Cantú (2014) (apoyo).
+Sugeridos: Gitman, L., & Zutter, C. Principios de administración financiera (Pearson); Perdomo Moreno, A.
+  Análisis e interpretación de estados financieros (Ediciones Contables); Ross, S., Westerfield, R., &
+  Jordan, B. Fundamentos de finanzas corporativas (McGraw-Hill).
+U1. Fundamentos del análisis
+    1.1 Objetivos y usuarios
+    1.2 Estados financieros como base del análisis
+    1.3 Normas y limitaciones
+U2. Métodos de análisis
+    2.1 Análisis vertical
+    2.2 Análisis horizontal y tendencias
+    2.3 Estados financieros comparativos
+U3. Razones financieras
+    3.1 Liquidez y actividad
+    3.2 Apalancamiento
+    3.3 Rentabilidad y modelo Du Pont
+U4. Diagnóstico financiero
+    4.1 Flujo de efectivo y capital de trabajo
+    4.2 Punto de equilibrio y planeación financiera
+    4.3 Informe de diagnóstico
+
+[07142423] 23. CONTABILIDAD DE COSTOS (Sem 4 | M2 | 6) - CCOS
+Competencia general: Determina el costo de productos y servicios mediante sistemas de costeo para apoyar la
+  fijación de precios y el control de la PyME.
+Tus libros: Tobar et al. (2023).
+Sugeridos (opcional): Ramírez Padilla, D. Contabilidad administrativa (McGraw-Hill); Horngren, C.
+  Contabilidad de costos: un enfoque gerencial (Pearson).
+U1. Fundamentos de costos
+    1.1 Concepto y clasificación de costos
+    1.2 Elementos del costo de producción
+    1.3 Estado de costo de producción y ventas
+U2. Costeo por órdenes de producción
+    2.1 Materiales y mano de obra
+    2.2 Costos indirectos y su aplicación
+    2.3 Hoja de costos por orden
+U3. Costeo por procesos
+    3.1 Producción equivalente
+    3.2 Informe de costos por departamento
+    3.3 Producción conjunta y subproductos
+U4. Costeo para decisiones
+    4.1 Costeo directo y absorbente
+    4.2 Costos estándar y variaciones
+    4.3 Costo-volumen-utilidad y decisiones de precio
+
+[07142424] 24. NORMATIVIDAD CORPORATIVA (Sem 4 | M2 | 6) - NCOR
+Competencia general: Aplica el marco jurídico mercantil y corporativo mediante el análisis de normas para
+  constituir y operar legalmente una PyME.
+Tus libros: ninguno.
+Sugeridos: Ley General de Sociedades Mercantiles; Código de Comercio; Ley General de Títulos y Operaciones de
+  Crédito; Ley de Concursos Mercantiles (textos vigentes); Cervantes Ahumada, R. Derecho mercantil (Porrúa).
+U1. Comerciantes y sociedades mercantiles
+    1.1 Comerciante y actos de comercio
+    1.2 Tipos de sociedades mercantiles
+    1.3 Constitución y registro
+U2. Organización y gobierno corporativo
+    2.1 Asambleas y órganos de administración
+    2.2 Socios, capital y utilidades
+    2.3 Gobierno corporativo en empresas familiares
+U3. Contratos y títulos de crédito
+    3.1 Contratos mercantiles
+    3.2 Títulos de crédito
+    3.3 Garantías y financiamiento
+U4. Cumplimiento y protección empresarial
+    4.1 Propiedad industrial y marcas
+    4.2 Protección de datos personales
+    4.3 Insolvencia y concursos mercantiles
+
+----------------------------------------------------------------
+MÓDULO 3 - FORMACIÓN DISCIPLINAR
+----------------------------------------------------------------
+
+[07143525] 25. AUDITORÍA ADMINISTRATIVA (Sem 5 | M3 | 6) - AAUD
+Competencia general: Evalúa la gestión de una organización mediante metodologías de auditoría administrativa
+  para proponer mejoras en sus procesos y áreas funcionales.
+Tus libros: Münch (2007) (apoyo: áreas funcionales); IMNC NMX-CC-9001 (apoyo).
+Sugeridos: Franklin Fincowsky, E. B. Auditoría administrativa: gestión estratégica del cambio (Pearson);
+  ISO 19011 (directrices para la auditoría de sistemas de gestión).
+U1. Fundamentos de la auditoría administrativa
+    1.1 Concepto, objetivos y alcance
+    1.2 Tipos de auditoría
+    1.3 Perfil del auditor y ética
+U2. Planeación de la auditoría
+    2.1 Diagnóstico preliminar
+    2.2 Programa y plan de trabajo
+    2.3 Instrumentos de recolección
+U3. Ejecución
+    3.1 Evaluación de áreas funcionales
+    3.2 Papeles de trabajo y evidencias
+    3.3 Hallazgos y análisis de causas
+U4. Informe y seguimiento
+    4.1 Informe de auditoría
+    4.2 Plan de mejora
+    4.3 Seguimiento y control
+
+[07143526] 26. DESARROLLO SUSTENTABLE (Sem 5 | M3 | 6) - DSUS
+Competencia general: Propone estrategias de sustentabilidad mediante el análisis ambiental, social y
+  económico para reducir el impacto de la PyME y generar valor.
+Tus libros: ninguno.
+Sugeridos: Informe Brundtland, Nuestro futuro común (ONU); Agenda 2030 y ODS (ONU); Leff, E. Saber
+  ambiental (Siglo XXI); Sachs, J. La era del desarrollo sostenible (Deusto); ISO 14001 (NMX-SAA-14001-IMNC).
+U1. Fundamentos del desarrollo sustentable
+    1.1 Evolución del concepto
+    1.2 Agenda 2030 y ODS
+    1.3 Triple resultado: economía, sociedad y ambiente
+U2. Recursos y economía circular
+    2.1 Recursos naturales y cambio climático
+    2.2 Economía circular
+    2.3 Huella de carbono y de agua
+U3. Gestión ambiental empresarial
+    3.1 Marco normativo ambiental en México
+    3.2 Sistemas de gestión ambiental (ISO 14001)
+    3.3 Residuos, energía y eficiencia
+U4. Estrategias sustentables en la PyME
+    4.1 Diagnóstico de sustentabilidad
+    4.2 Certificaciones y financiamiento verde
+    4.3 Plan y reporte de sustentabilidad
+
+[07143527] 27. CANALES DE VENTA (Sem 5 | M3 | 6) - CVEN
+Competencia general: Diseña y gestiona canales de venta mediante el análisis del mercado y de los
+  intermediarios para incrementar la cobertura y la rentabilidad de la PyME.
+Tus libros: Kotler y Keller (2016).
+Sugeridos: Coughlan, A., et al. Canales de comercialización (Pearson); Stanton, W., Etzel, M., &
+  Walker, B. Fundamentos de marketing (McGraw-Hill); Fischer, L., & Espejo, J. Mercadotecnia (McGraw-Hill).
+U1. Fundamentos de los canales
+    1.1 Concepto y funciones de los canales
+    1.2 Tipos de canales (directo, indirecto)
+    1.3 Costos y márgenes de distribución
+U2. Diseño y selección
+    2.1 Análisis de necesidades de servicio
+    2.2 Selección de intermediarios
+    2.3 Contratos y conflictos de canal
+U3. Gestión comercial
+    3.1 Fuerza de ventas
+    3.2 Proceso de venta y negociación
+    3.3 Indicadores de ventas
+U4. Omnicanalidad
+    4.1 Comercio electrónico y marketplaces
+    4.2 Logística de entrega
+    4.3 Estrategia omnicanal para la PyME
+
+[07143528] 28. HABILIDADES DIRECTIVAS (Sem 5 | M3 | 6) - HDIR
+Competencia general: Desarrolla competencias directivas mediante la práctica de liderazgo, comunicación y
+  toma de decisiones para dirigir equipos en una PyME.
+Tus libros: Robbins y Judge (2017) (apoyo); Robbins y Coulter (2010) (apoyo).
+Sugeridos: Whetten, D., & Cameron, K. Desarrollo de habilidades directivas (Pearson); Hellriegel, D., et al.
+  Administración: un enfoque basado en competencias (Cengage).
+U1. Autoconocimiento y liderazgo
+    1.1 Estilos de liderazgo
+    1.2 Inteligencia emocional del directivo
+    1.3 Integridad y ética
+U2. Comunicación y motivación
+    2.1 Comunicación directiva
+    2.2 Motivación y empoderamiento
+    2.3 Retroalimentación y coaching
+U3. Equipos y conflicto
+    3.1 Construcción de equipos
+    3.2 Manejo de conflictos
+    3.3 Negociación
+U4. Decisión, tiempo y cambio
+    4.1 Toma de decisiones
+    4.2 Gestión del tiempo y delegación
+    4.3 Liderazgo del cambio
+
+[07143529] 29. ADMINISTRACIÓN DE LA PRODUCCIÓN (Sem 5 | M3 | 6) - APRO
+Competencia general: Planea y controla los procesos productivos mediante técnicas de gestión de operaciones
+  para mejorar la eficiencia y la calidad en la PyME.
+Tus libros: IMNC NMX-CC-9001 (apoyo).
+Sugeridos: Heizer, J., & Render, B. Principios de administración de operaciones (Pearson); Chase, R., &
+  Jacobs, F. Administración de operaciones (McGraw-Hill).
+U1. Función de operaciones
+    1.1 Estrategia de operaciones
+    1.2 Diseño de productos y procesos
+    1.3 Productividad
+U2. Planeación de capacidad y pronósticos
+    2.1 Pronósticos de demanda
+    2.2 Capacidad y localización
+    2.3 Distribución de planta
+U3. Programación e inventarios
+    3.1 Planeación agregada y programación
+    3.2 Administración de inventarios
+    3.3 Planeación de requerimientos de materiales
+U4. Mejora de la producción
+    4.1 Producción esbelta (lean)
+    4.2 Mantenimiento productivo
+    4.3 Seguridad, calidad e indicadores de operación
+
+[07143530] 30. NORMATIVIDAD FISCAL (Sem 5 | M3 | 6) - NFIS
+Competencia general: Aplica la normatividad fiscal vigente mediante el análisis de obligaciones y
+  contribuciones para cumplir adecuadamente como contribuyente PyME.
+Tus libros: ninguno.
+Sugeridos: Código Fiscal de la Federación; Ley del ISR; Ley del IVA; Ley del IEPS; Resolución Miscelánea
+  Fiscal (textos y versión vigentes; SAT/DOF); Carrasco Iriarte, H. Derecho fiscal I (Iure).
+U1. Sistema tributario mexicano
+    1.1 Contribuciones y principios constitucionales
+    1.2 Autoridades fiscales y facultades
+    1.3 Derechos y obligaciones del contribuyente
+U2. Obligaciones formales
+    2.1 Inscripción al RFC y firma electrónica
+    2.2 Comprobantes fiscales digitales (CFDI)
+    2.3 Contabilidad electrónica y declaraciones
+U3. Impuesto sobre la renta
+    3.1 Personas morales
+    3.2 Personas físicas y esquemas simplificados
+    3.3 Deducciones, pagos provisionales y declaración anual
+U4. IVA, otros impuestos y defensa
+    4.1 Impuesto al valor agregado
+    4.2 Otros impuestos y contribuciones
+    4.3 Revisiones, recursos y medios de defensa
+
+[07143631] 31. PLANEACIÓN DE LA LOGÍSTICA (Sem 6 | M3 | 6) - PLOG
+Competencia general: Diseña esquemas logísticos mediante el análisis de la cadena de suministro para optimizar
+  costos y niveles de servicio de la PyME.
+Tus libros: ninguno.
+Sugeridos: Ballou, R. Logística: administración de la cadena de suministro (Pearson); Chopra, S., &
+  Meindl, P. Administración de la cadena de suministro (Pearson); Mora García, L. A. Gestión logística
+  integral (Ecoe).
+U1. Fundamentos de logística y cadena de suministro
+    1.1 Concepto y evolución
+    1.2 Actores y flujos
+    1.3 Nivel de servicio al cliente
+U2. Transporte, almacenes e inventarios
+    2.1 Modos de transporte
+    2.2 Diseño y operación de almacenes
+    2.3 Gestión de inventarios
+U3. Red logística y costos
+    3.1 Diseño de la red
+    3.2 Costos logísticos
+    3.3 Tecnología logística
+U4. Logística inversa e indicadores
+    4.1 Logística inversa
+    4.2 Indicadores clave (KPI)
+    4.3 Plan logístico para la PyME
+
+[07143632] 32. NEGOCIACIÓN EMPRESARIAL (Sem 6 | M3 | 6) - NEMP
+Competencia general: Conduce procesos de negociación mediante estrategias y técnicas de comunicación para
+  alcanzar acuerdos favorables y sostenibles para la PyME.
+Tus libros: Robbins y Judge (2017) (apoyo).
+Sugeridos: Fisher, R., & Ury, W. Obtenga el sí (Gedisa); Lewicki, R., Saunders, D., & Barry, B. Negociación
+  (McGraw-Hill); Voss, C. Rompe la barrera del no (Planeta).
+U1. Fundamentos de la negociación
+    1.1 Conflicto y negociación
+    1.2 Tipos y enfoques (distributiva e integrativa)
+    1.3 Estilos de negociación
+U2. Preparación y estrategia
+    2.1 Intereses, posiciones y alternativas (MAPAN/BATNA)
+    2.2 Planeación y análisis de la contraparte
+    2.3 Zona de posible acuerdo
+U3. Comunicación y tácticas
+    3.1 Comunicación persuasiva
+    3.2 Tácticas, presiones y manipulación
+    3.3 Ética en la negociación
+U4. Negociaciones empresariales
+    4.1 Proveedores y clientes
+    4.2 Negociación laboral y con socios
+    4.3 Negociación intercultural y cierre de acuerdos
+
+[07143633] 33. CALIDAD EN PROCESOS (Sem 6 | M3 | 6) - CPRO
+Competencia general: Aplica sistemas y herramientas de calidad mediante normas y métodos de mejora para
+  optimizar los procesos de una PyME.
+Tus libros: IMNC NMX-CC-9001-IMNC-2015.
+Sugeridos: Gutiérrez Pulido, H. Calidad total y productividad (McGraw-Hill); Evans, J., & Lindsay, W.
+  Administración y control de la calidad (Cengage); Summers, D. Administración de la calidad (Pearson).
+U1. Fundamentos de la calidad
+    1.1 Concepto y evolución
+    1.2 Aportes de Deming, Juran, Crosby e Ishikawa
+    1.3 Costos de la calidad
+U2. Sistemas de gestión de calidad
+    2.1 Estructura de ISO 9001 (NMX-CC-9001-IMNC-2015)
+    2.2 Enfoque basado en procesos y riesgos
+    2.3 Documentación y requisitos
+U3. Herramientas de calidad
+    3.1 Siete herramientas básicas
+    3.2 Control estadístico de procesos
+    3.3 Análisis de causa raíz y AMEF
+U4. Mejora continua
+    4.1 Ciclo PHVA
+    4.2 Lean y Six Sigma
+    4.3 Auditorías internas y certificación
+
+[07143634] 34. TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES (Sem 6 | M3 | 6) - TICS
+Competencia general: Selecciona y utiliza tecnologías de la información mediante el análisis de necesidades
+  para mejorar la gestión y la competitividad de la PyME.
+Tus libros: ninguno.
+Sugeridos: Laudon, K., & Laudon, J. Sistemas de información gerencial (Pearson); O'Brien, J., & Marakas, G.
+  Sistemas de información gerencial (McGraw-Hill).
+U1. Sistemas de información en la empresa
+    1.1 Concepto y tipos de sistemas
+    1.2 Información y toma de decisiones
+    1.3 TIC y ventaja competitiva
+U2. Infraestructura tecnológica
+    2.1 Hardware, software y redes
+    2.2 Computación en la nube
+    2.3 Herramientas de productividad y colaboración
+U3. Sistemas empresariales
+    3.1 ERP y CRM
+    3.2 Comercio electrónico y pagos digitales
+    3.3 Seguridad informática y protección de datos
+U4. Transformación digital
+    4.1 Estrategia digital para la PyME
+    4.2 Gobierno y costos de TI
+    4.3 Tendencias: automatización e inteligencia artificial
+
+[07143635] 35. CONSULTORÍA Y GESTIÓN DE FINANCIAMIENTO (Sem 6 | M3 | 6) - CGFI
+Competencia general: Elabora diagnósticos y propuestas de consultoría y financiamiento mediante metodologías
+  profesionales para apoyar el crecimiento de una PyME.
+Tus libros: ninguno.
+Sugeridos: Kubr, M. La consultoría de empresas: guía para la profesión (OIT/Limusa); Block, P. Consultoría
+  infalible (Pearson); Gitman, L., & Zutter, C. Principios de administración financiera (Pearson);
+  programas vigentes de NAFIN, Secretaría de Economía y banca de desarrollo.
+U1. Fundamentos de la consultoría
+    1.1 Concepto, tipos y ética del consultor
+    1.2 Ciclo de un proyecto de consultoría
+    1.3 Contratación y propuesta de servicios
+U2. Diagnóstico organizacional
+    2.1 Recolección de información
+    2.2 Análisis de problemas
+    2.3 Informe de diagnóstico
+U3. Fuentes de financiamiento
+    3.1 Financiamiento bancario y de corto plazo
+    3.2 Programas públicos y capital semilla
+    3.3 Fintech, crowdfunding y capital de riesgo
+U4. Gestión del financiamiento
+    4.1 Evaluación de capacidad de pago
+    4.2 Expediente y solicitud de crédito
+    4.3 Propuesta final de consultoría
+
+[07143636] 36. INTELIGENCIA DE NEGOCIOS (Sem 6 | M3 | 6) - INEG
+Competencia general: Analiza datos empresariales mediante herramientas de inteligencia de negocios para
+  generar información que apoye decisiones estratégicas de la PyME.
+Tus libros: Rodríguez Franco (2016) y Lind et al. (2012) (apoyo estadístico).
+Sugeridos: Sharda, R., Delen, D., & Turban, E. Business intelligence y analítica de datos para la toma de
+  decisiones (Pearson); Provost, F., & Fawcett, T. Data science for business (O'Reilly).
+U1. Fundamentos de inteligencia de negocios
+    1.1 Concepto y evolución
+    1.2 Datos, información y conocimiento
+    1.3 Arquitectura de BI
+U2. Gestión de datos
+    2.1 Fuentes y calidad de datos
+    2.2 Bases de datos y almacenes de datos
+    2.3 Extracción, transformación y carga
+U3. Análisis y visualización
+    3.1 Análisis descriptivo y exploratorio
+    3.2 Visualización con hojas de cálculo y herramientas de BI
+    3.3 Introducción a analítica predictiva
+U4. Indicadores y decisiones
+    4.1 KPI y tableros de control
+    4.2 Narrativa de datos
+    4.3 Ética, privacidad y gobierno de datos
+
+----------------------------------------------------------------
+MÓDULO 4 - FORMACIÓN PROFESIONAL
+----------------------------------------------------------------
+
+[07144737] 37. DESARROLLO E INNOVACIÓN DE PRODUCTOS (Sem 7 | M4 | 6) - DIPR
+Competencia general: Desarrolla propuestas de productos y servicios mediante metodologías de innovación para
+  responder a necesidades del mercado en una PyME.
+Tus libros: Kotler y Keller (2016); Osterwalder y Pigneur.
+Sugeridos: Ulrich, K., & Eppinger, S. Diseño y desarrollo de productos (McGraw-Hill); Osterwalder, A., et al.
+  Diseñando la propuesta de valor (Deusto); Ries, E. El método Lean Startup (Deusto).
+U1. Innovación y ciclo de vida
+    1.1 Tipos de innovación
+    1.2 Ciclo de vida del producto
+    1.3 Identificación de oportunidades
+U2. Ideación y propuesta de valor
+    2.1 Generación y filtro de ideas
+    2.2 Lienzo de propuesta de valor
+    2.3 Análisis del cliente
+U3. Diseño, prototipo y validación
+    3.1 Diseño centrado en el usuario
+    3.2 Prototipos y producto mínimo viable
+    3.3 Pruebas de mercado
+U4. Lanzamiento y protección
+    4.1 Plan de lanzamiento
+    4.2 Costos y precio del nuevo producto
+    4.3 Propiedad industrial (marcas, patentes, diseños)
+
+[07144738] 38. RESPONSABILIDAD SOCIAL Y ÉTICA EMPRESARIAL (Sem 7 | M4 | 6) - RSEE
+Competencia general: Integra criterios de responsabilidad social y ética mediante marcos y normas
+  internacionales para una gestión empresarial sostenible.
+Tus libros: ninguno.
+Sugeridos: ISO 26000 (en México NMX-SAST-26000-IMNC); Pacto Mundial de la ONU; Cortina, A. Ética de la
+  empresa (Trotta); Carroll, A., & Buchholtz, A. Business & Society.
+U1. Fundamentos de la RSE
+    1.1 Concepto y evolución
+    1.2 Enfoques y modelos
+    1.3 Responsabilidad social y rentabilidad
+U2. Grupos de interés y gobierno
+    2.1 Identificación y mapeo de stakeholders
+    2.2 Gobierno corporativo y transparencia
+    2.3 Códigos de ética y conducta
+U3. Normas y estándares
+    3.1 ISO 26000
+    3.2 Pacto Mundial y criterios ESG
+    3.3 Anticorrupción y cumplimiento
+U4. Implementación en la PyME
+    4.1 Diagnóstico de RSE
+    4.2 Programas con la comunidad, el personal y el ambiente
+    4.3 Reportes y medición de impacto
+
+[07144739] 39. FRANQUICIAS (Sem 7 | M4 | 6) - FRAN
+Competencia general: Evalúa y estructura esquemas de franquicia mediante el análisis legal, comercial y
+  financiero para decidir sobre su adquisición o desarrollo.
+Tus libros: ninguno.
+Sugeridos: Ley Federal de Protección a la Propiedad Industrial (disposiciones sobre franquicia, texto vigente);
+  Asociación Mexicana de Franquicias (documentos del sector). PENDIENTE: buscar un libro de texto específico
+  de franquicias; no tengo uno que pueda confirmar con certeza.
+U1. Concepto y marco legal
+    1.1 Concepto, historia y tipos de franquicia
+    1.2 Marco legal y circular de oferta de franquicia
+    1.3 Ventajas y riesgos
+U2. Evaluación de una franquicia
+    2.1 Análisis del franquiciante
+    2.2 Inversión, regalías y retorno
+    2.3 Selección del modelo
+U3. Cómo franquiciar un negocio
+    3.1 Sistematización del negocio
+    3.2 Manuales y capacitación
+    3.3 Estructura de cuotas y regalías
+U4. Contratos, operación y casos
+    4.1 Contrato de franquicia
+    4.2 Operación y supervisión
+    4.3 Casos de franquicias mexicanas
+
+[07144740] 40. CULTURA EMPRESARIAL (Sem 7 | M4 | 6) - CEMP
+Competencia general: Analiza la cultura de una organización mediante modelos de diagnóstico para proponer
+  acciones que fortalezcan su identidad y desempeño.
+Tus libros: Robbins y Judge (2017) (apoyo).
+Sugeridos: Schein, E. La cultura empresarial y el liderazgo; Hofstede, G. Culturas y organizaciones (Alianza);
+  Kotter, J., & Heskett, J. La cultura corporativa y el rendimiento empresarial.
+U1. Fundamentos de la cultura organizacional
+    1.1 Concepto y niveles de cultura
+    1.2 Funciones y disfunciones
+    1.3 Cultura y clima
+U2. Modelos y tipologías
+    2.1 Modelo de Schein
+    2.2 Dimensiones de Hofstede
+    2.3 Tipologías de cultura
+U3. Diagnóstico y gestión
+    3.1 Instrumentos de diagnóstico
+    3.2 Valores, rituales y comunicación
+    3.3 Liderazgo y cultura
+U4. Cultura y cambio en la PyME
+    4.1 Empresa familiar y cultura
+    4.2 Cultura de innovación y ética
+    4.3 Plan de cambio cultural
+
+[07144741] 41. PROYECTO TERMINAL I (Sem 7 | M4 | 5) - PTE1
+Competencia general: Elabora el anteproyecto de un proyecto empresarial mediante la integración de
+  conocimientos y metodologías de la carrera para resolver un problema real de una PyME.
+Tus libros: Rivera (2010); Osterwalder y Pigneur.
+Sugeridos: Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación (McGraw-Hill);
+  Project Management Institute. Guía de los fundamentos para la dirección de proyectos (PMBOK).
+U1. Identificación y diagnóstico
+    1.1 Selección de la organización y problema
+    1.2 Diagnóstico empresarial
+    1.3 Objetivos y justificación
+U2. Marco teórico y metodológico
+    2.1 Fundamentación teórica
+    2.2 Diseño metodológico
+    2.3 Instrumentos y fuentes
+U3. Propuesta de solución
+    3.1 Alternativas de solución
+    3.2 Plan de trabajo y cronograma
+    3.3 Presupuesto y recursos
+U4. Anteproyecto
+    4.1 Integración del documento
+    4.2 Validación con el asesor
+    4.3 Presentación del anteproyecto
+
+[07144842] 42. FORMULACIÓN Y EVALUACIÓN DE PROYECTOS (Sem 8 | M4 | 6) - FEPR
+Competencia general: Formula y evalúa proyectos de inversión mediante estudios de mercado, técnico y
+  financiero para determinar su viabilidad en una PyME.
+Tus libros: Rivera (2010); Vidaurri (2017) (apoyo financiero).
+Sugeridos: Baca Urbina, G. Evaluación de proyectos (McGraw-Hill); Sapag Chain, N., & Sapag Chain, R.
+  Preparación y evaluación de proyectos (McGraw-Hill).
+U1. Ciclo de proyectos y estudio de mercado
+    1.1 Ciclo de vida del proyecto
+    1.2 Estudio de mercado
+    1.3 Pronóstico de ventas
+U2. Estudio técnico y organizacional
+    2.1 Tamaño y localización
+    2.2 Ingeniería del proyecto
+    2.3 Organización y aspectos legales
+U3. Estudio financiero
+    3.1 Inversiones y costos
+    3.2 Presupuestos y estados proyectados
+    3.3 Financiamiento
+U4. Evaluación
+    4.1 VPN, TIR y relación beneficio-costo
+    4.2 Análisis de sensibilidad y riesgo
+    4.3 Informe final del proyecto
+
+[07144843] 43. COMERCIO INTERNACIONAL Y PLAN DE EXPORTACIÓN (Sem 8 | M4 | 6) - CIPE
+Competencia general: Elabora un plan de exportación mediante el análisis del entorno, la normatividad y la
+  logística internacional para llevar productos de una PyME a mercados externos.
+Tus libros: ninguno.
+Sugeridos: Krugman, P., Obstfeld, M., & Melitz, M. Economía internacional (Pearson); Daniels, J., et al.
+  Negocios internacionales (Pearson); Cateora, P., et al. Marketing internacional (McGraw-Hill);
+  Incoterms 2020 (ICC); Ley Aduanera; Ley de Comercio Exterior; texto vigente del T-MEC.
+U1. Fundamentos del comercio internacional
+    1.1 Teorías del comercio
+    1.2 Organismos y bloques (OMC, T-MEC)
+    1.3 Balanza comercial de México
+U2. Marco normativo y operativo
+    2.1 Aduanas, aranceles y regulaciones no arancelarias
+    2.2 Tratados de libre comercio y reglas de origen
+    2.3 Incoterms y contratos internacionales
+U3. Mercado meta y logística
+    3.1 Selección y análisis del mercado meta
+    3.2 Documentación y transporte internacional
+    3.3 Empaque, etiquetado y certificaciones
+U4. Financiamiento y plan de exportación
+    4.1 Medios de pago internacionales
+    4.2 Financiamiento y seguros de exportación
+    4.3 Elaboración del plan de exportación
+
+[07144844] 44. PLAN DE NEGOCIOS (Sem 8 | M4 | 6) - PNEG
+Competencia general: Elabora un plan de negocios integral mediante el análisis de mercado, operación y
+  finanzas para evaluar la viabilidad de un emprendimiento.
+Tus libros: Osterwalder y Pigneur; Rivera (2010).
+Sugeridos: Weinberger, K. Plan de negocios: herramienta para evaluar la viabilidad de un negocio;
+  Alcaraz Rodríguez, R. El emprendedor de éxito (McGraw-Hill); Ries, E. El método Lean Startup (Deusto).
+U1. Idea, oportunidad y modelo de negocio
+    1.1 Identificación de oportunidades
+    1.2 Lienzo de modelo de negocio
+    1.3 Validación de la idea
+U2. Plan de mercadotecnia y operaciones
+    2.1 Análisis del mercado y la competencia
+    2.2 Estrategia comercial
+    2.3 Plan de operaciones y recursos
+U3. Organización y aspectos legales
+    3.1 Estructura organizacional
+    3.2 Constitución, trámites y obligaciones
+    3.3 Análisis de riesgos
+U4. Plan financiero y presentación
+    4.1 Inversión, costos y proyecciones
+    4.2 Indicadores de rentabilidad
+    4.3 Resumen ejecutivo y presentación (pitch)
+
+[07144845] 45. CREATIVIDAD E INNOVACIÓN EMPRESARIAL (Sem 8 | M4 | 6) - CIEM
+Competencia general: Aplica técnicas de creatividad e innovación mediante metodologías de generación de ideas
+  para crear soluciones de valor en la PyME.
+Tus libros: Osterwalder y Pigneur (apoyo).
+Sugeridos: De Bono, E. El pensamiento lateral (Paidós); Christensen, C. El dilema de los innovadores;
+  Drucker, P. La innovación y el empresario innovador; Manual de Oslo (OCDE).
+U1. Creatividad
+    1.1 Concepto, proceso y bloqueos
+    1.2 Pensamiento lateral y divergente
+    1.3 Entornos creativos
+U2. Técnicas creativas
+    2.1 Lluvia de ideas y SCAMPER
+    2.2 Design thinking
+    2.3 Mapas mentales y analogías
+U3. Innovación empresarial
+    3.1 Tipos y fuentes de innovación (Manual de Oslo)
+    3.2 Innovación abierta y colaborativa
+    3.3 Innovación disruptiva y de modelo de negocio
+U4. Gestión de la innovación
+    4.1 Cultura y liderazgo de innovación
+    4.2 Medición y protección de la innovación
+    4.3 Proyecto de innovación para una PyME
+
+[07144846] 46. PROYECTO TERMINAL II (Sem 8 | M4 | 5) - PTE2
+Competencia general: Desarrolla, evalúa y presenta el proyecto empresarial mediante la integración de los
+  aprendizajes de la carrera para ofrecer una solución sustentada a una PyME.
+Tus libros: Rivera (2010); Osterwalder y Pigneur.
+Sugeridos: los mismos de Proyecto terminal I.
+U1. Desarrollo del proyecto
+    1.1 Ejecución del plan de trabajo
+    1.2 Recolección y análisis de información
+    1.3 Avances y asesoría
+U2. Resultados y análisis
+    2.1 Presentación de resultados
+    2.2 Análisis y discusión
+    2.3 Evaluación de impacto y viabilidad
+U3. Informe final
+    3.1 Estructura del informe
+    3.2 Conclusiones y recomendaciones
+    3.3 Referencias y anexos (APA 7)
+U4. Defensa y cierre
+    4.1 Preparación de la presentación
+    4.2 Defensa y retroalimentación
+    4.3 Reflexión profesional y plan de mejora
+
+================================================================
+PARTE 4. PENDIENTES DE VALIDACIÓN
+================================================================
+1. Confirmar que los títulos de unidad y temas coincidan con el programa oficial UnADM de cada asignatura
+   (esta propuesta se basa solo en el nombre de la materia y en prácticas habituales).
+2. Aclarar 13. Administración activa (nombre ambiguo).
+3. Completar la ficha de Osterwalder (autores, año, editorial) y verificar ediciones y autores de tus libros
+   (los ajustes APA propuestos en la Parte 1 se hicieron de memoria).
+4. Verificar cada libro sugerido (edición, año, disponibilidad en Biblioteca Digital) antes de citarlo.
+5. Buscar un libro de texto específico para Franquicias.
+6. Decidir con qué asignatura iniciar la generación de planificaciones y contenidos.
