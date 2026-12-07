@@ -1,0 +1,2602 @@
+==============================================================================
+Business Model Generation
+Alexander Osterwalder, Yves Pigneur (2010)
+Wiley
+Fuente: data/raw/books/Business_Model_Generation.pdf · 72 páginas
+==============================================================================
+
+
+[CAPÍTULO 1] You’re holding a handbook for visionaries, game changers, and challengers striving to defy outmoded business models (pp. 1-1)
+------------------------------------------------------------------------------
+
+(p. 1)
+You’re holding a handbook for visionaries, game changers,
+and challengers striving to defy outmoded business models
+and design tomorrow’s enterprises. It’s a book for the…
+written by
+Alexander Osterwalder & Yves Pigneur
+co-created by
+An amazing crowd of 470 practitioners from 45 countries
+designed by
+Alan Smith, The Movement
+
+(p. 2)
+© 2009 Alexander Osterwalder & Yves Pigneur
+This book was Self Published
+ISBN: 978-2-8399-0580-0
+design by
+Alan Smith, The Movement
+www.thmvmnt.com
+photography by
+Rannie Turrigan
+Toronto, Canada
+Euro values are calculated at
+www.rannieturrigan.com
+¤ 0.70 to the U.S. dollar.
+illustrations by
+Paper, print and finishing:
+JAM Visual Thinking,
+Modderman Drukwerk
+Amsterdam, Holland
+Amsterdam, The Netherlands
+www.jam-site.nl
+www.modderman.nl
+additional illustrations by
+Text is set in HTF Whitney
+XPLANE: The visual thinking co.
+and HTF Mercury with plenty
+Portland, OR USA
+of handwriting.
+www.xplane.com
+
+[CAPÍTULO 3] Business Model (pp. 3-5)
+------------------------------------------------------------------------------
+
+(p. 3)
+Business
+Model
+Generation
+A Handbook for Visionaries, Game Changers, and Challengers
+Written by
+Alexander Osterwalder and Yves Pigneur
+Design
+Alan Smith, The Movement
+Editor and Contributing Co-Author
+Tim Clark
+Production
+Patrick van der Pijl
+Co-created by an amazing crowd of
+470 practitioners from 45 countries
+
+(p. 4)
+Co-created by:
+Jeroen de Jong
+Gertjan Verstoep
+Steven Devijver
+Jana Thiel
+Jeremy Hayes
+Alf Rehn
+Jeff De Cagna
+Andrea Mason
+Jan Ondrus
+Simon Evenblij
+Chris Walters
+Caspar van Rijnbach
+benmlih
+Rodrigo Miranda
+Saul Kaplan
+Lars Geisel
+Simon Scott
+Dimitri Lévita
+Johan √ñrneblad
+Craig Sadler
+Praveen Singh
+Livia Labate
+Kristian Salvesen
+Daniel Egger
+Diogo Carmo
+Marcel Ott
+Ellen Di Resta
+Michael Anton Dila
+Remko Vochteloo
+Victor Lombardi
+Matthew Milan
+Ralf Beuker
+Sander Smit
+Norbert Herman
+Karen Hembrough
+Ronald Pilot
+Yves Claude Aubert
+Wim Saly
+Frank Camille Lagerveld
+Andres Alcalde
+Alvaro Villalobos M
+Bernard Racine
+Peter Froberg
+Lino Piani
+Eric Jackson
+Indrajit Datta Chaudhuri
+Walter Brand
+Stephan Ziegenhorn
+Frank Meeuwsen
+Colin Henderson
+Danilo Tic
+Marco Raaijmakers
+Marc Sniukas
+Khaled Algasem
+Jan Pelttari
+Yves Sinner
+Michael Kinder
+Vince Kuraitis
+Teofilo Asuan Santiago IV
+Ray Lai
+Brainstorm Weekly
+Huub Raemakers
+Peter Salmon
+Philippe
+Khawaja M.
+Jille Sol
+Renninger, Wolfgang
+Daniel Pandza
+Guilhem Bertholet
+Thibault Estier
+Stephane Rey
+Chris Peasner
+Jonathan Lin
+Cesar Picos
+Florian
+Armando Maldonado
+Eduardo Míguez
+Anouar Hamidouche
+Francisco Perez
+Nicky Smyth
+Bob Dunn
+Carlo Arioli
+Atanas Zaprianov
+Linus Malmberg
+Deborah Mills-Scofield
+Peter Knol
+Jess McMullin
+Marianela Ledezma
+Ray Guyot
+Martin Andres Giorgetti
+Geert van Vlijmen
+Rasmus Rønholt
+Tim Clark
+Richard Bell
+Erwin Blom
+Frédéric Sidler
+John LM Kiggundu
+Robert Elm
+Ziv Baida
+Andra Larin-van der Pijl
+Eirik V Johnsen
+Boris Fritscher
+Mike Lachapelle
+Albert Meige
+Woutergort
+Fanco Ivan Santos Negrelli
+Amee Shah
+Lars Mårtensson
+Kevin Donaldson
+JD Stein
+Ralf de Graaf
+Lars Norrman
+Sergey Trikhachev
+Thomas
+Alfred Herman
+Bert Spangenberg
+Robert van Kooten
+Hans Suter
+Wolf Schumacher
+Bill Welter
+Michele Leidi
+Asim J. Ranjha
+Peter Troxler
+Ola Dagberg
+Wouter van der Burg
+Artur Schmidt
+Pekka Matilainen
+Bas van Oosterhout
+Gillian Hunt
+Bart Boone
+Michael Moriarty
+Mike
+Design for Innovation
+Tom Corcoran
+Ari Wurmann
+Antonio Robert
+Wibe van der Pol
+paola valeri
+Michael Sommers
+Nicolas Fleury
+Gert Steens
+Jose Sebastian Palazuelos
+Lopez
+jorge zavala
+Harry Heijligers
+Armand Dickey
+Jason King
+Kjartan Mjoesund
+Martin Fanghanel
+Michael Sandfær
+Niall Casey
+John McGuire
+Vivian Vendeirinho
+Martèl Bakker Schut
+Stefano Mastrogiacoo
+Mark Hickman
+Dibrov
+Reinhold König
+Marcel Jaeggi
+John O'Connell
+Javier Ibarra
+Lytton He
+Marije Sluis
+David Edwards
+Martin Kuplens-Ewart
+Jay Goldman
+Isckia
+Nabil Harfoush
+Yannick
+Raoef Hussainali
+Pablo M. Ramírez
+Jean-Loup
+Colin Pons
+Vacherand
+Guillermo Jose Aguilar
+Adriel Haeni
+Lukas Prochazka
+Kim Korn
+Abdullah Nadeem
+Rory O'Connor
+Hubert de Candé
+Frans Wittenberg
+Jonas Lindelöf
+Gordon Gray
+Slabber
+Peter Jones
+Sebastian Ullrich
+Andrew Pope
+Fredrik Eliasson
+Bruce MacVarish
+Göran Hagert
+Markus Gander
+Marc Castricum
+Nicholas K. Niemann
+Christian Labezin
+Claudio D'Ipolitto
+Aurel Hosennen
+Adrian Zaugg
+Louis Rosenfeld
+Ivo Georgiev
+Donald Chapin
+Annie Shum
+Valentin Crettaz
+Dave Crowther
+Chris J Davis
+Frank Della Rosa
+Christian Schüller
+Luis Eduardo de Carvalho
+Patrik Ekström
+Greg Krauska
+Giorgio Casoni
+Stef Silvis
+ronald van den hoff
+Melbert Visscher
+Manfred Fischer
+Joe Chao
+Carlos Meca
+Mario Morales
+Paul Johannesson
+Rob Griffitts
+Marc-Antoine Garrigue
+Wassili Bertoen
+Bart Pieper
+Bruce E. Terry
+Michael N. Wilkens
+Himikel - TrebeA
+Robin Uchida
+Pius Bienz
+Ivan Torreblanca
+Berry Vetjens
+David Crow
+Helge Hannisdal
+Maria Droujkova
+Leonard Belanger
+Fernando Saenz-Marrero
+Susan Foley
+Vesela Koleva
+Martijn
+Eugen Rodel
+Edward Giesen
+
+(p. 5)
+Manuel Toscano
+John Sutherland
+Remo Knops
+Juan Marquez
+Chris Hopf
+Marc Faeh
+Urquhart Wood
+Lise Tormod
+Curtis L. Sippel
+Abdul Razak Manaf
+George B. Steltman
+Karl Burrow
+Mark McKeever
+Bala Vaddi
+Andrew Jenkins
+Dariush Ghatan
+Marcus Ambrosch
+Jens Hoffmann
+Steve Thomson
+Eduardo M Morgado
+Rafal Dudkowski
+António Lucena de Faria
+Knut Petter Nor
+Ventenat Vincent
+Peter Eckrich
+Shridhar Lolla
+Marc Faltheim
+Nicolas De Santis
+Antoine Perruchoud
+Bernd Nurnberger
+Patrick van Abbema
+Terje Sand
+Leandro Jesus
+Karen Davis
+Tim Turmelle
+Anders Sundelin
+Renata Phillippi
+Martin Kaczynski
+Frank
+Ricardo Dorado
+John Smith
+Rod
+Eddie
+Jeffrey Huang
+Terrance Moore
+nse_55
+Leif-Arne Bakker
+Edler Herbert
+Björn Kijl
+Chris Finlay
+Philippe Rousselot
+Rob Schokker
+Stephan Linnenbank
+Liliana
+Jose Fernando Quintana
+Reinhard Prügl
+Brian Moore
+Gabi
+Marko Seppänen
+Erwin Fielt
+Olivier Glassey
+Francisco Conde
+Fernández
+Valérie Chanal
+Anne McCrossan
+Jose Alfonso Lopez
+Eric Schreurs
+Donielle Buie
+Adilson Chicória
+Asanka Warusevitane
+Jacob Ravn
+Hampus Jakobsson
+Adriaan Kik
+Julián Domínguez Laperal
+Marco W J Derksen
+Dr. Karsten Willrodt
+Patrick Feiner
+Dave Cutherell
+Edwin Beumer
+Dax Denneboom
+Mohammed Mushtaq
+Gaurav Bhalla
+Silvia Adelhelm
+Heather McGowan
+Phil Sang Yim
+Moel Barry
+Vishwanath
+Edavayyanamath
+Rob Manson
+Rafael Figueiredo
+Jeroen Mulder
+Linda Bryant
+Jeroen Hinfelaar
+Dan Keldsen
+Damien
+Roger A. Shepherd
+Morten Povlsen
+Lars Zahl
+Elin Mørch Langlo
+Xuemei Tian
+Harry Verwayen
+Riccardo Bonazzi
+André Johansen
+Colin Bush
+Jens Larsson
+David Sibbet
+Mihail Krikunov
+Edwin Kruis
+Roberto Ortelli
+Shana Ferrigan Bourcier
+Jeffrey Murphy
+Lonnie Sanders III
+Arnold Wytenburg
+David Hughes
+Paul Ferguson
+Frontier Service Design,
+LLC
+Peter Noteboom
+Wouter Verwer
+Jan Schmiedgen
+Ugo Merkli
+Jelle
+Dave Gray
+Rick le Roy
+Ravila White
+David G Luna Arellano
+Joyce Hostyn
+Thorwald Westmaas
+Jason Theodor
+Sandra Pickering
+Trond M Fflòvstegaard
+Larsen
+Fred Collopy
+Jana Görs
+Patrick Foran
+Edward Osborn
+Greger Hagström
+Alberto Saavedra
+Remco de Kramer
+Lillian Thompson
+Howard Brown
+Emil Ansarov
+Frank Elbers
+Horacio Alvaro Viana
+Di Prisco
+Darlene Goetzman
+Mohan Nadarajah
+Fabrice Delaye
+Sunil Malhotra
+Jasper Bouwsma
+Ouke Arts
+Alexander Troitzsch
+Brett Patching
+Clifford Thompson
+Jorgen Dahlberg
+Christoph Mühlethaler
+Ernest Buise
+Emilio De Giacomo
+Franco Gasperoni
+Michael Weiss
+Francisco Andrade
+Arturo Herrera Sapunar
+Vincent de Jong
+Kees Groeneveld
+Henk Bohlander
+Sushil Chatterji
+Tim Parsey
+Georg E. A. Stampfl
+Markus Kreutzer
+Iwan Schneider
+Jeaninne Horowitz Gassol
+Lukas Feuerstein
+Nathalie Magniez
+Giorgio Pauletto
+Martijn Pater
+Gerardo Pagalday Eraña
+Haider Raza
+Ajay Ailawadhi
+Adriana Ieraci
+Daniël Giesen
+Erik Dejonghe
+Tom Winstanley
+Heiner P. Kaufmann
+Edwin Lee Ming Jin
+Markus Schroll
+Hylke Zeijlstra
+Cheenu Srinivasan
+Cyril Durand
+Jamil Aslam
+Oliver Buecken
+John Wesner Price
+Axel Friese
+Gudmundur Kristjansson
+Rita Shor
+Jesus Villar
+Espen FigenschouSkotterud
+James Clark
+Alfonso Mireles
+Richard Zandink
+Fraunhofer IAO
+Tor Rolfsen Grønsund
+David M. Weiss
+Kim Peiter Jørgensen
+Stephanie Diamond
+Stefan Olsson
+Anders Stølan
+Edward Koops
+Prasert Thawatchokethawee
+Pablo Azar
+Melissa Withers
+Michael Schuster
+Ingrid Beck
+Antti Äkräs
+EHJ Peet
+Ronald Poulton
+Ralf Weidenhammer
+Craig Rispin
+Nella van Heuven
+Ravi Sodhi
+Dick Rempt
+Rolf Mehnert
+Luis Stabile
+Enterprise Consulting
+Aline Frankfort
+Alexander Korbee
+J Bartels
+Steven Ritchey
+Clark Golestani
+Leslie Cohen
+Amanda Smith
+Benjamin De Pauw
+Andre Macieira
+Wiebe de Jager
+Raym Crow
+Mark Evans DM
+Susan Schaper
+
+[CAPÍTULO 4] Are you an entrepreneurial spirit? (pp. 6-6)
+------------------------------------------------------------------------------
+
+(p. 6)
+Are you an entrepreneurial spirit?
+yes _______ no _______
+Are you constantly thinking about how to
+create value and build new businesses, or how
+to improve or transform your organization?
+yes _______ no _______
+Are you trying to find innovative
+ways of doing business to replace
+old, outdated ones?
+yes _______ no _______
+
+[CAPÍTULO 9] If you’ve answered (pp. 7-7)
+------------------------------------------------------------------------------
+
+(p. 7)
+If you’ve answered
+“yes” to any of these
+questions, welcome
+to our group!
+You’re holding a handbook for visionaries, game
+changers, and challengers striving to defy outmoded
+business models and design tomorrow’s enterprises.
+It’s a book for the business model generation.
+
+[CAPÍTULO 11] Seven Faces of Business Model (pp. 8-9)
+------------------------------------------------------------------------------
+
+(p. 8)
+Seven Faces of
+Business Model
+Innovation
+The Intrapreneur
+The Entrepreneur
+The Senior Executive
+Jean-Pierre Cuoni,
+Dagfinn Myhre,
+Mariëlle Sijgers,
+Chairman / EFG International
+Head of R&I Business Models / Telenor
+Entrepreneur / CDEF Holding BV
+Focus: Establish a new business model
+Focus: Help exploit the latest technoFocus: Address unsatisfied customer
+in an old industry
+logical developments with the right
+needs and build new business models
+business models
+around them
+Jean-Pierre Cuoni is chairman of
+Dagfinn leads a business model unit
+Marielle Sijgers is a full-fledged
+EFG International, a private bank
+at Telenor, one of the world’s ten largentrepreneur. Together with her
+with what may be the industry’s most
+est mobile telephone operators. The
+business partner, Ronald van den
+innovative business model. With
+telecom sector demands continuous
+Hoff, she’s shaking up the meeting,
+EFG he is profoundly transforming
+innovation, and Dagfinn’s initiatives
+congress, and hospitality industry
+the traditional relationships between
+help Telenor identify and understand
+with innovative business models.
+bank, clients, and client relationship
+sustainable models that exploit the
+Led by unsatisfied customer needs,
+managers. Envisioning, crafting, and
+potential of the latest technological
+the pair has invented new concepts
+executing an innovative business
+developments. Through deep analysis
+such as Seats2meet.com, which allows
+model in a conservative industry with
+of key industry trends, and by developon-the-fly booking of meetings in
+established players is an art, and
+ing and using leading-edge analytical
+untraditional locations. Together,
+one that has placed EFG International
+tools, Dagfinn’s team explores new
+Sijgers and van den Hoff constantly
+among the fastest growing banks
+business concepts and opportunities.
+play with new business model ideas
+in its sector.
+and launch the most promising
+concepts as new ventures.
+
+(p. 9)
+The Conscientious Entrepreneur
+The Consultant
+The Designer
+The Investor
+Gert Steens, President & Investment
+Bas van Oosterhout, Senior
+Trish Papadakos,
+Iqbal Quadir, Social Entrepreneur /
+Analyst / Oblonski BV
+Consultant / Capgemini Consulting
+Sole Proprietor / The Institute of You
+Founder of Grameen Phone
+Focus: Invest in companies with the
+Focus: Help clients question their
+Focus: Find the right business model
+Focus: Bring about positive social and
+most competitive business models
+business models, and envision and
+to launch an innovative product
+economic change through innovative
+build new ones
+business models
+Gert makes a living by identifying the
+Trish is a talented young designer
+Bas is part of Capgemini’s Business
+Iqbal is constantly on the lookout
+best business models. Investing in the
+who is particularly skilled at graspInnovation Team. Together with
+for innovative business models with
+wrong company with the wrong model
+ing an idea’s essence and weaving it
+his clients, he is passionate about
+the potential for profound social
+could cost his clients millions of euros
+into client communications. Currently
+boosting performance and renewing
+impact. His transformative model
+and him his reputation. Understanding
+she’s working on one of her own ideas,
+competitiveness through innovation.
+brought telephone service to over
+new and innovative business models
+a service that helps people who are
+Business Model Innovation is now a
+100 million Bangladeshis, utilizing
+has become a crucial part of his work.
+transitioning between careers. After
+core component of his work because
+Grameen Bank’s microcredit network.
+He goes far beyond the usual financial
+weeks of in-depth research, she’s now
+of its high relevance to client projects.
+He is now searching for a new model
+analytics and compares business
+tackling the design. Trish knows she’ll
+His aim is to inspire and assist clients
+for bringing affordable electricity to the
+models to spot strategic differences
+have to figure out the right business
+with new business models, from
+poor. As the head of MIT’s Legatum
+that may impart a competitive edge.
+model to bring her service to market.
+ideation to implementation. To achieve
+Center, he promotes technological
+Gert is constantly seeking business
+She understands the client-facing
+this, Bas draws on his understanding
+empowerment through innovative
+model innovations.
+part — that’s what she works on daily
+of the most powerful business models,
+businesses as a path to economic and
+as a designer. But, since she lacks forregardless of industry.
+social development.
+mal business education, she needs the
+vocabulary and tools to take on the
+big picture.
+
+[CAPÍTULO 12] Design (pp. 10-10)
+------------------------------------------------------------------------------
+
+(p. 10)
+Design
+Table of Contents
+Patterns
+The book is divided into five sections: 1 The Business Model Canvas, a tool for describing, analyzing,
+and designing business models, 2 Business Model
+Canvas
+Patterns, based on concepts from leading business
+Strategy
+thinkers, 3 techniques to help you design business
+models, 4 re-interpreting strategy through the
+business model lens, and 5 a generic process to
+help you design innovative business models, tying
+together all the concepts, techniques, and tools in
+Business Model Generation. }The last section offers
+an outlook on five business model topics for future
+Afterword
+exploration.
+Finally, the afterword provides a peek
+into “the making of” Business Model Generation.
+Process
+outlook
+
+[CAPÍTULO 15] 1 Canvas 2 Patterns 3  Design 4 Strategy 5 Process (pp. 11-11)
+------------------------------------------------------------------------------
+
+(p. 11)
+1 Canvas
+2 Patterns
+3 Design
+4 Strategy
+5 Process
+Definition of a Business
+Model
+56 Unbundling Business
+Models
+126 Customer Insights
+200 Business Model
+Environment
+244 Business Model
+Design Process
+134 Ideation
+} Outlook
+9 Building Blocks
+66 The Long Tail
+212 Evaluating Business
+Models
+146 Visual Thinking
+44 The Business Model
+Canvas
+76 Multi-Sided Platforms
+262 Outlook
+160 Prototyping
+226 Business Model
+Perspective on Blue
+Ocean Strategy
+88 FREE as a Business Model
+Afterword
+170 Storytelling
+108 Open Business Models
+274 Where did this book
+come from?
+180 Scenarios
+232 Managing Multiple
+Business Models
+276 References
+
+[CAPÍTULO 16] Can (pp. 12-12)
+------------------------------------------------------------------------------
+
+(p. 12)
+Can
+
+[CAPÍTULO 17] nvas (pp. 13-13)
+------------------------------------------------------------------------------
+
+(p. 13)
+nvas
+
+[CAPÍTULO 18] Def_Business Model (pp. 14-14)
+------------------------------------------------------------------------------
+
+(p. 14)
+}
+Def_Business Model
+A business model describes
+the rationale of how an
+organization creates, delivers,
+and captures value
+
+(p. 15)
+}
+The starting point for any good discussion, meeting,
+This concept can become a shared language that
+or workshop on business model innovation should
+allows you to easily describe and manipulate business
+be a shared understanding of what a business model
+models to create new strategic alternatives. Without
+actually is. We need a business model concept that
+such a shared language it is diΩicult to systematically
+everybody understands: one that facilitates descripchallenge assumptions about one’s business model
+tion and discussion. We need to start from the same
+and innovate successfully.
+point and talk about the same thing. The challenge is
+that the concept must be simple, relevant, and intuiWe believe a business model can best be described
+tively understandable, while not oversimplifying the
+through nine basic building blocks that show the
+complexities of how enterprises function.
+logic of how a company intends to make money. The
+nine blocks cover the four main areas of a business:
+In the following pages we oΩer a concept that allows
+customers, oΩer, infrastructure, and financial viability.
+you to describe and think through the business model
+The business model is like a blueprint for a strategy
+of your organization, your competitors, or any other
+to be implemented through organizational structures,
+enterprise. This concept has been applied and tested
+processes, and systems.
+around the world and is already used in organizations
+such as IBM, Ericsson, Deloitte, the Public Works and
+Government Services of Canada, and many more.
+
+[CAPÍTULO 20] [ The 9 Building Blocks (pp. 16-17)
+------------------------------------------------------------------------------
+
+(p. 16)
+[ The 9 Building Blocks
+CS
+VP
+CH
+CR
+Customer
+Segments
+An organization serves
+one or several Customer
+Segments.
+Value
+Propositions
+It seeks to solve customer
+problems and satisfy
+customer needs with
+value propositions.
+Channels
+Value propositions
+are delivered to customers
+through communication,
+distribution, and sales
+Channels.
+Customer
+Relationships
+Customer relationships
+are established and
+maintained with each
+Customer Segment.
+
+(p. 17)
+}
+R$
+KR
+KA
+KP
+C$
+Revenue
+Streams
+Revenue streams result
+from value propositions
+successfully oΩered to
+customers.
+Key
+Resources
+Key resources are the
+assets required to oΩer
+and deliver the previously
+described elements…
+Key
+Activities
+…by performing a number
+of Key Activities.
+Key
+Partnerships
+Some activities are
+outsourced and some
+resources are acquired
+outside the enterprise.
+Cost
+Structure
+The business model
+elements result in the
+cost structure.
+
+[CAPÍTULO 21] Key Activities Key Partners (pp. 18-18)
+------------------------------------------------------------------------------
+
+(p. 18) [OCR]
+Key Activities
+Key Partners
+Key Resources
+Cost Structure
+
+[CAPÍTULO 22] Customer Relationships Customer Segments (pp. 19-19)
+------------------------------------------------------------------------------
+
+(p. 19)
+}
+CR
+Customer Relationships
+CS
+Customer Segments
+VP
+Value Propositions
+CH
+Channels
+R$
+Revenue Streams
+
+[CAPÍTULO 23] 1 (pp. 20-20)
+------------------------------------------------------------------------------
+
+(p. 20)
+CS
+Customer Segments
+}
+The Customer Segments Building Block defines
+the diΩerent groups of people or organizations an
+enterprise aims to reach and serve
+Customers comprise the heart of any business model. Without
+(profitable) customers, no company can survive for long. In order
+to better satisfy customers, a company may group them into
+distinct segments with common needs, common behaviors,
+or other attributes. A business model may define one or several
+large or small Customer Segments. An organization must make
+a conscious decision about which segments to serve and which
+segments to ignore. Once this decision is made, a business model
+can be carefully designed around a strong understanding of
+specific customer needs.
+Customer groups represent separate segments if:
+• Their needs require and justify a distinct oΩer
+• They are reached through diΩerent Distribution Channels
+• They require diΩerent types of relationships
+• They have substantially diΩerent profitabilities
+• They are willing to pay for diΩerent aspects of the oΩer
+
+[CAPÍTULO 27] For whom are we creating value? Who are our most important customers? (pp. 21-21)
+------------------------------------------------------------------------------
+
+(p. 21)
+}
+For whom are we creating value?
+Who are our most important customers?
+Diversified
+An organization with a diversified customer business
+model serves two unrelated Customer Segments
+with very diΩerent needs and problems. For example,
+in 2006 Amazon.com decided to diversify its retail
+There are diΩerent types of Customer Segments.
+business by selling “cloud computing” services: online
+Here are some examples:
+storage space and on-demand server usage. Thus
+Segmented
+Some business models distinguish between market
+it started catering to a totally diΩerent Customer
+Mass market
+Business models focused on mass markets don’t
+segments with slightly diΩerent needs and problems.
+Segment — Web companies — with a totally diΩerent
+distinguish between diΩerent Customer Segments.
+The retail arm of a bank like Credit Suisse, for example,
+Value Proposition. The strategic rationale behind this
+The Value Propositions, Distribution Channels, and
+may distinguish between a large group of customers,
+diversification can be found in Amazon.com’s powerful
+Customer Relationships all focus on one large group
+each possessing assets of up to U.S. $100,000, and
+IT infrastructure, which can be shared by its retail sales
+of customers with broadly similar needs and problems.
+a smaller group of aΩluent clients, each of whose net
+operations and the new cloud computing service unit.
+This type of business model is often found in the
+worth exceeds U.S. $500,000. Both segments have
+consumer electronics sector.
+similar but varying needs and problems. This has
+Multi-sided platforms (or multi-sided markets)
+implications for the other building blocks of Credit
+Some organizations serve two or more interdepenSuisse’s business model, such as the Value Proposident Customer Segments. A credit card company, for
+Niche market
+Business models targeting niche markets cater to
+tion, Distribution Channels, Customer Relationships,
+example, needs a large base of credit card holders
+specific, specialized Customer Segments. The Value
+and Revenue streams. Consider Micro Precision
+and a large base of merchants who accept those credit
+Propositions, Distribution Channels, and Customer
+Systems, which specializes in providing outsourced
+cards. Similarly, an enterprise oΩering a free newsRelationships are all tailored to the specific requiremicromechanical design and manufacturing solutions.
+paper needs a large reader base to attract advertisers.
+ments of a niche market. Such business models
+It serves three diΩerent Customer Segments — the
+On the other hand, it also needs advertisers to finance
+are often found in supplier-buyer relationships. For
+watch industry, the medical industry, and the industrial
+production and distribution. Both segments are
+example, many car part manufacturers depend heavily
+automation sector — and oΩers each slightly diΩerent
+required to make the business model work (read
+on purchases from major automobile manufacturers.
+Value Propositions.
+more about multi-sided platforms on p. 76).
+
+[CAPÍTULO 28] Value Propositions (pp. 22-22)
+------------------------------------------------------------------------------
+
+(p. 22)
+VP
+Value Propositions
+}
+The Value Propositions Building Block describes
+the bundle of products and services that create
+value for a specific Customer Segment
+The Value Proposition is the reason why customers turn to one
+company over another. It solves a customer problem or satisfies
+a customer need. Each Value Proposition consists of a selected
+bundle of products and/or services that caters to the requirements
+of a specific Customer Segment. In this sense, the Value Proposition is an aggregation, or bundle, of benefits that a company
+oΩers customers.
+Some Value Propositions may be innovative and represent a
+new or disruptive oΩer. Others may be similar to existing market
+oΩers, but with added features and attributes.
+
+[CAPÍTULO 32] What value do we deliver to the customer? Which one of our customer’s problems are we helping (pp. 23-23)
+------------------------------------------------------------------------------
+
+(p. 23)
+What value do we deliver to the customer?
+Which one of our customer’s problems are we helping
+to solve? Which customer needs are we satisfying?
+What bundles of products and services are we oΩering
+to each Customer Segment?
+}
+for instance, created a whole new industry around
+Customization
+A Value Proposition creates value for a Customer
+mobile telecommunication. On the other hand,
+Tailoring products and services to the specific
+Segment through a distinct mix of elements caterproducts such as ethical investment funds have
+needs of individual customers or Customer
+ing to that segment’s needs. Values may be quanlittle to do with new technology.
+Segments creates value. In recent years, the
+titative (e.g. price, speed of service) or qualitative
+concepts of mass customization and customer
+(e.g. design, customer experience).
+co-creation have gained importance. This approach
+Performance
+Elements from the following non-exhaustive list
+Improving product or service performance has
+allows for customized products and services,
+can contribute to customer value creation.
+traditionally been a common way to create value.
+while still taking advantage of economies of scale.
+The PC sector has traditionally relied on this factor
+Newness
+by bringing more powerful machines to market.
+Some Value Propositions satisfy an entirely new set
+But improved performance has its limits. In recent
+of needs that customers previously didn’t perceive
+years, for example, faster PCs, more disk storage
+because there was no similar oΩering. This is often,
+space, and better graphics have failed to produce
+but not always, technology related. Cell phones,
+corresponding growth in customer demand.
+
+[CAPÍTULO 35] 2 (pp. 24-25)
+------------------------------------------------------------------------------
+
+(p. 24)
+}
+“Getting the job done”
+Price
+Value can be created simply by helping a customer
+OΩering similar value at a lower price is a common
+get certain jobs done. Rolls-Royce understands this
+way to satisfy the needs of price-sensitive Cusvery well: its airline customers rely entirely on Rollstomer Segments. But low-price Value Propositions
+Royce to manufacture and service their jet engines.
+have important implications for the rest of a busiThis arrangement allows customers to focus on
+ness model. No frills airlines, such as Southwest,
+running their airlines. In return, the airlines pay
+easyJet, and Ryanair have designed entire business
+Rolls- Royce a fee for every hour an engine runs.
+models specifically to enable low cost air travel.
+Another example of a price-based Value Proposition can be seen in the Nano, a new car designed
+Design
+Design is an important but diΩicult element to meaand manufactured by the Indian conglomerate Tata.
+sure. A product may stand out because of superior
+Its surprisingly low price makes the automobile
+design. In the fashion and consumer electronics
+aΩordable to a whole new segment of the Indian
+industries, design can be a particularly important
+population. Increasingly, free oΩers are starting to
+part of the Value Proposition.
+permeate various industries. Free oΩers range from
+free newspapers to free e-mail, free mobile phone
+services, and more (see p. 88 for more on FREE).
+Brand/status
+Customers may find value in the simple act of using
+and displaying a specific brand. Wearing a Rolex
+watch signifies wealth, for example. On the other end
+of the spectrum, skateboarders may wear the latest
+“underground” brands to show that they are “in.”
+
+(p. 25)
+}
+Accessibility
+Cost reduction
+Making products and services available to customHelping customers reduce costs is an important
+ers who previously lacked access to them is another
+way to create value. Salesforce.com, for example,
+way to create value. This can result from business
+sells a hosted Customer Relationship management
+model innovation, new technologies, or a combina-
+(CRM) application. This relieves buyers from the
+tion of both. NetJets, for instance, popularized the
+expense and trouble of having to buy, install, and
+concept of fractional private jet ownership. Using an
+manage CRM software themselves.
+innovative business model, NetJets oΩers individuals and corporations access to private jets, a service
+Risk reduction
+previously unaΩordable to most customers. Mutual
+Customers value reducing the risks they incur
+funds provide another example of value creation
+when purchasing products or services. For a used
+through increased accessibility. This innovative
+car buyer, a one-year service guarantee reduces
+financial product made it possible even for those
+the risk of post-purchase breakdowns and repairs.
+with modest wealth to build diversified investment
+A service-level guarantee partially reduces the
+portfolios.
+risk undertaken by a purchaser of outsourced IT
+services.
+Convenience/usability
+Making things more convenient or easier to use
+can create substantial value. With iPod and iTunes,
+Apple oΩered customers unprecedented convenience searching, buying, downloading, and listening to digital music. It now dominates the market.
+
+[CAPÍTULO 36] Channels (pp. 26-26)
+------------------------------------------------------------------------------
+
+(p. 26)
+CH
+Channels
+}
+The Channels Building Block describes how a
+company communicates with and reaches its
+Customer Segments to deliver a Value Proposition
+Communication, distribution, and sales Channels comprise a
+company's interface with customers. Channels are customer touch
+points that play an important role in the customer experience.
+Channels serve several functions, including:
+• Raising awareness among customers about a company’s
+products and services
+• Helping customers evaluate a company’s Value Proposition
+• Allowing customers to purchase specific products and services
+• Delivering a Value Proposition to customers
+• Providing post-purchase customer support
+
+[CAPÍTULO 40] Through which Channels do our Customer Segments want to be reached? How are we reaching them now? (pp. 27-27)
+------------------------------------------------------------------------------
+
+(p. 27)
+}
+Through which Channels do our Customer Segments
+want to be reached? How are we reaching them now?
+How are our Channels integrated? Which ones work best?
+Which ones are most cost-eΩicient? How are we
+integrating them with customer routines?
+Partner Channels lead to lower margins, but they
+choose between reaching its customers through its
+Channels have five distinct phases. Each channel can
+allow an organization to expand its reach and benefit
+own Channels, through partner Channels, or through
+cover some or all of these phases. We can distinguish
+from partner strengths. Owned Channels and particua mix of both. Owned Channels can be direct, such as
+between direct Channels and indirect ones, as well as
+larly direct ones have higher margins, but can be costly
+an in-house sales force or a Web site, or they can be
+between owned Channels and partner Channels.
+to put in place and to operate. The trick is to find the
+indirect, such as retail stores owned or operated by the
+right balance between the diΩerent types of Channels,
+organization. Partner Channels are indirect and span a
+Finding the right mix of Channels to satisfy how
+to integrate them in a way to create a great customer
+whole range of options, such as wholesale distribution,
+customers want to be reached is crucial in bringing
+experience, and to maximize revenues.
+retail, or partner-owned Web sites.
+a Value Proposition to market. An organization can
+Channel Types
+Channel Phases
+Sales force
+Indirect
+Direct
+Own
+Partner
+Web sales
+5. After sales
+How do we provide
+post-purchase customer
+support?
+4. Delivery
+How do we deliver a Value
+Proposition to customers?
+3. Purchase
+How do we allow customers to purchase specific
+products and services?
+2. Evaluation
+How do we help customers evaluate our organization’s Value Proposition?
+1. Awareness
+How do we raise awareness about our company’s
+products and services?
+Own stores
+Partner
+stores
+Wholesaler
+
+[CAPÍTULO 43] Customer Relationships (pp. 28-28)
+------------------------------------------------------------------------------
+
+(p. 28)
+CR
+Customer Relationships
+}
+In the early days, for example, mobile network operator Customer
+Relationships were driven by aggressive acquisition strategies
+involving free mobile phones. When the market became saturated,
+operators switched to focusing on customer retention and increasing average revenue per customer.
+The Customer Relationships called for by a company’s business
+model deeply influence the overall customer experience.
+The Customer Relationships Building Block
+describes the types of relationships a company
+establishes with specific Customer Segments
+A company should clarify the type of relationship it wants to
+establish with each Customer Segment. Relationships can range
+from personal to automated. Customer relationships may be
+driven by the following motivations:
+• Customer acquisition
+• Customer retention
+• Boosting sales (upselling)
+
+[CAPÍTULO 47] What type of relationship does each of our Customer Segments expect us to establish and maintain with them? (pp. 29-29)
+------------------------------------------------------------------------------
+
+(p. 29)
+What type of relationship does each of our Customer
+Segments expect us to establish and maintain with them?
+Which ones have we established? How costly are they?
+How are they integrated with the rest of our business model?
+}
+solve each other’s problems. Communities can also
+Self-service
+We can distinguish between several categories of
+In this type of relationship, a company maintains no
+help companies better understand their customers.
+Customer Relationships, which may co-exist in a
+direct relationship with customers. It provides all the
+Pharmaceutical giant GlaxoSmithKline launched a
+company’s relationship with a particular
+necessary means for customers to help themselves.
+private online community when it introduced alli, a
+Customer Segment:
+new prescription-free weight-loss product.
+GlaxoSmithKline wanted to increase its underPersonal assistance
+Automated services
+This relationship is based on human interaction.
+This type of relationship mixes a more sophististanding of the challenges faced by overweight
+The customer can communicate with a real customer
+cated form of customer self-service with automated
+adults, and thereby learn to better manage customer
+representative to get help during the sales process or
+processes. For example, personal online profiles give
+expectations.
+after the purchase is complete. This may happen oncustomers access to customized services. Automated
+site at the point of sale, through call centers, by e-mail,
+services can recognize individual customers and their
+Co-creation
+or through other means.
+characteristics, and oΩer information related to orders
+More companies are going beyond the traditional
+or transactions. At their best, automated services can
+customer-vendor relationship to co-create value with
+stimulate a personal relationship (e.g. oΩering book or
+customers. Amazon.com invites customers to write
+Dedicated personal assistance
+This relationship involves dedicating a customer
+movie recommendations).
+reviews and thus create value for other book lovers.
+representative specifically to an individual client. It
+Some companies engage customers to assist with the
+represents the deepest and most intimate type of
+design of new and innovative products. Others, such
+Communities
+relationship and normally develops over a long period
+Increasingly, companies are utilizing user communities
+as YouTube.com, solicit customers to create content
+of time. In private banking services, for example, dedito become more involved with customers/prospects
+for public consumption.
+cated bankers serve high net worth individuals. Similar
+and to facilitate connections between community
+relationships can be found in other businesses in the
+members. Many companies maintain online comform of key account managers who maintain personal
+munities that allow users to exchange knowledge and
+relationships with important customers.
+
+[CAPÍTULO 49] Revenue Streams (pp. 30-30)
+------------------------------------------------------------------------------
+
+(p. 30)
+R$
+Revenue Streams
+}
+The Revenue Streams Building Block represents
+the cash a company generates from each Customer
+Segment (costs must be subtracted from revenues to
+create earnings)
+If customers comprise the heart of a business model, Revenue
+Streams are its arteries. A company must ask itself, For what value
+is each Customer Segment truly willing to pay? Successfully
+answering that question allows the firm to generate one or more
+Revenue Streams from each Customer Segment. Each Revenue
+Stream may have diΩerent pricing mechanisms, such as fixed list
+prices, bargaining, auctioning, market dependent, volume dependent, or yield management.
+A business model can involve two diΩerent types of Revenue Streams:
+• Transaction revenues resulting from one-time customer payments
+• Recurring revenues resulting from ongoing payments to either
+deliver a Value Proposition to customers or provide post-purchase
+customer support
+
+[CAPÍTULO 53] For what value are our customers really willing to pay? For what do they currently pay? How are they currently (pp. 31-31)
+------------------------------------------------------------------------------
+
+(p. 31)
+For what value are our customers really willing to pay?
+For what do they currently pay? How are they currently
+paying? How would they prefer to pay? How much does
+each Revenue Stream contribute to overall revenues?
+}
+of ownership. Zipcar.com provides a good illustration.
+Subscription fees
+There are several ways to generate Revenue Streams:
+The company allows customers to rent cars by the
+This Revenue Stream is generated by selling continuhour in North American cities. Zipcar.com’s service
+ous access to a service. A gym sells its members
+Asset sale
+has led many people to decide to rent rather than
+The most widely understood Revenue Stream derives
+monthly or yearly subscriptions in exchange for
+purchase automobiles.
+from selling ownership rights to a physical product.
+access to its exercise facilities. World of Warcraft
+Amazon.com sells books, music, consumer electronOnline, a Web-based computer game, allows users to
+ics, and more online. Fiat sells automobiles, which
+play its online game in exchange for a monthly subLicensing
+This Revenue Stream is generated by giving customers
+buyers are free to drive, resell, or even destroy.
+scription fee. Nokia’s Comes with Music service gives
+permission to use protected intellectual property in
+users access to a music library for a subscription fee.
+exchange for licensing fees. Licensing allows rightsUsage fee
+holders to generate revenues from their property withThis Revenue Stream is generated by the use of a
+Lending/Renting/Leasing
+out having to manufacture a product or commercialize
+particular service. The more a service is used, the
+This Revenue Stream is created by temporara service. Licensing is common in the media industry,
+more the customer pays. A telecom operator may
+ily granting someone the exclusive right to use a
+where content owners retain copyright while selling
+charge customers for the number of minutes spent on
+particular asset for a fixed period in return for a
+usage licenses to third parties. Similarly, in technology
+the phone. A hotel charges customers for the number
+fee. For the lender this provides the advantage of
+sectors patentholders grant other companies the right
+of nights rooms are used. A package delivery service
+recurring revenues. Renters or lessees, on the other
+to use a patented technology in return for a license fee.
+charges customers for the delivery of a parcel from
+hand, enjoy the benefits of incurring expenses for
+one location to another.
+only a limited time rather than bearing the full costs
+
+[CAPÍTULO 55] 5 (pp. 32-32)
+------------------------------------------------------------------------------
+
+(p. 32)
+}
+Brokerage fees
+This Revenue Stream derives from intermediation
+Each Revenue Stream might have diΩerent pricing
+services performed on behalf of two or more parties.
+mechanisms. The type of pricing mechanism chosen
+Credit card providers, for example, earn revenues
+can make a big diΩerence in terms of revenues generby taking a percentage of the value of each sales
+ated. There are two main types of pricing mechanism:
+transaction executed between credit card merchants
+fixed and dynamic pricing.
+and customers. Brokers and real estate agents earn
+a commission each time they successfully match a
+buyer and seller.
+Advertising
+This Revenue Stream results from fees for advertising
+a particular product, service, or brand. Traditionally,
+the media industry and event organizers relied heavily
+on revenues from advertising. In recent years other
+sectors, including software and services, have started
+relying more heavily on advertising revenues.
+
+[CAPÍTULO 56] Pricing Mechanisms (pp. 33-33)
+------------------------------------------------------------------------------
+
+(p. 33)
+}
+Pricing Mechanisms
+Fixed “Menu” Pricing
+Predefined prices are based on static variables
+Dynamic Pricing
+Prices change based on market conditions
+List price
+Fixed prices for individual products, services,
+Price negotiated between two or more partners
+Negotiation
+or other Value Propositions
+depending on negotiation power and/or negotiation skills
+(bargaining)
+Price depends on the number or quality of
+Yield management
+Price depends on inventory and time of purchase
+Product feature
+Value Proposition features
+(normally used for perishable resources such as hotel
+dependent
+rooms or airline seats)
+Price depends on the type and characteristic
+Real-time-market
+Price is established dynamically based on supply
+Customer segment
+of a Customer Segment
+and demand
+dependent
+Volume dependent
+Price as a function of the quantity purchased
+Auctions
+Price determined by outcome of competitive bidding
+
+[CAPÍTULO 57] Key Resources (pp. 34-34)
+------------------------------------------------------------------------------
+
+(p. 34)
+KR
+Key Resources
+}
+The Key Resources Building Block describes
+the most important assets required to make a
+business model work
+Every business model requires Key Resources. These resources
+allow an enterprise to create and oΩer a Value Proposition, reach
+markets, maintain relationships with Customer Segments, and
+earn revenues. DiΩerent Key Resources are needed depending on
+the type of business model. A microchip manufacturer requires
+capital-intensive production facilities, whereas a microchip designer
+focuses more on human resources.
+Key resources can be physical, financial, intellectual, or human.
+Key resources can be owned or leased by the company or acquired
+from key partners.
+
+[CAPÍTULO 61] What Key Resources do our Value Propositions require? Our Distribution Channels? Customer Relationships? (pp. 35-35)
+------------------------------------------------------------------------------
+
+(p. 35)
+What Key Resources do our Value Propositions require?
+Our Distribution Channels? Customer Relationships?
+Revenue Streams?
+}
+fully created may oΩer substantial value. Consumer
+Financial
+Key Resources can be categorized as follows:
+goods companies such as Nike and Sony rely heavily
+Some business models call for financial resources
+on brand as a Key Resource. Microsoft and SAP
+and/or financial guarantees, such as cash, lines of
+Physical
+This category includes physical assets such as
+depend on software and related intellectual property
+credit, or a stock option pool for hiring key employmanufacturing facilities, buildings, vehicles, machines,
+developed over many years. Qualcomm, a designer
+ees. Ericsson, the telecom manufacturer, provides
+systems, point-of-sales systems, and distribution
+and supplier of chipsets for broadband mobile
+an example of financial resource leverage within a
+networks. Retailers like Wal-Mart and Amazon.com
+devices, built its business model around patented
+business model. Ericsson may opt to borrow funds
+rely heavily on physical resources, which are often
+microchip designs that earn the company substantial
+from banks and capital markets, then use a portion of
+capital-intensive. The former has an enormous global
+licensing fees.
+the proceeds to provide vendor financing to equipment
+network of stores and related logistics infrastructure.
+customers, thus ensuring that orders are placed with
+The latter has an extensive IT, warehouse, and logistics
+Ericsson rather than competitors.
+Human
+infrastructure.
+Every enterprise requires human resources, but
+people are particularly prominent in certain business
+models. For example, human resources are crucial in
+Intellectual
+Intellectual resources such as brands, proprietary
+knowledge-intensive and creative industries. A pharknowledge, patents and copyrights, partnerships,
+maceutical company such as Novartis, for example,
+and customer databases are increasingly important
+relies heavily on human resources: its business model
+components of a strong business model. Intellectual
+is predicated on an army of experienced scientists
+resources are diΩicult to develop but when successand a large and skilled sales force.
+
+[CAPÍTULO 63] Key Activities (pp. 36-36)
+------------------------------------------------------------------------------
+
+(p. 36)
+KA
+Key Activities
+}
+The Key Activities Building Block describes
+the most important things a company must do
+to make its business model work
+Every business model calls for a number of Key Activities. These
+are the most important actions a company must take to operate
+successfully. Like Key Resources, they are required to create and
+oΩer a Value Proposition, reach markets, maintain Customer
+Relationships, and earn revenues. And like Key Resources, Key
+Activities diΩer depending on business model type. For software
+maker Microsoft, Key Activities include software development.
+For PC manufacturer Dell, Key Activities include supply chain
+management. For consultancy McKinsey, Key Activities include
+problem solving.
+
+[CAPÍTULO 67] What Key Activities do our Value Propositions require? Our Distribution Channels? Customer Relationships? (pp. 37-37)
+------------------------------------------------------------------------------
+
+(p. 37)
+What Key Activities do our Value Propositions require?
+Our Distribution Channels? Customer Relationships?
+Revenue streams?
+}
+Key Activities can be categorized as follows:
+Platform/network
+Business models designed with a platform as a Key
+Production
+Resource are dominated by platform or networkThese activities relate to designing, making, and
+related Key Activities. Networks, matchmaking
+delivering a product in substantial quantities and/or
+platforms, software, and even brands can function as
+of superior quality. Production activity dominates the
+a platform. eBay’s business model requires that the
+business models of manufacturing firms.
+company continually develop and maintain its platform: the Web site at eBay.com. Visa’s business model
+Problem solving
+requires activities related to its Visa® credit card
+Key Activities of this type relate to coming up with
+transaction platform for merchants, customers, and
+new solutions to individual customer problems.
+banks. Microsoft’s business model requires managing
+The operations of consultancies, hospitals, and other
+the interface between other vendors’ software and its
+service organizations are typically dominated by
+Windows® operating system platform. Key Activiproblem solving activities. Their business models call
+ties in this category relate to platform management,
+for activities such as knowledge management and
+service provisioning, and platform promotion.
+continuous training.
+
+[CAPÍTULO 69] Key Partnerships (pp. 38-38)
+------------------------------------------------------------------------------
+
+(p. 38)
+KP
+Key Partnerships
+}
+The Key Partnerships Building Block describes
+the network of suppliers and partners that make
+the business model work
+Companies forge partnerships for many reasons, and partnerships
+are becoming a cornerstone of many business models. Companies
+create alliances to optimize their business models, reduce risk, or
+acquire resources.
+We can distinguish between four diΩerent types of partnerships:
+• Strategic alliances between non-competitors
+• Coopetition: strategic partnerships between competitors
+• Joint ventures to develop new businesses
+• Buyer-supplier relationships to assure reliable supplies
+
+[CAPÍTULO 73] Who are our Key Partners? Who are our key suppliers? Which Key Resources are we acquiring from partners? (pp. 39-39)
+------------------------------------------------------------------------------
+
+(p. 39)
+Who are our Key Partners? Who are our key suppliers?
+Which Key Resources are we acquiring from partners?
+Which Key Activities do partners perform?
+}
+by a group of the world’s leading consumer electronIt can be useful to distinguish between three
+ics, personal computer, and media manufacturers.
+motivations for creating partnerships:
+The group cooperated to bring Blu-ray technology to
+market, yet individual members compete in selling
+Optimization and economy of scale
+The most basic form of partnership or buyer-supplier
+their own Blu-ray products.
+relationship is designed to optimize the allocation of
+resources and activities. It is illogical for a company to
+Acquisition of particular resources and activities
+own all resources or perform every activity by itself.
+Few companies own all the resources or perform all
+Optimization and economy of scale partnerships are
+the activities described by their business models.
+usually formed to reduce costs, and often involve
+Rather, they extend their own capabilities by relying
+outsourcing or sharing infrastructure.
+on other firms to furnish particular resources or
+perform certain activities. Such partnerships can be
+motivated by needs to acquire knowledge, licenses, or
+Reduction of risk and uncertainty
+Partnerships can help reduce risk in a competitive
+access to customers. A mobile phone manufacturer,
+environment characterized by uncertainty. It is not
+for example, may license an operating system for its
+unusual for competitors to form a strategic alliance
+handsets rather than developing one in-house. An
+in one area while competing in another. Blu-ray, for
+insurer may choose to rely on independent brokers to
+example, is an optical disc format jointly developed
+sell its policies rather than develop its own sales force.
+
+[CAPÍTULO 75] Cost Structure (pp. 40-40)
+------------------------------------------------------------------------------
+
+(p. 40)
+CS
+Cost Structure
+The Cost Structure describes all costs incurred to
+operate a business model
+This building block describes the most important costs incurred
+while operating under a particular business model. Creating and delivering value, maintaining Customer Relationships, and generating
+revenue all incur costs. Such costs can be calculated relatively easily
+after defining Key Resources, Key Activities, and Key Partnerships.
+Some business models, though, are more cost-driven than others.
+So-called “no frills” airlines, for instance, have built business models
+entirely around low Cost Structures.
+
+[CAPÍTULO 78] What are the most important costs inherent in our business model? Which Key Resources are most expensive? Which (pp. 41-41)
+------------------------------------------------------------------------------
+
+(p. 41)
+What are the most important costs inherent in our business
+model? Which Key Resources are most expensive? Which
+Key Activities are most expensive?
+}
+Value-driven
+Variable costs
+Naturally enough, costs should be minimized in every
+Some companies are less concerned with the cost
+Costs that vary proportionally with the volume of
+business model. But low Cost Structures are more
+implications of a particular business model design,
+goods or services produced. Some businesses, such as
+important to some business models than to others.
+and instead focus on value creation. Premium Value
+music festivals, are characterized by a high proportion
+Therefore it can be useful to distinguish between two
+Propositions and a high degree of personalized service
+of variable costs.
+broad classes of business model Cost Structures:
+usually characterize value-driven business models.
+cost-driven and value-driven (many business models
+Luxury hotels, with their lavish facilities and exclusive
+Economies of scale
+fall in between these two extremes):
+services, fall into this category.
+Cost advantages that a business enjoys as its output
+expands. Larger companies, for instance, benefit from
+Cost-driven
+lower bulk purchase rates. This and other factors
+Cost-driven business models focus on minimizing
+Cost Structures can have the following characteristics:
+cause average cost per unit to fall as output rises.
+costs wherever possible. This approach aims at
+creating and maintaining the leanest possible
+Fixed costs
+Cost Structure, using low price Value Propositions,
+Costs that remain the same despite the volume of
+Economies of scope
+Cost advantages that a business enjoys due to a larger
+maximum automation, and extensive outsourcing.
+goods or services produced. Examples include salaries,
+scope of operations. In a large enterprise, for example,
+No frills airlines, such as Southwest, easyJet, and
+rents, and physical manufacturing facilities. Some
+the same marketing activities or Distribution Channels
+Ryanair typify cost-driven business models.
+businesses, such as manufacturing companies, are
+may support multiple products.
+characterized by a high proportion of fixed costs.
+
+[CAPÍTULO 80] The nine business model Building Blocks form the basis for a handy tool, which we call the (pp. 42-42)
+------------------------------------------------------------------------------
+
+(p. 42)
+}
+The nine business model Building Blocks form
+the basis for a handy tool, which we call the
+Business Model Canvas.
+The Business Model Canvas
+CS
+KP
+KA
+VP
+CR
+KR
+CH
+R$
+C$
+This tool resembles a painter’s canvas — preformatted with the nine blocks — which allows you to paint
+pictures of new or existing business models.
+The Business Model Canvas works best when printed
+out on a large surface so groups of people can jointly
+start sketching and discussing business model
+elements with Post-it® notes or board markers.
+It is a hands-on tool that fosters understanding,
+discussion, creativity, and analysis.
+
+(p. 43) [OCR]
+M
+
+[CAPÍTULO 82] The Business Model Canvas (pp. 44-46)
+------------------------------------------------------------------------------
+
+(p. 44)
+}
+The Business Model Canvas
+Key
+Activities
+Key
+Partners
+Key
+Resources
+Cost
+Structure
+Value
+Proposition
+Customer
+Relationships
+Customer
+Segments
+Channels
+Revenue
+Streams
+
+(p. 45) [OCR]
+CANVAS
+POSTER
+③
+PUT THE
+THE WALL
+MODEL
+
+(p. 46) [OCR]
+KP
+KA
+VP
+CS
+hardware
+clesign
+lovemark
+marketing
+switching
+reccrd
+costs
+companies
+mass
+market
+seamless
+music
+Apple,
+experience
+people
+brand
+Cretail
+OEMs
+stores
+content 8
+Poc
+Apple
+hardware
+apple com
+cigreements
+stores
+iTunes
+Tunes
+software
+看$0
+R$
+store
+people
+marketing
+& sales
+large
+anusome
+harčlware
+facturing
+music
+revenues
+revenões
+
+[CAPÍTULO 83] Example: Apple iPod/iTunes Business Model (pp. 47-49)
+------------------------------------------------------------------------------
+
+(p. 47)
+}
+Example: Apple iPod/iTunes Business Model
+How did Apple achieve such dominance? Because it
+In 2001 Apple launched its iconic iPod brand of porcompeted with a better business model. On the one
+table media player. The device works in conjunction
+hand it oΩered users a seamless music experience by
+with iTunes software that enables users to transfer
+combining its distinctively designed iPod devices with
+music and other content from the iPod to a computer.
+iTunes software and the iTunes online store. Apple’s
+The software also provides a seamless connection
+Value Proposition is to allow customers to easily
+to Apple’s online store so users can purchase and
+search, buy, and enjoy digital music. On the other hand,
+download content.
+to make this Value Proposition possible, Apple had to
+negotiate deals with all the major record companies to
+This potent combination of device, software, and
+create the world’s largest online music library.
+online store quickly disrupted the music industry and
+gave Apple a dominant market position. Yet Apple was
+The twist? Apple earns most of its music-related
+not the first company to bring a portable media player
+revenues from selling iPods, while using integration
+to market. Competitors such as Diamond Multimedia,
+with the online music store to protect itself from
+with its Rio brand of portable media players, were succompetitors.
+cessful until they were outpaced by Apple.
+
+(p. 48) [OCR]
+logic
+
+(p. 49) [OCR]
+efficiency
+KP
+C$
+CS
+KA
+CR
+VP
+KR
+CH
+value
+R$
+
+[CAPÍTULO 84] HOW DO YOU USE THE CANVAS? (pp. 50-50)
+------------------------------------------------------------------------------
+
+(p. 50)
+HOW
+DO YOU
+USE THE
+CANVAS?
+The public sector is often challenged
+to implement private sector principles.
+I have used the Canvas to help a
+department view itself as a serviceoriented business,
+establishing
+externalized as-is
+and to-be business
+models.
+It has created a whole new conversation around describing and innovating
+the business.
+I’m using the Business Model Canvas in
+Brazil to help artists, cultural producers,
+and game designers to envision innovative business models for the Cultural
+and Creative Industries. I apply it in the
+Cultural Production MBA at FGV and in
+the Innovation Games Lab at COPPE/
+UFRJ Business Incubator.
+I wish I had known the Canvas years
+ago! With a particular tough and
+complicated print-to-digital project
+within the publishing industry it would
+have been so helpful to
+show all project
+members in this
+visual way both
+the big picture,
+their (important)
+own roles in it
+and the interdependencies.
+Claudio D'Ipolitto, Brazil
+When you typically think of a business
+model, the conclusion is that it is a 'for
+profit' business. However, I found that
+the Canvas is also very effective in the
+non-profit sector. We used it to
+DESIGN
++ ALIGN
+members of the leadership team during
+the formation of a new non-profit
+program. The Canvas was flexible
+enough to take into account the goals
+of this social entrepreneurial venture,
+and bring clarity to the true Value
+Proposition of the business and how
+to make it sustainable.
+Mike Lachapelle, Canada
+I consult with small companies on using
+the freemium business model. This
+model involves giving core products
+away for free, which is very counterintuitive to most businesspeople. Thanks
+to the Business Model Canvas, I can
+easily illustrate
+how it makes
+financial sense.
+Peter Froberg, Denmark
+Hours of explaining, arguing, and misunderstanding could have been saved.
+Jille Sol, Netherlands
+A close friend was looking for a new
+job. I used the Business Model
+Canvas in order to assess her
+personal business model.
+Her core competences and Value
+Proposition were outstanding but
+she failed to leverage her strategic
+partners and develop appropriate
+Customer Relationships. This adjusted
+focus opened new opportunities.
+Kevin Donaldson, U.S.
+I help business owners plan their transition and exit from their companies.
+Success depends on sustaining longterm company viability and growth. Key
+to this is a business model innovation
+program. The Canvas helps us identify
+and innovate their business models.
+Daniel Pandza, Mexico
+Nicholas K. Niemann, U.S.
+
+[CAPÍTULO 89] The Business Model Canvas has allowed me to establish a common language (pp. 51-51)
+------------------------------------------------------------------------------
+
+(p. 51)
+The Business Model
+Canvas has allowed
+me to establish a
+common language
+and framework with
+colleagues.
+WE USED 15,000
+100 METERS OF
+Imagine 60 1st year students, knowing
+nothing about entrepreneurship. In less
+than five days, thanks to the Business
+Model Canvas, they were able to pitch
+a viable idea with conviction and clarity.
+They used it as a tool to cover all the
+startup-building dimensions.
+We were asked to redesign the language
+service of an international NGO. The
+Business Model Canvas was especially
+helpful to show the links between
+the needs of people’s day-to-day
+work and a service that was felt
+too specialized, considered only as an
+afterthought, and far away from their
+priorities.
+The Business Model Canvas has proven
+to be a very useful tool for capturing
+ideas and solutions for e-commerce
+projects. Most of my clients are SMEs
+and the Canvas helps them to
+clarify their current
+business models and
+understand and focus on the impact
+of e-commerce on their organizations.
+to design a future organizational structure in a global manufacturing company.
+The key of all activities was, however,
+the Business Model Canvas. It convinced us by its practical applicability,
+simplicity, and logical cause-and-effect
+relationships.
+Guilhem Bertholet, France
+I've used the Canvas to explore new
+growth opportunities, assess uses
+of new business models by competitors,
+and to communicate across the
+organization how we could
+accelerate technology, market, and
+business model innovations.
+Paola Valeri, Spain
+I use the Business Model Canvas to
+teach early stage entrepreneurs
+across a wide range of industries as
+a much better way to
+PLANS
+that they (will) need to operate their
+businesses and to insure that they are
+focused properly on being customercentric in a way that makes the business
+as highly profitable as can be.
+Marc Castricum, Netherlands
+As a startup coach I support teams to
+create new products and design their
+businesses. The Business Model Canvas
+does a great job assisting me to
+remind the
+teams to think
+holistically about
+their business
+and prevents
+them from
+getting stuck
+on details. This helps to
+make their new venture a success.
+I applied the Canvas to help a company
+align key staff in order to determine
+shared goals and strategic priorities,
+which were used during the planning
+process and incorporated with the BSC.
+It also ensured that the chosen initiatives were clearly driven by the new
+strategic priorities.
+Daniel Egger, Brazil
+Bruce MacVarish, U.S.
+I used the Canvas to do a
+REALITY
+check
+for my new startup Mupps, a platform
+where artists can make their own music
+apps for iPhone and Android phones
+in minutes. You know what? The Canvas
+made me even surer of the possible
+success! So I gotta go, work to do!
+The Business Model Canvas has helped
+several health care organizations in the
+Netherlands to make the move from
+a budget driven governmental
+institution to an entrepreneurial
+value-adding organization.
+Martin Fanghanel, Bolivia
+Huub Raemakers, Netherlands
+Bob Dunn, U.S.
+I used the Canvas with senior managers
+of a public company to help them
+restructure their value chain due to
+changes in sector regulation. The key
+success factor was to understand which
+new Value Propositions could be offered
+to their clients and then translated into
+internal operations.
+Erwin Blom, Netherlands
+I have used the Canvas with a
+co-founder to design a business plan
+for a national level contest held by
+The Economic Times, India. The Canvas
+enabled me to think through all the
+aspects of the startup and put together
+a plan that VCs might find well thought
+out and attractive to fund.
+Christian Schüller, Germany
+Leandro Jesus, Brazil
+Praveen Singh, India
+
+[CAPÍTULO 99] Patt (pp. 52-52)
+------------------------------------------------------------------------------
+
+(p. 52)
+Patt
+
+[CAPÍTULO 100] erns (pp. 53-53)
+------------------------------------------------------------------------------
+
+(p. 53)
+erns
+
+[CAPÍTULO 101] “Pattern in architecture is the idea of capturing architectural design ideas (pp. 54-54)
+------------------------------------------------------------------------------
+
+(p. 54)
+“Pattern in architecture
+is the idea of capturing
+architectural design ideas
+as archetypal and reusable
+descriptions.”
+Christopher Alexander, Architect
+
+[CAPÍTULO 102] Patterns (pp. 55-55)
+------------------------------------------------------------------------------
+
+(p. 55)
+This section describes business models with similar characteristics,
+similar arrangements of business model Building Blocks, or similar
+behaviors. We call these similarities business model patterns. The
+patterns described in the following pages should help you understand
+business model dynamics and serve as a source of inspiration for
+your own work with business models.
+We’ve sketched out five business model patterns built on important
+concepts in the business literature. We’ve “translated” these into
+the language of the Business Model Canvas to make the concepts
+comparable, easy to understand, and applicable. A single business
+model can incorporate several of these patterns.
+Concepts upon which our patterns are based include Unbundling,
+the Long Tail, Multi-Sided Platforms, FREE, and Open Business Models.
+New patterns based on other business concepts will certainly emerge
+over time.
+Our goal in defining and describing these business model patterns is
+to recast well-known business concepts in a standardized format — the
+Business Model Canvas — so that they are immediately useful in your
+own work around business model design or invention.
+Patterns
+Unbundling Business
+Models
+66 The Long Tail
+Multi-Sided Platforms
+88 FREE as a Business Model
+108 Open Business Models
+
+[CAPÍTULO 103] Des (pp. 56-56)
+------------------------------------------------------------------------------
+
+(p. 56) [OCR]
+D
+_
+S
+O
+C
+
+[CAPÍTULO 104] sign (pp. 57-57)
+------------------------------------------------------------------------------
+
+(p. 57) [OCR]
+O
+O
+_
+
+[CAPÍTULO 105] “Businesspeople don’t just need to understand designers better; they (pp. 58-58)
+------------------------------------------------------------------------------
+
+(p. 58)
+“Businesspeople don’t
+just need to understand
+designers better; they
+need to become designers.”
+Roger Martin, Dean, Rotman School of Management
+
+[CAPÍTULO 106] Design (pp. 59-59)
+------------------------------------------------------------------------------
+
+(p. 59)
+This section describes a number of techniques and tools from the world
+of design that can help you design better and more innovative business
+models. A designer’s business involves relentless inquiry into the best possible way to create the new, discover the unexplored, or achieve the functional. A designer’s job is to extend the boundaries of thought, to generate
+new options, and, ultimately, to create value for users. This requires the
+ability to imagine “that which does not exist.” We are convinced that the
+tools and attitude of the design profession are prerequisites for success in
+the business model generation.
+Businesspeople unknowingly practice design every day. We design organizations, strategies, business models, processes, and projects. To do this,
+we must take into account a complex web of factors, such as competitors,
+technology, the legal environment, and more. Increasingly, we must do so in
+unfamiliar, uncharted territory. This is precisely what design is about. What
+businesspeople lack are design tools that complement their business skills.
+The following pages explore six business model design techniques:
+Customer Insights, Ideation, Visual Thinking, Prototyping, Storytelling, and
+Scenarios. We introduce each technique with a story, then demonstrate
+how the technique applies to business model design. Here and there we've
+added exercises and suggestions for workshop activities that show you
+specifically how the design technique can be applied. Book references are
+provided at the end for those interested in exploring each technique in
+more depth.
+Design
+126 Customer Insights
+134 Ideation
+146 Visual Thinking
+160 Prototyping
+170 Storytelling
+180 Scenarios
+
+[CAPÍTULO 107] Stra (pp. 60-60)
+------------------------------------------------------------------------------
+
+(p. 60) [OCR]
+C
+O
+
+[CAPÍTULO 108] tegy (pp. 61-61)
+------------------------------------------------------------------------------
+
+(p. 61) [OCR]
+O
+
+[CAPÍTULO 109] “There’s not a single business model… There are really a lot of (pp. 62-62)
+------------------------------------------------------------------------------
+
+(p. 62)
+“There’s not a single
+business model…
+There are really a lot of
+opportunities and a lot of
+options and we just have
+to discover all of them.”
+Tim O’Reilly, CEO, O’Reilly
+
+[CAPÍTULO 110] Strategy (pp. 63-63)
+------------------------------------------------------------------------------
+
+(p. 63)
+In previous sections we taught you a language for describing, discussing,
+and designing business models, described business model patterns,
+and explained techniques that facilitate the design and invention of new
+business models. This next section is about re-interpreting strategy
+through the lens of the Business Model Canvas. This will help you
+constructively question established business models and strategically
+examine the environment in which your own business model functions.
+The following pages explore four strategic areas: the Business Model
+Environment, Evaluating Business Models, a Business Model Perspective
+on Blue Ocean Strategies, and how to Manage Multiple Business Models
+within an enterprise.
+Strategy
+200 Business Model
+Environment
+212 Evaluating Business
+Models
+226 Business model
+Perspective on Blue
+Ocean Strategy
+232 Managing Multiple
+Business Models
+
+[CAPÍTULO 111] Pro (pp. 64-64)
+------------------------------------------------------------------------------
+
+(p. 64) [OCR]
+D
+_
+P
+
+[CAPÍTULO 112] cess (pp. 65-65)
+------------------------------------------------------------------------------
+
+(p. 65) [OCR]
+C
+C
+O
+S
+C
+
+[CAPÍTULO 113] outlook (pp. 66-67)
+------------------------------------------------------------------------------
+
+(p. 66)
+outlook
+
+(p. 67)
+We hope we’ve shown you how visionaries, game changers, and
+challengers can tackle the vital issue of business models. We hope
+we’ve provided you with the language, the tools and techniques, and
+the dynamic approach needed to design innovative and competitive
+new models. But much remains to be said. So here we touch on five
+topics, each of which might well merit its own book.
+The first examines business models beyond profit: how the Canvas can
+drive business model innovation in the public and non-profit sectors.
+The second suggests how computer-aided business model design might
+leverage the paper-based approach and allow for complex manipulation
+of business model elements. The third discusses the relationship between
+business models and business plans. The fourth addresses issues that
+arise when implementing business models in either new or existing
+organizations. The final topic examines how to better achieve business
+model and IT alignment.
+
+[CAPÍTULO 114] key audience (pp. 68-68)
+------------------------------------------------------------------------------
+
+(p. 68)
+key audience
+visionary and
+game changing…
+entrepreneurs /
+consultants /
+executives
+WHERE
+DID THIS
+BOOK
+COME
+FROM?
+CONTEXT:
+the model
+Alexander and Yves decide they can’t
+credibly write a book about
+business model innovation without an innovative business model. They ditch publishers and launch
+the Hub, an online platform to share
+their writings from day one. Anybody
+with an interest in the topic can join
+the platform for a fee (initially U.S. $24,
+which is gradually raised to U.S. $243
+to keep the platform exclusive). This
+and other innovative Revenue Streams
+finance the book production in advance
+itself is an innovation as well. It breaks
+the format of conventional strategy and
+management books in order to create
+more value for readers: it is co-created
+highly visual, and complemented by
+exercises and workshop tips.
+2004: Alexander Osterwalder completes a Ph.D. dissertation on the topic
+of business model innovation with
+Professor Yves Pigneur at HEC Lausanne,
+Switzerland. Fast forward. 2006: The
+approach outlined in the dissertation
+starts being applied around the world
+based on Alexander’s business model
+blog, notably in companies such as 3M,
+Ericsson, Deloitte, and Telenor. During
+a workshop in the Netherlands Patrick
+van der Pijl asks “why is there no
+book accompanying the method?”
+Alexander and Yves take up the challenge. But how does one stand
+out in a market where countless
+strategy and management books
+are published every year?
+
+[CAPÍTULO 120] process (pp. 69-69)
+------------------------------------------------------------------------------
+
+(p. 69)
+process
+strategy:
+• Environmental Scanning
+• Business Model Canvas
+• Customer Empathy Map
+content and r&d:
+• Customer Insights
+• Case Studies
+open process:
+• Online Platform
+• Co-Creation
+• Access to Uninished Work
+• Commenting & Feedback
+design:
+• Open Design Process
+• Moodboards
+• Paper Mockups
+• Visualization
+• Illustration
+• Photography
+years of
+research
+and practice
+co-authors
+book chunks
+prototypes
+copies of a
+messed
+up test print
+forum
+discussions
+Skype Calls
+MADE IN…
+Written: Lausanne, CH
+Designed: London, UK
+Edited: Portland, USA
+Photographed: Toronto, CA
+Produced: Amsterdam, NL
+Events: Amsterdam & Toronto
+1,360
+comments
+countries
+137,757
+views of method
+online before
+book publishing
+13.18
+GB of content
+28,456
+Post-it™ notes used
+4,000+
+hours of work
+photos
+The core team, consisting of Alexander, Yves, and Patrick start the project
+with a number of meetings to sketch out the business model of the book.
+The Hub is launched to co-create the book with business model innovation
+practitioners throughout the world. Creative Director Alan Smith of The
+Movement hears about the project and put his company behind it. Finally,
+Hub member Tim Clark joins the core team after recognizing the need for an
+editor. The group is completed by JAM, a company that uses visual thinking
+to solve business problems. An engagement cycle is started to pump fresh
+“chunks” of content out to the Hub community for feedback and contributions. The writing of the book becomes completely transparent. Content,
+design, illustrations, and structure are constantly shared and thoroughly commented upon by Hub members worldwide. The core team responds to every
+comment and integrates the feedback back into the book and design. A “soft
+launch” of the book is organized in Amsterdam, Netherlands, so members of
+the Hub can meet in person and share their experiences with business model
+innovation. Sketching out participant business models with JAM becomes the
+core exercise of the day. Two hundred special limited edition prototypes of the
+(unfinished) book go to print and a video of the writing process is produced
+by Fisheye Media. After several more iterations the first print run is produced.
+
+(p. 70)
+Differentiation
+Community
+Buyers
+Production and Logistics
+Anything beyond content creation
+is outsourced to readily available
+service providers.
+An entirely different format, business
+model, and story for the book makes it
+stand out in a crowded market.
+The book is co-created with practitioners
+from around the world who feel ownership thanks to attribution as contributing
+co-authors.
+Paying customers are not only readers,
+but co-creators and companies that want
+customized books for their employees
+and clients.
+CS
+KA
+VP
+CR
+KP
+content
+production
+businessmodelhub
+hub management
+.com
+guerilla marketing and
+business model event,
+word-of-mouth
+the movement (design)
+amsterdam
+visionaries, game
+visual, practical, and
+logistics and
+beautiful handbook
+changers, and
+ning platform
+shipping
+for business model
+challengers
+innovators
+amazon.com
+entrepreneurs,
+co-creation of a
+potential bestseller
+3rd party logistics
+company
+executives,
+consultants,
+KR
+CH
+academics
+personalized books for
+hub members
+publishers
+companies and their
+companies
+blog and visibility on
+customers
+word-of-mouth
+1) businessmodelgeneration.com
+the web
+2) amazon.com
+business model hub
+3) book stores
+powerful methodology
+intermediation
+through
+publishers
+C$
+R$
+hub membership fees
+design
+advance & post-publication sales
+content production
+FREE give away canvas section
+printing
+fees for customized versions
+distribution
+royalties from publishers
+Reach
+Revenues
+A mix of direct and indirect Channels and
+a phased approach optimizes reach and
+margins. The story of the book lends itself
+well to viral marketing and word-ofmouth promotion.
+The book was financed through advanced
+sales and fees paid by co-creators.
+Additional revenues come from customized versions for companies and their
+clients.
+
+[CAPÍTULO 129] Alex Osterwalder, Author Yves Pigneur, Co-Author (pp. 71-71)
+------------------------------------------------------------------------------
+
+(p. 71)
+Alex Osterwalder, Author
+Dr. Osterwalder is an author, speaker, and adviser on the topic of business model
+innovation. His practical approach to designing innovative business models, developed together with Dr. Yves Pigneur, is practiced in multiple industries throughout the
+world by companies including 3M, Ericsson, Capgemini, Deloitte, Telenor, and many
+others. Previously he helped build and sell a strategic consulting firm, participated in
+the development of a Thailand-based global nonprofit organization combating HIV/
+AIDS and malaria, and did research at the University of Lausanne, Switzerland.
+Yves Pigneur, Co-Author
+Dr. Pigneur has been a Professor of Management Information Systems at the
+University of Lausanne since 1984, and has held visiting professorships at Georgia
+State University in Atlanta and at the University of British Columbia in Vancouver. He
+has served as the principal investigator for many research projects involving information system design, requirements engineering, information technology management,
+innovation, and e-business.
+Alan Smith, Creative Director
+Alan is a big scale thinker who loves the details just as much. He's a co-founder at the
+aptly named change agency: The Movement. There he works with inspired clients
+to blend community knowledge, business logic, and design thinking. The resulting
+strategy, communications, and interactive projects feel like artifacts from the future
+but always connect to the people of today. Why? Because he designs like he gives a
+damn — every project, every day.
+Tim Clark, Editor & Contributing Co-Author
+A teacher, writer, and speaker in the field of entrepreneurship, Tim’s perspective is
+informed by his experience founding and selling a marketing research consultancy that
+served firms such as Amazon.com, Bertelsmann, General Motors, LVMH, and PeopleSoft.
+Business model thinking is key to his Entrepreneurship for Everyone approach
+to personal and professional learning, and central to his doctoral work on international
+business model portability. Business Model Generation is his fourth book.
+Patrick van der Pijl, Producer
+Patrick van der Pijl is the founder of Business Models, Inc., an international business
+model consultancy. Patrick helps organizations, entrepreneurs, and management
+teams discover new ways of doing business by envisioning, evaluating, and
+implementing new business models. Patrick helps clients succeed through intensive
+workshops, training courses, and coaching.
+
+[CAPÍTULO 130] Business Model Generation is a practical, inspiring handbook for anyone striving to improve (pp. 72-72)
+------------------------------------------------------------------------------
+
+(p. 72)
+Business Model Generation is a practical,
+inspiring handbook for anyone striving to improve
+a business model — or craft a new one.
+change the way you think about business models
+Business Model Generation will teach you powerful and
+practical innovation techniques used today by leading
+companies worldwide. You will learn how to systematically understand, design, and implement a new business
+model — or analyze and renovate an old one.
+co-created by 470 strategy practitioners
+Business Model Generation practices what it preaches.
+Co-authored by 470 Business Model Canvas practitioners from 45 countries, the book was financed and
+produced independently of the traditional publishing
+industry. It features a tightly-integrated, visual, lie-flat
+design that enables immediate hands-on use.
+designed for doers
+Business Model Generation is for those ready to abandon outmoded thinking and embrace new, innovative
+models of value creation: executives, consultants, entrepreneurs — and leaders of all organizations.
+Disruptive new business models are
+emblematic of our generation.
+Yet they remain poorly understood,
+even as they transform competitive
+landscapes across industries.
+Business Model Generation offers
+you powerful, simple, tested tools for
+understanding, designing, reworking,
+and implementing business models.
+business and design
+BusinessModelGeneration.com
+isbn: 978-2-8399-0580-0
+
+==============================================================================
+Fin del documento · 72 páginas · 0 sin texto · 58 capítulos
