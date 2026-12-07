@@ -1,0 +1,447 @@
+100 TÉCNICAS DIDÁCTICAS DE ENSEÑANZA Y APRENDIZAJE
+Aplicadas a la Licenciatura en Gestión y Administración de PyME
+Fuente: UnADM / SEP (2023). Categorización basada en la taxonomía de Anderson y Krathwohl.
+================================================================
+
+Niveles taxonómicos:
+1 = Recordar | 2 = Explicar | 3 = Aplicar | 4 = Analizar | 5 = Sintetizar | 6 = Construir
+
+Formato de cada técnica:
+No. NOMBRE [Nivel]
+   Descripción: ...
+   Ejemplo PyME: ...
+
+================================================================
+NIVEL 1 - RECORDAR
+================================================================
+
+1. DIARIO DE APRENDIZAJE [1]
+   Descripción: Registro personal y periódico de lo aprendido, dudas y reflexiones.
+   Ejemplo PyME: En Fundamentos de administración, anotar cada semana los conceptos clave y cómo se verían en un negocio familiar.
+
+2. EXEGÉTICA [1]
+   Descripción: Interpretación y explicación detallada de un texto para captar su sentido.
+   Ejemplo PyME: Interpretar artículo por artículo un fragmento de la Ley Federal del Trabajo en Normatividad laboral.
+
+3. FÁBULA [1]
+   Descripción: Relato breve con personajes simbólicos que deja una moraleja fácil de recordar.
+   Ejemplo PyME: Escribir una fábula sobre una tienda que quebró por no llevar sus cuentas, para recordar la importancia de la contabilidad.
+
+4. MAPA MENTAL [1]
+   Descripción: Esquema radial que parte de una idea central y se ramifica con ideas asociadas.
+   Ejemplo PyME: Mapa mental de las áreas funcionales de una PyME (ventas, finanzas, producción, RH).
+
+5. MNEMOTECNIA [1]
+   Descripción: Uso de siglas, rimas o asociaciones para memorizar información.
+   Ejemplo PyME: Crear una sigla para recordar las etapas del proceso administrativo (planear, organizar, dirigir, controlar).
+
+6. PENSAMIENTO DE DISEÑO [1]
+   Descripción: Proceso centrado en el usuario: empatizar, definir, idear, prototipar y probar.
+   Ejemplo PyME: Rediseñar la experiencia de compra de una panadería a partir de entrevistas con sus clientes.
+
+7. PREGUNTAS Y PREMIOS [1]
+   Descripción: Dinámica de preguntas rápidas con incentivos para repasar contenidos.
+   Ejemplo PyME: Concurso de repaso de términos contables (activo, pasivo, capital) con puntos por respuesta correcta.
+
+8. RESUMEN [1]
+   Descripción: Condensación de las ideas principales de un texto en pocas palabras.
+   Ejemplo PyME: Resumir el capítulo de Contexto socioeconómico de México sobre el papel de las PyME en el empleo.
+
+9. SCAMPER [1]
+   Descripción: Lista de verbos (sustituir, combinar, adaptar, modificar, proponer otros usos, eliminar, reordenar) para generar ideas.
+   Ejemplo PyME: Aplicar SCAMPER al menú de una cafetería para proponer nuevos productos o combos.
+
+10. SQA (Lo que sé, lo que quiero saber, lo que aprendí) [1]
+   Descripción: Cuadro de tres columnas que activa conocimientos previos, plantea dudas y cierra con lo aprendido.
+   Ejemplo PyME: Llenar un SQA al iniciar Introducción a la contabilidad sobre estados financieros.
+
+11. TESTIMONIO [1]
+   Descripción: Relato en primera persona de una experiencia real.
+   Ejemplo PyME: Invitar a un microempresario a contar cómo superó una crisis de flujo de efectivo.
+
+================================================================
+NIVEL 2 - EXPLICAR
+================================================================
+
+12. AFICHE [2]
+   Descripción: Cartel visual que comunica una idea de forma clara y atractiva.
+   Ejemplo PyME: Afiche que explique los pasos para formalizar una PyME ante el SAT.
+
+13. ANUNCIO PUBLICITARIO [2]
+   Descripción: Mensaje breve diseñado para promover un producto o idea.
+   Ejemplo PyME: Crear un anuncio de radio local para un taller mecánico como práctica de Fundamentos de mercadotecnia.
+
+14. ARTÍCULO [2]
+   Descripción: Texto escrito que explica un tema con fundamento y estructura formal.
+   Ejemplo PyME: Redactar un artículo sobre los retos de las PyME de la región ante la competencia de cadenas comerciales.
+
+15. ATRIBUTOS [2]
+   Descripción: Identificación y descripción de las características de un objeto o concepto.
+   Ejemplo PyME: Listar los atributos de calidad de un producto artesanal frente a uno industrial.
+
+16. AUTOEXPLICACIÓN [2]
+   Descripción: El estudiante se explica a sí mismo, paso a paso, cómo resolvió algo.
+   Ejemplo PyME: Explicarse en voz alta cómo se calcula el punto de equilibrio de un negocio.
+
+17. CARTEL [2]
+   Descripción: Presentación visual de un tema o investigación en formato gráfico.
+   Ejemplo PyME: Cartel con los resultados de un estudio de mercado para una papelería.
+
+18. DOCUMENTALES [2]
+   Descripción: Análisis y explicación de contenidos a partir de material audiovisual informativo.
+   Ejemplo PyME: Ver un documental sobre emprendimiento y explicar los factores de éxito identificados.
+
+19. EJEMPLIFICACIÓN [2]
+   Descripción: Ilustrar un concepto con casos concretos.
+   Ejemplo PyME: Dar ejemplos reales de economías de escala en negocios locales al ver Microeconomía.
+
+20. EXPOSICIÓN ORAL [2]
+   Descripción: Presentación verbal de un tema ante un grupo.
+   Ejemplo PyME: Exponer el plan de mercadotecnia de un negocio ficticio ante la clase.
+
+21. FEYNMAN [2]
+   Descripción: Explicar un tema con palabras simples, como si se enseñara a un niño, para detectar vacíos.
+   Ejemplo PyME: Explicar la inflación a un pequeño comerciante sin usar términos técnicos.
+
+22. GLOSARIO COLABORATIVO [2]
+   Descripción: Construcción grupal de definiciones de términos clave.
+   Ejemplo PyME: Glosario compartido de términos fiscales (CFDI, ISR, IVA, RESICO).
+
+23. GRUPOS FOCALES [2]
+   Descripción: Discusión guiada con un grupo pequeño para explorar opiniones sobre un tema.
+   Ejemplo PyME: Reunir a 8 consumidores para conocer su percepción de una nueva marca local.
+
+24. HISTORIETA [2]
+   Descripción: Narración en viñetas con imágenes y texto.
+   Ejemplo PyME: Historieta que explique el ciclo de una venta a crédito y su cobranza.
+
+25. INFORME [2]
+   Descripción: Documento que expone hechos, datos y conclusiones sobre un tema.
+   Ejemplo PyME: Informe sobre las ventas trimestrales de una PyME ficticia.
+
+26. LLUVIA DE IDEAS DIRIGIDA [2]
+   Descripción: Generación libre de ideas orientada por una pregunta o tema específico.
+   Ejemplo PyME: Lluvia de ideas sobre cómo reducir costos operativos en un restaurante.
+
+27. MONOGRAFÍA [2]
+   Descripción: Estudio escrito detallado sobre un tema específico.
+   Ejemplo PyME: Monografía sobre el desarrollo sustentable aplicado a empresas manufactureras.
+
+28. REPORTE DE INVESTIGACIÓN [2]
+   Descripción: Documento que presenta el método, hallazgos y conclusiones de una investigación.
+   Ejemplo PyME: Reporte sobre los factores que influyen en la rotación de personal en PyME de comercio.
+
+29. REPORTE DE LECTURA GENERAL [2]
+   Descripción: Síntesis explicativa de lo leído con comentarios del lector.
+   Ejemplo PyME: Reporte de lectura de un libro sobre administración de pequeños negocios.
+
+30. RESEÑA [2]
+   Descripción: Descripción y valoración breve de una obra o texto.
+   Ejemplo PyME: Reseñar un caso empresarial de franquicias mexicanas.
+
+================================================================
+NIVEL 3 - APLICAR
+================================================================
+
+31. CONSULTA PÚBLICA [3]
+   Descripción: Recolección de opiniones de una comunidad sobre un asunto.
+   Ejemplo PyME: Consultar a vecinos sobre qué servicios les gustaría que ofreciera un nuevo negocio en su colonia.
+
+32. CUESTIONARIO [3]
+   Descripción: Conjunto de preguntas estructuradas para obtener información o evaluar.
+   Ejemplo PyME: Diseñar y aplicar un cuestionario de satisfacción a clientes de una tienda.
+
+33. DEBATE [3]
+   Descripción: Confrontación argumentada de posturas opuestas sobre un tema.
+   Ejemplo PyME: Debatir si conviene a una PyME contratar personal de planta o por honorarios.
+
+34. DEBATE PÚBLICO [3]
+   Descripción: Debate abierto ante una audiencia que participa o evalúa.
+   Ejemplo PyME: Debate abierto sobre las ventajas y riesgos de exportar para una PyME.
+
+35. DEMOSTRACIÓN SILENCIOSA [3]
+   Descripción: Mostrar un procedimiento sin hablar, solo con acciones, para que otros lo interpreten.
+   Ejemplo PyME: Demostrar sin palabras el proceso de empaque y control de calidad de un producto.
+
+36. DESCRIPCIÓN DE UN PERSONAJE [3]
+   Descripción: Caracterizar a una figura real o ficticia aplicando conceptos de la materia.
+   Ejemplo PyME: Describir el perfil de un líder empresarial usando teoría de habilidades directivas.
+
+37. DIÁLOGOS SIMULTÁNEOS [3]
+   Descripción: Todo el grupo dialoga en parejas o tríos al mismo tiempo sobre un tema.
+   Ejemplo PyME: En parejas, discutir estrategias para fidelizar clientes y luego compartirlas.
+
+38. ENCUESTA INTERACTIVA [3]
+   Descripción: Encuesta en línea o en vivo cuyos resultados se analizan en el momento.
+   Ejemplo PyME: Aplicar una encuesta en tiempo real sobre hábitos de consumo y graficar resultados.
+
+39. ENTREVISTA [3]
+   Descripción: Conversación dirigida con preguntas preparadas para obtener información.
+   Ejemplo PyME: Entrevistar al dueño de una PyME sobre sus canales de venta.
+
+40. ESTUDIO INTERCALADO [3]
+   Descripción: Alternar distintos temas o tipos de problemas en una sesión de estudio.
+   Ejemplo PyME: Alternar ejercicios de matemáticas financieras, costos y estadística en una misma sesión.
+
+41. EXAMEN PRÁCTICO [3]
+   Descripción: Evaluación en la que se resuelve una tarea real o simulada.
+   Ejemplo PyME: Elaborar un balance general y estado de resultados a partir de datos dados.
+
+42. FORO [3]
+   Descripción: Discusión organizada, presencial o virtual, sobre un tema.
+   Ejemplo PyME: Foro en plataforma sobre cómo aplicar responsabilidad social en una microempresa.
+
+43. GRUPOS DE DISCUSIÓN [3]
+   Descripción: Equipos pequeños que analizan un tema y aportan conclusiones.
+   Ejemplo PyME: Equipos que discuten cómo mejorar la logística de entrega de un negocio de reparto.
+
+44. INSTRUCCIÓN PERSONALIZADA [3]
+   Descripción: Enseñanza adaptada al ritmo y necesidades de cada estudiante.
+   Ejemplo PyME: Asesoría individual en el uso de hojas de cálculo para presupuestos.
+
+45. JUEGO DE ROLES [3]
+   Descripción: Representación de papeles para practicar situaciones reales.
+   Ejemplo PyME: Simular una negociación entre un proveedor y el dueño de una PyME.
+
+46. MEDIOS SOCIALES [3]
+   Descripción: Uso de redes sociales como espacio de aprendizaje y práctica.
+   Ejemplo PyME: Gestionar una página de Facebook o Instagram de un negocio ficticio y medir su alcance.
+
+47. MESA REDONDA CON INTERROGADOR [3]
+   Descripción: Panel de expertos o estudiantes cuestionados por un moderador-interrogador.
+   Ejemplo PyME: Mesa redonda sobre financiamiento para PyME con un estudiante como interrogador.
+
+48. PANEL DE DISCUSIÓN [3]
+   Descripción: Grupo de expositores que dialoga sobre un tema frente a una audiencia.
+   Ejemplo PyME: Panel sobre innovación en PyME con emprendedores invitados.
+
+49. PENSAMIENTO ANALÓGICO [3]
+   Descripción: Comparar situaciones distintas para comprender o resolver un problema.
+   Ejemplo PyME: Comparar el flujo de efectivo de un negocio con el sistema circulatorio del cuerpo.
+
+50. PHILLIPS 66 [3]
+   Descripción: Grupos de 6 personas que discuten durante 6 minutos y luego comparten conclusiones.
+   Ejemplo PyME: Grupos de 6 proponen en 6 minutos estrategias para atraer clientes nuevos.
+
+51. PRÁCTICA DISTRIBUIDA [3]
+   Descripción: Repartir el estudio en sesiones cortas espaciadas en el tiempo.
+   Ejemplo PyME: Repasar fórmulas de matemáticas financieras unos minutos cada día durante varias semanas.
+
+52. SIMPOSIO [3]
+   Descripción: Serie de exposiciones breves de distintos ponentes sobre aspectos de un mismo tema.
+   Ejemplo PyME: Simposio estudiantil con ponencias sobre franquicias, e-commerce y exportación.
+
+53. SOCIOAPRENDIZAJE [3]
+   Descripción: Aprendizaje colectivo mediante la interacción y la experiencia compartida.
+   Ejemplo PyME: Equipos que aprenden de las prácticas de PyME locales mediante convivencia con sus dueños.
+
+54. SOCIODRAMA [3]
+   Descripción: Dramatización de una situación social o problemática para analizarla.
+   Ejemplo PyME: Representar un conflicto entre socios de una empresa familiar y buscar soluciones.
+
+55. SUASORIA [3]
+   Descripción: Discurso persuasivo para convencer sobre una decisión o postura.
+   Ejemplo PyME: Preparar un discurso para convencer a inversionistas de financiar un negocio.
+
+56. TALLER [3]
+   Descripción: Sesión práctica donde se aprende haciendo, con apoyo de un facilitador.
+   Ejemplo PyME: Taller de elaboración de un presupuesto anual para una microempresa.
+
+57. TRABAJO COOPERATIVO [3]
+   Descripción: Equipos con roles definidos que comparten una meta y se apoyan mutuamente.
+   Ejemplo PyME: Equipo que elabora un plan de negocios con roles de finanzas, mercadotecnia y operaciones.
+
+================================================================
+NIVEL 4 - ANALIZAR
+================================================================
+
+58. ANÁLISIS DE CONTENIDO [4]
+   Descripción: Examen sistemático de un texto o documento para identificar temas y patrones.
+   Ejemplo PyME: Analizar los reportes anuales de varias PyME para identificar sus estrategias comunes.
+
+59. ANÁLISIS DE HECHOS [4]
+   Descripción: Revisión de datos y sucesos para distinguir causas, efectos y evidencia.
+   Ejemplo PyME: Analizar las causas de la caída de ventas de un negocio a partir de sus registros.
+
+60. ANÁLISIS DE TERGIVERSACIÓN TEXTUAL [4]
+   Descripción: Detección de distorsiones o manipulaciones en el contenido de un texto.
+   Ejemplo PyME: Revisar la publicidad de un competidor para identificar afirmaciones engañosas.
+
+61. ANÁLISIS Y CONSENSOS [4]
+   Descripción: Análisis individual de un tema seguido de la búsqueda de acuerdos grupales.
+   Ejemplo PyME: Analizar por separado opciones de proveedores y acordar en equipo la mejor.
+
+62. CONTROVERSIA ESTRUCTURADA [4]
+   Descripción: Dos equipos defienden posturas opuestas, intercambian roles y buscan una síntesis.
+   Ejemplo PyME: Debatir comprar vs. rentar local comercial, alternando posturas.
+
+63. DIAGRAMA DE GOWIN (V epistemológica) [4]
+   Descripción: Esquema en V que relaciona preguntas, conceptos, métodos y conclusiones de una investigación.
+   Ejemplo PyME: Estructurar una investigación sobre el impacto de la capacitación en la productividad.
+
+64. DIAGRAMA DE VENN [4]
+   Descripción: Círculos que muestran semejanzas y diferencias entre conceptos.
+   Ejemplo PyME: Comparar microeconomía y macroeconomía, o franquicia vs. negocio independiente.
+
+65. DISCUSIÓN DE GABINETE [4]
+   Descripción: Un grupo reducido analiza un problema como si fuera un consejo directivo.
+   Ejemplo PyME: Simular un consejo que decide si abrir una segunda sucursal.
+
+66. ESTUDIO DE CASOS [4]
+   Descripción: Análisis profundo de una situación real o simulada para tomar decisiones.
+   Ejemplo PyME: Analizar el caso de una PyME que enfrenta problemas de liquidez y proponer soluciones.
+
+67. ESTUDIO DE NOTICIA FALSA [4]
+   Descripción: Examen crítico de una noticia para verificar su veracidad.
+   Ejemplo PyME: Verificar una noticia sobre cambios fiscales para PyME antes de aplicarla.
+
+68. GRÁFICO ESTADÍSTICO [4]
+   Descripción: Representación visual de datos para analizar tendencias.
+   Ejemplo PyME: Graficar ventas mensuales y analizar la estacionalidad.
+
+69. HEURÍSTICA DE BRUNER [4]
+   Descripción: Aprendizaje por descubrimiento: el estudiante explora y encuentra principios por sí mismo.
+   Ejemplo PyME: Descubrir, a partir de datos de varios negocios, qué factores elevan la rentabilidad.
+
+70. HISTOGRAMA [4]
+   Descripción: Gráfico de barras que muestra la distribución de frecuencias de datos.
+   Ejemplo PyME: Histograma de tiempos de entrega para detectar variaciones en un proceso.
+
+71. JUEGO DE NEGOCIOS [4]
+   Descripción: Simulación competitiva de decisiones empresariales con reglas definidas.
+   Ejemplo PyME: Simulador en el que equipos administran una empresa y compiten por el mercado.
+
+72. MAPEO DE PROCESOS [4]
+   Descripción: Representación gráfica de las etapas de un proceso para analizarlo y mejorarlo.
+   Ejemplo PyME: Mapear el proceso de atención de pedidos y detectar cuellos de botella.
+
+73. SESIÓN BIBLIOGRÁFICA [4]
+   Descripción: Reunión donde se analizan y discuten lecturas especializadas.
+   Ejemplo PyME: Discutir artículos sobre planeación estratégica y comparar enfoques.
+
+74. VALORACIÓN DE DECISIONES [4]
+   Descripción: Evaluación de las alternativas y consecuencias de una decisión tomada.
+   Ejemplo PyME: Evaluar si fue acertado subir precios y qué impacto tuvo en las ventas.
+
+================================================================
+NIVEL 5 - SINTETIZAR
+================================================================
+
+75. CRONOLOGÍA ILUSTRADA [5]
+   Descripción: Secuencia de hechos en orden temporal acompañada de imágenes.
+   Ejemplo PyME: Cronología ilustrada del crecimiento de una empresa local desde su fundación.
+
+76. CUADRO COMPARATIVO [5]
+   Descripción: Tabla que contrasta elementos según criterios definidos.
+   Ejemplo PyME: Comparar sociedades mercantiles (S.A., S.R.L., persona física) por requisitos y obligaciones.
+
+77. CUADRO SINÓPTICO [5]
+   Descripción: Organización jerárquica de ideas en llaves o columnas.
+   Ejemplo PyME: Cuadro sinóptico de los tipos de costos (fijos, variables, directos, indirectos).
+
+78. DIAGRAMA DE FLUJO [5]
+   Descripción: Representación de pasos de un proceso con símbolos y flechas.
+   Ejemplo PyME: Diagrama del flujo de compras, desde la requisición hasta el pago al proveedor.
+
+79. ESQUEMA [5]
+   Descripción: Representación gráfica y resumida de la estructura de un tema.
+   Ejemplo PyME: Esquema de la estructura organizacional de una PyME.
+
+80. LÍNEA DE TIEMPO [5]
+   Descripción: Representación de eventos en orden cronológico.
+   Ejemplo PyME: Línea de tiempo del plan de implementación de un nuevo producto.
+
+81. MAPA CONCEPTUAL [5]
+   Descripción: Red de conceptos unidos por palabras de enlace que forman proposiciones.
+   Ejemplo PyME: Mapa conceptual de los elementos de un plan de negocios.
+
+82. MAPA DE CAJAS [5]
+   Descripción: Organización de ideas en cajas jerarquizadas según su relación.
+   Ejemplo PyME: Mapa de cajas de las áreas y funciones de una empresa de servicios.
+
+83. MAPA SEMÁNTICO [5]
+   Descripción: Esquema que agrupa palabras y conceptos relacionados por significado.
+   Ejemplo PyME: Mapa semántico del concepto "calidad" aplicado a procesos y servicio.
+
+84. REDES CONCEPTUALES [5]
+   Descripción: Conjunto de conceptos interconectados que muestran relaciones complejas.
+   Ejemplo PyME: Red conceptual que vincule finanzas, mercadotecnia, producción y recursos humanos.
+
+85. SUMILLADO [5]
+   Descripción: Anotación al margen de una síntesis breve de cada párrafo o sección.
+   Ejemplo PyME: Sumillar un reglamento de normatividad corporativa para ubicar sus ideas centrales.
+
+86. TABLÓN DE ANUNCIOS [5]
+   Descripción: Espacio visual donde se publican y sintetizan ideas, avisos o hallazgos.
+   Ejemplo PyME: Tablón virtual con los hallazgos de cada equipo sobre estrategias de venta.
+
+87. TUITS [5]
+   Descripción: Síntesis de una idea en mensajes muy breves, tipo red social.
+   Ejemplo PyME: Resumir en tuits las conclusiones de un estudio de mercado.
+
+88. VIDEOCÁPSULA [5]
+   Descripción: Video corto que sintetiza un tema de manera clara.
+   Ejemplo PyME: Videocápsula de 3 minutos que explique la planeación estratégica.
+
+================================================================
+NIVEL 6 - CONSTRUIR
+================================================================
+
+89. DIARIO DIGITAL [6]
+   Descripción: Bitácora en formato digital (blog, notas, video) con reflexiones y evidencias.
+   Ejemplo PyME: Blog donde se documenta el desarrollo de un proyecto de emprendimiento.
+
+90. ENSAYO [6]
+   Descripción: Texto argumentativo en el que el autor defiende una postura propia.
+   Ejemplo PyME: Ensayo sobre el papel de la ética empresarial en la competitividad de las PyME.
+
+91. ESTRUCTURAS TEXTUALES [6]
+   Descripción: Construcción de textos usando organizadores como causa-efecto, comparación o secuencia.
+   Ejemplo PyME: Redactar un informe de diagnóstico empresarial con estructura problema-solución.
+
+92. FOTOMONTAJE [6]
+   Descripción: Composición creativa de imágenes para comunicar una idea.
+   Ejemplo PyME: Fotomontaje que muestre la visión futura de una empresa.
+
+93. POESÍA LÍRICA [6]
+   Descripción: Creación de versos que expresan ideas o emociones.
+   Ejemplo PyME: Escribir un poema sobre la cultura empresarial y los valores de una organización.
+
+94. PORTAFOLIO DE EVIDENCIAS DIGITAL [6]
+   Descripción: Colección organizada de trabajos que muestra el avance del aprendizaje.
+   Ejemplo PyME: Portafolio con planes, análisis financieros y reportes elaborados durante la carrera.
+
+95. PREGUNTAS DIRIGIDAS [6]
+   Descripción: Preguntas elaboradas por el estudiante para guiar una investigación o un análisis.
+   Ejemplo PyME: Diseñar preguntas que orienten un diagnóstico de una PyME real.
+
+96. PROYECTOS COLABORATIVOS [6]
+   Descripción: Creación en equipo de un producto o solución con metas comunes.
+   Ejemplo PyME: Elaborar en equipo un plan de negocios completo para un emprendimiento.
+
+97. REPORTAJE [6]
+   Descripción: Texto periodístico que investiga y narra un tema en profundidad.
+   Ejemplo PyME: Reportaje sobre la historia y retos de una empresa familiar de la región.
+
+98. ROMPECABEZAS (Jigsaw) [6]
+   Descripción: Cada integrante domina una parte del tema y la enseña al grupo para armar el todo.
+   Ejemplo PyME: Cada estudiante estudia un área (finanzas, RH, mercadotecnia, operaciones) y la integran en un diagnóstico.
+
+99. SIMULACIÓN [6]
+   Descripción: Recreación de una situación real para practicar y tomar decisiones sin riesgo.
+   Ejemplo PyME: Simular la operación de una empresa durante un año, incluyendo cierres contables.
+
+100. VISITAS GUIADAS [6]
+   Descripción: Recorridos planificados a lugares reales con objetivos de aprendizaje.
+   Ejemplo PyME: Visitar una PyME manufacturera y elaborar un informe sobre sus procesos de producción.
+
+================================================================
+RESUMEN POR NIVEL
+================================================================
+Nivel 1 - Recordar:    11 técnicas (1-11)
+Nivel 2 - Explicar:    19 técnicas (12-30)
+Nivel 3 - Aplicar:     27 técnicas (31-57)
+Nivel 4 - Analizar:    17 técnicas (58-74)
+Nivel 5 - Sintetizar:  14 técnicas (75-88)
+Nivel 6 - Construir:   12 técnicas (89-100)
+Total: 100 técnicas

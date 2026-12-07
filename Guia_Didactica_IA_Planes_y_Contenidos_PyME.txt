@@ -1,0 +1,335 @@
+GUÍA DIDÁCTICA Y PEDAGÓGICA PARA MODELO DE IA
+Generación de PLANIFICACIONES y CONTENIDOS DE UNIDAD
+Licenciatura en Gestión y Administración de PyME (UnADM / SEP) - Nivel licenciatura
+================================================================
+
+ALCANCE
+- 46 asignaturas x 4 unidades = 184 unidades.
+- Por cada unidad se producen:
+    (1) 1 PLANIFICACIÓN (PDF, DOCX y TXT).
+    (2) 1 CONTENIDO DE UNIDAD (PDF, DOCX y TXT).
+- Modelo de referencia: documentos de Nutrición Aplicada (ver archivo
+  Estructura_Textual_Planificacion_y_Contenido_UnADM.txt). Se conserva su ESTRUCTURA, no su temática.
+
+================================================================
+1. REGLAS INVARIABLES (se cumplen en TODAS las unidades)
+================================================================
+R1.  Cada asignatura tiene exactamente 4 unidades; cada unidad tiene exactamente 4 actividades.
+R2.  Orden y nombres de actividades por unidad:
+       Actividad 1  = FORO (siempre; dos momentos: producto individual + retroalimentación a 2 compañeros).
+       Actividad 2  = documento en PDF (siempre).
+       Evidencia de aprendizaje (EA) = documento en PDF.
+       Autorreflexión (ATR) = documento en PDF con la técnica 16 Autoexplicación.
+R3.  La Actividad 2 SIEMPRE se entrega en PDF con esta estructura mínima:
+       PORTADA > INTRODUCCIÓN > DESARROLLO > CONCLUSIÓN > REFERENCIAS (APA 7.ª edición).
+     El DESARROLLO cambia según la técnica didáctica elegida (mapa mental, análisis de caso, cuadro
+     comparativo, etc.; ver sección 5).
+R4.  La EA y la ATR usan la misma estructura documental de R3 (portada, introducción, desarrollo,
+     conclusión, referencias).
+R5.  Toda actividad indica una o más técnicas de la lista de 100 Técnicas Didácticas (número + nombre).
+R6.  Todas las referencias y citas en formato APA 7.ª edición (tanto las del material de apoyo del docente
+     como las que exige el estudiante).
+R7.  Cada instrumento de evaluación suma exactamente 100 puntos y contiene columna de autoverificación.
+R8.  Toda planificación incluye la "Nota importante" de sanciones (texto fijo, ver archivo de estructura A.6).
+R9.  Las actividades individuales llevan la advertencia: "Bajo ninguna circunstancia puedes utilizar IA
+     generativa para la elaboración de [producto]" cuando la técnica sea de construcción personal
+     (mapas, trípticos, ensayos, reflexiones). La IA que genera la planificación NO sustituye al estudiante.
+R10. Competencia específica y logros de la planificación = los mismos del documento de contenido
+     (copia exacta). El contenido (numeración 1.1, 1.1.1...) = el contenido de la planificación.
+R11. Formato de entrega de documentos: Arial 11, interlineado 1.15, texto justificado, hoja blanca,
+     PDF, cuidado de ortografía y gramática.
+R12. Nomenclatura de archivos del estudiante: [SIGLAS]_U[N]_A[1|2]_XXYZ ; _EA_XXYZ ; _ATR_XXYZ
+     (XX = 2 primeras letras del nombre; Y = inicial apellido paterno; Z = inicial apellido materno).
+     SIGLAS = 3 a 5 letras derivadas del nombre de la asignatura, fijas en toda la asignatura.
+R13. Calendario de la unidad: A1 (foro) -> A2 (+3 días) -> EA (+3 días) -> ATR (+3 días). El ejemplo
+     original usa 5, 8, 11 y 14 de noviembre. Las fechas se ajustan al calendario escolar vigente.
+
+================================================================
+2. PLANTILLA DE PLANIFICACIÓN POR UNIDAD (campos obligatorios)
+================================================================
+   Encabezado: Planificación | Licenciatura: GESTIÓN Y ADMINISTRACIÓN DE PYME | Asignatura: [NOMBRE]
+   1. Competencia general de la asignatura (misma en las 4 unidades).
+   2. Unidad [N]. [Título]
+   3. Competencia específica de la unidad.
+   4. Logros (3): Reconoce / Diferencia (o Explica/Aplica) / Identifica (o Evalúa/Propone).
+   5. Contenido (3 temas con 1 subtema cada uno: N.1/N.1.1, N.2/N.2.1, N.3/N.3.1).
+   6. Secuencia del trabajo (10 pasos, texto fijo).
+   7. Cuatro fichas de actividad (A1 Foro, A2, EA, ATR) con: Actividad, Fecha límite, Finalidad,
+      Técnica didáctica (no. y nombre), Entregable, Indicaciones, Material de apoyo, Instrumento de
+      evaluación (100 pts), Nota importante.
+   Total de páginas esperado: 15 a 20.
+
+2.1 Cómo redactar cada parte
+   - Competencia específica: [verbo en 3.ª persona] + [objeto] + "al revisar/aplicar..." + "para...".
+   - Logros: 3 verbos de nivel taxonómico creciente (ej. Reconoce -> Diferencia -> Identifica; o
+     Describe -> Aplica -> Evalúa).
+   - Finalidad de actividad: "La finalidad de la actividad es [infinitivo] + [objeto de la unidad]."
+   - Indicaciones: numeradas, imperativo en 2.ª persona (Lee, Elabora, Publica, Incluye, Redacta),
+     con extensión explícita ("una cuartilla", "media cuartilla") y criterios de forma.
+   - Cada pregunta o requisito de las indicaciones debe tener un renglón equivalente en el instrumento
+     de evaluación con su puntaje (alineación 1 a 1).
+
+================================================================
+3. LAS CUATRO ACTIVIDADES: PLANTILLAS POR TIPO
+================================================================
+
+3.1 ACTIVIDAD 1 - FORO (siempre)
+   Técnicas por defecto: 42 Foro + 1 técnica gráfica (81 Mapa conceptual, 4 Mapa mental, 76 Cuadro
+   comparativo, 80 Línea de tiempo, 78 Diagrama de flujo, 77 Cuadro sinóptico) + 8 Resumen.
+   Entregable: Imagen (producto gráfico) + Participación en Foro.
+   Estructura:
+     PRIMER MOMENTO: producto gráfico con nodo/eje central = título de la unidad, 3 niveles
+       (temas > subtemas > palabras clave sobre 4 aspectos propios de la materia) + resumen de una
+       cuartilla que responda 4 preguntas detonantes + conclusión de media cuartilla + citas APA 7.
+     SEGUNDO MOMENTO: retroalimentar al menos a 2 compañeros (saludo, aportación, despedida, información
+       nueva, puntos positivos, fuentes).
+   Rúbrica modelo (100): producto gráfico 42 | resumen 28 (4 x 7) | conclusión 10 | retroalimentación 20.
+   Plantilla de FINALIDAD: "La finalidad de la actividad es reconocer/analizar [temas de la unidad]."
+
+3.2 ACTIVIDAD 2 - DOCUMENTO PDF (siempre)
+   Técnica: una de nivel Explicar o Aplicar (afiche, cartel, infografía, informe, reporte de lectura,
+   cuestionario, entrevista, taller, glosario colaborativo, reporte de investigación, ejemplificación...).
+   Estructura del PDF (obligatoria): Portada > Introducción > Desarrollo > Conclusión > Referencias APA 7.
+   Portada: nombre de la universidad, logo, licenciatura, asignatura, grupo, unidad, nombre de la
+   actividad, nombre del alumno, matrícula, fecha de entrega.
+   Rúbrica modelo (100): portada/identificación 5 | introducción 10 | desarrollo 55 a 60 (dividido por
+   cada requisito de la técnica) | conclusión 10 a 15 | referencias APA 7 y citas 10 | forma y ortografía
+   (sanción hasta 10 puntos según nota importante).
+   Si el desarrollo es visual (afiche, tríptico, infografía), la portada, introducción, conclusión y
+   referencias se integran en el mismo PDF.
+
+3.3 EVIDENCIA DE APRENDIZAJE (EA)
+   Técnica: nivel Aplicar o Analizar (66 Estudio de caso por defecto; alternativas: 71 Juego de negocios,
+   72 Mapeo de procesos, 59 Análisis de hechos, 68 Gráfico estadístico, 65 Discusión de gabinete).
+   Estructura: Portada > Introducción (1/2 cuartilla) > Desarrollo (caso + tablas/herramienta +
+   preguntas de análisis a-f, 1/2 cuartilla cada una) > Conclusión (1/2 cuartilla) > Referencias APA 7.
+   Rúbrica modelo (100): herramienta/tablas 40 | análisis del caso 50 (5-9 por pregunta) | conclusión 10.
+   Caso: persona o empresa ficticia con datos para trabajar (registro, estados financieros, indicadores).
+
+3.4 AUTORREFLEXIÓN (ATR)
+   Técnica: 16 Autoexplicación. Documento en PDF.
+   Estructura: Portada > Introducción (1/2 cuartilla) > Desarrollo (incisos a, b, c; media a una
+   cuartilla cada uno) > Conclusión (1/2 cuartilla) > Referencias APA 7.
+   Inciso a) SIEMPRE retoma una retroalimentación dada en el Foro (A1), con captura de pantalla, e
+   incluye: idea principal retroalimentada; información nueva que agregaría; por qué mejora la
+   retroalimentación original.
+   Incisos b) y c): reflexiones profesionales sobre temas clave (riesgos/buenas prácticas; diferencias
+   entre conceptos; criterios antes de recomendar o rechazar).
+   Rúbrica modelo (100): retro previa con captura 20 | reflexión b 35 | reflexión c 35 | conclusión 10
+   (la conclusión pide tema más importante, dificultades y aplicación cotidiana y profesional).
+
+================================================================
+4. ROTACIÓN DE TÉCNICAS Y NIVEL TAXONÓMICO POR MÓDULO
+================================================================
+Niveles (Anderson y Krathwohl): 1 Recordar | 2 Explicar | 3 Aplicar | 4 Analizar | 5 Sintetizar | 6 Construir.
+
+   Módulo 1 - Formación básica (semestres 1-2):      predominan niveles 1-3 (con A1 en nivel 5).
+   Módulo 2 - Formación disciplinar (semestres 3-4): niveles 2-4.
+   Módulo 3 - Formación disciplinar (semestres 5-6): niveles 3-5.
+   Módulo 4 - Formación profesional (semestres 7-8): niveles 4-6 (proyectos, simulaciones, planes).
+
+Progresión dentro de las 4 unidades de una asignatura:
+   Unidad 1: bases conceptuales (niveles 1-3).
+   Unidad 2: aplicación (niveles 3-4).
+   Unidad 3: análisis y comparación (niveles 4-5).
+   Unidad 4: integración y propuesta (niveles 5-6).
+Regla: no repetir la misma técnica en A2 y EA de la misma unidad, ni la misma técnica gráfica de A1 en
+las 4 unidades seguidas; rotar al menos 2 técnicas distintas por asignatura.
+
+Técnicas sugeridas para PyME (por nivel):
+   Explicar:   14 Artículo, 17 Cartel, 25 Informe, 27 Monografía, 28 Reporte de investigación,
+               30 Reseña, 22 Glosario colaborativo, 15 Atributos.
+   Aplicar:    32 Cuestionario, 39 Entrevista, 41 Examen práctico, 45 Juego de roles, 56 Taller,
+               57 Trabajo cooperativo, 46 Medios sociales.
+   Analizar:   66 Estudio de casos, 71 Juego de negocios, 72 Mapeo de procesos, 68 Gráfico estadístico,
+               64 Diagrama de Venn, 59 Análisis de hechos.
+   Sintetizar: 76 Cuadro comparativo, 78 Diagrama de flujo, 81 Mapa conceptual, 80 Línea de tiempo,
+               88 Videocápsula.
+   Construir:  96 Proyectos colaborativos, 99 Simulación, 94 Portafolio de evidencias digital,
+               90 Ensayo, 97 Reportaje, 100 Visitas guiadas.
+
+================================================================
+5. CÓMO CAMBIA EL "DESARROLLO" SEGÚN LA TÉCNICA (dentro del PDF con portada/intro/conclusión/refs)
+================================================================
+   Mapa mental / conceptual   -> Desarrollo = imagen del mapa (nodo central, niveles, conectores) +
+                                  explicación breve de las relaciones principales.
+   Estudio de caso            -> Desarrollo = lectura del caso + tablas de trabajo + respuestas a las
+                                  preguntas de análisis + propuesta de solución.
+   Afiche / cartel / tríptico -> Desarrollo = diseño visual con título, secciones, imágenes y texto
+                                  conciso; el PDF conserva portada, intro, conclusión y referencias.
+   Cuadro comparativo         -> Desarrollo = tabla con criterios definidos + párrafo de análisis.
+   Línea de tiempo            -> Desarrollo = línea con hitos y breve descripción de cada uno.
+   Diagrama de flujo / mapeo  -> Desarrollo = diagrama con simbología estándar + descripción de pasos,
+                                  responsables y cuellos de botella.
+   Ensayo                     -> Desarrollo = tesis, argumentos (con citas), contraargumento.
+   Informe / reporte          -> Desarrollo = antecedentes, método, hallazgos, discusión.
+   Entrevista / cuestionario  -> Desarrollo = instrumento aplicado, evidencias, análisis de resultados.
+   Gráfico estadístico        -> Desarrollo = datos, gráficos, interpretación.
+   Juego de roles / simulación-> Desarrollo = guion/escenario, decisiones tomadas, resultados, lecciones.
+   Proyecto colaborativo      -> Desarrollo = plan de trabajo, avances, producto, evidencias de equipo.
+   Autoexplicación            -> Desarrollo = incisos reflexivos con argumentos propios y citas.
+   Videocápsula               -> Desarrollo = guion + enlace al video + resumen del contenido.
+
+================================================================
+6. PLANTILLA DEL CONTENIDO DE UNIDAD (PDF, DOCX y TXT)
+================================================================
+   Extensión: 25 a 40 páginas por unidad (según complejidad).
+   Orden: Portada > Portadilla > Índice > Presentación (+ Figura 1: estructura de la unidad) >
+          Competencia específica > Logros > Desarrollo temático (3 temas, cada uno con 1 subtema y
+          varios incisos) > Cierre de la unidad > Para saber más (2-5 recursos) > Nomenclatura para la
+          entrega de actividades > Fuentes de consulta (Básicas y Complementarias, APA 7).
+   Elementos por tema (mínimo):
+     - Definición y marco conceptual.
+     - Clasificación o componentes.
+     - Ejemplo aplicado a PyME (empresa mexicana real o caso claramente ficticio y rotulado como tal).
+     - 1 figura o tabla por inciso importante, con título y fuente.
+     - Normativa o marco regulatorio aplicable en México cuando exista (SAT, LFT, IMSS, LGSM, etc.),
+       verificada y con año de vigencia.
+     - Cierre del subtema: implicación para el gestor/administrador de PyME.
+   Voz: 2.ª persona al estudiante ("estudiarás", "revisarás"), registro académico claro.
+   Cierre de la unidad: recapitula cada tema y enlaza con la unidad siguiente.
+   Fuentes: mínimo 6 básicas y 3 complementarias por unidad; priorizar libros, artículos arbitrados,
+   normas oficiales, INEGI, Secretaría de Economía, SAT, IMSS, OCDE, CEPAL, Banco Mundial;
+   publicadas en los últimos 10 años salvo clásicos. No inventar referencias: si no se puede verificar
+   una fuente, no se cita.
+
+================================================================
+7. OBSERVACIONES PEDAGÓGICAS ESTRUCTURALES (lo que hace que el modelo funcione)
+================================================================
+O1. ALINEACIÓN CONSTRUCTIVA: competencia general > competencia específica > logros > contenido >
+    actividades > instrumento. Cada logro debe poder evidenciarse en al menos una actividad.
+O2. PROGRESIÓN COGNITIVA INTRA-UNIDAD: A1 sintetiza (mapa/resumen), A2 explica/aplica, EA analiza/aplica
+    con caso, ATR evalúa el propio aprendizaje (metacognición).
+O3. DOBLE MOMENTO DEL FORO: producción individual + interacción entre pares. Obliga a dos
+    participaciones en días distintos y alimenta la ATR (inciso a).
+O4. EVALUACIÓN TRANSPARENTE: criterios medibles, puntaje por criterio, columna de autoverificación y
+    sanciones explícitas por forma, extemporaneidad e integridad académica.
+O5. ESTRUCTURA DOCUMENTAL ESTABLE: portada > introducción > desarrollo > conclusión > referencias en
+    todo PDF; reduce la carga cognitiva de forma y deja la energía en el fondo.
+O6. EXTENSIONES EXPLÍCITAS: "una cuartilla", "media cuartilla", "media a una cuartilla". Evitar
+    consignas abiertas como "amplio" sin medida.
+O7. INTEGRIDAD ACADÉMICA: prohibición de IA generativa en productos individuales, nomenclatura estándar
+    de archivo, citas APA obligatorias.
+O8. CONTEXTUALIZACIÓN: casos y ejemplos mexicanos, de PyME, con cifras verificables (INEGI, Secretaría de
+    Economía). El caso del estudiante debe permitir cálculo o decisión, no solo descripción.
+O9. HERRAMIENTAS PROFESIONALES: cada unidad pide usar una herramienta o fuente propia de la disciplina
+    (en el ejemplo: SMAE). En PyME: catálogos y tablas oficiales, formatos SAT, plantillas de plan de
+    negocios, hojas de cálculo, indicadores financieros.
+O10. EQUILIBRIO DE CARGA: máximo 4 entregables por unidad en ~10 días; fechas separadas por 3 días.
+O11. COHERENCIA TÉCNICA-PRODUCTO: la técnica citada debe coincidir con el producto (el ejemplo citó
+     "12 Afiche" y pidió tríptico; evitarlo o aclararlo como "afiche en formato tríptico").
+O12. VIGENCIA Y VERACIDAD: no citar datos sin fecha; unificar ediciones de las fuentes entre el
+     contenido y las actividades.
+O13. LENGUAJE INCLUSIVO Y RESPETUOSO en foros y retroalimentación (se evalúa apertura y asertividad).
+O14. EVITAR en el contenido y planes: erratas, absolutos sin cita, fuentes con fecha incoherente,
+     citas largas sin formato APA, figuras sin fuente.
+
+================================================================
+8. ADAPTACIÓN A LA LICENCIATURA EN GESTIÓN Y ADMINISTRACIÓN DE PyME
+================================================================
+   - Sustituir el "Sistema Mexicano de Alimentos Equivalentes" por el instrumento propio de cada
+     materia (p. ej. catálogo de cuentas, estados financieros, matriz FODA, canvas, NIF, Código Fiscal,
+     LFT, LGSM, indicadores de INEGI/DENUE).
+   - Casos tipo: panadería, tienda de abarrotes, taller mecánico, despacho contable, restaurante,
+     maquiladora, tienda en línea, empresa familiar, startup de servicios. Datos ficticios rotulados.
+   - Productos finales sugeridos por módulo:
+       M1: informes, glosarios, mapas, ejercicios de cálculo, ensayos cortos.
+       M2: estudios de mercado, análisis financieros, manuales, mapas de procesos, casos de costos.
+       M3: auditorías simuladas, planes de logística, estrategias de venta, consultoría y financiamiento.
+       M4: plan de negocios, formulación y evaluación de proyectos, plan de exportación, proyecto terminal.
+   - Proyecto Terminal I y II: unidades que integran un solo proyecto a lo largo de las 4 unidades
+     (diagnóstico > diseño > implementación simulada > evaluación y defensa).
+
+================================================================
+9. REGISTRO DE LAS 46 ASIGNATURAS (fuente: mapa curricular) - COMPLETAR 4 UNIDADES POR CADA UNA
+================================================================
+Formato: clave | créditos | asignatura | Unidades 1-4: [por definir; proponer y validar con el usuario]
+
+MÓDULO 1 - FORMACIÓN BÁSICA
+ Semestre 1
+   07141101 | 6.5 | Estadística básica
+   07141102 | 6.5 | Contexto socioeconómico de México
+   07141103 | 6.5 | Fundamentos de investigación
+   07141104 | 6.5 | Desarrollo humano
+   07141105 | 6.5 | Fundamentos de administración
+   07141106 | 6.5 | Introducción a la contabilidad
+ Semestre 2
+   07141207 | 6.5 | Matemáticas administrativas
+   07141208 | 6.5 | Comportamiento organizacional
+   07141209 | 6.5 | Microeconomía
+   07141210 | 6.5 | Fundamentos de mercadotecnia
+   07141211 | 6.5 | Ética
+   07141212 | 6.5 | Introducción al derecho
+MÓDULO 2 - FORMACIÓN DISCIPLINAR
+ Semestre 3
+   07142313 | 6 | Administración activa
+   07142314 | 6 | Matemáticas financieras
+   07142315 | 6 | Macroeconomía
+   07142316 | 6 | Metodología de la investigación
+   07142317 | 6 | Administración del capital humano
+   07142318 | 6 | Normatividad laboral
+ Semestre 4
+   07142419 | 6 | Contabilidad financiera
+   07142420 | 6 | Estudios de mercado
+   07142421 | 6 | Planeación estratégica
+   07142422 | 6 | Análisis e interpretación financiera
+   07142423 | 6 | Contabilidad de costos
+   07142424 | 6 | Normatividad corporativa
+MÓDULO 3 - FORMACIÓN DISCIPLINAR
+ Semestre 5
+   07143525 | 6 | Auditoría administrativa
+   07143526 | 6 | Desarrollo sustentable
+   07143527 | 6 | Canales de venta
+   07143528 | 6 | Habilidades directivas
+   07143529 | 6 | Administración de la producción
+   07143530 | 6 | Normatividad fiscal
+ Semestre 6
+   07143631 | 6 | Planeación de la logística
+   07143632 | 6 | Negociación empresarial
+   07143633 | 6 | Calidad en procesos
+   07143634 | 6 | Tecnologías de la información y las comunicaciones
+   07143635 | 6 | Consultoría y gestión de financiamiento
+   07143636 | 6 | Inteligencia de negocios
+MÓDULO 4 - FORMACIÓN PROFESIONAL
+ Semestre 7
+   07144737 | 6 | Desarrollo e innovación de productos
+   07144738 | 6 | Responsabilidad social y ética empresarial
+   07144739 | 6 | Franquicias
+   07144740 | 6 | Cultura empresarial
+   07144741 | 5 | Proyecto Terminal I
+ Semestre 8
+   07144842 | 6 | Formulación y evaluación de proyectos
+   07144843 | 6 | Comercio internacional y plan de exportación
+   07144844 | 6 | Plan de negocios
+   07144845 | 6 | Creatividad e innovación empresarial
+   07144846 | 5 | Proyecto Terminal II
+
+================================================================
+10. FLUJO DE TRABAJO POR UNIDAD (checklist para el modelo)
+================================================================
+   1. Tomar la asignatura y número de unidad del registro (sección 9).
+   2. Redactar/validar: competencia general (fija por asignatura), título de unidad, competencia
+      específica, 3 logros, contenido N.1 a N.3.1.
+   3. Elegir técnicas por actividad aplicando secciones 3, 4 y 5 (A1 Foro obligatorio; A2 en PDF).
+   4. Redactar las 4 actividades con indicaciones numeradas, material de apoyo APA 7 verificable e
+      instrumento de 100 puntos alineado a las indicaciones.
+   5. Armar la planificación completa con la plantilla de la sección 2 y el texto fijo de nota importante
+      y nomenclatura.
+   6. Redactar el contenido de unidad con la plantilla de la sección 6 (competencia y logros idénticos).
+   7. Verificar: suma de puntajes = 100 en cada instrumento; alineación logros-actividades; fechas con
+      separación de 3 días; ausencia de erratas; referencias reales y con APA 7.
+   8. Exportar: Planificacion_[SIGLAS]_U[N] y Contenido_[SIGLAS]_U[N] en PDF, DOCX y TXT.
+   9. Marcar la unidad como completada en el registro y continuar con la siguiente.
+   Orden recomendado de producción: asignatura por asignatura (4 unidades), de semestre 1 a semestre 8.
+
+================================================================
+11. PROMPT MAESTRO (copiar y pegar al modelo de IA)
+================================================================
+"Actúa como diseñador instruccional universitario de la UnADM. Genera la PLANIFICACIÓN y el CONTENIDO
+de la Unidad [N] de la asignatura [NOMBRE] de la Licenciatura en Gestión y Administración de PyME.
+Sigue estrictamente la 'Guía Didáctica y Pedagógica' y el archivo de estructura textual.
+Reglas: 4 actividades (A1 Foro, A2 PDF con portada-introducción-desarrollo-conclusión-referencias, EA,
+ATR); técnicas de la lista de 100 con número y nombre; instrumentos de 100 puntos con autoverificación;
+referencias reales en APA 7; contexto de PyME mexicanas; nota importante y nomenclatura de archivos.
+Entrega: planificación (15-20 pp.) y contenido (25-40 pp.) en texto estructurado listo para convertir a
+PDF, DOCX y TXT. Al final lista las comprobaciones de la sección 10."

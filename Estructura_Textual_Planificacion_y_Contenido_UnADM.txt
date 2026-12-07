@@ -1,0 +1,331 @@
+ESTRUCTURA TEXTUAL DE LOS DOCUMENTOS DE UNIDAD (UnADM / SEP)
+Documentos analizados (ejemplo: Licenciatura en Nutrición Aplicada, asignatura Bromatología y técnicas culinarias, Unidad 3):
+  DOCUMENTO 1 = PLANIFICACIÓN de la unidad (19 páginas)
+  DOCUMENTO 2 = CONTENIDO de la unidad / "Programa desarrollado" (36 páginas)
+Este archivo transcribe los textos fijos (plantillas) y el esqueleto de ambos documentos.
+Los textos propios de la materia de ejemplo se marcan como [EJEMPLO] y se transcriben o resumen solo como modelo.
+================================================================
+
+################################################################
+PARTE A. DOCUMENTO 1: PLANIFICACIÓN DE LA UNIDAD
+################################################################
+
+A.1 ENCABEZADO (tabla de 2 columnas, pág. 1)
+----------------------------------------------------------------
+Columna izquierda: logo EDUCACIÓN (Secretaría de Educación Pública) + logo UnADM.
+Columna derecha:
+   Planificación
+   Licenciatura: [NOMBRE DE LA LICENCIATURA]
+   Asignatura: [NOMBRE DE LA ASIGNATURA]
+[EJEMPLO] Licenciatura: NUTRICIÓN APLICADA / Asignatura: BROMATOLOGÍA Y TÉCNICAS CULINARIAS
+
+A.2 BLOQUES DE LA PÁGINA 1 (tabla de una columna, en este orden)
+----------------------------------------------------------------
+BLOQUE 1 - "Competencia general de la asignatura:"
+   Texto: una sola oración con verbo en 3.ª persona (Analiza...), objeto de estudio, medio/herramienta
+   ("mediante...") y finalidad ("para...").
+   [EJEMPLO] "Analiza las propiedades bromatológicas de los alimentos mediante el Sistema Mexicano de
+   Alimentos Equivalentes para la aplicación de técnicas culinarias de acuerdo con las condiciones
+   fisiológicas de los comensales."
+
+BLOQUE 2 - Título de la unidad (centrado, en rojo, negritas)
+   "Unidad [N]. [Título de la unidad]"
+   [EJEMPLO] "Unidad 3. Propiedades bromatológicas de los alimentos 3"
+
+BLOQUE 3 - "Competencia específica:"
+   Una oración: verbo + objeto + "al revisar..." + "para conocer/lograr...".
+   [EJEMPLO] "Distingue el grupo de grasas, azúcares, bebidas alcohólicas, así como alimentos funcionales
+   y transgénicos al revisar su composición y aporte calórico para conocer su influencia en la salud
+   del individuo."
+
+BLOQUE 4 - "Logros:" (3 viñetas, verbos en 3.ª persona, progresión Reconoce > Diferencia > Identifica)
+   • Reconoce el grupo de ... [objetos de la unidad]
+   • Diferencia la composición, aporte calórico y clasificación de ...
+   • Identifica la influencia de ... en [ámbito profesional/salud/organización]
+
+BLOQUE 5 - "Contenido:" (numeración decimal; coincide con el índice del documento de contenido)
+   3.1 [Tema 1]
+       3.1.1 [Subtema]
+   3.2 [Tema 2]
+       3.2.1 [Subtema]
+   3.3 [Tema 3]
+       3.3.1 [Subtema]
+
+BLOQUE 6 - "Secuencia del trabajo:" (10 pasos, verbo inicial en negritas)
+   1. Leer la competencia general y la competencia especifica de la unidad.
+   2. Leer los contenidos de unidad [N]
+   3. Revisar la planeación de la unidad [N].
+   4. Leer y en su caso, participar en el Foro de Dudas de forma permanente
+   5. Revisar materiales y recursos (tanto los de los contenidos como los propuestos por el docente)
+   6. Participar en los Foros
+   7. Elaborar y enviar Actividad 1. Foro. [Nombre del foro]
+   8. Elaborar y enviar Actividad 2. [Nombre de la actividad 2]
+   9. Elaborar y enviar la Evidencia de aprendizaje. [Nombre de la evidencia]
+   10. Elaborar y enviar las Autorreflexiones [N]
+   [EJEMPLO] 7. Actividad 1. Foro. Otros alimentos y bebidas | 8. Actividad 2. Aporte calórico del grupo III
+   de alimentos | 9. Evidencia de aprendizaje. Compendio de grupos de alimentos III | 10. Autorreflexiones 3
+
+A.3 FICHA DE CADA ACTIVIDAD (una por cada una de las 4 actividades; cada una inicia en página nueva)
+----------------------------------------------------------------
+Estructura fija, en este orden:
+
+   ACTIVIDAD: [Nombre]                         FECHA LÍMITE DE ENTREGA: [día y mes]
+   FINALIDAD: "La finalidad de la actividad es [verbo en infinitivo + objeto de la unidad]."
+   TECNICA DIDÁCTICA (100 TÉCNICAS DE ENSEÑANZA Y APRENDIZAJE):  [No. y nombre de la técnica]
+   ENTREGABLE: [Formato: Imagen / Participación en Foro / Documento en PDF]
+   INDICACIONES: [pasos numerados]
+   MATERIAL DE APOYO: [referencias APA con enlace]
+   INSTRUMENTO DE EVALUACIÓN: [tabla]
+   Calificación total: 100 puntos
+   Nota importante: [texto fijo, ver A.6]
+
+A.3.1 ACTIVIDAD 1 - FORO (ejemplo transcrito)
+   ACTIVIDAD: Actividad. 1. Foro. Otros alimentos y bebidas | FECHA LÍMITE: 05 de noviembre
+   FINALIDAD: "La finalidad de la actividad es reconocer los alimentos del Grupo III: las grasas, azúcares
+   y bebidas alcohólicas, alimentos funcionales y transgénicos."
+   TÉCNICAS: 81. Mapa conceptual | 8. Resumen | 42. Foro
+   ENTREGABLE: Imagen / Participación en Foro
+   INDICACIONES (fórmula de dos momentos):
+     "Este foro está dividido en dos momentos, por lo que deberás participar al menos en dos ocasiones
+     diferentes."
+     PRIMER MOMENTO: [técnica gráfica]
+       1. Lee el contenido de la unidad [N]. [Título], en materiales de apoyo de la Biblioteca Digital y
+          sitios de información confiable, e identifica la información relevante de [temas].
+       2. Elabora un [mapa conceptual] cuyo nodo central será [Título de la unidad].
+          a) Primer nivel: ramas principales (los grupos/temas de la unidad).
+          b) Segundo nivel: subgrupos o categorías.
+          c) Tercer nivel: palabra clave o frases breves sobre: Composición general / Característica
+             distintiva / Función general / Un ejemplo representativo.
+          "Para unir los nodos utiliza conectores breves como: se clasifica en, incluye, se caracteriza
+          por, aporta, contiene, se obtiene de, se reconoce por, etc."
+          "IMPORTANTE: El producto solicitado es un mapa conceptual, por lo que debe mostrar jerarquía,
+          relaciones claras entre los conceptos y conectores que muestren la relación directa entre los
+          grupos de alimentos estudiados. Bajo ninguna circunstancia puedes utilizar IA generativa para
+          la elaboración del mapa."
+       3. Publica en el foro tu mapa en formato de imagen y acompáñalo de un resumen (extensión una
+          cuartilla) que integre las preguntas detonantes a), b), c), d) [4 preguntas sobre los temas].
+       4. "Al final de tu resumen, redacta una conclusión..." (extensión media cuartilla): aspectos más
+          importantes, aprendizajes y reflexiones personales.
+       5. "Incluye las citas y referencias en formato APA 7ª edición."
+     SEGUNDO MOMENTO: Retroalimentación
+       6. "Revisa y retroalimenta de manera constructiva la participación de al menos dos de tus
+          compañeros, realiza recomendaciones y puntos a reflexionar, a fin de enriquecer su aportación.
+          Tu retroalimentación debe ser respetuosa, oportuna y estar basada en fuentes de información
+          confiables."
+          En tu retroalimentación, considera lo siguiente:
+          i. Saludo inicial.
+          ii. Aportación.
+          iii. Despedida.
+          iv. Aporta información nueva y puntos a reflexionar.
+          v. Resalta los puntos positivos de la participación a retroalimentar. Realiza participaciones
+             claras, mostrando apertura a nuevos comentarios, evitando prejuicios y procurando ser
+             asertivo(a).
+     CONSIDERACIONES GENERALES (texto fijo):
+       Seguimiento de la línea de discusión.
+       • Aportas nuevas ideas a la discusión y estableces conexiones con profundidad y detalle, para que
+         tus intervenciones se encuentren relacionadas con las ideas expuestas previamente.
+       • Cuida la coherencia con las aportaciones de otros compañeros.
+       Precisión de opiniones.
+       • Aporta citas textuales que reflejan claramente lo que es propio de lo que es citado.
+       • Cita las ideas de los compañeros.
+       • Da información sustancial sobre el tema.
+       De las Intervenciones.
+       • Las aportaciones deben ser precisas, predominando el contenido más que el formato, en cada
+         intervención, profundiza en el tema de discusión.
+       • Utiliza un lenguaje claro, ordenado y respetuoso.
+   MATERIAL DE APOYO: 4 referencias APA (artículos científicos recientes con enlace).
+   INSTRUMENTO (puntaje total 100):
+     PRIMER MOMENTO
+       Mapa conceptual: organización jerárquica clara desde el concepto central ................ 5%
+         Primer nivel (ramas principales) ........................................................ 5%
+         Segundo nivel (subgrupos/categorías) .................................................... 5%
+         Tercer nivel (4 aspectos: composición, característica distintiva, función, ejemplo;
+           5% cada uno) .......................................................................... 20%
+         Conectores relevantes entre nodos ....................................................... 7%
+       Resumen: una fila por pregunta detonante (4 preguntas) ...................... 7% c/u = 28%
+       Conclusión ................................................................................ 10%
+     SEGUNDO MOMENTO
+       Retroalimentación a dos compañeros(as): saludo, aportación, despedida, referencias o fuentes;
+       información nueva y puntos a reflexionar; resalta puntos positivos; claridad y asertividad;
+       intervenciones oportunas; aportaciones dirigidas a la reflexión .......................... 20%
+     (Suma: 5+5+5+20+7+28+10+20 = 100)
+
+A.3.2 ACTIVIDAD 2 (ejemplo transcrito; entregable SIEMPRE en PDF)
+   ACTIVIDAD: Actividad 2. Aporte calórico del grupo III de alimentos | FECHA LÍMITE: 8 de noviembre
+   FINALIDAD: "La finalidad de esta actividad es reconocer la importancia del grupo de las grasas,
+   azúcares, alimentos funcionales y transgénicos, así como sus principales beneficios y efectos."
+   TÉCNICA: 12. Afiche | ENTREGABLE: Documento en PDF
+   INDICACIONES [EJEMPLO resumido]:
+     1. Lee el contenido de la unidad...
+     2. Elige dos alimentos representativos de cada uno de los grupos revisados (5 grupos).
+     3. Por cada alimento identifica: grupo/subgrupo (SMAE), aporte calórico por porción, beneficio o
+        efecto nutricional, diferencias frente al otro alimento del mismo grupo.
+     4. Elabora un tríptico informativo dirigido a la población general (claro, breve, atractivo,
+        académicamente sustentado).
+     5. Elementos: título llamativo; breve introducción; una sección por grupo; texto conciso; imágenes
+        por sección; conclusión comparativa; citas y referencias APA 7.
+     6. Herramientas permitidas: Canva, PowerPoint, Venngage u otra, o a mano con fotos integradas en PDF.
+     "IMPORTANTE: Para la elaboración del tríptico no puedes utilizar en ninguna circunstancia IA
+     generativa, ya que debe ser elaborado 100% por ti."
+   PRODUCTO PARA ENTREGAR (texto fijo reutilizable):
+     • Datos de identificación: nombre de la universidad, logo, carrera, nombre de la asignatura, grupo,
+       nombre de la unidad, nombre de la actividad, nombre del alumno, matrícula y fecha de entrega.
+     • Título. • Introducción. • Desarrollo. • Conclusión: "Es indispensable que las conclusiones sean
+       redactadas con tus propias palabras, demostrando una comprensión conceptual y la capacidad de
+       integrar la información revisada en la actividad. Tu conclusión debe ser concisa y estar bien
+       argumentada acorde al nivel de estudios que estamos atendiendo."
+     • Citas y referencias bibliográficas en formato APA séptima edición.
+     Formato: "Formato libre, pero legible. Archivo en formato PDF. Cuidar las reglas gramaticales y de
+     ortografía."
+     Nomenclatura: "NBTC_U3_A2_XXYZ"
+   INSTRUMENTO (100): requisito de entrega (hecho a mano o con herramienta; sin IA) N/A | título 5% |
+     introducción 10% | sección por grupo 10% | información por grupo 55% (13+14+14+14) |
+     imágenes 10% | conclusión 10%.
+
+A.3.3 EVIDENCIA DE APRENDIZAJE (ejemplo)
+   ACTIVIDAD: Actividad 3. Evidencia de aprendizaje. Compendio de grupos de alimentos III |
+   FECHA LÍMITE: 11 de noviembre
+   FINALIDAD: "...aplicar los conceptos revisados en la unidad 3 para analizar la composición,
+   clasificación, aporte calórico e influencia en la salud de los alimentos que integran el Grupo III..."
+   TÉCNICA: 66. Estudio de caso | ENTREGABLE: Documento en PDF
+   INDICACIONES: 1) lectura de la unidad; 2) "Estudio de caso. Lee cuidadosamente el siguiente caso y
+   analiza el registro de consumo..." [caso: persona ficticia de 24 años, registro de 5 días]; 3) completar
+   tablas del compendio con columnas: Alimento | Cantidad consumida | Clasificación grupo/subgrupo (SMAE) |
+   Cantidad sugerida por Eq. | Equivalentes consumidos | Aporte calórico por Eq. | Aporte calórico total |
+   Composición general | Influencia en la salud ("Agrega las filas que sean necesarias en cada tabla");
+   4) responder 6 preguntas (a-f), media cuartilla por pregunta; 5) conclusión de media cuartilla;
+   6) citas y referencias APA 7.
+   PRODUCTO: documento con portada, introducción (1/2 cuartilla), compendio, análisis del caso,
+   conclusión, citas y referencias APA 7.
+   Formato (texto fijo): "Letra Arial, tamaño 11. Interlineado 1.15. Texto justificado. Hoja blanca, sin
+   márgenes. Archivo en formato PDF. Cuidar las reglas gramaticales y de ortografía."
+   Nomenclatura: "NBTC_U3_EA_XXYZ"
+   INSTRUMENTO (100): compendio 40% (5 tablas x 8%) | análisis del caso 50% (5% + 9% x 5 preguntas) |
+   conclusión 10%.
+
+A.3.4 AUTORREFLEXIÓN (ejemplo)
+   ACTIVIDAD: Autorreflexión U3 | FECHA LÍMITE: 14 de noviembre
+   FINALIDAD: "...reflexionar sobre los aprendizajes adquiridos en la Unidad 3, relacionados con..."
+   TÉCNICA: 16. Autoexplicación | ENTREGABLE: Documento en PDF
+   INDICACIONES: 2) incisos a), b), c) de media a una cuartilla cada uno:
+     a) Retomar una retroalimentación hecha en el Foro, con captura de pantalla, y responder: idea
+        principal retroalimentada; qué información nueva agregaría tras concluir la unidad; por qué
+        complementa o mejora la retroalimentación original.
+     b) Reflexión sobre riesgos/uso adecuado de los temas centrales de la unidad y cómo orientaría a una
+        persona desde su formación profesional.
+     c) Diferencia entre dos conceptos clave de la unidad y qué aspectos revisaría antes de recomendar o
+        rechazar.
+     3) Conclusión (media cuartilla): tema más importante, dificultades encontradas, aplicación cotidiana
+        y profesional. 4) Citas y referencias APA 7.
+     "IMPORTANTE: Tus reflexiones deben ser sólidas, profundas y detalladas; deben demostrar un amplio
+     conocimiento de los temas y las competencias desarrolladas en la unidad 3."
+   PRODUCTO: portada, introducción (1/2 cuartilla), desarrollo, conclusión, citas y referencias APA 7.
+   Nomenclatura: "NBTC_U3_ATR_XXYZ"
+   INSTRUMENTO (100): retro previa con captura 20% | reflexión 1 35% | reflexión 2 35% | conclusión 10%.
+
+A.4 TABLA DEL INSTRUMENTO DE EVALUACIÓN (formato fijo)
+----------------------------------------------------------------
+   Columnas: Criterios de Evaluación | Descripción del Criterio | Puntaje | Autoverificación (para estudiantes)
+   La columna "Autoverificación" queda vacía para que el estudiante marque.
+
+A.5 NOMENCLATURA DE ENTREGA (texto fijo, también aparece en el documento de contenido)
+----------------------------------------------------------------
+   NBTC_U3_A#_XXYZ donde NBTC = siglas de la asignatura, U3 = unidad de conocimiento, A# = número de
+   actividad, XX = primeras letras del nombre, Y = primera letra del apellido paterno, Z = primera letra
+   del apellido materno.
+   A1 = Actividad 1 | A2 = Actividad 2 | EA = Evidencia de Aprendizaje | ATR = Autorreflexiones |
+   AC = Actividad complementaria
+
+A.6 NOTA IMPORTANTE (cierra todas las actividades; texto fijo)
+----------------------------------------------------------------
+   "Nota importante: Se sancionará hasta con 10 puntos máximo, sobre la calificación final de esta
+   actividad, si no cumple con los criterios considerados en el encuadre, como son: estructura y formato,
+   faltas de ortografía, redacción.
+   Se sancionará con 10 puntos máximo por entregas extemporáneas. Las actividades en las que se
+   identifique falta de integridad académica serán evaluadas con 0 (cero)."
+
+################################################################
+PARTE B. DOCUMENTO 2: CONTENIDO DE LA UNIDAD ("Programa desarrollado")
+################################################################
+
+B.1 DISEÑO GENERAL DE PÁGINA
+----------------------------------------------------------------
+   Encabezado (desde pág. 2): banda de color con "U[N]" grande + [Nombre de la asignatura] +
+   [Título de la unidad] + ícono temático.
+   Pie de página: "Universidad Abierta y a Distancia de México | DCSBA" + número de página.
+   (DCSBA = División de Ciencias de la Salud, Biológicas y Ambientales; en Gestión y Administración de
+   PyME se usa la división académica que corresponda.)
+   Letra: Arial; títulos en color institucional; figuras con pie "Figura n. [Título]"; tablas con título
+   "Tabla n. [Título]" y "Fuente:" debajo.
+
+B.2 ORDEN DE PÁGINAS (36 páginas en el ejemplo)
+----------------------------------------------------------------
+   Pág. 1  PORTADA: [Asignatura] / Unidad [N] / [Título de la unidad] / "Programa desarrollado" /
+           Semestre / División académica / logo UnADM.
+   Pág. 2  PORTADILLA DE UNIDAD: título grande + imagen + "Imagen. [leyenda]".
+   Pág. 3  ÍNDICE con números de página:
+           Presentación | Competencia específica | Logros | [N]. Título | [N.1] Tema | [N.1.1] Subtema |
+           ... | Cierre de la unidad | Para saber más | Nomenclatura para la entrega de actividades |
+           Fuentes de consulta
+   Pág. 4-5  PRESENTACIÓN (3-4 párrafos: qué se estudiará, por qué importa, cómo se organiza) +
+           "Figura 1. Estructura de la unidad [N]" (imagen con los apartados).
+   Pág. 6  COMPETENCIA ESPECÍFICA (idéntica a la de la planificación) + LOGROS (3, idénticos).
+   Pág. 7-30  DESARROLLO TEMÁTICO: [N]. Título > [N.1] Tema > [N.1.1] Subtema > incisos a), b), c)...
+           Cada inciso: definición, composición/componentes, clasificación, función, ejemplos, cifras,
+           figura ilustrativa, y cierre de tema con vínculo a la práctica profesional y a México.
+   Pág. 31 CIERRE DE LA UNIDAD (4-5 párrafos que recapitulan cada tema + una frase que enlaza con la
+           formación profesional y la siguiente unidad).
+   Pág. 32-34 PARA SABER MÁS: recursos con ícono (globo = sitio web/video; libro = libro) y referencia APA.
+   Pág. 35 NOMENCLATURA PARA LA ENTREGA DE ACTIVIDADES (texto fijo A.5, ver arriba; antecede la frase:
+           "La elaboración de las actividades estará guiada por tu figura académica, mismo que te
+           indicará, a través de la Planificación de Actividades, la dinámica que tú y tus compañeros(as)
+           llevarán a cabo, así como los envíos que tendrás que realizar.")
+   Pág. 36 FUENTES DE CONSULTA: "Básicas" (libros y manuales) y "Complementarias" (artículos, normas,
+           sitios institucionales), en APA.
+
+B.3 PATRÓN DE REDACCIÓN DEL DESARROLLO (observado en el ejemplo)
+----------------------------------------------------------------
+   • Cada tema abre con una oración que lo ubica ("Existen algunos alimentos que... los cuales se
+     revisarán a continuación.") y enumera el orden de estudio con viñetas ("Iniciarás su estudio por el
+     siguiente orden: — Aceites. — Grasas lácteas...").
+   • Cada inciso incluye: definición > origen/proceso > composición > propiedades > usos > riesgos o
+     recomendaciones > figura.
+   • Incluye al menos una tabla de datos con fuente (Tabla 1 de contenido de alcohol/valor nutricio).
+   • Incluye una cita textual en bloque con atribución (estudio Universitat de Barcelona).
+   • Incluye contexto mexicano y epidemiológico (principal causa de mortalidad, consumo de refrescos).
+   • Incluye marco regulatorio (Reglamentación europea, COFEPRIS) y postura de la profesión
+     ("es nuestra responsabilidad como Nutriólogos orientar a la población...").
+   • Cierre de cada subtema: implicación para el profesional + advertencia de uso moderado/criterio.
+   • Voz: 2.ª persona del singular dirigida al estudiante ("estudiarás", "revisarás").
+
+B.4 ESQUELETO REUTILIZABLE DEL CONTENIDO (con marcadores)
+----------------------------------------------------------------
+   [PORTADA]
+   [PORTADILLA]
+   Índice
+   Presentación
+   Competencia específica
+   Logros
+   [N]. [Título de la unidad]
+     [N.1] [Tema 1]
+       [N.1.1] [Subtema 1]  (incisos a-e, con figuras y tablas)
+     [N.2] [Tema 2]
+       [N.2.1] [Subtema 2]
+     [N.3] [Tema 3]
+       [N.3.1] [Subtema 3]
+   Cierre de la unidad
+   Para saber más
+   Nomenclatura para la entrega de actividades
+   Fuentes de consulta (Básicas / Complementarias)
+
+B.5 ERRORES DETECTADOS EN EL EJEMPLO (NO replicar)
+----------------------------------------------------------------
+   • Erratas: "Gasas lácteas" (Grasas), "termizadas", "sustancias en la formación" (fundamental), "dietas
+     fundamentas".
+   • Fuente con fecha incoherente: "Programa sectorial de salud 2025-2030" citado como (2014).
+   • Mezcla de fuentes de distintas décadas sin indicar vigencia (Sistema Mexicano de Equivalentes 4.ª
+     ed. 2010 en contenido vs. 5.ª ed. 2022 en la actividad).
+   • Afirmaciones absolutas sin cita ("no pudiéndose demostrar ningún riesgo...").
+   • Citas largas en bloque dentro de párrafos sin formato APA 7 (más de 40 palabras sin sangría ni cita).
+   • Técnica 12 (Afiche) pero producto solicitado = tríptico: mantener coherencia entre técnica y producto.
+   • Figuras sin créditos de autor/fuente.
