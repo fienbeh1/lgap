@@ -1,0 +1,14 @@
+Estadística inferencial
+Solución con SPSS
+Se capturaron los datos de la variable gasto en fotocopias (gcopias) del ejemplo 5, en la sección
+vista de datos (Data View) del editor del paquete SPSS (figura 7.9).
+F
+Figura 7.9
+Para obtener una estimación por intervalo debe solicitarse en el menú “Analyze” la rutina de
+cálculo “Compare Means” y, finalmente, la prueba t para una sola muestra (One-Sample T Test).
+Seleccionar la variable de la que se quiere obtener una estimación (gcopias), con un valor de prueba igual a 0 (Test Value 5 0) (figura 7.10).
+F
+Figura 7.10
+Se obtienen los mismos resultados que en Excel.
+F
+Figura 7.11a

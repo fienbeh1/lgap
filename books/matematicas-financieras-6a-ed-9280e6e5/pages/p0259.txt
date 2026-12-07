@@ -1,0 +1,167 @@
+O bien,
+⎥⎥⎥
+F
+P
+v
+v
+it
+⎤
+⎠
+⎟⎟
+⎡
+=
++
+⎛
+⎞
+⎢⎢⎢
+⎝
+⎜⎜
+⎦
+⎣
+La capitalización continua se logra cuando el número de períodos de capitalización
+aumenta de forma indefinida; es decir, cuando m tiende a infinito (
+→∞
+m
+). Si m tiende
+a infinito, entonces v también tiende a infinito. Por lo tanto, el monto compuesto F,
+cuando el interés se capitaliza continuamente, viene dado por:
+v
+it
+v
+it
+v
+it
+⎤
+⎤
+⎤
+⎠
+⎟⎟
+⎡
+⎠
+⎟⎟
+⎡
+⎠
+⎟⎟
+⎡
+F
+P
+v
+P
+v
+P
+v
+lím
+lím
+lím 1
+⎥⎥⎥
+=
++
+⎛
+=
++
+⎛
+⎥⎥⎥
+=
++
+⎛
+⎞
+⎞
+⎞
+⎢⎢⎢
+⎢⎢⎢
+⎥⎥⎥
+→∞
+→∞
+→∞
+⎢⎢⎢
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+v
+v
+v
+⎦
+⎣
+⎦
+⎣
+⎦
+⎣
+v
+, donde e es la base de los logaritmos
+naturales. Consulte el capítulo 1.
+⎠
+⎟⎟
+=
+→∞
+v
+e
+lím 1
+En cálculo se demuestra que
++
+⎛
+⎞
+⎝
+⎜⎜
+v
+Por lo tanto,
+F  P e it
+(6.9)
+La ecuación (6.9) es la fórmula general para obtener el monto compuesto cuando
+el interés se capitaliza continuamente durante t años.
+Usted puede verificar que la ecuación (6.9) y la ecuación (1.2), dada en el capítulo 1,
+es exactamente la misma. Esto significa que las cantidades que crecen exponencialmente se “capitalizan” en forma continua o, de forma inversa, el dinero invertido a
+capitalización continua crece exponencialmente.
+Ejemplo 6.36
+Se invierten $200 000 a una tasa de interés del 20% anual. Calcule el monto compuesto
+después de 3 años si el interés se capitaliza,
+a) trimestralmente,
+b) mensualmente,
+c) semanalmente y
+d) continuamente.
+Solución
+a) En tres años hay 12 períodos de capitalización.
+⎠
+⎟⎟
+=
+F
+200 000 1
+0.20
+$359 171.27
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+b) En tres años hay 36 períodos de capitalización.
+⎠
+⎟⎟
+=
+F
+200 000 1
+0.20
+$362 626.09
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+c) En tres años hay 156 períodos de capitalización.
+⎠
+⎟⎟
+=
+F
+200 000 1
+0.20
+$364 004.59
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Matemáticas financieras

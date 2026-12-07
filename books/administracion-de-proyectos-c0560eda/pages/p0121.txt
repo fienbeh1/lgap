@@ -1,0 +1,47 @@
+Planifi cación del proyecto 97
+Remitiéndonos al caso del desayuno, podemos identifi car que uno de los métodos
+empleados es la receta para cocinar los platillos, principalmente la omelet, mientras que
+el ciclo de vida elegido es el de cascada, porque —como previamente se indica— se tiene
+experiencia cocinando estos platillos y se cuenta con los recursos necesarios para el fi n
+deseado. Secuenciar los pasos del método de acuerdo con el orden establecido en el ciclo
+de vida nos da la estrategia metodológica a seguir.
+En el capítulo 2, inciso 2.4, se presentó la tabla 2.12, en la que se encuentran los ciclos de
+vida y los factores que ayudan a determinar cuál es el más apropiado para el proyecto.
+4.1.3.3 Creación de la EDT
+La EDT es un gráfi co jerárquico en el que se plasman las etapas de la metodología a seguir
+en el proyecto, con un desglose de sus actividades hasta un nivel conveniente que líneas
+abajo se explicitará.
+La EDT se construye a partir de los entregables y la metodología detallados en el Enunciado del alcance, y las actividades a realizar se descomponen en tareas más sencillas.
+Incluye todo el trabajo a efectuar durante la ejecución del proyecto.
+Los principios en que se basa la técnica de la EDT son:
+•
+Divida y vencerá, ante un problema
+complejo.
+Desglose las actividades para tener
+un mejor entendimiento y control
+sobre ellas.
+Tome del Enunciado del alcance la
+metodología y los productos a entregar para construir la EDT.
+La EDT constituye un depósito de conocimiento metodológico donde se
+podrán ir acumulando experiencias
+en el futuro.
+•
+•
+•
+Para crear la EDT se sugiere seguir el procedimiento que a continuación se presenta, el cual
+ha sido tomado del libro Cómo construir una EDT.
+1. Inserte el entregable más importante de este proyecto en el nivel tope de la EDT con
+el número 1.0.
+2. Identifique las etapas de la metodología de su proyecto y los productos a entregar
+en cada una de ellas. Asigne el entregable de cada etapa en el segundo nivel con los
+números 1.1, 1.2, 1.3, y así sucesivamente.
+3. Para cada entregable, identifique los grupos de tareas o subetapas que resumen
+de manera lógica las actividades supeditadas. Entonces coloque estos grupos en
+el tercer nivel con la numeración correspondiente. Por ejemplo, si los grupos de
+tareas son del entregable 1.1, sus numeraciones serían 1.1.1, 1.1.2, 1.1.3, y así sucesivamente.
+4. Para los niveles faltantes, repita el paso 3 hasta un nivel suficientemente pequeño y
+manejable de manera que las tareas puedan ser realizadas por el equipo de trabajo
+con un grado de control suficiente. Defina las actividades hasta el punto en que los
+componentes o actividades sean rápidamente entendidos por quienes realizarán el
+trabajo.
+Para responder la pregunta sobre a qué nivel de detalle se debe desglosar la EDT, se ofrecen las siguientes pistas.

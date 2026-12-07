@@ -1,0 +1,40 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+14. Kevin Horn es el gerente nacional de ventas de National Textbooks, Inc. Cuenta con un personal
+de ventas conformado por 40 personas, las cuales hacen visitas a profesores universitarios en
+todo Estados Unidos. Cada sábado por la mañana solicita a su personal que le envíe un informe,
+que debe incluir, entre otras cosas, la cantidad de profesores que visitaron la semana anterior. En
+la lista de abajo, en orden de menor a mayor, aparece la cantidad de visitas de la semana pasada.
+a) Determine la cantidad mediana de visitas.
+b) Determine el primer y tercer cuartiles.
+c) Determine el primero y el noveno deciles.
+d ) Determine el 33o. percentil.
+Diagramas de caja
+Un diagrama de caja es una representación gráfica, basada en cuartiles, que ayuda a presentar un conjunto de datos. Para construir un diagrama de caja, sólo necesita cinco estadísticos:
+el valor mínimo, Q1 (primer cuartil), la mediana, Q3 (tercer cuartil) y el valor máximo. Un ejemplo ayudará a explicarlo.
+OA4 Construir e interpretar
+diagramas de caja.
+Ejemplo
+Alexander’s Pizza ofrece entregas gratuitas de pizza a 15 millas a la redonda. Alex, el propietario, desea información relacionada con el tiempo de entrega. ¿Cuánto tiempo tarda una
+entrega típica? ¿En qué margen de tiempo deben completarse la mayoría de las entregas? En
+el caso de una muestra de 20 entregas, Alex recopiló la siguiente información:
+Valor mínimo = 13 minutos
+Q1 = 15 minutos
+Mediana = 18 minutos
+Q3 = 22 minutos
+Valor máximo = 30 minutos
+Elabore un diagrama de caja de los tiempos de entrega. ¿Qué conclusiones deduce sobre los
+tiempos de entrega?
+Solución
+El primer paso para elaborar un diagrama de caja consiste en crear una escala adecuada a lo
+largo del eje horizontal. Luego, se debe dibujar una caja que inicie en Q1 (15 minutos) y termine en Q3 (22 minutos). Dentro de la caja trazamos una línea vertical para representar a la mediana (18 minutos). Por último, prolongamos líneas horizontales a partir de la caja dirigidas al valor
+mínimo (13 minutos) y al valor máximo (30 minutos). Estas líneas horizontales que salen de la
+caja, a veces reciben el nombre de bigotes, en virtud de que se asemejan a los bigotes de un
+gato.
+Valor
+máximo
+Valor
+mínimo
+Mediana
+Q1
+Q3
+Minutos

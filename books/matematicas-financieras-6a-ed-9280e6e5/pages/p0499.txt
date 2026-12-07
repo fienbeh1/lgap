@@ -1,0 +1,21 @@
+Al dar clic en aceptar, el resultado se muestra en la celda D4. Vea la figura 11.4.
+Figura 11.4
+■
+Ejemplo 2
+Elabore la tabla de depreciación para el ejemplo 1.
+Solución
+La siguiente tabla muestra las celdas y las fórmulas que deben insertarse para poder
+elaborar la tabla de depreciación.
+Celda
+Fórmula
+B9
+=($A$4-$B$4)/10
+C9
+=B9*A9
+D9
+=$A$4-C9
+Una vez introducidas las fórmulas, éstas se copian a lo largo de las columnas utilizando el controlador de relleno. En la figura 11.5 se muestra la tabla de depreciación.
+Figura 11.5
+■
+Matemáticas financieras
+Matemáticas financieras

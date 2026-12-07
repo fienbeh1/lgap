@@ -1,0 +1,67 @@
+Prueba tO@Q@DKBNDƥBHDMSDCDBNQQDK@BH®MRHLOKD
+β
+E
+b
+H
+(9.31)
+S
+t
+b
+donde:
+Et 5 error estándar del coeficiente de correlación
+b 5 pendiente de la recta ajustada
+bH0 5 pendiente real hipotética para la población
+En este problema el tamaño de la muestra es de ocho patrullas, y por ser una muestra pequeña la
+prueba se construye con base en una distribución de probabilidad t, con n 2 2 grados de libertad.
+Como ya se conoce el valor del error estándar de estimación Se 5 879.20, solo se sustituyen
+valores en la ecuación (9.30), con la que se obtiene el valor del error estándar del coeficiente de
+regresión:
+( )
+879.2
+879.2
+8(16)
+879.2
+879.2
+3.464
+253.8
+S
+Se
+b
+n
+∑
+8 4
+x
+nx
+i
+i
+A continuación se calcula el valor estandarizado de b utilizando la ecuación (9.30):
+2b
+5 2
+253.8
+0.18518
+E
+b
+H
+S
+t
+b
+La hipótesis se probará con 10% de nivel de significancia.
+Al tener ocho patrullas en la muestra, el número de grados de libertad es de seis (n 2 2 5 8 2
+2 5 6).
+Con este valor se consulta el cuadro de la distribución t, o mediante la función inversa de t en
+Excel se obtiene el valor de prueba:
+t6,0.10 5 1.9432
+Como lo que interesa es saber si la pendiente de la recta de regresión de la muestra (b) es significativamente diferente de la pendiente hipotética de la recta de regresión de la población (b1), y
+dado que se trata de una prueba de dos colas, los valores críticos serán:
+21.943 y 11.943
+Por tanto, el coeficiente de regresión estandarizado (Et 5 20.18518) está dentro de la región de
+aceptación en la prueba de hipótesis (figura 9.44).
+Al no existir una diferencia considerable entre b y 1 620, se puede suponer que bH0 no ha cambiado su valor histórico; por tanto, se acepta la hipótesis nula.
+Como b es un estimador puntual de bH0, entonces se puede construir un intervalo de confianza
+para el valor de bH0 de la siguiente forma:
+Límite superior
+b 1 t(Sb) 5 1 573 1 (1.943)(253.80) 5 2 066.13
+Límite inferior
+b 2 t(Sb) 5 1 573 2 (1.943)(253.80) 5 1 079.87
+Entonces se tiene 90% de certeza de que el valor verdadero de bH0 se encuentra entre 1 079.87
+y 2 066.13.

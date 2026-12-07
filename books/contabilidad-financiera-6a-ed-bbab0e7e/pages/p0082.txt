@@ -1,0 +1,62 @@
+Efecto de las operaciones de negocios en la ecuación contable básica
+Transacción 1: aportación de los dueños
+Rodrigo Santos y Andrea Montalvo han decidido emprender un negocio dedicado a ofrecer el servicio
+de renta de equipo para ofi cinas. Ellos denominan a su empresa Offi ceMart, S.A., rentan un local y
+realizan una aportación inicial de capital. Rodrigo aportó $350 000 y Andrea contribuyó con $250 000.
+El total de la aportación fue depositado en una cuenta bancaria a nombre de Offi ceMart, S.A. Después
+de esta transacción, el activo y el capital contable se incrementan por un total de $600 000. En seguida
+se presenta el efecto de la transacción realizada por Offi ceMart sobre la igualdad contable:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
++$600 000
+Capital social
++$600 000
+=
+Total
+$600 000
+Total
++$600 000
+Transacción 2: obtención de préstamo bancario
+A fi n de comenzar las operaciones y contar con sufi ciente equipo para ofrecer sus servicios, la empresa
+solicita un préstamo bancario de $200 000, que se les otorga inmediatamente y se deposita en su cuenta.
+El efecto en la igualdad contable es:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
++$200 000
+Préstamo bancario
++$200 000
+=
+Total
+$200 000
+Total
+$200 000
+Transacción 3: compra de mobiliario en efectivo
+Offi ceMart, S.A., compra escritorios, sillas, copiadoras, impresoras y equipos para fax por un total de
+$120 000, para iniciar las operaciones. Dicha cantidad fue pagada con el cheque número 0001 de la
+cuenta de la empresa, por lo que el efecto en la igualdad contable es:
+=
+Activo
++
+Pasivo
+Capital contable
+Bancos
+–$120 000
+Mobiliario
++$120 000
+Total
+Total
+$0
+$0
+Transacción 4: compra de equipo de transporte en efectivo
+Para ofrecer un mejor servicio a los clientes, Offi ceMart, S.A., decidió comprar una camioneta seminueva para transportar el equipo hasta el domicilio de sus clientes; el costo de la camioneta fue de $80 000
+y se pagó con el cheque número 0002 de la empresa, por lo que el efecto de esta operación es:

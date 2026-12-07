@@ -1,0 +1,49 @@
+Ejemplo de regresión con el método de mínimos cuadrados
+Encontrar la solución del problema mediante los pasos siguientes:
+En la gráfica de la figura 9.12 se observa que las variables del problema presentan una importante relación directa, lo que permite, en primera instancia, proponer un modelo de regresión
+lineal.
+Posteriormente se deberá encontrar la ecuación de la línea del mejor ajuste.
+En la ecuación de la línea del mejor ajuste, la variable independiente x serían los años de antigüedad de cada patrulla y la variable dependiente y correspondería al gasto anual en reparaciones.
+Definidas las variables, se realiza un cuadro de trabajo (cuadro 9.12).
+Gastos anuales de reparación de patrullas
+Pesos
+12 000
+10 000
+8 000
+6 000
+4 000
+2 000
+Años
+F
+Figura 9.12 Gastos anuales realizados en la reparación de patrullas en
+Los Cabos, Baja California Sur, durante el año 2015.
+C
+Cuadro 9.12 Años de antigüedad y gastos en reparaciones
+Número
+Año (x )
+Gastos (y )
+xy
+x2
+10 569
+63 414
+8 500
+42 500
+9 760
+48 800
+7 458
+29 832
+9 206
+36 824
+6 967
+20 901
+5 449
+16 347
+4 053
+8 106
+Total
+61 962
+266 724
+Cálculo de la media de cada variable:
+x 5 Media de los años de antigüedad de las patrullas.
+1 1 1 1 1 1 1
+x

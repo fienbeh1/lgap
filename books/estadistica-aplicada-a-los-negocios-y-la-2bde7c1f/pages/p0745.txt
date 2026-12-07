@@ -1,0 +1,42 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Analizar la función del
+control de calidad en
+operaciones de producción y
+servicio.
+OA2 Explicar las dos causas
+de la variación de los
+procesos.
+OA3 Utilizar el diagrama de
+Pareto para identificar causas
+de variación.
+OA4 Construir e interpretar
+un diagrama de esqueleto de
+pez.
+OA5 Comparar un atributo
+con una medida de calidad
+variable.
+OA6 Calcular los límites
+superior e inferior de control
+de gráficas medias y de rango.
+OA7 Comparar las gráficas
+de calidad bajo control y fuera
+de control.
+OA8 Construir e interpretar
+un porcentaje defectuoso y
+una gráfica de barras c.
+OA9 Analizar el muestreo de
+aceptación.
+OA10 Describir una curva
+característica de operación de
+varios planes de muestreo.
+Control estadístico del
+proceso y administración
+de calidad
+Cada día, un fabricante de bicicletas selecciona al azar 10 cuadros y
+realiza pruebas para detectar defectos. El número de cuadros
+defectuosos determinado durante los últimos 14 días es 3, 2, 1, 3, 2, 2,
+8, 2, 0, 3, 5, 2, 0 y 4. Elabore el diagrama de control de este proceso y
+comente si está “bajo control”. (Vea ejercicio 11, objetivo 2.)

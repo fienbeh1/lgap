@@ -1,0 +1,84 @@
+C393
+Caso 28 El nacimiento de IBM
+nueva tecnología.24 Sin embargo, en 1950, Remington
+Rand, que también vendía máquinas de escribir, tabuladoras, archivadores y navajas eléctricas, se adelantó a
+IBM y compró la empresa de Eckert y Mauchley para
+ganar acceso al nuevo mercado de las computadoras.
+Tal como Watson se había percatado del potencial de
+las máquinas tabuladoras, así Remington se dio cuenta
+del potencial de las computadoras. La carrera para
+convertirse en la empresa que dominaría la siguiente
+generación de máquinas de negocios, las computadoras, había comenzado.
+consolas perforadoras. Para 1945, IBM desarrolló esta
+empresa para convertirla en el líder estadounidense de las
+máquinas eléctricas de escribir, que vendía el numeroso
+personal de ventas bien capacitado de IBM.19
+En 1939 los ingresos totales fueron de $34.8 millones
+y las utilidades de $9.1 millones. La venta de tarjetas de
+perforación constituían alrededor de $5 millones de este
+total y tenían márgenes de utilidad más altos que cualquier
+otro producto.20 Sin embargo, el inicio de la Segunda Guerra Mundial aceleró la demanda de las máquinas tabuladoras de IBM, y las ventas aumentaron a $143.3 millones
+para 1943. Sin embargo, las utilidades fueron de sólo
+$9.7 millones en comparación con $9.1 millones debido
+a los altos impuestos al ingreso en tiempos de guerra. El
+mayor volumen de ventas se logró debido a que IBM creó
+unidades perforadoras móviles que los controladores
+de suministro podían llevar a las zonas de guerra, así se
+podía llevar la contabilidad en el campo de batalla.21 Por
+ejemplo, una unidad móvil podía enviarse a una isla del
+Pacíico para calcular la remuneración de los soldados.
+Las máquinas tabuladoras también registraban los resultados de los bombardeos, bajas, prisioneros, personas
+desplazadas y suministros. Se mantenía un registro en las
+tarjetas de perforación acerca de cada hombre reclutado y
+se le daba seguimiento hasta su salida del ejército.22
+IBM no ignoró los desarrollos tecnológicos en la
+industria de la tabulación. Para 1948 había desarrollado
+una máquina electromecánica llamada MARK I que
+medía 15.5 metros de largo por 2.5 metros de alto y costaba $1 millón. Esta máquina era más avanzada que las
+máquinas tabuladoras, pero aún no era en verdad una
+computadora. Era más lenta que la Univac.25
+Los dos hijos de Tom Watson, Tom hijo y Arthur
+(“Dick”), se unieron a IBM al inal de la guerra.26 Tom
+hijo convenció a su padre de que IBM lo perdería todo
+si no adoptaba la nueva tecnología e incursionaba en
+el mercado de las computadoras.27 Las grandes compañías de seguros como Prudential y Metropolitan Life
+eran clientes de IBM que se quejaban del largo tiempo
+y del gran espacio de almacenamiento que requería el
+sistema de perforación de tarjetas, y de que éste se estaba
+volviendo demasiado lento y engorroso para manejar
+el volumen de información que sus empresas estaban
+generando. IBM comenzó a investigar nuevos tipos de
+sistemas de almacenamiento, como cintas magnéticas, y
+buscó computadoras que usaran nuevos circuitos electrónicos para clasiicar datos y manejar cálculos. Después de estudiar la computadora ENIAC, que usaba
+los nuevos circuitos electrónicos, Watson Jr. alentó a los
+gerentes del laboratorio de investigación de IBM para
+que reclutaran más especialistas en electrónica.28 Convenció a IBM de incorporar circuitos electrónicos en
+las máquinas tabuladoras, pues un circuito electrónico
+primitivo podía llevar a cabo 5 000 sumas por segundo
+en comparación con 4 por segundo del mecanismo más
+rápido en una máquina tabuladora.
+La era de la computadora
+Hacia el inal de la Segunda Guerra Mundial, un equipo
+de investigadores de la Universidad de Pensilvania construyó una computadora que resolvía problemas matemáticos para el ejército; la máquina, llamada la ENIAC,
+podía calcular tablas balísticas para las grandes armas
+de la Segunda Guerra Mundial. En 1946, la ENIAC era
+la única computadora en funcionamiento del mundo.
+Esta computadora tenía el tamaño de una casa pequeña
+y constaba de 18 000 tubos de vacío, que tendían a quemarse. La construcción de la máquina costó $3 millones, su coniguración era muy lenta y difícil de usar. Sus
+inventores, J. Presper Eckert y John Mauchley, se dieron
+cuenta de que las computadoras podían suplantar a las
+máquinas tabuladoras perforadoras y que al inal se llegarían usar en los negocios. Crearon una empresa para
+desarrollar y fabricar una computadora para uso comercial, la Univac (que equivalía a UNIVersal Automatic
+Computer). En 1948 recibieron un pedido de la Oicina
+estadounidense del Censo para su computadora (tal
+como lo había recibido Hollerith 60 años atrás), y en ese
+mismo año, Prudential Insurance también ordenó una.23
+Estas organizaciones eran dos de los clientes más importantes de IBM y, por tanto, estaba muy interesada en esta
+Con una actuación rápida, y con el acceso a la gran
+base de recursos de la empresa, IBM desarrolló una
+nueva máquina en 1946, la cual podía calcular las nóminas en una décima parte del tiempo que requería una
+máquina tabuladora. El 603 Electronic Multiplier no era
+una computadora de verdad; los números se procesaban
+a partir de tarjetas perforadas y no a partir de señales
+registradas en los circuitos de memoria de la máquina. La
+actualización de la máquina fue la 604, que tenía circuitos electrónicos que podían dividir. Cuando fue lanzada

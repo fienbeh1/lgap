@@ -1,0 +1,87 @@
+APÉNDICE La investigación en el comportamiento organizacional
+Hipótesis
+Una posible explicación de la relación entre dos o más variables se denomina hipótesis. La afirmación de mi amigo,
+acerca de que la participación en los deportes universitarios
+conduce a un alto puesto ejecutivo en una compañía grande,
+es un ejemplo de hipótesis. Hasta que no sea confirmada por
+investigación empírica, una hipótesis continúa siendo una explicación posible.
+causa y efecto se le llama causalidad. Se supone que los cambios en la variable independiente generan los cambios en
+la variable dependiente. Sin embargo, en la investigación
+conductual, es posible hacer suposiciones incorrectas de
+causalidad cuando se descubre que existen relaciones. Por
+ejemplo, los primeros científicos conductuales encontraron
+una relación entre la satisfacción laboral y la productividad
+de los trabajadores, y concluyeron que un trabajador feliz
+era un trabajador productivo. Investigaciones posteriores
+han respaldado esta relación, aunque no la dirección causal.
+Las evidencias sugieren de forma más correcta que niveles
+altos de productividad conducen a la satisfacción, y no a la
+inversa.
+Variable dependiente
+Una variable dependiente es una respuesta que se ve afectada
+por una variable independiente. En términos de la hipótesis,
+es la variable que el investigador intenta explicar. Respecto
+del ejemplo inicial, la variable dependiente en la hipótesis de
+mi amigo es el éxito como un ejecutivo. En la investigación
+sobre el comportamiento organizacional, las variables dependientes más populares son la productividad, el ausentismo, la
+rotación de personal, la satisfacción laboral y el compromiso
+con la organización.3
+Coeficiente de correlación
+Un asunto es saber que hay una relación entre dos o más
+variables, pero otro es conocer la fuerza de esa relación. El
+término coeficiente de correlación sirve para indicar esa fortaleza, y se expresa como un número entre –1.00 (una correlación negativa perfecta) y +1.00 (una correlación positiva
+perfecta).
+Variable independiente
+Una variable independiente es la presunta causa de algún cambio en la variable dependiente. En la hipótesis de mi amigo,
+la variable independiente era la participación en deportes
+universitarios. Algunas variables independientes comunes
+que estudian los investigadores del CO son la inteligencia, la
+personalidad, la satisfacción laboral, la experiencia, la motivación, los patrones de reforzamiento, el estilo de liderazgo,
+la asignación de recompensas, los métodos de selección y el
+diseño de la organización.
+Cuando dos variables cambian directamente entre sí, la
+correlación se expresa como un número positivo. Cuando
+varían de forma inversa —es decir, una aumenta mientras
+la otra disminuye—, la correlación se expresa como un
+número negativo. Si las dos variables cambian de forma
+independiente una de otra, se dice que la correlación entre
+ellas es cero.
+Por ejemplo, un investigador podría encuestar a un grupo de individuos para determinar qué tan satisfecho está cada
+uno con su trabajo. Después, utilizando los reportes de ausentismo de la compañía, los investigadores podrían correlacionar las puntuaciones de satisfacción laboral con los registros
+individuales de asistencias, con la finalidad de determinar si
+los empleados que están más satisfechos con su puesto de
+trabajo incurren menos en el ausentismo, que quienes tienen menor satisfacción laboral. Supongamos que los investigadores encontraron un coeficiente de correlación de +0.50
+entre la satisfacción y la asistencia. ¿Se trata de una asociación
+fuerte? Por desgracia, no existe un número exacto que distinga una relación fuerte de una débil. Se necesitaría aplicar
+una prueba estadística para determinar si se trata de una relación significativa.
+Quizás habrá notado que dijimos que los investigadores
+del CO a menudo utilizan la satisfacción laboral como variable
+dependiente y como variable independiente. No se trata de un
+error. Tan sólo refleja el hecho de que la designación que se
+da a una variable depende de su ubicación en la hipótesis. En
+la afirmación “incrementos en la satisfacción laboral conducen a una menor rotación de personal”, la satisfacción laboral
+es una variable independiente. Sin embargo, en la aseveración
+“incrementos en el salario conducen a una mayor satisfacción
+laboral”, la satisfacción laboral es una variable dependiente.
+Variable moderadora
+Una variable moderadora reduce el efecto de la variable independiente sobre la variable dependiente. También se puede
+considerar como la variable de contingencia: Si X (variable
+independiente), entonces Y (variable dependiente), pero únicamente con las condiciones Z (variable moderadora). Para
+traducir esto a un ejemplo de la vida real, podríamos decir
+que si aumentamos la cantidad de supervisión directa en el
+área de trabajo (X ), entonces habrá un cambio en la productividad de los individuos (Y ), pero este efecto se verá moderado
+por la complejidad de las tareas que se realizan (Z ).
+Antes de continuar es necesario aclarar algo: un coeficiente de correlación únicamente mide la fortaleza de la
+asociación entre dos variables. Un valor elevado no implica
+causalidad. Por ejemplo, desde hace mucho tiempo se
+observó que el largo de la falda de las mujeres y los precios
+del mercado de valores tienen una correlación muy alta,
+pero se debería tener cuidado en no inferir la existencia de
+una relación causal entre ambas variables. En este caso, la
+elevada correlación es más fortuita que predictiva.
+Teoría
+El último término que se presenta en esta sección es la teoría,
+la cual describe un conjunto de conceptos o hipótesis interrelacionados de manera sistemática, que buscan explicar y
+Causalidad
+Por definición, una hipótesis implica una relación; es decir,
+implica una causa y un efecto supuestos. A esa dirección de

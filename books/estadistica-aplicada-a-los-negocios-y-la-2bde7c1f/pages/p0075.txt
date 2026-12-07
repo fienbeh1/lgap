@@ -1,0 +1,76 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+38. Las siguientes son las cantidades de accionistas de un grupo selecto de compañías grandes (en
+miles):
+Cantidad de
+Cantidad de
+accionistas
+accionistas
+Compañía
+(miles)
+Compañía
+(miles)
+Southwest Airlines
+Standard Oil (Indiana)
+General Public Utilities
+Home Depot
+Occidental Petroleum
+Detroit Edison
+Middle South Utilities
+Eastman Kodak
+Chrysler
+Dow Chemical
+Standard Oil of California
+Pennsylvania Power
+Bethlehem Steel
+American Electric Power
+Long Island Lighting
+Ohio Edison
+RCA
+Transamerica Corporation
+Greyhound Corporation
+Columbia Gas System
+Pacific Gas & Electric
+International Telephone &
+Niagara Mohawk Power
+Telegraph
+E. I. du Pont de Nemours
+Union Electric
+Westinghouse Electric
+Virginia Electric and Power
+Union Carbide
+Public Service Electric & Gas
+BankAmerica
+Consumers Power
+Northeast Utilities
+Las cantidades de accionistas se deben organizar en una distribución de frecuencias y se diseñarán varias gráficas para representar la distribución.
+a) Utilizando siete clases y un límite inferior de 130, construya una distribución de frecuencias.
+b) Represente la distribución como polígono de frecuencias.
+c) Dibuje la distribución en un polígono de frecuencias acumulativas.
+d) De acuerdo con el polígono, ¿cuántos accionistas tienen tres de las cuatro (75%), o menos,
+compañías?
+e) Redacte un breve análisis relacionado con el número de accionistas con base en la distribución
+de frecuencias y las gráficas.
+39. Una encuesta reciente mostró que el estadounidense típico que posee automóvil gasta $2 950
+anuales en gastos para operarlo. En seguida aparece un desglose detallado de los gastos en artículos. Diseñe una gráfica adecuada que represente los datos y resuma sus hallazgos en un breve
+informe.
+Artículo que genera el gasto
+Gasto
+Gasolina
+$ 603
+Intereses de crédito del automóvil
+Reparaciones
+Seguro y licencia
+Depreciación
+Total
+$2 950
+40. Midland National Bank seleccionó una muestra de 40 cuentas de cheques de estudiantes. A continuación aparecen sus saldos de fin de mes.
+$404
+$ 74
+$234
+$149
+$279
+$215
+$123
+$ 55
+$ 43
+$321

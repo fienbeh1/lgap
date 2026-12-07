@@ -1,0 +1,36 @@
+Capítulo 2 Estadística descriptiva Parte 2
+F
+Figura 2.10
+En la figura 2.10, la ecuación de la media ponderada se ubica en la celda H9, la cual se define
+como: (D7*D6 1 E7*E6 1 F7*F6)/(D7 1 E7 1 F7), mientras que las ecuaciones de las otras
+medias ponderadas de los incisos b y c se ubican en las celdas H18 y H25, respectivamente. La
+construcción de estas últimas ecuaciones se realiza en forma similar que la de la celda H9.
+Finalmente, se observa que un cambio en los ponderadores genera medias ponderadas distintas.
+Media geométrica
+Este estadístico se emplea cuando una variable presenta un comportamiento distinto en el tiempo;
+es decir, si se quiere evaluar un promedio de comportamiento para diferentes periodos, en su cálculo se conjugan dos factores: el valor de la variable y el tiempo. Para este caso, una media normal
+o una media ponderada no pueden medir dicho comportamiento con precisión.
+Definición:
+La media geométrica es la raíz n-ésima del producto de los valores que toma la variable en el tiempo, donde n es el número de factores empleados en el producto. Lo anterior se expressa de forma
+matemática como como:
+
+MG
+x
+x
+x
+xn
+n
+⋅
+⋅
+(2.9)
+n 5 número de factores.
+x1·x2·x3 ... xn 5 datos en el tiempo usados en el cálculo de la media geométrica.
+La media geométrica tiene sentido o es relevante cuando todos los datos son positivos; cuando
+algún dato es cero, el resultado de esta será cero. Si en la serie de datos hay un número negativo (o
+cantidad impar de ellos), entonces la media geométrica puede tener dos resultados: ser negativa o;
+que no exista en el conjunto de los números reales.
+Una aplicación de la media geométrica en el área de economía o de administración, es el cálculo
+de una tasa promedio de interés. Suponga que un funcionario bancario quiere saber cuál fue el
+interés promedio generado con los Certificados de la Tesorería (CETES) de noviembre y diciembre 2015. Con base en los datos de los indicadores económicos proporcionados por el Banco de
+México para el mes de enero de 2015, encontrar el valor de la media aritmética y geométrica.
+EJEMPLO 10

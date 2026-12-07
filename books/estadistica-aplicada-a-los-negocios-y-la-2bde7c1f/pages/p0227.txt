@@ -1,0 +1,55 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+c) Determine la probabilidad de que exactamente dos de estos vehículos requiera servicio de
+garantía.
+d ) Calcule la media y la desviación estándar de esta distribución de probabilidad.
+16. Un agente de telemarketing hace seis llamadas por hora y es capaz de hacer una venta con 30%
+de estos contactos. Para las siguientes dos horas, determine:
+a) la probabilidad de realizar exactamente cuatro ventas;
+b) la probabilidad de no realizar ninguna venta;
+c) la probabilidad de hacer exactamente dos ventas;
+d ) la media de la cantidad de ventas durante un periodo de dos horas.
+17. Una encuesta reciente de la American Accounting Association reveló que 23% de los estudiantes
+graduados en contabilidad elige la contaduría pública. Suponga que elige una muestra de 15
+recién graduados.
+a) ¿Cuál es la probabilidad de que dos hayan elegido contaduría pública?
+b) ¿Cuál es la probabilidad de que cinco hayan elegido contaduría pública?
+c) ¿Cuántos graduados esperaría que eligieran contaduría pública?
+18. Se reporta que 16% de los hogares estadounidenses utilizan exclusivamente un teléfono celular como servicio telefónico. En una muestra de ocho hogares, encuentra la probabilidad de
+que:
+a) Ninguno use un celular como su servicio exclusivo.
+b) Cuando menos uno use sólo el celular.
+c) Cuando menos cinco usen el celular.
+Distribuciones de probabilidad binomial acumulada
+Tal vez desee conocer la probabilidad de adivinar la respuesta a 6 o más preguntas de verdadero o falso de un total de 10. O quizás esté interesado en la probabilidad de seleccionar, en
+forma aleatoria, menos de dos artículos defectuosos en la producción de la hora anterior. En
+estos casos necesita distribuciones de frecuencia acumulada similares a las del capítulo 2 (vea
+la p. 42). El siguiente ejemplo ilustra este hecho.
+Ejemplo
+Un estudio del Departamento de Transporte de Illinois concluyó que 76.2% de quienes ocupaban los asientos delanteros de los vehículos utilizaba cinturón de seguridad. Esto significa que
+los dos ocupantes de la parte delantera utilizaban cinturones de seguridad. Suponga que decide comparar la información con el uso actual que se da al cinturón de seguridad. Seleccione
+una muestra de 12 vehículos.
+1.
+¿Cuál es la probabilidad que los ocupantes de la parte delantera en exactamente 7 de los
+12 vehículos seleccionados utilicen cinturones de seguridad?
+2.
+¿Cuál es la probabilidad que los ocupantes de la parte delantera de por lo menos 7 de los
+12 vehículos utilicen cinturón de seguridad?
+Solución
+Esta situación satisface los requisitos binomiales.
+• En un vehículo en particular, ambos ocupantes de la parte delantera utilizan cinturón de
+seguridad o no lo hacen. Sólo hay dos posibles resultados.
+• Existe una cantidad fija de ensayos, 12 en este caso, pues se verifican 12 vehículos.
+• La probabilidad de un éxito (los ocupantes utilizan cinturón de seguridad) es la misma de
+un vehículo al siguiente: 76.2 por ciento.
+• Los ensayos son independientes. Si, en el cuarto vehículo seleccionado, todos los ocupantes utilizan cinturón de seguridad, esto no influye en los resultados del quinto o décimo vehículos.
+Para determinar la probabilidad de que los ocupantes de exactamente 7 vehículos de la muestra utilicen cinturón de seguridad, aplique la fórmula (6-3). En este caso, n  12 y   0.762.
+12C7(.762)7(1
+.762)12
+792(.149171)(.000764)
+.0902
+P(x
+7 ƒ n
+12 y
+.762)
+De esta manera, se concluye que la probabilidad de que los ocupantes de exactamente 7 de
+los 12 vehículos de la muestra utilicen cinturones de seguridad es de aproximadamente 9%.

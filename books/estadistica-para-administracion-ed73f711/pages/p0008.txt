@@ -1,0 +1,45 @@
+XVI
+Contenido
+Problemas
+Respuestas..
+Capítulo 8 Pruebas de hipótesis
+Introducción...
+Elementos para elaborar una prueba de hipótesis .
+Errores tipo I y II ..
+Pasos de una prueba de hipótesis
+Pruebas con una sola muestra..
+Prueba de hipótesis de media cuando se conoce la desviación estándar
+de la población (σ) y cuando esta se desconoce (estimación con S)......
+Prueba de hipótesis para una media poblacional en muestras
+grandes (n ≥ 30) ....
+Pruebas de hipótesis acerca de la media de una población,
+en el caso de muestras pequeñas (n < 30)
+Prueba de hipótesis para proporciones (muestras grandes).
+Empleo del valor p en las pruebas de hipótesis ..
+Pruebas con dos muestras ....
+Prueba de hipótesis para diferencias entre medias:
+muestras grandes (n1 ≥ 30 y n2 ≥ 30) .
+Prueba de hipótesis para diferencias entre medias:
+muestras pequeñas (n1 < 30 y n2 < 30)..
+Prueba de hipótesis para diferencia entre proporciones:
+muestras grandes
+Problemas .
+Respuestas..
+Capítulo 9 Análisis de correlación y regresión lineal simple.
+Introducción..
+Análisis de correlación
+Ejemplos de diagramas de dispersión
+Regresión lineal simple ..
+Objetivos del método de regresión lineal simple ..
+Regresión lineal múltiple...
+Estimación mediante la línea recta de regresión ..
+Análisis de regresión con el método de mínimos cuadrados ....
+Suma de diferencias individuales...
+Suma de valores absolutos .
+Suma de cuadrados..
+Ejemplo de regresión con el método de mínimos cuadrados..
+Línea ajustada por el método de mínimos cuadrados....
+Solución del modelo de regresión lineal con Excel ...
+Solución del modelo de regresión lineal con SPSS...
+Análisis de correlación .
+Medidas de variación en la regresión..

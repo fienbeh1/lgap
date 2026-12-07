@@ -1,0 +1,30 @@
+Segundo
+810.000
+17.500.000
+Primero
+625.000
+12.000.000
+El costo de los suministros empleados ha sido trazado a lo largo del eje vertical, mientras que
+el costo de la mano de obra directa, que es la base de la actividad, se ha trazado a lo largo del
+eje horizontal. Entonces, se traza una línea entre los puntos ya determinados de manera que las
+distancias de los puntos a ambos lados de la línea queden aproximadamente equidistantes a la
+misma. El elemento fijo de este costo ($300 000 se refleja en el punto en el cual la línea de
+tendencia esté a cero ventas). El elemento variable del costo de suministros se representa por
+el grado de inclinación de la línea de tendencia. En el ejemplo, este grado es aproximadamente
+igual a 3% de la mano de obra directa (300.000/10.000.000)
+La gráfica de dispersión generalmente proporciona resultados suficientemente exactos como
+para pronosticar la variabilidad de los costos. Si se desea una mayor precisión, se puede
+emplear el método de los mínimos cuadrados. Éste se basa sobre la ecuación para una línea
+recta Y = a + bx
+Si para ilustrar este método empleamos los datos que aparecen, la inclinación de línea de
+porcentaje del costo variable es igual a:
+E xy = 54 460 = 3.02%
+E x2 1 805 000
+El elemento de costo fijo se determina como sigue:
+Y = a + bx
+825 = a + ($17 500) (.0302)
+825 = a + 528.5
+296.5 = a
+en que Y = costo mensual promedio de suministros empleados
+a = elemento fijo de suministros empleados b = costo promedio mensual de la mano de obra
+directa x = inclinación de línea, o costo variable como porcentaje de la mano de obra directa

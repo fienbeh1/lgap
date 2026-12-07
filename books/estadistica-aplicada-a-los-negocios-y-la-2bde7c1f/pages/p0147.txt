@@ -1,0 +1,68 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+TABLA 4-2 Cálculo del coeficiente de sesgo
+(X  X )
+aX  X
+s
+b
+Utilidades por acción
+s
+0.09
+0.9310
+0.8070
+0.13
+0.9234
+0.7873
+0.41
+0.8697
+0.6579
+0.51
+0.8506
+0.6154
+1.12
+0.7337
+0.3950
+1.20
+0.7184
+0.3708
+1.49
+0.6628
+0.2912
+3.18
+0.3391
+0.0390
+3.50
+0.2778
+0.0214
+6.36
+0.2701
+0.0197
+7.83
+0.5517
+0.1679
+8.92
+0.7605
+0.4399
+10.13
+0.9923
+0.9772
+12.99
+1.5402
+3.6539
+16.40
+2.1935
+10.5537
+11.8274
+Cuando sume los 15 valores cúbicos, el resultado es 11.8274. Es decir, el término
+ 11.8274. Para determinar el coeficiente de sesgo, utilice la fórmula (4-3), con
+n = 15.
+[(X  X)/s]3
+
+(15  1)(15  2) (11.8274)  0.975
+sk 
+n
+(n  1)(n  2) aaX  X
+s
+b
+La conclusión es que los valores de las utilidades por acción se encuentran un tanto sesgadas positivamente. El siguiente diagrama, de Minitab, muestra las medidas descriptivas,
+como la media, la mediana y la desviación estándar de los datos por utilidades por acción.
+Incluye, asimismo, el coeficiente de sesgo y un histograma con una curva con forma de campana superpuesta.

@@ -1,0 +1,41 @@
+Caso demostrativo: ajustes
+Análisis de la información
+En esta sección se analizará el efecto que cada asiento de ajuste tiene sobre la ecuación contable básica.
+Ajuste 1
+El 25 de mayo Servi-Mant, S.A., recibió un anticipo por los servicios que se realizarán durante los 60
+días siguientes a esa fecha. Hasta el 31 de mayo se han prestado servicios por seis días y se debe reconocer el ingreso correspondiente. Las cuentas afectadas serían:
+Pasivo: la cuenta de anticipo de clientes debe disminuirse porque se reconoce el ingreso correspondiente a los siete días de servicios brindados al cliente Gaseoductos, S.A. Se hará un cargo por
+$4 000 ($40 000 × (6/60)).
+Ingresos: aumenta la cuenta de ingreso por servicios debido a que se reconocen los ingresos de los
+siete días de mayo. Se registra un abono por $4 000.
+Ajuste 2
+Al inicio de mayo, Servi-Mant, S.A., pagó la renta por adelantado de los siguientes tres meses. Al fi nal
+de mayo se utilizó el primer mes de renta y por ello debe reconocerse el gasto correspondiente. Las
+cuentas afectadas se muestran a continuación:
+Gastos: aumenta la cuenta de gasto por renta para reconocer la renta devengada durante mayo. Se
+deberá cargar la cuenta por $10 000 ($50 000/5).
+Activo: la cuenta de renta pagada por anticipado, que representa un activo para Servi-Mant, S.A.,
+debe abonarse por $10 000 para disminuirla por la renta que se devengó durante mayo.
+Ajuste 3
+El 15 de mayo se recibió un préstamo bancario y deben reconocerse los intereses generados hasta el
+fi nal de mes; por ello se debe hacer un ajuste en el que las cuentas afectadas son:
+Gastos: aumenta la cuenta de gasto por intereses para registrar los intereses generados hasta el 31 de
+mayo. Se deberá registrar un cargo de $200, el cual representa los intereses de 15 días (($40 000 ×
+12%)/(15/360)).
+Pasivo: aumenta con un abono a la cuenta de intereses por pagar, en la cual se deberán registrar los
+intereses que causa el préstamo. El abono será también por $200.
+Ajuste 4
+Los materiales de ofi cina tienen un saldo antes de ajustes de $5 000, sin embargo, al realizar un conteo
+físico se comprobó la existencia de $4 500, por lo que hay que hacer un asiento de ajuste que modifi que
+esa cuenta:
+Gasto: aumenta la cuenta de gasto por materiales de ofi cina con un cargo por $500 ($5 000 – $4 500).
+Activo: la cuenta de materiales de ofi cina debe disminuirse con un abono de $500 para que el saldo
+quede correctamente registrado.
+Ajuste 5
+De igual forma que el ajuste anterior, debe registrarse un ajuste de productos químicos en el almacén , ya
+que se tiene un saldo antes de ajustes de $63 000 mientras que el conteo físico indica que el inventario
+de estos productos está valuado en $53 000.
+Gasto: aumenta la cuenta de gasto por productos químicos con un cargo por $10 000 ($63 000 –
+$53 000).
+Activo: la cuenta de productos químicos debe disminuirse con un abono de $10 000 para que el saldo
+quede correctamente registrado.

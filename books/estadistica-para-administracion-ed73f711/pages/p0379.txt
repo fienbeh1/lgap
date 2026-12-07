@@ -1,0 +1,30 @@
+Ejemplos de diagramas de dispersión
+f ) Diagrama de dispersión o nube de puntos.
+Cuando se realiza la gráfica de la variable independiente y dependiente y los puntos están
+dispersos, a esto se le conoce como diagrama de dispersión o nube de puntos (fígura 9.6), en
+donde es imposible trazar una línea recta (de ajuste o de seguimiento).
+Dispersión (sin relación)
+y
+x
+F Figura 9.6 Diagrama de dispersión o nube de puntos.
+La selección del modelo matemático adecuado dependerá de la distribución de los valores
+de X y Y en un diagrama de dispersión (figura 9.7).
+Línea
+recta
+Número de artículos defectuosos
+Nube
+de puntos
+Número de personas con obesidad
+F Figura 9.7 Diagrama de línea recta con gran dispersión.
+En la figura 9.7 se observa que los puntos están menos dispersos, y entonces es posible
+trazar a través de la nube una línea que se aproxime a los puntos, por lo que se recomienda, en
+la medida de lo posible, que la mitad de los puntos estén por arriba de la línea y la otra mitad
+por debajo de esta.
+Como pudo analizarse y observarse en los ejemplos, el propósito fundamental del análisis
+de correlación es conocer cómo se comporta una variable en función del comportamiento de
+la otra y observar si están relacionadas. Si estas dos variables están relacionadas y se conoce el
+valor de su relación, pueden tenerse las bases para predecir con menor o mayor exactitud el
+valor aproximado que tendrá el conjunto de datos en una variable, siempre que se conozcan
+los valores que tiene la otra variable.
+Al proceso mediante el cual se desarrolla una ecuación de estimación que relacione las
+variables conocidas con las desconocidas se le conoce como análisis de regresión, en donde a la

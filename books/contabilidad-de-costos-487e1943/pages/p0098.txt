@@ -1,0 +1,47 @@
+Generalmente los supervisores de los departamentos tampoco pueden controlar las variaciones
+que provienen de los costos de los departamentos de servicio asignados.
+Presupuesto
+REAL
+Variación del
+ajustado a
+presupuesto
+nivel real
+Suministros
+$ 2.800.000
+$ 2.700.000
+$(100.000)
+Mano de obra
+indirecta
+4.900.000
+4.500.000
+(400.000)
+Reparaciones
+1.500 000
+1.800.000
+300.000
+Cargas
+por
+servicios
+2.100.000
+2.000.000
+$(100 000)
+asignados
+$ 11.300.000
+$11.000.000
+$(300 000)
+Total
+Método de Cantidad Fija Más Tasa Variable Para Determinar
+el Presupuesto Variable
+Ejemplo del método de cantidad fija más tasa varia- ble La idea básica de este método radica
+en que para cualquier nivel de actividad, evaluado en este caso en horas de mano de obra
+directa, la asignación presupuestaria considera una cierta cantidad de pesos para los elementos
+de costos fijos más cierta cantidad en pesos para los elementos de costos variables.
+La asignación para los costos variables se obtiene multiplicando las horas de mano de obra
+directa trabajadas durante el periodo por la tasa variable por hora.
+Supóngase, por ejemplo, que se trabajaron 6 000 horas de mano de obra directa. El presupuesto
+total de costos indirectos de fabricación ascendería a $300 000 + (6 000 horas X $26) o sea
+$456 000. Las reparaciones de maquinaria reales de, por ejemplo, $66 000 se compararían con
+la asignación presupuestaria de $70 000 o sea $10 000 + (6 000 horas X $10) para indicar un
+ahorro de costo de $4 000.
+El método de cantidad fija más tasa variable hace hincapié en la variabilidad de los costos al
+separar los elementos fijos y variables de los costos. En el anexo 6-9 también se supone que

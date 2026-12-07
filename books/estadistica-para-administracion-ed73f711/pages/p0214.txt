@@ -1,0 +1,38 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+C
+Cuadro 4.6
+Número de servicios geriátricos por semana
+Número de semanas
+Total
+Se calcula la distribución de probabilidades para esta variable aleatoria discreta y se elabora la
+gráfica (figura 4.3) de la distribución correspondiente.
+Solución
+C
+Cuadro 4.7
+por semana
+Número de semanas
+Probabilidad de que la variable
+Número de servicios geriátricos
+aleatoria X se presente
+0.125
+0.175
+0.225
+0.200
+0.150
+0.125
+Total
+1.0
+0.200
+0.180
+0.100
+0.160
+0.140
+0.120
+0.100
+Número de servicios por semana
+F
+Figura 4.3 Gráfica de distribución de probabilidades de los servicios
+geriátricos de una clínica del ISSSTE.
+Valor esperado en la toma de decisiones
+El administrador de la oficina de la Tesorería de la Ciudad de México (CDMX) se pregunta:
+¿cuántos contribuyentes espero recibir en los próximos días? Responder a su pregunta le permitirá

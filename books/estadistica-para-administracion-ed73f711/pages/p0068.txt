@@ -1,0 +1,29 @@
+Capítulo 1 Estadística descriptiva Parte 1
+La gráfica de barras simples para datos cualitativos está formada por rectángulos que representan a cada una de las categorías (o características) que forman la variable y cuya altura estará
+determinada por la frecuencia absoluta o la frecuencia relativa que presente la categoría. Los
+rectángulos se dibujan separados para resaltar que entre ellos hay una diferencia cualitativa y no
+cuantitativa. En la gráfica de barras, los rectángulos pueden trazarse en forma horizontal (barras)
+o verticalmente (columnas).
+Un ejemplo para la construcción de este tipo de gráficos se muestra con la información del
+cuadro 1.38 (número de hijos por familia en un municipio del estado de Jalisco). La figura 1.30 es
+una gráfica de columnas simples, cuya escala utilizada en el eje de las abscisas es de tipo ordinal,
+mientras que en el eje de las ordenadas la escala es de razón. En la figura 1.31 se muestra una
+gráfica de barras simples para la misma variable.
+Gráfica 12
+Número de hijos por familia en una comunidad rural de Jalisco, México
+Número de hijos
+Familias
+Fuente: Datos hipotéticos.
+F
+Figura 1.30
+Gráfica 13
+Número de hijos por familia en una comunidad rural de Jalisco, México
+Número de hijos
+Familias
+Fuente: Datos hipotéticos.
+F
+Figura 1.31
+Con la información del cuadro estadístico 1.18 (número de instituciones de educación superior
+por tipo de escuela en el año 2003 en México) se construyen las gráficas de las figuras 1.32 y 1.33.
+En la figura 1.32 se muestra un gráfico de barras simples, con escala nominal en el eje de las ordenadas y en el eje de las abscisas la escala es de razón; la figura 1.33 muestra un gráfico de barras
+simples para la misma variable, en cuyo eje de las abscisas se presenta el porcentaje.

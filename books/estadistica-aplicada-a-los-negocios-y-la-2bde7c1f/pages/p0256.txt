@@ -1,0 +1,59 @@
+7.4 Distribución de probabilidad normal estándar
+Aplicaciones de la distribución normal estándar
+¿Cuál es el área bajo la curva entre la media y X en la tabla 7-2?, ¿el caso de los valores z?
+Verifique sus respuestas comparándolas con las que se dan. Necesitará el apéndice B.1 o la
+tabla que se encuentra en la parte interior de la pasta trasera de este libro.
+TABLA 7-2 Áreas de valores z seleccionados
+Valores z calculados
+Área
+2.84
+.4977
+1.00
+.3413
+0.49
+.1879
+Ahora se calcula el valor z dada la media poblacional, , la desviación estándar de la
+población, , y una X elegida.
+Los ingresos semanales de los supervisores de turno de la industria del vidrio se rigen por una
+distribución de probabilidad normal con una media de $1 000 y una desviación estándar de
+$100. ¿Cuál es el valor z del ingreso X de un supervisor que percibe $1 100 semanales? ¿Y de
+un supervisor que gana $900 semanales?
+Ejemplo
+De acuerdo con la fórmula (7-5), los valores z de los dos valores X ($1 100 y $900) son:
+Solución
+Para X  $1 100:
+Para X  $900:
+z
+X
+z
+X
+$900
+$1 000
+$100
+$1 100
+$1 000
+$100
+1.00
+1.00
+El valor z de 1.00 indica que un ingreso semanal de $1 100 está a una desviación estándar por encima de la media, y un valor z de –1.00 muestra que un ingreso de $900 está a una
+desviación estándar por debajo de la media. Observe que ambos ingresos ($1 100 y $900) se
+encuentran a la misma distancia ($100) de la media.
+Autoevaluación 7-2
+De acuerdo con la información del ejemplo anterior (  $1 000 y   $100), convierta:
+a)
+El ingreso semanal de $1 225 en un valor z.
+b)
+El ingreso semanal de $775 en un valor z.
+Regla empírica
+Antes de analizar más aplicaciones de la distribución de probabilidad normal estándar, se consideran tres áreas bajo la curva normal que se emplearán en los siguientes capítulos. Estos
+hechos recibieron el nombre de regla empírica en el capítulo 3 (vea la p. 86).
+1.
+Cerca de 68% del área bajo la curva normal se encuentra a una desviación estándar de la
+media, lo que se puede escribir como  1.
+2.
+Alrededor de 95% del área bajo la curva normal se encuentra a dos desviaciones estándares de la media. Esto se puede escribir como  2.
+3.
+Prácticamente toda el área bajo la curva se encuentra a tres desviaciones estándares de
+la media, lo cual se escribe  3.
+OA6 Encontrar las probabilidades por medio de la regla
+empírica.

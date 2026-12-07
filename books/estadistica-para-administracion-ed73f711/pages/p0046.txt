@@ -1,0 +1,58 @@
+Capítulo 1 Estadística descriptiva Parte 1
+F
+Figura 1.10 Cuadro de crecimiento de las importaciones de corazones
+de lechuga y espinaca.
+⎤
+⎡
+⎝⎜
+⎞
+⎠⎟
+V
+V
+V
+V
+⎦
+⎥⎛
+K
+n
+Incremento medio
+(1.10)
+⎣
+⎢
+donde:
+V0 5 valor de la variable en el periodo base.
+V1 5 valor de la variable en el último periodo.
+n 5 número de periodos (años, semestres, bimestres, etc.).
+K 5 una constante (por lo general es 100).
+El incremento medio de las importaciones corazones de lechuga entre 2001 y 2005 es el siguiente:
+EJEMPLO 14
+(
+)
+⎡
+⎤
+⎞
+⎛
+⎠⎟
+Incremento medio
+7 833 925
+3 648 226
+7 833 925
+3 648 226
+2 100
+⎣
+⎢
+⎦
+⎥
+⎝⎜
+Incremento medio 5 18.23%
+Distribución de frecuencias
+Como ya se mencionó los datos analizados en estadística descriptiva se presentan por lo regular
+en tres formas básicas: en texto, en cuadros estadísticos y en gráficas. En las secciones anteriores
+también se proporcionaron los elementos necesarios para elaborar cuadros estadísticos y obtener
+de ellos ciertas medidas de comparación, como porcentajes, razones, incrementos, etc. Sin embargo, es oportuno formalizar la creación de los cuadros estadísticos y las medidas de condensación
+que de ellos se pueden obtener mediante una distribución de frecuencias, o cuadros de frecuencias,
+la cual es la presentación en tabulada de las frecuencias que ocurren en cada característica (subclase o categoría) en las que ha sido dividida una variable. Esta característica puede determinarse
+por un intervalo o cualidad. La elaboración de un cuadro de frecuencia, o tabla de frecuencia,
+puede desarrollarse tanto para una variable cuantitativa como para una variable cualitativa.
+Distribución de frecuencias para variables cuantitativas
+Al respecto, cabe recordar que las variables cuantitativas o métricas pueden ser de dos tipos: continuas o discretas. Primero se estudiará la creación de una tabla de distribución de frecuencias con

@@ -1,0 +1,50 @@
+Capítulo 3 Registro contable
+Transacción 7
+• Activo: las cuentas de materiales de ofi cina y productos químicos aumentan, por lo cual debe hacerse un cargo de $5 000 y $63 000.
+• Pasivo: aumenta porque la compra se realizó a crédito, por lo cual debe hacerse un abono a la cuenta
+de proveedores por $68 000, que es el total de las compras realizadas.
+Materiales de ofi cina
+$5 000
+Productos químicos
+63 000
+Proveedores
+$68 000
+Transacción 8
+• Activo: la cuenta de bancos aumentará porque se obtuvo el préstamo, así que debe aumentarse con
+un cargo de $40 000.
+• Pasivo: la cuenta de documentos por pagar a largo plazo , típica de pasivo, sufre un aumento porque
+se contrajo la obligación de pagar al banco $40 000.
+Bancos
+$40 000
+Documentos por pagar a largo plazo
+$40 000
+Transacción 9
+• Pasivo: la cuenta de acreedores diversos disminuye con un cargo de $60 000 para liquidar la cuenta
+por pagar pendiente.
+• Activo: la cuenta de bancos disminuye porque el pago se realizó con cheque y afecta directamente
+el saldo de esta cuenta.
+Acreedores diversos
+$60 000
+Bancos
+$60 000
+Transacción 10
+• Activo: la cuenta de bancos aumenta por la entrada de efectivo a la cuenta de cheques, así que debe
+hacerse un cargo por $60 000.
+• Activo: la cuenta de clientes aumenta por la prestación del servicio a crédito, debe registrarse un
+cargo por $100 000.
+• Ingresos: la cuenta ingresos por servicios aumenta en $160 000.
+Bancos
+$60 000
+Clientes
+100 000
+Ingresos por servicios
+$160 000
+Transacción 11
+• Activo: la cuenta de bancos disminuye por el pago de las reparaciones realizadas, así que debe
+hacerse un abono de $1 300.
+• Gastos: la cuenta de gasto por mantenimiento aumenta, por lo cual se debe registrar un cargo de
+$1 300.
+Gasto por mantenimiento
+$1 300
+Bancos
+$1 300

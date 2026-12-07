@@ -1,0 +1,63 @@
+ADMINISTRACIÓN DE LAS VENTAS AL DETALLE, AL MAYOREO Y DE LA LOGÍSTICA | CAPÍTULO 18
+| Fig. 18.1 |
+Determinación de la
+cantidad óptima
+de pedido
+Costo total
+por unidad
+Costo por unidad
+Costo de
+almacenamiento
+de inventario
+por unidad
+Costo de
+procesamiento del
+pedido por unidad
+Q*
+Cantidad de pedido
+con frecuencia y el costo promedio por producto será casi constante, similar a los costos de operación. Sin embargo,
+si los costos de preparación son altos, el fabricante puede reducir el costo promedio por unidad al fabricar un mayor
+número de productos y mantener un volumen de existencias considerable.
+Los costos del procesamiento de pedidos se deben comparar contra los costos de almacenamiento de inventario,
+los cuales incluyen gastos de almacén, costos de capital, impuestos, seguros, depreciación y obsolescencia. Los costos
+de almacenamiento podrían alcanzar hasta 30 por ciento del valor del inventario y son más elevados mientras más
+alto es el promedio de existencias. Esto significa que los directores de marketing que deseen que sus empresas tengan
+grandes volúmenes de inventario deben demostrar que la rentabilidad bruta excederá los costos de almacenamiento.
+La cantidad óptima de pedido se puede determinar al observar cómo varían los costos de almacenamiento y de procesamiento de pedidos a diferentes niveles de pedidos. La figura 18.1 muestra que el costo de procesamiento del pedido por unidad disminuye a medida que aumenta el número de unidades pedidas, ya que los costos por pedido se distribuyen entre más
+unidades. Los costos de almacenamiento por unidad aumentan con el número de unidades pedidas, ya que cada unidad permanece más tiempo en el inventario. Estas dos curvas se suman verticalmente y se representan en una curva de costo total. El
+punto mínimo de la curva de costo total se proyecta en el eje horizontal para determinar la cantidad óptima de pedido Q*.74
+Las empresas están reduciendo sus costos de inventario al administrar los artículos del inventario de manera
+distinta, al mantener los artículos de baja rotación en una ubicación central y los de alta rotación en almacenes más
+cercanos a los clientes. Los gerentes también consideran el uso de estrategias de inventario que les proporcionen
+más flexibilidad si algo sale mal, como sucede a menudo, ya sea que ocurra una huelga portuaria en California, un
+terremoto en Japón o una revuelta política en África del Norte y en Medio Oriente. En un mundo interconectado, si
+un vínculo débil no se maneja adecuadamente puede colapsar toda la cadena de suministro.75
+La solución más reciente para tener un inventario cercano a cero es fabricar para surtir los pedidos y no para
+almacenar. Sony denomina a este sistema SOMO “Sell-One, Make-One”. La estrategia de inventario que Dell ha
+utilizado durante años ha sido lograr que sus clientes ordenen una computadora y paguen por ella con antelación.
+Después, Dell utiliza el dinero del cliente para pagar a sus proveedores para que le envíen las piezas necesarias.
+Siempre que los compradores no necesiten el producto de manera inmediata, todos pueden ahorrar dinero. Algunos
+detallistas se deshacen de su exceso de inventario en eBay donde, al prescindir del intermediario tradicional, pueden
+obtener un margen de entre $0.60 y $0.80, en comparación con los $0.10 que obtenían anteriormente.76 Algunos
+proveedores incluso se están deshaciendo del exceso de inventario con el fin de obtener utilidades rápidas.77
+CAMERON HUGHES “Si una cava tiene un lote de ocho barriles, es posible que utilice sólo cinco barriles
+para sus clientes”, dice Cameron Hughes, un négociant de vinos que compra el excedente de mostos de cavas de alta gama y
+de corredores de vinos localizados en Francia, Italia, España, Argentina, Sudáfrica y California y los mezcla para producir costosas
+combinaciones de ediciones limitadas que tienen mucho mejor sabor de lo que cuestan. Un vino Cabernet de California de $100
+podría venderse a $25 por botella o menos con la etiqueta Lot 500 Napa Valley Cabernet Savignon. Los négociants existen desde
+hace mucho tiempo, primero surgieron como intermediarios que vendían o enviaban vinos como mayoristas, aunque la profesión
+se ha expandido a medida que los buscadores de oportunidades como Hughes se involucran más en la producción de sus propios
+vinos. Hughes no posee viñedos, máquinas de envasado ni camiones. Subcontrata a los embotelladores y vende directamente a detallistas como Costco, Sam’s Club y Safeway, eliminando a los intermediarios y sus márgenes de utilidad. Hughes nunca sabe qué
+tipo o cuántas porciones excedentes de vino tendrá, pero ha convertido esto en una ventaja a su favor —crea un nuevo producto
+con cada lote—. Esta rápida rotación es parte de su atractivo para Costco. Los clientes de esta tienda de descuento adoran la idea
+de encontrar una ganga rara y Hughes promueve sus vinos a través de catas de vino en las tiendas y de correos electrónicos sobre
+los próximos lotes numerados, los cuales se venden con rapidez. Los clientes nunca saben exactamente de dónde proviene el vino.
+Cuando Hughes firma los contratos, generalmente debe aceptar acuerdos de privacidad que le prohíben revelar sus fuentes, aunque el folleto de Cameron Confidential que acompaña cada botella de vino puede proporcionar algún indicio sobre su origen.
+Fuente: Cameron Hughes Wine
+Cameron Hughes
+compra excedentes
+de mostos para
+fabricar y vender
+vinos asequibles de
+alta calidad a clientes
+seleccionados.

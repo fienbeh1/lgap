@@ -1,0 +1,39 @@
+16.10 El estadístico de Durbin-Watson
+13. Consulte el ejercicio 9, respecto de las ausencias en Anderson Belts, Inc. Utilice los índices estacionales que calculó para determinar las ausencias desestacionalizadas. Determine la ecuación
+de la tendencia lineal con base en los datos trimestrales de los tres años. Proyecte las ausencias de 2011 ajustadas por temporada.
+14. Consulte el ejercicio 10, respecto de las ventas de Appliance Center. Utilice los índices estacionales que calculó para determinar las ventas desestacionalizadas. Determine la ecuación de la tendencia lineal de los cuatro años con base en los datos trimestrales. Proyecte las ventas de 2011
+ajustadas por temporada.
+16.10 El estadístico de Durbin-Watson
+Los datos u observaciones de series de tiempo recopiladas sucesivamente durante un periodo presentan una dificultad particular cuando se utiliza la regresión. Una de las suposiciones
+que por tradición se emplean en la regresión es que los residuos sucesivos son independientes. Esto significa que los residuos no siguen un patrón, los residuos no están altamente correlacionados, y no hay corridas largas de residuos positivos o negativos. En la gráfica 16-10, los
+residuos aparecen a escala en el eje vertical, y los valores , a lo largo del eje horizontal.
+Observe que hay “corridas” de residuos arriba y debajo de la recta 0. Si calcula la correlación
+entre residuos sucesivos, es probable que la correlación sea fuerte.
+Yˆ
+e4
+e3
+e5
+e6
+e2
+e1
+Residuo
+(0)
+e7
+e8
+e11
+e10
+e9
+GRÁFICA 16-10 Residuos correlacionados
+Esta condición se denomina autocorrelación, o correlación en serie.
+OA9 Probar la
+autocorrelación.
+AUTOCORRELACIÓN Los residuos sucesivos están correlacionados.
+Los residuos sucesivos están correlacionados en datos de series de tiempo debido a que
+un evento de un periodo influye sobre el evento del siguiente. Para explicar esto, el propietario de una mueblería decide obtener una venta especial este mes y gasta una cantidad considerable de dinero en publicidad. Esperaría una correlación entre las ventas y el gasto
+publicitario, pero no todos los resultados del aumento de publicidad se experimentarán este
+mes. Es probable que una parte de su efecto se observe en el mes siguiente. En consecuencia, espere una correlación entre los residuos.
+La relación de regresión en una serie de tiempo se escribe:
+Yt    1Xt  et
+donde el subíndice t sustituye a i para sugerir que los datos se recopilaron en el tiempo.
+Si los residuos están correlacionados, se originan problemas cuando se intenta realizar
+pruebas de hipótesis respecto de los coeficientes de regresión. Asimismo, un intervalo de con-

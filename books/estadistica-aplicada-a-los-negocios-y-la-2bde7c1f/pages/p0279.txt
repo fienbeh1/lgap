@@ -1,0 +1,57 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+viación estándar es de 60 unidades semanales. Si el bono se paga sobre el 5% más alto de producción, ¿a partir de cuántas unidades se debe pagar?
+54. Fast Service Truck Lines utiliza exclusivamente el Ford Super Duty F-750. La administración realizó un estudio acerca de los costos de mantenimiento y determinó que el número de millas que se
+recorrieron durante el año tenía una distribución normal. La media de la distribución fue de 60 000
+millas, y la desviación estándar, de 2 000 millas.
+a) ¿Qué porcentaje de los Ford Super Duty-750 registró en su bitácora 65 200 millas o más?
+b) ¿Qué porcentaje de los Ford Super Duty-750 registró en su bitácora más de 57 060 millas y
+menos de 58 280?
+c) ¿Qué porcentaje de los Ford Super Duty-750 recorrió 62 000 millas o menos durante el año?
+d ) ¿Es razonable concluir que ninguno de los camiones recorrió más de 70 000 millas? Explique.
+55. Best Electronics, Inc., promueve una política de devoluciones sin complicaciones. La cantidad de
+artículos devueltos al día tiene una distribución normal. La cantidad media de devoluciones de los
+clientes es de 10.3 diario, y la desviación estándar, de 2.25 diario.
+a) ¿Qué porcentaje de días hay 8 o menos clientes que devuelven artículos?
+b) ¿Qué porcentaje de días hay entre 12 y 14 clientes que devuelven artículos?
+c) ¿Existe alguna probabilidad de que haya un día sin devoluciones?
+56. Un informe reciente de BusinessWeek señala que 20% de los empleados le roba a la empresa
+cada año. Si una compañía tiene 50 empleados, ¿cuál es la probabilidad de que:
+a) menos de 5 empleados roben?
+b) más de 5 empleados roben?
+c) exactamente 5 empleados roben?
+d ) más de 5 empleados y menos de 15 roben?
+57. Como parte de su suplemento dominical dedicado a la salud, el diario Orange County Register
+informó que 64% de los varones estadounidenses mayores de 18 años considera la nutrición una
+prioridad en su vida. Suponga que se elige una muestra de 60 hombres. ¿Cuál es la probabilidad
+de que:
+a) 32 o más hombres consideren importante la nutrición?
+b) 44 o más hombres la consideren importante?
+c) más de 32 y menos de 43 la consideren importante?
+d ) exactamente 44 hombres la consideren importante?
+58. Se calcula que 10% de los alumnos que presentan la parte correspondiente a métodos cuantitativos del examen Certified Public Account (CPA) la reprobará. Este sábado presentarán el examen
+60 estudiantes.
+a) ¿Cuántos esperaría que reprueben? ¿Cuál es la desviación estándar?
+b) ¿Cuál es la probabilidad de que reprueben exactamente 2 estudiantes?
+c) ¿Cuál es la probabilidad de que reprueben por lo menos 2 estudiantes?
+59. La Traffic Division de Georgetown, Carolina del Sur, informó que 40% de las persecuciones de
+automóviles da como resultado algún accidente grave o leve. Durante el mes en que ocurren 50
+persecuciones de alta velocidad, ¿cuál es la probabilidad de que 25 o más terminen en un accidente grave o leve?
+60. Ochenta por ciento de las habitaciones de los cruceros de la línea Royal Viking se encuentra ocupado durante septiembre. En el caso de un crucero con 800 habitaciones, ¿cuál es la probabilidad
+de que 665 o más habitaciones se encuentren ocupadas ese mes?
+61. El objetivo de los aeropuertos de Estados Unidos que tienen vuelos internacionales consiste en
+autorizar estos vuelos en un lapso de 45 minutos. Es decir, 95% de los vuelos se autoriza en un
+periodo de 45 minutos, y la autorización del 5% restante tarda más. Suponga, asimismo, que la
+distribución es aproximadamente normal.
+a) Si la desviación estándar del tiempo que se requiere para autorizar un vuelo internacional es de
+5 minutos, ¿cuál es el tiempo medio para autorizar un vuelo?
+b) Suponga que la desviación estándar es de 10 minutos, no los 5 del inciso a). ¿Cuál es la nueva
+media?
+c) Un cliente tiene 30 minutos para abordar su limusina a partir del momento que aterriza su avión.
+Con una desviación estándar de 10 minutos, ¿cuál es la probabilidad de que cuente con tiempo suficiente para subir a la limusina?
+62. Los fondos que despacha el cajero automático localizado cerca de las cajas en un centro comercial de Kroger, en Union, Kentucky, tienen una distribución de probabilidad normal con una media
+de $4 200 al día y una desviación estándar de $720 al día. La máquina se encuentra programada
+para notificar al banco más próximo si la cantidad que despacha el cajero es muy baja (menor que
+$2 500) o muy alta (más de $6 000).
+a) ¿Qué porcentaje de días se notificará al banco si la cantidad despachada es muy baja?
+b) ¿Qué porcentaje de días se notificará al banco si la cantidad despachada es muy alta?
+c) ¿Qué porcentaje de días no se notificará al banco la cantidad despachada?

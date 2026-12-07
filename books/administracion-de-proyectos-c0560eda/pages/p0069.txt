@@ -1,0 +1,38 @@
+Métodos de trabajo 45
+Seguridad
+SSL/128 bits
+•
+Requerimientos mínimos del sistema
+Computadora con un mínimo de 256 MB de memoria RAM.
+Navegador FireFox o Internet Explorer 6 en adelante para Windows.
+Procesador Pentium III en adelante.
+•
+•
+•
+Ambiente operacional fi nal. Sólo se actualizó el servidor de datos agregándole un disco duro para
+crear un arreglo de disco con el fi n de poner la información en espejo, pues era un requisito de
+disponibilidad. Se agregó además un disco duro para respaldos.
+Fase 2. Ofrecer capacitación a los usuarios, administradores y técnicos
+Los usuarios principales del sistema están clasifi cados como sigue: coordinador incubadora, administrador, incubando, monitor, instructor, proveedor, gobierno, contabilidad universidad.
+La capacitación se realizó en dos modalidades: taller presencial introductorio para cada tipo de
+rol (tres horas cada uno) y autodidacta a través de los manuales y videos en línea. Para adquirir un
+nivel de destreza básico se requirieron dos semanas de uso.
+Fase 3. Realizar la conversión de datos y el cambio del sistema
+Los datos actualmente están en diferentes plataformas. Los relacionados con incubandos, proyectos y consultores están en SQL Server® de Microsoft, en un servidor de bases de datos de uso
+exclusivo de PROGINNT. Los relacionados con transacciones contables de la incubadora se gestionan
+en el sistema e-Procurement de Oracle de la universidad.
+La información referente a pagos a consultores, fi nanciamientos recibidos de los gobiernos estatal y federal, presupuesto anual de la universidad por partidas, así como cobros a incubandos y
+otros clientes, se encuentra en varios archivos de Excel de los años 2006 a la fecha. La información
+anterior a 2006 no se va a migrar.
+El inventario físico de activos está en papel.
+La estrategia de conversión incluyó:
+1. Análisis de datos en Excel para su normalización.
+2. Programación de rutina de conversión en Visual Basic®.
+3. Ejecución de la rutina, por única vez, para subir todos los datos al servidor.
+Los datos en papel relativos a los activos fi jos fueron capturados con un esfuerzo de 62 horashombre.
+Los que están en otras plataformas de bases de datos serán consultados en línea a través de
+servicios Web.
+Las pruebas del sistema por módulos y de manera integral se hicieron con casos normales y con
+excepciones, mismos que se habían modelado con casos de uso en la fase de requisitos del sistema. Una vez que las salidas esperadas fueron validadas, se liberó el sistema y se inició el pilotaje
+en paralelo con los procedimientos actuales.
+Dos meses después se realizó el cambio del sistema con éxito.

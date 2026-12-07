@@ -1,0 +1,97 @@
+◆Más elasticidades de la
+demanda
+De vuelta a nuestro ejemplo de las pizzas, imaginemos
+que usted está tratando de calcular cómo afectará a la demanda de sus pizzas un aumento al precio que hicieron
+en el restaurante de hamburguesas vecino. Sabe que las
+pizzas y las hamburguesas son bienes sustitutos, y también que cuando el precio de un sustituto de la pizza
+sube, la demanda de pizza aumenta, pero quiere saber
+cuánto aumentará.
+También sabe que la pizza y las bebidas embotelladas
+son bienes complementos, y que si el precio de un complemento de la pizza sube, la demanda de pizza disminuye. Así que se pregunta cuánto hará bajar la demanda
+de sus pizzas un aumento en el precio de una bebida
+embotellada.
+Para responder a estas preguntas necesita calcular la
+elasticidad cruzada de la demanda. Examinemos esta
+medida de la elasticidad.
+Elasticidad cruzada de la demanda
+Para medir la influencia de un cambio en el precio de
+un sustituto o complemento utilizamos el concepto
+de elasticidad cruzada de la demanda. La elasticidad
+cruzada de la demanda es una medida de la sensibilidad
+de la demanda de un bien ante el cambio de precio de
+un sustituto o de un complemento, cuando el resto
+de los factores permanece constante. Para calcular
+la elasticidad cruzada de la demanda empleamos la
+fórmula:
+Cambio porcentual en la
+Elasticidad cruzada
+cantidad demandada
+Cambio porcentual en el precio
+de un sustituto o complemento
+de la demanda
+La elasticidad cruzada de la demanda puede ser
+positiva o negativa. Cuando se trata de un sustituto
+es positiva, y cuando se trata de un complemento es
+negativa.
+Sustitutos Suponga que el precio de la pizza es constante y que se compran 9 pizzas por hora. Entonces el
+precio de una hamburguesa sube de 1.50 a 2.50 dólares.
+No hay ningún otro factor que influya en los planes de
+compra y la cantidad de pizzas compradas aumenta
+a 11 por hora.
+El cambio en la cantidad demandada es la nueva cantidad, 11 pizzas, menos la cantidad original, 9 pizzas,
+es decir, +2 pizzas. La cantidad promedio es 10 pizzas.
+Por lo tanto, la cantidad demandada de pizzas aumenta
+en 20 por ciento (+20). Es decir,
+¢Q>Qprom = 1+2>102 * 100 =
++ 20%.
+Más elasticidades de la demanda
+El cambio en el precio de una hamburguesa, un sustituto de la pizza, es igual al nuevo precio, 2.50 dólares,
+menos el precio original, 1.50 dólares, o sea, +1 dólar.
+El precio promedio es 2 dólares por hamburguesa.
+Por lo tanto, el precio de una hamburguesa sube
+en 50 por ciento (+50). Es decir,
+¢P>Pprom = 1 + 1>22 * 100 = +50%.
+De tal manera que la elasticidad cruzada de la demanda de pizza con respecto al precio de la hamburguesa es:
++ 20%
++ 50% = 0.4.
+En la figura 4.6 se ilustra la elasticidad cruzada de la
+demanda. Como las pizzas y las hamburguesas son bienes
+sustitutos, cuando el precio de una hamburguesa sube,
+la demanda de pizzas aumenta. La curva de demanda
+de las pizzas se desplaza hacia la derecha, de D0 a D1.
+Debido a que un aumento en el precio de las hamburguesas provoca un incremento en la demanda de pizzas,
+la elasticidad cruzada de la demanda de pizzas con
+respecto al precio de las hamburguesas es positiva:
+tanto el precio como la cantidad cambian en la
+misma dirección.
+FIGURA 4.6
+Elasticidad cruzada de la
+demanda
+Precio de la pizza
+El precio de una
+hamburguesa, un
+sustituto, sube.
+La elasticidad
+cruzada es positiva.
+El precio de
+una bebida
+embotellada,
+un complemento, sube.
+La elasticidad
+cruzada es
+negativa.
+D1
+D0
+D2
+Cantidad de pizzas
+Las hamburguesas son un sustituto de la pizza. Cuando
+el precio de las hamburguesas sube, la demanda de pizza
+aumenta y la curva de demanda de la pizza se desplaza
+hacia la derecha, de D0 a D1. La elasticidad cruzada de
+la demanda es positiva.
+Las bebidas embotelladas son un complemento de la
+pizza. Cuando el precio de una bebida embotellada sube,
+la demanda de pizza disminuye y la curva de demanda
+de la pizza se desplaza hacia la izquierda, de D0 a D2.
+La elasticidad cruzada de la demanda es negativa.
+animación

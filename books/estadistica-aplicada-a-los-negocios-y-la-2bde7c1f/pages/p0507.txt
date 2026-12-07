@@ -1,0 +1,94 @@
+CAPÍTULO 13 Regresión lineal y correlación
+a) Determine la ecuación de regresión.
+b) Encuentre el valor de
+cuando X es 7.
+15. La Bradford Electric Illuminating Company estudia la relación entre kilowatts-hora (miles) consumidos y el número de habitaciones de una residencia privada familiar. Una muestra aleatoria de 10
+casas reveló lo siguiente.
+Yˆ
+Número de
+Kilowatts-hora
+Número de
+Kilowatts-hora
+habitaciones
+(miles)
+habitaciones
+(miles)
+a) Determine la ecuación de regresión.
+b) Encuentre el número de kilowatts-hora, en miles, de una casa de seis habitaciones.
+16. El señor James McWhinney, presidente de Daniel-James Financial Services, considera que hay
+una relación entre el número de contactos con sus clientes y la cantidad de ventas. Para probar
+esta afirmación, el señor McWhinney reunió la siguiente información muestral. La columna X indica el número de contactos con sus clientes el mes anterior, mientras que la columna Y indica el
+valor de las ventas (miles de $) el mismo mes por cada cliente muestreado.
+Número de
+Ventas (miles
+Número de
+Ventas (miles
+contactos ,
+de dólares),
+contactos,
+de dólares),
+X
+Y
+X
+Y
+a) Determine la ecuación de regresión.
+b) Encuentre las ventas estimadas si se hicieron 40 contactos.
+17. En un artículo reciente en BusinessWeek se enumeran las “Best Small Companies”. Nos interesan
+los resultados actuales de las ventas e ingresos de ellas. Se seleccionó una muestra de 12 empresas, y a continuación se reportan sus ventas e ingresos, en millones de dólares.
+Ventas
+Ingresos
+Ventas
+Ingresos
+(miles de
+(miles de
+(miles de
+(miles de
+Compañía
+dólares)
+dólares)
+Compañía
+dólares)
+dólares)
+Papa John’s International
+$89.2
+$4.9
+Checkmate Electronics
+$17.5
+$ 2.6
+Applied Innovation
+18.6
+4.4
+Royal Grip
+11.9
+1.7
+Integracare
+18.2
+1.3
+M-Wave
+19.6
+3.5
+Wall Data
+71.7
+8.0
+Serving-N-Slide
+51.2
+8.2
+Davidson & Associates
+58.6
+6.6
+Daig
+28.6
+6.0
+Chico’s FAS
+46.8
+4.1
+Cobra Golf
+69.2
+12.8
+Sean las ventas la variable independiente, y los ingresos, la dependiente.
+a) Trace un diagrama de dispersión.
+b) Calcule el coeficiente de correlación.
+c) Determine la ecuación de regresión.
+d) Estime los ingresos de una compañía pequeña con ventas por $50.0 millones.
+18. Se realiza un estudio de fondos mutualistas para fines de inversión en varios de ellos. Este estudio en particular se enfoca en los activos y su desempeño a cinco años. La pregunta: ¿es posible
+determinar la tasa de rendimiento a cinco años con base en los activos del fondo? Se selecciona-

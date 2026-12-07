@@ -1,0 +1,40 @@
+Capítulo 2 Estadística descriptiva Parte 2
+8.5
+Me 5 1
+El valor 8.5 divide al conjunto exactamente en la mitad, lo que indica que 50% de los datos
+tiene un valor menor que 8.5 y el otro 50% un valor mayor que este.
+Como puede observarse, el estadístico encuentra el punto central del conjunto de datos sin
+importar los valores que estos tengan. Sin embargo, esto puede ser contradictorio al comparar su
+comportamiento ante la media aritmética.
+Si se calcula la media y la mediana del conjunto de datos 1, 2, 3, 8, 11, los resultados que se obtienen son: media 5 5 y mediana 5 3. Si se cambia el quinto dato del conjunto de 11 a 16, entonces
+la mediana seguirá siendo igual a tres (Me 5 3), pero la media será seis (X 5 6).
+EJEMPLO 14
+Con este análisis se concluye que la mediana es un estadístico no sensible a los datos numéricos extremos, ya que no los toma en cuenta en su cálculo mientras que la media es muy sensible a
+ellos, como ya se había indicado.
+Cálculo de la mediana para variables cualitativas
+La mediana es un estadístico que tiene la ventaja de poder analizar datos no cuantitativos, a diferencia de la media aritmética, y de encontrar su punto central.
+Las opiniones de siete individuos acerca de un producto (en la escala: malo, regular y bueno) son:
+bueno, regular, malo, malo, bueno, malo, bueno; al ordenarlas en forma ascendente se tiene:
+EJEMPLO 15
+malo, malo, malo, regular, bueno, bueno, bueno
+Por tanto, la mediana es regular, lo que indica que 50% de los individuos clasifica al producto
+por debajo de esta categoría y el otro 50% por arriba de ella.
+La respuesta a una pregunta el número de ejercicios de Estadística que se resuelven en clase, del
+cuestionario que tiene como objetivo detectar los factores que influyen en el aprendizaje de Estadística (con escala: escala suficiente, poco suficiente, insuficiente) son: suficiente, poco suficiente,
+insuficiente, insuficiente, poco suficiente, insuficiente, insuficiente, poco suficiente; al ordenarla en
+forma descendente se tiene:
+EJEMPLO 16
+suficiente, suficiente, poco suficiente, poco suficiente, poco suficiente,
+poco suficiente, insuficiente, insuficiente, insuficiente
+Por tanto, la mediana es poco suficiente; lo que indica que 50% de los estudiantes clasifica al
+factor aprendizaje de la Estadística por debajo de esta categoría y el otro 50% por arriba de ella.
+La respuesta a una pregunta asigna tareas y trabajos que favorecen el aprendizaje del cuestionario
+de Evaluación Docente 2016-2 al grupo EA51 (con escala: siempre, casi siempre, pocas veces,
+nunca) son: siempre, pocas veces, siempre, pocas veces, casi siempre, nunca, pocas veces, casi siempre, siempre, casi siempre, siempre, siempre, siempre, casi siempre, siempre; al ordenarla en forma
+descendente se tiene:
+EJEMPLO 17
+siempre, siempre, siempre, siempre, siempre, siempre, casi siempre, casi siempre, casi siempre,
+casi siempre, pocas veces, siempre, pocas veces, pocas veces, pocas veces, nunca
+Por tanto, la mediana es casi siempre; lo que indica que 50% de los estudiantes clasifica el
+factor tareas y trabajos que favorecen el aprendizaje de la Estadística por debajo de esta categoría
+y el otro 50% por arriba de ella.

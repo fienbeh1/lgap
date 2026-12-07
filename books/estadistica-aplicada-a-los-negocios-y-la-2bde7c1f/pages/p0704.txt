@@ -1,0 +1,61 @@
+Respuestas a las autoevaluaciones
+Capítulo 17
+Respuestas a las autoevaluaciones
+17-1 a) Frecuencias observadas.
+b) Seis (seis días de la semana).
+c) 10. Total de las frecuencias observadas 
+ 6 
+17-3 El valor p es 0.865 y no hay grandes diferencias entre la
+recta verde normal y los puntos que representan los
+datos. No rechace la hipótesis nula de que la distribución
+es normal.
+17-4 a) Tabla de contingencia
+b) H0: No hay relación entre el ingreso y jugar a la lotería.
+60/6  10.
+d) 5; k  1  6  1  5.
+e) 15.086 (de la tabla ji cuadrada en el apéndice B.3).
+f)
+H1: Hay relación entre el ingreso y jugar a la lotería.
+c) Se rechaza H0 si 2 es mayor que 5.991.
+d)
+2  © c (fo  fe)2
+d  (12  10)2
+ # # #  (9  10)2
+ 0.8
+fe
+2  (46  40.71)2
+40.71
+ (28  27.14)2
+27.14
+ (21  27.14)2
+g) No se rechaza H0.
+h) El absentismo se distribuye de manera uniforme
+27.14
+ (14  19.29)2
+19.29
+ (12  12.86)2
+12.86
+ (19  12.86)2
+durante la semana. Las diferencias observadas se
+deben a la variación en el muestreo.
+17-2 H0: PC  .60, PL  .30 y PU  .10.
+H1: La distribución no es como la anterior.
+Se rechaza H0 si 2  5.991.
+12.86
+ 6.544
+e) Se rechaza H0. Hay relación entre el nivel de ingreso y
+jugar a la lotería.
+(fo  fe )2
+fe
+fe
+fo
+Categoría
+Actuales
+1.33
+Atrasadas
+6.00
+Irrecuperables
+2.00
+9.33
+Se rechaza H0. Los datos de las cuentas por cobrar no
+reflejan el promedio nacional.

@@ -1,0 +1,72 @@
+V
+Para trabajar con la calculadora, el usuario puede establecer uno de seis idiomas
+disponibles. Para seleccionar el idioma, proceda de la siguiente forma:
+), aparece el menú
+Modos.
+1. Al oprimir la tecla
+(segunda función de
+2. Se oprime la tecla que se encuentra debajo del elemento del menú
+(inter nacional).
+3. Se oprime la tecla que se encuentra debajo del elemento del menú cuyo idioma se desea (
+, para escoger idioma español).
+al mismo tiempo, se ajusta el
+contraste de la pantalla para acomodarlo al mejor ángulo de visión y las condiciones
+de iluminación.
+y
+o
+y
+Si se oprimen las teclas
+La calculadora puede trabajar con dos tipos de lógica: aritmética o RPN. Para elegir
+el modo aritmético, se sigue la siguiente secuencia de tecleo:
+ &ODJFOEBMBDBMDVMBEPSB
+2. Presione la tecla de cambio.
+3. Presione la tecla
+.
+4. Se oprime la tecla que se encuentra debajo del elemento del menú marcado
+como
+.
+para salir del menú.
+5. Presione la tecla
+Al encender por primera vez la calculadora, los números se presentan con dos cifras decimales; es posible modificar el número de cifras decimales que se presentan
+en pantalla siguiendo estos pasos:
+1. Oprima la tecla
+.
+, con el fin de
+visualizar todas las cifras decimales. Si se desea manejar un cierto número
+de cifras decimales, oprima la tecla del elemento
+2. Oprima la tecla que se encuentra debajo del elemento
+, enseguida escriba
+el número de cifras decimales que desea y oprima la tecla
+.
+seguida de la tecla del elemento que contiene el punto
+decimal, se intercambia la coma decimal por el punto decimal.
+Al oprimir la tecla
+, la cual se encuentra como segunda función de la tecla
+. Por ejemplo, si se desea obtener el resultado de 3.454.8, se
+procede de la siguiente forma:
+Para elevar a una potencia se utiliza la tecla
+3.45
+4.8
+381.532603728
+1 (segunda función de la tecla
+y
+).
+Para calcular raíces se utilizan las teclas
+x
+x
+x
+5116 807 se sigue esta secuencia de tecleo:
+Por ejemplo, para obtener el resultado de
+16 807
+x
+x
+x
+La calculadora HP 17bII posee 10 memorias independientes disponibles, numeradas del 0 al 9, las cuales pueden ser utilizadas para almacenar números.
+Para almacenar el número mostrado en pantalla en una memoria, se oprime la
+tecla
+seguida de un número entre 0 y 9. Para recuperar un número almacenado
+en una memoria, se oprime la tecla
+seguida del dígito en donde se encuentre
+FMOÙNFSPRVFEFTFBNPTSFDVQFSBS&MOÙNFSPTFNVFTUSBFOMBQBOUBMMBZDPOUJOÙB
+almacenado en la memoria.
+Preliminares

@@ -1,0 +1,35 @@
+15.6 Índices ponderados
+Ejemplo
+Utilice la información de la tabla 15-3 para determinar el índice de Paasche. Analice cuál de los
+índices debe usar.
+Solución
+Una vez más, debido a la naturaleza repetitiva de los cálculos, emplee Excel para realizar los
+cálculos. Los resultados se muestran en la siguiente captura de pantalla.
+El índice de Paasche es 135.6, determinado por
+P  ©ptqt
+(100)  $811.60
+(100)  135.6
+©p0qt
+$598.36
+Este resultado indica un aumento de 35.6% del precio de esta “canasta básica” de artículos entre 1999 y 2009. Es decir, cuesta 35.6% más comprar estos artículos en 2009 que en
+1999. El índice de Paasche refleja mejor la situación actual. Se debe observar que el índice de
+Laspeyres se emplea con más frecuencia debido a que hay menos datos que actualizar en
+cada periodo. El Índice de Precios al Consumidor, que es el índice que se reporta con más frecuencia, es un ejemplo del índice de Laspeyres.
+¿Cómo decidir cuál índice se debe emplear? ¿Cuándo es más adecuado el índice de
+Laspeyres y cuándo lo es el de Paasche?
+Laspeyres
+Ventajas
+Requiere datos sobre cantidades sólo del periodo base, lo que permite
+una comparación más significativa en el transcurso del tiempo. Los cambios en el índice se pueden atribuir a cambios de precio.
+Desventajas
+No refleja cambios que el tiempo genera en los patrones de compra.
+Además, puede ponderar demasiado los artículos cuyos precios aumentan.
+Paasche
+Ventajas
+Como utiliza cantidades del periodo actual, refleja los hábitos actuales
+de compra.
+Desventajas
+Requiere datos de cantidades del año actual. Como se utilizan cantidades diferentes cada año, es imposible atribuir cambios en el índice a
+cambios sólo en el precio. Tiende a ponderar demasiado los artículos
+cuyos precios declinaron. Necesita que los precios se vuelvan a calcular
+cada año.

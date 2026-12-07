@@ -1,0 +1,48 @@
+Módulo 1: Matemáticas y Sociedad Aplicaciones estadísticas en las Ciencias Sociales
+población, y se les llama estadísticos cuando se refieren a una muestra. Aunque en general se
+habla de estadísticos para referirse tanto a éstos como a los parámetros.
+En la Estadística las variables se dividen en cuantitativas y cualitativas. Las variables
+cualitativas (o nominales) son variables de cuyos valores sólo se puede decir que son distintos.
+En las variables cuantitativas sus valores, además de ser distintos, se pueden ordenar (de mayor
+a menor). Las variables cuantitativas se dividen en tres tipos: ordinales, de intervalo y de razón.
+En las variables ordinales los valores son distintos y se pueden ordenar. En las variables de
+intervalo además de esos dos rasgos (distintos, ordenados) existe una unidad común. Y en las de
+razón además de esos tres rasgos existe un cero real. La afiliación política es una variable
+nominal. La altura o el peso son variables de razón.
+En la estadística descriptiva el interés del estudio puede estar en una variable, en dos
+variables o en tres o más variables. En cuanto al estudio de una sola variable las características
+que se pueden estudiar de cada variable son:
+1. Distribuciones de frecuencias a través de histogramas, gráficas de barras o polígonos de
+frecuencias.
+2. La tendencia central, es decir, el valor más representativo de la muestra, se indica
+mediante la media, la mediana o la moda dependiendo del tipo de variable estudiada.
+3. La dispersión de los datos, si están o no muy agrupados los números, se estudia
+mediante la desviación típica, la varianza, la amplitud semiintercuartílica o el rango
+dependiendo del tipo de variable.
+4. La forma de las distribuciones, a través de los coeficientes de asimetría y apuntamiento.
+La forma de la distribución toma como patrón la distribución normal o campana de
+Gauss. En la distribución normal la mayoría de las puntuaciones se agrupan en torno a la media,
+y en la que cuanto más lejos se encuentra la puntuación de la media más rara es. Además,
+existen igual número de puntuaciones a ambos lados de la media. Y la asimetría y el
+apuntamiento valen cero para una distribución normal.
+Los estadísticos anteriores son aplicados a muestras, pero cuando el interés está en el
+individuo cada sujeto se puede estudiar con respecto a la muestra que pertenece. Se puede
+estudiar su puntuación directa, la puntuación diferencial (la diferencia con respecto a la media),
+y la puntuación típica (la distancia en desviaciones típicas a la media). La puntuación típica
+permite comparar verazmente las puntuaciones en distintas variables con medias y desviaciones
+típicas diferentes. Otro índice de la posición del sujeto en su grupo es el percentil, que indica el
+porcentaje de casos que tienen puntuaciones inferiores a la suya.
+En el estudio de dos variables lo que interesa usualmente es hallar la relación que hay
+entre las variables. Se utiliza el coeficiente de correlación de Pearson cuando las variables son
+cuantitativas. Este coeficiente varía entre uno y menos uno; cuando vale cero indica que no hay
+relación entre las variables, y cuando vale uno o menos uno que la relación es perfecta. El
+estudio de la relación se puede complementar con su representación gráfica mediante la nube de
+puntos o gráfico de dispersión.
+El estudio de la relación entre variables cualitativas se realiza mediante tablas de
+contingencia y estadísticos basados en el estadístico chi cuadrado. Hay otra serie de estadísticos
+cuando se intenta estudiar la relación entre variables cuantitativas y cualitativas.
+Cuando se estudia la relación entre varias variables la técnica por excelencia es la
+regresión múltiple. Ésta da un índice, que varía entre cero y uno, de la relación entre una
+variable y un conjunto de variables. Otros índices estadísticos son: la correlación parcial, que
+estudia la relación entre dos variables cuantitativas eliminando el influjo sobre ellas de otras
+Curso Universitario Interdisciplinar “Sociedad, Ciencia, Tecnología y Matemáticas” 2003

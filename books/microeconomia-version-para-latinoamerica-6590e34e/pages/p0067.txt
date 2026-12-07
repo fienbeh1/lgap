@@ -1,0 +1,132 @@
+Problemas y aplicaciones
+PROBLEMAS y APLICACIONES ◆
+Trabaje en los problemas 1-5 del plan de estudio del capítulo 1A y obtenga retroalimentación al instante.
+Trabaje en los problemas 6-10 como tarea, examen o prueba si los asigna su profesor.
+1. La hoja de cálculo que aparece a continuación
+ofrece datos de la economía estadounidense.
+La columna A indica el año, la B la tasa de inflación,
+la C la tasa de interés, la D la tasa de crecimiento
+y la E la tasa de desempleo.
+A
+B
+C
+D
+E
+5.6
+2.5
+7.6
+2.8
+5.4
+3.7
+7.4
+2.9
+4.9
+4.5
+7.3
+2.3
+4.5
+4.2
+6.5
+1.6
+4.2
+4.4
+7.0
+2.2
+4.0
+3.7
+7.6
+3.4
+4.7
+0.8
+7.1
+2.8
+5.8
+3.6
+6.5
+1.6
+6.0
+3.1
+5.7
+2.3
+4.6
+2.9
+5.6
+2.5
+4.6
+2.2
+5.6
+4.1
+a. Trace una gráfica de series de tiempo de la tasa de
+inflación.
+b. ¿En qué año(s): (i) la inflación fue más alta,
+(ii) la inflación fue más baja, (iii) aumentó,
+(iv) disminuyó, (v) aumentó más y
+(vi) disminuyó más?
+c. ¿Cuál fue la principal tendencia de la inflación?
+d. Trace un diagrama de dispersión para representar
+la relación entre la tasa de inflación y la tasa de
+interés. Describa la relación.
+e. Trace un diagrama de dispersión para representar
+la relación entre la tasa de crecimiento y la tasa de
+desempleo. Describa dicha relación.
+2. ‘Hulk’ encabeza la taquilla con ventas de
+54.5 millones de dólares:
+Salas de cines
+Ingresos
+Película
+(número)
+(dólares por sala
+de cine)
+Hulk
+3 505
+15 560
+The Happening
+2 986
+10 214
+Zohan
+3 462
+4 737
+Crystal Skull
+3 804
+3 561
+Bloomberg.com, 15 de junio de 2008
+a. Trace una gráfica para mostrar la relación entre los
+ingresos por sala de cine representados en el eje y y
+el número de salas de cine representado en el eje x.
+Describa la relación.
+b. Calcule la pendiente de la relación entre 3 462 y
+3 804 salas de cine.
+3. Calcule la pendiente de la relación que se muestra en
+la siguiente figura.
+y
+4.0
+8.0
+12.0
+x
+4. Use la siguiente figura para calcular la pendiente
+de la relación:
+a. En los puntos A y B.
+b. A lo largo del arco AB.
+y
+10.0
+8.0
+A
+6.0
+4.0
+B
+1.5
+x
+5. La siguiente tabla indica el precio de un paseo en
+globo aerostático, la temperatura y el número
+de viajes diarios.
+Viajes en globo
+(número por día)
+Precio
+(dólares por viaje)
+10 °C
+20 °C
+30 °C
+Trace gráficas para mostrar la relación entre:
+a. El precio y el número de viajes, manteniendo la
+temperatura constante. Describa esta relación.
+b. El número de viajes y la temperatura, manteniendo el precio constante.

@@ -1,0 +1,247 @@
+Capítulo 2
+Estadística descriptiva
+Parte 2
+H
+Estadística para Administración - Microsoft Excel
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+第
+Calibri
+A
+=
+=
+Ajustar texto
+General
+∑Autosuma
+Rellenar
+Pegar
+NK
+S
+·A
+Ⅲ
+Combinar y centrar
+$ ν % 000
+condicional- como tabla- celda
+Formato
+Darformato Estilos de
+Insertar Ellminar Formato
+2Borrar
+y filtrar seleccionar
+Ordenar
+Buscar y
+Portapap.
+Fuente
+Alineación
+G
+Número
+Estilos
+Celdas
+Modificar
+R28
+fx
+CC=
+E
+F
+G
+H
+I
+」
+K
+L
+M
+N
+o
+p
+Q
+R
+S
+T
+U
+8.19
+##
+8.60
+15.63
+15.63
+96.88
+11 12
+ti = Dato mayor-Dato menor/ K
+9.00
+#
+9.41
+3.13
+3.13
+100.00
+ti = 0.8
+9.81 ##
+10.22
+0.0
+Total
+100.00
+14 1
+error = 0.05
+Madidas de Tendencia Central
+Medidas de DISPERCIÓN
+Media = 7.33
+Rango = 4.7
+Sesgo a la izquierda o negativo
+Coefiente de curtosis Platocúrtica
+Mediana = 7.45
+Varianza 1.06
+20 2 2
+Moda = 7.65
+D.S. = 1.03
+Media < Mdn < Mo
+CC = 2.38
+d1 = 3
+CV = 14.02%
+7.33
+7.45
+7.65
+d2 = 6
+DAP = 0.84
+Q1 = 6.67
+Coeficiente de Sesgo Izquierda
+24 25 20
+Q3 = 8.04
+CS = -0.28
+Hoja1
+Histograma
+PoligonoojivaHoja2
+Calif.32
+Hoja3
+Hoja4
+fig.2.28
+III
+isto
+100%
++
+e
+W
+08/02/2016
+10:08 p. m.
+41.
+Estadística para Administración - Microsoft Excel
+X
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+X
+Calibri
+AA
+General
+∑Autosuma
+a
+Rellenar
+Pegar
+NK
+S
+Ⅲ
+Combinar y centrar
+$ ν % 000
+condicional- como tabla celda
+Formato
+Darformato Estilos de
+Insertar Ellminar Formato
+2Borrar
+y filtrar seleccionar
+Ordenar
+Buscary
+Portapap.
+Fuente
+Alineación
+Número
+Estilos
+Celdas
+Modificar
+M31
+fx
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+4.41
+19.45
+19.45
+4.41
+4.41
+85.
+Total
+159.44
+63.23
+-27.
+19 77 181
+Madidas de Tendencia Central
+Variabilidad
+Sesgo a la izquierda o negativo
+X
+< Mdn =
+Mo
+19 20 2 2 2 24 5 20 77
+Media = 15.59
+Rango = 9.0
+15.59
+16.00
+16.00
+n/2 = 19.5
+Varianza =4.20
+Mediana = 16.00
+D.S. = 2.05
+Coeficiente de Sesgo
+Izquierda (<0)
+Mo=16
+CV = 13.14%
+CS = -0.08
+DAP = 1.62
+Coefiente de curtosis
+Platocúrtica (<3)
+CC = 2.55
+Q1
+9.75 Posición
+Q1 = 14
+Q2
+19.5 Posición
+Q2 = 16
+Q3
+29.25 Posición
+Q3 = 17
+20 20
+Hoja1
+Histograma
+Poligono
+ojivaHoja2
+Calif.32
+Hoja3
+Hoja4
+fig.2.28
+Hoja5
+II
+Listo
+100%
++
+e
+W
+all
+08/02/2016
+11:07 p. m.

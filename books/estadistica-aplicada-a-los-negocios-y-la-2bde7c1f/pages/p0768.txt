@@ -1,0 +1,58 @@
+19.8 Muestreo de aceptación
+• General Motors compra parabrisas de muchos proveedores. GM insiste en que los lotes
+sean de 1 000, y está dispuesto a aceptar 50 o menos defectos en cada lote, es decir, 5%
+de defectos. Le gustaría desarrollar un procedimiento de muestreo para verificar que los
+embarques que recibe cumplan con el criterio.
+El hilo conductor en estos casos es la necesidad de verificar que un producto que entra
+a la planta cumpla con los requisitos estipulados. La situación es semejante a una puerta de
+mosquitero, que permite que entre el aire caliente del verano al recinto mientras mantiene
+afuera a los mosquitos. El muestreo de aceptación permite que entren los lotes con calidad
+aceptable al área de manufactura y se queden afuera los que no son aceptables.
+OA9 Analizar el muestreo
+de aceptación.
+Por supuesto, la situación en los negocios modernos es más compleja. El comprador
+quiere protección para no aceptar lotes inferiores al estándar de calidad. La mejor protección
+contra la calidad inferior es una inspección de 100%. Desafortunadamente, con frecuencia el
+costo de una inspección de 100% es prohibitivo. Otro problema con la verificación de cada
+artículo es que la prueba puede ser destructiva. Si se probaran todos los focos hasta que se
+fundieran antes de su embarque, no quedaría ninguno para vender. Asimismo, la inspección
+de 100% quizá permita identificar todos los defectos. Por lo tanto, en situaciones prácticas,
+pocas veces se lleva a cabo una inspección completa.
+El procedimiento habitual es examinar la calidad de las partes de entrada mediante un
+plan de muestreo estadístico. De acuerdo con este plan, se selecciona al azar una muestra de
+n unidades de los lotes de N unidades (la población). Esto se denomina muestreo de aceptación. La inspección determinará el número de defectos que hay en la muestra. Este número se compara con uno predeterminado, denominado número crítico o número de aceptación. Por lo general, el número de aceptación se designa c. Si el número de defectos en la
+muestra de tamaño n es menor o igual a c, el lote se acepta. Si el número de defectos excede c, el lote se rechaza y se regresa al proveedor, o tal vez se someta a una inspección completa.
+Muestreo de aceptación
+Número de aceptación
+El muestreo de aceptación es un proceso de toma de decisiones. Hay dos decisiones
+posibles: aceptar o rechazar el lote. Además, hay dos situaciones en las cuales se toma la
+decisión: el lote es bueno o el lote es malo. Éstos son estados de la naturaleza. Si el lote es
+bueno y la inspección de la muestra revela que el lote es bueno, o si el lote es malo y la inspección de la muestra indica que es malo, se toma una decisión correcta. Sin embargo, hay
+otras dos posibilidades. El lote puede contener más defectos que los aceptables, pero se
+acepta. A esto se denomina riesgo del consumidor. De manera similar, el lote puede estar
+dentro de los límites acordados, pero se rechaza durante la inspección de la muestra. A esto
+se le denomina riesgo del productor. La siguiente tabla resume las decisiones de aceptación
+presentes en estas posibilidades. Observe cómo esta decisión es muy similar a las ideas de
+los errores de Tipo I y Tipo II del inicio del capítulo 10, a partir de la página 359, en la sección
+10-10.
+Riesgo del consumidor
+Riesgo del productor
+OA10 Describir una curva
+característica de operación de
+varios planes de muestreo.
+Estados de la naturaleza
+Decisión
+Lote bueno
+Lote malo
+Aceptar el lote
+Correcto
+Riesgo del consumidor
+Rechazar el lote
+Riesgo del productor
+Correcto
+Para evaluar un plan de muestreo y determinar que es justo tanto para el productor como
+para el consumidor, el procedimiento usual es desarrollar una curva característica de operación, o curva CO, como normalmente se denomina. Una curva CO reporta el porcentaje
+defectuoso en el eje horizontal, y la probabilidad de aceptar ese porcentaje defectuoso, en el
+vertical. Por lo general, se traza una curva uniforme que conecta todos los niveles de calidad
+posibles. Se utiliza la distribución binomial para desarrollar las probabilidades de una curva
+CO.

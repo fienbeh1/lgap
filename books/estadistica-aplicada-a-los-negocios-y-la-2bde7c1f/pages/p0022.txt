@@ -1,0 +1,89 @@
+Contenido
+xxi
+Capítulo
+Ejercicios
+13 Regresión lineal y correlación
+11.5 Pruebas de hipótesis de dos muestras:
+muestras dependientes
+13.1 Introducción
+11.6 Comparación de muestras
+dependientes e independientes
+13.2 ¿Qué es el análisis de correlación?
+13.3 Coeficiente de correlación
+Ejercicios
+Ejercicios
+Resumen del capítulo
+13.4 Prueba de la importancia del coeficiente
+de correlación
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios
+Ejercicios de la base de datos
+13.5 Análisis de regresión
+Comandos de software
+Principio de los mínimos cuadrados
+Trazo de la recta de regresión
+Respuestas a las autoevaluaciones
+Ejercicios
+Capítulo
+13.6 Probar la significancia
+de la pendiente
+12 Análisis de la varianza
+Ejercicios
+12.1 Introducción
+13.7 Evaluación de la capacidad predictora
+de una ecuación de regresión
+12.2 La distribución F
+12.3 Comparación de dos varianzas
+poblacionales
+Error estándar de estimación
+El coeficiente de determinación
+Ejercicios
+Ejercicios
+12.4 Suposiciones en el análisis de la varianza
+(ANOVA)
+Relaciones entre el coeficiente de correlación,
+el coeficiente de determinación y el error estándar
+de estimación
+12.5 La prueba ANOVA
+Ejercicios
+Ejercicios
+13.8 Estimaciones de intervalo
+de predicción
+12.6 Tratamiento e inferencia sobre pares
+de medias
+Suposiciones de la regresión lineal
+Intervalos de confianza e intervalos
+de predicción
+Ejercicios
+12.7 Análisis de la varianza de dos vías
+Ejercicios
+Ejercicios
+12.8 ANOVA de dos vías con interacción
+13.9 Transformación de datos
+Gráficas de interacción
+Prueba de hipótesis para detectar interacción
+Ejercicios
+Resumen del capítulo
+Ejercicios
+Clave de pronunciación
+Resumen del capítulo
+Ejercicios del capítulo
+Clave de pronunciación
+Ejercicios de la base de datos
+Ejercicios del capítulo
+Comandos de software
+Ejercicios de la base de datos
+Respuestas a las autoevaluaciones
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+Repaso de los capítulos 10 al 12
+14 Análisis de regresión múltiple
+Glosario
+Problemas
+14.1 Introducción
+Casos
+14.2 Análisis de regresión múltiple
+Test de práctica
+Ejercicios

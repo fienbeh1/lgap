@@ -1,0 +1,51 @@
+9 375
+3 000
+9 000
+29 125
+9 200
+3 100
+9 610
+28 520
+8 950
+3 300
+10 890
+29 535
+7 125
+2 000
+4 000
+14 250
+6 750
+1 700
+2 790
+11 475
+7 500
+2 100
+4 410
+15 750
+8 900
+2 750
+7 562
+24 475
+9 400
+2 900
+8 410
+27 260
+E y=98 800 E x=30 600 E x2=82 585 000 E xy=260 571 250
+Aplicando las fórmulas
+(5)
+Obtendremos el comportamiento de los costos:
+(6) b=12(260 571 250) - (30 600) (98 800)
+=1.895
+12(82 585 000) - (30 600)
+a= (98 800) (82 585 000) - (30 600) (260 571 250)= 3,041.35
+12(82 585 000) - (30 600)
+Sustituyendo los valores determinaremos los costos fijos y variables.
+y = 3 401.35 + 1.895 (x)
+Esto quiere decir que los costos fijos del departamento de mantenimiento son $3 401.35 y que
+el costo variable por hora de reparación es $1 895, de tal forma que si pensamos que en el
+próximo período productivo se trabajarán 2 700 horas de mantenimiento, el costo total será:
+CT = 3 401. 35 + 1 895 (2 700)
+CT = 8.517.85
+Es importante que esta técnica estadística sea bien comprendida, porque es utilizada en
+diferentes áreas de Contabilidad administrativa; por ejemplo: para elaborar el presupuesto de
+ventas, para desarrollar el presunto flexible, para simular las decisiones con el modelo costovolumen- etcétera.

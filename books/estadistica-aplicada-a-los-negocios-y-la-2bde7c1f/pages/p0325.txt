@@ -1,0 +1,44 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Desviación estándar de la población
+conocida ()
+Un intervalo de confianza se calcula con el empleo de dos estadísticos: la media muestral
+y
+la desviación estándar. De los capítulos anteriores, usted sabe que la desviación estándar es
+un estadístico importante, porque mide la dispersión, o la amplitud, de una población o de una
+muestra de distribución. Cuando se calcula un intervalo de confianza, se utiliza la desviación
+estándar para estimar el rango del intervalo de confianza.
+X
+Para demostrar la idea del intervalo de confianza, se comienza con una suposición simple: que conocemos el valor de la desviación estándar de la población, . Conocerla permite
+simplificar el desarrollo del intervalo de confianza, porque podemos utilizar la distribución normal estándar que se estudió en el capítulo 8.
+Recuerde que la distribución muestral de la media es la distribución de todas las medias
+muestrales, , con tamaño de la muestra, n, de una población. Se conoce la desviación estándar de la población, . A partir de esta información, y del teorema central del límite, sabemos
+que la distribución muestral sigue una distribución de probabilidad normal con una media  y
+una desviación estándar
+. Recuerde también que este valor recibe el nombre de error
+estándar.
+1n
+X
+Los resultados del teorema central del límite permiten afirmar lo siguiente con respecto a
+los intervalos de confianza utilizando el estadístico z:
+1.
+Noventa y cinco por ciento de las medias muestrales seleccionadas de una población se
+encontrará dentro de 1.96 errores estándares (desviación estándar de las medias muestrales de la media poblacional, .
+2.
+Noventa y nueve por ciento de las medias muestrales se encontrará a 2.58 errores estándares de la media poblacional.
+Los intervalos calculados de esta manera proporcionan ejemplos de los niveles de confianza
+y reciben el nombre de intervalo de confianza de 95% e intervalo de confianza de 99%. Por
+lo tanto, 95% y 99% son los niveles de confianza y se refieren al porcentaje de intervalos similarmente construidos que incluirían el parámetro a calcular, en este caso, .
+¿Cómo se obtienen los valores de 1.96 y 2.58? En el caso del intervalo de confianza de
+95%, vea el siguiente diagrama y consulte el apéndice B.1 para determinar los valores z adecuados. Localice 0.4750 en el cuerpo de la tabla. Lea los valores del renglón y la columna
+correspondientes. El valor es 1.96. Por lo tanto, la probabilidad de hallar un valor z entre 0 y
+1.96 es de 0.4750. Asimismo, la probabilidad de encontrar un valor z en el intervalo entre 0
+y 1.96 también es de 0.4750. Al combinar ambos valores, la probabilidad de estar en el intervalo 1.96 y 1.96 es de 0.9500. En la siguiente página encontrará una porción del apéndice
+B.1. El valor z del nivel de confianza de 90% se determina de forma similar. Éste es de 1.65.
+En el caso de un nivel de confianza de 99%, el valor z es de 2.58.
+.025
+.4750
+.4750
+.025
+1.96
+–1.96
+Valor de z

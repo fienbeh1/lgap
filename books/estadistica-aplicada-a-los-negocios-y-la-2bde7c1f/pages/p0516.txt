@@ -1,0 +1,73 @@
+13.8 Estimaciones de intervalo de predicción
+Cada una de estas distribuciones
+1. sigue la distribución normal,
+2. tiene una media en la recta de regresión,
+3. tiene el mismo error estándar de estimación (sy . x), y
+4. es independiente de las demás.
+ción entre estatura y
+salario. Por cada pulgada
+adicional de estatura, un
+hombre puede esperar
+ganar $250 dólares más
+al año. Por lo tanto, un
+individuo que mide 6’6”
+recibe un “bono” de
+$3 000 respecto de otro
+que mida 5’6”. Estar
+pasado de peso o muy
+delgado también se relaciona con los ingresos, en
+particular entre las mujeres. Un estudio de mujeres jóvenes demostró que
+10% de las que más pesaba ganaba más o menos
+6% menos que sus contrapartes más delgadas.
+Y
+Intersección Y
+Ecuación de
+regresión
+X
+X2
+X3
+X1
+GRÁFICA 13-13 Suposiciones de la regresión en forma gráfica
+3.
+Todas las desviaciones estándar de estas distribuciones normales son iguales. La mejor
+estimación de esta desviación estándar común es el error estándar de la estimación
+4.
+Los valores Y son estadísticamente independientes. Esto significa que, al seleccionar una
+muestra, una X particular no depende de ningún otro valor de X. Esta suposición es de
+particular importancia cuando los datos se recopilan durante cierto periodo. En esas situaciones, los errores de un periodo particular con frecuencia están correlacionados con los
+de otros periodos.
+(sy # x).
+Recuerde del capítulo 7 que si los valores siguen una distribución normal, la media más o
+menos una desviación estándar comprenderá 68% de las observaciones, la media más
+o menos dos desviaciones estándar comprenderá 95% de las observaciones, y la media
+más o menos tres desviaciones estándar comprenderá virtualmente todas las observaciones.
+Existe la misma relación entre los valores anticipados
+y el error estándar de estimación
+(sy # x).
+Yˆ
+Yˆ 
+ sy # x
+1.
+incluirá 68% de las observaciones.
+Yˆ 
+ 2sy # x
+2.
+incluirá 95% de las observaciones.
+Yˆ 
+ 3sy # x
+3.
+incluirá virtualmente todas las observaciones.
+Ahora relacionamos estas suposiciones con la empresa Copier Sales of America, donde
+se estudió la relación entre el número de llamadas de ventas y el número de copiadoras que se
+vendieron. Suponga que se tomó una muestra mucho mayor que n  10, pero que el error
+estándar de estimación aún fue de 9.901 unidades. Si se traza una recta paralela 9.901 unidades por arriba de la recta de regresión y otra 9.901 por debajo de la recta de regresión, cerca
+de 68% de los puntos se encontraría entre ambas rectas. De manera similar, una recta 19.802
+unidades arriba de la recta de regresión y otra 19.802 unidades debajo de
+la recta de regresión incluirán alrededor de 95% de los valores de datos.
+[2sy # x  2(9.901)]
+Como una verificación muy aproximada, consulte la columna E en la hoja de cálculo de
+Excel en la sección 13-5 de la página 480. Tres de las 10 desviaciones sobrepasan un error
+estándar de estimación. Es decir, la desviación de 12.6316 de Tom Keller, la de 12.6316 de
+Mark Reynolds y la de 15.5264 de Soni Jones sobrepasan el valor de 9.901, lo que es un
+error estándar de la recta de regresión. Todos los valores están dentro de 19.802 unidades de
+ella. En otras palabras, 7 de 10 desviaciones de la muestra están dentro de un error estándar

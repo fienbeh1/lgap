@@ -1,0 +1,51 @@
+Solución
+Método teórico
+Un año y diez meses son 22 meses; por lo tanto,
+n
+5.5 cuatrimestres
+i  1.5% mensual  6% cuatrimestral
+Entonces,
+P
+71 644.95
+(1 + 0.06)
+= $52 000
+5.5
+Regla comercial
+Primero se calcula el valor actual para los períodos completos de capitalización; es
+decir, 5 cuatrimestres:
+=
++
+=
+P
+71 644.95
+(1
+0.06)
+$53 537.27
+Utilizando $53 537.27 como valor futuro se calcula el valor presente, utilizando la
+fórmula del interés simple, para la fracción del período, que es de 2 meses:
+P
+53 537.27
+1 + (0.015)(2)
+$51 977.93
+■
+Ejercicios 6.2
+1. José deposita dinero en una institución financiera a un plazo de 3 años y
+una tasa de interés compuesto cada trimestre del 12% anual. Debido a una
+emergencia, debe retirar su dinero al cabo de un año y 10 meses. ¿Cuál
+será el monto que recibirá si depositó $96 000 y suponemos que no hay
+ningún tipo de penalización por retirar antes del vencimiento? Resuelva
+mediante el método teórico y la regla comercial.
+2. Encuentre el valor futuro de $146 630 en 3 años 5 meses, al 23% con capitalización anual. Resuelva mediante el método teórico y la regla comercial.
+3. Calcule el monto de 27 000 dólares por 6 años 9 meses, al 11.3% capitalizable cada semestre. Utilice el método teórico.
+4. Calcule el valor futuro de $450 000 al 7.4% capitalizable cada cuatrimestre
+al final de 5 años 5 meses. Utilice la regla comercial.
+5. El 30 de junio el señor Arce solicitó un crédito por $180 000 al 25% con
+capitalización semestral. ¿Cuánto tuvo que pagar el 18 de septiembre del
+mismo año? Resuelva utilizando el método teórico y la regla comercial.
+6. Calcule el valor presente de $213 360 que vencen dentro de 7 meses y
+12 días si la tasa de interés es del 34% con capitalización mensual. Utilice
+el método teórico y la regla comercial.
+7. ¿Cuál es el valor presente de $140 000 que se deben pagar dentro de
+17 meses si la tasa de interés es del 16.9% capitalizable cada bimestre.
+Utilice el método teórico.
+Interés compuesto e inflación

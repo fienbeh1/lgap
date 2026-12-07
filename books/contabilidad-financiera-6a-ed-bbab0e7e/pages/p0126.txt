@@ -1,0 +1,58 @@
+Ajustes a las cuentas de gastos
+¿Quieres practicar? Entra a la página electrónica del libro y encontrarás una amplia gama de problemas de ajustes
+contables que por lo regular efectúan los negocios, para que analices el efecto que tienen sobre la información
+fi nanciera, especialmente sobre la cifra de utilidad o pérdida de una organización.
+Allí encontrarás algunos ejemplos totalmente resueltos, mientras que otros están parcialmente resueltos para
+que procedas a la verifi cación de resultados.
+Gastos devengados no registrados
+Este ejemplo de ajuste está enfocado a registrar los intereses de un préstamo bancario.
+Ejemplo 1
+Offi ce Clean, S.A., requiere de un fi nanciamiento a corto plazo (menos de tres meses). Tiene como
+opción principal pedir un préstamo bancario, con un costo que se conoce como interés y contablemente
+se considera un gasto. En este caso, el interés se va acumulando conforme transcurre el tiempo, pero
+el pago de la cantidad obtenida en préstamo más el interés se efectúa hasta la fecha de vencimiento del
+préstamo.
+El préstamo que requiere Offi ce Clean, S.A., es de $120 000 y lo otorgó Scotlandbank el 31 de
+mayo del 2014 y la fecha de liquidación es el 31 de agosto del 2014. El interés es de 18% anual, que
+también será pagado al vencimiento. Aun cuando Offi ce Clean, S.A., no haya pagado interés alguno, en
+los 30 días que han transcurrido desde la fi rma del pagaré (del 31 de mayo al 30 de junio) se ha acumulado (devengado) un interés de $1 800($120 000 × 0.18 × 1/12). Es necesario registrar un asiento de ajuste
+para reconocer el monto del gasto de interés del periodo y registrar el importe del interés acumulado que
+se pagará hasta el día en que venza el préstamo, 31 de agosto de 2014. A continuación se analizará este
+ajuste, se registrará y se clasifi cará:
+Análisis de la información
+Gastos: aumenta la cuenta de gasto por interés, por el monto que corresponde a los intereses devengados en junio.
+Pasivo: aumenta la cuenta de intereses por pagar, por concepto de los intereses que se deben en junio.
+Registro en el diario general
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 30, 2014
+Gasto por interés
+5040-1
+$1 800
+Intereses por pagar
+2020-1
+$1 800
+Intereses acumulados durante junio sobre el pagaré bancario que vence el 31 de agosto de 2014.
+Clasifi cación en el mayor general
+Offi ce Clean, S.A.
+Nombre: intereses por pagar
+Cuenta núm. 2020-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$0
+Junio 30, 2014
+3 D-3
+$1 800
+1 800
+Saldo ajustado
+1 800

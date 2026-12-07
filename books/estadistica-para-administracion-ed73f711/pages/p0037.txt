@@ -1,0 +1,63 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+Los porcentajes son útiles cuando se comparan dos o más conjuntos numéricos. Por ejemplo,
+en la figura 1.6, es posible comparar el gasto en educación por generación; obsérvese que solo la
+educación superior ha incrementado sus recursos económicos en las últimas tres generaciones, al
+pasar de 13.1% en la generación 1977-1992 a 15.8% en la generación 1979-1994, a pesar de que el
+tamaño de matrícula ha disminuido de 6.9 a 6.5%, respectivamente.
+En estadística se acostumbra presentar los porcentajes en forma entera; en casos contados,
+podrán presentarse con un decimal y, muy pocas veces, con dos o más decimales. Es un error querer manipular los porcentajes como si fueran números absolutos, es decir, no pueden sumarse,
+promediarse o combinarse cuando se han obtenido de bases diferentes.
+Se desea calcular el porcentaje del gasto promedio de la educación superior de las tres generaciones, con los datos de la figura 1.6.
+EJEMPLO 7
+Sin embargo, si se quiere encontrar el porcentaje del gasto promedio en educación superior de
+las tres generaciones a partir de la figura 1.6, se estaría cometiendo un error, ya que este promedio
+representaría:
+13.1%
+14.5%
+15.8%
+14.46%
+Cuando en realidad el gasto promedio en las tres generaciones es:
+(
+)
+⎡
+⎤
+⎦
+⎥
+20 930
+23 224
+25 350
+159 253
+160 029
+160 274
+14.49%
+⎣
+⎢
+Cabe recordar que solo pueden sumarse, promediarse, etcétera, los números absolutos (no los
+porcentajes), razón por la que el resultado verdadero del porcentaje del gasto promedio de la
+educación superior de las tres generaciones es 14.49%.
+Cálculo de porcentajes en cuadros estadísticos
+Al elaborar cuadros estadísticos por lo general se busca establecer un tipo de relación entre dos o
+tres características objeto de una investigación; por ejemplo, comparar la afiliación a partido político y nivel de ingresos; delincuencia y zona de la ciudad; carrera universitaria y género; votación
+y género; trabajo y género, etcétera. En todos estos ejemplos se quiere saber si existe algún tipo de
+relación entre estas variables, o bien, establecer si no la hay.
+El investigador o el estudioso deben establecer, en primer término e, independientemente de la
+relación objeto de estudio, el sentido en que se calcularán los porcentajes en el cuadro estadístico,
+y para ello deberá tomar en cuenta la siguiente regla:
+Los porcentajes deben calcularse en el sentido del factor que se considera como la causa.
+Si se considera que el tipo de escuela (pública o privada) es la causa que origina la elección de
+determinado tipo de institución de educación superior, entonces se calculan los porcentajes en el
+sentido del factor tipo de escuela (cuadro 1.18).
+EJEMPLO 8
+C
+Cuadro 1.18 Número de instituciones de educación superior por
+tipo de escuela, 2003, México
+Instituciones
+Públicas
+Privadas
+Total
+Centros
+Colegios
+Escuelas

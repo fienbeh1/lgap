@@ -1,0 +1,131 @@
+Ejercicios del capítulo
+Conteo calórico
+Conteo calórico
+Muestra
+Muestra
+26. Early Morning Delivery Service garantiza la entrega de paquetes pequeños a las 10:30 a.m. Por
+supuesto, algunos paquetes no se entregan a las 10:30 a.m. En una muestra de 200 paquetes
+entregados cada uno de los últimos 15 días laborables, el siguiente número de paquetes se entregó después del límite de tiempo: 9, 14, 2, 13, 9, 5, 9, 3, 4, 3, 4, 3, 3, 8 y 4.
+a) Determine la proporción media de los paquetes que se entregaron después de las 10:30 a.m.
+b) Determine los límites de control de la proporción de paquetes que se entregaron después de
+las 10:30 a.m. ¿Hubo algunos días muestreados fuera de control?
+c) En una muestra, si 10 paquetes de 200 se entregaron hoy después de las 10:30 a.m., ¿la muestra está dentro de los límites de control?
+27. Una máquina automática produce pernos de 5 milímetros a alta velocidad. Se inició un programa
+de control de calidad para controlar el número de pernos defectuosos. El inspector de control de
+calidad selecciona 50 pernos al azar y determina cuántos son defectuosos. El número de pernos
+defectuosos en la primera de 10 muestras es 3, 5, 0, 4, 1, 2, 6, 5, 7 y 7.
+a) Diseñe un diagrama del porcentaje defectuoso. Intercale el porcentaje medio defectuoso entre
+LCS Y LCI.
+b) Trace en el diagrama el porcentaje defectuoso de las primeras 10 muestras.
+c) Interprete el diagrama.
+28. Steele Breakfast Foods, Inc., produce una popular marca de cereal de salvado con pasas. El
+paquete indica que contiene 25.0 onzas de cereal. Para asegurar la calidad, el departamento de
+calidad de Steele verifica cada hora el proceso de producción. Como parte de la verificación, se
+seleccionan 4 cajas de cereal para pesar su contenido. Los siguientes son los resultados.
+Muestra
+Pesos
+Muestra
+Pesos
+26.1
+24.4
+25.6
+25.2
+23.1
+23.3
+24.4
+24.7
+25.2
+25.9
+25.1
+24.8
+24.6
+25.1
+24.0
+25.3
+25.6
+24.5
+25.7
+25.1
+24.4
+24.4
+22.8
+23.4
+25.5
+26.8
+25.1
+25.0
+25.1
+24.1
+23.9
+26.2
+25.2
+25.2
+26.3
+25.7
+24.5
+24.5
+26.0
+26.2
+26.6
+24.1
+25.5
+24.0
+25.3
+27.5
+24.3
+25.5
+27.6
+26.0
+24.9
+25.3
+24.6
+25.3
+25.5
+24.3
+24.5
+23.1
+23.9
+24.7
+24.9
+24.4
+25.4
+24.8
+24.1
+25.0
+23.5
+24.9
+25.7
+24.6
+26.8
+26.9
+25.8
+25.7
+24.3
+27.3
+24.8
+24.3
+25.0
+27.2
+22.5
+23.0
+23.7
+24.0
+25.4
+25.9
+26.6
+24.8
+24.5
+24.8
+23.2
+24.2
+26.2
+23.5
+23.7
+25.0
+24.4
+24.5
+25.9
+25.5
+Elabore un diagrama de control apropiado. ¿Cuáles son los límites? ¿Está fuera de control el proceso en algún momento?
+29. Un inversionista considera que hay una posibilidad de 50% de que una acción suba o baje en un
+día en particular. Para investigar esta idea, durante 30 días consecutivos el inversionista selecciona una muestra de 50 acciones y cuenta el número de veces que aumenta. El siguiente es el número de acciones de la muestra que aumentaron.

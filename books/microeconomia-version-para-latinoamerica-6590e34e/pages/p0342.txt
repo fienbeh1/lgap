@@ -1,0 +1,106 @@
+CAPÍTULO 13 Monopolio
+Decisión de producción y precio
+Un monopolio establece su precio y su producción a
+los niveles que maximicen sus utilidades económicas.
+Para determinar este nivel de producción y de precio,
+es necesario analizar el comportamiento de los ingresos
+y los costos a medida que varía la producción. Un monopolio enfrenta los mismos tipos de restricciones
+tecnológicas y de costos que una empresa competitiva.
+Por lo tanto, sus costos (costo total, costo promedio
+y costo marginal) se comportan igual que los de una
+empresa en competencia perfecta, y sus ingresos (ingreso
+total, precio e ingreso marginal) se comportan como
+acabamos de describir.
+El ingreso marginal es igual al costo marginal En la
+tabla 13.1 y la gráfica (b) de la figura 13.4 podemos ver
+el ingreso marginal (IMg) y el costo marginal (CMg) de
+Renata.
+Cuando Renata aumenta la producción de 2 a 3 cortes de cabello, su IMg es de 10 dólares y su CMg es de
+6 dólares. Su IMg excede a su CMg en 4 dólares y las
+utilidades de Renata aumentan en ese monto. Si Renata
+aumenta su producción todavía más, de 3 a 4 cortes, su
+IMg será de 6 dólares y su CMg de 10 dólares. En este
+caso, su CMg excede a su IMg en 4 dólares, por lo que
+sus utilidades disminuyen en ese monto. Cuando el IMg
+excede al CMg, las utilidades aumentan si la producción
+aumenta. Cuando el CMg excede al IMg, las utilidades aumentan si la producción disminuye. Cuando el
+CMg y el IMg son iguales, las utilidades se maximizan.
+La tabla 13.1 proporciona información sobre los
+costos, los ingresos y las utilidades económicas de
+Renata; la figura 13.4 muestra la misma información
+de manera gráfica.
+La gráfica (b) de la figura 13.4 muestra las utilidades
+máximas como el precio (sobre la curva de demanda D),
+menos el costo total promedio (sobre la curva CTP) multiplicado por la cantidad producida (el rectángulo de
+color azul).
+Maximización de las utilidades económicas En la
+tabla 13.1 y la gráfica (a) de la figura 13.4 se observa
+que el costo total (CT ) y el ingreso total (IT ) se incrementan a medida que aumenta la producción, pero que
+CT aumenta a una tasa creciente mientras IT lo hace a
+una tasa decreciente. Las utilidades económicas, mismas
+que son iguales a IT menos CT, aumentan a niveles pequeños de producción, alcanzan un máximo y después
+disminuyen. La utilidad máxima (12 dólares) ocurre
+cuando Renata hace 3 cortes de cabello a 14 dólares
+cada uno. Si vende 2 cortes a 16 dólares cada uno, o
+4 cortes a 12 dólares cada uno, su utilidad económica
+sería de sólo 8 dólares.
+El precio máximo que puede soportar el mercado
+A diferencia de una empresa en competencia perfecta,
+un monopolio influye en el precio del producto que
+vende. Sin embargo, no fija el precio al máximo nivel
+posible. Al máximo precio posible, la empresa sólo
+podría vender una unidad de producción, cantidad
+que, en general, es menor que la cantidad que maximiza
+las utilidades. El monopolio más bien produce la cantidad que maximiza sus utilidades y la vende al precio
+más alto que puede obtener.
+TABLA 13.1
+La decisión de producción y precio de un monopolio
+Precio
+Cantidad
+Ingreso
+Ingreso
+Costo
+Costo
+(P)
+demandada (Q)
+total
+marginal
+total
+marginal
+Utilidades
+(dólares por
+(cortes de cabello
+(IT = P × Q)
+(IMg = ΔIT/Q)
+(TC)
+(CMg = ΔCT/Q)
+(IT – CT)
+corte de cabello)
+(por hora)
+(dólares)
+(dólares por corte de cabello)
+( dólares)
+(dólares por corte de cabello)
+(dólares)
+. . . . . . . . . . . . 18
+. . . . . . . . . . . . 14
+. . . . . . . . . . . . 10
+. . . . . . . . . . . . 6
+. . . . . . . . . . . . 2
+. . . . . . . . . . . 1
+. . . . . . . . . . . 3
+. . . . . . . . . . . 6
+. . . . . . . . . . .10
+. . . . . . . . . . .15
+3
++8
++12
+8
+5
+Esta tabla proporciona la información necesaria para encontrar el nivel de producción y el precio que maximizan las
+utilidades. El ingreso total (IT) es igual al precio multiplicado
+por la cantidad vendida. Las utilidades son iguales al ingreso
+total menos el costo total (CT). Las utilidades se maximizan
+cuando se venden 3 cortes de cabello a un precio de 14 dólares cada uno. El ingreso total es 42 dólares, el costo total
+es 30 dólares y la utilidad económica es de 12 dólares
+(42  30).

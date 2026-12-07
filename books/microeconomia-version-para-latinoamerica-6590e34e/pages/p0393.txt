@@ -1,0 +1,111 @@
+◆Juegos repetidos y juegos
+secuenciales
+Los juegos que hemos estudiado se juegan sólo una
+vez. En contraste, muchos de los juegos del mundo real
+se juegan de manera repetitiva. Esta característica de
+los juegos permite que los duopolistas del mundo real
+cooperen, se coludan y logren utilidades semejantes
+a las de un monopolio.
+Otra característica de los juegos que hemos analizado
+es que los jugadores se mueven de manera simultánea.
+Sin embargo, en muchas situaciones del mundo real,
+un jugador realiza primero un movimiento y después
+el otro jugador realiza el suyo; es decir, el juego es secuencial, más que simultáneo. Esta característica de los
+juegos del mundo real da lugar a un gran número de
+resultados posibles.
+A continuación examinaremos estos dos aspectos de
+la toma estratégica de decisiones.
+Un juego repetido de duopolio
+Si dos empresas juegan un juego de manera repetitiva, una
+de ellas tiene la oportunidad de castigar a la otra por
+mostrar un “mal” comportamiento. Si Engranaje hace
+trampa esta semana, quizá Treta lo hará la siguiente.
+Antes de que Engranaje haga trampa esta semana, ¿no
+tendrá en cuenta la posibilidad de que Treta lo hará la
+próxima semana? ¿Cuál es el equilibrio de este juego?
+En realidad hay más de una posibilidad. Una es el
+equilibrio de Nash que acabamos de analizar: ambos
+jugadores hacen trampa y cada uno de ellos obtiene
+utilidades económicas iguales a cero. En esta situación,
+para ninguno de los jugadores vale la pena comenzar
+a cumplir unilateralmente el convenio, ya que hacerlo
+daría por resultado una pérdida para ese jugador y una
+utilidad para el otro. Pero también hay la posibilidad
+de que se dé un equilibrio cooperativo, en el cual los jugadores obtengan utilidades iguales a las de un monopolio
+y las compartan.
+El equilibrio cooperativo podría surgir si el engaño
+se castigara. Hay dos extremos de castigo. El castigo más
+pequeño se denomina “ojo por ojo”. Una estrategia de
+ojo por ojo es aquella donde un jugador coopera en el
+periodo actual sólo si el otro cooperó en el periodo anterior, pero hace trampa en el periodo actual si el otro
+hizo lo mismo en el periodo anterior. La forma más
+severa de castigo es la llamada estrategia detonante.
+Una estrategia detonante es aquella en la cual un jugador coopera si el otro también lo hace, pero si el otro
+hace trampa, entonces el jugador juega de ahí en adelante la estrategia del equilibrio de Nash.
+En el juego de duopolio entre Engranaje y Treta,
+una estrategia de ojo por ojo obliga a ambos jugadores
+a cooperar y a lograr utilidades de monopolio. Usemos
+un ejemplo para ver por qué.
+La tabla 15.5 muestra las utilidades económicas que
+obtienen Treta y Engranaje a lo largo de varios periodos
+bajo dos secuencias alternativas de eventos: colusión
+Juegos repetidos y juegos secuenciales
+primero; engaño posterior con una respuesta de ojo por
+ojo de parte de la otra empresa.
+Si ambas empresas cumplen el convenio de colusión
+en el periodo 1, cada una obtiene utilidades económicas
+de 2 millones de dólares. Suponga que Treta piensa hacer
+trampa en el periodo l. El engaño le produce utilidades
+económicas inmediatas de 4.5 millones de dólares y le
+causa a Engranaje una pérdida económica de 1 millón
+de dólares. Pero esta trampa en el periodo 1 produce
+una respuesta por parte de Engranaje en el periodo 2.
+Si Treta quiere volver a la situación en la que obtiene utilidades, tiene que respetar el convenio en el periodo 2,
+aun cuando sabe que Engranaje la castigará por haber
+hecho trampa en el periodo l. Por lo tanto, en el periodo 2, Engranaje castiga a Treta y ésta coopera. Ahora
+Engranaje obtiene utilidades económicas de 4.5 millones
+de dólares y Treta incurre en una pérdida de 1 millón.
+Sumando las utilidades que se obtienen en los dos periodos, encontramos que Treta habría ganado más cooperando: 4 millones contra 3.5 millones de dólares.
+Lo que es cierto para Treta lo es también para Engranaje. Debido a que cada una de estas empresas obtiene
+mayores utilidades al cumplir el convenio de colusión,
+ambas lo hacen, con lo cual prevalecen el precio, la cantidad y las utilidades correspondientes a un monopolio.
+En realidad, el que un cártel opere como un juego
+de una sola vez o como un juego repetido depende
+sobre todo del número de jugadores que participen
+y de la facilidad para detectar y castigar el engaño.
+TABLA 15.5
+Cuando el engaño recibe
+un castigo
+Engaño con respuesta
+Colusión
+de ojo por ojo
+Utilidades Utilidades
+Utilidades
+Utilidades
+Periodo
+de Treta de Engranaje
+de Treta de Engranaje
+del juego
+(millones de dólares)
+(millones de dólares)
+4.5
+–1.0
+–1.0
+4.5
+2.0
+2.0
+.
+.
+.
+.
+Si los duopolistas se coluden repetidamente, cada uno
+obtiene utilidades económicas de 2 millones de dólares
+por cada periodo del juego. Si un jugador hace trampa
+en el periodo 1, el otro juega la estrategia de ojo por ojo
+y hace trampa en el periodo 2. Las utilidades logradas al
+hacer trampa pueden obtenerse sólo por un periodo, pero
+tienen que pagarse en el siguiente en la forma de una
+pérdida. En dos periodos de juego, lo mejor que un duopolista puede lograr al hacer trampa es una utilidad
+económica de 3.5 millones de dólares, en comparación
+con las utilidades de 4 millones de dólares que obtendría
+de respetar el convenio de colusión.

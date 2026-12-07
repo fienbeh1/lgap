@@ -1,0 +1,38 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Centro) fue el ganador en la categoría de organizaciones no lucrativas. El Centro fabrica,
+empaca, almacena, etiqueta, distribuye y rastrea materiales para pruebas clínicas (fármacos y dispositivos) y monitorea la seguridad del paciente. Un logro significativo de la compañía es la retención de clientes. Setenta y cinco por ciento de las relaciones del Centro
+con sus clientes sobrepasan los 10 años.
+Hay más información sobre los ganadores de 2006 y otros ganadores en http://www.quality.
+nist.gov.
+Six Sigma
+Muchas organizaciones de servicio, manufactura y no lucrativas están comprometidas con la
+mejora de la calidad de sus productos y servicios. “Six Sigma” es el nombre que se le dio a
+un programa organizacional diseñado para mejorar la calidad y el desempeño de la totalidad
+de una corporación. El enfoque del programa se concentra en reducir la variación en cualquier
+proceso que se utilice para producir y entregar productos y servicios a los clientes. Los programas Six Sigma se aplican a procesos de producción así como a procesos contables y otros
+de apoyo organizacional. Los últimos resultados de un programa de Six Sigma son reducir los
+costos de los errores y defectos, aumentar la satisfacción del cliente y las ventas de productos y servicios, e incrementar los rendimientos.
+Six Sigma obtiene su nombre de la distribución normal. El término sigma significa “desviación estándar”, y “más o menos” tres desviaciones estándar dan un rango total de seis
+desviaciones estándares. Por lo tanto, Six Sigma significa no tener más de 3.4 defectos por
+millón en cualquier proceso, producto o servicio. Muchas empresas se esfuerzan por tener aun
+menos defectos.
+Para lograr esta meta, el programa Six Sigma capacita a cada miembro de la organización
+que participe en los procesos para que puedan identificar las fuentes de variación que afectan significativamente la calidad. El proceso incluye identificar y definir el problema, mejorar el
+proceso para reducir su variación, e implementar procedimientos para mejorarlo.
+Six Sigma utiliza muchas técnicas estadísticas para recabar y analizar los datos necesarios para reducir la variación de un proceso. En este libro se incluyen los siguientes: histogramas, análisis de variación, prueba de ji cuadrada de la independencia, la regresión y la
+correlación.
+General Electric, Motorola y AlliedSignal (en la actualidad parte de Honeywell) son compañías grandes que utilizan los métodos Six Sigma que lograron una mejora relevante de calidad y ahorros en costos. Incluso ciudades como Fort Wayne, Indiana, emplean las técnicas
+Six Sigma para mejorar sus operaciones. La ciudad ahorró $10 millones desde 2000 y mejoró
+el servicio a sus clientes. Por ejemplo, redujo 50% la generación de basura y el tiempo de respuesta para reparar baches de 21 a 3 horas. Puede aprender más acerca de las ideas, métodos y capacitación Six Sigma en www.6sigma.us.
+19.3 Causas de variación
+No hay dos productos exactamente iguales. Siempre hay alguna variación. El peso de cada
+hamburguesa Quarter Pounder de McDonald´s no es exactamente 0.25 libras. Algunas pesan
+más de eso, otras menos. El tiempo estándar para que el autobús de TARTA (Toledo Area
+Regional Transit Authority) haga su recorrido desde el centro de Toledo, Ohio, hasta Perrysburg
+es de 25 minutos. Sin embargo, no todos los recorridos tardan exactamente 25 minutos.
+Algunos tardan más. En otras ocasiones, el conductor de TARTA debe esperar en Perrysburg
+antes de regresar a Toledo. En algunos casos existe una razón de la demora, como un accidente en la vía rápida o una tormenta de nieve. En otros casos, el conductor quizá no alcance los semáforos en verde o el tráfico esté inusualmente congestionado y lento sin razón
+aparente. En un proceso hay dos fuentes generales de variación: aleatoria y asignable.
+OA2 Explicar las dos causas
+de la variación de los
+procesos.

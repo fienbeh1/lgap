@@ -1,0 +1,16 @@
+Capítulo 7 Estadística inferencial
+En el área de capacitación de una compañía grande se aplican dos métodos de capacitación distintos (A y B) para los empleados del área administrativa. Se evalúa a cada grupo mediante un
+examen diagnóstico único para determinar si se utilizan de manera adecuada las nuevas técnicas
+administrativas enseñadas con ambos métodos. Los resultados por grupo (40 empleados en cada
+uno) se muestran en los cuadros 7.4 y 7.5. La gerencia de capacitación quiere estimar si el promedio en el aprendizaje muestra diferencias al utilizar un método u otro, y para ello establece un nivel
+de confianza de 95%.
+EJEMPLO 19
+C
+Cuadro 7.4 Calificaciones en el grupo capacitado con el método A
+C
+Cuadro 7.5 Calificaciones en el grupo capacitado con el método B
+Solución
+Con ayuda de Excel se calculan los estadísticos descriptivos de cada muestra (métodos A y B)
+(figura 7.20).
+F
+Figura 7.20

@@ -1,0 +1,104 @@
+Capítulo 2 Estadística descriptiva Parte 2
+P
+Problemas
+6. El número de horas y el horario con mayor número de
+teleespectadores son dos factores que influyen en la publicidad televisiva. Una muestra de 50 familias con el
+número de horas que ven televisión produjo los datos siguientes:
+1. El gasto diario ($) de una muestra de 20 alumnos de la
+universidad es el siguiente:
+10.00
+12.50
+12.00
+11.50
+13.00
+12.00
+11.00
+14.00
+15.00
+14.50
+12.50
+12.00
+12.40
+10.50
+3.0 6.0 7.5 15.0 12.0 6.5 8.0 4.0 5.5 6.0 5.0 12.0
+1.0 3.5 3.0 7.5 5.0 10.0 8.0 3.5 9.0 2.0 6.5 1.0 5.0
+4.5 1.0 6.0 1.5 8.5 3.0 7.5 9.5 4.5 7.0 3.0 2.5 3.0
+1.0 11.5 4.5 5.5 5.0 3.5 7.5 6.0 11.5 14.5 7.0 5.5
+12.00
+14.00
+13.00
+12.00
+15.00
+12.30
+a) Calcule el tercer cuartil, el 35 percentil y el decil 3.
+b) Calcule la media muestral y la desviación estándar
+a) Construya una tabla de distribución de frecuencias.
+muestral.
+b) Elabore los histogramas y polígonos conocidos.
+2. En una prueba de habilidad aplicada a obreros en la ciudad de Toluca resultaron las puntuaciones siguientes:
+c) Calcule la media muestral y la desviación estándar
+muestral.
+34 28 29 22 33 30 31 32 30 24 22 24 29
+24 28 24 34 28 29 30 32 35 33 22 19 24
+18 23 20 20 22 21
+d) Concluya acerca del número de horas que ven la televisión las familias de la muestra.
+7. El ingreso mensual en pesos que reciben 15 contadores
+en la ciudad de Monterrey, es el siguiente:
+a) Calcule el segundo cuartil y el 45 percentil.
+b) Calcule la media muestral, la mediana y la moda.
+10 000 10 500 9 900 11 000 11 500 10 500 10 300
+11 000 11 500 11 400 11 500 10 000 11 000 10 300
+11 100
+c) Calcule el rango, la varianza y la desviación estándar
+muestral.
+3. Los ingresos anuales en una comunidad del estado de
+Puebla se muestran en el cuadro siguiente. Determine el
+ingreso promedio y su dispersión mediante la desviación
+estándar, y después emitir su conclusión.
+Determine:
+a) El ingreso promedio mensual de esos ejecutivos.
+b) La desviación estándar de sus ingresos.
+8. De la siguiente serie de datos: 12, 11, 17, 13, 11, 12,
+15, 12
+Clase
+Ingreso anual ($)
+Padres de familia
+a) Calcule la media, la mediana y la moda.
+4 950 – 5 650
+b) Calcule la varianza y la desviación estándar.
+5 650 – 6 350
+9. De la siguiente serie de datos: 1, 1, 2, 2, 3, 3, 3
+a) Calcule la media, la mediana y la moda.
+b) Calcule la varianza y la desviación estándar.
+6 350 – 7 050
+7 050 – 7 750
+10. Los ingresos mensuales ($) que reciben 15 ejecutivos
+medios en la ciudad de Guadalajara son los siguientes:
+7 750 – 8 450
+10 000, 10 500, 11 500, 10 500, 10 300, 10 000,
+9 900, 11 000, 11 000, 11 000 10 500, 10 300,
+11500, 11 400, 11 000
+a) Encuentre el ingreso promedio mensual de los ejecu4. Determine la media y la desviación estándar de un examen de historia de un grupo de 12 alumnos, y concluya
+en cuanto a su nivel de aprovechamiento.
+7.5, 8.0, 7.0, 8.5, 7.5, 8.0, 7.0, 7.0, 9.0, 8.0, 8.5, 8.0
+tivos.
+b) Calcule la desviación estándar de sus ingresos.
+c) Calcule el cuartil 1 y 3.
+d) Calcule el valor de curtosis y el coeficiente de asime5. En la siguiente muestra de 30 sacos se indica el peso de
+sacos de exportación de un producto industrial. Se quiere
+saber si la máquina que llena estos sacos opera de manera adecuada. El llenado correcto no debe exceder una
+dispersión de 1.5%. Analice estadísticamente la muestra
+mediante las medidas de posición y dispersión convenientes y construya un histograma y un polígono de frecuencias. Concluya e indique si la máquina de llenado
+opera de forma conveniente.
+tría para determinar el comportamiento de la serie de
+datos.
+11. De la siguiente serie de datos:
+5.12, 5.37, 5.87, 5.87, 6.0, 6.25, 6.70, 6.75, 6.75,
+7.0, 7.12, 7.5, 7.72, 7.72, 7.87, 8.0, 8.12, 8.32,
+8.35, 8.35, 8.43, 8.67, 9.01, 9.02, 9.07 9.07, 9.25,
+9.37, 9.50, 9.74, 10.0, 10.12, 10.25, 10.37, 10.50
+20.2 20.3 20.2 21.0 19.9 19.8 20.5 21.0 20.1 20.4
+20.3 20.0 20.9 20.4 19.7 19.8 20.9 20.1 20.2 20.1
+20.2 20.2 20.1 20.9 19.8 19.7 20.4 20.0 20.1 20.0
+a) Determine las medidas de tendencia central y de disSugerencia: calcule la media y la desviación estándar.
+persión.

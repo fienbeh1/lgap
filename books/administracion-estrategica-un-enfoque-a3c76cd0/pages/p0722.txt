@@ -1,0 +1,78 @@
+Sección A: Casos de negocios: Nacionales y globales
+C242
+En un intento por alejarse de esta práctica, Ohno
+decidió buscar formas de reducir la cantidad de correcciones al inal de la cadena de montaje. Su método
+incluía dos elementos. Primero, colocó un cable por
+encima de cada estación de trabajo y pidió a los trabajadores que detuvieran la cadena de montaje si surgía un
+problema que no pudiera repararse. Después se volvió
+responsabilidad de todo el equipo intervenir y solucionarlo. Segundo, se enseñó a los miembros del equipo a
+rastrear cada defecto hasta sus últimas causas y después
+asegurarse de que el problema se arreglara de manera
+que no volviera a ocurrir.
+demasiados defectos. Además, la eliminación de inventarios de respaldo, al suprimir todas las existencias de
+emergencia, hace que sea indispensable que los problemas se resuelvan antes de agudizarse tanto para atascar el proceso de producción; esto es un fuerte aliciente
+para que los trabajadores se aseguren de que los errores
+se corrigen tan rápido como es posible. Además, al descentralizar la responsabilidad de coordinar el proceso
+de manufactura a los trabajadores de niveles más bajos,
+el sistema kanban elimina la necesidad de una extensa
+administración centralizada para coordinar el lujo de
+partes entre las diferentes etapas de producción.
+En un principio, este sistema produjo grandes perturbaciones. La cadena de montaje se detenía todo el
+tiempo y los trabajadores se sintieron desalentados. Sin
+embargo, a medida que los miembros del equipo comenzaban a ganar experiencia para identiicar los problemas y rastrearlos a sus orígenes, el número de errores
+se redujo de manera impresionante, de manera que las
+paradas de la cadena de montaje se volvieron cada vez
+menos frecuentes. Hoy, en la mayoría de las plantas de
+Toyota, la cadena de montaje casi nunca se detiene.
+Después de perfeccionar el sistema kanban en uno
+de los talleres metalmecánico de Toyota, Ohno tuvo la
+oportunidad de aplicarlo de manera generalizada en 1960
+cuando fue nombrado director general de la planta de
+ensamble Motomachi. Ohno ya había convertido al sistema kanban a los talleres metalmecánicos, de estampado
+de carrocería y de hojalatería, pero como muchas partes
+provenían de talleres que aún tenían que adoptar el sistema o de proveedores externos, sus repercusiones sobre
+los inventarios fueron en un inicio mínimas. Sin embargo,
+para 1962, Ohno había extendido el sistema kanban a la
+fundición y vaciado; entre 1962 y 1965, comenzó a
+incluir a proveedores independientes en el sistema.
+Desarrollar un sistema kanban
+Una vez que la reducción de los tiempos de coniguración
+logró la rentabilidad de las fases de producción cortas,
+Ohno comenzó a buscar formas de coordinar el lujo de
+producción dentro del sistema de manufactura Toyota
+de manera que la cantidad de inventario en el sistema se
+redujera al mínimo. Toyota producía alrededor de 25%
+de sus principales componentes de manera interna; el
+resto se subcontrataba con proveedores independientes.
+La meta inicial de Ohno fue lograr que los componentes
+y/o unidades de ensamblaje que la empresa fabricaba se
+entregaran al piso respectivo sólo cuando fueran necesarios, no antes. (Esta meta después se extendió para
+incluir a proveedores independientes).
+Organización de los proveedores
+El ensamblaje de componentes para dar forma al vehículo inal representa sólo cerca de 15% de todo el proceso de manufactura de un automóvil. El 85% restante
+supone la manufactura de más de 10 000 partes individuales y su ensamblaje en alrededor de 100 componentes
+principales, como motores, sistemas de suspensión, conjunto motriz, etcétera. Coordinar este proceso de manera
+que todo se integre bien en el momento justo, siempre ha
+sido un problema para los fabricantes de automóviles.
+Históricamente, la respuesta de Ford y GM ante este
+problema fue la integración vertical masiva. La creencia
+que motivó esto era que el control sobre la cadena de
+suministro permitiría a la gerencia controlar el lujo
+de componentes hacia la planta de ensamblaje inal.
+Además, las empresas estadounidenses tienen la visión
+de que la integración vertical las hace más eicientes al
+reducir su dependencia de otras empresas para el suministro de materiales y componentes, y al limitar su vulnerabilidad ante los cobros excesivos y oportunistas.
+Para lograrlo, en 1953, Ohno comenzó a experimentar con lo que se conoció como el sistema kanban.
+Mediante este sistema, los componentes se entregan a
+la cadena de montaje en contenedores. Conforme cada
+contenedor se vacía, se devuelve al paso anterior en el
+proceso de manufactura. Entonces, éste se convierte en
+la señal para producir más partes. El sistema minimiza
+el trabajo en progreso al aumentar la rotación de inventario. La eliminación de inventarios de respaldo también
+supone que los componentes defectuosos se manifestarán de inmediato en el siguiente proceso. Esto acelera
+los procesos de rastrear defectos a su fuente y facilita
+la corrección del problema antes de que se produzcan
+Como consecuencia de esta ilosofía, incluso a
+mediados de la década de los noventa, General Motors
+producía de manera interna 68% de sus componentes,
+mientras que Ford producía 50%. (A inales de la década

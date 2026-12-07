@@ -1,0 +1,60 @@
+Gráfica a
+y
+Error = 4
+Línea de estimación
+Error = 0
+Error = 0
+x
+Análisis de regresión con el método de mínimos cuadrados
+Gráfica b
+y
+Línea de estimación
+Error = 3
+Error = −1
+Error = −1
+x
+Eje de valores (X)
+F   Figura 9.11  Dos rectas de estimación, diferentes, ajustadas a tres puntos reales.
+Al observar la gráfica b de la figura 9.11 se puede considerar que tiene mejor ajuste porque es
+vertical en la parte central de los puntos reales; sin embargo, la gráfica a de dicha figura no se
+ubica en la parte central de los puntos reales, por lo que da la impresión de que los ignora.
+Este segundo método no resulta tan favorable debido a que entre más alejado esté un punto
+real de la línea de estimación, más grave es el error, lo que lleva a pensar que es más recomendable
+tener varios errores absolutos pequeños que uno grande.
+Suma de cuadrados
+La única forma de minimizar o evitar los errores absolutos grandes es elevar al cuadrado los errores individuales antes de sumarlos mediante el método de mínimos cuadrados.
+En el cuadro 9.10 se aplica el método de mínimos cuadrados al mismo ejemplo, en donde se
+puede determinar, ahora sí con certeza, que la línea de mejor ajuste es la figura 9.11b y no la 9.11a,
+como se sospechaba con el método de la suma de los valores absolutos.
+C
+Cuadro 9.10  Suma de mínimos cuadrados.
+Gráfica a
+Gráfica b
+y 2 yˆ
+Error
+y 2 yˆ
+Error
+(5 2 5)2 5
+(4 2 5)2 5
+(7 2 3)2 5
+(7 2 4)2 5
+(3 2 3)2 5
+(2 2 3)2 5
+Total
+Total
+Suma de cuadrados máximo
+Suma de cuadrados mínimo
+Al utilizar el método de mínimos cuadrados se determina una línea de regresión (estimación)
+con el mejor ajuste, de todas las posibles; esto se logra cuando se reduce al mínimo la suma de
+cuadrados de las desviaciones verticales o errores.
+Como se puede trazar un número infinito de líneas de estimación, los matemáticos han desarrollado las ecuaciones 9.5 y 9.6 para obtener el valor de la ordenada al origen (a) y la pendiente
+(b) de la línea de regresión o estimación de mejor ajuste dado un conjunto de pares de datos (x, y).
+x
+n x
+∑
+∑
+( )
+(9.5)
+b
+xy
+nxy

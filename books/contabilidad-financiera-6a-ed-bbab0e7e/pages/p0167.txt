@@ -1,0 +1,77 @@
+Capítulo 5 Estados fi nancieros y cierre
+Cerrar las cuentas solo signifi ca que todas las cuentas transitorias, es decir, las no acumulativas,
+deben quedar con un saldo de cero. El cierre de estas cuentas es necesario para que los ingresos, gastos
+y dividendos se acumulen solo por un periodo y para que dichas cuentas puedan arrancar de cero en
+el periodo contable siguiente. Al cerrar las cuentas de ingresos y gastos se determina contablemente la
+cifra de utilidad o pérdida y se traslada a la cuenta de utilidades retenidas que aparece en el balance general. Al cerrar la cuenta dividendos también se afecta la cuenta utilidades retenidas del balance general.
+Este proceso de cierre es muy importante en las empresas e involucra el trabajo de los diferentes
+departamentos o áreas de los negocios. El área de contabilidad es defi nitivamente la que más está implicada en el cierre contable; sin embargo, debe coordinarse con el área de ventas, cobranza, pagos y otras
+para recopilar toda la información relativa a la operación del negocio en determinado periodo.
+Con el objetivo de lograr una mejor comprensión del tema, se presentará un breve ejemplo para
+después seguir con el caso de la empresa Servi-Mant, S.A., que se ha estudiado a lo largo de varios
+capítulos.
+A continuación se muestran los asientos de cierre de la empresa Offi ce Clean, S.A.
+Paso 1. Cierre de las cuentas de ingresos
+Se hace un cargo a las cuentas de ingresos y se abona su importe a la cuenta pérdidas y ganancias.
+Offi ce Clean, S.A.
+Diario general
+Hoja 5
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Abril 30, 2014
+Ingresos por servicios
+4010-2
+$205 000
+Pérdidas y ganancias
+5060-1
+$205 000
+Para cerrar las cuentas de ingresos.
+Paso 2. Cierre de las cuentas de gastos
+Se hace un cargo a la cuenta de pérdidas y ganancias por el total de los gastos del periodo y se acreditan
+todas las cuentas de gastos individuales.
+Offi ce Clean, S.A.
+Diario general
+Hoja 5
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Abril 30, 2014
+Pérdidas y ganancias
+5060-1
+$118 000
+Gasto por sueldos y salarios
+5030-1
+$45 000
+ISR
+5050-1
+32 000
+Gasto por publicidad
+5020-4
+21 300
+Gasto por deprreciación
+mobiliario ofi cina
+5020-10
+6 250
+Gasto por depreciación
+equipo de transporte
+5020-11
+5 000
+Gasto por seguro
+5030-4
+4 500
+Gasto por servicios públicos
+5030-7
+2 150
+Gasto por interés
+5040-2
+1 800
+Para cerrar las cuentas de ingresos.
+Paso 3. Cierre de la cuenta de pérdidas y ganancias
+Se hace un cargo a la cuenta de pérdidas y ganancias por el importe de su saldo, es decir, se abona a la
+cuenta de utilidades retenidas. Si durante el periodo se ha incurrido en pérdidas, se hace un cargo a
+la cuenta de utilidades retenidas y el abono sería a la cuenta de pérdidas y ganancias.

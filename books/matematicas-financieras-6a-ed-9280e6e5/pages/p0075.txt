@@ -1,0 +1,76 @@
+Solución
+Sea s la distancia recorrida por el objeto en su caída, y t, el tiempo transcurrido. Si la
+distancia recorrida es directamente proporcional al cuadrado del tiempo transcurrido,
+entonces, por la ecuación (3.1), se tiene que:
+s
+kt2
+Despejando k y sustituyendo los valores numéricos iniciales de s y t, se tiene
+k
+s
+t
+78.48
+= 4.905
+Por lo tanto,
+s
+t
+4.905
+Si t  6 segundos, entonces
+s
+4.905(6)
+176.58
+metros
+■
+Ejemplo 3.4
+Si 4 teléfonos inteligentes cuestan $16 300, ¿cuánto costarán 14 teléfonos iguales a los
+anteriores?
+Solución
+Cuantos más teléfonos se compren, tanto más dinero se debe pagar por ellos; por lo
+tanto, estas cantidades están relacionadas de manera directamente proporcional.
+Sea T la cantidad de teléfonos comprados, y C, la cantidad de dinero por pagar, en
+pesos. Por lo tanto,
+C
+kT
+Entonces,
+16 300
+k
+C
+T
+La ecuación que relaciona C con T es C  4075T. Si T  14, entonces
+C(4075)(14)  $57 050
+Otra manera de resolver el problema es escribir la relación entre C y T, de la siguiente forma:
+T
+kC
+Por lo tanto,
+16 300
+2.45398773
+10 -4
+=
+=
+=
+×
+k
+T
+C
+Entonces, se tiene la siguiente ecuación:
+=
+×
+T
+C
+2.45398773
+10 - 4
+.
+Si T  14, entonces,
+=
+×
+=
+×
+=
+−
+−
+C
+T
+2.45398773
+2.45398773
+$57 050
+■
+Matemáticas financieras

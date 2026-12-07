@@ -1,0 +1,92 @@
+CAPÍTULO 4 Elasticidad
+Complementos Ahora suponga que el precio de la
+pizza es constante y que se compran 11 pizzas por hora.
+Entonces el precio de una bebida embotellada sube de
+1.50 a 2.50 dólares. Ningún otro factor que influye
+en los planes de compra cambia y la cantidad de pizzas
+compradas baja a 9 por hora.
+El cambio en la cantidad demandada es el opuesto
+al que acabamos de calcular: la cantidad demandada
+de pizzas disminuye en 20 por ciento (–20%).
+Este cambio en el precio de una bebida embotellada,
+un complemento de la pizza, es el mismo que el cambio
+porcentual en el precio de la hamburguesa que acabamos de calcular: el precio sube en 50 por ciento
+(+50%). Por lo tanto, la elasticidad cruzada de la
+demanda de pizza con respecto al precio de una bebida
+embotellada es:
+-20%
++ 50% = -0.4.
+Debido a que la pizza y las bebidas embotelladas
+son bienes complementos, cuando el precio de una
+bebida sube, la demanda de pizza baja. La curva
+de demanda de pizza se desplaza hacia la izquierda, de
+D0 a D2. Dado que un aumento en el precio de una
+bebida embotellada provoca una disminución en
+la demanda de pizza, la elasticidad cruzada de la
+demanda de pizza con respecto al precio de una
+bebida embotellada es negativa. El precio y la cantidad
+cambian en direcciones opuestas.
+La magnitud de la elasticidad cruzada de la demanda determina qué tan lejos se desplaza la curva de demanda. Cuanto más grande sea la elasticidad cruzada
+(en términos de su valor absoluto), mayor será el
+cambio en la demanda y más lejos se desplazará
+la curva de demanda.
+Si dos artículos son sustitutos cercanos, por ejemplo,
+dos marcas de agua mineral, la elasticidad cruzada es
+grande. Si dos artículos son complementos cercanos,
+como las películas y las rosetas de maíz, la elasticidad
+cruzada es grande.
+Si dos artículos tienen poca relación entre sí, por
+ejemplo, los periódicos y el jugo de naranja, la elasticidad cruzada es pequeña, quizá incluso inexistente.
+Elasticidad ingreso de la demanda
+Imagine que la economía está en expansión y que la
+gente disfruta de ingresos cada vez más altos. Esta prosperidad provoca un aumento en la demanda de casi todo
+tipo de bienes y servicios. Pero, ¿qué tanto aumentará la
+demanda de pizza? La respuesta depende de la elasticidad
+ingreso de la demanda, la cual es una medida de la sensibilidad de la demanda de un bien o servicio ante un
+cambio en el ingreso, cuando los demás factores permanecen constantes.
+La elasticidad ingreso de la demanda se calcula
+mediante esta fórmula:
+Cambio porcentual en la
+Elasticidad ingreso
+cantidad demandada
+Cambio porcentual en el ingreso
+de la demanda
+Las elasticidades ingreso de la demanda pueden ser
+positivas o negativas y caen dentro de tres interesantes
+intervalos:
+■Mayor que 1 (bien normal, elástico al ingreso).
+■Positiva y menor que 1 (bien normal, inelástico al
+ingreso).
+■Negativa (bien inferior).
+Demanda elástica al ingreso Suponga que el precio
+de la pizza es constante y que se compran 9 pizzas por
+hora. Entonces, el ingreso sube de 975 a 1 025 dólares
+por semana. No se modifica ningún otro factor que
+influya en los planes de compra y la cantidad de pizzas
+vendidas aumenta a 11 por hora.
+El cambio en la cantidad demandada es +2 pizzas.
+La cantidad promedio es 10 pizzas, así que la cantidad
+demandada aumenta en 20 por ciento. El cambio
+en el ingreso es +50 dólares y el ingreso promedio es
+1 000 dólares, así que el ingreso aumenta en 5 por
+ciento. La elasticidad ingreso de la demanda de
+pizzas es:
+20%
+5% = 4.
+La demanda de pizza es elástica al ingreso. El aumento porcentual en la cantidad demandada de pizza excede
+al aumento porcentual en el ingreso. Cuando la demanda de un bien es elástica al ingreso, conforme el ingreso
+aumenta, el porcentaje del ingreso que se gasta en ese
+bien aumenta.
+Demanda inelástica al ingreso Si la elasticidad
+ingreso de la demanda es positiva, pero menor que 1,
+la demanda es inelástica al ingreso. El aumento porcentual en la cantidad demandada es positivo, pero menor
+que el aumento porcentual del ingreso. Cuando la
+demanda de un bien es inelástica al ingreso, conforme
+el ingreso aumenta, el porcentaje del ingreso que se gasta
+en ese bien disminuye.
+Bienes inferiores Si la elasticidad ingreso de la demanda es negativa, el bien es un bien inferior. La cantidad
+demandada de un bien inferior y el monto que se gasta en él disminuyen cuando el ingreso aumenta. Los
+bienes en esta categoría incluyen las motocicletas de baja
+cilindrada, las papas y el arroz. Son los consumidores
+con menores ingresos los que mayormente compran
+estos bienes.

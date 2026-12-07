@@ -1,0 +1,74 @@
+Capítulo 12 Pasivos
+Clases de cuentas por pagar
+Las cuentas por pagar a proveedores representan la cantidad de dinero que se debe a los proveedores
+por mercancías compradas para revenderlas. Otros tipos de partidas que se generan, como los sueldos
+que se deben a los empleados, cantidades que se deben a las compañías de servicios públicos, intereses
+acumulados sobre documentos por pagar e importes que se deben por concepto de impuestos, se anotan
+por separado como sueldos por pagar, servicios públicos por pagar, intereses por pagar e impuestos
+por pagar.
+Mayor auxiliar de proveedores
+y cuenta de control
+En capítulos anteriores se analizó que cada operación que representa una compra de materiales o mercancías a crédito se registra en cuentas por pagar de proveedores. El saldo de esta cuenta está formado
+por la suma total que se debe a los acreedores. El importe que se debe a un acreedor solo se determina
+si se revisa cada asiento individual de diario o factura de compra . Para obtener esta información se mantiene un registro por separado para cada acreedor. Estos registros de cuentas auxiliares de acreedores
+se clasifi can por orden alfabético en un mayor llamado mayor auxiliar de cuentas por pagar o mayor
+auxiliar de acreedores .
+La cuenta de mayor general proveedores se conoce como cuenta de control . Esta cuenta contiene el
+total o saldo de las cuentas individuales de acreedores que aparecen en el mayor auxiliar. El saldo para
+cada acreedor individual se muestra en el mayor auxiliar.
+A continuación se presenta un ejemplo de la cuenta de control de proveedores (fi gura 12.5) y del
+mayor auxiliar de proveedores (fi gura 12.6) de la empresa Pasteles y Chocolates, S. A., después de terminar los pases del mayor.
+Mayor general
+Pasteles y Chocolates, S. A.
+Nombre: clientes
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 01, 2014
+Saldo
+$45 000
+$45 000
+1 D-1
+6 000
+51 000
+2 D-1
+$40 000
+11 000
+3 D-1
+7 000
+18 000
+4 D-1
+18 000
+36 000
+5 D-2
+2 000
+34 000
+6 D-2
+30 000
+64 000
+7 D-2
+4 000
+60 000
+8 D-2
+5 000
+55 000
+9 D-3
+10 000
+45 000
+10 D-3
+1 000
+46 000
+11 D-3
+10 000
+56 000
+Figura 12.5 Cuenta de mayor general control.
+Relación de proveedores
+El total de los saldos de las cuentas individuales de proveedores en el mayor auxiliar debe ser igual
+al saldo acreedor de la cuenta de control proveedores del mayor general . En forma periódica, por lo
+general cada mes, se debe preparar una relación de proveedores para comprobar la exactitud del mayor
+auxiliar de proveedores . Este total debe coincidir con el saldo de la cuenta de control de proveedores .
+La relación de proveedores preparada con datos del mayor auxiliar de Pasteles y Chocolates, S. A.,
+muestra que el total de las cuentas de proveedores asciende a $56 000, que es el mismo importe que la
+de control proveedores del mayor general (fi gura 12.5).

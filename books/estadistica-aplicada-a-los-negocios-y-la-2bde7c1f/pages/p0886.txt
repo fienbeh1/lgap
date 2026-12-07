@@ -1,0 +1,132 @@
+• Ingreso real
+• Prueba Kruskal-Wallis
+(R1)2
+ (R2)2
+ · · ·  (Rk)2
+n(n  1)
+nk
+Ingreso real
+(100)
+Ingreso monetario
+H 
+(15-8)
+n1
+n2
+IPC
+• Uso de un índice como deflacionador
+ 3(n  1)
+(18-5)
+• Coeficiente de correlación de los rangos de Spearman
+Ventas deflacionadas
+Ventas reales
+Índice
+(100)
+(15-9)
+6d 2
+rs  1 
+(18-6)
+n(n2  1)
+• Poder de compra
+Poder de compra
+$1
+IPC (100)
+• Prueba de la hipótesis, rango de correlación
+(15-10)
+ n  2
+t  rs
+(18-7)
+1  r 2
+s
+CAPÍTULO 16
+• Tendencia lineal
+CAPÍTULO 19
+• Media total
+Yˆ
+ a  bt
+(16-1)
+• Ecuación de la tendencia logarítmica
+X 
+(19-1)
+ X
+Yˆ
+log
+ log a  log b(t )
+(16-2)
+k
+• Factor de correlación de medias trimestrales ajustadas
+• Límites de control, media
+LCS  X  A2R
+LCI  X  A2R
+(19-4)
+Factor de correlación
+4.00
+Total de muestras
+(16-3)
+• Límites de control, rango
+• Estadística de Durbin-Watson
+LCS  D4R
+LCI  D3R
+(19-5)
+n
+(et  et1)2
+a
+• Proporción media de defectos
+t2
+d 
+(16-4)
+n
+p
+Suma de defectos
+Número total de artículos de la muestra
+a
+et
+(19-6)
+t1
+CAPÍTULO 17
+• Prueba estadística de ji cuadrada
+• Límites de control, proporción
+p(1  p)
+LCS y LCI  p 
+(19-8)
+a c (fo  fe)2
+d
+2 
+(17-1)
+n
+fe
+• Límites de control, diagramas de líneas c
+• Frecuencia esperada
+c
+
+
+c
+
+LCS y LCI 
+(19-9)
+(Total de la fila)(Total de la columna)
+fe
+(17-2)
+Gran total
+CAPÍTULO 20
+• Valor monetario esperado
+CAPÍTULO 18
+• Prueba de los signos, n 
+VME(Ai)  [P(Sj) · V(Ai, Sj)]
+(20-1)
+z  (X 
+ .50)  
+• Pérdida de oportunidad esperada
+(18-1)
+
+POE(Ai)  [P(Sj) · R(Ai, Sj)]
+(20-2)
+• Prueba de la suma de los rangos de Wilcoxon
+• Vaor esperado de la información perfecta
+W  n1(n1  n2  1)
+VEIP  Valor esperado en condiciones de certeza
+n1n2(n1  n2  1)
+z 
+(18-4)
+ Valor esperado de decisión óptima
+en condiciones de incertidumbre
+(20-3)

@@ -1,0 +1,72 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+TABLA 18-2 Distribución de probabilidad binomial para n  14,   0.50
+(1)
+(2)
+(3)
+Número
+Probabilidad
+Probabilidad
+de éxitos
+de éxito
+acumulada
+.000
+1.000
+.001
+.999
+.006
+.998
+.022
+.992
+.061
+.970
+.122
+.909
+.183
+.787
+.209
+.604
+.183
+.395
+.122
+.212
+.061
+.090
+.022
+.029
+.000  .001 
+.006
+.007
+.006  .022
+.001
+Suma hacia arriba
+.001
+.000
+.000
+Y
+H0:  < 0.50
+H1:  > 0.50
+n = 14
+α = 0.10
+Región de
+.20
+rechazo
+10 o más +
+Probabilidad de éxito
+.15
+.10
+.05
+0 1 2 3 4 5 6 7 8 9 10 11 12 13 14
+X
+Número de éxitos
+(número de signos +)
+GRÁFICA 18-1 Distribución binomial, n  14,   0.50
+mediante 0.000  0.001  0.006  0.022. La probabilidad de 11 o más éxitos
+también es 0.029. Si suma las dos probabilidades, 0.029  0.029, se obtiene
+0.058. Esto es lo más cercano que se puede estar de 0.10 sin sobrepasarlo. Si
+hubiera incluido las probabilidades de 4 y 10 éxitos, 0.090  0.090, el total sería
+0.180, que excede 0.10. Por lo tanto, la regla de decisión en el caso de una prueba de dos colas sería rechazar la hipótesis nula si hay 3 o menos signos más, u
+11 o más signos más.
+Paso 5: Tome una decisión respecto de la hipótesis nula. Once de los 14 gerentes en
+el curso de capacitación aumentaron su competencia para las bases de datos. El
+número 11 está en la región de rechazo, que inicia en 10, por lo tanto, se rechaza H0. Conclusión: el curso de capacitación de tres meses fue eficaz; incrementa
+la competencia de los gerentes.

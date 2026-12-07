@@ -1,0 +1,62 @@
+15.6 Índices ponderados
+observe el efecto del café en el índice total. En los años actual y base, el café es un contribuyente importante al índice total, por lo que un cambio de su precio incidirá en el índice mucho
+más que cualquier otro artículo. En consecuencia, es necesario encontrar una forma de “ponderar” de manera aproximada los artículos de acuerdo con su importancia relativa.
+15.6 Índices ponderados
+Los dos métodos más conocidos para calcular el índice de precios ponderado son el de
+Laspeyres y el de Paasche. Difieren sólo en el periodo de la ponderación. Cuando se emplea
+el método de Laspeyres se aplican ponderaciones en el periodo base; es decir, los precios y
+las cantidades originales de los artículos comprados se utilizan para encontrar el cambio porcentual durante un periodo, ya sea en el precio o en la cantidad consumida, según el problema. En el método de Paasche se aplican ponderaciones en el año en curso.
+Índice de precios de Laspeyres
+A finales del siglo XVIII, Etienne Laspeyres desarrolló un método para determinar un índice de
+precios ponderado con las cantidades del periodo base como ponderaciones. Según dicho
+método, un índice de precios ponderado se calcula mediante:
+(15-4)
+P  ©ptq0
+ 100
+OA3 Elaborar e interpretar
+un índice de precios de
+Laspeyres.
+©p0q0
+donde
+P es el índice de precios.
+pt es el precio actual.
+p0 es el precio en el periodo base.
+q0 es la cantidad en el periodo base.
+Ejemplo
+Los precios de los seis artículos de alimentos de la tabla 15-2 se repiten a continuación en la
+tabla 15-3. También se incluye el número de unidades de cada uno, consumido por una familia normal en 1999 y 2009.
+TABLA 15-3 Precio y cantidad de artículos de alimentos en 1999 y en 2009
+Precio
+Cantidad
+Precio
+Cantidad
+Artículo
+en 1999
+en 1999
+en 2009
+en 2009
+Pan blanco, costo por libra
+$0.87
+$1.28
+Huevos, docena
+1.05
+2.17
+Leche blanca, galón
+2.94
+3.87
+Manzanas, Red Delicious, 1 libra
+0.86
+1.16
+Jugo de naranja, concentrado, 12 onzas
+1.75
+2.54
+Café, 100% de grano tostado, 1 libra
+3.43
+3.68
+Determine un índice de precios ponderado con el método de Laspeyres. Interprete el resultado.
+Solución
+Primero determine la cantidad total que se gastó en los seis artículos en el periodo base, 1999.
+Para encontrar este valor multiplique el precio en el periodo base del pan ($0.87) por la cantidad en el periodo base de 50. El resultado es $43.50. Esta cifra indica que se gastó un total de
+$43.50 en el periodo base en pan. Continúe de la misma manera con todos los artículos y sume
+los resultados. El total del periodo base es de $507.64. El total del periodo actual se calcula de
+manera similar. En el caso del primer artículo, pan, multiplique la cantidad en 1999 por el pre-

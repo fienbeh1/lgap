@@ -1,0 +1,73 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+F Figura 9.21 Definición de la variable dependiente (Derrama) e independiente (Inversión),
+así como el método de cálculo (Introducir [Aceptar]).
+Los resultados del cálculo se muestran en un archivo de salida que presenta la forma que
+muestra la figura 9.22.
+Regresión
+Variables introducidas/eliminadasa
+Modelo
+Variables
+introducidas
+Variables
+eliminadas
+Método
+INVERSIÓNb
+.
+Introducir
+a. Variable dependiente: DERRAMA ECONÓMICA
+b. Todas las variables solicitadas introducidas.
+Resumen del modelo
+Modelo
+R
+R cuadrado
+R cuadrado
+Error típ. de
+la estimación
+corregida
+.409a
+.168
+.029
+285.091
+a. Variables predictoras: (Constante), INVERSIÓN
+ANOVAa
+Modelo
+Suma de
+cuadrados
+gl
+Media
+cuadrática
+F
+Sig.
+Regresión
+98162.054
+98162.054
+1.208
+.314b
+Residual
+487661.946
+81276.991
+Total
+585824.000
+a. Variable dependiente: DERRAMA ECONÓMICA b. Variables predictoras: (Constante), INVERSIÓN
+Coeficientesa
+Coeficientes no estandarizados
+Coeficientes
+tipificados
+t
+Sig.
+Modelo
+B
+Error típ.
+Beta
+(Constante)
+6420.284
+342.053
+18.770
+.000
+.743
+.676
+.409
+1.099
+.314
+a. Variable dependiente: DERRAMA ECONÓMICA
+F Figura 9.22 Resultados del cálculo.

@@ -1,0 +1,32 @@
+14.7 Modelos de regresión con interacción
+El término X1X2 es el término de interacción. Esta variable se creó al multiplicar los valores de
+X1 y X2 para crear la tercera variable independiente. Luego se desarrolló una ecuación
+de regresión con las tres variables independientes y se probó la significancia de la tercera
+variable independiente con la prueba individual para variables independientes, descrita antes
+en este capítulo. Un ejemplo ilustrará los detalles.
+Ejemplo
+Consulte el ejemplo del costo de calefacción y los datos de la tabla 14-1. ¿Hay alguna interacción entre la temperatura externa y la cantidad de aislamiento? Si las dos variables crecen,
+¿será mayor el efecto en el costo de calefacción que la suma de los ahorros de temperatura
+más cálida y los ahorros de mayor aislamiento, por separado?
+Solución
+A continuación se repite la información de la tabla 14-1 sobre las variables independientes, temperatura e aislamiento. La variable de interacción se crea al multiplicar la variable temperatura
+por el aislamiento. En la primera casa muestreada, el valor de la temperatura es de 35 grados,
+y el del aislamiento, de 3 pulgadas, por lo que el valor de la variable de interacción es 35 3 
+105. Los valores de los otros productos de interacción se determinan de manera similar.
+La regresión múltiple se encuentra al aplicar la temperatura, aislamiento e interacción de la temperatura y el aislamiento como variables independientes. La siguiente es la ecuación de regresión.
+Yˆ  598.070  7.811 X1  30.161X2  0.385X1X2
+La pregunta que se desea responder es si la variable de interacción es significativa. Se utilizará el nivel de significancia 0.05. En términos de una hipótesis:
+H1: 3  0
+H0: 3  0
+Hay n  (k  1)  20  (3  1)  16 grados de libertad. Con el nivel de significancia de 0.05
+y una prueba de dos colas, los valores críticos de t son 2.120 y 2.120. La hipótesis nula se
+rechaza si t es menor que 2.120, o bien si t es mayor que 2.120. De la salida, b3  0.385 y
+sb3  0.291.
+Para determinar el valor de t emplee la fórmula (14-6).
+t  b3  0
+ 0.385  0
+0.291
+ 1.324
+sb3
+Como el valor calculado de 1.324 es menor que el valor crítico de 2.120, no se rechaza la hipótesis nula. Además, el valor p de 0.204 rebasa 0.05. Se concluye que no hay una interacción
+significativa entre la temperatura y el aislamiento.

@@ -1,0 +1,58 @@
+Problemas
+P
+Problemas
+3.	Explique la diferencia entre las relaciones lineales y curvilíneas.
+1.	¿Existe relación entre las variables de las gráficas a y b de
+la figura 9.47? En caso de existir, indique si esta es directa o inversa.
+4.	¿Qué es el análisis de regresión múltiple?
+5.	¿Qué es la ecuación de estimación?
+1500000
+6.	Indique el significado de cada una de las literales de la
+regresión lineal simple.
+Ventas ($)
+1000000
+500000
+Yi 5 b0 1 b1 Xi 1 ei
+7.	Dibuje un diagrama de dispersión con los datos de la siguiente tabla.
+2000000
+Gastos en publicidad ($)
+X
+Y
+X
+Y
+F   Figura 9.47a  Indicar si la relación
+es directa o indirecta.
+Número de artículos
+producidos
+Número de trabajadores
+F   Figura 9.47b  Indicar si la relación
+8.	¿Es lineal la relación entre variables?
+es directa o indirecta.
+9.	¿Qué relación existe entre las dos variables?
+2.	¿Qué tipo de relación es?
+X
+Y
+a)
+y
+x
+b)
+y
+10. De la siguiente serie de datos encuentre:
+a) La ecuación de estimación, y
+b)	El valor de Yˆ para X 5 8.
+X
+Y
+2.1
+0.1
+24.4
+8.7
+22.9
+x
+11. Un estudio de mercado revela que cuando el ISSSTE
+otorga créditos para compra de casas nuevas, las ventas
+semanales son buenas y también la venta de cortinas y
+persianas. Los datos recopilados (en miles de pesos) por
+el estudio de mercado se muestran en la siguiente tabla:
+F
+Gráficas 9.48a  Tipo de relación entre las figuras 4.48a
+y 4.48b.

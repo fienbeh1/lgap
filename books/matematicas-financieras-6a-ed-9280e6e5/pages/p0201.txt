@@ -1,0 +1,119 @@
+El monto final F se obtiene al considerar que F1 es el capital que se invierte por un
+año y medio (18 meses) a la tasa del 12.2% capitalizable cada mes:
+=
+F
+971 216.71 1 + 0.122
+= $1 165 173.91
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+Se observa que el monto F se puede obtener combinando los resultados anteriores,
+de la siguiente forma:
+■
+⎠
+⎟⎟
+F
+600 000 1 + 0.14
+1 + 0.122
+= $1 165 173.91
+⎛
+⎞
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+=
+Al generalizar el resultado del ejemplo 6.6, se obtiene la fórmula que proporciona
+el monto compuesto o valor futuro de un capital P cuando la tasa de interés es variable. La fórmula es
+n
+k
+(6.3)
+=
++
++
++
++
+…
+F
+P
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+k
+donde i1 es la tasa de interés por período de capitalización aplicada a n1 períodos de
+capitalización, i2 es la tasa de interés por período de capitalización aplicada a n2 períodos de capitalización, y así sucesivamente.
+Ejemplo 6.7
+El 1 de abril del 2012 se efectuó un depósito de $18 000 en una sociedad cooperativa
+de ahorro y préstamo (socap) que pagaba el 20% de interés capitalizable cada mes.
+El 1 de octubre del 2013 se depositaron $31 000 en la cuenta, y ese mismo día la tasa
+de interés cambió al 15% capitalizable cada quincena. ¿Cuál fue el saldo el 1 de noviembre del 2015 si la tasa de interés volvió a cambiar el 1 de enero del 2015 al 9%
+capitalizable cada mes?
+Solución
+En primer lugar se obtiene el monto F1 al 1 de octubre del 2013. Del 1 de abril del 2012
+al 1 de octubre del 2013 hay 18 meses; por lo tanto, n  18.
+=
++
+⎛
+F
+18 000 1
+0.20
+= $24 237.4557
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+El monto compuesto el 1 de octubre del 2013 fue de $24 237.4557. Como ese día se
+realizó un depósito de $31 000, el saldo es de $55 237.4557. Este saldo es el capital para
+utilizar para obtener el monto F2 al 1 de enero del 2015.
+Ya que la capitalización de los intereses del 1 de octubre del 2013 al 1 de enero del
+2015, es quincenal se tiene que n  30 quincenas. Por lo tanto,
+=
++
+⎛
+F
+55 237.4557 1
+0.15
+= $66 590.22273
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+Para el 1 de enero del 2015, el monto fue de $66 590.22273. Ese día la tasa de interés
+cambia, tanto en valor numérico como en frecuencia de capitalización. Del 1 de enero
+del 2015 al 1 de noviembre del mismo año, hay 10 meses; por lo tanto, n  10. El monto
+final F al 1 de noviembre del 2015 es:
+=
++
+⎛
+F
+66 590.22273 1
+0.09
+= $71 756.46
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+■
+Matemáticas financieras

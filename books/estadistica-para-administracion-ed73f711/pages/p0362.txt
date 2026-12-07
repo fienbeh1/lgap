@@ -1,0 +1,41 @@
+Capítulo 8 Pruebas de hipótesis
+f(x²)
+x²
+(10, 0.05)
+x²
+18.307
+F
+Figura 8.18
+b) Encontrar el valor de χ², cuando corta el 5% de la cola inferior de la distribución con 10 grados de libertad.
+Datos
+γ = 10
+α = 5% = 0.05
+Incógnita χ²
+Valor crítico de x{(10,0.95) = 3.9403
+f(x²)
+x2
+(10, 0.95)
+x2
+3.9403
+F
+Figura 8.19
+c) Encontrar el valor de χ2, cuando α/2 = 0.025, con 10 grados de libertad.
+Datos
+γ = 10
+α/2= 0.05/2 = 0.025
+Incógnita χ²
+Valor crítico de χ2(10,0.975) = 3.24697
+Valor crítico de χ (0,0.025) = 20.4832
+f(x²)
+0.05
+0.05
+x²
+3.9403
+18.307
+x²
+x²
+(10, 0.95)
+(10, 0.05)
+●
+F
+Figura 8.20

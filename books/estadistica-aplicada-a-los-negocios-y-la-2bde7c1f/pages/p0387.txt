@@ -1,0 +1,80 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+De acuerdo con las técnicas que se ilustran en las gráficas 10-9, región B, y 10-10, región
+C, puede determinarse la probabilidad de aceptar una hipótesis como verdadera cuando en
+realidad es falsa para cualquier valor de 1.
+Las probabilidades de cometer un error tipo II aparecen en la columna central de la tabla
+10-4 para valores selectos de , dados en la columna de la izquierda. La columna derecha proporciona la probabilidad de no cometer un error tipo II, que también se conoce como la fuerza
+de una prueba.
+TABLA 10-4 Probabilidades de cometer un error tipo II con 0  10 000 libras y medias alternativas
+seleccionadas, nivel de significancia 0.05
+Media
+Probabilidad
+Probabilidad
+alternativa
+de cometer
+de no cometer
+seleccionada
+un error tipo II
+un error tipo II
+(libras)
+()
+(1  )
+9 820
+.0054
+.9946
+9 880
+.1469
+.8531
+9 900
+.2912
+.7088
+9 940
+.6736
+.3264
+9 980
+.9265
+.0735
+10 000
+— *
+—
+10 020
+.9265
+.0735
+10 060
+.6736
+.3264
+10 100
+.2912
+.7088
+10 120
+.1469
+.8531
+10 180
+.0054
+.9946
+* No es posible cometer un error tipo II cuando   0.
+Autoevaluación 10-6
+Repase el ejemplo anterior. Suponga que la media real de un lote de barras de acero que llega es
+de 10 180 psi. ¿Cuál es la probabilidad de que el inspector de control de calidad acepte las barras
+como si tuvieran una media de 10 000 psi? (Parece poco probable que las barras de acero se
+rechacen si la fuerza de tensión es mayor que la especificada. No obstante, puede ser que la clavija
+tenga una doble función en un motor fuera de borda. Tal vez esté diseñada para que no se desprenda si el motor golpea un objeto pequeño, aunque sí lo haga si golpea una roca. Por consiguiente, el acero no debe ser demasiado fuerte.)
+El área no sombreada de la gráfica 10-10, región C, representa la probabilidad de aceptar por
+error la hipótesis que indica que la fuerza de tensión media de las barras de acero es de 10 000 psi.
+¿Cuál es la probabilidad de cometer un error tipo II?
+Ejercicios
+27. Consulte la tabla 10-4 y el ejemplo anterior. Si n  100,   400,
+c  9 922 y 1  9 880, verifique que la probabilidad de cometer un error tipo II sea de 0.1469.
+28. Consulte la tabla 10-4 y el ejemplo anterior. Si n  100,   400,
+c  9 922 y 1  9 940, verifique que la probabilidad de cometer un error tipo II sea de 0.6736.
+X
+X
+Resumen del capítulo
+I. El objetivo de la prueba de hipótesis consiste en verificar la validez de una afirmación relacionada
+con un parámetro de la población.
+II. Los pasos para llevar a cabo una prueba de hipótesis son los siguientes:
+A. Se formula la hipótesis nula (H0) y la hipótesis alternativa (H1).
+B. Se selecciona el nivel de significancia.
+1. El nivel de significancia es la probabilidad de rechazar una hipótesis nula verdadera.
+2. Los niveles de significancia más frecuentes son 0.01, 0.05 y 0.10, pero es posible cualquier
+valor entre 0 y 1.00.

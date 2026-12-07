@@ -1,0 +1,107 @@
+Planifi cación del proyecto 235
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de un software
+EVENTO
+ACCIONES
+ACCIONES
+RIESGO
+Administrador
+del proyecto (*)
+Negociar con el director de la empresa
+para hacerle ver lo
+inconveniente de su
+proceder
+Anticiparlo y
+soportarlo en
+el contrato de
+consultoría
+Recursos
+Humanos
+El director de la
+empresa cambia
+las prioridades
+con frecuencia y
+sin previo aviso
+Los consultores se
+dan cuenta de los
+cambios por azar,
+en la interacción
+con el equipo de
+trabajo
+Administrador
+del proyecto
+Acudir al director de
+la empresa para que
+los haga colaborar
+Impulsar acciones
+de administración
+del cambio
+El equipo de
+trabajo asiste a las
+juntas, pero no participa, y no avanza
+en su trabajo
+El equipo de trabajo es reticente: se
+niega al cambio
+Sugerir cambios
+al personal
+Administrador
+del proyecto
+Verifi car las competencias de los
+usuarios antes de
+iniciar el proyecto
+En la evaluación
+de la capacitación,
+el resultado es
+defi ciente
+El usuario fi nal
+es incompetente,
+no aprende con la
+capacitación sobre
+el sistema
+Administrador
+del proyecto
+Negociar con el director de la empresa
+para terminar una
+primera implantación
+del sistema; comprometerse con él para
+tomar en cuenta los
+cambios a futuro
+Hacer una correcta
+validación y verifi -
+cación del documento de requisitos
+antes de proceder
+a la selección del
+software
+Los usuarios
+solicitan muchos
+cambios
+Alcance
+Los requisitos
+levantados para el
+sistema no están
+maduros
+Administrador
+del proyecto
+Negociar con el
+director de la empresa para hacerle ver lo
+inconveniente de su
+proceder
+Incluir en el contrato
+una cláusula de
+administración
+de cambios, y un
+anexo de procedimientos para
+tal fi n
+Los consultores
+se enteran de los
+cambios de forma
+indirecta, ya
+consumados
+Cambios
+El director de la
+empresa aprueba
+los cambios sin
+consultar a los
+asesores, y sin
+seguir un procedimiento formal
+* Administrador del equipo de consultoría

@@ -1,0 +1,51 @@
+16.9 Datos desestacionalizados
+Ejemplo
+Toys International quiere proyectar sus ventas de cada trimestre de 2010. Con la información
+de la tabla 16-9 determine la proyección.
+Solución
+Los datos desestacionalizados, que se ilustran en la gráfica 16-9, parecen seguir una recta. De
+aquí que sea razonable desarrollar una ecuación de tendencia lineal con base en estos datos.
+La ecuación de la tendencia desestacionalizada es:
+Yˆ  a  bt
+donde:
+es el valor de la tendencia estimado de las ventas de Toys International durante el periodo t.
+a es la intersección de la recta de la tendencia en el tiempo 0.
+b es la pendiente de la recta.
+Yˆ
+t es el periodo de tiempo codificado.
+El trimestre de invierno de 2004 es el primer trimestre, por lo cual se codifica como 1, el trimestre de primavera de 2004 se codifica como 2, etc. El último trimestre de 2009 se codifica
+como 24. Estos valores de los códigos aparecen en la sección de datos de la captura de pantalla de Minitab asociada con la gráfica 16-9.
+Se emplea Minitab para encontrar la ecuación de regresión. La siguiente es la captura de
+pantalla. En ella se incluye un diagrama de dispersión de los periodos de tiempo codificados
+y las ventas desestacionalizadas, así como la recta de regresión.
+La ecuación de la recta de regresión es:
+Yˆ  8.109  .08991t
+La pendiente de la recta de tendencia es 0.08991. Esto indica que durante los 24 trimestres las ventas desestacionalizadas aumentaron a una tasa de 0.08991 (millones de dólares)
+por trimestre u $89 910 por trimestre. El valor de 8.109 es la intersección de la recta de tendencia con el eje Y (es decir, para t  0).
+Estadística en acción
+El sistema Minitab también da salida al coeficiente de determinación. Este valor, denominado R2, es 78.6%. Se muestra arriba a la derecha de la captura de pantalla de Minitab. Este
+valor sirve como una indicación del ajuste de los datos. Como ésta no es información de la
+muestra, técnicamente no debería utilizarse R2 para juzgar una ecuación de regresión. Sin
+embargo, servirá para evaluar de manera rápida el ajuste de los datos de ventas desestacionalizadas. En este caso, como R2 es un tanto grande, se concluye que las ventas desestacionalizadas de Toys International se explican de manera clara mediante una ecuación de
+tendencia lineal.
+Si supone que los últimos 24 periodos son un buen indicador de las ventas futuras, utilice la ecuación de la tendencia para estimar las ventas futuras. Por ejemplo, el valor de t en el
+trimestre de invierno de 2010 es 25. Por lo tanto, las ventas estimadas de ese periodo suman
+10.35675, determinadas mediante
+Las proyecciones no
+siempre son correctas. La
+realidad es que una proyección puede ser sólo
+una mejor suposición respecto de lo que sucederá.
+¿Por qué no son correctas
+las proyecciones? Un
+experto enumera ocho
+errores comunes: 1) no
+examinar con cuidado las
+suposiciones, 2) experiencia limitada, 3) falta de
+imaginación, 4) olvido de
+las restricciones, 5) optimismo excesivo, 6)
+dependencia en la extrapolación mecánica, 7)
+cierre prematuro y 8)
+especificar demasiado.
+Yˆ  8.109  .08991t  8.109  .08991(25)  10.35675
+Las ventas desestacionalizadas estimadas del trimestre de invierno de 2010 alcanzan
+$10 356 750. Ésta es la proyección de ventas antes de considerar los efectos de las temporadas.

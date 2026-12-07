@@ -1,0 +1,70 @@
+Medidas de dispersión o de variabilidad
+Calcular la varianza del conjunto de datos del ejemplo 2.35 (3, 4, 5, 6, 6, 7, 8, 9, 9, 10) de la desviación absoluta promedio.
+EJEMPLO 37
+Como los datos pertenecen a una muestra se utiliza la ecuación 2.26:
+1. Calcular la media de los datos.
+X 5 6.7
+2. Se encuentra el valor de las desviaciones elevadas al cuadrado
+d
+x
+X
+i
+i
+(
+)
+C
+Cuadro 2.17
+Número
+Dato
+(xi 2 X ) 5 di
+(xi 2 X )2 5 di
+3 2 6.7 5 23.7
+13.69
+4 2 6.7 5 22.7
+7.29
+5 2 6.7 5 21.7
+2.89
+6 2 6.7 5 20.7
+0.49
+6 2 6.7 5 20.7
+0.49
+7 2 6.7 5 0.3
+0.09
+8 2 6.7 5 1.3
+1.69
+9 2 6.7 5 2.3
+5.29
+9 2 6.7 5 2.3
+5.29
+10 2 6.7 5 3.3
+10.89
+Total
+∑(xi 2 X ) 5 0
+48.10
+3. Se realiza el cálculo de la varianza (la media de las desviaciones elevada al cuadrado).
+13.69
+7.29
+2.89
+0.49
+0.49
+0.09
+1.69
+5.29
+5.29
+10.89
+2s
+48.10
+5.34 unidades
+s
+Esta medida indica que la dispersión de los datos con respecto a la media muestral es 5.34
+unidades cuadradas. Físicamente, el estadístico no dice mucho acerca de la variabilidad de los
+datos; mientras la media aritmética se mide en unidades (lineales), la varianza se mide en unidades
+cuadradas.
+Al respecto, cabe hacer las observaciones siguientes:
+Cuando el valor de la varianza de un conjunto de datos es grande, se dice que tiene mayor
+variabilidad.
+Si la varianza de un conjunto de datos es pequeña, entonces la variabilidad es pequeña. Este
+conocimiento es útil cuando se comparan dos o más conjuntos de datos.
+También es claro que a mayor variabilidad (mayor extensión de los datos) mayor será: el recorrido, el recorrido intercuartílico, la varianza y, como consecuencia, la desviación estándar.
+Si se quiere describir la variabilidad de un solo conjunto de datos, la varianza no es de gran
+ayuda porque esta no se expresa en las unidades originales, sino en unidades al cuadrado.

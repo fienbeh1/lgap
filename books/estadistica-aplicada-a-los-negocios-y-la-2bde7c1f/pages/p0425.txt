@@ -1,0 +1,77 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+IV. Si no es posible suponer que las desviaciones estándares de la población son iguales,
+A. Utilice la distribución t como el estadístico de prueba, pero ajuste los grados de libertad mediante la fórmula siguiente:
+gl
+[(s2
+1 n1)
+(s2
+2 n2)]2
+(s2
+n1
+(s2
+1 n1)2
+2 n2)2
+n2
+A
+B. El valor del estadístico de prueba se calcula a partir de la fórmula siguiente:
+t 
+X1  X2
+s2
+ s2
+n1
+n2
+(11-8)
+(11-7)
+V. Para muestras dependientes, se supone que la distribución de las diferencias apareadas entre las
+poblaciones tiene una media de 0.
+A. Primero se calcula la media y la desviación estándar de las diferencias muestrales.
+B. El valor del estadístico de prueba se calcula a partir de la fórmula siguiente:
+t 
+d
+sd1n
+(11-9)
+Clave de pronunciación
+SÍMBOLO
+pc
+Proporción conjunta
+p subíndice c
+s2
+Varianza conjunta de la muestra
+s subíndice p al cuadrado
+p
+X1
+Media de la primera muestra
+X barra subíndice 1
+X2
+Media de la segunda muestra
+X barra subíndice 2
+d
+Media de la diferencia entre
+d barra
+observaciones dependientes
+sd
+Desviación estándar de la diferencia
+s subíndice d
+entre observaciones dependientes
+Ejercicios del capítulo
+27. Un estudio reciente se enfocó en el número de veces que los hombres y las mujeres que viven
+solos compran comida para llevar en un mes. La información se resume a continuación.
+Estadístico
+Hombres
+Mujeres
+Media de la muestra
+24.51
+22.69
+Desviación estándar de la población
+4.48
+3.86
+Tamaño de la muestra
+Con un nivel de significancia de 0.01, ¿hay alguna diferencia entre el número medio de veces que
+los hombres y las mujeres piden comida para llevar en un mes? ¿Cuál es el valor p?
+28. Clark Heter es un ingeniero industrial en Lyons Products, y le gustaría determinar si se producen
+más unidades en el turno nocturno que en el matutino. Suponga que la desviación estándar de la
+población del número de unidades producidas en el turno matutino es 21 y 28 en el nocturno. Una
+muestra de 54 trabajadores del turno matutino reveló que el número medio de unidades producidas fue 345. Una muestra de 60 trabajadores del turno nocturno reveló que el número medio de
+unidades producidas fue 351. Con un nivel de significación de 0.05, ¿es mayor el número de unidades producidas en el turno nocturno?
+29. Fry Brothers Heating and Air Conditioning, Inc., emplea a Larry Clark y George Murnen para ofrecer por teléfono servicios de reparación de chimeneas y unidades de aire acondicionado en casas.
+Al propietario, Tom Fry, le gustaría saber si hay alguna diferencia entre los números medios de lla-

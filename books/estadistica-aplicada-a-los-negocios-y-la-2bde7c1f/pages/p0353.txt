@@ -1,0 +1,41 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+71. Consulte los datos de los autobuses del Distrito Escolar Buena.
+a) Construya el intervalo de confianza de 95% del mantenimiento medio de los autobuses.
+b) Construya el intervalo de confianza de 95% del millaje medio de los autobuses.
+c) Redacte un memo de negocios para el oficial estatal de transporte para reportar sus resultados.
+Comandos de software
+2. A continuación se presentan los comandos Minitab para los
+60 intervalos de confianza de la página 304.
+a)
+Seleccione Stat, Basic Statistics y haga clic en 1-Sample Z.
+b)
+En el cuadro de diálogo indique que las Variables son
+C1-C60 y que la Standard Duration es de 5. En seguida haga clic en Options, en la esquina inferior izquierda;
+en el siguiente cuadro de diálogo indique que el Confidence level es de 95 y haga clic en OK. Haga clic en OK
+en el cuadro de diálogo principal.
+1. Los comandos de Minitab de las 60 columnas de 30 números aleatorios del ejemplo con solución de la página 304 son
+los siguientes:
+a)
+Seleccione Calc, Random Data y haga clic en Normal.
+b)
+En el cuadro de diálogo, haga clic en Generate; escriba
+30 para el número de hileras de datos; C1-C60 en Store
+in column(s); 50, en Mean; 5.0 en Standard deviation,
+y finalmente haga clic en OK.
+3. A continuación aparecen los comandos Minitab correspondientes a la estadística descriptiva de la página 311. Introduzca los datos en la primera columna y rotúlela Amount. En
+la barra de herramientas seleccione Stat, Basic Statistics y
+Display Descriptive Statistics. En el cuadro de diálogo
+seleccione Amount como Variable y haga clic en OK.
+4. Los comandos Minitab para el intervalo de confianza de la
+cantidad que se gasta en el centro comercial de Inlet Square
+de la página 311 son:
+a)
+Introduzca las 20 cantidades gastadas en la columna
+C1 y dé a la variable el nombre de Amount. Éste se llama
+Shopping y se localiza en la carpeta para el capítulo 9.
+b)
+En la barra de herramientas, seleccione Stat, Basic
+Statistics y haga clic en 1-Sample t.
+c)
+Seleccione Samples in columns:, seleccione Amount y
+haga clic en OK.

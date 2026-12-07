@@ -1,0 +1,62 @@
+33. Calcule la tasa real quincenal y anual efectiva para una tasa de interés
+nominal del 22% capitalizable cada quincena y una tasa de inflación quincenal del 1%.
+34. Utilice la información dada en la siguiente tabla para calcular la tasa real
+anual efectiva en ese año.
+Mes
+Tasa mensual
+Tasa mensual
+de inflación (%)
+de interés (%)
+Enero
+0.95
+1.34
+Febrero
+0.90
+0.89
+Marzo
+0.42
+0.55
+Abril
+0.42
+0.57
+Mayo
+0.38
+0.37
+Junio
+0.35
+0.59
+Julio
+0.30
+0.39
+Agosto
+0.30
+0.55
+Septiembre
+0.32
+0.73
+Octubre
+0.35
+0.69
+Noviembre
+0.40
+0.86
+Diciembre
+0.48
+1.08
+35. Roberto desea obtener una tasa real del 8% anual en cierta inversión. Si la
+inflación se espera en el 4% en el año, ¿qué tasa de interés anual efectiva
+debe concertar?
+36. Si la tasa real en una inversión es del 7.56% anual y la tasa de inflación es
+del 6.94% anual, calcule la tasa efectiva.
+37. Calcule cuál deberá ser la tasa nominal anual capitalizable cada mes para
+obtener una tasa real del 5% anual, suponiendo una tasa de inflación del
+3.52% anual.
+38. El 1 de enero del 2014 se estableció que el salario mínimo general promedio en México fuera de $65.58 diarios y el 1 de abril del 2015 el salario mínimo quedó establecido en $69.26 diarios, para el resto del año. Sabiendo
+que el inpc en las fechas anteriores fue de 111.508 y 116.647, respectivamente, calcule el alza, en términos reales, del salario mínimo general
+promedio para el 2015.
+39. En la siguiente tabla se muestra el salario mínimo general promedio, así
+como la tasa de inflación anual ocurrida en el sexenio del expresidente
+Felipe Calderón Hinojosa.
+a) Calcule el porcentaje de aumento al salario mínimo en el sexenio.
+b) Calcule la tasa de inflación acumulada en el sexenio.
+Interés compuesto e inflación

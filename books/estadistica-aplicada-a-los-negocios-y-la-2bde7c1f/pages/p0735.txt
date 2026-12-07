@@ -1,0 +1,76 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+A. Puede variar de 1 a 1.
+1. Un valor de 0 indica que no hay asociación entre las variables.
+2. Un valor de 1 indica una correlación negativa perfecta, y un valor de 1, una correlación
+positiva perfecta.
+B. El valor de rs se calcula a partir de la siguiente fórmula:
+rs  1 
+6©d 2
+(18-6)
+n(n2  1)
+C. Con la condición de que el tamaño de la muestra sea de al menos 10, se puede realizar una
+t  rs B
+prueba de hipótesis mediante la siguiente fórmula:
+n  2
+1  r 2
+s
+(18-7)
+1. El estadístico de prueba sigue la distribución t.
+2. Hay n  2 grados de libertad.
+Clave de pronunciación
+SÍMBOLO
+(©
+)2
+Cuadrado del total de los rangos de
+Sigma R subíndice 1
+la primera columna al cuadrado
+columna al cuadrado
+R1
+rs
+Coeficiente de correlación
+r subíndice s
+por rangos de Spearman
+Ejercicios del capítulo
+29. La vicepresidente de programación de NBC terminó la programación del horario estelar para el
+otoño. Decidió incluir un drama que se desarrolla en un hospital, pero no está segura sobre cuál
+elegir entre dos posibilidades que se le ofrecen. Tiene un programa piloto llamado “The Surgeon”
+y otro llamado “Critical Care”. Para ayudarla a tomar una decisión, a una muestra de 20 televidentes de Estados Unidos se les pidió ver los dos programas e indicar cuál prefieren. Los resultados
+fueron que a 12 les gustó “The Surgeon”, a 7 les gustó “Critical Care” y 1 no tuvo preferencia. ¿Hay
+alguna preferencia por uno de los dos programas? Utilice el nivel de significancia 0.10.
+30. IBM Inc., quiere otorgar un contrato para suministrar bolígrafos de punto fino que se van a utilizar
+en sus oficinas en todo el país. Dos proveedores, Bic y Pilot, presentaron ofertas. Para determinar
+la preferencia de los empleados, corredores y otros interesados, se realiza una prueba de preferencia personal con una muestra de 20 empleados seleccionada al azar. Se utilizará un nivel de
+significancia de 0.05.
+a) Si la hipótesis alternativa establece que Bic tiene preferencia en comparación con Pilot, ¿la
+prueba de los signos que se va a realizar es de una o dos colas? Explique su respuesta.
+b) Conforme cada uno de los miembros de la muestra indicó a los investigadores su preferencia,
+se registró un signo “” para Bic y un “” para el bolígrafo Pilot. Un conteo de los signos más
+reveló que 12 empleados preferían Bic, 5 preferían Pilot y 3 no se decidieron. ¿Cuál es el valor
+de n?
+c) ¿Cuál es su regla de decisión expresada en palabras?
+d) ¿A qué conclusión llegó respecto de la preferencia por los bolígrafos? Explique su respuesta.
+31. Cornwall and Hudson, importante tienda departamental al menudeo, quiere manejar sólo una
+marca de reproductores de CD de alta calidad. La lista se redujo a dos marcas: Sony y Panasonic.
+Para ayudar a tomar una decisión, se reunió un panel de 16 expertos en audio. Se tocó una pieza
+musical con componentes Sony (identificados como A). Luego se tocó la misma pieza, ahora con
+componentes Panasonic (identificados B). En la siguiente tabla, “” indica la preferencia de una
+persona por los componentes Sony, “” indica preferencia por Panasonic y 0 significa que no hay
+preferencia.
+Experto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Realice una prueba de hipótesis con un nivel de significancia de 0.10 para determinar si hay una
+diferencia entre las preferencias por las dos marcas.

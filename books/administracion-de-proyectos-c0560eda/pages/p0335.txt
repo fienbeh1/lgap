@@ -1,0 +1,41 @@
+Procedimientos de planifi cación del proyecto 311
+entrevistados los más importantes? ¿Se hizo un benchmark del producto
+y/o se leyó un modelo de referencia aceptado en el área de aplicación?
+¿Adicionalmente a las entrevistas se realizaron cuestionarios y encuestas,
+observación, prototipos, grupos enfocados y otras técnicas de trabajo en
+grupo? ¿Se presentaron a los involucrados clave para su validación?
+Errores u omisiones cometidos frecuentemente
+En la documentación de requisitos
+No se le asigna un identificador único.
+Se enuncian requisitos que no se pueden verificar debido a que no son mensurables o son ambiguos.
+No se determina la estabilidad de los requisitos y por tanto no se puede estimar en qué medida van a estar cambiando durante el desarrollo del proyecto,
+ni se garantiza que se implementen primero los menos factibles de cambiar.
+La especificación de requisitos es incompleta.
+Algunos requisitos son contradictorios o inconsistentes.
+No se priorizan los requisitos de manera que se implementen primero los de
+más alta prioridad.
+No considerar a todos los tipos de involucrados como fuente de requisitos.
+Algunos requisitos no están alineados con objetivos de mayor nivel (de negocio,
+sociales, legales, etcétera).
+Después de documentados, no se verifican con la fuente para asegurarse de
+que fueron adecuadamente comprendidos.
+Durante la redacción de la matriz de rastreo
+No se define una matriz para seguir el avance (estatus) del requisito a través
+de las diferentes etapas del proyecto.
+No hay una matriz que permita que, si ocurre un cambio en requisitos (se
+elimina, modifica o adiciona un requisito) se pueda identificar cuáles son
+los elementos del proyecto que se afectan.
+No hay una matriz que permita relacionar cada requisito detallado con los
+objetivos de alto nivel del proyecto.
+Salidas
+Documentación de requisitos
+Matriz de rastreo
+•
+•
+b) Redacción del Enunciado del alcance
+El Enunciado del alcance del proyecto es un documento producto de una reflexión
+grupal que permite, entre otros, una mejor comprensión de la tarea a realizar,
+plantear y seleccionar las alternativas de solución, especificar los productos a
+obtener, la manera de medir el éxito del proyecto al final y lograr un acuerdo formal
+con el cliente o destinatario antes de continuar las labores de planificación. Además, este documento es importante como base para realizar posteriormente el
+cronograma y el presupuesto del proyecto.

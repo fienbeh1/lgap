@@ -1,0 +1,66 @@
+18.3 Prueba de rangos con signo de Wilcoxon para muestras dependientes
+Calificación del
+Calificación del
+Calificación del
+Calificación del
+Participante
+sabor a especias
+sabor actual
+Participante
+sabor a especias
+sabor actual
+Arquette
+Garcia
+Jones
+Sundar
+Fish
+Miller
+Wagner
+Peterson
+Badenhop
+Boggart
+Hall
+Hein
+Fowler
+Whitten
+Virost
+Solución
+Las muestras son dependientes o están relacionadas. Es decir, a los participantes se les pide
+calificar los dos sabores del pollo. Por lo tanto, si calcula la diferencia entre la calificación
+del sabor a especias y la del sabor actual, el valor resultante muestra que la cantidad de participantes favorecen un sabor en comparación con el otro. Si elige restar la calificación del
+sabor actual a la calificación del sabor a especias, un resultado positivo es la “cantidad” con
+que los participantes prefieren el sabor a especias. Las diferencias negativas de las calificaciones indican que el participante prefirió el sabor actual. Debido a la naturaleza un tanto subjetiva de las calificaciones, no hay seguridad de que la distribución de las diferencias siga la
+distribución normal, por lo que conviene utilizar la prueba de rangos con signo de Wilcoxon no
+paramétrica.
+Como es habitual, emplee el procedimiento de prueba de hipótesis en cinco pasos. La
+hipótesis nula es que no hay diferencias entre las calificaciones de los sabores del pollo. Es
+decir, la misma cantidad de participantes dio una calificación alta al sabor actual y al sabor a
+especias. La hipótesis alternativa es que las calificaciones son más altas para el sabor a especias. De manera más formal:
+H1
+H0
+: No hay diferencia entre las calificaciones de los dos sabores.
+: Las calificaciones son más altas para el sabor a especias.
+Se trata de una prueba de una cola. ¿Por qué? Porque Bernie Frick, propietario de Fricker’s,
+cambiará el sabor del pollo sólo si los participantes en la muestra indican que a la población
+de clientes le gusta más el nuevo sabor. El nivel de significancia de la prueba es de 0.05, como
+se indicó antes.
+Los pasos para realizar la prueba de rangos con signo de Wilcoxon son los siguientes:
+1.
+Calcule la diferencia entre la calificación del sabor a especias y la del sabor actual de cada
+participante. Por ejemplo, la calificación del sabor a especias de Arquette fue de 14, y del
+sabor actual, de 12, por lo que la diferencia es 2. Para Jones, la diferencia es 8, determinada mediante 8  16, y para Fish es 4, determinada por 6  2. Las diferencias de
+todos los participantes aparecen en la columna 4 de la tabla 18-3.
+2.
+En el análisis posterior sólo se consideran las diferencias positivas y negativas. Es decir,
+si la diferencia entre las calificaciones del sabor es 0, ese participante se elimina de un
+análisis posterior y se reduce el número de integrantes de la muestra. De la tabla 18-3,
+Hall, el sexto participante, calificó al sabor a especias y al actual con 16. Por lo tanto, se
+lo elimina del estudio y se reduce el tamaño útil de la muestra de 15 a 14.
+3.
+Determine las diferencias absolutas de los valores calculados en la columna 4. Recuerde
+que la diferencia absoluta ignora el signo de la diferencia. Las diferencias absolutas se
+muestran en la columna 5.
+4.
+Luego, ordene las diferencias absolutas de menor a mayor. Arquette, el primer participante, calificó al pollo con especias con 14 y al actual con 12. La diferencia de 2 en las dos
+calificaciones del sabor es la diferencia absoluta menor, por lo cual se le asigna un rango
+de 1. La siguiente diferencia mayor es 3, de Miller, por lo que se le asigna un rango de 2.

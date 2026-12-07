@@ -1,0 +1,59 @@
+Medidas de dispersión o de variabilidad
+⎡
+⎤
+⎦⎥
+(2.20)
+( /100)
+(
+)
+P
+L
+k n
+F
+f
+T
+k
+k
+k
+⎣⎢
+k
+donde:
+k 5 1, 2, 3, 4, 5, 6, 7, ..., 99 el número de percentil porcalcular.
+Lk 5 límite real inferior de la clase que contiene el percentil k.
+n 5 La clase del percentil k se determina de manera similar que en el caso de la mediana:
+(k (n/100)) número de datos.
+Fk 5 frecuencia acumulada de la clase que antecede a la del percentil k.
+ƒk 5 frecuencia absoluta de la clase del percentil k.
+T 5 tamaño del intervalo de la clase del percentil k.
+Con los datos del cuadro 2.15 del ejemplo 2.27 determine el percentil 70.
+1. Se ubica la clase que contiene al percentil 70.
+k (n/100) 5 (70)(208/100) 5 dato 145.6
+Con ayuda de la frecuencia acumulada, se busca el dato 145.6.
+2. El dato se ubica en la clase 5.
+3. Se determinan las variables de la fórmula de cálculo del percentil.
+L70 5 219.5, n 5 208, F70 5 102, ƒ70 5 52 y T 5 4
+4. Se sustituyen los valores en la fórmula y se obtiene el valor del percentil 70.
+219.5
+70(208 /100)
+(4)
+P
+⎡
+⎣⎢
+⎤
+⎦⎥
+D7 5 222.85
+El percentil calculado indica que 70% de los trabajadores de la muestra tiene un ingreso extra
+inferior que 222.85 pesos.
+Cálculo de un percentil de datos no agrupados en Excel
+La función para el cálculo de un percentil de datos no agrupados en Excel, se define como:
+5PERCENTIL(rango de datos, número de percentil deseado en decimales)
+Si se tiene el conjunto de datos: 1, 3, 4, 2, 3, 5, 5, 6, 6, 7 capturados por columna en la celdas C6 a
+C15, entonces la función que se usa en la celda F5 para calcular el percentil 30 es:
+EJEMPLO 29
+5PERCENTIL(C6:C15,0.30),
+que da como resultado 3, es decir, P30 5 3; lo que significa que 30% de los datos es menor que 3.
+Medidas de dispersión o de variabilidad
+En el principio de este capítulo se estudió la primera característica de una serie de datos: las medidas de tendencia central, la cuales permiten ubicar una tendencia hacia el centro de la serie de
+datos. La segunda en importancia es aquélla que los investigadores estudian de una serie de datos:
+la dispersión (diseminación, variabilidad o variación), la cual permite conocer qué tan dispersas
+se encuentran las observaciones a cada lado del centro en una serie de datos, o bien qué tan alejadas se encuentran de la medida de tendencia central.

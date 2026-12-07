@@ -1,0 +1,84 @@
+17.2 Prueba de bondad de ajuste: frecuencias esperadas iguales
+En breve estudiaremos las características de la distribución ji cuadrada con más
+detalle.
+Paso 4: Formule la regla de decisión. Recuerde que, en las pruebas de hipótesis, la
+regla de decisión requiere determinar un número que separe la región donde no
+se rechaza H0 de la región de rechazo. Este número se denomina valor crítico.
+Como verá, la distribución ji cuadrada en realidad es una familia de distribuciones. Cada distribución tiene una forma un poco diferente, según el número de
+grados de libertad. El número de grados de libertad en este tipo de problema se
+encuentra mediante k  1, donde k es el número de categorías. En este problema en particular hay cuatro. Como hay cuatro categorías, hay k  1  4  1 
+3 grados de libertad. Como se observó, una categoría se denomina celda, por lo
+que hay cuatro celdas. El valor crítico para 3 grados de libertad y el nivel de significancia 0.05 se encuentran en el apéndice B.3. Una parte de esa tabla aparece en la tabla 17-3. El valor crítico es 7.815, determinado al ubicar 3 grados de
+libertad en el margen izquierdo, y luego, por la horizontal (a la derecha), y leyendo el valor crítico en la columna 0.05.
+Estadística en acción
+Durante muchos años,
+investigadores y estadísticos creyeron que todas las
+variables se distribuían
+normalmente. De hecho,
+en general, se suponía una
+ley universal. Sin embargo, Karl Pearson observó
+que los datos experimentales no siempre se ajustaban a este supuesto, pero
+no había forma de
+demostrar que sus observaciones eran correctas.
+Para resolver este problema, Pearson descubrió el
+estadístico ji cuadrada,
+que en esencia compara
+una distribución de la
+frecuencia observada con
+una supuesta distribución
+normal. Su descubrimiento demostró que no
+todas las variables tenían
+una distribución normal.
+TABLA 17-3 Parte de la tabla de ji cuadrada
+Área de la cola derecha
+Grados
+de libertad
+gl
+.10
+.05
+.02
+.01
+2.706
+3.841
+5.412
+6.635
+4.605
+5.991
+7.824
+9.210
+6.251
+7.815
+9.837
+11.345
+7.779
+9.488
+11.668
+13.277
+9.236
+11.070
+13.388
+15.086
+La regla de decisión es rechazar H0 si el valor calculado de ji cuadrada
+es mayor que 7.815. Si es menor o igual a 7.815, no se rechaza H0. En la gráfica
+17-1 se muestra la regla de decisión.
+Región
+de rechazo
+Probabilidad
+.05
+No se
+rechaza
+H0
+7.815
+Escala de 2
+Valor
+crítico
+GRÁFICA 17-1 Distribución de probabilidad ji cuadrada para 3 grados de libertad, con la región
+de rechazo y un nivel de significancia de 0.05
+La regla de decisión indica que si hay diferencias grandes entre las frecuencias observada y esperada, lo que genera una 2 calculada mayor que 7.815, se
+debe rechazar la hipótesis nula. Sin embargo, si las diferencias entre fo y fe son
+pequeñas, el valor 2 calculado será 7.815 o menor, por lo que la hipótesis nula
+no se debe rechazar. El razonamiento es que es probable que esas pequeñas
+diferencias entre las frecuencias observada y esperada se deban a la casualidad.
+Recuerde que las 120 observaciones son una muestra de la población.
+Paso 5: Calcule el valor de ji cuadrada y tome una decisión. De los 120 adultos que
+integraban la muestra, 32 indicaron que su platillo favorito era el pollo. Los con-

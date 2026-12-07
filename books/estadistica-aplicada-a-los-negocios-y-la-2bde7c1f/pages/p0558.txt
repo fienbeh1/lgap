@@ -1,0 +1,37 @@
+14.5 Evaluación de las suposiciones de la regresión múltiple
+explicamos la idea de que la mejor recta de regresión pasaba por el centro de los datos de un
+diagrama de dispersión. En este caso, aparece un número grande de observaciones arriba
+de la recta de regresión (estos residuos tendrían un signo positivo), y un número grande de
+observaciones debajo de ella (estos residuos tendrían un signo negativo). Además, las observaciones estarían dispersas arriba y debajo de la recta, sobre todo el rango de la variable independiente.
+El mismo concepto es válido en el caso de la regresión múltiple, pero ésta no se puede
+representar de manera gráfica. Sin embargo, las gráficas de los residuos ayudan a evaluar la
+linealidad de la ecuación de regresión múltiple. Para investigar este tema, los residuos se trazan en el eje vertical frente a la variable del factor de predicción,
+En la siguiente gráfica a la
+izquierda se muestran los trazos residuales del ejemplo del costo de calefacción. Observe lo
+siguiente:
+Yˆ.
+• Los residuos se trazan en el eje vertical y están centrados respecto de cero. Hay residuos
+positivos y negativos.
+• Los trazos de los residuos muestran una distribución aleatoria de valores positivos y negativos a lo largo de todo el rango de la variable trazada en el eje horizontal.
+• Los puntos están dispersos y no hay un patrón obvio, por lo que no hay razón para dudar
+de la suposición de linealidad.
+Este diagrama confirma la suposición de linealidad.
+Residuos vs valores ajustados
+Residuos vs valores ajustados
+(la respuesta es el costo)
+(la respuesta en unidades)
+Residuo
+Residuo
+Valor ajustado
+Valor ajustado
+Si hay un patrón en los puntos del diagrama de dispersión, es necesaria una investigación adicional. Los puntos en la gráfica anterior derecha muestran residuos no aleatorios. Observe que
+la gráfica de los residuos no muestra una distribución aleatoria de valores positivos y negativos a lo largo de todo el rango de la variable trazada en el eje horizontal. En realidad, la gráfica presenta una curvatura respecto de las gráficas de los residuos. Esto indica que la relación
+quizá no sea lineal. En este caso, tal vez la ecuación sea cuadrática, lo que indica que se necesita el cuadrado de una de las variables. Esta posibilidad se analizó en el capítulo 13.
+La variación de los residuos es igual
+en el caso de valores grandes y pequeños de
+Yˆ
+Este requisito indica que la variación respecto de los valores de predicción es constante, sin
+que importe si los valores de predicción son grandes o pequeños. Para citar un ejemplo específico, que puede violar la suposición, suponga que se utiliza la variable independiente individual, antigüedad, para explicar la variación del ingreso. Se sospecha que conforme aumenta
+la antigüedad también aumenta el salario, pero también parece razonable que a medida que
+aumenta la antigüedad tal vez haya más variación respecto de la recta de regresión. Es decir,
+es probable que haya más variación del ingreso de una persona de 50 años de edad que de

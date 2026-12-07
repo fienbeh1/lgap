@@ -1,0 +1,33 @@
+10. Una deuda de $3000 se va a amortizar de la siguiente forma mediante
+5 pagos mensuales:
+Pago mensual
+Amortización ($)
+El pago mensual debe incluir los intereses correspondientes a cada mes.
+Si la tasa de interés es del 2.34% mensual sobre el saldo insoluto, elabore
+la tabla de amortización.
+11. Eduardo va a pagar una deuda de $100 000 en 8 pagos bimestrales. Los
+pagos a capital en los bimestres tercero y sexto serán de $15 000 y $25 000,
+respectivamente, y en los demás bimestres serán de $10 000. Si la tasa de
+interés es del 2.5% mensual, elabore la tabla de amortización.
+12. Rodrigo va a pagar una deuda de $40 000 en un plazo de 10 meses y una
+tasa de interés del 2% mensual sobre saldos insolutos. Elabore la tabla de
+amortización sabiendo que en los primeros 5 meses se pagarán únicamente los intereses del mes y a partir del sexto mes se pagarán las amortizaciones constantes junto con su interés correspondiente.
+13. Una persona debe pagar un préstamo de 9600 dólares en 6 meses a razón
+de 1600 dólares por mes, más el interés mensual devengado sobre el saldo
+insoluto. La tasa de interés aplicable cada mes es variable y se muestra en
+la siguiente tabla. Calcule el pago total mensual.
+Mes
+Tasa de interés anual
+19.35%
+19.91%
+19.60%
+19.20%
+18.86%
+19.00%
+14. Se compra a crédito una membresía de un club deportivo, dando un enganche del 20% del precio de contado y el resto para pagar en 18 mensualidades de $3025.86 cada una, que incluye intereses del 32.94% anual simple
+sobre saldos insolutos. Determine el precio de contado de la membresía.
+15. Alberto compra una motocicleta a crédito, sin dar enganche, mediante
+18 pagos mensuales de $1238 cada uno. Determine el precio de contado
+de la motocicleta sabiendo que la tasa de interés aplicada fue del 2.64%
+mensual sobre saldos insolutos.
+Amortización y fondos de amortización

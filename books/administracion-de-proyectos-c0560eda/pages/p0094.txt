@@ -1,0 +1,66 @@
+70 Administración de proyectos
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de un software
+El proyecto trata sobre la selección e implantación de un software, una vez realizada la mejora de los procesos de
+Plásticos decorativos en proyectos anteriores. Para su automatización, se consideran los procesos administrativos,
+comerciales y de producción. Los procesos considerados en este proyecto son entonces los siguientes:
+Compras-recepción-inventario de materia prima-cuentas por pagar.
+Ventas-facturación-entrega-cuentas por cobrar.
+Producción-inventario de producto terminado.
+Contabilidad y bancos.
+•
+•
+•
+•
+La empresa ha contratado un despacho de consultores en tecnologías de información para que realice el trabajo en
+colaboración con su personal.
+Factores
+Ciclo de vida
+Recursos
+Conocimientos
+Experiencia
+Tiempo
+Riesgo
+Cascada
+Sí
+Sí
+Sí
+Sí
+No
+Incremental
+No
+Sí
+Sí
+No
+Sí
+Evolutivo
+Sí
+No
+No
+Sí
+Sí
+Espiral
+Sí
+Sí
+Sí
+Sí
+Sí
+Los métodos a aplicar en este proyecto son el de consultoría, que incluye las etapas de diagnóstico, planifi cación de
+medidas a tomar, su aplicación y la terminación del proyecto; y el método de implantación de software de aplicación,
+ambos entrelazados.
+El ciclo de vida que consideramos adecuado para este caso es de tipo incremental, como vemos en la tabla, ya que
+la dirección ha fi jado como prioritario automatizar ciertos procesos, como son las ventas, la facturación y la cobranza;
+además, la implantación debe seguir una secuencia lógica de trabajo, privilegiando los almacenes, que son el gozne
+que articula lo demás. Los consultores tienen los conocimientos y la experiencia en este tipo de proyectos, pero no se
+cuenta con los recursos necesarios para trabajar todos los procesos simultáneamente. Los consultores contratados
+tienen la ventaja de que ya se hizo un trabajo previo, y obviamente tendrán acceso a la documentación de los esfuerzos
+de mejora realizados con anterioridad. Se estima cierto riesgo en el proyecto debido, entre otros factores, a las posibles
+manifestaciones de resistencia al cambio de algunos empleados reticentes.
+Por otro lado, aunque se prevé adquirir un paquete de software comercial, se considera desde ahora que posiblemente sea necesario hacerle algunas adecuaciones y cierto desarrollo complementario.
+En consecuencia, las etapas previstas para el proyecto son las siguientes: conocimiento de la situación actual por
+parte de los consultores; especifi cación de los requisitos de información y otros; selección del software y su implantación, que implica preparar un ambiente operacional y otro de pruebas, capacitar al personal, instalarlo y hacer la
+conversión de datos, y la evaluación de los resultados.
+Adicionalmente, es necesario prever acciones de administración del cambio, ya que se sabe que una cantidad
+relevante de empleados está siendo reticente a trabajar de otra manera.
+Como la forma de trabajo es de tipo incremental, habrá entonces al inicio una planifi cación gruesa del proyecto, así
+como una planifi cación detallada al comienzo de cada incremento.

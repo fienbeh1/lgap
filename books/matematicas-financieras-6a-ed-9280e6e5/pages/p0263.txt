@@ -1,0 +1,40 @@
+Ejercicios 6.5
+1. Suponga que una cuenta de inversión paga una tasa nominal de interés
+del 12% anual. Calcule el monto compuesto de $300 000 invertidos durante 5 años si el interés se capitaliza
+a) anualmente,
+b) semestralmente,
+c) mensualmente,
+d) semanalmente,
+e) cada hora,
+f) cada minuto,
+g) cien mil veces por año y
+h) continuamente.
+2. Un banco de la Unión Europea ofrece un plan de inversión en el cual paga
+una tasa de interés del 7.27% con capitalización continua. ¿Cuál será el
+monto y el interés ganado al invertir 42 350 € por 10 años? Calcule la tasa
+efectiva ganada por el inversionista.
+3. Se invierten 20 000 dólares a una tasa de interés del 8% anual. Calcule el
+monto y el interés total ganado después de 7 años si
+a) el interés es simple,
+b) el interés se capitaliza cada mes y
+c) el interés se capitaliza a cada instante.
+4. Sandra deposita $76 800 al 15% de interés compuesto cada bimestre, por
+2 años. Al cabo de ese tiempo, transfiere el monto a una cuenta que paga
+el 10% compuesto continuamente. Calcule el monto después de 6 años,
+contados a partir del depósito inicial de $76 800.
+5. Dos amigos planean depositar $30 000 cada uno en una cuenta de ahorro
+distinta, durante 10 meses, y una tasa del 12% anual. Calcule el valor futuro de cada uno si uno de ellos obtiene un interés capitalizable cada mes y
+el otro obtiene capitalización continua.
+6. David tiene acceso a una inversión que paga el 17.75% de interés compuesto
+en forma continua. ¿Qué será mejor: recibir $60 000 ahora para aprovechar
+esta oportunidad de inversión, o bien, recibir $69 200 dentro de 8 meses?
+7. ¿Cuánto debe usted invertir ahora a una tasa del 18% capitalizable a cada
+instante, para que el monto sea de $100 000 al cabo de un año y medio?
+8. Un pagaré con valor de vencimiento por $32 752 vence dentro de 5 meses.
+Calcule su valor presente al 16.8% compuesto continuamente.
+9. La clínica de cirugía ocular Eye Perfect necesitará 106 200 dólares dentro
+de un año y 10 meses, plazo en que estará disponible un nuevo aparato
+láser para operar defectos visuales. ¿Qué cantidad se debe invertir ahora,
+al 10.5% compuesto continuamente, para tener la cantidad necesaria para
+comprar la máquina?
+Matemáticas financieras

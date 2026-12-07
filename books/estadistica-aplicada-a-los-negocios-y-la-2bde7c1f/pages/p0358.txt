@@ -1,0 +1,48 @@
+Pruebas de hipótesis
+de una muestra
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Definir una hipótesis.
+OA2 Describir el
+procedimiento de prueba de
+cinco pasos de una hipótesis.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+OA3 Definir los errores tipo I
+y tipo II
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA4 Definir el término
+prueba estadística y explicar la
+forma de utilizarla.
+OA5 Distinguir entre las
+pruebas de hipótesis de una y
+dos colas.
+OA6 Llevar a cabo una
+prueba de hipótesis de una
+media poblacional.
+OA7 Calcular e interpretar el
+valor p.
+OA8 Llevar a cabo una
+prueba de hipótesis de una
+proporción poblacional.
+Dole Pineapple, Inc., está preocupada porque supone que las latas de
+16 onzas de piña rebanada contienen un exceso de producto. Suponga
+que la desviación estándar del proceso es de 0.03 onzas. El
+departamento de control de calidad tomó una muestra aleatoria de 50
+latas y comprobó que la media aritmética del peso era de 16.05
+onzas. ¿Puede concluir que el peso medio es mayor que 16 onzas con
+un nivel de significancia de 5%? Determine el valor p. (Vea el ejercicio
+32, objetivo 6.)
+OA9 Calcular la probabilidad
+de un error tipo II.

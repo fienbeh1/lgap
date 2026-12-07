@@ -1,0 +1,31 @@
+10.8 Prueba de la media poblacional: desviación estándar de la población desconocida
+$45
+$49
+$62
+$40
+$43
+$61
+¿Es razonable concluir que el costo medio de atención de una queja ahora es menor a $60 con
+un nivel de significancia de 0.01?
+Solución
+Aplique la prueba de hipótesis con el procedimiento de los cinco pasos.
+Paso 1: Se establecen las hipótesis nula y alternativa. La hipótesis nula consiste en
+que la media poblacional es de por lo menos $60. La hipótesis alternativa consiste en que la media poblacional es menor a $60. Se expresan las hipótesis nula y
+alternativa de la siguiente manera:
+OA6 Llevar a cabo una
+prueba de hipótesis de una
+media poblacional.
+H0:  
+ $60
+H1:  6 $60
+La prueba es de una cola, pues desea determinar si hubo una reducción en el
+costo. La desigualdad en la hipótesis alternativa señala la región de rechazo en la
+cola izquierda de la distribución.
+Paso 2: Se selecciona un nivel de significancia. El nivel de significancia es 0.01.
+Paso 3: Se identifica el estadístico de la prueba. En este caso, el estadístico de la prueba es la distribución t. ¿Por qué? Primero, porque resulta razonable concluir que
+la distribución del costo por queja sigue la distribución normal. Puede confirmarlo a partir del histograma a la derecha de la siguiente captura de pantalla de
+Minitab. Observe la distribución normal superpuesta en la distribución de frecuencias.
+No se conoce la desviación estándar de la población, por lo que ésta se sustituye por la desviación estándar de la muestra. El valor del estadístico de la prueba
+se calcula por medio de la fórmula (10-2):
+s1n
+t  X 

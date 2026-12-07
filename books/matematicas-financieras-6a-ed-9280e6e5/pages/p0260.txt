@@ -1,0 +1,69 @@
+d) Cuando el número de períodos de capitalización tiende a infinito, el monto al
+cabo de 3 años viene dado por la ecuación (6.9):
+F
+e
+e
+200 000
+200 000
+200 000(1.8221188)
+(0.20)(3)
+0.60
+F
+$364 423.76
+Como se mencionó, $364 423.76 es una cota superior para el monto compuesto.
+No importa cuán rápido se capitalicen los intereses: $200 000 invertidos durante 3 años al 20% no podrá ser superior a $364 423.76.
+■
+Ejemplo 6.37
+Encuentre el monto y el interés compuesto de $67 670 invertidos durante 8 meses al
+14.7% capitalizable continuamente.
+Solución
+P  67 670
+i  14.7% anual  14.7
+12 % mensual
+t  8 meses
+Sustituyendo los valores en la ecuación (6.9), se obtiene
+0.147
+(8)
+=
+=
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+F
+e
+67 670
+(67 670)(1.102962785)
+F
+$74 637.49
+El interés compuesto ganado es: I  74 637.49  67 670  6967.49.
+■
+Ejemplo 6.38
+Un pagaré por 1000 dólares vence dentro de un mes. Calcule su valor presente al 8%
+compuesto continuamente.
+Solución
+Para encontrar el valor presente, se despeja P de la ecuación (6.9)
+P
+F
+eit
+Por lo tanto,
+1 000
+993.36
+0.08
+(1)
+=
+=
+⎛
+P
+dólares
+■
+⎞
+⎝⎜
+⎠⎟
+e
+Ejemplo 6.39
+¿Por qué cantidad deberá hacerse un pago único dentro de 6 meses que sustituya a
+los siguientes pagarés?
+Interés compuesto e inflación

@@ -1,0 +1,87 @@
+16.6 Método de los mínimos cuadrados
+pantalla de Minitab. Los valores del año, años codificados y ventas ajustadas aparecen en la
+parte inferior derecha de la captura de pantalla. La mitad izquierda es una gráfica de dispersión de los datos y la recta de regresión ajustada.
+A partir de la salida la ecuación de la tendencia es
+ 6.1  1.3t. ¿Cómo se interpreta
+esta ecuación? Las ventas están en millones de dólares. Por lo tanto, el valor 1.3 indica que
+las ventas aumentaron a una tasa de 1.3 millones de dólares por año. El valor 6.1 es el valor
+estimado de las ventas en el año 0; es decir, la estimación de 2004, el cual se denomina año
+base. Por ejemplo, para determinar el punto en la recta de 2008, se sustituye el valor de t de
+4 en la ecuación. Entonces
+ 6.1  1.3(4)  11.3.
+Si las ventas, la producción u otros datos se aproximan a una tendencia lineal, se emplea
+la ecuación desarrollada mediante la técnica de mínimos cuadrados para estimar valores futuros. Es razonable que las ventas de Jensen Foods sigan una tendencia lineal. Por ello se utiliza la ecuación de la tendencia para proyectar las ventas futuras.
+Yˆ
+Estadística en acción
+Yˆ
+Consulte la tabla 16-4. El año 2005 se codifica como 1, el año 2007 como 3, y el año 2009
+como 5. Es lógico codificar 2011 como 7 y 2012 como 8. Por lo tanto, se sustituye 8 en la ecuación de la tendencia y se despeja .
+Yˆ
+Yˆ  6.1  1.3t  6.1  1.3(8)  16.5
+De esta manera, con base en las ventas pasadas, la estimación para 2012 es $16.5 millones.
+TABLA 16-4 Cálculos para determinar los puntos de la recta de mínimos cuadrados con los valores
+codificados
+Ventas (en
+millones de
+Determinado
+Año
+dólares), Y
+t
+por
+Yˆ
+7.4
+6.1  1.3(1)
+8.7
+6.1  1.3(2)
+6.1  1.3(3)
+11.3
+6.1  1.3(4)
+12.6
+6.1  1.3(5)
+En este ejemplo de serie de tiempo, había cinco años de datos de ventas. Con base en
+estas cinco cifras de ventas, se estiman las ventas de 2012. Muchos investigadores sugieren
+que no se proyecten ventas, producción u otras series de negocios y económicas más que n/2
+periodos de tiempo a futuro, donde n es el número de puntos de datos. Por ejemplo, si hay 10
+años de datos, sólo se estiman hasta 5 años a futuro (n/2  10/2  5). Otros sugieren que la
+proyección no puede ser mayor que 2 años, en especial en tiempos de cambios económicos
+rápidos.
+Con frecuencia los inversionistas emplean el análisis de regresión para
+estudiar la relación entre
+una acción en particular
+y la condición general del
+mercado. La variable
+dependiente es el cambio
+porcentual mensual del
+valor de la acción, y la
+variable independiente es
+el cambio porcentual
+mensual de un índice de
+mercado, como el Índice
+Compuesto 500 de
+Standard & Poor’s. El
+valor de b en la ecuación
+de regresión es el coeficiente beta, o sólo beta,
+de la acción en particular. Si b es mayor que 1,
+se deduce que la acción
+es sensible a los cambios
+que se producen en el
+mercado. Si b se encuentra entre 0 y 1, la implicación es que la acción no
+es sensible a los cambios
+del mercado.
+Autoevaluación 16-2
+La siguiente es la producción anual de sillas mecedoras grandes de Wood Products, Inc., desde
+2002.
+Producción
+Producción
+Año
+(miles)
+Año
+(miles)
+a)
+Trace los datos de la producción en un diagrama de dispersión.
+b)
+Determine la ecuación de mínimos cuadrados con un paquete de software.
+c)
+Determine los puntos de la recta de 2002 y 2009. Conecte los puntos para llegar a la recta.
+d)
+Con base en la ecuación de la tendencia lineal, ¿cuál es la producción estimada de 2012?

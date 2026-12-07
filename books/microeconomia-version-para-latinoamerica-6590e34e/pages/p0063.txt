@@ -1,0 +1,72 @@
+Apéndice: Las gráficas en la economía
+FIGURA A1.12
+Gráfica de una relación entre tres variables
+Precio (centavos por barquillo)
+Temperatura (grados C)
+Temperatura (grados C)
+centavos
+10 litros
+centavos
+7 litros
+30 °C
+20 °C
+Precio (centavos por barquillo)
+Consumo de helado
+Consumo de helado
+(litros por día)
+(litros por día)
+(c) Temperatura y precio
+a un consumo dado
+(a) Precio y consumo a una
+temperatura dada
+(b) Temperatura y consumo
+a un precio dado
+La cantidad consumida de helado depende de su precio y
+de la temperatura. La tabla nos dice cuántos litros de
+helado se consumen cada día a diferentes precios y
+temperaturas. Por ejemplo, si el precio de un barquillo de
+helado es de 60 centavos y la temperatura es de 20 °C, se
+consumen 10 litros de helado. Este conjunto de valores
+se resalta en la tabla y en las diferentes partes de las cifras.
+Consumo de helado
+(litros por día)
+Precio
+(centavos por barquillo)
+0 °C
+10 °C
+20 °C
+30 °C
+Para hacer una gráfica de la relación entre tres
+variables, se mantiene constante el valor de una de ellas.
+La gráfica (a) muestra la relación entre el precio y el
+consumo cuando la temperatura se mantiene constante.
+Una curva coloca la temperatura en 30 °C y la otra en
+20 °C. La gráfica (b) muestra la relación entre la temperatura y el consumo cuando el precio se mantiene constante.
+Una curva coloca el precio de un barquillo de helado
+en 60 centavos y la otra en 15 centavos. La gráfica (c)
+muestra la relación entre la temperatura y el precio
+cuando el consumo se mantiene constante. Una curva
+coloca el consumo en 10 litros y la otra en 7 litros.
+animación
+helado cuesta 60 centavos y una segunda curva muestra
+la relación cuando el precio de un barquillo es de
+15 centavos. Por ejemplo, a 60 centavos por barquillo,
+se consumen 10 litros cuando la temperatura es de
+20 °C y 20 litros cuando es de 30 °C.
+La gráfica (c) de la figura A1.12 muestra las
+combinaciones de temperatura y precio que resultan
+cuando el consumo de helado permanece constante.
+Una curva muestra la combinación que resulta cuando
+se consumen 10 litros diarios, y la otra la combinación
+que resulta cuando se consumen 7 litros por día.
+Un precio alto y una temperatura elevada dan por
+resultado el mismo consumo que un precio y una
+temperatura más bajos. Por ejemplo, a una temperatura
+de 20 °C y un precio de 60 centavos por barquillo se
+consumen 10 litros de helado, la misma cantidad que
+se consume a 30 °C y 90 centavos por barquillo y
+a 10 °C y 45 centavos por barquillo.
+◆Con lo que ha aprendido hasta aquí acerca de las
+gráficas puede continuar con sus estudios de economía.
+En este libro no aparecen gráficas más complicadas que
+las explicadas en este apéndice.

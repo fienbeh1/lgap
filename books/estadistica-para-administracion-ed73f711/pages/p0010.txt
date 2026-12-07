@@ -1,0 +1,46 @@
+XVIII
+Contenido
+Sistema Nacional de Precios al Consumidor..
+Índice Nacional de Precios del Productor (INPP)...
+Índice de precios al mayoreo ...
+Promedio industrial Dow-Jones.
+Elaboración de los números índice
+Índice simple o no ponderado ..
+Número índice compuesto....
+Método de agregados ponderados..
+Método del promedio ponderado de relativos ..
+Consideraciones y problemas especiales..
+Corrimiento de la base de un número índice..
+Criterios para un buen índice...
+Prueba de la inversión temporal.
+Aplicaciones de los números índice
+Inflación .
+Reexpresión de estados financieros..
+Deflación de series cronológicas ..
+Problemas
+Respuestas..
+Capítulo 11 Estadística no paramétrica
+Introducción..
+Prueba del signo para comparar dos poblaciones..
+Prueba de rangos con signo de Wilcoxon para un experimento
+por parejas ....
+Descargar archivo
+Prueba U de Mann-Whitney-Wilcoxon
+(muestras aleatorias independientes)
+Procedimiento de cálculo
+Prueba U de Mann-Whitney-Wilcoxon con SPSS
+Pruebas no paramétricas .
+Prueba H de Kruskal-Wallis.
+Prueba H de Kruskal-Wallis con SPSS.
+Coeficiente de correlación de rangos de Spearman.
+Prueba de hipótesis con el coeficiente
+de correlación de rangos de Spearman
+Coeficiente de correlación de rangos
+de Spearman con SPSS..
+Prueba de Kolmogorov-Smirnov.
+Prueba de Kolmogorov-Smirnov con SPSS .
+Problemas
+Respuestas..
+Fórmulas.
+Anexo tablas..
+Valores de TL para la prueba de Mann-Whitney-Wilcoxon

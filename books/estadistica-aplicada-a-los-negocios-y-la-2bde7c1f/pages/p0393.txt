@@ -1,0 +1,50 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+taurantes. Una muestra de 45 clientes mostró que el tiempo medio invertido en el centro comercial se incrementó a 0.80 horas.
+a) Elabore una prueba de hipótesis para determinar si el tiempo medio invertido en el centro
+comercial es superior a 0.75 horas. Utilice un nivel de significancia de 0.05.
+b) Suponga que el tiempo medio de compras realmente aumentó de 0.75 a 0.77 horas. ¿Cuál es
+la probabilidad de que este incremento no se detecte?
+c) Cuando Brunner and Swanson comunicó a los dueños la información del inciso b), éstos se
+molestaron porque una encuesta no permitió detectar un cambio de 0.75 a 0.77 horas de tiempo de compras. ¿Cómo se puede reducir esta probabilidad?
+63. Se dan las siguientes hipótesis nula y alternativa.
+H0 :  
+H1 :  7 50
+Suponga que la desviación estándar de la población es de 10. La probabilidad de cometer un error
+tipo I se establece en 0.01, y la probabilidad de cometer un error tipo II, en 0.30. Suponga que la
+media de la población cambia de 50 a 55. ¿De qué tamaño debe ser una muestra para satisfacer
+estos requisitos?
+64. A partir de su experiencia, una compañía aseguradora calcula que el daño medio de un desastre
+natural en su área asciende a $5 000. Después de presentar varios planes para prevenir pérdidas,
+la empresa toma una muestra aleatoria de 200 asegurados y descubre que la cantidad media por
+reclamo fue de $4 800, con una desviación estándar de $1 300. ¿Resultaron eficaces los planes
+de prevención al reducir la media de los reclamos? Utilice un nivel de significancia de 0.05.
+65. Una revista de abarrotes de circulación nacional informa que el consumidor habitual pasa 8 minutos en la fila de espera de la caja registradora. Una muestra de 24 clientes de una sucursal de
+Farmer Jack’s reveló una media de 7.5 minutos con una desviación estándar de 3.2 minutos. ¿Es
+menor el tiempo de espera en esta tienda que el reportado por la revista? Utilice un nivel de significancia de 0.05.
+Ejercicios de la base de datos
+66. Consulte los datos de Real State, con información relativa a las casas vendidas en Goodyear,
+Arizona, el año pasado.
+a) ¿Un artículo reciente en el Arizona Republic indicó que el precio medio de venta de las casas
+en esta área es de más de $220 000. ¿Puede concluir que el precio medio de venta en el área
+de Goodyear, AZ, es superior a $220 000? Utilice un nivel de significancia 0.01. ¿Cuál es el valor p?
+b) El mismo artículo informó que el tamaño medio es de más de 2 100 pies cuadrados. ¿Puede
+concluir que el tamaño medio de las casas que se vendieron en Goodyear, AZ, es de más de
+2 100 pies cuadrados? Utilice un nivel de significancia 0.01. ¿Cuál es el valor p?
+c) Determine la proporción de casas que cuentan con garaje. ¿Se puede concluir con un nivel de
+significancia de 0.05 que más de 60% de las casas que se vendieron en el área de Goodyear,
+AZ, tienen garaje? ¿Cuál es el valor p?
+d) Determine la proporción de casas con alberca. ¿Se puede concluir, con un nivel de significancia de 0.05, que menos de 60% de las casas que se vendieron en el área de Denver tiene alberca? ¿Cuál es el valor p?
+67. Consulte los datos de Baseball 2009, con información sobre los 30 equipos de las Ligas Mayores
+de Béisbol en la temporada 2009.
+a) Lleve a cabo una prueba de hipótesis para determinar si el salario medio de los equipos fue distinto de $80.0 millones. Aplique un nivel de significancia de 0.05.
+b) Lleve a cabo una prueba de hipótesis para determinar si la asistencia media fue superior a
+2 000 000 por equipo.
+68. Consulte los datos de los autobuses del Distrito Escolar Buena.
+a) Seleccione la variable del número de millas que recorrieron el mes pasado. Realice una prueba
+de hipótesis para determinar si el número medio de millas recorridas es igual a 840. Utilice un
+nivel de significancia de 0.01. Determine el valor p y explique lo que significa.
+b) Utilizando la variable de costo de mantenimiento, realice una prueba de hipótesis para determinar si el costo medio de mantenimiento es menor a $500 con un nivel de significancia de
+0-05. Determine el valor p e interprete el resultado.
+c) Suponga que se considera que un autobús es “viejo” si tiene más de ocho años. A un nivel de
+significancia de 0.01, ¿es posible concluir que menos de 40% de los autobuses es viejo?
+Reporte el valor p.

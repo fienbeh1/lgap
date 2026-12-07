@@ -1,0 +1,88 @@
+CAPÍTULO 15 Oligopolio
+Esta industria es un duopolio natural. Dos empresas
+pueden producir este bien a un costo menor que una
+o tres empresas. El costo total promedio de cada empresa está en su nivel mínimo cuando la producción
+es de 3 000 unidades por semana. Cuando el precio es
+igual al costo total promedio mínimo, la cantidad total
+demandada es de 6 000 unidades por semana. Por lo
+tanto, dos empresas son suficientes para producir esa
+cantidad.
+Un juego de fijación de precios
+en el oligopolio
+Es posible usar la teoría de juegos y un juego como el
+del dilema de los prisioneros para comprender la
+fijación de precios, la guerra de precios y otros aspectos
+del comportamiento de las empresas en un oligopolio.
+Comenzaremos con un juego de fijación de precios.
+Para entender cómo se fijan los precios en los oligopolios, analizaremos el caso especial del duopolio, un oligopolio formado por dos empresas. El duopolio es más fácil
+de estudiar que un oligopolio integrado por tres o más
+empresas, pero ejemplifica la esencia de todas las situaciones de oligopolio. Las dos empresas deben compartir de
+alguna manera el mercado, y de qué forma lo hagan
+depende de las acciones de cada una. Describiremos los
+costos de ambas empresas y la demanda de mercado del
+artículo que producen. Después, veremos cómo la teoría
+de juegos nos ayuda a predecir los precios que habrán de
+cobrar y las cantidades que deberán producir las dos
+empresas del duopolio.
+Colusión Suponemos que Treta y Engranaje participan
+en un convenio de colusión, el cual es un acuerdo que se
+establece entre dos (o más) productores que forman un
+cártel para restringir la producción, subir el precio y
+aumentar las utilidades. Como este tipo de convenio
+es ilegal en muchos países, se realiza en secreto. Las estrategias que pueden seguir las empresas de un cártel
+son:
+■Cumplir.
+■Hacer trampa.
+Condiciones de costo y demanda Dos empresas, Treta
+y Engranaje, producen conmutadores electrónicos. Ambas
+tienen costos idénticos. La gráfica (a) de la figura 15.4
+muestra sus curvas de costo total promedio (CTP) y de
+costo marginal (CM). La gráfica (b) muestra la curva
+de demanda del mercado de conmutadores electrónicos
+(D). Las dos empresas producen conmutadores idénticos,
+así que el conmutador de una empresa es sustituto perfecto del de la otra. Por lo tanto, el precio de mercado es
+igual para los productos de ambas empresas. La cantidad
+demandada depende de ese precio: cuanto más alto sea
+el precio, más pequeña será la cantidad demandada.
+Una empresa que cumple respeta el acuerdo. Una
+empresa que hace trampa viola el acuerdo en beneficio
+propio y a costa de la otra empresa.
+Debido a que cada empresa puede seguir dos estrategias, se dan cuatro posibles combinaciones de acciones:
+1. Ambas empresas cumplen.
+2. Ambas empresas hacen trampa.
+3. Treta cumple y Engranaje hace trampa.
+4. Engranaje cumple y Treta hace trampa.
+FIGURA 15.4
+Costos y demanda
+Precio (miles de dólares por unidad)
+(miles de dólares por unidad)
+Precio y costo
+Para cada empresa, la curva de costo
+total promedio es CTP y la curva de
+costo marginal es CM, gráfica (a).
+El costo total promedio mínimo es de
+6 000 dólares por unidad y ocurre
+cuando la producción es de 3 000 unidades por semana.
+CM
+CTP
+D
+CTP
+mínimo
+La gráfica (b) muestra la curva de
+demanda del mercado. A un precio de
+6 000 dólares, la cantidad demandada
+es de 6 000 unidades por semana.
+Las dos empresas pueden generar esta
+producción al costo promedio más bajo
+posible. Si el mercado tuviera sólo una
+empresa, a otra le resultaría redituable
+entrar. Si el mercado tuviera tres empresas, una tendría que salir. En la industria
+sólo hay lugar para dos empresas.
+Se trata de un duopolio natural.
+Cantidad (miles de
+conmutadores por semana)
+Cantidad (miles de
+conmutadores por semana)
+(a) Empresa individual
+(b) Industria
+animación

@@ -1,0 +1,41 @@
+B9. A continuación se muestra el inventario inicial y las
+compras realizadas por Spin, S. A., durante un año de
+operaciones. Esta empresa utiliza el sistema de registro de inventario perpetuo.
+Costo
+unitario
+Fecha
+Unidades
+Inventario inicial
+9 de enero
+1 400
+$133.00
+18 de marzo
+142.50
+17 de mayo
+1 050
+152.00
+30 de septiembre
+190.00
+Compras:
+7 de diciembre
+199.50
+23 de enero
+285.00
+9 de abril
+285.00
+9 de noviembre
+1 050
+332.50
+Ventas:
+Problemas
+Se pide:
+a ) Calcula el costo de ventas anual de acuerdo con los
+métodos de valuación PEPS, UEPS y promedio ponderado.
+b ) Calcula el valor del inventario fi nal por el método
+PEPS, UEPS y promedio ponderado.
+c ) Calcula la rotación de inventarios para cada uno de
+los tres métodos de valuación de inventarios.
+d ) La compañía ha venido utilizando el método PEPS
+en la determinación de las utilidades anuales, determina el efecto en las utilidades del presente año y
+del siguiente, si se decidiera cambiar al método de
+valuación UEPS. Cuantifi ca tu respuesta.

@@ -1,0 +1,66 @@
+Resumen del capítulo
+b) La fórmula de la media de una muestra es
+X  ©X
+n
+c) La fórmula de la media muestral en una distribución de frecuencias es
+X  ©fM
+n
+(3-2)
+(3-12)
+2. Las características principales de la media aritmética son las siguientes:
+a) Por lo menos se requiere la escala de medición de intervalo.
+b) Todos los valores de los datos se incluyen en el cálculo.
+c) Un conjunto de datos sólo posee una media. Es decir, que es única.
+d) La suma de las desviaciones de la media es igual a 0.
+B. La media ponderada se encuentra multiplicando cada observación por su correspondiente ponderación.
+1. La fórmula para determinar la media ponderada es:
+X w  w1X1  w2X2  w3X3   wnXn
+(3-3)
+w1  w2  w3   wn
+2. Ésta es un caso especial de la media aritmética.
+C. La mediana es el valor que se encuentra en medio de un conjunto de datos ordenados.
+1. Para determinar la mediana, se ordenan las observaciones de menor a mayor y se identifica
+el valor intermedio.
+2. Las principales características de la mediana son las siguientes:
+a) Se requiere por lo menos la escala ordinal de medición.
+b) No influyen sobre ésta valores extremos.
+c) Cincuenta por ciento de las observaciones son más grandes que la mediana.
+d) Ésta es única de un conjunto de datos.
+D. La moda es el valor que se presenta con mayor frecuencia en un conjunto de datos.
+1. La moda se determina en el caso de datos de nivel nominal.
+2. Un conjunto de datos puede tener más de una moda.
+E. La media geométrica es la enésima raíz del producto de n valores positivos.
+1. La fórmula de la media geométrica es la siguiente:
+n2(X1)(X2)(X3) (Xn)
+(3-4)
+MG
+2. La media geométrica también se emplea para determinar la razón de cambio de un periodo
+a otro.
+Valor al final del periodo
+Valor al inicio del periodo
+MG
+n
+B
+(3-5)
+3. La media geométrica siempre es igual o menor que la media aritmética.
+II. La dispersión es la variación o propagación en un conjunto de datos.
+A. El rango es la diferencia entre el valor máximo y el mínimo en un conjunto de datos.
+1. La fórmula del rango es la siguiente:
+Rango  Valor más alto  valor más bajo
+(3-6)
+2. Las principales características del rango son:
+a) Sólo dos valores se emplean en su cálculo.
+b) Recibe la influencia de los valores extremos.
+c) Es fácil de calcular y definir.
+B. La desviación absoluta media es la suma de los valores absolutos de las desviaciones de la
+media, dividida entre el número de observaciones.
+1. La fórmula para calcular la desviación absoluta media es:
+DM
+© 0X
+X0
+n
+(3-7)
+2. Las principales características de la desviación absoluta media son las siguientes:
+a) No influyen excesivamente sobre ella valores grandes o pequeños.
+b) Todas las observaciones se emplean para realizar el cálculo.
+c) Los valores absolutos son de alguna forma difíciles de manejar.

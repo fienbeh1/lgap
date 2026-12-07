@@ -1,0 +1,100 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+(continuación)
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Fletes sobre
+1 750
+Fletes sobre
+1 280
+compras
+ventas
+Fletes sobre
+1 280
+Gasto
+2 450
+ventas
+depreciación
+edifi cio
+Gasto
+2 450
+Gasto
+1 320
+depreciación
+de edifi cio
+depreciación
+mobiliario y
+equipo
+Gasto
+1 320
+Gasto
+2 100
+depreciación
+mobiliario y
+equipo
+depreciación
+equipo
+transporte
+Gasto
+2 100
+Gasto por
+18 000
+depreciación
+equipo
+transporte
+sueldos
+Gasto por
+18 000
+Gasto por
+1 000
+sueldos
+seguros
+Gasto por
+1 000
+Gasto por
+3 600
+seguros
+servicios
+públicos
+Gasto por
+3 600
+Gasto por
+servicios
+públicos
+intereses
+Gasto por
+intereses
+Para cerrar las cuentas de resultados con saldo deudor.
+3. Baja del inventario inicial
+Vidrioclaro, S.A.
+Diario general
+$95 300
+Este asiento se realizará solo en caso de que existan diferencias entre el inventario registrado por el
+método perpetuo y el inventario real.
+Inventario
+$95 300
+Para dar de baja el saldo del inventario inicial.
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Pérdidas y
+ganancias
+4. Alta del inventario fi nal
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Inventario
+$102 000
+Este asiento se realizará solo en caso de que existan diferencias entre el inventario registrado por el
+método perpetuo y el inventario real.
+Pérdidas y
+$102 000
+ganancias
+Para dar de alta el saldo del inventario fi nal.

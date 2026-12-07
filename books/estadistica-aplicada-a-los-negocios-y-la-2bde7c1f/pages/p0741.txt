@@ -1,0 +1,63 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Repaso de los capítulos 17 y 18
+En los capítulos 17 y 18 se describieron métodos estadísticos para estudiar datos en escala nominal u
+ordinal de medición. Estos métodos son estadísticos no paramétricos o sin distribución. No requieren
+suposiciones respecto de la forma de la población. Recuerde, por ejemplo, del capítulo 12, que cuando investigó las medias de varias poblaciones supuso que las poblaciones seguían la distribución de
+probabilidad normal.
+En el capítulo 17 se describió la distribución ji cuadrada, que utilizó para comparar el conjunto
+observado de frecuencias en una muestra aleatoria con el conjunto correspondiente de frecuencias
+esperadas en la población. El nivel de medición es de escala nominal. Recuerde que cuando los datos
+se miden en un nivel nominal, las observaciones sólo se clasifican de acuerdo con alguna identificación, nombre o característica. Por ejemplo, los 126 representantes nacionales de ventas de IBM se clasifican de acuerdo con la oficina de ventas regionales a la cual están asignados: noreste, Atlántico
+medio, sureste, norte, centro, suroeste y oeste lejano.
+En el capítulo 17 también estudió la relación entre dos variables en una tabla de contingencia. Es
+decir, observó dos características de cada individuo u objeto muestreado. Por ejemplo, ¿hay alguna
+relación entre la calidad del producto (aceptable o inaceptable) y el turno en que se fabricó (diurno, vespertino o nocturno)? La distribución ji cuadrada es el estadístico de prueba.
+En el capítulo 18 se describieron cinco pruebas no paramétricas de hipótesis y el coeficiente de
+correlación por rangos. Cada una de estas pruebas requiere la escala de medición ordinal, es decir, la
+capacidad de clasificar u ordenar las variables de interés.
+La prueba de los signos para muestras dependientes se basa en el signo de la diferencia entre
+observaciones relacionadas. La distribución nominal es el estadístico de prueba. En los casos donde
+la muestra es mayor que 10, la aproximación normal a la distribución de probabilidad binomial sirve
+como el estadístico de prueba.
+El primer paso cuando se utiliza la prueba de la mediana es contar el número de observaciones
+arriba (o debajo) de la mediana propuesta. Luego se empleó la distribución normal estándar para determinar si este número es razonable o demasiado grande para haber ocurrido por azar.
+La prueba de Wilcoxon de los rangos con signo requiere muestras dependientes. Es una extensión
+de la prueba de los signos pues emplea tanto la dirección como la magnitud de la diferencia entre los
+valores relacionados. Tiene su propia distribución muestral, que se reporta en el apéndice B.7.
+La prueba de Wilcoxon de la suma de los rangos supone poblaciones independientes, pero no
+requiere que las poblaciones sigan la distribución de probabilidad normal. Una alternativa es la prueba
+t para muestras independientes, descrita en el capítulo 11. Cuando hay al menos ocho observaciones
+en cada muestra, el estadístico de prueba es la distribución normal estándar.
+La prueba de Kruskal-Wallis es una extensión de la prueba de Wilcoxon de la suma de los rangos,
+en el sentido de que maneja más de dos poblaciones. Es una alternativa al método de la ANOVA en
+una dirección, descrito en el capítulo 12. No requiere que las poblaciones sigan la distribución de probabilidad normal, o que las poblaciones tengan desviaciones estándares iguales.
+El estadístico, coeficiente de correlación por rangos de Spearman, es un caso especial del coeficiente de correlación de Pearson, descrito en el capítulo 13. Se basa en la correlación entre los rangos
+de observaciones relacionadas. Puede variar de 1.00 a 1.00, en donde 0 indica que no hay asociación entre los rangos.
+Glosario
+Capítulo 17
+Distribución ji cuadrada
+Es una distribución con estas características: 1) su valor sólo puede ser positivo. 2) Hay una familia
+de distribuciones ji cuadrada, una diferente por cada grado de
+libertad distinto. 3) Las distribuciones tienen sesgo positivo,
+pero, a medida que aumenta el número de grados de libertad, la
+distribución se aproxima a la distribución normal.
+Nivel de medición nominal
+Nivel “más bajo” de medición.
+Estos datos sólo se clasifican en categorías, sin un orden particular de ellas. Por ejemplo, no hay ninguna diferencia si las
+categorías “hombre” y “mujer” se listan en ese orden, o primero
+mujer y luego hombre. Las categorías son mutuamente excluyentes, lo que quiere decir, en esta ilustración, que una persona no
+puede ser un hombre y una mujer al mismo tiempo.
+Prueba de bondad de ajuste ji cuadrada
+Prueba con el objetivo de determinar el ajuste de un conjunto observado de frecuencias a un conjunto esperado de frecuencias. Se relaciona
+con una variable de escala nominal, como el color de un automóvil.
+Pruebas no paramétricas o sin distribución
+Pruebas de hipótesis que comprenden datos de nivel nominal u ordinal. No es
+necesario hacer suposiciones acerca de la forma de la distribución de la población; es decir, no se supone que la población
+está normalmente distribuida.
+Tabla de contingencia
+Si dos características, como el género
+y el grado más alto otorgado a una muestra de corredores de
+bolsa, se clasifican en forma cruzada en una tabla, el resultado
+se denomina tabla de contingencia. El estadístico de prueba ji
+cuadrada se utiliza para investigar si las dos características están
+relacionadas.

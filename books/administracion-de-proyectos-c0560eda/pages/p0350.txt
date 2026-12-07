@@ -1,0 +1,51 @@
+326 Administración de proyectos
+Proceso
+Los miembros del equipo llevan a cabo la ejecución del proyecto bajo la orientación
+del director, quien visita al cliente periódicamente.
+Antes de empezar la ejecución, se recomienda una capacitación inicial a los
+integrantes del equipo acerca de los conceptos, técnicas, métodos y herramientas
+que se aplicarán durante el proyecto.
+Es particularmente importante que en cada etapa del proyecto el director verifi que
+el alcance de los productos obtenidos y la calidad de los procesos seguidos. Lo
+anterior tanto para el proyecto como para el aspecto de negocios.
+Etapa por etapa del proyecto, el destinatario deberá cuestionar o confrontar
+los resultados parciales y fi nales antes de validarlos, explicitando de qué manera
+le agregan valor —para él, su área de trabajo o para su empresa— al resultado
+obtenido, y fi rmará de aceptación en su caso.
+Periódicamente el director del proyecto deberá revisar con sus colaboradores
+los avances del proyecto en cuanto a tiempo, costo y riesgos, así como realizar las
+adecuaciones al plan de trabajo si es necesario. De preferencia, incluirá al cliente y
+al patrocinador en esta actividad. Asimismo verifi cará que el impacto de negocios
+buscado se vaya concretando.
+Por otro lado, el director deberá estar al pendiente de las solicitudes de cambios
+al proyecto. De ocurrir éstas, verifi cará que el solicitante esté autorizado para
+hacer la petición, estimará los impactos futuros de la modifi cación, dará seguimiento a su autorización por quien corresponda, y posteriormente delegará a sus
+colaboradores y controlará el logro del cambio en cuestión.
+Preguntas guía. ¿Los colaboradores tienen las competencias necesarias para iniciar
+el proyecto? ¿Las acciones concretas que prevén llevar a cabo los miembros del
+equipo concuerdan con la metodología prevista? ¿Serán útiles? ¿Permitirán el
+logro de los objetivos? ¿Los productos obtenidos concuerdan con lo previsto?
+¿El destinatario les otorga un valor a los productos que se le presentan? ¿Los
+tiempos, costos y riesgos del proyecto son los previstos? ¿Son necesarios ajustes?
+¿Los integrantes del equipo se sienten a gusto con el personal de la organización,
+con el destinatario, o entre ellos?
+Para lograr una mayor efi ciencia en el trabajo, podemos auxiliarnos de la herramienta de software WBS Chart Pro, que permite exportar el archivo correspondiente
+al MS Project para trabajar el control del proyecto.
+•
+•
+•
+•
+•
+•
+•
+Salidas
+Productos del proyecto.
+Documentos de los productos del proyecto.
+Reporte de evaluación de los colaboradores.
+•
+•
+•
+Errores u omisiones cometidos frecuentemente
+La metodología del proyecto no está bien defi nida al iniciar éste y sólo se conoce parcialmente la forma en que se trabajará.
+Los productos a entregar no están bien especifi cados y es difícil verifi car si ya se
+terminaron.

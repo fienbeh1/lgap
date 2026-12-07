@@ -1,0 +1,94 @@
+Distribución muestral de la media aritmética (x)
+Datos
+P 5 0.40 p 5 0.46
+n 5 400
+N 5 2000
+Solución
+N 5
+2 000
+0.2, este valor indica que sí se utiliza el multiplicador de población finita:
+Y puesto que n
+N
+n
+N
+P
+s 5
+(1
+)
+P
+P
+n
+0.4(1
+0.4)
+2 000
+2 000
+0.0219
+⎝⎜
+⎞
+⎠⎟
+0.00125
+Factor de corrección de continuidad:
+n 5
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+(
+)
+0.46
+0.40
+0.00125
+0.0219
+2.68
+Z
+P (p $ 0.46/P 5 0.40) 5 0.5 2 0.4963 5 0.0037
+Se observa que hay aproximadamente 0.37 posibilidades en 100 de seleccionar muestras de tamaño 400, con una proporción muestral mayor o igual que 0.46, en una población en la que la proporción es 0.40.
+En la colonia Tabacalera, el 20% de las familias se suscriben al periódico la Economiata. ¿Cuál es
+la probabilidad de seleccionar una muestra aleatoria de 225 familias con una proporción de la
+muestra igual a p 5 0.16?
+EJEMPLO 9
+Datos
+P 5 0.20
+n 5 225
+Incógnita
+P ( p , 0.46/P 5 0.20) 5 ?
+Solución
+P
+P
+n
+p
+s 5
+≅
+(1
+)
+0.2(0.8)
+0.02666
+0.027
+Factor de corrección de continuidad:
+n
+0.00222
+(
+)
+p
+P
+n
+p
+Z
+s
+Z 5
+5 2
+(0.16
+0.20)
+0.0022
+0.027
+0.04
+0.0022
+0.027
+1.56

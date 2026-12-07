@@ -1,0 +1,105 @@
+Índice
+prueba t del coeficiente de, 473
+espurias, 469
+Curva
+característica de operación o CO, 743
+normal, 230
+Cuartiles, 111-116,138
+D
+Dato(s)
+agrupados, 89-92
+atípico, 118, 138
+bivariados, 124
+cualitativos y cuantitativos, 23
+de nivel de intervalo, 11-12
+de nivel de razón de la medición,
+12-13
+de nivel nominal, 10
+de nivel ordinal, 11
+relevantes, 5
+tabla de frecuencias, 23
+univariables, 124
+Definición de estadística, 5
+Deciles, 111-116, 138
+Desviación(es) estándar(es), 79-80, 138
+conocida, 300-302
+de datos agrupados, 89-92
+de la muestra, 83-84
+de la población, 82, 317
+desconocida(s), 306-313, 348-356
+desiguales, 388-392
+poblacionales iguales, 383-388
+regla empírica, 86-87
+teorema de Chebyshev, 85-86
+Desviación media, 76-79, 82, 138
+Diagrama(s)
+de árbol, 164-167
+de atributos, 737-742
+de caja, 116-119, 138
+de causa y efecto. Véase diagrama de
+esqueleto de pez
+de control de variables, 729-730
+de diagnóstico, 725-729
+de dispersión, 124-128, 138, 463-464
+de esqueleto de pez, 727
+de línea c, 740-742
+de Pareto, 725-727
+de porcentaje defectuoso, 737-740
+de puntos, 103-104, 138, 532
+de control de rangos, 733-734
+de tallo y hojas, 105-108, 138
+Dispersión, 58
+diagrama de, 124-128, 138, 463-464
+estudiar la, 74-75
+medidas de, 58, 74-92
+Distribución bimodal, 120, 260
+Distribución de Poisson, 208-212
+Distribución de frecuencias, 6, 29, 138
+acumulativas, 42-44
+con sesgo negativo, 70-71
+con sesgo positivo, 70
+relativas, 34-35, 138
+representación gráfica, 36-40
+Distribución de probabilidad, 187-189,
+aplicaciones de la, normal estándar,
+aproximación de la, normal a la
+binomial, 242
+binomial, 195-204, 260
+binomial acumulada, 202-204
+de Poisson, 207-211
+desviación estándar de la, uniforme,
+determinación del área en una,
+normal, 233
+discreta, 191-195
+ecuación de la, uniforme, 224-242
+exponencial, 246-250, 260
+factor de corrección de continuidad,
+242-246
+hipergeométrica, 204-207, 260
+normal, 227-229, 260
+normal estándar, 229, 307
+uniforme, 223-227, 260
+media de la, uniforme, 224
+regla empírica, 231-232
+valor normal estándar, 229
+valor z, 229, 260
+Distribución F, 411-412, 524-525
+Distribución muestral de la media,
+275-279, 330
+uso de la, 286-289
+Distribución t, 416-418
+de Student, 307-309, 411
+Distribución z, 307-309, 411
+E
+Ecuación
+de regresión, 476, 486-487
+de regresión lineal, 478
+de regresión múltiple, 513
+Efecto de interacción, 435
+Error
+estándar de estimación, 486-487, 490
+estándar de estimación múltiple, 520,
+estándar de la media, 285
+estándar de una proporción, 737
+de muestreo, 274-275, 330
+margen de, 317

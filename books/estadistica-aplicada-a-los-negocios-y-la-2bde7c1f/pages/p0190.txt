@@ -1,0 +1,72 @@
+5.6 Diagramas de árbol
+Servicio
+Lealtad
+conjuntas
+Probabilidades
+Probabilidades
+condicionales
+____
+____
+____
+  .050
+Menos de 1 año
+____
+____
+____
+  .150
+1-5 años
+Permanecería
+____
+____
+  .025
+6-10 años
+____
+____
+____
+____
+____
+  .375
+Más de 10 años
+___
+___
+____
+  .125
+Menos de 1 año
+____
+___
+____
+___
+  .075
+1-5 años
+No permanecería
+____
+___
+  .050
+___
+6-10 años
+___
+____
+___
+  .150
+Más de 10 años
+1.000
+Deben sumar en total 1.00
+GRÁFICA 5-2 Diagrama de árbol que muestra la lealtad y los años de servicio
+Autoevaluación 5-8
+Considere una encuesta a algunos consumidores relacionada con la cantidad relativa de visitas que
+hacen a una tienda Sears (con frecuencia, en ocasiones o nunca) y con el hecho de que la tienda se
+ubique en un lugar conveniente (sí y no). Cuando las variables son de escala nominal, tal como
+estos datos, por lo general los resultados se resumen en una tabla de contingencias.
+Lugar conveniente
+Visitas
+Sí
+No
+Total
+Con frecuencia
+En ocasiones
+Nunca
+a)
+El número de visitas y la ubicación en un lugar conveniente, ¿son variables independientes?
+¿Por qué razón? Interprete su conclusión.
+b)
+Dibuje un diagrama de árbol y determine las probabilidades conjuntas.

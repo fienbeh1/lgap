@@ -1,0 +1,283 @@
+Al sustituir los datos en la ecuación (9.3), se tiene
+⎥⎥⎥+
+−
++
+⎡
+⎤
+(
+)
+=
+−
+⎡
+⎤
+−
+A
+1 000 000
+1.01
+0.01
+(0.01)
+(120)(0.01)
+(
+)
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+1.01
+⎣
+⎦
+⎣
+⎦
+=
++
+A
+1 000 000
+69.70052203
+666 822.9694
+Por lo tanto,
+A
+$4780.12
+El valor del primer pago será de $4780.12 y el valor del último pago se obtiene mediante la ecuación (4.1):
+=
++
+−
+=
+a
+4780.12
+(120
+1)(200)
+$28 580.12
+■
+Gradiente geométrico
+En una serie de gradiente geométrico los pagos varían en sucesión geométrica; esto
+es, cada pago es igual al anterior multiplicado por una constante g, llamada gradiente
+geométrico.
+Si g > 0, la serie de gradiente será creciente; si g < 0, la serie de gradiente será
+decreciente.
+Las sucesiones y series
+geométricas se tratan en el
+capítulo 4, sección 4.3.
+Enseguida se muestra el diagrama de tiempo, o diagrama de flujo de efectivo, para
+un gradiente geométrico con pagos vencidos.
+Ag3
+Agn – 1
+A
+Ag
+Ag2
+Agn – 2
+Observe que el gradiente geométrico es la razón
+común de una sucesión
+geométrica.
+n
+…
+n – 1
+Sea P el valor presente de la serie de gradiente anterior. Si se toma como fecha focal
+el momento actual, entonces:
+donde A es la cantidad base.
+P
+A
+i
+A g
+i
+A g
+i
+A g
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+=
++
++
++
++
++
++ …+
++
+−
+−
+−
+−
+−
+donde i es la tasa de interés por período.
+Factorizando la expresión anterior, se tiene:
+P
+A
+i
+g
+i
+g
+i
+g
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+…
+=
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥
+−
+−
+−
+−
+−
+La expresión entre corchetes es una serie geométrica, cuya razón común es
++
+−
+g
+i
+(1
+) 1. Por la ecuación (4.5), se tiene que:
++
++
+−
+⎡⎣⎢
+⎤⎦⎥
++
+−
+n
+n
+(1
+)
+(1
+)
+i
+g
+i
+−
+−
+n
+n
+g
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+−
+i
+g
+i
+g
+i
+g
+i
+−
+−
+−
+−
+−
+…
++
++
++
++
++
++
++
++
+=
+(1
+)
+Simplificando el lado derecho de la expresión anterior,
+⎡
+⎤
+n
+n
+−
+i
+g
+i
+g
+i
+g
+i
+g
+i
+g
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+…
++
++
++
++
++
++
++
++
+=
++
+−
+−−
+⎢⎢⎢
+⎥⎥⎥
+n
+n
+−
+−
+−
+−
+−
+⎣
+⎦
+Por lo tanto, el valor presente de la serie de gradiente geométrico viene dado por,
+⎡
+⎤
+n
+n
+=
++
+−
+−
+−
+P
+A
+g
+i
+g
+i
+(1
+)
+−
+⎢⎢⎢
+⎥⎥⎥
+(9.5) ■
+⎣
+⎦
+Matemáticas financieras

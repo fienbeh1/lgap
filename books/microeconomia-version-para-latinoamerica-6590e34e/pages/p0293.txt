@@ -1,0 +1,69 @@
+FIGURA 11.2
+Producto total y producto
+marginal
+Producción (camisas por día)
+PT
+D
+C
+Trabajo (trabajadores por día)
+(a) Producto total
+(camisas por trabajador adicional)
+Producto marginal
+PMg
+Trabajo (trabajadores por día)
+(b) Producto marginal
+Las barras de color naranja ilustran el producto marginal.
+Por ejemplo, cuando la cantidad de trabajo empleada
+aumenta de 2 a 3 trabajadores por día, el producto marginal es la barra naranja cuya altura es igual a 3 camisas.
+(El producto marginal se muestra a medio camino entre las
+cantidades de trabajo para hacer hincapié en que es el
+resultado de cambiar dichos insumos.) Cuanto más pronunciada sea la pendiente de la curva de producto total (PT )
+en la gráfica (a), mayor será el producto marginal (PMg) en
+la gráfica (b). El producto marginal aumenta a su máximo
+(en este ejemplo, cuando se emplean 1.5 trabajadores por
+día) y después disminuye. Éste es un ejemplo del producto
+marginal decreciente.
+animación
+Restricción tecnológica a corto plazo
+Por ejemplo, si Camisas Don Carlos emplea sólo
+un trabajador, éste deberá aprender todos los aspectos
+relacionados con la producción de camisas: operar las
+máquinas de coser, repararlas cuando se descompongan,
+empacar y enviar las camisas, comprar y revisar el tipo
+y color de la tela. Todas esas tareas tienen que ser realizadas por una sola persona.
+Si se contrata a una segunda persona, los dos trabajadores pueden especializarse en diferentes partes del
+proceso de producción. En consecuencia, dos trabajadores producen más del doble que uno solo. El producto
+marginal del segundo trabajador es mayor que el producto marginal del primero. Los rendimientos marginales aumentan.
+Rendimientos marginales decrecientes Casi todos
+los procesos de producción experimentan rendimientos
+marginales crecientes al principio, pero tarde o temprano todos alcanzan el punto de los rendimientos
+marginales decrecientes. Los rendimientos marginales
+decrecientes ocurren cuando el producto marginal de
+un trabajador adicional es menor que el producto
+marginal del trabajador anterior.
+Los rendimientos marginales decrecientes se deben
+al hecho de que más y más trabajadores utilizan el mismo capital y trabajan en el mismo espacio. Al sumarse
+más trabajadores, son cada vez menos las actividades
+productivas que los trabajadores adicionales pueden
+hacer. Por ejemplo, si Camisas Don Carlos contrata
+a un tercer trabajador, la producción aumenta pero
+no tanto como lo hizo cuando contrató al segundo.
+En este caso, después de contratar dos trabajadores,
+todas las ganancias producto de la especialización y
+la división del trabajo se han consumido. Al contratar
+a un tercer trabajador, la fábrica produce más camisas,
+pero el equipo está operándose casi hasta su límite.
+Incluso hay momentos en que el tercer trabajador
+no tiene nada que hacer porque las máquinas están
+operando sin necesidad de mayor atención. Contratar
+más y más trabajadores seguirá aumentando la producción, pero en cantidades cada vez más pequeñas.
+Los rendimientos marginales empiezan a decrecer.
+Este fenómeno es tan agudo que se ha dado en llamarlo “ley”, la ley de los rendimientos decrecientes.
+La ley de los rendimientos decrecientes establece
+A medida que una empresa utiliza más de un factor de
+producción variable,con una cantidad dada del factor
+de producción fijo,el producto marginal del insumo
+variable disminuye a la larga.
+Volveremos a la ley de los rendimientos decrecientes
+cuando estudiemos los costos de una empresa. Pero antes de hacerlo, analicemos el producto medio del trabajo
+y la curva de producto medio.

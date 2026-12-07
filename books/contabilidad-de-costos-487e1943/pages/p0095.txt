@@ -1,0 +1,29 @@
+Aunque el análisis estadístico proporciona la medida más precisa de variabilidad del costo, en
+la práctica real se emplea generalmente un método más simplificado, lo cual a veces se conoce
+con el nombre de inspección de las cuentas. De acuerdo con este método, la mayoría de los
+costos indirectos se clasifican como enteramente fijos o enteramente variables, con las
+estimaciones de variabilidad como base. El índice de variabilidad de los costos que se clasifican
+como variables se basa sobre las tendencias pasadas de los costos ajustadas de acuerdo a las
+expectativas futuras. Cuando se emplea este método, el análisis estadístico puede reservarse
+para aquellas pocas cuentas que se consideran esencialmente semivariables. Las posibilidades
+de hacer estimaciones erróneas de la variabilidad del costo son, por supuesto muchos mayores
+cuando se emplea este sistema simplificado.
+Análisis de los Costos Indirectos
+Costos indirectos de fabricación asignados
+Los costos indirectos de fabricación incurridos podrían considerarse como una fuente de costos
+acumulados que son sacados para aplicarlos a los artículos manufacturados mediante la técnica
+de la asignación de costos indirectos.
+Durante un período de tiempo, digamos un mes, se podría acumular una mayor cantidad de
+estos costos en la fuente (incurridos) de los que se sacan (asignados) y viceversa. Así al final
+de cualquier periodo de tiempo puede haber un saldo asignado en exceso o de menos.
+Los saldos de costos indirectos de fabricación asignados en exceso o de menos que queden al
+final de cualquier mes pueden ser el resultado de uno o más de una serie de factores. Uno de
+los factores es el de las estimaciones deficientes que se emplean en el cálculo de las tasas de
+costos indirectos de fabricación predeterminadas. Entre los demás factores se encuentran los
+siguientes:
+1.
+Los costos indirectos de fabricación en que se incurre realmente pueden ser mayores o
+menores que los costos indirectos presupuestados (que se emplean en el cálculo de la tasa de
+costos indirectos normal), ajustados al nivel real de las operaciones. Ésta es una indicación de
+que se ha gastado demasiado dinero o de que se ha economizado. Los costos indirectos
+variables constituyen la causa principal de esta variación.

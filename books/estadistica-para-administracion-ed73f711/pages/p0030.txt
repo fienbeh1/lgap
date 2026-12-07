@@ -1,0 +1,71 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Proceso electrónico de datos
+Este proceso es recomendado cuando las investigaciones que habrán de realizarse requieran operaciones a gran escala, que sean complicadas o con un alto grado de repetición. El proceso electrónico es preferido con respecto al manual porque la computadora procesa los datos a gran velocidad y eficiencia, a pesar de estas ventajas, para su proceso se requiere un trabajo preliminar en
+la elaboración del programa de computadora, y en la captura de los datos.
+En la actualidad, el investigador cuenta con gran variedad de programas de computadora
+(paquetes) que le permiten procesar los datos de manera rápida y eficiente. Algunos de los paquetes que pueden utilizarse son IBM-SPSS (IBM-Statistical Package for Social Science), SAS (Statistical Analysis System), Minitab, Excel, ESTATA, etcétera.
+C
+Cuadro 1.12 ¿Trabaja actualmente en el turno vespertino?
+Frequency
+Percent
+Valid percent
+Cumulative percent
+Valid Sí
+80.0
+20.0
+100.0
+80.0
+20.0
+100.0
+80.0
+100.0
+No
+Total
+Este cuadro es un ejemplo elaborado con el paquete IBM-SPSS.
+Cuadros estadísticos. Este tipo de cuadros presentan los resultados del proceso de condensación o tabulación de datos. En estadística, esta presentación de la información recibe el nombre de
+cuadros estadísticos, también conocido como tablas estadísticas, nombre incorrecto cuyo origen
+viene de su traducción del idioma inglés.
+El objetivo de los cuadros estadísticos es ser el lugar donde se depositan los datos, o albergar
+los datos ya procesados; es decir, la información que el investigador utiliza como una herramienta
+en sus análisis.
+Las principales ventajas de los cuadros estadísticos son las siguientes:
+Presentar gran cantidad de información.
+Contener valores exactos.
+Sencillez en su elaboración.
+Con base en el uso que el investigador o el estudiante le asigne el cuadro estadístico se clasifica
+en dos tipos: cuadros de trabajo y cuadros de referencia.
+Cuadros de trabajo. Contienen datos producto de una tabulación, es decir, son cuadros depositarios de datos, y son utilizados por el investigador para obtener las medidas estadísticas requeridas. El cuadro 1.13 muestra un ejemplo de este tipo de cuadros.
+C
+Cuadro 1.13 Producción de automóviles para exportación en México
+Año
+Chrysler
+Ford
+GM
+Honda
+Nissan
+VW
+Total
+371 516
+234 751
+325 422
+7 277
+153 978
+340 054
+1 432 998
+340 265
+107 083
+333 225
+14 587
+155 190
+242 496
+1 192 846
+174 566
+159 445
+199 638
+8 545
+91 295
+148 225
+781 714
+Fuente: Datos hipotéticos.
+En este cuadro se observa simplemente la presentación de los datos de la producción de automóviles para exportación en el año 2010, 2015 y 2016 (al mes de junio), como resultado de un
+conteo de la producción nacional de estos automóviles sin incluir en él ningún tipo de cálculo.

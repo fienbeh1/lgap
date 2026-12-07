@@ -1,0 +1,35 @@
+Capítulo 1 Estadística descriptiva Parte 1
+La palabra estadística surge a partir de la interpretación de tres vocablos:
+Status (latín): situación, posición, estado.
+Statera (griego): balanza, ya que la estadística mide o pesa hechos.
+Staat (alemán): se refiere al Estado como expresión de unidad política superior.
+La estadística era conocida como la aritmética estatal ya que permitía al gobierno contabilizar
+el número de habitantes con objeto de recaudar impuestos, cuantificar la riqueza o presupuestar
+alguna campaña de prevención social. En la actualidad esta moderna ciencia puede definirse1 de
+la siguiente manera:
+La estadística es el método que permite organizar, sintetizar, presentar, analizar, cuantificar e
+interpretar gran cantidad de datos, de tal forma que se puedan tomar decisiones, realizar generalizaciones y obtener conclusiones válidas (dar información) acerca de los fenómenos o líneas
+de investigación en estudio.
+Este concepto ha permitido a quienes se especializan en esta disciplina llegar a un acuerdo para
+dividir a esta materia en dos grandes ramas, estadística descriptiva y estadística inferencial. Ambas
+desempeñan funciones distintas pero complementarias en el análisis estadístico.
+Estadística descriptiva
+Esta rama de la estadística se encarga de obtener, organizar, presentar y describir los datos mediante la aplicación de métodos y técnicas. Lo anterior se aplica de manera exclusiva a los datos
+que constituyen una muestra, la cual permitiría inferir o generalizar acerca de la totalidad de los
+elementos que conforman la población ende estudio, siempre y cuando dicha muestra sea representativa. El resumen de los datos puede realizarse en forma tabular, gráfica o numérica.
+Un maestro de estadística aplica un cuestionario a un grupo de estudiantes elegidos al azar,
+acerca de su gasto en transporte a la universidad, edad, estatura, peso, talla y sexo. Estas estadísticas se pueden usar para analizar el promedio de gasto en transporte, edad, peso y estatura
+de este grupo de estudiantes. Los resultados obtenidos pueden utilizarse para llegar a conclusiones válidas para este grupo y realizar una inferencia en todos los grupos de la licenciatura
+en administración, porque se sabe que el tamaño de la muestra es representativa de la población.
+EJEMPLOS
+El jefe de producción de una empresa quiere conocer las aptitudes promedio de doce empleados. Para ello debe aplicar una prueba de aptitudes. El estadístico que habrá de utilizarse es: la
+media aritmética, y el resultado obtenido es de 110 puntos, el cual solo será válido para los
+doce cuestionarios aplicados. El jefe de producción no puede utilizar estos datos para una inferencia o generalización acerca de otros empleados de la empresa porque la muestra no es
+representativa de la población, ello debido a que los empleados fueron elegidos a conveniencia
+del jefe de producción.
+Estadística inferencial
+Esta es otra rama de la estadística cuyos objetivos son generalizar o deducir a partir de estudios
+de muestras, el comportamiento de una población a partir de estudios de muestras; con lo que se
+pueden tomar decisiones útiles. La información que proporcionan las muestras se obtiene de la
+estadística descriptiva.
+1 C. Meza, A. Morales y R. Magaña (1980), Introducción al método estadístico, México, UAM-X.

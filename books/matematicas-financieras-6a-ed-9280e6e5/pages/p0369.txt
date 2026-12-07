@@ -1,0 +1,50 @@
+En primer lugar, se calcula la amortización mensual:
+a
+36 000
+$3600
+Al utilizar n  6 en la fórmula (8.2), se obtiene el interés total pagado al efectuar los
+primeros 6 pagos mensuales:
+(6)
+0.38
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+[
+]
+=
+−
+−
+I
+2(36 000)
+3600(6
+1)
+I
+$5130
+Los intereses pagados en los primeros 6 meses son $5130. El lector puede comprobar este resultado elaborando la tabla de amortización.
+■
+Ejemplo 8.6
+Un préstamo por $150 000 debe pagarse en un año mediante cuotas bimestrales, cobrando una tasa de interés simple sobre saldos insolutos igual a la tasa de interés
+interbancaria de equilibrio (tiie) a 28 días de plazo vigente al momento de realizar el
+abono, más 25 puntos porcentuales. El préstamo fue otorgado el 5 de julio y los abonos
+deberán realizarse los días 5 de cada bimestre, empezando el 5 de septiembre. Calcule
+el valor de los pagos bimestrales mediante amortización constante, sabiendo que las
+tiie fueron las siguientes:
+Bimestre
+tiie (%)
+3.79
+3.80
+3.77
+3.79
+3.82
+3.80
+Solución
+En este caso el interés total no puede ser calculado mediante la ecuación (8.2), ya
+que la tasa de interés es variable. Por lo mismo, no es posible obtener un pago bimestral constante. El problema se tiene que resolver bimestre a bimestre. A continuación se muestra la tabla de amortización con una nueva columna: la tasa de interés
+aplicable.
+a
+150 000
+$25 000 bimestrales
+Matemáticas financieras

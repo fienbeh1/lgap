@@ -1,0 +1,109 @@
+Ejercicios del capítulo
+A continuación se presentan resultados adicionales.
+ANOVA
+Fuente de variación
+SS
+gl
+MS
+F
+Valor p
+Entre grupos
+136.4803
+68.24014
+8.258752
+0.001866
+Dentro de grupos
+198.3064
+8.262766
+Total
+334.7867
+36. En la producción de un componente para un avión se emplean tres líneas de ensamblado. Para
+estudiar la tasa de producción, se elige una muestra aleatoria con periodos de seis horas por línea
+de ensamble y se registra el número de componentes producidos en cada línea durante estos
+periodos. Los resultados de un paquete de software estadístico son:
+Resumen
+Grupos
+Conteo
+Suma
+Promedio
+Varianza
+Línea A
+41.66667
+0.266667
+Línea B
+43.33333
+0.666667
+Línea C
+41.5
+0.7
+ANOVA
+Fuente de variación
+SS
+gl
+MS
+F
+Valor p
+Entre grupos
+12.33333
+6.166667
+11.32653
+0.001005
+Dentro de grupos
+8.166667
+0.544444
+Total
+20.5
+a) Utilice un nivel de significancia de 0.01 para comprobar si hay alguna diferencia entre las producciones medias de las tres líneas de ensamblado.
+b) Elabore un intervalo de confianza de 99% de la diferencia en las medias entre la línea de producción B y la C.
+37. El servicio postal agrupa el correo de primera clase como cartas, tarjetas, sobres y paquetes. En
+un periodo de tres semanas, un artículo de cada tipo fue enviado desde un centro administrativo
+postal. Se registró el tiempo total en tránsito. Se utilizó un paquete de software estadístico para
+efectuar el análisis. Los resultados son los siguientes:
+Fuente
+DF
+SS
+MS
+F
+P
+Factor
+13.82
+4.61
+2.72
+0.051
+Error
+115.17
+1.69
+Total
+128.99
+S = 1.301 R-Sq = 10.71% R-Sq(adj) = 6.77%
+Intervalo de confianza individual al 95%
+para la media basada en la desviación
+Desv.
+estándar conjunta.
+Nivel
+N
+Media
+Est.
+------+---------+---------+---------+---
+Cartas
+1.444
+1.097
+(---------*---------)
+Tarjetas
+1.667
+1.455
+(---------*---------)
+Sobres
+2.444
+1.617
+(---------*---------)
+Paquetes
+2.389
+0.916
+(---------*---------)
+------+---------+---------+---------+---
+1.20
+1.80
+2.40
+3.00
+Aplique un nivel de significancia de 0.05 para comprobar si esta evidencia sugiere que hay diferencias entre las medias de los distintos tipos de correo de primera clase.

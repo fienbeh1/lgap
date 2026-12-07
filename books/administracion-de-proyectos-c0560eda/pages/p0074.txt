@@ -1,0 +1,33 @@
+50 Administración de proyectos
+Tema
+Subtemas
+5. Análisis de riesgos
+5.1. Escenarios optimistas
+5.2. Escenarios pesimistas
+5.3. Análisis de riesgo empírico
+5.4. Asignación de pesos específi cos
+5.5. Evaluación fi nal
+Tabla 2.11 Análisis de riesgos
+5. Análisis de riesgo. Para realizar este estudio se utilizan todos los datos previamente
+obtenidos durante la formulación y evaluación del proyecto. Se busca entretejerlos
+con los valores anteriormente obtenidos y hacer un análisis final. Las técnicas que
+se emplean son las de análisis de sensibilidad y análisis de riesgo empírico. La primera nos indica qué tan sensibles son los indicadores financieros, como el periodo
+de recuperación, la tasa de retorno, el valor presente neto y el punto de equilibrio
+a los cambios que se pudieran presentar en las variables del proyecto, como volumen y precio de ventas, por ejemplo. El riesgo empírico se estima con base en la
+experiencia, analizando los diversos aspectos descritos en el apartado de análisis
+organizacional y técnico del proyecto. Para ambas técnicas, los autores nos sugieren realizar el análisis bajo un escenario optimista y otro pesimista.
+Como es de esperarse, se termina este proceso con una síntesis de las evaluaciones y estimaciones de riesgos realizadas hasta aquí, la cual se expone en un reporte
+final.
+Para mayor información sobre los conceptos manejados y las técnicas a emplear
+en este proceso, principalmente en lo que toca al aspecto financiero, se recomienda
+al lector remitirse a Evaluación de proyectos de inversión, Joaquín De la Torre y Berenice
+Zamarrón [De la Torre y Zamarrón 02.]
+EJEMPLO
+FORMULACIÓN Y EVALUACIÓN DE UN PROYECTO CON DECIDE®
+Objetivo del proyecto. Determinar la conveniencia de invertir en un sistema de riego por goteo
+considerando que se cuenta con un sistema de riego rodado. Si el proyecto es factible económicamente, se solicitará fi nanciamiento.
+Cliente. Persona física con actividad empresarial. Productor de limón del estado de Colima, México,
+con más de 10 años de experiencia. Cuenta con una huerta de 10 hectáreas. Tiene un total de
+seis empleados.
+Misión y valores. Producir limón de primera calidad, utilizar los productos químicos menos dañinos
+para el medio ambiente y un proceso de empaque y transporte que no afecte el producto.

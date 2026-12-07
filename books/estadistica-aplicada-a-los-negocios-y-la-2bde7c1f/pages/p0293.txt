@@ -1,0 +1,101 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+ros aleatorios para seleccionar empleados, se elimina la influencia o sesgo del proceso de
+selección.
+En la siguiente ilustración aparece parte de una tabla de números aleatorios. Para seleccionar una muestra de empleados, elija primero un punto de partida en la tabla; cualquier
+punto sirve. Ahora suponga que el reloj marca las 3:04. Puede observar la tercera columna y
+en seguida desplazarse hacia abajo hasta el cuarto conjunto de números. El número es 03759.
+Como sólo hay 845 empleados, utilizará los tres primeros dígitos de un número aleatorio de
+cinco dígitos. Por lo tanto, 037 es el número del primer empleado que se convertirá en miembro de la muestra. Otra forma de elegir el punto de partida consiste en cerrar los ojos y señalar un número de la tabla. Para continuar, puede desplazarse en cualquier sentido. Suponga que lo hace hacia la derecha. Los primeros tres dígitos del número a la derecha de 03759
+son 447, el número del siguiente empleado seleccionado para integrar la muestra. El siguiente número de tres dígitos a la derecha es 961. Omita 961, pues sólo hay 845 empleados. Continúe hacia la derecha y seleccione al empleado 784; después el 189 y así en lo sucesivo.
+Estadística en acción
+5 0 5 2 5
+5 7 4 5 4
+2 8 4 5 5
+6 8 2 2 6
+3 4 6 5 6
+3 8 8 8 4
+3 9 0 1 8
+7 2 5 0 7
+5 3 3 8 0
+5 3 8 2 7
+4 2 4 8 6
+5 4 4 6 5
+7 1 8 1 9
+9 1 1 9 9
+3 4 9 8 6
+7 4 2 9 7
+0 0 1 4 4
+3 8 6 7 6
+8 9 9 6 7
+9 8 8 6 9
+3 9 7 4 4
+6 8 8 5 1
+2 7 3 0 5
+0 3 7 5 9
+4 4 7 2 3
+9 6 1 0 8
+7 8 4 8 9
+1 8 9 1 0
+0 6 7 3 8
+6 2 8 7 9
+0 3 9 1 0
+1 7 3 5 0
+4 9 1 6 9
+0 3 8 5 0
+1 8 9 1 0
+1 1 4 4 8
+1 0 7 3 4
+0 5 8 3 7
+2 4 3 9 7
+1 0 4 2 0
+1 6 7 1 2
+9 4 4 9 6
+Punto
+Segundo
+Tercer
+Cuarto
+de partida
+empleado
+empleado
+empleado
+La mayoría de los paquetes de software contienen una rutina para seleccionar una muestra aleatoria simple. En el siguiente ejemplo se emplea el sistema Excel para elegir una muestra
+aleatoria.
+¿Es discriminación sacar
+ventaja del físico? Antes
+de contestar, considere
+un artículo reciente que
+apareció en Personnel
+Journal. Estos hallazgos
+indican que los hombres
+y mujeres atractivos
+ganan alrededor de 5%
+más que los que tienen
+una apariencia promedio, quienes, a su vez,
+ganan 5% más que sus
+compañeros poco agraciados. Esta preferencia
+afecta tanto a hombres
+como a mujeres.
+También es cierto en el
+caso de gran variedad de
+ocupaciones, desde la
+construcción hasta la
+reparación de automóviles y los empleos de telemarketing, empleos para
+los que, según se cree, la
+apariencia no es importante.
+Ejemplo
+Jane y Joe Millar administran el Foxtrot Inn, una pensión donde dan alojamiento y desayuno,
+localizada en Tryon, Carolina del Norte. El negocio tiene ocho habitaciones. A continuación
+aparece el número de estas ocho habitaciones rentadas diariamente durante junio de 2011.
+Utilice Excel para seleccionar una muestra de cinco noches de junio.
+Habitaciones
+Junio
+en renta
+Habitaciones
+Junio
+en renta
+Habitaciones
+Junio
+en renta
+Solución
+Excel seleccionará la muestra aleatoria y arrojará los resultados. En la primera fecha que se
+muestreó había cuatro habitaciones rentadas. En la segunda fecha muestreada de junio, se rentaron siete habitaciones. La información aparece en la columna D de la hoja de cálculo de

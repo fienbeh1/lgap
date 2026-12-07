@@ -1,0 +1,73 @@
+Capítulo 3 Registro contable
+Introducción
+La contabilidad se basa en un sistema de partida o registro doble ; por tanto, cada transacción que
+realice una organización afectará a dos o más cuentas del sistema contable . Para procesar adecuadamente la información económica de los negocios es importante conocer las cuentas que integran un
+sistema contable, de qué manera se afectan y cómo se clasifi can para su presentación en los estados
+fi nancieros. Por ello, este capítulo se divide en dos partes:
+1. Se abordan los fundamentos para registrar las transacciones de negocios, como la ecuación contable básica y otras igualdades, la cuenta T y sus saldos, las reglas del cargo y el abono, y el registro
+del impuesto al valor agregado (IVA).
+2. Se ejemplifi can dichos conceptos en un caso demostrativo.
+Ecuación contable básica
+La ecuación contable básica se muestra en la ecuación a) de la siguiente fi gura y representa la relación
+entre activos, pasivos y capital contable. De un lado están los activos totales y, del otro, sus fuentes de
+fi nanciamiento y derechos legales y económicos (pasivo y capital contable).
+El capital contable agrupa dos elementos que se muestran en la ecuación b) y son: capital social ,
+que expresa las aportaciones de los accionistas, y utilidades retenidas , que representan las utilidades
+generadas por el negocio y reinvertidas en este.
+A su vez, las utilidades retenidas están integradas por las utilidades de periodos
+anteriores no repartidas más la utilidad del periodo actual , disminuidas por los dividendos , es decir, por la porción de las utilidades repartidas entre los accionistas. Esta
+explicación se observa de forma gráfi ca en la igualdad de la ecuación c).
+Dividendos
+Porción de las utilidades repartida entre
+los accionistas.
+Finalmente, la ecuación d) indica que la utilidad del periodo actual está integrada
+por los ingresos menos los gastos .
+Capital
+contable
+a)
+Activo
+=
+Pasivo
++
+Capital
+contable
+Capital
+Utilidades
+b)
+=
++
+social
+retenidas
+Suma de utilidades de
+periodos anteriores no
+Utilidades
+Utilidad del
+periodo actual
+Dividendos
+c)
+=
++
+–
+retenidas
+repartidas
+Utilidad del
+periodo actual
+d)
+Ingresos
+Gastos
+=
+–
+En línea directa
+Efecto de las operaciones de negocios en la
+ecuación contable básica
+Los negocios realizan múltiples operaciones o transacciones que tienen un efecto directo en los componentes de la ecuación contable básica , y una sola operación puede
+afectar a uno o más de sus elementos; por ello, en esta sección se analizará cómo las
+transacciones de los negocios afectan la igualdad.
+Visita la página del libro y escucha en
+voz del autor una refl exión acerca de
+los diferentes conceptos básicos
+de los estados fi nancieros. Analiza
+qué elementos forman parte de cada
+clasifi cación, conoce cómo determinan la utilidad pero, sobre todo, imagina el tipo de decisiones que pueden
+tomar los usuarios de los estados
+fi nancieros con esta información.

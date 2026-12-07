@@ -1,0 +1,42 @@
+16. Resuelva el ejercicio 15 suponiendo que si el bono se reembolsa al cabo de
+10 años, el valor de vencimiento será de $1100. En caso de no reembolsarse, el bono se redime a la par.
+17. Un bono con valor nominal de $5000 que paga intereses mediante cupones semestrales a la tasa del 13.4% anual se redime a la par en 20 años. Es
+reembolsable a 105 en 10 años. Calcule el precio de mercado que garantiza
+un rendimiento del 15% capitalizable semestralmente.
+18. Un bono corporativo de Tecnología Láser, S.A., con valor nominal de $300, se
+negocia en $280.49. ¿Qué tasa de interés están devengando los cupones
+mensuales si la obligación se redime a la par dentro de 3 años y medio y
+se tiene una tasa de rendimiento del 15% capitalizable cada mes?
+19. La compañía Harinas Finas, S. A., emite bonos perpetuos con valor nominal
+de $1000 que pagan un cupón semestral del 13.5% anual. ¿Cuál debe ser
+el valor del bono para obtener un rendimiento del 15% anual capitalizable
+cada semestre?
+20. Usted desea comprar bonos perpetuos de una fábrica de celdas de energía
+solar. Los bonos tienen un valor nominal de $500 cada uno y pagarán un
+interés de $16.25 el próximo trimestre, el cual aumentará en 1.75% cada
+trimestre sucesivo por tiempo indefinido. Si la empresa da un rendimiento del 13% capitalizable cada trimestre, ¿cuál deberá ser el valor actual del
+bono?
+21. Una empresa emite bonos perpetuos con valor nominal de $200. El primer cupón anual será de $24 y los cupones siguientes aumentarán en 3%
+anual por tiempo indefinido. Si un inversionista desea ganar un rendimiento del 13% anual, ¿cuál debe ser el precio para pagar por el bono?
+22. El Banco Nacional colocó hoy en el mercado financiero una nueva emisión
+de bonos por 100 millones de dólares, con un plazo de 7 años y un valor de
+redención de 102. Los intereses del cupón se cobrarán cada año. Encuentre
+la tasa de interés de la emisión si la tasa de rendimiento se desea del 8%
+anual capitalizable cada año y el precio de mercado de la emisión es igual
+a su valor nominal.
+23. Un bono de Aceros de México se redime a la par el 10 de agosto del año 2008.
+Los intereses se pagan los días 10 de febrero, 10 de mayo, 10 de agosto y
+10 de noviembre a la tasa del 14% anual. Si el precio de un bono el 10 de
+agosto del 2003 fue de $1000, encuentre el valor nominal del bono si la
+tasa de rendimiento es igual a la tasa de interés de los cupones.
+24. Resuelva el ejercicio anterior si la obligación se redime a 115.
+25. La compañía Telefónica Celular de Occidente, S.A. lanzó una emisión de bonos
+a 10 años de plazo. Los bonos tendrán un rendimiento del 12% capitalizable cada semestre y los cupones se cobrarán cada semestre a una tasa del
+9% anual. Si el precio de mercado del total de la emisión es de $129 810 000
+y será redimible a 112, calcule el valor nominal de la emisión.
+26. Una obligación del Grupo Industrial Delta de valor nominal $500 se redime
+a 108.50 y paga intereses del 13.85% anual en cupones trimestrales. En
+este momento el precio de mercado de la obligación es de $504.04 a una
+tasa de rendimiento del 16% capitalizable trimestralmente. Encuentre el
+tiempo que falta para el vencimiento.
+Matemáticas financieras

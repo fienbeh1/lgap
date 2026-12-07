@@ -1,0 +1,56 @@
+CAPÍTULO 12 Análisis de la varianza
+4.
+Tiene sesgo positivo. La cola larga de la distribución es hacia el lado derecho. Cuando
+el número de grados de libertad aumenta, tanto en el numerador como en el denominador, la distribución se aproxima a ser normal.
+5.
+Es asintótica. Cuando los valores de X aumentan, la curva F se aproxima al eje X pero
+nunca lo toca. Este caso es similar al comportamiento de la distribución de probabilidad
+normal, descrito en el capítulo 7.
+12.3 Comparación de dos
+varianzas poblacionales
+La primera aplicación de la distribución F ocurre cuando se pone a prueba la hipótesis de que
+la varianza de una población normal es igual a la varianza de otra población normal. En los
+siguientes ejemplos se muestra el uso de la prueba:
+• Dos máquinas esquiladoras de la marca Barth se calibran para producir barras de acero
+con la misma longitud. Por lo tanto, las barras deberán tener la misma longitud media. Se
+desea tener la seguridad de que además de la misma longitud media también tengan una
+variación similar.
+• El índice de rendimiento medio de los dos
+tipos de acciones comunes puede ser el mismo, pero quizá varíe más el índice de rendimiento de un tipo que el otro. Una muestra de
+10 acciones relacionadas con la tecnología
+y 10 acciones de compañías de servicios presentan el mismo índice de rendimiento medio,
+pero es probable que varíen más las acciones
+vinculadas a la tecnología.
+• Un estudio del departamento de marketing de
+un periódico importante reveló que los hombres y las mujeres pasan cerca de la misma
+cantidad de tiempo por día navegando por la
+red. Sin embargo, el mismo reporte indica que la variación del tiempo pasado por día por
+los hombres casi duplicaba al de las mujeres.
+La distribución F también sirve para probar suposiciones de algunas pruebas estadísticas.
+Recuerde que en el capítulo anterior se utilizó la prueba t para investigar si las medias de dos
+poblaciones independientes eran diferentes. Para emplear esa prueba, algunas veces se
+supone que las varianzas de dos poblaciones normales son iguales. Vea la lista de suposiciones en la sección 11.4, página 384. La distribución F proporciona un medio para realizar una
+prueba considerando las varianzas de dos poblaciones normales.
+Sin importar si se desea determinar si una población varía más que otra o validar una
+suposición de una prueba estadística, primero se formula la hipótesis nula. La hipótesis nula es
+que la varianza de una población normal,
+es igual a la varianza de otra población normal,
+2
+OA2 Realizar una prueba de
+hipótesis para determinar si
+las varianzas de dos
+poblaciones son iguales.
+1,
+La hipótesis alternativa podría ser que las varianzas difieren. En este caso, las hipótesis
+nula y alternativa son:
+2
+2.
+H0: 2
+1  2
+H1: 2
+1  2
+Para realizar la prueba, se selecciona una muestra aleatoria de n1 observaciones de una población y una muestra aleatoria de n2 observaciones de la segunda población. El estadístico de
+prueba se define como sigue.
+(12-1)
+F  s2
+s2

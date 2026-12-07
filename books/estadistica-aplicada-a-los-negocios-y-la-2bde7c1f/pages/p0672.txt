@@ -1,0 +1,68 @@
+Test de práctica
+Test de práctica
+Parte 1: Objetivo
+1. Para calcular un índice, el periodo base es el
+. (numerador, denominador, cualquiera de los dos, siempre 100).
+1.
+2. Un número que mide el cambio relativo de un periodo a otro se denomina
+.
+2.
+3. Un índice ponderado considera tanto el precio como
+.
+3.
+4. Un índice de Laspeyres utiliza cantidades
+tanto en el numerador como en el denominador (elija una: periodo base, periodo dado, las más antiguas, las más recientes).
+4.
+5. El periodo base actual del Índice de Precios al Consumidor es
+.
+5.
+6. La dirección a largo plazo de una serie de tiempo se denomina
+.
+6.
+7. Uno de los métodos que se usan para suavizar la tendencia en una serie de tiempo es
+.
+7.
+8. Cuando residuos sucesivos están correlacionados, la condición se denomina
+.
+8.
+9. La variación irregular en una serie de tiempo, que es de naturaleza aleatoria, se denomina
+.
+9.
+10. En un promedio móvil de tres años, las ponderaciones dadas a cada periodo son
+. (las mismas, el año más lejano tiene
+más peso, el año más lejano tiene el menor peso).
+10.
+Parte 2: Problemas
+1. A continuación se reportan las ventas de Roberta’s Ice Cream Stand de los últimos cinco años.
+Año
+Ventas
+$130 000
+145 000
+120 000
+170 000
+190 000
+a) Calcule el índice simple de cada año, usando 2006 como año base.
+b) Calcule el índice simple de cada año, usando 2006-2007 como año base.
+2. A continuación se muestran el precio y la cantidad de diversos artículos para golf comprados por miembros de la liga varonil de
+golf en Indigo Creek Golf y en el Tennis Club.
+Precio
+Cantidad
+Precio
+Cantidad
+Driver
+$250.00
+$275.00
+Putter
+60.00
+75.00
+Irons
+700.00
+750.00
+a) Determine el índice simple agregado del precio, con 2006 como periodo base.
+b) Determine el índice Laspeyres del precio.
+c) Determine el índice de Paasche del precio.
+d) Determine un índice de valor.
+3. La ecuación lineal de tendencia mensual de la Hoopes ABC Beverage Store es:
+Yˆ
+ 5.50  1.25t
+La ecuación se basa en cuatro años de datos mensuales, y se reporta en miles de dólares. El índice de enero es 105.0 y de febrero, 98.3. Determine la proyección estacionalmente ajustada de enero y febrero en el quinto año.

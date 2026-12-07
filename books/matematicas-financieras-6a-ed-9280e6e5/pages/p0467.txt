@@ -1,0 +1,109 @@
+rendimiento y, el precio del bono se calcula despejando P de la fórmula del interés
+compuesto. Esto es,
+PM
+P
+F
+$23.54
+n
+=
+=
++
+=
+=
+■
+i
+(1
+)
+0.15
+⎞
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+Ejemplo 10.9
+El gobierno federal emite bonos perpetuos con valor nominal de $500, que pagan intereses semestrales a una tasa de cupón del 10% anual. ¿Cuál debe ser el valor del bono
+para obtener un rendimiento del 6% semestral?
+Solución
+El interés semestral de cada cupón será
+I
+(500)
+0.10
+(1)
+$25
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+Solución 1
+Al ser el interés constante y por tiempo indefinido, se tiene una renta perpetua. Por lo
+tanto, por la ecuación (9.1), se tiene:
+PM
+P
+A
+0.06
+$416.67 por cada bono
+i
+Solución 2
+El diagrama de tiempo es:
+4 semestres
+…
+PM
+Al tomar como fecha focal el momento actual, se tiene la siguiente ecuación de valor:
+=
++
++
++
++
+PM
+1.06
+(1.06)
+(1.06)
+…
+(1.06)
+Factorizando,
+(1.06)
+…
+=
++
++
++
++
+⎡
+⎤
+PM
+1.06
+(1.06)
+(1.06)
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+La expresión entre corchetes es una serie geométrica infinita con
+r
+1.06 , y como
+−<
+<
+1.06
+1 , entonces por la ecuación (4.6), se tiene que:
+1.06
+⎡
+⎤
+⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥
+=
+por cada bono
+■
+PM
+$416.67
+=
+1.06
+−
+⎣
+⎦
+Matemáticas financieras

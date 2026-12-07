@@ -1,0 +1,50 @@
+Capítulo 1 Estadística descriptiva Parte 1
+unión libre y viudo; después, se deberá contar y clasificar a cada hombre o mujer; soltero o casado
+o en unión libre o viudo para cada persona entrevistada en el estudio.
+Tabulación manual
+Se realiza el recuento mediante el uso exclusivo de papel y lápiz. Se elaboran hojas tabulares en
+donde se registrará el dato en la categoría correspondiente conforme este se toma de la fuente
+(cuestionario, entrevista, observación, etc.). Pueden utilizarse dos sistemas: el de diagonales o rayas y el de cuadrados.
+Diagonales (rayas)
+| | | |
+| | | |
+9 unidades
+Cuadros
+9 unidades
+De acuerdo con la experiencia, el sistema más recomendado es el de cuadros, porque presenta
+un menor número de errores en el conteo, ya que es más fácil percibir cuando se han completado
+cinco unidades; en tanto que el sistema de diagonales da lugar a cometer un mayor número de
+errores, al registrar un mayor o un menor número de unidades en lugar de las cinco.
+En el cuadro 1.9 se muestra un ejemplo de esta tabulación a partir de la clasificación por género
+de 23 personas y por el estado civil de 14 hombres:
+C
+Cuadro 1.9
+Característica
+Categoría
+Conteo
+Frecuencia
+Género
+Estado civil
+(hombres)
+Mujer
+Hombre
+Soltero
+Casado
+Unión libre
+Viudo
+|
+La tabulación manual, también, puede efectuarse mediante el traslado de los datos a hojas o
+cuadros de concentración. Estos cuadros permiten al investigador tener concentrados los datos y
+a la vista, en lugar de tenerlos dispersos en los cuestionarios, tarjetas, etcétera, y también facilitan
+el conteo. La forma de registro en los cuadros de concentración se realiza mediante símbolos elementales como los siguientes: ( •, x, ✓) y los totales se registran al pie de las columnas (cuadro
+1.10).
+La tabulación manual es recomendable cuando el número de cuestionarios o datos recolectados no sea muy grande y las categorías o clases especificadas no sean numerosas. En estas condiciones, la tabulación manual es más ventajosa que la tabulación mediante proceso electrónico.
+Nombre de la investigación: Análisis de la información que publica la Bolsa Mexicana de Valores: El caso de las empresas listadas en el Mercado Mexicano de Derivados. La información de
+las nueve empresas que forman la muestra estudiada se realizó en las siguientes fuentes: página
+Web del Mercado de Derivados: (www.MexDer.com.mx), página Web de la Bolsa Mexicana de
+Valores: (www.bmv.com.mx) y los sitios Web de cada una de las sociedades en cuestión, que son
+los siguientes:10
+1. Teléfonos de México, S.A. de C.V. www.telmex.com.mx
+2. América Móvil, S.A. de C.V. www.americamovil.com
+3. Wal-Mart de México, S.A. de C.V. www.walmartmexico.com.mx
+10 Revista de Investigación y Análisis, Núm. 13, año 7, enero-junio, 2006, México, pp. 16 y 17.

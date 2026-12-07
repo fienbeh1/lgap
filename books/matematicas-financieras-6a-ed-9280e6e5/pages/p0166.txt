@@ -1,0 +1,56 @@
+7. En la tabla siguiente se muestra el resumen financiero, mostrado en la parte
+inferior del estado de cuenta de una tarjeta de crédito recibido por un tarjetahabiente. Calcule y verifique los intereses cobrados.
+Tasa
+BOVBM	
+4BMEPQSPNFEJPEJBSJP
+TVKFUPBJOUFSFTFT	
+%ÎBT
+FOFMQFSJPEP
+*OUFSFTFT
+EFMNFT	
+Mes actual: 5131.64
+33.69
+148.87
+Mes anterior: 3085.00
+33.69
+89.50
+8. Utilice dos estados de cuenta consecutivos de tarjeta de crédito, propios o de algún
+familiar, y verifique los saldos promedio diarios así como el interés cobrado.
+5FNBFTQFDJBM
+Pago mínimo en tarjeta de crédito
+Cuando un tarjetahabiente no desea o no puede pagar el saldo total en la fecha límite de pago, entonces deberá realizar cuando menos el pago mínimo indicado en
+el estado de cuenta. El pago mínimo es la cantidad más pequeña que se paga por un
+adeudo que se tenga en tarjeta de crédito. Al realizar este pago se cubre, en primer
+lugar, impuestos e intereses y el resto se utiliza para amortizar el capital.
+Pagar solo el mínimo puede resultar muy costoso para el tarjetahabiente y ampliar la
+deuda por varios meses, e incluso años. La razón de esto es que los bancos pedían, hasta
+hace poco, como pago mínimo un porcentaje muy pequeño del saldo total de la deuda,
+usualmente entre un 3 y un 10%. Si a lo anterior se suman las altas tasas de interés que
+cobran, entonces sólo una pequeña parte del pago mínimo efectuado se destinaba a
+amortizar el capital, haciendo que la deuda tardara varios años en ser liquidada.
+Actualmente, el pago mínimo se calcula con base en reglas emitidas por el Banco
+de México el 11 de noviembre del 2010, las cuales se aplicarían gradualmente a partir de
+enero del 2011 y hasta el mismo mes del 2013. El Banco de México estableció que el
+pago mínimo se calcularía de la siguiente forma:
+r
+%FMEFFOFSPEFMBMEFFOFSPEFM
+FMQBHPNÎOJNPEFCÎBTFSEFBMNFnos 0.5% del saldo de la deuda (o saldo insoluto de la parte revolvente de la línea
+de crédito), más los intereses del periodo, más el impuesto al valor agregado (iva)
+de los intereses.
+r %FMEFFOFSPEFMBMEFFOFSPEFM
+FMQBHPNÎOJNPTFSÎBEFMEFM
+saldo de la deuda, más los intereses del periodo, más el iva de los intereses.
+r %FMEFFOFSPEFMFOBEFMBOUF
+FMUBSKFUBIBCJFOUFQBHBSÃDPNPQBHPNÎOJNP
+la cantidad que resulte mayor entre:
+– al menos el 1.5% del saldo de la deuda, más los intereses del periodo, más el
+iva de los intereses, o bien,
+–
+el 1.25% del límite de la línea de crédito, más los intereses del periodo, más el iva
+de los intereses.
+Los bancos están en libertad de establecer otro mecanismo, con fórmulas distintas de las propuestas por el Banco de México, siempre y cuando el resultado sea
+mayor a los métodos descritos anteriormente.
+El objetivo de esta nueva forma de calcular el pago mínimo es que los usuarios
+de tarjetas de crédito paguen menos intereses y más capital en cada abono mensual
+realizado, y que la deuda se pague en un menor plazo.
+Interés simple y descuento simple

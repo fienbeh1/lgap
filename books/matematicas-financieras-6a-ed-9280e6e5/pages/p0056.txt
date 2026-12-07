@@ -1,0 +1,44 @@
+Solución
+La secuencia de tecleo sería:
+Resultado: 480
+■
+MENÚ %TOTL
+Este menú está formado por las variables:
+TOTAL: Total.
+PARCL: Parcial
+%TOT: Porcentaje del total.
+Este menú permite calcular el producto, la base o el porcentaje, según sea la
+incógnita. Así, en el ejemplo 2.5 se desea obtener el porcentaje, conocidos la base
+(2500) y el producto (900). La secuencia de tecleo sería:
+Resultado: 36%
+Ejemplo 3
+En el ejemplo 2.8 se conoce el porcentaje (5%) y el producto (35), y se desea conocer
+la base. Por lo tanto,
+Resultado: 700
+Para
+saber
+más
+P
+s
+Ejemplo 4
+m
+Antonio tiene invertido un total de $2 435 000 en tres bancos distintos. Si la cantidad
+invertida en uno de los bancos es de $863 000, ¿qué porcentaje representa esta cantidad del total de su inversión?
+Visite las siguientes
+páginas para
+aprender más sobre
+el porcentaje y sus
+aplicaciones:
+r http://www.disfruta
+Solución
+2 435 000
+863 000
+Resultado: 35.441478439. Representa el 35.4415%
+■
+lasmatematicas.
+com/numeros/
+porcentajes.html
+r https://es.khan
+academy.org/math
+Los menús ALZ%C y ALZ%P se verán en la siguiente sección de este mismo capítulo.
+Porcentaje y sus aplicaciones

@@ -1,0 +1,113 @@
+Recuerde que si el bono se redime a la par, entonces el valor nominal es igual al
+valor de redención.
+El diagrama de flujo de efectivo anterior muestra que el precio por pagar por un
+bono (precio de mercado) se determina sumando el valor presente del valor de redención y el valor presente de los intereses periódicos, los cuales forman una anualidad
+vencida, con base en una tasa de interés deseada por el inversionista, llamada tasa de
+retorno o tasa de rendimiento de la inversión, simbolizada por r.
+Tomando el momento actual como fecha focal, una ecuación de valor proporciona
+la siguiente fórmula general para calcular el precio de mercado de un bono:
+n
+=
++
++
+−
++
+⎡
+⎤
+PM
+F
+r
+I
+r
+r
+(1
+)
+(1
+)
+n
+−
+⎢⎢⎢
+⎥⎥⎥
+(10.1)
+−
+⎣
+⎦
+El interés periódico que se obtiene a través de los cupones se calcula mediante la
+fórmula del interés simple, utilizando como capital el valor nominal del bono.
+En esta sección se muestran ejemplos y ejercicios en los que la compraventa de
+bonos se lleva a cabo en una fecha de vencimiento de cupón, es decir, el día en que la
+emisora de los títulos paga los intereses correspondientes a un cupón.
+Ejemplo 10.3
+El señor Romo desea ganar el 12% de interés capitalizable cada mes de una inversión
+en bonos corporativos. ¿Cuánto deberá pagar hoy por un bono que tiene un valor nominal de $1000, paga intereses mensuales a la tasa del 10% anual y su redención será
+a la par dentro de 5 años?
+Solución
+Al comprar los bonos, el señor Romo adquiere el derecho de recibir el pago mensual de
+los intereses y el valor de redención en la fecha de vencimiento.
+El pago mensual por concepto de intereses es:
+I
+(1000)
+0.10
+(1)
+$8.33
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+por cada bono
+El valor de redención que recibirá al cabo de 5 años es de $1000 por bono.
+Lo anterior queda mostrado en el siguiente diagrama de flujo de efectivo:
+8.33
+8.33
+8.33
+8.33
+8.33
+60 meses
+…
+P
+Como el señor Romo desea obtener un rendimiento del 12% capitalizable cada
+mes, el precio por pagar por el bono se obtiene mediante la ecuación (10.1):
+−
+⎡
+⎤
+0.12
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+PM
+1000 1
+0.12
+8.33
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.12
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+PM
+$924.93
+Matemáticas financieras

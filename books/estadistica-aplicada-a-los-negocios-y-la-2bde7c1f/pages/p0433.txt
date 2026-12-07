@@ -1,0 +1,76 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+3. Los comandos en Minitab para la prueba de proporciones de
+dos muestras en la página 390 son:
+a)
+Escriba la cantidad absorbida por la primera marca de
+toalla de papel en C1 y la cantidad que absorbió la
+segunda en C2.
+b)
+En la barra de herramientas seleccione Stat, Basic Statistics, después 2-Sample y haga clic en OK.
+c)
+En el cuadro de diálogo siguiente seleccione Samples in
+different columns, seleccione C1 Store para la columna
+First y C2 Name de la Second, y haga clic en OK.
+4. Los comandos en Excel para la prueba t por pares de la
+página 395 son:
+a)
+Escriba los datos en las columnas B y C (o cualesquiera
+otras dos columnas) en la hoja de cálculo, con los nombres de las variables en la primera fila.
+b)
+En la barra de menú seleccione Data. Seleccione Data
+Analysis en la extrema derecha. Seleccione t-Test: Paired Two Sample for Means, después haga clic en OK.
+c)
+En el cuadro de diálogo indique que el rango de la Variable 1 es de B1 a B11, y de la Variable 2, de C1 a C11;
+la Hypothesized Mean Difference es 0, haga clic en
+Labels, Alpha es 0.05, y el Output Range es E1. Haga
+clic en OK.
+Capítulo 11
+Respuestas a las autoevaluaciones
+e) pc  87  123
+150  200  210
+350  .60
+H0: W  M
+11-1 a)
+H1: W 7 M
+El subíndice W se refiere a las mujeres, y M, a los
+hombres.
+b) Se rechaza H0 si z 
+ 1.65.
+p1  87
+150  .58 p2  123
+200  .615
+ 0.66
+z
+$1 500
+$1 400
+A
+z 
+.58  .615
+2.11
+c)
+.60(.40)
+ .60(.40)
+($250)2
+($200)2
+A
+d) Se rechaza la hipótesis nula.
+e) Valor p  .5000  .4826  .0174
+f ) La cantidad media vendida por día es mayor para las
+f) No se rechaza H0.
+g) Valor p  2(.5000  .2454)  .5092
+No hay diferencia en la proporción de adultos y niños a
+quienes les gustó el sabor propuesto.
+11-3 a)
+mujeres.
+11-2 a)
+H0: 1  2
+H0: d  a
+H1: 1  2
+H1: d  a
+b) 0.10
+c) Dos colas
+d) Se rechaza H0 si z es menor que 1.65 o mayor que
+b) gl  6  8  2  12.
+Se rechaza H0 si t es menor que 2.179 o si t es
+mayor que 2.179.
+1.65.

@@ -1,0 +1,64 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+3.15 Media y desviación estándar
+de datos agrupados
+En la mayoría de los casos las medidas de ubicación, como la media, y las medidas de dispersión, como la desviación estándar, se determinan utilizando valores individuales. Los
+paquetes de software de estadística facilitan el cálculo de estos valores, incluso en el caso de
+conjuntos grandes de datos. Sin embargo, algunas veces sólo se cuenta con la distribución
+de frecuencias y se desea calcular la media o la desviación estándar. En la siguiente explicación se le enseñará cómo calcular la media y la desviación estándar a partir de datos organizados en una distribución de frecuencias. Hay que insistir en que una media o una desviación
+estándar de datos agrupados es una estimación de los valores reales correspondientes.
+Media aritmética
+Para aproximar la media aritmética de datos organizados en una distribución de frecuencia,
+comience suponiendo que las observaciones en cada clase se representan a través del punto
+medio de la clase. La media de una muestra de datos organizados en una distribución de frecuencias se calcula de la siguiente manera:
+medio de bateo de 0.365
+durante la temporada
+2009 de la Liga Mayor de
+Béisbol. Tony Gwynn
+bateó 0.394 en la temporada 1994, en la que
+hubo pocos strikes, y Ted
+Williams bateó 0.406 en
+1941. Nadie ha bateado
+arriba de 0.400 desde
+1941. El promedio de
+bateo se ha mantenido
+constante alrededor de
+0.260 por más de 100
+años, pero la desviación
+estándar se redujo de
+0.049 a 0.031. Esto indica que hay menos dispersión en el promedio de
+bateo de hoy y permite
+explicar la falta de bateadores que hayan alcanzado 0.400 recientemente.
+(3-12)
+X  fM
+n
+donde:
+designa la media muestral.
+M
+es el punto medio de cada clase.
+f
+es la frecuencia en cada clase.
+fM
+es la frecuencia en cada clase multiplicada por el punto medio de la clase.
+es la suma de estos productos.
+n
+es el número total de frecuencias.
+fM
+OA10 Calcular la media y la
+desviación estándar de datos
+agrupados.
+X
+Ejemplo
+Los cálculos de la media aritmética de datos agrupados en una distribución de frecuencias que
+aparecen en seguida se basan en los datos de las ganancias de Applewood Auto Group.
+Recuerde que en el capítulo 2, tabla 2-7, en la página 33, construyó una distribución de frecuencias de precios de venta de vehículos. La información se repite abajo. Determine la ganancia media aritmética por vehículo.
+Ganancia
+Frecuencia
+$ 200 a $ 600
+600 a 1 000
+1 000 a 1 400
+1 400 a 1 800
+1 800 a 2 200
+2 200 a 2 600
+2 600 a 3 000
+3 000 a 3 400
+Total

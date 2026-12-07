@@ -1,0 +1,59 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Estudie la gráfica con cuidado. Observará que la tendencia de la asistencia es ascendente de
+manera uniforme, con 360 000 visitantes más cada año. Sin embargo, hay un “salto” de casi 3
+millones por año entre 1997 y 1998. Es probable que esto refleje que Cedar Fair adquirió
+Knott’s Berry Farm a finales de 1997, lo que generó un incremento repentino de la asistencia.
+Ocurrió un auge similar en 2006 con la compra de King’s Island, cerca de Cincinnati. El promedio móvil ponderado sigue los datos de manera más cercana que el promedio móvil, lo que
+refleja la influencia adicional que recibe el periodo más reciente. En otras palabras, el método
+ponderado, conforme al cual se da la ponderación mayor al periodo más reciente, no será tan
+uniforme. Sin embargo, quizá sea más preciso como herramienta de proyección.
+Autoevaluación 16-1
+Determine el promedio móvil de tres años de las ventas de Waccamaw Machine Tool, Inc. Trace los
+datos originales y el promedio móvil.
+Número
+Número
+Año
+producido (miles)
+Año
+producido (miles)
+Ejercicios
+1.
+Calcule un promedio móvil ponderado en cuatro trimestres del número de suscriptores de la
+Boxley Box Company durante los nueve trimestres que abarcan los datos. Éstos se reportan en
+miles. Aplique ponderaciones de 0.1, 0.2, 0.3 y 0.4, respectivamente, a los trimestres. En pocas
+palabras, describa la tendencia en el número de suscriptores.
+1er. trimestre 2008
+28 766
+2o. trimestre 2008
+30 057
+3r. trimestre 2008
+31 336
+4o. trimestre 2008
+33 240
+1er. trimestre 2009
+34 610
+2o. trimestre 2009
+35 102
+3r. trimestre 2009
+35 308
+4o. trimestre 2009
+35 203
+1er. trimestre 2010
+34 386
+2.
+En la siguiente tabla aparece el número de boletos para cine que vendió el Library CinemaComplex, en miles, durante el periodo de 1998 a 2010. Calcule el promedio móvil ponderado de
+cinco años con ponderaciones de 0.1, 0.1, 0.2, 0.3 y 0.3, respectivamente. Describa la tendencia
+del rendimiento.
+8.61
+6.61
+8.14
+5.58
+7.67
+5.87
+6.59
+5.94
+7.37
+5.49
+6.88
+5.43
+6.71

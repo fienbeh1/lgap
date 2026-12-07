@@ -1,0 +1,95 @@
+Apéndice 5.1
+Ciclo contable en empresas de servicios
+Objetivos:
+Este apéndice contiene un ejemplo integrador del ciclo contable en empresas dedicadas a la prestación
+de servicios, al fi nalizarlo lograrás los siguientes objetivos:
+• Comprender en forma práctica el proceso de registro contable de las transacciones de los negocios.
+• Identifi car los componentes básicos de los asientos de registro de transacciones, de ajuste y de
+cierre.
+• Realizar correctamente la clasifi cación contenida en los asientos contables a las cuentas del mayor
+general.
+• Adquirir la habilidad necesaria para formular los estados fi nancieros básicos a partir de la balanza
+de comprobación ajustada.
+• Comprender la necesidad de realizar los asientos de cierre para dejar las cuentas contables listas
+para el registro del siguiente periodo contable.
+• Integrar los conocimientos de los cuatro módulos del ciclo contable:
+Registro de transacciones.
+Ajustes.
+Estados fi nancieros.
+Cierre.
+Introducción
+Podrás desarrollar este caso en forma totalmente manual, o a través del sistema de contabilidad
+ContaFin, al que podrás accesar a través de la página electrónica del libro.
+Compunet, S.A., es una empresa dedicada al servicio de mantenimiento e instalación de redes
+computacionales.
+A continuación se presenta el catálogo de cuentas de la empresa, que servirá de apoyo para el registro de las transacciones:
+Compunet, S.A.
+Catálogo de cuentas
+1010-3
+Bancos
+1030-1
+Clientes
+1030-4
+Deudores diversos
+1040-1
+Accesorios de ofi cina
+1060-2
+Seguro pagado por anticipado
+1070-4
+Equipo de transporte
+1070-5
+Depreciación acumulada equipo de transporte
+1070-6
+Mobiliario y equipo de ofi cina
+1070-7
+Depreciación acumulada mobiliario de ofi cina
+1070-8
+Equipo de cómputo
+1070-9
+Depreciación acumulada equipo cómputo
+2010-1
+Proveedores
+2010-3
+Acreedores diversos
+2030-1
+Impuestos por pagar
+2040-1
+Intereses por pagar
+2050-3
+Anticipos de clientes
+2060-2
+Documentos bancarios por pagar L.P.
+3010-1
+Capital social
+3020-1
+Utilidades retenidas
+3030-2
+Dividendos
+4010-2
+Ingreso por servicios
+5010-1
+Gastos por sueldos y salarios
+5010-4
+Gasto por publicidad
+5010-7
+Gasto por reparación equipo de cómputo
+5010-8
+Gasto por depreciación equipo de cómputo
+5010-9
+Gasto por depreciación equipo de transporte
+5020-2
+Gasto por seguro
+5020-3
+Gasto por accesorios de ofi cina
+5020-7
+Gasto por servicios públicos
+5020-8
+Gasto por depreciación mobiliario de ofi cina
+5020-9
+Otros gastos
+5030-1
+Resultado integral de fi nanciamiento
+5050-1
+Impuesto sobre la renta
+5060-1
+Pérdidas y ganancias

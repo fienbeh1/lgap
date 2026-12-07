@@ -1,0 +1,32 @@
+Ejercicios del capítulo
+a) ¿Es una muestra o una población?
+b) ¿Cuál es la media de las inscripciones?
+c) ¿Cuál es la mediana de las inscripciones?
+d) ¿Cuál es el rango de las inscripciones?
+e) Calcule la desviación estándar.
+78. Los temas de salud representan una preocupación para gerentes, en especial cuando deben evaluar el costo del seguro médico. Una encuesta reciente entre 150 ejecutivos de Elvers Industries,
+una importante empresa financiera y de seguros, ubicada en el suroeste de Estados Unidos, informó la cantidad de libras de sobrepeso de los ejecutivos. Calcule la media y la desviación estándar.
+Libras de sobrepeso
+Frecuencia
+0 a 6
+6 a 12
+12 a 18
+18 a 24
+24 a 30
+79. El programa espacial Apolo duró de 1967 hasta 1972 e incluyó 13 misiones. Las misiones tuvieron
+una duración de 7 a 301 horas. En seguida aparece la duración de cada vuelo.
+a) Explique por qué los tiempos de vuelo constituyen una población.
+b) Calcule la media y la mediana de los tiempos de vuelo.
+a) Estime el rango y la desviación estándar de los tiempos de vuelo.
+80. Creek Ratz es un restaurante muy popular localizado en la costa del norte de Florida que sirve una
+variedad de alimentos con carne de res y mariscos. Durante la temporada de vacaciones de verano, no se aceptan reservaciones. La gerencia está interesada en conocer el tiempo que un cliente
+tiene que esperar antes de pasar a la mesa. A continuación aparece la lista de tiempos de espera, en minutos, de las 25 mesas que se ocuparon la noche del sábado pasado.
+a) Explique por qué los tiempos constituyen una población.
+b) Calcule la media y la mediana de los tiempos de espera.
+c) Estime el rango y la desviación estándar de los tiempos de espera.
+81. Una muestra de 25 estudiantes universitarios reportó las siguientes cifras en dólares de gastos por
+concepto de entretenimiento el año pasado.
+a) Encuentre la media, la mediana y la moda de esa información.
+b) ¿Cuáles son el rango y la desviación estándar?
+c) Emplee la regla empírica para establecer un intervalo que incluya aproximadamente 95% de las
+observaciones.

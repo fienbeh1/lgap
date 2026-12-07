@@ -1,0 +1,55 @@
+13.4 Prueba de la importancia del coeficiente de correlación
+Continuaremos con el ejemplo de las llamadas de ventas y copiadoras vendidas, para
+emplear las mismas pruebas de hipótesis descritas en el capítulo 10. La hipótesis nula y la
+hipótesis alternativa son:
+H1:   0
+H0:   0
+(La correlación entre la población es cero.)
+(La correlación entre la población es diferente de cero.)
+Por la forma en que se formula H1, se sabe que la prueba es de dos colas.
+con n – 2 grados de libertad
+(13-2)
+t  r1n  2
+La fórmula para t es:
+11  r 2
+PRUEBA t DEL
+Con un nivel de significancia de 0.05, la regla de decisión en este caso indica que si el valor
+calculado de t se encuentra en el área entre 2.306 y 2.306, entonces no se rechaza la hipótesis nula. Para ubicar el valor crítico de 2.306, consulte el apéndice B.2 para gl  n  2  10
+ 2  8. Vea la gráfica 13-6.
+Región
+de rechazo
+(hay correlación)
+Región
+de rechazo
+(hay correlación)
+.025
+H0 no se
+rechaza (no hay
+correlación entre
+.025
+la población)
+–2.306
+2.306
+Escala de t
+GRÁFICA 13-6 Regla de decisión en la prueba de hipótesis con un nivel de significancia de 0.05
+y 8 gl
+Si aplica la fórmula (13-2) al ejemplo de la relación entre número de llamadas de ventas y
+unidades vendidas:
+t  r1n  2
+11  r 2  .759110  2
+11  .7592  3.297
+El valor t calculado se encuentra en la región de rechazo. Por ello, H0 se rechaza con un nivel
+de significancia de 0.05. Esto significa que la correlación entre la población no es cero. Desde
+un punto de vista práctico, esto indica a la gerente de ventas que hay una correlación entre el
+número de llamadas de ventas y el número de copiadoras vendidas en la población de vendedores.
+La prueba de hipótesis también se interpreta en términos de valores p. Un valor p es la
+probabilidad de determinar un valor del estadístico de prueba más extremo que el calculado,
+cuando H0 es verdadera. Para determinar el valor p, consulte la distribución t en el apéndice
+B.2 y ubique la fila de 8 grados de libertad. El valor del estadístico de prueba es 3.297; por lo
+tanto, en la fila de 8 grados de libertad y una prueba de dos colas se encuentra el valor más
+cercano a 3.297. En una prueba de dos colas con un nivel de significancia de 0.02, el valor crítico es 2.896, y el valor crítico con un nivel de significancia de 0.01, 3.355. Como 3.297 se
+encuentra entre 2.896 y 3.355, se concluye que el valor p está entre 0.01 y 0.02.
+Tanto Minitab como Excel reportan la correlación entre dos variables. Además, Minitab
+reporta el valor p de la prueba de hipótesis en que la correlación entre la población entre dos
+variables sea 0. En la página siguiente se presenta una captura de pantalla de Minitab con los
+resultados. Éstos son los mismos que los que se calcularon antes.

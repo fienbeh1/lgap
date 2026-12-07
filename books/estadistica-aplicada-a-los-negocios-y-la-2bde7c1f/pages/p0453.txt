@@ -1,0 +1,35 @@
+CAPÍTULO 12 Análisis de la varianza
+nificativa. Es decir, los pasajeros de Northern calificaron el servicio en gran medida diferente
+de los de Branson Airlines.
+También es posible obtener resultados aproximados de forma directa a partir de la captura de pantalla de Minitab. A continuación se presenta la parte inferior de la captura de pantalla que se muestra en la página 424. A la izquierda se encuentra el número de observaciones,
+la media y la desviación estándar de cada tratamiento. Siete pasajeros de Allegheny calificaron su servicio con 72.857, con una desviación estándar de 5.490.
+A la derecha de la impresión se encuentra un intervalo de confianza cada media de tratamiento. El asterisco (*) indica la ubicación de la media de tratamiento, y la apertura de paréntesis a la izquierda y el cierre de paréntesis a la derecha, los puntos extremos del intervalo de
+confianza. En los casos donde se superponen los paréntesis, quizá no difieran las medias
+de tratamiento. Si no hay un área común en los intervalos de confianza, ese par de medias difiere.
+Los puntos extremos de un intervalo de confianza de 95% de las calificaciones de los
+pasajeros de la compañía Pocono son aproximadamente 69 y 77. Los puntos extremos del
+intervalo de confianza de 95% de la compañía Branson de la calificación media de los pasajeros son aproximadamente 64 y 73. Hay un área común entre estos puntos, por lo cual se
+concluye que este par de medias no difieren. En otras palabras, no hay una diferencia significativa entre las calificaciones medias de los pasajeros de las aerolíneas Pocono y Branson. La
+diferencia entre las calificaciones medias se debe a la casualidad.
+Hay dos pares de medias que difieren. Las calificaciones medias de los pasajeros de la
+aerolínea Northern difieren de manera significativa de las calificaciones medias de los pasajeros de las aerolíneas Pocono y Branson. No hay un área común entre estos pares de intervalos de confianza.
+Se debe destacar que esta investigación es un proceso que avanza por pasos. El paso inicial es realizar la prueba ANOVA. Sólo si se rechaza la hipótesis nula de que las medias de tratamiento son iguales se deberán analizar las medias de tratamiento individuales.
+Autoevaluación 12-3
+Los siguientes datos son las colegiaturas por semestre (en miles de dólares) de una muestra de universidades privadas en varias regiones de Estados Unidos. A un nivel de significancia de 0.05, ¿se
+puede concluir que hay una diferencia entre las colegiaturas medias de las diversas regiones?
+Noreste (en
+Sureste (en
+Oeste (en
+miles de dólares)
+miles de dólares)
+miles de dólares)
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la regla de decisión?
+c)
+Elabore una tabla ANOVA. ¿Cuál es el valor del estadístico de prueba?
+d)
+¿Cuál es su decisión respecto de la hipótesis nula?
+e)
+¿Puede existir una diferencia significativa entre la colegiatura media en el noreste en comparación con la del oeste? Si la hay, desarrolle el intervalo de confianza de 95% de esa diferencia.

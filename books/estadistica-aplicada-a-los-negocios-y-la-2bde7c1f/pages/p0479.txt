@@ -1,0 +1,131 @@
+CAPÍTULO 12 Análisis de la varianza
+Capítulo 12
+Respuestas a las autoevaluaciones
+20.8682(1
+5  1
+5) 
+d) H0 se rechaza. Las medias de tratamiento difieren.
+e) (11.0  6.8) 
+ 2.201
+12-1 Suponga que los ensamblados de Mark son la población
+1; entonces,
+gl1  10  1  9,
+2
+1 7 2
+2;
+H1:
+2
+1  2
+2;
+H0:
+4.2 
+ 1.30  2.90 y 5.50
+Estas medias de tratamiento difieren debido a que los
+dos puntos extremos del intervalo de confianza tienen
+signo igual, que en este problema es positivo.
+12-4 Para los tipos:
+y gl2 también es igual a 9. H0 se rechaza si F 
+ 3.18.
+F  (2.0)2
+(1.5)2  1.78
+H0 no se rechaza. La variación es la misma para los dos
+empleados.
+12-2 a)
+H1: Al menos una media de tratamiento es diferente.
+b) Rechace H0 si F 
+ 4.26
+1  2  3
+H0:
+1  2  3
+H0:
+H1: Las medias de tratamiento no son iguales.
+Rechace H0 si F 
+ 4.46.
+Para los meses:
+X  240
+12  20
+c)
+1  2  3  4  5
+H0:
+ 578
+SS total  (18  20)2  . . .  (32  20)2
+H1: Las medias de bloqueo no son iguales.
+Rechace H0 si F 
+ 3.84.
+(32  29)2
+SSE  (18  17)2  (14  17)2  . . . 
+El análisis de la tabla de la varianza es el siguiente:
+ 74
+Fuente
+gl
+SS
+MS
+F
+SST  578  74  504
+Tipos
+3.60
+1.80
+0.39
+Meses
+31.73
+7.93
+1.71
+Error
+37.07
+4.63
+d)
+Suma de
+Grados de
+Media
+Fuente
+cuadrados
+libertad
+cuadrática
+F
+Total
+72.40
+Tratamiento
+30.65
+Error
+8.22
+La hipótesis nula no se puede rechazar para cualquier
+tipo o mes. No hay diferencia entre las ventas medias
+entre tipos o meses.
+12-5 a) Hay cuatro niveles del factor A. El valor p es menor
+que 0.05, por lo cual las medias del factor A difieren.
+b) Hay tres niveles del factor B. El valor p es menor que
+Total
+e) H0 se rechaza. Hay una diferencia entre los números
+medios de botellas vendidas en las distintas ubicaciones.
+12-3 a)
+H1: No todas las medias son iguales.
+b) H0 se rechaza si F 
+ 3.98.
+c)
+0.05, por lo cual las medias del factor B difieren.
+c) Hay tres observaciones en cada celda, y una interac1  2  3
+H0:
+ción entre las medias del factor A y del factor B, debido a que el valor p es menor que 0.05.
+X3  6.8
+X2  8.75,
+X1  11,
+XG  8.86,
+SSE  9.55
+SST  44.16
+SS total  53.71
+Suma de
+Media
+Fuente
+cuadrados
+gl
+cuadrática
+F
+Tratamiento
+44.16
+22.08
+25.43
+Error
+9.55
+0.8682
+Total
+53.71

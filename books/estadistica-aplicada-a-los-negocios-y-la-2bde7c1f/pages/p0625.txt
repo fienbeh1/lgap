@@ -1,0 +1,72 @@
+CAPÍTULO 15 Números índice
+23. Calcule un índice simple del ingreso de la GE. Utilice 2004 como periodo base. ¿Qué puede concluir acerca del cambio en el ingreso durante el periodo dado?
+24. Calcule un índice simple del ingreso de la GE con el periodo 2004-2006 como base. ¿Qué puede
+concluir acerca del cambio en el ingreso durante el periodo dado?
+25. Calcule un índice simple del número de empleados de la GE. Utilice 2004 como periodo base.
+¿Qué puede concluir acerca del cambio en el número de empleados de la GE durante este periodo?
+26. Calcule un índice simple del número de empleados de la GE del periodo 2004-2006 como base.
+¿Qué puede concluir acerca del cambio en el número de empleados durante este periodo?
+La siguiente tabla tiene información sobre artículos de alimentos en 2000 y 2009.
+Artículo
+Precio
+Cantidad
+Precio
+Cantidad
+Margarina (libra)
+$0.81
+$2.00
+Manteca (libra)
+0.84
+1.88
+Leche (1/2 galón)
+1.44
+2.89
+Papas (libra)
+2.91
+3.99
+27. Calcule un índice de precios simple de cada uno de los cuatro artículos. Utilice 2000 como periodo base.
+28. Calcule un índice de precios agregado simple. Utilice 2000 como periodo base.
+29. Calcule el índice de precios de Laspeyres de 2009 con 2000 como periodo base.
+30. Calcule el índice de Paasche de 2009 con 2000 como periodo base.
+31. Determine el índice ideal de Fisher con los valores de los índices de Laspeyres y Paasche calculados en los dos problemas anteriores.
+32. Determine el índice de valores de 2009 con 2000 como periodo base.
+Betts Electronics compra tres partes de repuesto para máquinas robóticas que utiliza en su proceso de
+manufactura. A continuación se da la información del precio de las partes de repuesto y la cantidad que
+compró.
+Precio
+Cantidad
+Parte
+RC-33
+$0.50
+$0.60
+SM-14
+1.20
+0.90
+WC50
+0.85
+1.00
+33. Calcule un índice de precios simple de cada uno de los tres artículos. Utilice 2000 como periodo
+base.
+34. Calcule un índice de precios agregado simple de 2009. Utilice 2000 como periodo base.
+35. Calcule el índice de precios de Laspeyres de 2009 con 2000 como periodo base.
+36. Calcule el índice de Paasche de 2009 con 2000 como periodo base.
+37. Determine el índice ideal de Fisher con los valores de los índices de Laspeyres y Paasche calculados en los dos problemas anteriores.
+38. Determine un índice de valores de 2009 con 2000 como periodo base.
+En la siguiente tabla se dan los precios de ciertos alimentos en 2000 y 2009.
+Precio
+Cantidad
+Artículo
+Col (libra)
+$0.06
+$0.05
+2 000
+1,500
+Zanahorias (racimo)
+0.10
+0.12
+Chícharos (cuarto)
+0.20
+0.18
+Endivia (racimo)
+0.15
+0.15

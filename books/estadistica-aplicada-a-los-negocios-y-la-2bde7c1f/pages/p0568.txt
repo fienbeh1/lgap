@@ -1,0 +1,32 @@
+14.8 Regresión por pasos
+La captura de pantalla de Minitab del método por pasos en el caso del problema del costo de
+calefacción es la siguiente. Observe que la ecuación final, la cual se reporta en la columna
+número 3, incluye las variables independientes temperatura, garaje y aislamiento. Son las mismas variables independientes que se incluyeron en la ecuación de la prueba global y la prueba de variables independientes individuales. (Vea la página 538.) No se incluye la variable
+independiente, antigüedad, la edad del calentador, debido a que no es un factor de predicción
+significativo del costo.
+Lo siguiente es el repaso del método por pasos y la interpretación de la captura de pantalla:
+1.
+En el procedimiento por pasos primero se selecciona la variable independiente, en este
+caso, temperatura. Esta variable explica más de la variación del costo de calefacción que
+cualquiera otra de las tres variables independientes propuestas. La temperatura explica
+65.85% de la variación del costo de calefacción. La ecuación de regresión es:
+Yˆ  388.8  4.93X1
+Existe una relación inversa entre el costo de calefacción y la temperatura. Por cada grado
+de aumento de temperatura, el costo de calefacción se reduce $4.93.
+2.
+La siguiente variable independiente por considerar en la ecuación de regresión es garaje.
+Cuando se agrega esta variable, el coeficiente de determinación aumenta de 65.85% a
+80.46%. Es decir, al agregar garaje como variable independiente, el coeficiente de determinación aumenta 14.61%. La ecuación de regresión después del paso 2 es:
+Yˆ  300.3  3.56X1  93.0X2
+En general, los coeficientes de regresión cambiarán de un paso al otro. En este caso, el
+coeficiente de la temperatura retuvo su signo negativo, pero cambió de 4.93 a 3.56.
+Este cambio se debe a la influencia agregada de la variable independiente, garaje. ¿Por
+qué en el método por pasos se seleccionó garaje como la variable independiente en lugar
+de aislamiento o antigüedad? El aumento en R2, el coeficiente de determinación, es mayor
+si se incluye garaje en lugar de cualquiera de las otras dos variables.
+3.
+En este punto hay dos variables que no se han usado, aislamiento y antigüedad. Observe
+que en el tercer paso se selecciona aislamiento y después se detiene el procedimiento.
+Esto indica que la variable aislamiento explica más de la variación restante del costo de
+calefacción que lo que explica la variable antigüedad. Después del tercer paso, la ecuación de regresión es:
+Yˆ  393.7  3.96 X1  77.0 X2  11.3 X3

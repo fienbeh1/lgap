@@ -1,0 +1,31 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+N
+n
+N
+≅
+0.9936
+La fracción muestral es menor que 0.05; por tanto, para este ejemplo no es necesario utilizar el
+multiplicador de población finita. En el siguiente caso en donde N 5 545 y n 5 28, la fracción
+muestral 36/545 da como resultado 0.066, que es un valor mayor a 0.05. Entonces es necesario
+utilizar el multiplicador de población finita.
+0.9673
+N
+n
+N
+Bancomer estima que sus cuentas individuales de inversión tienen una distribución normal, con
+un promedio de $12 000.00 y una desviación estándar de $9 798.00. Si un empleado selecciona una
+muestra de 150 cuentas,
+EJEMPLO 5
+a) ¿cuál es la probabilidad de que la media muestral esté entre $11 300.00 y $13 400.00?
+b) ¿cuál es la probabilidad de que dicha media muestral esté entre $10 800.00 y $11 000.00?
+c) ¿de que sea mayor de $9 800.00?
+d) ¿de que sea mayor de $13 780.00 y menor de $9 650.00?
+Solución
+La solución mediante Excel se ilustra en la figura 6.9.
+Datos
+x
+s 5 s 5
+9 798
+m 5 $12 000.00 sx 5 $9 798.00 n 5 150
+n
+x

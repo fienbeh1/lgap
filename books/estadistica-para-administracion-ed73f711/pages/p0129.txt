@@ -1,0 +1,54 @@
+Medidas de dispersión o de variabilidad
+Se sabe que el conjunto de calificaciones del segundo examen departamental de informática II se
+distribuye normalmente con una media muestral de 83 puntos y una desviación estándar de 9
+puntos. Encontrar el valor de z cuando x23 5 92.
+EJEMPLO 41
+Z
+x
+X
+s
+El valor de z 5 11 se interpreta como: la calificación de 92 que está a una desviación estándar
+por arriba de la media; en el caso de una calificación de 74 puntos, esta se ubica a menos una
+desviación estándar por debajo de la media. El intervalo formado por las calificaciones entre 74 y
+92 puntos indica que 68% de las calificaciones se encuentra dentro de dicho intervalo, mientras
+que el resto de las calificaciones cae fuera del intervalo y representa 32%.
+Para el caso de la muestra la regla empírica se expresa como:
+⎧
+X
+s
+⎨
+⎪⎪
+x
+X
+s
+i
+⎩
+⎪
+⎪
+X
+s
+por ejemplo: si la media muestral es 15.6 y da desviación estándar muestral es de 2, se tiene:
+x1 5 15.6 2 3(2) 5 9.6
+x4 5 15.6 1 1(2) 5 15.6
+x2 5 15.6 2 2(2) 5 11.6
+x5 5 15.6 1 2(2) 5 19.6
+x3 5 15.6 2 1(2) 5 13.6
+x6 5 15.6 1 3(2) 5 21.6
+Teorema de Chebyshev
+La regla empírica solo se utiliza cuando se sabe que los datos se distribuyen normalmente. Cuando no es así o se desconoce la forma de distribución se utiliza el teorema de Chebyshev.
+El teorema de Chebyshev3 indica que cualquiera que sea la forma de la distribución de frecuencias de una población, la proporción de observaciones que están dentro de k desviaciones
+estándar de la media es al menos:
+k
+(2.34)
+En donde los valores de k pueden ser mayores que 1.
+Por lo
+menos
+12 1
+k2
+x
+m
+ks
+ks
+F
+Figura 2.17
+3 Este teorema fue planteado por el matemático Ruso Pafnuty L. Chebyshev (1821–1894).

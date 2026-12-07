@@ -1,0 +1,63 @@
+Capítulo 1 Estadística descriptiva Parte 1
+C
+Cuadro 1.6 Calificación de habilidad
+Puntuaciones
+Obreros
+101-110
+91-100
+81-90
+71-80
+60-70
+Menos de 60
+Total
+Fuente: Datos hipotéticos.
+La escala de intervalo que se muestra en el cuadro 1.7, califica el ingreso salarial bimestral de
+los trabajadores para el pago de impuestos producto del trabajo.
+C
+Cuadro 1.7 Tarifa para el cálculo de pagos bimestrales. Artículo 111, Ley de
+Impuestos Sobre la Renta (tarifa bimestral)
+Límite inferior ($)
+Límite superior ($)
+Cuota Fija
+0.01
+992.14
+0.00
+992.14
+8,420.82
+10.4
+8,420.82
+14,798.00
+404.48
+14,798.00
+17,303.00
+1,188.42
+17,203.01
+20,596.70
+1,573.08
+20,596.71
+41,540.58
+2,181.22
+41,540.59
+65,473.65
+6,654.84
+65,473.66
+120,000.00
+12,283.90
+120.000.00
+156,666.67
+30,141.80
+156,666.68
+500,000.00
+43,475.14
+500,000.01
+En adelante
+156,808.45
+Fuente: Elaboración propia
+Como se mostró en los ejemplos anteriores, la escala de intervalos es de tipo cuantitativa, esto
+permite ordenar las mediciones, realizar operaciones aritméticas así como operaciones lógicas.
+Escala de razón
+Esta escala es la de más alto nivel de medición y tiene las mismas características que la escala de
+intervalo, es decir, tiene una unidad de medida. Las categorías se especifican con números, y el
+tamaño de estas es conocido y constante; también son mutuamente excluyentes y exhaustivas. La
+diferencia de la escala de intervalo con respecto a la de razón es: el punto cero o punto de origen,
+el cual es fijo y significativo; la razón o cociente entre dos números de la escala, también, es significativa.

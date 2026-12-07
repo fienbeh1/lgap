@@ -1,0 +1,96 @@
+CAPÍTULO 18 Mercados de factores de producción
+Si usted invierte 100 dólares hoy y la tasa de interés
+es de 10 por ciento anual (r = 0.1), dentro de un año
+tendrá 110 dólares, es decir, los 100 dólares originales
+más 10 dólares de intereses.
+◆
+Valor presente y descuento
+Compruebe que la fórmula anterior proporcione esta
+respuesta: $100  1.1  $110.
+Decisión de rentar o comprar
+Para decidir si debe rentar un equipo de capital o
+comprarlo y rentarlo de manera implícita, una empresa
+debe comparar el gasto presente en el capital con el
+costo del alquiler del capital en el futuro.
+Si usted mantiene invertidos estos 110 dólares para
+ganar 10 por ciento durante el segundo año, al final de
+éste tendrá
+Cantidad después  Valor  (1  r)2.
+de dos años
+presente
+Comparación de cantidades presentes
+y futuras
+Para comparar el gasto de capital presente con un gasto
+futuro, hay que convertir el gasto futuro a su “valor
+presente”.
+Con las cifras del ejemplo anterior, usted invierte
+100 dólares hoy a una tasa de interés de 10 por ciento
+anual (r  0.1). Después de un año, usted tiene 110 dólares, es decir, los 100 dólares originales más 10 dólares
+de intereses; después del segundo año usted tiene 121 dólares. En el segundo año ganó 10 dólares sobre sus
+100 dólares iniciales más 1 dólar sobre los 10 dólares
+de intereses que obtuvo en el primer año.
+El valor presente de una cantidad futura de dinero es
+la cantidad que, si se invirtiera hoy, crecería hasta ser
+tan grande como la cantidad futura con el interés que
+obtendría incluido.
+Compruebe que la fórmula anterior proporcione esta
+respuesta: $100  (1.1)2  $100  1.21  $121.
+Por lo tanto, el valor presente de una cantidad futura
+de dinero es menor que la cantidad futura. El cálculo
+mediante el cual una cantidad futura de dinero se
+convierte en un valor presente se conoce como
+descuento.
+Si usted mantiene invertidos sus 100 dólares durante
+n años, esta cantidad crecerá hasta convertirse en
+Cantidad después  Valor  (1  r)n.
+La manera más sencilla de comprender el descuento
+y el valor presente es considerar primero lo opuesto:
+cómo un valor presente crece hasta convertirse en una
+cantidad futura de dinero debido al Interés compuesto.
+de n años
+presente
+Con una tasa de interés de 10 por ciento anual,
+después de 7 años sus 100 dólares se habrán convertido
+en 195 dólares (n  7), casi el doble del valor presente
+de 100 dólares.
+Interés compuesto
+Al interés sobre una inversión inicial, más el interés
+sobre el interés que la inversión ganó anteriormente,
+se le conoce como interés compuesto. Gracias al interés
+compuesto, una cantidad presente de dinero (un valor
+presente) crece hasta convertirse en una cantidad futura
+mayor. La cantidad futura es igual a la cantidad presente
+(valor presente) más el interés que acumulará en el
+futuro, es decir,
+Descuento de una cantidad futura
+Hemos calculado las cantidades futuras dentro de un
+año, dos años, y n años a partir del valor presente y a
+una tasa de interés determinada. Para calcular el valor
+presente de estas cantidades futuras sólo se necesita
+trabajar a la inversa.
+Para calcular el valor presente de una cantidad que se
+recibirá dentro de un año, dividimos la cantidad futura
+entre (1  r).
+Cantidad 
+Valor
+ Ingreso por
+futura
+presente
+intereses.
+Es decir,
+El interés en el primer año es igual al valor presente
+multiplicado por la tasa de interés, r, por lo que
+Cantidad que se recibirá
+dentro de un año
+Cantidad después  Valor  (r  Valor presente).
+Valor presente 
+(1  r)
+de un año
+presente
+o
+Veamos si podemos utilizar la fórmula del valor
+presente para calcular el valor presente de 110 dólares
+dentro de un año cuando la tasa de interés es de 10 por
+Cantidad después  Valor  (1  r).
+de un año
+presente

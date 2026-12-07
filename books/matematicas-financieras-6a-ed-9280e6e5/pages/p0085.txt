@@ -1,0 +1,35 @@
+15 . Si 12 telares producen cierta cantidad de tela en 6 días. ¿Cuántos días
+se necesitarán para que 16 telares produzcan la misma cantidad de
+tela?
+16. Tres copiadoras imprimen 19 800 hojas en blanco y negro en 2 horas.
+¿Cuánto tiempo tardarán 4 copiadoras iguales a las anteriores en imprimir el mismo número de hojas?
+17. Se van a repartir 30 000 dólares entre dos personas, en forma inversamente proporcional al sueldo mensual de cada una. Si los sueldos
+mensuales son 4510 dólares y 5215 dólares, ¿cuánto le corresponde a
+cada una?
+18. Un despacho de contadores, a fin de incentivar a sus tres secretarias,
+les otorgó un bono en forma inversamente proporcional a los días faltados por cada una en el año. Sonia faltó 5 días en el año y recibió
+$8873.24; Liliana faltó 3 días y Yolanda recibió $6338.03. ¿Cuánto recibió Liliana y cuántas faltas tuvo Yolanda?
+19. Se va a repartir un premio de $500 000 entre el primero y el segundo lugar de un maratón internacional femenil, de forma inversamente
+proporcional al tiempo invertido en completar el recorrido. Si Claudia
+hizo un tiempo total de 3 horas 7 minutos, y Ana, 3 horas 13 minutos,
+¿cuánto dinero le corresponde a cada una?
+20. Tres hermanos reciben una herencia en forma inversamente proporcional a sus edades. Si las edades son 23, 25 y 28 años, y la herencia es
+de $5 000 000, ¿cuánto le corresponde a cada uno?
+3.3 Variación proporcional mixta
+Los casos de variación anteriormente estudiados comprenden solamente dos variables, relacionadas de manera directa o inversa. Sin embargo, existen problemas en los
+que aparecen más de dos variables y donde, con frecuencia, se combinan los tipos de
+variación.
+Un tipo de variación proporcional con más de dos variables es la variación conjunta.
+Se dice que una variable varía conjuntamente con dos o más variables si es directamente
+proporcional a su producto. Por ejemplo, si x varía conjuntamente con y, z y w, significa
+que x varía en forma directamente proporcional al producto de y, z y w, es decir, x  kyzw,
+en donde k es la constante de proporcionalidad.
+Si
+a
+kb
+c, entonces se dice que a varía conjuntamente con b y la raíz cuadrada de c.
+Ejemplo 3.11
+Supóngase que y varía conjuntamente con x y el cubo de z e inversamente con el
+cuadrado de w. Si y  8.75 cuando x  5, z  2 y w  4, calcule y si x  7, z   4
+y w  2.
+Matemáticas financieras

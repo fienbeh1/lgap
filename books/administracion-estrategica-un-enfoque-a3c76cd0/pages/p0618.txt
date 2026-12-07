@@ -1,0 +1,87 @@
+Sección A: Casos de negocios: Nacionales y globales
+C138
+un programa “fuera de línea” para PC permitía a los
+inversionistas hacer un análisis fundamental y técnico de
+los títulos. Para alentar a los clientes a usar el sistema,
+no se les cobraba un cargo adicional por hacerlo después
+de una cuota de suscripción de $99. En cambio, otros
+corredores de descuento con sistemas en línea basados
+en PC, como el de Quick and Riley (que tenía un servicio conocido como “Quick Way”) o el de Fidelity (cuyo
+servicio se llamaba “Fidelity Express”), cobraba a los
+usuarios entre 10 y 44 centavos el minuto por acceso en
+línea, dependiendo de la hora del día.8
+retirar su dinero mediante cheques o tarjetas de crédito.
+El sistema de Schwab, conocido como el Schwab One
+Account, se introdujo en 1982. Fue más allá que el de
+Merril al permitir a los corredores ejecutar pedidos al
+instante por medio del vínculo informático de Schwab
+con el piso de remates.
+En 1984, Schwab incursionó en el negocio de los
+fondos mutualistas, no los ofreció sin lanzar un mercado
+para fondos de este tipo, que permitía a los clientes invertir en unos 140 fondos mutualistas “sin carga” (es decir,
+sin comisión de ventas). Para 1990, el número de fondos
+en el mercado era de 400 y el total de activos involucrados superaba los $2 000 millones. Para las empresas
+de fondos mutualistas, mercado que ofrecía la posibilidad de distribución entre la base creciente de clientes de
+Schwab. Por su parte, Schwab retenía una pequeña parte
+de los ingresos que luían hacia las empresas de fondos
+mutualistas provenientes de los clientes de Schwab.
+La incursión pionera de Schwab a las operaciones en
+línea fue de muchas formas una evolución en la utilización de la tecnología por parte de la empresa. En 1979,
+Schwab gastó $2 millones, una cantidad equivalente al
+valor neto de la empresa en esa época, para comprar
+una computadora IBM System 360, más el software, que
+sobró de la cobertura a las elecciones de 1976 que realizó
+CBS. En ese tiempo, los corredores generaban y tenían
+que procesar cantidades masivas de documentos para
+ejecutar órdenes de compra y venta. La computadora dio
+a Schwab la capacidad que ningún otro corredor de la
+época tenía; tomar una orden de compra o venta que
+llegaba por teléfono, editarla en la pantalla de la computadora y enviarla para su procesamiento sin tener que
+generar papeleo. El software no sólo brindó una ejecución instantánea de los pedidos, también ofreció lo que
+para entonces eran soisticados controles de calidad, pues
+veriicaban la cuenta del cliente para ver si tenía fondos
+disponibles antes de ejecutar una transacción. Como
+consecuencia de este sistema, Schwab pudo reducir de
+una manera muy importante sus costos, al sacar el papel
+del sistema. Además, la tasa de cancelaciones y refacturaciones, una medida de la precisión de las transacciones, disminuyó de un promedio de 4% a 0.1%.9 Schwab
+pronto se dio cuenta de que podía manejar el doble del
+volumen de transacciones que los demás corredores, a
+un costo más bajo y con una precisión mucho mayor.
+En menos de dos años, todos los demás corredores en
+la nación habían desarrollado sistemas similares, pero la
+primera inversión de Schwab le había dado una ventaja
+y fortaleció la conianza de la empresa en el valor de la
+tecnología para reducir costos y facultar a los clientes.
+En 1986, Schwab realizó una repentina maniobra
+para eliminar las cuotas de la administración de cuentas personales de retiro (IRA, por sus siglas en inglés).
+Las IRA permitían a los clientes depositar dinero en una
+cuenta libre de impuestos hasta su retiro. La legislación
+que establecía las IRA se aprobó en 1982 por el Congreso. En esa época, las estimaciones sugieren que las
+IRA podían atraer hasta $50 000 millones en activos en
+menos de 10 años. Pero en realidad, esta cifra resultó ser
+de $725 000 millones.
+En un principio, Schwab siguió la práctica de la
+industria y cobró una pequeña cuota sobre cada IRA.
+Para 1986, estas cuotas ascendían a $9 millones al año,
+una cantidad nada despreciable para Schwab en aquellos días. Después de estudiar la cuestión, él mismo pidió
+que se suprimiera la cuota al comentar que “Es una
+molestia, la recuperaremos”.10 Y tenía razón; la IRA sin
+cuota anual superó de inmediato las proyecciones más
+optimistas de la empresa.
+A pesar de las innovaciones tecnológicas y de productos, para 1983, Schwab necesitaba capital para inanciar
+su expansión. Para recabar fondos, vendió la empresa
+a Bank of America por $55 millones en acciones y un
+asiento en el consejo de administración del banco. El
+matrimonio no duró mucho. Para 1987, el banco estaba
+agobiado por las pérdidas de préstamos y Schwab con
+su espíritu emprendedor, estaba frustrado por las regulaciones bancarias que coartaban sus deseos de introducir
+nuevos productos. Mediante una mezcla de préstamos, su
+dinero y las contribuciones de otros directivos, Schwab
+permitió la compra de la empresa por parte de los directivos por $324 millones en efectivo y valores.
+Para 1982, la tecnología de Schwab era muy superior
+a la que utilizaban la mayoría de los corredores de servicios integrales. Fue este compromiso con la tecnología lo
+que le permitió ofrecer un producto similar en concepto
+de la cuenta de administración de efectivo (CMA, por
+sus siglas en inglés), que se introdujo en 1980. La cuenta
+CMA transiere automáticamente el efectivo inactivo a
+fondos del mercado de dinero y permite a los clientes

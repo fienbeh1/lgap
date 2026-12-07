@@ -1,0 +1,162 @@
+b)
+11.
+Trazo de probabilidad para asistencia
+Pareja
+Diferencia
+Rango
+normal
+Media
+2.448
+Desv. Est. 0.6983
+N
+AD
+0.602
+Valor p
+0.108
+120
+70
+Porcentaje
+Sumas: 4, 24. Por lo tanto, T  4 (la menor de las dos
+sumas). Del apéndice B.7, nivel de significancia de 0.05, n  7,
+el valor crítico es 3. Como T de 4 > 3, no rechace H0 (prueba de
+una cola). No hay diferencia entre los pies cuadrados. Las
+parejas de profesionales no viven en casas más grandes.
+13.
+a)
+H0: La producción de los dos sistemas es la misma.
+H1: La producción utilizando el método de Mump es mayor.
+b)
+Se rechaza H0 si T ≤ 21, n  13.
+c)
+Los cálculos de los primeros tres empleados son:
+1.0
+1.5
+2.0
+3.5
+4.5
+Asistencia
+2.5
+3.0
+4.0
+Trazo de probabilidad para salario
+normal
+Media
+88.51
+Desv. est. 33.90
+N
+AD
+0.774
+Valor p
+0.039
+Empleado
+Edad
+Mump
+d
+Rango
+R
+R 
+A
+B
+12.5
+12.5
+C
+1
+Porcentaje
+La suma de los rangos negativos es 6.5. Como 6.5 es menor
+que 21, se rechaza H0. La producción empleando el método de
+Mump es mayor.
+15.
+H0: Las distribuciones son iguales. H1: Las distribuciones no son
+iguales. Rechace H0 si z < 1.96 o bien z > 1.96.
+Salario
+A
+B
+Calificación
+Rango
+Calificación Rango
+El valor p del salario es 0.039, que es menor a 0.05.
+Rechace la hipótesis nula. Los salarios no siguen una
+distribución normal. Sin embargo, el valor p de asistencia es
+0.108, que es mayor a 0.05. No rechace la hipótesis nula. La
+asistencia podría no seguir una distribución normal.
+10.5
+10.5
+CAPÍTULO 18
+1. a)
+Si el número de pulsos (éxitos) en la muestra es 9 o mayor,
+rechace H0.
+b)
+Rechace H0 debido a que la probabilidad acumulada asociada
+con nueve o más éxitos (0.073) no sobrepasa el nivel de
+significancia (0.10)
+3. a)
+b)
+Se rechaza H0 si hay nueve o más signos de más. Un “”
+representa una pérdida.
+c)
+Rechace H0. Es un programa eficaz, ya que hubo 9 personas
+que bajaron de peso.
+5. a)
+(No hay cambio de peso).
+86.5
+49.5
+A
+86.5  8(8  8  1)
+n  10
+ 7 .50;
+H1:
+  .50;
+H0:
+z 
+ 1.943
+8(8)(8  8  1)
+No se rechaza H0. No hay diferencia en las dos poblaciones.
+17.
+H0: Las distribuciones son iguales. H1: La distribución del campus
+es a la derecha. Rechace H0 si z > 1.65.
+  .50
+H0:
+.50145
+ 2.68
+ 7 .50
+H1:
+(Hay una pérdida de peso).
+b)
+Rechace H0 si z > 1.65
+Campus
+En línea
+z  (32  .50)  .50(45)
+Edad
+Rango
+Edad
+Rango
+c)
+16.5
+16.5
+9.5
+9.5
+16.5
+16.5
+94.5
+d)
+Rechace H0. El programa de pérdida de peso es eficaz.
+7.
+Se rechaza H0 si z > 2.05.
+ 7 .50.
+H1:
+  .50,
+H0:
+z  42.5  40.5
+4.5
+ .44
+Como 0.44 < 2.05, no rechace H0. No hay preferencia.
+9. a)
+H0: Mediana ≤ $81,500; H1: Mediana > $81 500
+b)
+Se rechaza H0 si z > 1.65
+z  170  .50  100
+7.07
+ 9.83
+c)
+Se rechaza H0. El ingreso mediano es mayor que $81 500.
+158.5

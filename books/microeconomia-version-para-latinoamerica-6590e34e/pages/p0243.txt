@@ -1,0 +1,102 @@
+La ecuación de presupuesto
+Podemos describir la línea de presupuesto utilizando
+una ecuación de presupuesto. La ecuación de presupuesto
+comienza con el hecho de que
+Gasto 5 Ingreso.
+El gasto es igual a la suma del precio de cada bien multiplicado por la cantidad adquirida del mismo. En el caso
+de Alicia,
+Gasto 5 (Precio por paquete de refrescos 3 Cantidad
+de refrescos) 1 (Precio por película 3 Cantidad de
+películas).
+El precio de un paquete de refrescos se representa
+como PR, la cantidad de refrescos como QR, el precio
+de una película como PP, la cantidad de películas como
+QP, y el ingreso como Y. Ahora podemos escribir la
+ecuación de presupuesto de Alicia como
+PRQR 1 PPQP 5 Y.
+O bien, empleando los precios que Alicia debe pagar,
+4 dólares por paquete de refrescos y 8 dólares por película, y su ingreso, 40 dólares, obtenemos
+$4QR 1 $8QP 5 $40.
+Alicia puede elegir cualquier cantidad de refrescos
+(QR) y de películas (QP) que satisfagan esta ecuación.
+Para encontrar la relación entre estas cantidades, divida
+ambos miembros de la ecuación entre el precio de los
+refrescos (PR) para obtener:
+QR + PP
+* QP = Y
+PR
+.
+PR
+Ahora reste el término PP/PR 3 QP en ambos lados
+de la ecuación para obtener:
+- PP
+QR = Y
+* QP.
+PR
+PR
+En el caso de Alicia, el ingreso (Y ) es de 40 dólares,
+el precio de una película (PP) es de 8 dólares, y el precio
+de los refrescos (PR) es de 4 dólares por paquete. Así que
+Alicia debe elegir las cantidades de películas y refrescos
+para cumplir la ecuación
+QR = $40
+$4 - $8
+$4 * QP,
+o
+QR 5 10 2 2QP.
+Para interpretar la ecuación, revise la línea de presupuesto de la figura 9.1 y compruebe que la ecuación dé
+por resultado dicha línea de presupuesto. Primero determine QP igual a cero. La ecuación de presupuesto nos
+indica que QR, la cantidad de refrescos, es igual a Y/PR,
+es decir, 10 paquetes. Esta combinación de QP y QR es
+la que se muestra en el renglón A de la tabla en la figura
+9.1. Luego determine QP igual a 5. QR ahora es igual a
+cero (renglón F de la tabla). Compruebe que los demás
+renglones se puedan resolver de la misma manera.
+Posibilidades de consumo
+En la ecuación de presupuesto, dos de las variables son
+elegidas por la familia, QP y QR, y las otras dos, Y/PR y
+PP/PR las debe dar por sentadas. Analicemos con más
+detalle estas variables.
+Ingreso real El ingreso real de una familia es su ingreso
+expresado como la cantidad de bienes que puede comprar con él. En términos de refrescos, el ingreso real de
+Alicia es Y/PR. Esta cantidad es el número máximo
+de paquetes de refrescos que puede comprar, y es igual
+a su ingreso monetario dividido entre el precio de los
+refrescos. El ingreso de Alicia es de 40 dólares y el precio
+de los refrescos es de 4 dólares por paquete, así que su
+ingreso real en términos de refrescos es de 10 paquetes,
+lo cual se muestra en la figura 9.1 como el punto en que
+la línea de presupuesto se entrecruza con el eje de las y.
+Precio relativo Un precio relativo es el precio de un bien
+dividido entre el precio de otro. En la ecuación presupuestaria de Alicia, la variable PP/PR representa el precio
+relativo de una película en términos de refrescos. Para
+Alicia, PP es igual a 8 dólares por una película y PR es
+igual a 4 dólares por un paquete de refrescos, así que
+PP/PR es igual a 2 paquetes de refrescos por película.
+Es decir, para ver una película más, Alicia debe renunciar a 2 paquetes de refrescos.
+Acabamos de calcular el costo de oportunidad de una
+película para Alicia. Recuerde que el costo de oportunidad de una acción es la mejor alternativa a la que se renuncia. En el caso de Alicia, para ver una película más al
+mes, debe renunciar a 2 paquetes de refrescos. También
+se calculó el costo de oportunidad de los refrescos. Para
+que Alicia pueda consumir 2 paquetes más de refrescos
+al mes, debe renunciar a ver una película. Así que su
+costo de oportunidad por 2 refrescos es una película.
+El precio relativo de una película en términos de refrescos constituye la magnitud de la pendiente de la línea
+de presupuesto de Alicia. Para calcular la pendiente de
+una línea de presupuesto, recuerde la fórmula de la pendiente (vea el apéndice del capítulo 1): la pendiente es
+igual al cambio en la variable medida en el eje de las y
+entre el cambio en la variable medida en el eje de las x
+conforme nos movemos a lo largo de la línea. En el caso
+de Alicia (figura 9.1), la variable medida en el eje de
+las y es la cantidad de refrescos y la variable medida en
+el eje de las x es la cantidad de películas. Si seguimos la
+línea de presupuesto de Alicia, a medida que la cantidad de refrescos disminuye de 10 a 0 paquetes, la cantidad de películas aumenta de 0 a 5. Por lo tanto, la
+magnitud de la pendiente de la línea de presupuesto
+es igual a 10 paquetes de refrescos divididos entre 5 películas; es decir, 2 paquetes de refrescos por película.
+La magnitud de esta pendiente es exactamente la misma
+que el precio relativo que acabamos de calcular. También
+es el costo de oportunidad de una película.
+Un cambio en los precios Cuando los precios cambian,
+la línea de presupuesto también lo hace. Cuando todos
+los demás factores permanecen igual, cuanto más bajo
+sea el precio del bien medido en el eje horizontal, más

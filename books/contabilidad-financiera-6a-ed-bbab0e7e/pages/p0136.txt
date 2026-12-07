@@ -1,0 +1,105 @@
+Registro en el diario general
+(continuación)
+Servi-Mant, S.A.
+Nombre: gasto por productos químicos
+Cuenta núm. 5020-5
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+5 D-5
+$10 000
+$10 000
+Saldo ajustado
+10 000
+Servi-Mant, S.A.
+Nombre: gasto por depreciación de equipo de transporte
+Cuenta núm. 5020-13
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+6 D-5
+$3 750
+$3 750
+Saldo ajustado
+3 750
+Servi-Mant, S.A.
+Nombre: gasto por materiales de ofi cina
+Cuenta núm. 5030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+4 D-5
+$500
+$500
+Saldo ajustado
+Servi-Mant, S.A.
+Nombre: gasto por renta
+Cuenta núm. 5030-4
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+2 D-4
+$10 000
+$10 000
+Saldo ajustado
+10 000
+Servi-Mant, S.A.
+Nombre: gasto por depreciación de mobiliario y equipo de ofi cina
+Cuenta núm. 5030-12
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+7 D-5
+$1 500
+$1 500
+Saldo ajustado
+1 500
+Servi-Mant, S.A.
+Nombre: gasto por intereses
+Cuenta núm. 5040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+3 D-4
+$200
+$200
+Saldo ajustado
+Balanza de comprobación ajustada
+Después de obtener los saldos ajustados de cada cuenta del mayor general se elabora la balanza de comprobación ajustada, lo anterior se hace vaciando los saldos de cada cuenta.
+Servi-Mant, S.A.
+Balanza de comprobación ajustada
+Al 31 de mayo de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+74 800
+1030-1
+Clientes
+100 000
+1040-1
+Materiales de ofi cina
+4 500
+1040-2
+Productos químicos
+53 000
+(continúa)

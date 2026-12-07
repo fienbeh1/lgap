@@ -1,0 +1,149 @@
+8.2 Métodos de muestreo
+Número de
+identificación
+Nombre
+Dirección
+Tipo
+Número de
+identificación
+Nombre
+Dirección
+Tipo
+Drake Center Rehab—
+151 W. Galbraith Road
+E
+Long Term
+Cincinnati, Ohio 45216
+No. Kentucky Rehab
+201 Medical Village
+E
+Hospital—Short Term
+Edgewood, Kentucky
+Shriners Burns
+3229 Burnet Avenue
+E
+Institute
+Cincinnati, Ohio 45229
+VA Medical Center
+3200 Vine
+E
+Cincinnati, Ohio 45220
+St. Luke’s Hospital
+85 North Grand Avenue
+M/Q
+East
+Ft.Thomas, Kentucky 41042
+Care Unit Hospital
+3156 Glenmore Avenue
+E
+Cincinnati, Ohio 45211
+Emerson Behavioral
+2446 Kipling Avenue
+E
+Science
+Cincinnati, Ohio 45239
+Pauline Warfield
+1101 Summit Road
+E
+Lewis Center for
+Cincinnati, Ohio 45237
+Psychiatric Treat.
+Children’s Psychiatric
+502 Farrell Drive
+E
+No. Kentucky
+Covington, Kentucky 41011
+c) Una muestra debe incluir cada quinto establecimiento. Se selecciona 02 como punto de partida. ¿Qué hospitales se incluirán en la muestra?
+d ) Una muestra consta de cuatro hospitales médicos o quirúrgicos y un hospital de especialidades. Seleccione una muestra adecuada.
+3.
+A continuación aparece una lista de los 35 miembros de la Metro Toledo Automobile Dealers
+Association. Se desea calcular el ingreso medio de los departamentos de servicios de los distribuidores.
+Número de
+Número de
+Número de
+identificación
+Distribuidor
+identificación
+Distribuidor
+identificación
+Distribuidor
+Dave White Acura
+Thayer Chevrolet/Toyota
+Kistler Ford, Inc.
+Autofair Nissan
+Spurgeon Chevrolet Motor Sales, Inc.
+Lexus of Toledo
+Autofair Toyota-Suzuki
+Dunn Chevrolet
+Mathews Ford Oregon, Inc.
+George Ball’s Buick GMC Truck
+Don Scott Chevrolet-Pontiac
+Northtowne Chevrolet
+Yark Automotive Group
+Dave White Chevrolet Co.
+Quality Ford Sales, Inc.
+Bob Schmidt Chevrolet
+Dick Wilson Pontiac
+Rouen Chrysler Jeep Eagle
+Bowling Green Lincoln Mercury
+Doyle Pontiac Buick
+Saturn of Toledo
+Jeep Eagle
+Franklin Park Lincoln Mercury
+Ed Schmidt Pontiac Jeep Eagle
+Brondes Ford
+Genoa Motors
+Southside Lincoln Mercury
+Brown Honda
+Great Lakes Ford Nissan
+Valiton Chrysler
+Brown Mazda
+Grogan Towne Chrysler
+Vin Divers
+Charlie’s Dodge
+Hatfield Motor Sales
+Whitman Ford
+a) Seleccione una muestra aleatoria de cinco distribuidores. Los números aleatorios son: 05, 20,
+59, 21, 31, 28, 49, 38, 66, 08, 29 y 02. ¿Qué distribuidores se van a incluir en la muestra?
+b) Utilice la tabla de números aleatorios para seleccionar su propia muestra de cinco distribuidores.
+c) Una muestra constará de cada séptimo distribuidor. El número 04 se selecciona como punto
+de partida. ¿Qué distribuidores se incluyen en la muestra?
+4.
+En seguida se enumera a los 27 agentes de seguros de Nationwide Insurance en el área metropolitana de Toledo, Ohio. Se desea calcular el promedio de años que han laborado en Nationwide.
+Número de
+Número de
+Número de
+identificación
+Agente
+identificación
+Agente
+identificación
+Agente
+Bly Scott 3332 W Laskey Rd
+Heini Bernie 7110 W Centra
+Riker Craig 2621 N Reynolds Rd
+Coyle Mike 5432 W Central Av
+Hinckley Dave
+Schwab Dave 572 W Dussel Dr
+Denker Brett 7445 Airport Hwy
+14 N Holland Sylvania Rd
+Seibert John H 201 S Main
+Denker Rollie 7445 Airport Hwy
+Joehlin Bob 3358 Navarre Av
+Smithers Bob 229 Superior St
+Farley Ron 1837 W Alexis Rd
+Keisser David 3030 W Sylvania Av
+Smithers Jerry 229 Superior St
+George Mark 7247 W Central Av
+Keisser Keith 5902 Sylvania Av
+Wright Steve 105 S Third St
+Gibellato Carlo 6616 Monroe St
+Lawrence Grant 342 W Dussel Dr
+Wood Tom 112 Louisiana Av
+Glemser Cathy 5602 Woodville Rd
+Miller Ken 2427 Woodville Rd
+Yoder Scott 6 Willoughby Av
+Green Mike 4149 Holland Sylvania Rd
+O’Donnell Jim 7247 W Central Av
+Harris Ev 2026 Albon Rd
+Priest Harvey 5113 N Summit St

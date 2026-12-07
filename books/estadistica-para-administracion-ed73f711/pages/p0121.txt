@@ -1,0 +1,83 @@
+Medidas de dispersión o de variabilidad
+3. Calcular la media de las desviaciones cuyo resultado es la desviación absoluta promedio.
+3.7
+2.7
+0.7
+0.3
+1.3
+2.2
+2.3
+3.3
+1.9
+DAP 5
+Si la distribución de estos datos es normal y simétrica, entonces 68% de las observaciones
+queda comprendida entre [X 2 DAP] y [X 1 DAP], es decir, entre 4.8 y 8.6. Prácticamente, en
+este conjunto, 5 de 10 datos (50%) quedan comprendidos en este intervalo, por lo que no hay
+una dispersión muy grande de los datos alrededor de la media aritmética.
+Observe que el cálculo de la desviación absoluta promedio involucra a todos y cada uno de
+los datos del conjunto en estudio, al ponderar por igual a cada elemento y al indicar a qué
+distancia de la media (o mediana) se encuentra en promedio de cada observación.
+Cuando los datos están en una tabla de distribución de frecuencias, la desviación absoluta
+promedio se calcula mediante la relación siguiente:
+k
+∑
+∑
+( )
+( )
+k
+f
+x
+X
+f
+d
+i
+i
+i
+i
+i
+i
+(2.23)
+DAP
+n
+n
+donde:
+xi 5 marca de clase del intervalo i.
+X 5 media.
+ƒi 5 frecuencia absoluta del intervalo i.
+n 5 número total de datos en la tabla.
+Cálculo de la desviación absoluta promedio de datos
+no agrupados en Excel
+Este cálculo se obtiene mediante la función:
+5DESVPROM(rango de datos)
+Si el conjunto de datos del ejemplo 35 se captura en una hoja electrónica en las celdas C4 a C13,
+la desviación absoluta promedio puede calcularse en la celda F5 como 5DESVPROM(C4:C13),
+cuyo resultado es: 1.9.
+EJEMPLO 36
+Varianza
+Esta es un estadístico que se define como el promedio de las desviaciones con respecto a la media,
+elevadas al cuadrado, y es similar a la desviación absoluta promedio; sin embargo, en este caso se
+elimina el uso del valor absoluto y se reemplaza por otra alternativa matemática que consiste en
+elevar al cuadrado todas las desviaciones, esto da como resultado que todas estas sean ahora positivas, lo que evita el uso del valor absoluto. Cuando se utiliza la varianza como medida de variabilidad, resulta que el promedio obtenido de las desviaciones elevadas al cuadrado siempre serán
+unidades cuadradas. Así, si el conjunto de datos está medido en kilogramos, la varianza de estos se
+medirá en kilogramos al cuadrado (kg2); si es en años, la varianza se medirá en años al cuadrado.
+La varianza se simboliza matemáticamente con la letra griega s2 (sigma al cuadrado) para la
+población, y s2 para el caso de una muestra.
+Matemáticamente, la varianza se calcula para una muestra mediante la relación siguiente:
+n
+∑
+∑
+(
+)
+( )
+n
+x
+X
+d
+i
+i
+i
+i
+s
+(2.24)
+n
+n

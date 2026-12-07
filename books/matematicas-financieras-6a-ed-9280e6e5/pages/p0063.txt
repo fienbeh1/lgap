@@ -1,0 +1,36 @@
+Solución
+Considerando que el costo sea una cantidad cualquiera, por ejemplo, $100, entonces:
+Utilidad bruta  60% de 100  60
+Precio de venta  100  60  160
+Si x  porcentaje basado en el precio de venta, entonces:
+Utilidad bruta  160x
+Por lo tanto,
+Costo  utilidad bruta  precio de venta
+100  160x  160
+=
+−
+=
+=
+x
+0.375
+37.5%
+■
+Uso de la calculadora financiera HP 17bII
+El menú ALZ%C consta de las siguientes variables:
+COSTO: Costo del bien o servicio.
+PRCIO: Precio.
+A%COS: Alza como un porcentaje del costo.
+Este menú permite obtener el precio de venta de un artículo o servicio como un
+porcentaje del costo.
+Ejemplo 1
+Resuelva el ejemplo 2.11 mediante la calculadora financiera.
+Solución
+1.16
+Resultado: 2642.48
+Al multiplicar el precio por 1.16, se está incrementando dicho precio en un 16%.
+El menú ALZ%P consta de las variables:
+COSTO: Costo del bien o servicio.
+PRCIO: Precio.
+A%PRE: Alza como un porcentaje del precio de venta.
+Este menú permite obtener el precio de venta de un bien o servicio como un porcentaje del precio de venta.
+Matemáticas financieras

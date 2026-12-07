@@ -1,0 +1,58 @@
+Bajas de activos fi jos
+El valor en libros representa el valor de un activo en los registros contables de
+la compañía, no el valor de mercado. A continuación se presentan tres ejemplos que
+muestran los registros contables para dar de baja la máquina de los registros contables
+de la compañía.
+Valor en libros
+Representa el valor de un activo en los
+registros contables de la compañía, no
+el valor de mercado.
+1. Venta del activo a su valor en libros
+Se vende la máquina en $475 000, al contado.
+Primero se compara el importe recibido por la máquina con el valor en libros para determinar si se
+produce ganancia o pérdida por la venta del activo.
+Efectivo recibido – valor en libros = ganancia o pérdida
+$475 000 – $475 000 = 0
+Posteriormente se prepara el asiento de diario para registrar el efectivo recibido, dar de baja el costo
+de la máquina y su respectiva depreciación, y reconocer la ganancia o pérdida por la venta del activo:
+Fecha
+Detalle
+Debe
+Haber
+Marzo 26, 2021
+Bancos
+$475 000
+Depreciación acumulada máquina
+1 025 000
+Máquina
+$1 500 000
+Para registrar la venta de activo fi jo.
+En este caso no se registra ganancia o pérdida por la venta de activos debido a que el activo se
+vendió a su valor en libros.
+2. Venta del activo a un precio mayor
+a su valor en libros
+Se vende la máquina en $500 000 al contado.
+Efectivo recibido – valor en libros = ganancia por venta de activo
+$500 000 – $475 000 = $25 000
+Registro del asiento de diario y reconocimiento de la ganancia por la venta de la máquina:
+Fecha
+Detalle
+Debe
+Haber
+Marzo 20, 2021
+Bancos
+$500 000
+Depreciación acumulada máquina
+1 025 000
+Máquina
+$1 500 000
+Ganancia en venta de activo fi jo
+25 000
+Para registrar la venta de activo fi jo y reconocer la ganancia correspondiente.
+La cuenta ganancia en venta de activos se clasifi ca en la sección otros ingresos y se presenta al fi nal
+del estado de resultados, después de la sección utilidad neta de operación.
+3. Venta del activo a un precio menor
+a su valor en libros
+La máquina se vende en $375 000, al contado.
+Efectivo recibido – Valor en libros = Pérdida por venta de activo
+$375 000 – $475 000 = $100 000

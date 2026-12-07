@@ -1,0 +1,124 @@
+Ejemplo 9.15
+Obtenga el valor futuro de la siguiente serie de gradiente.
+15 000
+25 000
+30 000
+10 000
+10 000
+10 000
+20 000
+F
+7 meses
+i = 18% anual capitalizable cada mes
+Solución
+En este caso, el inicio de la serie de gradiente se encuentra al final del período 2, y los
+pagos de $10 000 que se encuentran al final de los períodos 1 y 2 forman una anualidad vencida. Por lo tanto, el problema se resuelve en dos partes.
+Parte 1. Cálculo del valor futuro de la anualidad ordinaria.
+⎡
+⎤
+0.18
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+=
+0.18
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+F
+10 000
+0.18
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+F
+$21 707.27
+Parte 2. Cálculo del valor futuro de la serie de gradiente. Observe que el gradiente
+es de $5000.
+⎡
+⎤
+0.18
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎠
+⎟⎟
+−
+−
+⎡
+⎤
+=
+0.18
+(5)(0.18)
+5 000
++
+⎛
+⎞
+⎢⎢⎢
+⎥⎥⎥
+⎝
+⎜⎜
+F
+10 000
++ ⎛
+0.18
+⎞
+⎛
+0.18
+⎞
+⎣
+⎦
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+F
+$102 278.31
+Por lo tanto,
+=
++
+=
+F
+F
+F
+$123 985.58
+■
+Ejemplo 9.16
+Sergio desea comprar una casa que tiene un precio de contado de $1 250 000. Si paga
+$250 000 de enganche y el resto lo va a pagar mediante abonos mensuales durante
+10 años, ¿cuál debe ser el valor del primer pago o abono si cada uno de los pagos siguientes se va a incrementar en $200? ¿Cuál será el valor del último pago? La tasa de
+interés es del 1% mensual capitalizable cada mes.
+Solución
+El gradiente aritmético es $200 y el valor presente de la deuda es el precio de contado
+menos el enganche, esto es
+P  1 250 000  250 000  $1 000 000
+Otras anualidades

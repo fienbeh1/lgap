@@ -1,0 +1,93 @@
+xx
+Contenido
+Capítulo
+9 Estimación e intervalos
+de confianza
+9.1 Introducción
+9.2 Estimadores puntuales e intervalos de confianza
+de una media
+9.3 Intervalos de confianza de una media
+poblacional
+Desviación estándar de la población
+conocida ()
+Simulación por computadora
+Ejercicios
+Desviación estándar poblacional 
+desconocida
+Ejercicios
+9.4 Intervalo de confianza
+de una proporción
+Ejercicios
+9.5 Elección del tamaño adecuado
+de una muestra
+Tamaño de la muestra para calcular una media
+poblacional
+Tamaño de la muestra para calcular la proporción
+de una población
+Ejercicios
+9.6 Factor de corrección de una población
+finita
+Ejercicios
+Resumen del capítulo
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Repaso de los capítulos 8 y 9
+Glosario
+Problemas
+Caso
+Test de práctica
+Capítulo
+10 Pruebas de hipótesis
+de una muestra
+10.1 Introducción
+10.2 ¿Qué es una hipótesis?
+10.3 ¿Qué es la prueba de hipótesis?
+10.4 Procedimiento de cinco pasos para probar
+una hipótesis
+Paso 1: Se establece la hipótesis nula (H0)
+y la hipótesis alternativa (H1)
+Paso 2: Se selecciona un nivel de significancia
+Paso 3: Se selecciona el estadístico de prueba
+Paso 4: Se formula la regla de decisión
+Paso 5: Se toma una decisión
+10.5 Pruebas de significancia de una
+y dos colas
+10.6 Pruebas de la media de una población: se
+conoce la desviación estándar poblacional
+Prueba de dos colas
+Prueba de una cola
+10.7 Valor p en la prueba de hipótesis
+Ejercicios
+10.8 Prueba de la media poblacional: desviación
+estándar de la población desconocida
+Ejercicios
+Solución con software
+Ejercicios
+10.9 Pruebas relacionadas con proporciones
+Ejercicios
+10.10 Error tipo II
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+11 Pruebas de hipótesis
+de dos muestras
+11.1 Introducción
+11.2 Pruebas de hipótesis de dos muestras:
+muestras independientes
+Ejercicios
+11.3 Prueba de proporciones de dos muestras
+Ejercicios
+11.4 Comparación de medias poblacionales
+con desviaciones estándares desconocidas
+Desviaciones estándares poblacionales
+iguales
+Ejercicios
+Medias poblacionales con desviaciones estándares
+desiguales

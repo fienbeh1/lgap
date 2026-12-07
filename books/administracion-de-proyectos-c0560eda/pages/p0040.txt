@@ -1,0 +1,32 @@
+16 Administración de proyectos
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos de producción
+El proyecto trata sobre la mejora de los procesos de producción de Plásticos decorativos, empresa industrial que produce globos para fi estas. El proyecto considera la producción en su contexto, relacionada con compras y ventas, pero
+el énfasis se pone en:
+Producción-inventario de producto terminado
+Mantenimiento preventivo y correctivo
+•
+•
+La empresa ha contratado un despacho de consultores para que realice el trabajo en colaboración con su personal.
+Las tecnologías relativas al proceso de consultoría que se aplicarán durante el proyecto son principalmente las
+siguientes:
+Modelado de los procesos por medio de técnicas IDEF (Integration defi nition for activity modeling).
+•
+Métodos de consultoría y de mejora de procesos
+Método de administración de proyectos: PMI
+Enfoque por procesos para modelar y entender la empresa
+Técnica de GQM2 (Goal-question-metrics) para determinar los indicadores de medición del desempeño de cada
+proceso
+•
+•
+•
+•
+Computadora de escritorio
+Software aplicativo: para administrar el proyecto, MS Project, WBS Chart Pro, Pert Chart Expert; para modelar los
+procesos, MS Visio, MS Word.
+•
+•
+Norma CONOCER de consultoría general
+•
+Adicionalmente a éstas, en el proyecto se incluirán otras tecnologías, como son las correspondientes al paquete tecnológico propio del proceso de producción.
+2 Gladys M. Mercier, Carnegie Mellon University, 2000.

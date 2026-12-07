@@ -1,0 +1,99 @@
+16.10 El estadístico de Durbin-Watson
+los residuos se retrasan un periodo. En la columna G se determina la diferencia entre el residuo actual y el anterior, y se la eleva al cuadrado. Con los valores del software:
+(et  et1)2  (e2  e21)2  [2.0763  (0.9237)]2  (3.0000)2  9.0000
+El resto de los valores de la columna G se determina de igual forma. Los valores de la columna H son los cuadrados de los valores de la columna E.
+(e1)2  (0.9237)2  0.8531
+Para encontrar el valor de d necesita las sumas de las columnas G y H. Estas sumas están
+resaltadas en color amarillo en la hoja de cálculo.
+n
+(et  et1)2
+a
+ 2338.583
+t2
+2744.269  0.8522
+d 
+n
+(et)2
+a
+t1
+Ahora, para responder la pregunta respecto de si la autocorrelación es significativa, las hipótesis nula y alternativa se formulan como sigue.
+H0: Sin correlación residual
+H1: Correlación residual positiva
+El valor crítico de d aparece en el apéndice B.10, del cual una parte se muestra a continuación. Hay una variable independiente, por lo que k  1, el nivel de significancia es 0.05 y el
+tamaño de la muestra, 20. En la tabla 0.05, ahora hay que desplazarse a la columna de k  1
+y la fila de 20. Los valores reportados son dl  1.20 y du  1.41. Se rechaza la hipótesis nula
+si d 
+ 1.20 y no se rechaza si d 1.41. No hay una conclusión si d se encuentra entre 1.20 y
+1.41.
+n
+k
+du
+dl
+u
+d
+dl
+1.08
+1.36
+0.95
+1.54
+1.10
+1.37
+0.98
+1.54
+1.13
+1.38
+1.02
+1.54
+1.16
+1.39
+1.05
+1.53
+1.18
+1.40
+1.08
+1.53
+1.20
+1.41
+1.10
+1.54
+1.22
+1.42
+1.13
+1.54
+1.24
+1.43
+1.15
+1.54
+1.26
+1.44
+1.17
+1.54
+1.27
+1.45
+1.19
+1.55
+1.29
+1.45
+1.21
+1.55
+Autocorrelación
+positiva
+Indeterminada
+Sin
+autocorrelación
+d
+du
+dl
+Ho
+Se acepta
+No concluyente
+Rechace Ho
+0.85
+1.20
+1.41
+Puesto que el valor calculado de d es 0.8522, que es menor que dl, rechace la hipótesis nula
+y acepte la hipótesis alternativa. Se concluye que los residuos están autocorrelacionados. Se
+violó una de las suposiciones de regresión. ¿Qué hacer? La existencia de autocorrelación en
+general significa que el modelo de regresión no se especificó de manera correcta. Es probable que necesite agregar una o más variables independientes que tengan algunos efectos en
+el orden del tiempo sobre la variable dependiente. La variable independiente más simple que
+aún se debe agregar es una que represente los periodos.

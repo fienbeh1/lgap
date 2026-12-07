@@ -1,0 +1,195 @@
+Ejercicios del capítulo
+Estado/región
+Membresía
+Maine
+Minnesota, Dakotas
+Missouri, Kansas
+Mississippi
+Nebraska
+North Carolina
+Nevada
+New Jersey, Bermuda
+Alaska, Idaho, Montana,
+Oregon, Washington
+New York
+Ohio
+Oklahoma
+Arkansas
+Estado/región
+Membresía
+California
+1 165
+New Mexico
+Pennsylvania
+Rhode Island
+Colorado
+South Carolina
+Texas
+1 026
+Tennessee
+Utah
+Virginia
+Vermont,
+New Hampshire
+Wisconsin
+West Virginia
+Utilice un software estadístico para responder las siguientes preguntas.
+a) Encuentre la media, la mediana y la desviación estándar del número de miembros por componente.
+b) Ubique el coeficiente de sesgo mediante el software. ¿Cuál es su conclusión con respecto a la
+forma de la distribución del tamaño del componente?
+c) Determine el primer y tercer cuartiles. No utilice el método descrito por Excel.
+d) Desarrolle un diagrama de caja. ¿Hay datos atípicos? ¿Cuáles componentes son atípicos?
+¿Cuáles son los límites de los componentes atípicos?
+37. McGivern Jewelers se ubica en Levis Square Mall, al sur de Toledo, Ohio. Recientemente publicó
+un anuncio en el periódico local en el que indicaba la forma, el tamaño, el precio y el grado de corte
+de 33 de sus diamantes en existencia. La información se muestra a continuación.
+Forma
+Tamaño (quilates)
+Precio
+Grado de corte
+Forma
+Tamaño (quilates)
+Precio
+Grado de corte
+Princesa
+5.03
+$44 312
+Corte ideal
+Redonda
+0.77
+$2 828
+Corte ultraideal
+Redonda
+2.35
+20 413
+Corte perfeccionado
+Oval
+0.76
+3 808
+Corte perfeccionado
+Redonda
+2.03
+13 080
+Corte ideal
+Princesa
+0.71
+2 327
+Corte perfeccionado
+Redonda
+1.56
+13 925
+Corte ideal
+Talla de 58 facetas
+0.71
+2 732
+Buen corte
+Redonda
+1.21
+7 382
+Corte ultraideal
+Redonda
+0.70
+1 915
+Corte perfeccionado
+Redonda
+1.21
+5 154
+Corte promedio
+Redonda
+0.66
+1 885
+Corte perfeccionado
+Redonda
+1.19
+5 339
+Corte perfeccionado
+Redonda
+0.62
+1 397
+Buen corte
+Esmeralda
+1.16
+5 161
+Corte ideal
+Redonda
+0.52
+2 555
+Corte perfeccionado
+Redonda
+1.08
+8 775
+Corte ultraideal
+Princesa
+0.51
+1 337
+Corte ideal
+Redonda
+1.02
+4 282
+Corte perfeccionado
+Redonda
+0.51
+1 558
+Corte perfeccionado
+Redonda
+1.02
+6 943
+Corte ideal
+Redonda
+0.45
+1 191
+Corte perfeccionado
+Talla de 58 facetas
+1.01
+7 038
+Buen corte
+Princesa
+0.44
+1 319
+Corte promedio
+Princesa
+1.00
+4 868
+Corte perfeccionado
+Talla de 58 facetas
+0.44
+1 319
+Corte perfeccionado
+Redonda
+0.91
+5 106
+Corte perfeccionado
+Redonda
+0.40
+1 133
+Corte perfeccionado
+Redonda
+0.90
+3 921
+Buen corte
+Redonda
+0.35
+1 354
+Buen corte
+Redonda
+0.90
+3 733
+Corte perfeccionado
+Redonda
+0.32
+Corte perfeccionado
+Redonda
+0.84
+2 621
+Corte perfeccionado
+a) Diseñe un diagrama de caja con la variable de precio y haga algún comentario sobre el resultado. ¿Hay valores atípicos? ¿Cuál es la mediana del precio? ¿Cuál es el valor del primer y tercer cuartiles?
+b) Diseñe un diagrama de caja de la variable de tamaño y haga comentarios sobre el resultado.
+¿Hay valores atípicos? ¿Cuál es la mediana del precio? ¿Cuál es el valor del primer y tercer
+cuartiles?
+c) Diseñe un diagrama de dispersión entre las variables de precio y tamaño. Coloque el precio en
+el eje vertical y el tamaño en el eje horizontal. ¿Le parece que hay alguna relación entre las dos
+variables? ¿La relación es directa o indirecta? ¿Parece que alguno de los puntos es diferente
+de los demás?
+d) Diseñe una tabla de contingencia con las variables de forma y grado de corte. ¿Cuál es el grado
+de corte más común? ¿Cuál es la forma más común? ¿Cuál es la combinación más común de
+grado de corte y forma?

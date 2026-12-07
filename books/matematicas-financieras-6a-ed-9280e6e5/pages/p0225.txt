@@ -1,0 +1,15 @@
+Ejemplo 3
+Hoy se invierten $45 000. ¿En cuánto tiempo se tendrá un monto de $51 971 si la tasa
+de interés es del 15% capitalizable cada semana?
+Solución
+Para calcular el número de semanas que transcurrieron se utiliza la función NPER.
+Véase la figura 6.13.
+Figura 6.13
+En el cuadro Tasa se indica la tasa de interés por período de capitalización; es
+decir, 15%/52. En el cuadro Va se indica el capital, en forma negativa, y en el cuadro
+Vf, el monto. El resultado se muestra en la parte inferior de los cuadros de datos:
+50 semanas. Véase la figura 6.14.
+Figura 6.14
+■
+Matemáticas financieras
+Matemáticas financieras

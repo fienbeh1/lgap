@@ -1,0 +1,49 @@
+6.5 Distribución de probabilidad binomial
+Número de
+Probabilidad
+Número de
+Probabilidad
+engranajes
+de que
+engranajes
+de que
+defectuosos,
+ocurra,
+defectuosos,
+ocurra,
+x
+P(x)
+x
+P(x)
+.735
+.000
+.232
+.000
+.031
+.000
+.002
+Por supuesto, existe una ligera posibilidad de que salgan cinco engranajes defectuosos de
+seis selecciones aleatorias. Ésta es de 0.00000178, que se determina al sustituir los valores
+adecuados en la fórmula binomial:
+P(5)  6C5(.05)5(.95)1  (6)(.05)5(.95)  .00000178
+En el caso de seis de seis, la probabilidad exacta es de 0.000000016. Por consiguiente, la probabilidad de seleccionar cinco o seis engranajes defectuosos de una muestra de seis es muy
+pequeña.
+Es posible calcular la media o valor esperado de la distribución del número de engranajes
+defectuosos:
+  n  (6)(.05)  0.30
+2  n(1  )  6(.05)(.95)  0.285
+El software MegaStat también calcula las probabilidades de una distribución binomial. A
+continuación aparece la captura de pantalla del ejemplo anterior. En MegaStat, p se utiliza para
+representar el éxito en lugar de . También se incluyen la probabilidad acumulada, valor esperado, varianza y desviación estándar.
+Autoevaluación 6-3
+Ocho por ciento de los empleados de la planta de General Mills en Laskey Road recibe su sueldo
+bimestral por medio de transferencias de fondos electrónicos. Este mecanismo también recibe el
+nombre de depósito directo. Suponga que selecciona una muestra aleatoria de siete empleados.
+a)
+¿Esta situación cumple los supuestos de la distribución binomial?
+b)
+¿Cuál es la probabilidad de que a los siete empleados se les haga un depósito directo?
+c)
+Aplique la fórmula (6-3) para determinar la probabilidad exacta de que a cuatro de los siete empleados de la muestra se les haga un depósito directo.
+d)
+De acuerdo con el apéndice B.9, verifique sus respuestas a los incisos b) y c).

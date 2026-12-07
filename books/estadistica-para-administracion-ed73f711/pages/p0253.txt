@@ -1,0 +1,86 @@
+Problemas
+15. En Pemex se aplica una prueba a todos los ingenieros
+encargados de las plantas de procesamiento. La puntuación promedio fue de 500 y la desviación estándar de 80.
+Si los trabajadores con 30% de puntuación más alta han
+de recibir una capacitación especial para ocupar mejores
+puestos en las diferentes superintendencias, ¿cuál es la
+puntuación más baja aceptable para entrar en el programa de capacitación?
+8. El administrador de la clínica Solidaridad-Cuijingo, que
+atiende emergencias del área rural que le corresponde,
+ha observado que el tiempo entre llegadas de emergencias sigue una distribución exponencial con media de
+1.30 horas. El administrador se pregunta:
+a) ¿Qué probabilidad hay de que el tiempo entre llegadas
+sea mayor que una hora?
+b) ¿Qué probabilidad hay de que el tiempo entre llegadas
+16. Los costos por hora en la operación de una torre de destilación en una planta vinícola siguen una distribución
+normal, con una media de 3 500 dólares por hora y una
+desviación estándar de 150 dólares por hora. ¿Cuál es el
+costo de operación en el 5% inferior de la torre de destilación?
+sea mayor que dos horas?
+9. En la línea aérea Aeroméxico el tiempo requerido para
+atender a un pasajero que llega al mostrador del aeropuerto sin boleto electrónico sigue una distribución exponencial, con una media de seis minutos.
+a) ¿Qué probabilidad hay de que el tiempo de atención
+17. El tiempo promedio que emplea un suscriptor del periódico Reforma en leerlo es de 55 minutos, con una desviación estándar de 12 minutos. Los tiempos de lectura
+tienen una distribución normal.
+sea menor a 3 minutos?
+b) ¿Qué probabilidad hay de que el tiempo de atención
+sea mayor a 10 minutos?
+10. En un despacho contable el salario promedio es de $ 223.00
+por día, con una desviación estándar de $12.50. ¿Cuál
+debe ser su salario por día si desea ganar:
+a) más que 80% de todos los empleados?
+b) más que 30% de todos los empleados?
+c) menos que 20% de todos los empleados?
+a) ¿Cuál es la probabilidad de que un suscriptor tarde
+más de 60 minutos en leer el periódico?
+b) ¿Cuál es la probabilidad de que un suscriptor tarde
+menos de 40 minutos en leer el periódico?
+c) Las personas que pasan la mayor parte del tiempo leyendo el periódico están en el 10% superior. ¿Cuál es
+tiempo en el que se inicia ese 10 por ciento?
+11. La empresa Sers, S.A., reporta que el número de días
+entre la facturación y el pago de las cuentas a crédito
+tiene una distribución normal, con una media de 15 días
+y una desviación estándar de tres días. ¿Qué porcentaje
+de las facturas será pagado:
+a) entre 10 y 16 días?
+b) entre 17 y 20 días?
+c) en menos de 12 días?
+d) en más de ocho días?
+18. El salario promedio mensual de un trabajador de una compañía manufacturera en Ciudad Juárez, Chihuahua, es de
+$3 800.00, con una desviación estándar de $350.00.
+a) ¿Cuál es la probabilidad de que un trabajador gane
+entre $3 250.00 y $4 100.00 mensuales?
+b) ¿Cuál es la probabilidad de que gane entre $4 000.00
+y $4 650.00 mensuales?
+19. De acuerdo con las estadísticas de BANMEX, las cantidades
+solicitadas en los créditos hipotecarios tienen una distribución normal, con una media de $65 000.00 y una desviación estándar de $12 000.00. Si se recibe una solicitud, ¿cuál es la probabilidad de que:
+12. El señor Pérez obtuvo un puntaje de 125 en rendimiento.
+Él afirma ser uno de los empleados que están considerados en el 3% de los más eficientes de la fábrica donde
+trabaja. ¿Es cierta su afirmación? Las puntuaciones del
+rendimiento de los trabajadores siguen una distribución
+normal. La puntuación promedio es de 110, con una desviación estándar de seis puntos.
+a) la cantidad solicitada sea mayor que $ 50 100.00?
+b) la cantidad solicitada esté entre $ 65 000.00 y
+$ 72 300.00?
+13. El tiempo requerido para instalar un motor nuevo en un
+carro se considera que es una variable aleatoria normalmente distribuida. El tiempo promedio utilizado para instalar un motor es de 6 horas, con una desviación estándar
+de 1 hora. ¿Cuál es la probabilidad de que la siguiente
+instalación requiera:
+a) entre 4.5 y 7.3 horas?
+b) entre 6 y 8.1 horas?
+c) más de 6.5 horas?
+d ) menos de 5.4 horas?
+c) la cantidad solicitada sea menor que $ 68 070.00?
+d) 70% de los créditos por qué cantidad son?
+e) 20% de los créditos por qué cantidad son?
+20. La estación de radio FM 99.3 encontró que el tiempo
+promedio en que una persona sintoniza la estación es de
+35 minutos, con una desviación estándar de 4.5 minutos.
+a) ¿Cuál es la probabilidad de que un oyente en particular sintonice durante menos de 23 minutos la estación?
+14. Una máquina produce caramelos con longitudes que se
+distribuyen normalmente, con una media de 8.5 cm y
+una desviación estándar de 0.38 cm. El intervalo aceptable de longitud de los caramelos es de 8.21 a 8.9 cm.
+¿Qué porcentaje de la producción no es aceptable?
+b) ¿Cuál es la probabilidad de que un oyente en particular sintonice entre 31 y 34.5 minutos la estación?
+c) Setenta por ciento de los radioescuchas, ¿por cuánto
+tiempo sintonizan la estación?

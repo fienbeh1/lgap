@@ -1,0 +1,43 @@
+EXY = aEx + bEx (2)
+donde n es el número de observaciones o niveles de actividad. Resolviendo las anteriores
+ecuaciones pueden calcularse a y b.
+y = a + bx
+b = £(x-x) y-y)
+(3)
+a = y — bx
+(4)
+donde x y y son las medidas de x y y respectivamente.
+Sin embargo, estas ecuaciones pueden simplificar las operaciones si se expresan como sigue:
+b - n (£xy) - (Ex) (£y) n (Ex*) - (Ex)2
+(5)
+a = (£v> (Ex) - (Ex) (Exy)
+(6)
+Veamos ahora un ejemplo en el cual se determinará la parte fija y la parte variable de una
+partida que pertenece a un costo indirecto de fabricación: el mantenimiento.
+Y
+Costo total de
+mantenimiento
+X
+Horas
+de
+reparación
+x2
+X Y
+Observa
+ciones
+6 350
+1 500
+2 250
+9 525
+7 625
+2 500
+6 250
+19 062
+7 275
+2 250
+5 025
+16 368
+10 350
+3 500
+12 250
+36 225

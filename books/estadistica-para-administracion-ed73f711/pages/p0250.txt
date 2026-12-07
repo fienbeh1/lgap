@@ -1,0 +1,44 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Para Z = 1.5 la probabilidad es 0.4332.
+00 = 4 - 0 = (09 ) = ( < )d8
+En la hoja electrónica de Excel esta distribución de probabilidad puede calcularse con la función:
+=1-DISTR.NORM(164,158,4,1)
+= 0.0668072
+P(x > 164) = 1 − 0.9331928 = 0.0668072
+c) Esté entre 150 y 165 unidades.
+X
++1.75
+Z
+F
+Figura 5.12
+150-158
+165-158
+Z=
+=-2
+Z2
+二
+=1.75
+Al buscar en la tabla los valores, la probabilidad para Z1 = −2 es de 0.4772, y para Z2 = 1.75 es
+de 0.4599; por tanto,
+P(−2 < Z < 1.75) = P(150 < x < 165) = 0.4772 + 0.4599 = 0.9371
+En la hoja electrónica Excel:
+=DISTR.NORM(165,158,4,1) − DISTR.NORM(150,158,4,1)
+= 0.93719071
+d) Esté entre 160 y 168 unidades.
+158 160
+X
+0 +0.5
++2.5
+Z
+F
+Figura 5.13
+160-158
+168-158
+Z=
+= 0.5
+Z2
+二
+= 2.5
+Al buscar en la tabla los valores, la probabilidad para Z1 = 0.5 es de 0.1915, y para Z2 = 2.5 es
+de 0.4938; por tanto,
+P0 = - = (9 > x > 0) = ( > Z > 023

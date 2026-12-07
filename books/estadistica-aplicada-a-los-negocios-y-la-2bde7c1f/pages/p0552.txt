@@ -1,0 +1,50 @@
+14.4 Inferencias en la regresión lineal múltiple
+Se probará la hipótesis con el nivel de significancia 0.05. Note que éstas son pruebas de dos
+colas.
+El estadístico de prueba sigue la distribución t de Student con n  (k  1) grados de libertad. El número de observaciones muestrales es n. Hay 20 casas en el estudio, por lo cual n 
+20. El número de variables independientes es k, el cual es 3. Así, hay n  (k  1)  20  (3 
+1)  16 grados de libertad.
+El valor crítico de t se encuentra en el apéndice B.2. En el caso de una prueba de dos
+colas con 16 grados de libertad y el nivel de significancia 0.05, H0 se rechaza si t es menor
+que 2.120 o mayor que 2.120.
+Consulte la captura de pantalla de Excel de la sección anterior. (Vea la página 525.) La
+columna resaltada en color amarillo, con encabezado “Coefficients”, muestra los valores de la
+ecuación de regresión múltiple:
+Yˆ  427.194  4.583X1  14.831X2  6.101X3
+Al interpretar el término 4.583X1 en la ecuación, por cada grado de aumento de temperatura, se espera que el costo de calefacción disminuya aproximadamente $4.58, si las otras dos
+variables permanecen constantes.
+La columna en la captura de pantalla de Excel identificada como “Standard Error” indica el
+error estándar del coeficiente de regresión de la muestra. Recuerde que Salsberry Realty seleccionó una muestra de 20 casas a lo largo de la costa este de Estados Unidos. Si la empresa
+fuera a seleccionar una segunda muestra aleatoria y a calcular los coeficientes de regresión de
+esa muestra, los valores no serían exactamente los mismos. Sin embargo, si se repitiera el proceso de muestreo muchas veces se podría diseñar una distribución de muestreo de estos coeficientes de regresión. La columna “Standard Error” estima la variabilidad de estos coeficientes
+de regresión. La distribución de muestreo de los coeficientes sigue la distribución t con n  (k
+ 1) grados de libertad. De aquí, se pueden probar las variables independientes individualmente para determinar si los coeficientes de regresión difieren de cero. La fórmula es:
+(14-6)
+t  bi  0
+sbi
+El coeficiente bi se refiere a cualquiera de los coeficientes de regresión, y
+, a la desviación estándar de esa distribución del coeficiente de regresión. Se incluye 0 en la ecuación
+debido a que la hipótesis nula es
+sbi
+i  0.
+Para ilustrar esta fórmula, consulte la prueba del coeficiente de regresión para la variable
+independiente, temperatura. Según la captura de pantalla de la página 525, el coeficiente de
+regresión para la temperatura es 4.583. La desviación estándar de la distribución muestral
+del coeficiente de regresión de la variable independiente temperatura es 0.772. Al sustituir
+estos valores en la fórmula (14-6):
+t  b1  0
+ 4.583  0
+0.772
+ 5.937
+sb1
+Aplicando la fórmula, el rango t calculado es 5.937 de temperatura (la pequeña diferencia
+entre el valor calculado y el que se muestra en la captura de pantalla de Excel se debe al
+redondeo) y 3.119 del aislamiento. Estos dos valores t están en la región de rechazo a la
+izquierda de 2.120. Por ello, concluimos que los coeficientes de regresión de las variables
+temperatura y aislamiento no son cero. El valor t calculado en el caso de la edad del calentador es 1.521, así que se concluye que podría igualar a 0. La variable independiente edad del
+calentador no es un factor de predicción significativo del costo de la calefacción. Puede ser
+retirada del análisis.
+También se pueden utilizar valores p para probar los coeficientes de regresión individual.
+De nuevo, éstos suelen ser reportados en una captura de pantalla. El rango t calculado de temperatura en la pantalla de Excel es 5.934 y tiene un valor p de 0.000. Como el valor p es
+menor a 0.05, el coeficiente de regresión de la variable independiente temperatura no es igual
+a cero, y debe ser incluido en la ecuación para pronosticar los costos de calefacción. En el

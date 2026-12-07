@@ -1,0 +1,93 @@
+b) El aumento total en el año fue de $40  $30  $10.00. Por la ecuación (2.1),
+=
+−
+=
+=
+cp
+0.3333
+33.33%
+c) La tasa trimestral promedio es aquella tasa constante que, aplicada 4 veces en el
+año, convierte la renta diaria de $30.00 en $40. Por lo tanto,
+=
+−
+=
+−
+=
+−
+i
+F
+P
+1.0746
+n
+i
+0.0746 por trimestre  7.46% trimestral promedio
+La renta diaria de películas aumentó, en promedio, 7.46% cada trimestre.
+■
+Ejemplo 6.16
+¿En cuánto tiempo se triplicará un capital si la tasa de interés es del 18% compuesto
+cada cuatrimestre?
+Solución
+Sea x el capital inicial; por lo tanto, el monto será 3x. Al sustituir estos valores en la
+ecuación (6.2), se tiene
+n
+0.18
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+x
+x
+n
+x
+x
+0.18
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+n
+0.18
+⎞
+=
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+Aplicando logaritmos a ambos lados de la igualdad anterior,
+⎠
+⎟⎟=
+n
+n
+log 3
+log 1
+0.18
+log 1.06
+⎞
+=
++
+⎛
+⎝
+⎜⎜
+n
+log 3
+log 1.06
+18.85417668 cuatrimestres
+Se requieren 18.85417668 cuatrimestres para triplicar un capital cualquiera, que es
+un poco más de 75 meses. En realidad, el capital debe permanecer invertido un número entero de períodos de capitalización. Por lo tanto, el capital permanecerá invertido
+hasta que transcurran 19 cuatrimestres, es decir, 76 meses. El monto obtenido será
+ligeramente superior al triple del capital.
+■
+Ejemplo 6.17
+¿Cuánto tiempo ha estado invertido un capital que, colocado al 17.5548% capitalizable
+cada quincena, ha proporcionado un interés compuesto igual al 30% del capital?
+Matemáticas financieras

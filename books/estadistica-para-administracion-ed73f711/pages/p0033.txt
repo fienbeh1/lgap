@@ -1,0 +1,25 @@
+Presentación y descripción de datos
+9. Cabeza del cuadro. Está formada por el conjunto de casillas cabeceras y encabezados de columnas.
+10. Casillas. Es la intersección que forma cada columna con cada renglón en el cuadro. Las casillas contienen datos, o bien, los resultados de cálculos efectuados con ellos.
+11. Cuerpo del cuadro. Está formado por todos los datos sin considerar la cabeza del cuadro y los
+renglones de totales.
+12. Renglón de totales. Es un elemento opcional en los cuadros estadísticos. Se agrega el renglón
+de totales solo en aquellos cuadros donde es posible sumar el contenido de las columnas. Esta
+característica del cuadro, también, es válida para las filas; es decir, es posible tener una columna de totales.
+13. Línea final de cuadro. Es la línea que se traza al final del cuerpo del cuadro y, en su caso, al final
+del renglón de totales. Esta línea divide los datos y cálculos de la nota de cabecera, las notas al
+pie del cuadro y la fuente.
+14. Notas al pie del cuadro. Se usan para calificar o explicar un elemento particular en el cuadro
+que presente una característica distinta de la clasificación. Por ejemplo, si en el cuadro 1.16, la
+producción de oro de 2016 fue obtenida durante el primer semestre del año, esto se deberá
+indicar en una nota al pie del cuadro.
+15. Fuente. Es el último elemento en un cuadro estadístico. Tiene por objeto indicar el origen de
+los datos.
+Para mostrar cada uno de los elementos que constituyen un cuadro estadístico se han elaborado, mediante una hoja electrónica de cálculo,12 tres ejemplos: un cuadro de trabajo del gasto
+federal en educación durante tres generaciones (figura 1.5); otro cuadro de trabajo (1.17) acerca
+del número de empresas por tamaño y su participación en el total de establecimientos, empleos
+y del PIB (Producto Interno Bruto); y un cuadro de referencia (figura 1.6), en relación con el cuadro 1.17, acerca del gasto federal en educación durante tres generaciones en México.
+F
+Figura 1.5 Gasto federal en educación durante tres generaciones.
+12 Las hojas electrónicas de cálculo tienen su origen a la vez que las microcomputadoras, y no son más que programas diseñados para elaborar cuadros y gráficas, así como para realizar cálculos numéricos de diversos tipos (aritméticos, algebraicos,
+estadísticos, financieros, etcétera).

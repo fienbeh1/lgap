@@ -1,0 +1,62 @@
+Solución
+La depreciación total viene dada por la ecuación (11.2):
+=
+−
+=
+−
+=
+DT
+360 500
+(0.15)(360 500)
+360 500
+54 075
+$306 425
+La depreciación por unidad producida se obtiene a partir de la ecuación (11.1), donde n, en este caso, representa el número total de unidades que se estima que producirá
+la máquina; esto es:
+D
+306 425
+95 000 000
+0.003225526 pesos/barra producida
+El resultado anterior indica que cada barra de chocolate que produzca esta
+máquina se verá incrementada en sus costos en $0.003225526 por concepto de
+depreciación.
+■
+Ejemplo 11.8
+Elabore una tabla de depreciación para el ejemplo anterior sabiendo que la producción anual de barras de chocolate fue la siguiente:
+Año
+Producción anual
+7 300 000
+9 125 000
+12 775 000
+22 995 000
+42 805 000
+Solución
+Fin
+de año
+Depreciación
+Depreciación
+acumulada ($)
+Valor en
+libros ($)
+anual ($)
+360 500.00
+23 546.34
+23 546.34
+336 953.66
+29 432.92
+52 979.26
+307 520.74
+41 206.10
+94 185.36
+266 314.64
+74 170.97
+168 356.33
+192 143.67
+138 068.64
+306 424.97
+54 075.03
+La depreciación anual se obtiene multiplicando, para cada año, la depreciación por
+unidad por la producción correspondiente al año en cuestión. Por ejemplo, la depreciación para el primer año es
+(0.003225526 pesos/barra) (7 300 000 barras) = $23 546.34.
+■
+Matemáticas financieras

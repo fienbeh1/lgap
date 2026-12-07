@@ -1,0 +1,55 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+motonieves puede ocasionar una pérdida neta para el hotel, e investigó los registros de otros propietarios de centros vacacionales. La experiencia combinada en varios hoteles resultó ser:
+Número de
+motonieves demandado
+Número de
+por los huéspedes
+semanas
+a) Diseñe una tabla de pagos.
+b) Calcule los pagos esperados por arrendar 7, 8, 9 y 10 motonieves con base en el costo de
+arrendamiento de $20, la tarifa de renta de $25 y la experiencia de otros hoteles.
+c) ¿Cuál es la alternativa más rentable?
+d) Diseñe una tabla de pérdida de oportunidad.
+e) Encuentre las pérdidas de oportunidad esperada de rentar 7, 8, 9 y 10 motonieves.
+f) ¿Qué acción da la menor pérdida de oportunidad?
+g) Determine el valor esperado de la información esperada.
+h) Sugiera un curso de acción para el propietario de Ski and Swim Lodge. Incluya en su explicación las diversas cifras, como el pago esperado.
+17. Casual Furniture World recibió muchas consultas acerca de la disponibilidad de mobiliario y equipo
+que podría rentarse para fiestas al aire libre en verano. Esto incluye sillas y mesas plegables, una
+parrilla de lujo, gas propano e iluminación. En el ámbito local no hay posibilidad de rentar equipo
+de este tipo, y la gerencia de la mueblería considera establecer una subsidiaria que maneje la renta.
+Una investigación reveló que la mayoría de las personas interesadas en rentar quiere un juego
+completo de elementos para las fiestas (más o menos 12 sillas, cuatro mesas, una parrilla de lujo, un
+tanque de gas propano, tenazas, etc.). La gerencia decidió no comprar un número grande de juegos
+completos debido al riesgo financiero. Es decir, si la demanda de los grupos de renta no fuera tan
+grande como se anticipó, se incurriría en una pérdida financiera considerable. Además, la compra en
+firme significaría que el equipo tendría que almacenarse durante los días fuera de temporada.
+Entonces se descubrió que una compañía en Boston rentaba un juego completo para fiestas
+por $560 para toda la temporada de verano. Esto equivale a $5 por día. En la información promocional de la compañía de Boston, se sugiere una tarifa de arrendamiento de $15. Por lo tanto, por
+cada juego rentado se obtendría una ganancia de $10. Luego se decidió rentar en la compañía de
+Boston, al menos durante la primera temporada.
+La compañía de Boston sugirió que, con base en la experiencia combinada de compañías de
+renta similares en otras ciudades, se rentarían 41, 42, 43, 44, 45 o 46 juegos completos durante la
+temporada. Con base en esta sugerencia, ahora la gerencia debe tomar la decisión sobre el número más redituable de juegos completos para rentar en la temporada.
+La compañía de Boston también proporcionó a la recién formada subsidiaria información adicional de varias compañías de renta. Observe en la siguiente tabla (que tiene como base la experiencia de las otras compañías de renta) que, para 360 días de un total de 6 000 de experiencia,
+casi 6% de los días, estas compañías de renta arrendaron 41 juegos completos para fiestas. En
+10% de los días durante un verano habitual, rentaron 42 juegos completos, etcétera.
+Número de
+Número
+Número de
+Número
+juegos rentados
+de días
+juegos rentados
+de días
+2 400
+1 500
+a) Elabore una tabla de pagos. (Como cifra de comprobación, para la acción de tener 41 juegos
+completos disponibles y para la acción de rentar 41, el pago es de $410.)
+b) El pago diario esperado de rentar 43 juegos completos de la compañía de Boston es de
+$426.70; en el caso de 45 juegos, $431.70, y en el de 46 juegos, $427.45. Organice estos pagos
+diarios esperados en una tabla y complétela con el pago diario esperado de rentar 41, 42 y 44
+juegos de la compañía de Boston.
+c) Con base en el pago diario esperado, ¿cuál es la acción más rentable?
+d) La pérdida de oportunidad esperada de rentar 43 juegos para fiestas de la compañía de Boston
+es de $11.60, en el caso de 45 juegos, $6.60, y en el de 46 juegos, $10.85. Organice estas cifras

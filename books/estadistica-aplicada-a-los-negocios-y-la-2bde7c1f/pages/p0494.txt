@@ -1,0 +1,39 @@
+13.3 Coeficiente de correlación
+didas. Esto confirma el razonamiento basado en el diagrama de dispersión, gráfica 13-4. El
+valor de 0.759 está muy cercano a 1.00, y por ende se concluye que la asociación es fuerte.
+Debe tener mucho cuidado con la interpretación. La correlación de 0.759 indica una asociación positiva fuerte entre las variables. La señora Bancer acierta al motivar al personal de
+ventas para hacer llamadas adicionales, debido a que el número de llamadas se relaciona con
+el número de copiadoras que vende. Sin embargo, ¿más llamadas de ventas ocasionan más
+ventas? No, aquí no se ha demostrado la causa y el efecto, sólo que hay una relación entre las
+dos variables, llamadas de ventas y copiadoras vendidas.
+Si hay una relación fuerte (sea 0.91) entre dos variables, es factible suponer que un
+aumento o una disminución en una variable causa un cambio en la otra. Por ejemplo, se puede
+demostrar que el consumo de cacahuates de Georgia y el consumo de aspirina tienen una
+correlación fuerte. Sin embargo, esto no indica que un aumento del consumo de cacahuates
+hizo crecer el consumo de aspirina. De igual forma, los ingresos de profesores y el número de
+pacientes en instituciones psiquiátricas han aumentado en forma proporcional. Además, a
+medida que disminuye la población de burros, aumenta el número de grados doctorales otorgados. Las relaciones de este tipo se denominan correlaciones espurias. Lo que se puede
+concluir cuando se tienen dos variables con fuerte correlación es que hay una relación o asociación entre ambas variables, no que un cambio en una ocasiona un cambio en la otra.
+Ejemplo
+El departamento de mercadotecnia de Applewood Auto Group piensa que los compradores
+más jóvenes adquieren vehículos que rinden menos ganancias, contrario a lo que sucede en el
+caso de los compradores mayores. Quisiera usar esta información como parte de una próxima
+campaña de publicidad, para tratar de atraer a compradores mayores y obtener así más ganancias. Desarrolle un diagrama de dispersión que refleje la relación entre la ganancia que genera
+cada vehículo y la edad del comprador. Utilice un software estadístico para determinar el coeficiente de correlación. ¿Será éste un elemento útil para la publicidad?
+Solución
+Utilizando el ejemplo de Applewood Auto Group, el primer paso es generar una gráfica de los
+datos mediante un diagrama de dispersión, tal como la que se muestra en la gráfica 13-5.
+Diagrama de dispersión de ganancia vs. edad
+3 500
+3 000
+2 500
+Ganancia
+2 000
+1 500
+1 000
+Edad
+GRÁFICA 13-5 Diagrama de dispersión de los datos de Applewood Auto Group
+El diagrama de dispersión sugiere que existe una posible relación entre la edad y la ganancia;
+sin embargo, no parece que esta relación sea fuerte.
+El siguiente paso es calcular el coeficiente de correlación para evaluar la fuerza relativa de
+la relación. El software estadístico proporciona una forma sencilla de calcular el valor del coeficiente de correlación, como se muestra en la siguiente captura de pantalla de Excel.

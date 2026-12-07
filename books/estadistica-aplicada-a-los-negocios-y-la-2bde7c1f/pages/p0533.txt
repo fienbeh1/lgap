@@ -1,0 +1,162 @@
+CAPÍTULO 13 Regresión lineal y correlación
+61. A continuación se presentan las películas con las ventas mundiales en taquilla más altas y su presupuesto (cantidad total disponible para hacer la película).
+Taquilla
+Presupuesto
+Lugar
+Película
+Año
+(millones)
+ajustado (millones)
+Avatar
+2 729.7
+237.0
+Titanic
+1 835.0
+789.3
+El señor de los anillos: El regreso del rey
+1 129.2
+377.0
+Piratas del Caribe: El cofre del muerto
+1 060.6
+321.4
+Alicia en el país de las Maravillas
+1 017.3
+200.0
+El caballero de la noche
+1 001.9
+185.0
+Harry Potter y la piedra del hechicero
+968.7
+338.3
+Piratas del Caribe: El fin del mundo
+958.4
+308.9
+Harry Potter y la Orden del Fénix
+937.0
+306.3
+Harry Potter y el misterio del príncipe
+934.0
+382.2
+Guerra de las Galaxias: Episodio I: La amenaza fantasma
+925.5
+511.7
+TEl señor de los anillos: Las dos torres
+920.5
+354.0
+Parque Jurásico
+920.0
+513.8
+Shrek 2
+912.0
+436.5
+Harry Potter y el cáliz de fuego
+892.2
+300.8
+Edad del hielo: El fin de los dinosaurios
+886.7
+380.4
+Hombre Araña 3
+885.4
+354.0
+Harry Potter y la cámara secreta
+866.4
+272.4
+El señor de los anillos: La sociedad del anillo
+860.7
+334.3
+Buscando a Nemo
+853.2
+339.7
+Guerra de las Galaxias: Episodio III: La venganza de los Sith
+848.5
+278.0
+Día de la Independencia
+813.1
+417.5
+Hombre Araña
+806.7
+419.7
+Guerra de las galaxias
+797.9
+1 084.3
+Harry Potter y el prisionero de Azkabán
+789.8
+249.4
+Hombre Araña 2
+784.0
+373.4
+El rey león
+771.9
+446.2
+E.T.
+757.0
+860.6
+Matrix Reloaded
+735.7
+281.5
+Forrest Gump
+680.0
+470.2
+Sexto sentido
+661.5
+348.4
+Piratas del Caribe
+653.2
+305.4
+Guerra de las galaxias: Episodio II: El ataque de los clones
+648.3
+323.0
+Los Increíbles
+631.2
+261.4
+El mundo perdido
+614.4
+301.0
+La Pasión de Cristo
+611.8
+370.3
+Hombres de negro
+587.2
+328.6
+El regreso del Jedi
+573.0
+563.1
+Misión imposible 2
+545.4
+241.0
+El imperio contraataca
+533.9
+586.8
+Mi pobre angelito
+533.8
+401.6
+Monsters, Inc.
+524.2
+272.6
+La sombra del amor (Ghost)
+517.6
+306.6
+Conoce a los Fockers
+511.9
+279.2
+Aladino
+502.4
+311.7
+Tornado
+495.0
+329.7
+Toy Story 2
+485.7
+291.8
+Salvando al soldado Ryan
+479.3
+278.1
+Tiburón
+471.0
+782.7
+Shrek
+469.7
+285.1
+Encuentre la correlación entre el presupuesto mundial y las ventas en taquilla mundiales. Comente
+sobre la asociación entre ambas variables. ¿Parece que las películas con presupuestos mayores
+obtienen ingresos en taquilla elevados?

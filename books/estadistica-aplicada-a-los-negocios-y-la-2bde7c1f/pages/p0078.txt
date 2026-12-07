@@ -1,0 +1,39 @@
+Ejercicios de la base de datos
+48. La vida en las granjas ha cambiado desde principios del siglo XX. En los primeros años del siglo
+XX, la maquinaria reemplazó gradualmente a la fuerza animal. Por ejemplo, en 1910 las granjas de
+Estados Unidos emplearon 24.2 millones de caballos y mulas, y sólo alrededor de 1 000 tractores.
+En 1960 se empleaban 4.6 millones de tractores y sólo 3.2 millones de caballos y mulas. En 1920
+había más de 6 millones de granjas en Estados Unidos. Hoy hay menos de 2 millones. En la lista
+que sigue aparece el número de granjas, en miles, en cada uno de los 50 estados. Redacte un
+párrafo en el que resuma sus hallazgos.
+49. Uno de los dulces más populares en Estados Unidos es el M&M, fabricado por Mars Company. Al
+principio, estos dulces eran todos cafés; ahora se fabrican en rojo, verde, azul, naranja, café y
+amarillo. Si desea leer la historia del producto, localizar ideas para preparar pasteles con él, comprar los dulces en los diferentes colores de su escuela o equipo favorito y conocer el porcentaje
+de cada color que contienen las bolsas normales, visite www.m-ms.com. Hace poco una bolsa de
+14 onzas de M&M en su presentación regular contenía 444 dulces distribuidos por colores de la
+siguiente manera: 130 cafés, 98 amarillos, 96 rojos, 35 anaranjados, 52 azules y 33 verdes. Elabore
+una gráfica que describa esta información y redacte un párrafo en el que resuma los resultados.
+50. Durante un periodo de 30 días se registró el número de familias que usaron el servicio de guardería de la YWCA de Minneápolis. Los resultados son los siguientes:
+a) Construya una distribución de frecuencias acumulativas.
+b) Diseñe una gráfica del polígono de frecuencias acumulativas.
+c) ¿Cuántos días registraron menos de 30 familias que utilizaron el servicio de guardería?
+d) ¿Cuál fue el nivel de ocupación 80% de los días?
+Ejercicios de la base de datos
+51. Consulte los datos de inmobiliarias que aparecen en el apéndice A, al final del libro, los cuales contienen información sobre las casas vendidas en el área de Goodyear, Arizona, el año pasado.
+Seleccione un intervalo de clase apropiado, y organice los precios de venta en una distribución de
+frecuencias. Escriba un breve reporte que resuma sus resultados. Asegúrese de contestar las
+siguientes preguntas en dicho reporte.
+a) ¿Alrededor de qué valores tienden a acumularse los datos?
+b) ¿Cuál es el precio de venta más alto? ¿Cuál es el precio de venta más bajo?
+c) Elabore una distribución de frecuencias acumulativas. ¿Cuántas casas se vendieron en menos
+de $200 000? Calcule el porcentaje de casas que se vendieron en más de $220 000. ¿Qué porcentaje de casas se vendió en menos de $125 000?
+d) Remítase a la variable con respecto a los municipios. Elabore una gráfica de barras que muestre el número de casas vendidas en cada municipio. ¿Existen diferencias o el número de casas
+que se vendieron en cada municipio es más o menos igual?
+52. Consulte los datos Baseball 2009, los cuales contienen información sobre los 30 equipos de las
+Ligas Mayores de Béisbol durante la temporada 2009. Seleccione un intervalo de clase apropiado
+y organice la información sobre los salarios de los equipos en una distribución de frecuencias.
+a) ¿Cuál es el salario típico de un equipo? ¿Cuál es el rango de salarios?
+b) Comente la forma de la distribución. ¿Parece que alguno de los salarios de los equipos no se
+encuentra en línea con los demás?
+c) Diseñe una distribución de frecuencias acumulativas. ¿Cuarenta por ciento de los equipos
+pagan menos que cuál cantidad del salario total del equipo? ¿Cuántos equipos aproximadamente tiene salarios totales inferiores a $80 000 000?

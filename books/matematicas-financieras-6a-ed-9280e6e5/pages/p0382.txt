@@ -1,0 +1,134 @@
+Tomando como fecha focal el momento actual, se formula la siguiente ecuación de valor
+−
+⎤
+⎡
+0.10
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+A
++
+=
+0.10
+⎞
++
+⎛
+0.10
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Por lo tanto,
+A
+534.65 dólares
+b)
+Quincena
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+3100.00
+521.73
+12.92
+534.65
+2578.27
+523.90
+10.75
+534.65
+2054.37
+526.09
+8.56
+534.65
+1528.28
+1528.28
+6.37
+1534.65
+0.00
+Total
+3100.00
+38.60
+3138.60
+c) Al realizar el pago número 3, el saldo insoluto de la deuda es de $1528.28. Por
+lo tanto, los derechos adquiridos por el deudor son:
+−
+=
+1528.27
+1571.73 dólares
+El porcentaje de los derechos adquiridos por el deudor es:
+1571.73
+50.70%
+■
+Ejemplo 8.14
+Una institución educativa lleva a cabo una rifa donde el primer premio consiste en
+$100 000, libre de impuestos. Con base en las reglas establecidas para la entrega de
+los premios, el ganador del primer premio recibirá de inmediato $30 000 y el resto se
+depositará en un fondo de inversión que paga el 9% anual capitalizable cada mes, del
+DVBMTFSFUJSBSÃOBMàOBMEFDBEBNFTZTFMFEBSÃOBMHBOBEPSy$VÃOUPTSFUJSPT
+TFQPESÃOSFBMJ[BS $POTUSVZBMBUBCMBEFBNPSUJ[BDJÓO
+Solución
+n
+−
+⎡
+⎤
+0.09
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+70 000
+20 000
+=
+0.09
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+(70 000)
+0.09
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+n
+−
+0.09
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+−
+20 000
+0.97375
+=
+Amortización y fondos de amortización

@@ -1,0 +1,29 @@
+Planifi cación del proyecto 225
+RIESGO
+CAUSA
+Tabla 4.25 Registro de riesgos identifi cados
+Es más provechoso identifi car los riesgos en trabajo de equipo mediante tormenta
+de ideas o utilizando la técnica Delphi. Ésta consiste en reunir a un grupo de personas
+con experiencia en el tema y en solicitarles su opinión sobre un riesgo específi co; por
+rondas sucesivas, el facilitador va haciendo converger sus opiniones hasta llegar a una
+conclusión.
+Para trabajar de manera estructurada, conviene defi nir una serie de categorías y subcategorías de riesgos. Por ejemplo, la categoría riesgos técnicos podría incluir las subcategorías:
+requisitos, tecnologías a utilizar y su dominio, obsolescencia, complejidad, interfaces
+técnicas, etcétera. De esta manera se obtiene un documento de registro, estructurado
+por categorías de riesgos, sus causas y posibles respuestas, como podemos observar en
+la tabla 4.25.
+Cualifi cación
+La cualifi cación de los riesgos se realiza considerando su probabilidad de ocurrencia y el
+grado del impacto potencial del evento. Conviene en este momento revisar la matriz de
+fl exibilidad del proyecto obtenida como parte del enunciado del alcance, para ver con
+qué holguras se cuenta.
+RIESGO
+(A, M, B)
+(A, M, B)
+A: alto M: medio B: bajo
+Tabla 4.26 Matriz de cualifi cación de riesgos
+Se obtiene así un documento, que puede tener la forma de una matriz, en el cual se
+relacionan los riesgos listados por categorías y sus correspondientes probabilidades
+de ocurrencia e impacto potencial. Los valores pueden darse en términos de alto (A),
+medio (M) y bajo (B) riesgo. Así, tendremos ya un listado de riesgos asociados con el
+esfuerzo, con el cual nos podemos dar cuenta de cuáles son los más relevantes y les otorgaremos mayor prioridad para su posterior atención (ver la tabla 4.27).

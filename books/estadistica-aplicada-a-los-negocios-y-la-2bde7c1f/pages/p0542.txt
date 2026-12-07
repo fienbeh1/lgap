@@ -1,0 +1,76 @@
+14.2 Análisis de regresión múltiple
+Los coeficientes de regresión y sus signos algebraicos también proporcionan información
+acerca de sus relaciones individuales con el costo de calefacción en enero. El coeficiente de
+regresión de una temperatura externa media es 4.583. El coeficiente es negativo y presenta
+una relación inversa entre el costo de calefacción y la temperatura. Eso no es sorprendente.
+Conforme la temperatura externa aumenta, disminuye el costo para calentar la casa. El valor
+numérico del coeficiente de regresión proporciona más información. Si la temperatura aumenta 1 grado y las otras dos variables independientes se mantienen constantes, se estima una
+disminución de $4.583 en el costo de calefacción mensual. Por lo tanto, si la temperatura
+media en Boston es 25 grados y en Filadelfia de 35 grados, y todos los demás elementos son
+iguales (aislamiento y antigüedad del calentador), se espera que el costo de calefacción sea
+$45.83 menos en Filadelfia.
+La variable aislamiento del ático también presenta una relación inversa: mientras más aislamiento tenga el ático, menor será el costo de calefacción de la casa. Por lo tanto, es lógico
+el signo negativo de este coeficiente. Por cada pulgada adicional de aislamiento, se espera que
+el costo de calefacción de la casa disminuya $14.83 por mes, si se mantienen constantes la
+temperatura externa y la antigüedad del calentador.
+La variable antigüedad del calentador presenta una relación directa. Con un calentador
+antiguo, aumenta el costo para calentar la casa. Específicamente, por cada año adicional que
+tenga el calentador, se espera que el costo aumente $6.10 por mes.
+Autoevaluación 14-1
+En el noreste de Carolina del Sur hay muchos restaurantes que dan servicio a las personas que
+toman sus vacaciones en la playa en el verano, a golfistas en el otoño y primavera, y a esquiadores
+en el invierno. Bill y Joyce Tuneall administran varios restaurantes en el área del norte de Jersey y
+consideran cambiarse a Myrtle Beach, Carolina del Sur, para abrir uno nuevo. Antes de tomar la
+decisión final desean estudiar algunos restaurantes existentes y las variables que parezcan relacionarse con la rentabilidad. Reúnen información muestral donde las ganancias (reportadas en miles
+de dólares) es la variable dependiente, y las variables independientes son:
+X1 el número de cajones de estacionamiento cerca del restaurante.
+X2 el número de horas que está abierto el restaurante por semana.
+X3 la distancia desde el Peaches Corner (un monumento en el área central) en Myrtle Beach.
+X4 el número de empleados.
+X5 el número de años que el propietario actual ha tenido el restaurante.
+La siguiente es parte de la captura de pantalla que se obtuvo con software estadístico.
+Factor de
+SE
+predicción
+Constante
+Constante
+T
+Constante
+2.50
+1.50
+1.667
+X1
+3.00
+1.500
+2.000
+X2
+4.00
+3.000
+1.333
+X3
+3.00
+0.20
+15.00
+X4
+0.20
+.05
+4.00
+X5
+1.00
+1.50
+0.667
+a)
+¿Cuál es la ganancia de un restaurante con 40 cajones de estacionamiento, que abre 72 horas a
+la semana, se encuentra a 10 millas del Peaches Corner, tiene 20 empleados y ha estado en servicio durante 5 años?
+b)
+Interprete los valores de b2 y b3 en la ecuación de regresión múltiple.
+Ejercicios
+1.
+El director de marketing de Reeves Wholesale Products está estudiando las ventas mensuales.
+Para tal efecto, seleccionó tres variables independientes para estimar las ventas: población regional, ingreso per cápita y la tasa de desempleo regional. La ecuación de regresión se calculó (en
+dólares):
+Yˆ
+64 100
+0.394X1
+9.6X2
+11 600X3

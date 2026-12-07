@@ -1,0 +1,85 @@
+Solución
+Aplicando logaritmos decimales a ambos lados de la ecuación, para que ésta no se
+altere, se obtiene:
+=
++
+log 5
+log 3
+x
+x
+Por el teorema 6, se tiene:
++
+=
+x
+x
+(2
+1)log 5
+log 3
++
+=
+x
+x
+(2
+1)(0.6989700043)
+(0.4771212547)
++
+=
+x
+x
+1.397940009
+0.6989700043
+0.4771212547
+−
+=
+x
+x
+1.397940009
+0.4771212547
+0.6989700043
+= −
+x
+0.920818754
+0.6989700043
+= −
+= −
+x
+0.698970004
+0.920818754
+0.7590744664
+Usted puede verificar que el resultado obtenido es correcto al sustituir el valor
+obtenido para x en la igualdad original.
+Al aplicar logaritmos a ambos lados de una ecuación se utiliza cualquier base y
+el resultado es el mismo. Usted puede verificar esto al resolver el ejemplo utilizando
+logaritmos naturales.
+■
+Ejemplo 1.28
+La experiencia demuestra que la demanda de un artículo nuevo aumenta rápidamente al principio y después se estabiliza. El porcentaje P de compras reales del artículo,
+después de permanecer en el mercado durante t meses, viene dado por:
+=
+−
+P
+75(0.75)t
+¿Cuántos meses deben transcurrir antes de llegar al 50% de ventas?
+Solución
+Se conoce el valor de P y se desea calcular el valor de t. Por lo tanto, se tiene:
+=
+−
+75(0.75)t
+=
+−
+=
+75(0.75)
+t
+(0.75)
+t
+Aplicando logaritmos naturales a ambos lados de la igualdad anterior, se tiene:
+ln(0.75)
+ln 35
+t
+Por lo tanto, por las leyes de los logaritmos, se tiene:
+=
+−
+t ln 0.75
+ln35
+ln75
+Preliminares

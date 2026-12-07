@@ -1,0 +1,50 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Autoevaluación 5-4
+Cada año se llevan a cabo exámenes físicos de rutina como parte de un programa de servicios de
+salud para los empleados de General Concrete, Inc. Se descubrió que 8% de los empleados
+requieren calzado ortopédico; 15% necesitan tratamiento dental mayor y 3% tanto zapatos ortopédicos como tratamiento dental mayor.
+a)
+¿Cuál es la probabilidad de que un empleado elegido de forma aleatoria requiera zapatos ortopédicos o tratamiento dental mayor?
+b)
+Muestre esta situación en forma de diagrama de Venn.
+Ejercicios
+11. Los eventos A y B son mutuamente excluyentes. Suponga que P(A)  0.30 y P (B)  0.20. ¿Cuál
+es la probabilidad de que ocurran ya sea A o B? ¿Cuál es la probabilidad de que ni A ni B sucedan?
+12. Los eventos X y Y son mutuamente excluyentes. Si P(X)  0.05 y P (Y)  0.02, ¿cuál es la probabilidad de que X o Y ocurran? ¿Cuál es la probabilidad de que ni X ni Y sucedan?
+13. Un estudio de 200 empresas de publicidad reveló los siguientes ingresos después de impuestos:
+Ingreso después de impuestos
+Número de empresas
+Menos de $1 millón
+De $1 millón a $20 millones
+$20 millones o más
+a) ¿Cuál es la probabilidad de que una empresa de publicidad seleccionada al azar tenga un
+ingreso después de impuestos menor a $1 millón?
+b) ¿Cuál es la probabilidad de que una empresa de publicidad seleccionada al azar tenga un
+ingreso después de impuestos entre $1 millón y $20 millones o un ingreso de $20 millones o
+más? ¿Qué regla de probabilidad aplicó?
+14. El presidente de la junta directiva afirma: “Hay 50% de posibilidades de que esta compañía obtenga utilidades; 30% de que termine sin pérdidas ni ganancias y 20% de que pierda dinero durante
+el próximo trimestre.”
+a) Aplique una de las reglas de la adición para determinar la probabilidad de que la compañía no
+pierda dinero el siguiente trimestre.
+b) Aplique la regla del complemento para determinar la probabilidad de que no pierda dinero el
+próximo trimestre.
+15. Suponga que la probabilidad de que saque una A en esta clase es de 0.25 y que la probabilidad
+de obtener una B es de 0.50. ¿Cuál es la probabilidad de que su calificación sea mayor que C?
+16. Se lanzan al aire dos monedas. Si A es el evento “dos caras” y B es el evento “dos cruces”, ¿A y
+B son mutuamente excluyentes? ¿Son complementos?
+17. Las probabilidades de los eventos A y B son 0.20 y 0.30, respectivamente. La probabilidad de que
+A y B ocurran es de 0.15. ¿Cuál es la probabilidad de que A o B ocurran?
+18. Sean P(X)  0.55 y P (Y)  0.35. Suponga que la probabilidad de que ambos ocurran es de 0.20.
+¿Cuál es la probabilidad de que X o Y ocurran?
+19. Suponga que los dos eventos A y B son mutuamente excluyentes. ¿Cuál es la probabilidad de que
+se presenten de forma conjunta?
+20. Un estudiante toma dos cursos, historia y matemáticas. La probabilidad de que pase el curso de
+historia es de 0.60 y la de que apruebe el de matemáticas es de 0.70. La probabilidad de pasar
+ambos es de 0.50. ¿Cuál es la probabilidad de pasar por lo menos uno?
+21. Una encuesta sobre tiendas de comestibles del sureste de Estados Unidos reveló que 40% tenían
+farmacia, 50% florería y 70% salchichonería. Suponga que 10% de las tiendas cuentan con los
+tres departamentos, 30% tienen tanto farmacia como salchichonería, 25% tienen florería y salchichonería y 20% tienen tanto farmacia como florería.
+a) ¿Cuál es la probabilidad de seleccionar una tienda de manera aleatoria y hallar que cuenta con
+farmacia y florería?
+b) ¿Cuál es la probabilidad de seleccionar una tienda de manera aleatoria y hallar que cuenta con
+farmacia y salchichonería?

@@ -1,0 +1,180 @@
+Apéndice C
+Soluciones a los test de práctica
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 4)
+PARTE 1
+1.
+estadísticas
+2.
+estadísticas descriptivas
+3.
+población
+4.
+cuantitativo y cualitativo
+5.
+discreta
+6.
+nominal
+7.
+nominal
+8.
+cero
+9.
+siete
+10.
+11.
+varianza
+12.
+nunca
+13.
+mediana
+3 (1.18)(1.04)(1.02)
+1.0777 o 7.77%
+1.
+2.
+a) 30 mil dólares
+b) 105
+c) 52
+d) 0.19, calculado por 20/105
+e) 165
+f) 120 y 330
+3.
+a) 70
+b) 71.5
+c) 67.8
+d) 28
+e) 9.34
+4.
+$44.20, calculado por [(200)$36  (300)$40  (500)$50]1 000
+5.
+a) gráfica de pastel
+b) 11.1
+c) tres veces
+d) 65%
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 7)
+PARTE 1
+1.
+nunca
+2.
+experimento
+3.
+evento
+4.
+conjunta
+5.
+a)
+permutación
+b)
+combinación
+6.
+uno
+7.
+tres o más resultados
+8.
+infinitas
+9.
+una
+10.
+0.2764
+11.
+0.0475
+12.
+independiente
+13.
+mutuamente excluyentes
+14.
+sólo dos resultados
+15.
+en forma de campana
+1.
+a)
+0.0526, calculado por (520)(419)
+b)
+0.4474, calculado por 1 (1520)(1419)
+2.
+a)
+0.2097, calculado por 16(.15)(.85)15
+b)
+0.9257, calculado por 1  (.85)16
+3.
+720, calculado por 6 
+4.
+a)
+2.2, calculado por .2(1)  .5(2)  .2(3)  .1(4)
+b)
+0.76, calculado por .2(1.44)  .5(0.04)  .2(0.64)  .1(3.24)
+5.
+a)
+0.1808. El valor z para $2 000 es 0.47, calculado por
+(2 000  1 600)850.
+b)
+0.4747 calculado por 0.2939  0.1808
+c)
+0.0301, calculado por 0.5000  0.4699
+6.
+a)
+tabla de contingencia
+b)
+0.625, calculado por 50/80
+c)
+0.75, calculado por 60/80
+d)
+0.40, calculado por 20/50
+e)
+0.125, calculado por 10/80
+30e3
+7.
+a) 0.0498, calculado por
+0!
+33 e3
+b) 0.2240, calculado por
+3!
+c)
+0.1847, calculado por 1  [0.0498  0.1494  0.2240 
+0.2240  0.1680]
+d)
+0.0025
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 9)
+PARTE 1
+1.
+muestra aleatoria
+2.
+error de muestreo
+3.
+error estándar
+4.
+se reducirá
+5.
+estimación de puntos
+6.
+intervalo de confianza
+7.
+tamaño de la población
+8.
+proporción
+9.
+sesgo positivo
+10.
+0.5
+2.3/112   1.81
+PARTE 2
+1.
+0.0351, calculado por 0.5000  0.4649. El valor z correspondiente
+2/ 126
+z  11  12.2
+es
+2.
+a) Se desconoce la media de la población.
+b) 9.3 años, que es la media muestral.
+c) 0.3922, calculado por
+d) El intervalo de confianza es de 8.63 a 9.97, calculado por
+a
+126b
+9.3 1.708
+a 2.33
+.02 b
+3.
+2 675, calculado por .27(1  .27)
+.64 1.96 B
+4.
+El intervalo de confianza es de 0.5459 a 0.7341, calculado por
+.64(1  .64)

@@ -1,0 +1,68 @@
+CAPÍTULO 13 Regresión lineal y correlación
+de la recta de regresión y todas están dentro de dos, lo que es un buen resultado en el caso de
+una muestra relativamente pequeña.
+Intervalos de confianza e intervalos de predicción
+Cuando se utiliza una ecuación de regresión, se pueden hacer dos predicciones distintas para
+un valor seleccionado de la variable independiente. Las diferencias son sutiles pero muy
+importantes, y están relacionadas con las suposiciones que se explicaron en la sección anterior. Recuerde que para cada valor seleccionado de la variable independiente (X), la variable
+dependiente (Y) es una variable aleatoria que está distribuida normalmente con una media, .
+Cada distribución de Y tiene una desviación estándar igual al error estándar de estimación del
+análisis de regresión.
+ˆY
+El primer intervalo se denomina intervalo de confianza. Se utiliza cuando la ecuación de
+regresión se emplea para predecir el valor medio de Y para una X dada. Por ejemplo, se puede
+usar un intervalo de confianza para estimar el salario medio de todos los ejecutivos en la
+industria minorista con base en sus años de experiencia. Para determinar el intervalo de confianza del valor medio de Y para una X dada, la fórmula es:
+OA8 Calcular e interpretar
+los intervalos de confianza y
+de predicción.
+(13-10)
+Yˆ 
+ t(sy # x) B
+n  (X  X )2
+©(X  X )2
+El segundo tipo de estimación se denomina intervalo de predicción. Se utiliza cuando la
+ecuación de regresión se emplea para predecir una Y individual (n  1) para un valor dado de
+X. Por ejemplo, para hacer una estimación del salario de ejecutivo minorista en particular con
+20 años de experiencia. Para determinar el intervalo de predicción de una estimación individual para una X dada, la fórmula es:
+(13-11)
+Yˆ 
+ tsy # x B1  1
+n  (X  X )2
+©(X  X )2
+Ejemplo
+De nuevo el ejemplo de la compañía Copier Sales of America. Determine un intervalo de confianza de 95% para todos los representantes de ventas que hacen 25 llamadas y un intervalo de predicción para Sheila Baker, representante de ventas de la Costa Oeste que hizo 25
+llamadas.
+Solución
+Emplee la fórmula (13-10) para determinar un intervalo de confianza. En la tabla 13-4 se incluyen los totales necesarios y se repite la información de la tabla 13-2 de la página 466.
+TABLA 13-4 Cálculos necesarios para determinar el intervalo de confianza y el intervalo
+de predicción
+Representante
+Llamadas
+Ventas de
+de ventas
+de ventas, (X )
+copiadoras, (Y )
+(X 
+)
+(X 
+)2
+X
+X
+Tom Keller
+2
+Jeff Hall
+Brian Virost
+2
+Greg Fish
+Susan Welch
+12
+Carlos Ramírez
+12
+Rich Niles
+2
+Mike Kiel
+2
+Mark Reynolds
+2
+Soni Jones

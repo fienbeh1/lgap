@@ -1,0 +1,107 @@
+En 10 años, el papá deposita un total de ($3500 por mes) (60 meses)  ($4000 por
+mes) (60 meses)  $450 000. Por lo tanto, el interés ganado será
+=
+−
+=
+I
+691 923.21
+450 000
+$241 923.21
+Es posible calcular el monto en un solo paso, planteando una sola ecuación de
+valor. Si se toma como fecha focal el final del mes 120, se forma la siguiente ecuación
+de valor:
+⎥⎥⎥
++
+−
+⎡
+⎤
+(
+)
+(
+)
+(
+)
+=
+−
+⎡
+⎤
+⎥⎥⎥
+F
+1.007
+0.007
+1.007
+1.007
+0.007
+⎢⎢⎢
+⎢⎢⎢
+⎣
+⎦
+⎣
+⎦
+=
++
+F
+394 931.0472
+296 992.1638
+F
+$691 923.21
+■
+Hasta ahora se ha determinado el valor futuro de una anualidad vencida. Ahora
+se abordará el problema de determinar el valor presente o valor actual de una anualidad
+vencida; esto es, el valor al comienzo del plazo.
+El valor presente de una anualidad se define como la suma de los valores presentes de todos los pagos. Veamos un ejemplo. Suponga que una persona va a liquidar
+una deuda mediante 4 pagos mensuales vencidos de $1183.72 cada uno, que incluyen
+intereses al 3% mensual con capitalización cada mes. Se desea obtener la suma del
+valor presente de los pagos, o sea, el valor presente de la anualidad.
+El diagrama de tiempo es:
+1183.72
+1183.72
+1183.72
+1183.72
+4 meses
+P
+donde P es la suma del valor presente de los pagos, o simplemente el valor presente
+de la anualidad.
+Si la fecha focal se localiza en el momento actual, entonces se puede formar la
+siguiente ecuación de valor:
+=
++
++
++
+P
+1183.72
+1.03
+1183.72
+1.03
+1183.72
+1.03
+1183.72
+1.03
+La expresión anterior se puede escribir como
+=
++
++
++
+−
+−
+−
+−
+P
+1183.72(1.03)
+1183.72(1.03)
+1183.72(1.03)
+1183.72(1.03)
+P
+$4400
+La cantidad de $4400 es el valor presente o valor actual de 4 pagos mensuales de
+$1183.72 cada uno. Se podría decir que $4400 es el capital pedido en préstamo por el
+deudor, el cual será pagado mediante 4 pagos mensuales de $1183.72 cada uno.
+El valor presente de una anualidad admite dos interpretaciones.
+Primera interpretación
+Suponga que, en lugar de tener una deuda de $4400, se tiene un capital de $4400
+que se depositarán en una cuenta que paga el 3% mensual capitalizable cada mes.
+Entonces, el valor presente se interpreta de la siguiente forma: $4400 depositados
+al 3% mensual capitalizable cada mes producirán un monto exactamente igual que
+el obtenido al depositar $1183.72 cada mes durante 4 meses, como se muestra a
+continuación:
+Matemáticas financieras

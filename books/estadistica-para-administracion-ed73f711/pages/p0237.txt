@@ -1,0 +1,11 @@
+Capítulo 5
+Distribuciones
+continuas de
+probabilidad
+Introducción
+Como se indicó en el capítulo anterior, una variable aleatoria continua es aquella que toma cualquier valor numérico producto de una medición, el cual está referido a un rango o intervalo de
+valores; es decir, es aquella variable que puede tomar un valor entero, un entero y una fracción, o
+bien una fracción de una unidad en ese intervalo de medición.
+Con base en esta definición se puede indicar que una distribución de probabilidad continua es el
+conjunto de todos los posibles resultados que presenta una variable aleatoria continua junto con
+la probabilidad de cada resultado, en el rango o intervalo de valores en el que se ha hecho la medición de la variable.

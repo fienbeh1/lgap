@@ -1,0 +1,60 @@
+Por lo tanto,
+La ecuación (9.1) también
+puede obtenerse tomando el
+límite cuando n tiende a infinito en la ecuación (7.2). Esto
+P
+A
+i
+(9.1)
+n→∞ [1  (1  i)n]
+es, P  A lím
+i
+Ejemplo 9.5
+El testamento del señor Canavati, conocido filántropo, establece que deberá pagarse
+al asilo de ancianos María Auxiliadora una renta perpetua de $1 000 000, pagaderos al
+final de cada año. ¿Cuál es el valor presente de ese legado, suponiendo que se encuentra invertido al 12.4% de interés anual?
+Solución
+El diagrama de tiempo de la perpetuidad es el siguiente:
+1 000 000
+1 000 000
+1 000 000
+3 años
+…
+P
+Por la ecuación (9.1), se tiene que:
+P
+1 000 000
+0.124
+$8 064 516.13
+El valor presente o actual del legado es de $8 064 516.13. Esto significa que al invertir $8 064 516.13 a una tasa de interés simple del 12.4% anual, se generará un interés
+de $1 000 000 cada año, el cual es retirado y dado al asilo. Estos retiros serán por tiempo indefinido, excepto que cambie la tasa de interés, o bien, sea retirado todo o parte
+del capital.
+■
+Ejemplo 9.6
+Encuentre el pago mensual de una perpetuidad cuyo valor presente es de $750 000,
+suponiendo un interés del 10% anual capitalizable cada mes.
+Solución
+Debido a que la capitalización es mensual y el pago de la renta perpetua se efectúa
+cada mes, en realidad no hay capitalización de intereses.
+El diagrama de tiempo de la perpetuidad es
+A
+A
+A
+750 000
+3 meses
+…
+Despejando A de la ecuación (9.1), se tiene que:
+A
+P i
+(750 000)
+0.10
+$6250
+=
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟=
+Matemáticas financieras

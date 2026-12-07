@@ -1,0 +1,81 @@
+PARTE 3 | CONEXIÓN CON LOS CLIENTES
+TABLA 5.3 Ejemplo hipotético para ilustrar el cálculo del V VC
+Año 0
+Año 1
+Año 2
+Año 3
+Año 4
+Año 5
+Año 6
+Año 7
+Año 8
+Año 9
+Año 10
+Número de clientes
+Ingreso por cliente
+Costo variable por
+cliente
+Margen por cliente
+Costo de adquisición
+por cliente
+Costo o ganancia
+total
+Valor presente
+2454.55
+2512.40
+2434.26
+2008.06
+1549.82
+1074.76
+708.16
+341.48
+155.22
+47.81
+TABLA 5.4 Múltiplo del margen
+Tasa de descuento
+Tasa de retención
+10%
+12%
+14%
+16%
+60%
+1.20
+1.5
+1.11
+1.07
+70%
+1.75
+1.67
+1.59
+1.52
+80%
+2.67
+2.50
+2.35
+2.22
+90%
+4.50
+4.09
+3.75
+3.46
+Los diferentes métodos de adquisición producen clientes con diferente valor de vida del cliente. Un estudio demostró que,
+a largo plazo, los clientes captados mediante una oferta de 35 por ciento de descuento tenían cerca de la mitad del valor de
+los clientes captados sin descuento.39 Muchos de esos clientes estaban más interesados en la oferta que en el propio producto.
+De manera similar, muchos restaurantes locales, servicios de lavado de automóviles, salones de belleza y tintorerías
+han lanzado campañas de “pacto diario” de Groupon y LivingSocial para atraer nuevos clientes. Por desgracia, en ocasiones estas campañas han resultado infructuosas a largo plazo debido a que los usuarios de los cupones no se convierten fácilmente en clientes leales.40
+Las campañas promocionales que refuerzan el valor de la marca, dirigidas incluso a clientes que ya son leales, podrían ser más eficientes para atraer nuevos clientes de alto valor. Dos terceras partes del crecimiento provocado por la
+FTUSBUFHJBEFMFBMUBEEF0
+MÓEFSFODPNVOJDBDJØONØWJMEF3FJOP6OJEP
+TFBUSJCVZFOBMBDBQUBDJØOEFOVFWPTDMJFOUFT
+y el resto a una reducción en los niveles de deserción.41
+REDUCCIÓN EN LAS TASAS DE DESERCIÓN No es suficiente atraer nuevos clientes; la empresa también
+debe conservarlos y aumentar sus negocios con ellos.42 Son muchas las empresas que sufren altas tasas de deserción o
+pérdida de clientes. En este caso, sumar nuevos clientes es como poner agua en un cubo agujerado.
+Los operadores de telefonía móvil y de televisión por cable están plagados de clientes “infieles” que cambian de proveedor al menos tres veces al año en búsqueda del mejor trato. Muchos pierden el 25 por ciento de sus suscriptores cada año,
+con un costo estimado de entre $2000 y $4000 millones. Los clientes que desertan argumentan necesidades y expectativas
+no satisfechas, mala calidad del producto o servicio, alta complejidad de uso y errores de facturación.43
+Para reducir la tasa de deserción, la empresa debe:
+1.
+Definir y medir su tasa de retención. Para una revista, la tasa de renovación de suscripciones es una buena medida
+de la retención. Para una universidad podría serlo la tasa de reinscripción del primero al segundo año o la tasa de
+graduaciones por generación.

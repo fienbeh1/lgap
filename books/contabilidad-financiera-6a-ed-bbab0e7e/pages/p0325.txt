@@ -1,0 +1,77 @@
+Capítulo 9 Inventarios
+El pago de un impuesto de importación forma parte del costo del producto. El costo referente a los
+impuestos de importación está compuesto básicamente por dos conceptos:
+1. Impuesto sobre ventas locales .
+2. Derecho a trámite aduanero .
+Ventas y cuentas afi nes
+Ventas
+El 10 de enero de 2014, Vidrioclaro, S. A., vendió a crédito, a Constructores del Norte, S. A., cinco vitrales para ventana por $10 000 cada uno. Las condiciones de venta fueron 2/10, n/30. El costo de los
+vitrales es de $5 500 cada uno.
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+Clientes
+$50 000
+Clientes
+$50 000
+Ventas
+$50 000
+Ventas
+$50 000
+Para registrar la venta de cinco vitrales a Constructores del Norte, S. A., bajo condiciones 2/10, n/30.
+El costo de la mercancía vendida se registra de la siguiente manera:
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+No se hace ningún registro
+Costo de ventas
+$27 500
+Inventarios
+$27 500
+Para registrar el costo de la mercancía vendida (sólo para el sistema de inventarios perpetuo).
+Devoluciones sobre ventas
+El 12 de enero de 2014, Constructores del Norte, S. A., devuelve uno de los vitrales que adquirió el 10
+de enero.
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 12, 2014
+Enero 12, 2014
+Devoluciones
+y bonifi caciones
+sobre ventas
+$10 000
+Devoluciones
+y bonifi caciones
+sobre ventas
+$10 000
+Clientes
+$10 000
+Clientes
+$10 000
+Para registrar la devolución de mercancía vendida el 10 de enero a Constructores del Norte, S. A.
+El registro de entrada de mercancía en el inventario se muestra a continuación:
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+No se hace ningún registro
+Inventarios
+$5 500
+Costo de
+$5 500
+ventas
+Para registrar la entrada de mercancía devuelta (sólo para el sistema de inventarios perpetuo).

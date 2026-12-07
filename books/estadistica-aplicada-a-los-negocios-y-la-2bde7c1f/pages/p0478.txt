@@ -1,0 +1,33 @@
+Comandos de software
+3. Los comandos en Minitab de la prueba ANOVA de una vía de
+la página 424 son:
+a)
+Escriba los datos en cuatro columnas e identifíquelas
+como Northern, TWA, Pocono y Branson.
+b)
+Seleccione Stat, ANOVA y One-way (Unstacked), seleccione los datos en las columnas C1 a C4, haga clic en
+Select abajo a la izquierda y después haga clic en OK.
+4. Los comandos de Excel de la prueba ANOVA de dos vías de
+la página 434 son:
+a)
+En la primera fila de la primera columna escriba la palabra Driver, después ingrese los cinco conductores en la
+primera columna. En la primera fila de las cuatro columnas siguientes escriba el nombre de las rutas. Escriba
+los datos bajo cada nombre de la ruta.
+b)
+Seleccione la pestaña Data en la barra de herramientas.
+En el extremo derecho, seleccione Data Analysis, seleccione ANOVA: Two-Factor Without Replication, y después haga clic en OK.
+c)
+En el cuadro de diálogo, el Input Range es A3:E8, haga
+clic en Labels, seleccione G3 para el Output Range y
+luego haga clic en OK.
+5. Los comandos en Excel de la prueba ANOVA de dos vías
+con interacción de la página 439 son:
+a)
+Escriba los datos en Excel como se muestra en la página 437.
+b)
+Seleccione la pestaña Data en la barra de herramientas.
+En el extremo derecho, seleccione Data Analysis. Seleccione ANOVA: Two-Factor With Replication, y después haga clic en OK.
+c)
+En el cuadro de diálogo, escriba el Input Range como
+B2:F17, escriba Rows per simple como 3, seleccione
+New Worksheet Ply y después haga clic en OK.

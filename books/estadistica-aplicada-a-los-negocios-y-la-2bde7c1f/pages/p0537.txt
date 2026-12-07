@@ -1,0 +1,46 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Describir la relación
+entre diversas variables
+independientes y una variable
+dependiente mediante el
+análisis de regresión múltiple.
+OA2 Elaborar, interpretar y
+aplicar una tabla ANOVA.
+OA3 Calcular e interpretar
+medidas de asociación de la
+regresión múltiple.
+OA4 Realizar una prueba de
+hipótesis para determinar si
+los coeficientes de regresión
+difieren de cero.
+OA5 Realizar una prueba de
+hipótesis de cada uno de los
+coeficientes de regresión.
+OA6 Utilizar el análisis
+residual para evaluar las
+suposiciones del análisis de
+regresión múltiple.
+OA7 Evaluar los efectos de
+las variables independientes
+correlacionadas.
+OA8 Evaluar y utilizar
+variables independientes
+cualitativas.
+OA9 Comprender e
+interpretar la posible
+interacción entre variables
+independientes.
+OA10 Explicar la regresión
+por pasos.
+Análisis de correlación
+y regresión múltiple
+El departamento de préstamos hipotecarios del Bank of New England,
+estudia datos de préstamos recientes. Resultando de interés particular
+factores como el valor de la casa, el nivel de educación del prestatario,
+su edad, el pago hipotecario mensual y su género se relacionan con el
+ingreso familiar. ¿Estas variables son factores eficaces de predicción de
+la variable dependiente del ingreso familiar? (Consulte el
+Ejemplo/Solución en la sección 14.9 y el objetivo 1.)

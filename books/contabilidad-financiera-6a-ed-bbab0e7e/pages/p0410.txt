@@ -1,0 +1,68 @@
+Normas de información fi nanciera aplicables a cuentas por pagar
+Al vencimiento se cancela el documento:
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 30
+Documentos por pagar
+$600 000
+Bancos
+$600 000
+Registro del pago del documento a 90 días al Banco de la Nación, S. A.
+Además, se reconocen los gastos por intereses:
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 30
+Gasto por intereses
+$27 000
+Intereses pagados por adelantado
+$27 000
+Para reconocer el gasto por intereses del documento.
+Si se realizan asientos de ajustes mensuales, sería necesario cancelar la parte correspondiente al
+mes del interés pagado por adelantado y reconocer el gasto por intereses del periodo. En este caso se
+reconocería un gasto por interés mensual de $9 000 ($600 000 × 18% × 30/360 días) y se registraría
+cargando a la cuenta gasto por intereses y abonando a intereses pagados por adelantado .
+Cuando se utilizó el primer método, Refacciones Originales, S. A., pudo hacer uso de los $600 000
+durante los 90 días, a una tasa real de interés de 18%. En el segundo método solo pudo utilizar $573 000
+con una tasa de interés real superior.
+Normas de información fi nanciera
+aplicables a cuentas por pagar
+Las partidas relacionadas con las cuentas por pagar son tema de estudio para la normatividad contable,
+por ello se presenta el siguiente cuadro comparativo:
+Normas Internacionales
+de Información Financiera
+Normas Mexicanas
+de Información Financiera
+Normas
+No existe boletín o norma específi ca vigente que agrupe todos los conceptos
+aplicables para las partidas por pagar.
+Los aspectos relevantes aplicables a
+este tipo de partidas se mencionan en
+las NIC núm. 1 y 39.
+Boletín C-9 Pasivo, provisiones, activos y pasivos contingentes y compromisos.
+Concepto
+Un pasivo debe clasifi carse como
+corriente cuando se espera liquidar en
+el curso normal de la operación de la
+empresa o debe liquidarse dentro del
+periodo de doce meses desde la fecha
+del balance (tomado de la NIC núm.
+1 “Presentación de Estados Financieros”).
+El pasivo comprende obligaciones presentes provenientes de operaciones o transacciones pasadas, como:
+adquisición de mercancías o servicios, pérdidas o gastos,
+obtención de préstamos para fi nanciamiento de activos.
+Reglas
+aplicables
+I. Es apropiado registrar los pasivos a favor de proveedores deduciendo los descuentos comerciales, pero sin
+deducir los descuentos por pronto pago.
+II. En el caso de préstamos en efectivo, el pasivo debe
+registrarse por el importe recibido o utilizado.
+III. Es importante presentar por separado los adeudos a
+favor de proveedores por la adquisición de bienes y
+servicios que representan las actividades principales de
+la empresa.
+IV. Los pasivos que representen fi nanciamientos bancarios
+a corto plazo deben presentarse por separado.

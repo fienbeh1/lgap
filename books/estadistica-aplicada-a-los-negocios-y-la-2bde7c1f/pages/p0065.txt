@@ -1,0 +1,50 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+vehículo vendido en Applewood Auto Group con las que obtuvo un grupo similar, Fowler
+Motors, ubicado en Grayling, Michigan. Para hacerlo, debe construir dos polígonos de frecuencias, uno sobre el otro, como lo muestra la gráfica 2-6. A partir de la gráfica, dos cosas
+resultan evidentes:
+• Que la ganancia típica que obtiene Fowler es más alta: alrededor de $2 000 Applewood
+Auto Group y $2 400 Fowler.
+• Existe menos dispersión en las ganancias en Fowler Motors que en Applewood. El límite
+inferior de la primera clase de Applewood es $0 y el superior, $3 600. En el caso de
+Fowler Motors, el límite inferior es $800 y el superior es el mismo: $3 600.
+El número total de autos vendidos en las dos concesionarias es aproximadamente el
+mismo, así que es posible llevar a cabo una comparación directa. Si la diferencia entre
+el número total de autos vendidos es mayor, convertir las frecuencias en frecuencias relativas
+y representar en seguida las dos distribuciones permitiría obtener una comparación más clara.
+Fowler Motors
+Applewood
+Auto Group
+Frecuencia
+1 200
+1 600
+2 000
+2 400
+2 800
+3 200
+3 600
+Ganancia (en dólares)
+GRÁFICA 2-6 Distribución de ganancias de vehículos en Applewood Auto Group
+y en Fowler Motors
+Autoevaluación 2-5
+Las importaciones anuales de un grupo de proveedores del sector electrónico aparecen en la
+siguiente distribución de frecuencias.
+Importaciones
+Número de
+Importaciones
+Número de
+(millones de dólares)
+proveedores
+(millones de dólares)
+proveedores
+2 a 5
+11 a 14
+5 a 8
+14 a 17
+8 a 11
+a)
+Represente las importaciones por medio de un histograma.
+b)
+Muestre las importaciones por medio de un polígono de frecuencias relativas.
+c)
+Resuma las facetas importantes de la distribución (como clases, incluyendo las frecuencias
+más alta y más baja).

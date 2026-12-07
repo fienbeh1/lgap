@@ -1,0 +1,110 @@
+El siguiente diagrama de tiempo muestra la situación que se tendría al inicio del
+noveno mes:
+5797.26
+A
+A
+A
+A
+18 meses
+…
+12 000
+Tomando el inicio del noveno mes (final del octavo mes) como fecha focal, se forma
+la siguiente ecuación de valor:
++
+−
++
+⎡
+⎤
+−
+A
+5797.26
+(1
+0.0056)
+0.0056
+12 000
+(1
+0.0056)
+⎢⎢⎢
+⎥⎥⎥
+=
++
+⎣
+⎦
++
+=
+A
+5797.26
+8.753088718
+11 348.24228
+A
+634.17 dólares
+■
+Ejemplo 7.29
+Un automóvil usado se vende en $72 000 de contado, o bien, mediante un enganche de
+$20 000 y 6 pagos de $8000 por bimestre vencido, así como un séptimo pago final. Si la
+tasa de interés es del 22% capitalizable cada bimestre, ¿cuál será el valor del pago final?
+Solución
+Saldo por financiar  72 000  20 000  $52 000
+x
+7 bimestres
+52 000
+Colocando la fecha focal al final del séptimo bimestre, se observa que ésta se
+encuentra en un período posterior al último pago de $8000. Por lo tanto, se puede
+considerar que los $8000 forman una anualidad anticipada. La ecuación de valor es:
+donde x representa el valor del pago final.
+⎡
+⎤
+0.22
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+0.22
+x
+52 000 1
+0.22
++
+⎛
++
+⎛
+⎞
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟+
+⎠
+⎟⎟
+=
+0.22
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+=
++ x
+66 907.88223
+54 550.5548
+x
+$12 357.33
+Si se toma como fecha focal el momento actual, entonces el problema se resuelve
+mediante una ecuación de valor que involucra la fórmula del valor presente de una
+anualidad vencida.
+■
+Ejemplo 7.30
+Una tienda departamental vende una computadora laptop en $17 600, precio de contado.
+Se puede adquirir a crédito dando un pago inmediato de $1874.70 y 11 mensualidades
+de $1874.70. Calcule la tasa de interés si la capitalización de los intereses es mensual.
+Matemáticas financieras

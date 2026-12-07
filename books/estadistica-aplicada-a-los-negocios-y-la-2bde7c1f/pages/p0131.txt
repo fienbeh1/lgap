@@ -1,0 +1,32 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+El siguiente ejemplo explica los detalles para elaborar un diagrama de tallo y hojas.
+Ejemplo
+La tabla 4-1 contiene la lista de la cantidad de espacios publicitarios de 30 segundos en radio
+que compró cada uno de los 45 miembros de la Greater Buffalo Automobile Dealers Association
+el año pasado. Organice los datos en un diagrama de tallo y hojas. ¿Alrededor de qué valores
+tiende a acumularse el número de espacios publicitarios? ¿Cuál es el número menor de espacios publicitarios comprados? ¿El número máximo de espacios comprados?
+TABLA 4-1 Número de espacios publicitarios que compraron los miembros de la Greater
+Buffalo Automobile Dealers Association
+Solución
+De acuerdo con los datos de la tabla 4-1, el número mínimo de espacios publicitarios comprados es de 88. Por ello, el primer valor de tallo es 8. El número máximo es 156, así que los valores de tallo comienzan en 8 y continúan hasta 15. El primer número de la tabla 4-1 es 96, que
+tendrá un valor de tallo de 9 y un valor de hoja de 6. Al desplazarnos por el renglón superior, el
+segundo valor es de 93 y el tercero de 88. Después de considerar los primeros tres valores de
+datos, el diagrama queda de la siguiente manera:
+Tallo
+Hoja
+6 3
+Al organizar los datos, el diagrama de tallo y hojas queda de la siguiente manera:
+Tallo
+Hoja
+8 9
+6 3 5 6 4 4 7
+8 7 3 4 6 3
+7 3 2 7 2 1 9 8 3
+7 5 7 0 5 5 0 4
+9 5 2 9 4 6 8
+8 2 3
+6 5 5
+El procedimiento acostumbrado consiste en ordenar los valores de las hojas de menor a
+mayor. La última línea, la fila que se refiere a los valores próximos a 150, se vería de la siguiente manera:
+@
+La tabla final sería la siguiente, en la cual están ordenados todos los valores de las hojas:

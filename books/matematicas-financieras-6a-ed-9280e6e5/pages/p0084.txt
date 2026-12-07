@@ -1,0 +1,37 @@
+3. Si t es inversamente proporcional a (b  4), y si b  10 cuando t  5,
+encuentre el valor de b cuando t  24.
+4. Si el binomio (a  b) varía en forma inversamente proporcional al cuadrado de b, y si a  5 cuando b  4, calcule el valor de a cuando b  7.
+5. Si A varía en forma inversamente proporcional al logaritmo natural de
+B, y si B  25 cuando A  10.75, calcule B cuando A  24.
+6. La velocidad necesaria para recorrer una distancia conocida es inversamente proporcional al tiempo empleado en recorrerla. Si un automóvil
+recorre cierta distancia en 45 minutos a 60 km/h, ¿qué velocidad se
+necesita para recorrer la misma distancia en media hora?
+7. Se ha encontrado que el volumen de ventas de botas de la compañía
+Rancho Nuevo es inversamente proporcional a la cantidad 2.5p, en
+donde p es el precio de venta de un par de botas. Si las ventas promedio son de 27 000 pares por mes cuando el par se vende en $790,
+encuentre el volumen de ventas promedio por mes si el precio se incrementa a $850.
+8. La demanda de cierto artículo varía en forma inversamente proporcional a la raíz cuadrada de su precio unitario. Si el artículo tiene una
+demanda mensual de 738 000 unidades cuando el precio es de $630 por
+unidad, ¿cuál será la demanda mensual si el precio sube a $645?
+9. Se ha encontrado que el volumen de ventas mensual promedio V de
+relojes marca Gamma de la empresa Swiss Co. es inversamente proporcional a la cantidad (300  p), donde p es el precio de venta de un
+reloj. Si el volumen de ventas mensuales promedio es de 810 000 dólares cuando un reloj cuesta 430 dólares, ¿cuál es el volumen de ventas
+esperado si el precio del reloj se incrementa a 480 dólares?
+10. Carlos decide vaciar el agua de su alberca a fin de limpiarla. Él sabe que
+el tiempo necesario para vaciar la alberca es inversamente proporcional a la velocidad de bombeo. La última vez que vació el agua de la alberca se tardó 50 minutos utilizando una bomba que proporciona una
+velocidad de bombeo de 300 litros por minuto. Carlos ahora cuenta con
+una bomba que permite vaciar la alberca a una velocidad de 800 litros
+por minuto. ¿Cuánto tiempo le tomará vaciar la alberca con la bomba
+nueva?
+11. Dos llaves de idénticas características llenan un tanque con agua en
+6 horas. ¿Cuánto tiempo emplearán en llenar el tanque 3 llaves iguales
+a las anteriores?
+12. Si una persona tarda 6 horas en pintar una habitación, ¿cuánto tiempo
+se tardarán 3 personas en pintar la misma habitación? Exprese el resultado en minutos.
+13. Un libro tiene 758 páginas de 439.9 cm2 cada una. Se desea reeditarlo
+con páginas de 20.8 cm de ancho por 28.2 cm de largo. Sabiendo que el
+tipo de letra será la misma, ¿cuántas páginas tendrá la nueva edición?
+14. Una rueda dentada de 40 dientes engrana con otra de 52 dientes. Si la
+primera rueda gira a 75 rpm (revoluciones por minuto), ¿cuántas rpm
+gira la segunda?
+Variación proporcional

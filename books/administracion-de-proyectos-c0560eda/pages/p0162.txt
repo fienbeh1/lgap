@@ -1,0 +1,35 @@
+138 Administración de proyectos
+Nombre/descripción
+Identificador
+Esfuerzo/trabajo
+Fecha inicio
+Fecha fin
+Figura 4.10 Principales atributos de la actividad
+El proceso de planifi cación del tiempo se realiza revisando la EDT para analizar cada una
+de sus actividades con el fi n de entenderlas cabalmente y precisar sus atributos, entre los
+cuales destacan, como podemos ver en la fi gura 4.10 su nombre e identifi cador, la descripción de la actividad, el esfuerzo o trabajo necesario para llevarla a cabo, las actividades predecesoras y sucesoras, y las restricciones y supuestos. Para obtener el Diagrama de
+red del proyecto se examina de nuevo la EDT con el fi n de —con base en la lógica o naturaleza del trabajo a realizar— especifi car las precedencias entre las actividades del proyecto.
+Existen varias técnicas para hacerlo; el método de diagramación por precedencias, que
+es el más usado, se sirve de nodos, los cuales representan cada actividad y generalmente
+se presentan como rectángulos unidos por fl echas, que nos dan el sentido del fl ujo del
+trabajo, como podemos apreciar en el caso del desayuno en la fi gura 4.8.
+1. Estimación del esfuerzo o trabajo necesario para sacar
+adelante la actividad (expresado en horas-hombre).
+2. Determinación de la duración de la actividad (expresada en horas, días, semanas, etc.), considerando el
+esfuerzo necesario, las herramientas utilizables y la
+productividad y disponibilidad de tiempo de los participantes detallada en el cronograma del proyecto.
+Figura 4.11 Estimación de la duración de la actividad con base en el esfuerzo
+o trabajo necesario para realizarla
+Ahora, como se aprecia en la fi gura 4.11, para estimar la duración de las actividades y
+del proyecto en su conjunto, consideramos primero el esfuerzo necesario para efectuar
+la actividad correspondiente —expresado en horas-hombre y precisado previamente—, y
+revisamos los recursos con que contaremos al momento de ejecutarla, su productividad
+y la disponibilidad de los mismos expresada en el calendario laboral, para llegar a una
+estimación de tiempo en horas, días, semanas, etcétera.
+Existen diversas técnicas para estimar el esfuerzo y duración de una actividad. Entre las
+más usadas encontramos la estimación por analogía, en que se compara la actividad con
+una semejante que ya hayamos realizado en otro proyecto, o el juicio experto, aportado
+por un miembro del equipo con experiencia en el área de aplicación o de una persona
+contratada ex profeso. Es importante que en esta estimación participen, de una u otra
+manera, los miembros del equipo que realizarán las tareas durante la ejecución para que
+las entiendan cabalmente y adquieran un compromiso hacia ellas.

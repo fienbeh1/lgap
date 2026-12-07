@@ -1,0 +1,60 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+es de 30 y 26 millas, respectivamente. Con un nivel de significancia de 0.05, ¿existe alguna diferencia entre el número medio de millas recorrido al mes entre los empleados de Cincinnati y los de
+Pittsburgh?
+5.
+Se sospecha que la altura de las mujeres es un factor para tener partos difíciles; esto es, una mujer
+más bajita tiene más probabilidades de necesitar una cesárea. Un investigador médico encontró,
+en una muestra de 45 mujeres que habían tenido un parto normal, que su estatura media era de
+61.4 pulgadas. Una segunda muestra de 39 mujeres que fueron sometidas a cesárea tuvo una
+estatura media de 60.6 pulgadas. Suponga que la población de estaturas relacionadas con los
+partos normales tiene una desviación estándar de 1.2 pulgadas. También, que las estaturas de la
+población de mujeres que tuvieron partos por cesárea tiene una desviación estándar de 1.1 pulgadas. ¿Eran más bajas las que tuvieron parto por cesárea? Utilice un nivel de significancia de
+0.05. Encuentre el valor p y explique lo que significa.
+6.
+Mary Jo Fitzpatrick es la vicepresidenta de servicios de enfermería del hospital Luke’s Memorial.
+Hace poco observó que en las ofertas de trabajo para enfermeras sindicalizadas, los sueldos son
+más altos que para las no sindicalizadas. Decidió investigar y reunió la información siguiente.
+Desviación estándar
+Tamaño
+Grupo
+Salario medio
+de la población
+de la muestra
+Sindicalizadas
+$20.75
+$2.25
+No sindicalizadas
+$19.80
+$1.90
+¿Es razonable concluir que las enfermeras sindicalizadas ganan más? Utilice un nivel de significancia de 0.02. ¿Cuál es el valor p?
+11.3 Prueba de proporciones de dos muestras
+En la sección anterior se consideró una prueba de medias poblacionales. Sin embargo, con
+frecuencia también se tiene interés en saber si dos proporciones de muestras provienen de
+poblaciones iguales. A continuación se presentan algunos ejemplos.
+• El vicepresidente de recursos humanos desea saber si hay alguna diferencia entre la proporción de empleados asalariados por hora que faltan más de 5 días de trabajo por año
+en las plantas de Atlanta y Houston.
+• General Motors considera un diseño nuevo para el Chevy Malibú. El diseño se muestra a
+un grupo de compradores potenciales menores de 30 años de edad y a otro grupo de
+mayores de 60 años. La compañía quiere saber si hay alguna diferencia entre la proporción de los dos grupos a quienes les gusta el diseño nuevo.
+• Un asesor de la industria de aerolíneas está investigando el miedo a volar entre los adultos. En específico, la compañía desea saber si hay alguna diferencia entre la proporción
+de hombres con respecto a mujeres que temen viajar en avión.
+En los casos anteriores, cada elemento o individuo muestreado se clasifica como “éxito” o
+“fracaso”. Es decir, en el ejemplo del Chevy Malibú, cada comprador potencial se clasifica
+como “le gusta el diseño nuevo” o “no le gusta el diseño nuevo”. Después, se compara la proporción del grupo de menores de 30 años de edad con la proporción del grupo de mayores
+de 60 años que indique el gusto por el diseño nuevo. ¿Las diferencias se deben a la casualidad? En este estudio no se obtiene ninguna medida, sólo se clasifican los individuos u objetos.
+OA2 Efectuar la prueba
+de la hipótesis de que dos
+proporciones de poblaciones
+son iguales.
+Para realizar la prueba, suponga que la muestra es lo bastante grande para que la distribución normal sirva como una buena aproximación a la distribución binomial. El estadístico de
+prueba sigue la distribución normal estándar. El valor de z se calcula a partir de la fórmula
+siguiente:
+(11-3)
+A
+p1  p2
+z 
+pc(1  pc)
+pc(1  pc)
+
+n1
+n2

@@ -1,0 +1,66 @@
+CAPÍTULO 15 Números índice
+TABLA 15-2 Cálculo del índice de precios de alimentos 2009, 1999  100
+Artículo
+Precio en 1999
+Precio en 2009
+Índice simple
+Pan blanco, costo por libra
+$ 0.87
+$ 1.28
+147.1
+Huevos, docena
+1.05
+2.17
+206.7
+Leche blanca, galón
+2.94
+3.87
+131.6
+Manzanas, Red Delicious, 1 libra
+0.86
+1.16
+134.9
+Jugo de naranja, concentrado, 12 onzas
+1.75
+2.54
+145.1
+Café, 100% grano tostado, 1 libra
+3.43
+3.68
+107.3
+Total
+$10.90
+$14.70
+El precio del café aumentó 7.3%, determinado por 107.3  100  7.3. Luego sería natural promediar los índices simples. La fórmula es:
+(15-2)
+P  ©Pi
+n
+donde Pi representa el índice simple de cada uno de los artículos, y n, el número de artículos.
+En este ejemplo, el índice es 145.5, determinado por:
+n
+ 147.1  . . .  107.3
+P  ©Pi
+ 872.7
+ 145.5
+Esto indica que la media del grupo de índices aumentó 45.5% de 1999 a 2009.
+Una característica positiva del promedio simple de índices de precios es que se obtendría
+el mismo valor del índice sin importar las unidades de medida. En el índice anterior, si las manzanas estuvieran en toneladas, en lugar de libras, el impacto de las manzanas en el índice
+combinado no cambiaría. Es decir, la mercancía “manzanas” representa uno de seis artículos
+incluido en el índice, por lo cual el efecto del artículo no se relaciona con las unidades. Una
+característica negativa de este índice es que no considera la importancia relativa de los artículos que se consideran. Por ejemplo, la leche y los huevos reciben la misma ponderación,
+si bien una familia común puede gastar mucho más durante el año en leche que en huevos.
+Índice agregado simple
+Una segunda posibilidad es sumar los precios (en lugar de los índices) de los dos periodos y
+luego determinar el índice con base en los totales. La fórmula es:
+(15-3)
+P  ©pt
+ 100
+©p0
+A éste se le denomina índice agregado simple. El índice de los artículos de alimentos anteriores se determina al sumar los precios de 1999 y 2009. La suma de los precios del periodo
+base es $10.90, y del periodo dado, $14.70. El índice agregado simple es 134.9, lo que significa que el grupo de precios agregado aumentó 34.9% en el periodo de 10 años.
+P  ©pt
+(100)  $14.70
+$10.90 (100)  134.9
+©p0
+Como en el valor de un índice agregado simple pueden influir las unidades de medición,
+no se emplea con frecuencia. En este ejemplo, el valor del índice diferiría de manera significativa si se fuera a reportar el precio de las manzanas en toneladas en lugar de libras. También

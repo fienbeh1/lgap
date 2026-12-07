@@ -1,0 +1,48 @@
+Planifi cación del proyecto 139
+Cuando no se tiene experiencia en el área de aplicación del proyecto, es recomendable
+que el equipo de trabajo, encabezado por el administrador del proyecto, haga una estimación de tiempos optimista, otra pesimista y otra más probable para cada actividad. En la
+primera, se puede considerar que todo saldrá bien al realizar la actividad; en la estimación
+pesimista se asume que varias cosas necesariamente saldrán mal, y en la más probable, se
+considera más objetivamente que se presente algún evento imprevisto. Al fi nal se calcula un
+promedio ponderado de las estimaciones obtenidas por medio de la fórmula siguiente:
+Estimación ponderada = E. optimista + 4 E. más probable + E. pesimista/ 6
+Conviene anotar los eventos identifi cados que pueden afectar el desarrollo del trabajo,
+para el posterior análisis de riesgos del proyecto.
+De esta forma elaboramos el Cronograma del proyecto en forma de diagrama de barras o diagrama de Gantt, que podemos ver en la fi gura 4.7 para el caso del desayuno.
+4.2.4 Documentos del desarrollo del cronograma
+En la fase de planifi cación del proceso de administración del tiempo, como podemos
+apreciar en la fi gura 4.12, encontramos como entradas principales el Enunciado del alcance y la EDT, desarrollados durante el proceso de defi nición y planifi cación del alcance, y
+como salida el Cronograma del proyecto. Existe una etapa intermedia que es el Desarrollo
+de la red del proyecto.
+Al término de este capítulo se presenta el Diagrama de red y el cronograma de tres
+casos de estudio. Se sugiere escoger para su lectura y discusión el caso concreto que prefi era: de administración, de ingeniería o de tecnologías de información.
+Enunciado
+del alcance
+A
+C
+B
+B
+Metodología
+i
+f
+A, B y C
+A
+A
+C
+C
+B
+…
+Productos
+Enunciado del alcance
+EDT
+Diagrama de red
+Cronograma
+Figura 4.12 Secuencia de documentos de la planifi cación alcance-tiempo
+4.2.4.1 Diagrama de red
+El Diagrama de red —como ya se dijo anteriormente— es una representación gráfi ca de
+las actividades del proyecto y de las relaciones lógicas que se establecen entre ellas. Generalmente toma la forma de una red donde las actividades se representan con nodos en
+forma de rectángulos, y las precedencias entre los nodos se marcan por medio de fl echas.
+En cada actividad se especifi can sus atributos (al menos sus fechas de inicio y término).
+Puede incluir las actividades de administración del proyecto, como son las propias de los
+procesos de iniciación, planifi cación, control y cierre; las demás son las actividades de
+ejecución que permiten generar los productos del trabajo.

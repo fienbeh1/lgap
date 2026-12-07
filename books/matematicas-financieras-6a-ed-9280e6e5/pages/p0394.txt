@@ -1,0 +1,43 @@
+Celda
+Fórmula
+B9
+D9C9
+C9
+E8*(0.2/4)
+D9
+-$D$4
+E9
+E8B9
+Observe que en la fórmula de la celda D9 después del signo igual hay un signo
+negativo a fin de hacer positivo el valor tomado de la celda D4, el cual es negativo.
+Asimismo, la fórmula contiene referencias de celda absoluta, la cual se indica utilizando el signo $.
+Una vez introducidas las fórmulas, éstas se copian a lo largo de las columnas
+utilizando el controlador de relleno.
+Recuerde que las referencias
+de celda absoluta indican
+que se desea mantener
+constante tanto la columna
+como la fila a la cual se hace
+referencia.
+Los números de la columna Mes se colocan de la siguiente forma: se escribe el
+número 0 en la celda A8, se seleccionan las celdas A8 a A14 y posteriormente se
+rellenan las celdas como una serie. De esta forma se colocan automáticamente los
+números del 1 al 6.
+La tabla de amortización completa se muestra en la figura 8.5.
+Ejercicios
+Figura 8.5
+■
+1.
+Utilizando la hoja de cálculo Excel, resuelva los ejercicios 8, 10, 12 y 20 de la serie
+de ejercicios 8.3.
+2.
+En un periódico local se publicó el siguiente anuncio:
+¿Quiere estrenar automóvil?
+r -FPGSFDFNPTFMOVFWPNPEFMPEFQPSUJWP4QFFEm4
+r 1SFDJPEFDPOUBEP
+r y%FTFBDPNQSBSMPBDSÊEJUP
+− Pague sólo el 20% de enganche y el resto en 36 abonos mensuales.
+− La mejor tasa de financiamiento del mercado: 17% anual capitalizable
+mensualmente.
+Amortización y fondos de amortización
+Amortización y fondos de amortización

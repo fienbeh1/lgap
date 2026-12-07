@@ -1,0 +1,59 @@
+Planifi cación del proyecto 127
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de un software
+FUENTE
+ID
+B04
+Contar con procesos defi nidos, documentados y actualizados que faciliten
+su aprendizaje y administración, de preferencia bajo el estándar ISO 9000.
+Clientes.
+Media
+Plan estratégico y anual
+B05
+Contar, en el plazo de un año, con sistemas de información alineados a
+las estrategias del negocio y que permitan:
+Clientes.
+Alta
+Plan estratégico y anual
+B05.1 Tomar decisiones de forma oportuna al poder conocer el
+desempeño del negocio de manera sistemática y realista
+B05.2 Integrar y mejorar sistemas y procesos
+B05.3 Trabajar colaborativamente y de forma remota
+…
+…
+…
+…
+Extracto de la especifi cación de requisitos.
+ID
+FUENTE
+F01
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de ventas:
+Entrevistas a clientes y usuarios.
+Incremento 2 (excepto
+F01.6 y F01.8, que se
+dejan para incremento
+4)
+F01.1 Presupuesto
+Benchmark
+F01.2 Pedido
+F01.3 Remisión
+F01.4 Facturación
+F01.5 Devolución
+F01.6 Estadística de ventas
+F01.7 Administración de clientes
+F01.8 Reportes de ventas
+F02
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de cuentas por cobrar:
+Entrevistas a clientes y usuarios.
+Incremento 1 (excepto
+F02.4, que se deja
+para incremento 5)
+F02.1 Abonos a cuentas
+Benchmark
+F02.2 Notas de crédito
+F02.3 Notas de cargo
+F02.4 Cálculo de intereses
+F02.5 Antigüedad de saldos
+F02.6 Reportes de cobranza

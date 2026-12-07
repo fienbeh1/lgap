@@ -1,0 +1,36 @@
+Medidas de tendencia central y de posición
+C
+Cuadro 2.1
+Núm.
+Serie
+Promedio aritmético
+Total
+El ejemplo anterior puede expresarse en términos generales de la siguiente manera:
+M 1 M 1 M 1 ··· 1 M 5 a1 1 a2 1 a3 1 ··· 1 an
+[
+nM 5 a1 1 a2 1 a3 1 ··· 1 an
+Al despejar n:
+M
+a
+a
+a
+a
+n
+n
+$
+(2.1)
+. Al usar este símbolo, la
+ecuación (2.1) queda de la siguiente forma:
+n
+∑
+La suma de los términos de la serie puede expresarse como:
+ai
+i
+n
+∑
+a
+i
+i
+M
+(2.2)
+n

@@ -1,0 +1,83 @@
+C405
+Caso 29 La caída de IBM
+no pudo responder con rapidez a las reducciones de precios aplicadas por sus rivales ni fue capaz de introducir
+nuevos tipos de computadoras personales, debido a su
+estilo de toma de decisiones tan centralizado. Siempre
+que un competidor reducía sus precios, los gerentes de
+la división de computadoras personales tenían que obtener la aprobación del comité de dirección corporativa
+para reducir los suyos, un proceso que a veces llevaba
+meses. En consecuencia, la división de PC nunca pudo
+anticiparse a sus rivales. Además, tal como en el caso de
+las minicomputadoras, la rivalidad entre los gerentes
+de las divisiones de PC y de mainframe obstaculizó los
+esfuerzos por explotar con rapidez el potencial de los nuevos y potentes microprocesadores.
+Point. Apple redujo cinco veces sus precios en 1993,
+para alcanzar una reducción total de 33% en sus computadoras costosas, en un esfuerzo por incrementar las ventas en Estados Unidos. Los fabricantes de PC también
+luchaban por la distribución y la oferta de productos o
+servicios adicionales, como el caso de las garantías. El
+precio de las PC variaba entre $500 para los clones hasta
+$2 000 para las laptop a $25 000 para los concentradores de redes. Las PC dominaban la industria, con ventas
+mundiales de $93 000 millones en 1993, en comparación con las ventas de mainframe de $50 000 millones.
+Tan sólo el segmento de las laptop alcanzó los $5 670
+millones en 1990. Sin embargo, IBM no tuvo un producto para este segmento de mercado sino hasta 1991.
+También se enfrentó a la difícil competencia del líder de
+mercado, Toshiba, así como a la de Apple.
+Los competidores de IBM actuaron con rapidez para
+incrementar la potencia de sus PC al explotar el poder
+de la nueva generación de microprocesadores. También
+alentaron el desarrollo de un software nuevo y poderoso.
+Este software podía vincular a las PC y convertirlas en
+una computadora más poderosa, como una minicomputadora o una estación de trabajo, de manera que una
+red de PC podía funcionar de manera tan eicaz como
+una mainframe, pero de manera más cómoda y sólo a una
+fracción del costo.
+En 1992, para IBM y los analistas de la industria era
+evidente que se había convertido en un competidor más
+en un mercado muy reñido. Desde 1990, la división de
+PC de IBM aún no era rentable. Esto debido a la intensa
+competencia de precios y a que sus costos eran superiores a los de sus competidores como Compaq, que actuó
+con rapidez para reducirlos en 1990 cuando los precios
+de las PC comenzaron a disminuir.
+La respuesta de IBM a la competencia en la industria
+de las computadoras personales durante toda la década de
+1980 se vio afectada por su “mentalidad mainframe”. A
+pesar de ser indiscutible que se desarrollaban nuevos segmentos en el mercado del cómputo y que se encontraban
+nuevos usos para las computadoras, los directivos de IBM
+aún ignoraban la amenaza potencial que suponían para
+sus mainframe las minicomputadoras o las computadoras
+personales. IBM no era la única en percibir la magnitud de
+los cambios en el entorno. Kenneth Olsen, uno de los fundadores del fabricante de minicomputadoras DEC, confesó en público, “Las computadoras personales son sólo
+juguetes” cuando discutía el desafío de las PC para las
+minicomputadoras, tal como IBM había hecho diez años
+antes, al restar importancia a la amenaza que las minicomputadoras signiicaba para las mainframe. La ilosofía
+de Olsen cegó a la alta gerencia de IBM ante la posibilidad de que las potentes PC pudieran convertirse en una
+amenaza para la línea principal de IBM de mainframe de
+negocios. Este predicamento fue un tanto sorprendente,
+dado que la industria de las computadoras siempre había
+estado dominada por el cambio tecnológico. El éxito de
+IBM era en sí mismo el resultado de actuar con rapidez y
+decisión para explotar las oportunidades que encerraba
+una nueva tecnología: la máquina de tarjetas para perforar, el transistor y el circuito integrado.
+Estaciones de trabajo
+Las estaciones de trabajo son la cuarta ola de computadoras que siguió a las mainframe, las minicomputadoras y las PC. Mientras que estas últimas están diseñadas
+para trabajos individuales, como procesamiento de
+palabras y análisis inancieros, las estaciones de trabajo
+son, en esencia, PC más poderosas diseñadas para
+conectarse entre sí y a una mainframe por medio de
+software. Las estaciones de trabajo pueden analizar
+resultados inancieros y rastrear inventarios con mucha
+mayor rapidez que las PC y a un precio más bajo que las
+minicomputadoras o mainframe. Una red de estaciones
+de trabajo también puede unirse a una estación de trabajo (o minicomputadora) más poderosa, llamada servidor de archivos, que contiene los archivos y las bases
+de datos de una empresa o que puede recuperarlos de
+su computadora mainframe. El precio de las estaciones
+de trabajo solía variar de entre $5 000 a $100 000, y
+se desarrollaron en primera instancia para cientíicos e
+ingenieros, pero cada vez las utilizaban más los profesionales de negocios. El nuevo software de red vincula
+las estaciones de trabajo de manera que muchas personas pueden trabajar juntas de manera simultánea en
+el mismo proyecto. Estas máquinas de escritorio tienen
+presentaciones gráicas fáciles de usar y permiten a las
+personas de distintas máquinas compartir datos y software. Para 1988, el mercado de las estaciones de trabajo
+Durante toda la década de 1980, la división de
+computadoras personales de IBM (que es la operación
+de computadoras personales más grande del mundo)

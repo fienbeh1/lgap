@@ -1,0 +1,60 @@
+19.2 Breve historia del control de calidad
+supervisar la calidad de muchos procesos y servicios. Las tablas de control permiten identificar cuándo un proceso o servicio está “fuera de
+control”, es decir, cuándo llega el momento en el que se produce un número excesivo de unidades defectuosas.
+El interés en la calidad se aceleró de forma impresionante en Estados
+Unidos desde finales de la década de 1980. Encienda la televisión y vea
+los comerciales de Ford, Nissan y GM donde destacan el control de calidad en sus líneas de ensamble. En la actualidad es uno de los temas “de
+moda” en todas las facetas de los negocios. V. Daniel Hunt, un connotado
+asesor estadounidense en control de calidad, reporta que en la actualidad,
+en Estados Unidos, de 20 a 25% del costo de producción se gasta en
+detectar y corregir errores. Además, agrega que el costo adicional de reparar o reemplazar productos defectuosos sobre la marcha ocasiona que
+el costo total de la calidad deficiente sea de casi 30%. En Japón, indicó,
+este costo es de apenas 3 por ciento.
+En años recientes, las compañías se motivaron para mejorar la calidad
+en un esfuerzo por obtener reconocimiento en este renglón. El Malcolm
+Baldrige National Quality Award, establecido en 1988, se otorga anualmente a compañías
+estadounidenses que demuestren excelencia en el logro y administración de la calidad. Las
+categorías del premio son manufactura, servicios, negocios pequeños, cuidado de la salud y
+educación. Los ganadores de años recientes fueron, entre otros, Xerox, IBM, la University of
+Wisconsin-Stout, Ritz-Carlton Hotel Corporation, Federal Express y Cadillac. Los ganadores
+en 2009 fueron:
+• Honeywell Federal Manufacturing & Technologies, LLC (FM&T) resultó ganadora en la
+categoría de manufactura. Es una de las más versátiles empresas de bajo volumen y alta
+confiabilidad en la producción en Estados Unidos, que da servicio a agencias gubernamentales, laboratorios nacionales, universidades e industrias en aquel país. El índice
+general de satisfacción del cliente con la compañía llegó a o por encima de 95% durante
+los pasados cuatro años, lo que la compara favorablemente con otras empresas similares, cuyos niveles oscilaron de 78 a 85% en el mismo periodo.
+• AtlantiCare fue uno de los ganadores de 2009 en la categoría de cuidado de la salud. La
+organización es un sistema de salud no lucrativo del sureste de Nueva Jersey, que proporciona cuidados a enfermos agudos y crónicos, servicios preventivos y a pacientes en
+riesgo, e información sobre la salud. Entre otros logros, las encuestas de 2007 a 2009
+muestran que los resultados de satisfacción del cliente estuvieron por encima de 90° percentil del punto de referencia nacional, lo que incluye a los correspondientes a centro quirúrgico, el instituto de la columna vertebral, urgencias y laboratorios clínicos.
+• MidwayUSA recibió el premio en la categoría de pequeñas empresas. La firma es un negocio familiar, dedicada a la venta al menudo por catálogo e internet que ofrece productos
+para realizar disparos, recarga, armería y cacería. Los clientes al menudeo representan
+90% del negocio total de la firma, y los distribuidores y clientes internacionales el resto.
+La compañía distribuye más de 95 000 productos distintos de más de 700 proveedores.
+Al concentrar sus procesos en el servicio al cliente, la firma mejoró su nivel general de
+satisfacción del cliente, de 91% en 2007 y 2008 a 93% en 2009.
+• Con sede en St. Joseph, Missouri, Heartland Health recibió el premio 2009 en la categoría de cuidado de la salud. Heartland Health es un sistema de salud integral, no lucrativo,
+con base en la comunidad, que da servicio a los residentes del noroeste de Missouri, noreste de Kansas, sureste de Nebraska y suroeste de Iowa. Con más de 3 200 prestadores
+de servicios de salud (empleados, voluntarios y profesionales en cuidado de la salud),
+Heartland Health es el sistema de salud más grande de la región. La organización utiliza
+métodos Six Sigma para lograr una mejora continua. Las mejoras en la reducción de errores, inspecciones, exámenes y auditorías generaron un ahorro de $8 millones en 2005 que
+se incrementó a más de 25 millones en 2009.
+• El Veterans Affairs Cooperative Studies Program (VACSP: Programa de estudios cooperativos sobre asuntos de veteranos) del Clinical Research Pharmacy Coordinating Center (el
+Estadística en acción
+¿La excelencia en la
+administración de la calidad permite un mejor
+desempeño financiero?
+En una investigación
+reciente se comparó el
+desempeño financiero de
+las compañías que recibieron el Baldrige
+National Quality Award
+con compañías similares
+que no fueron premiadas.
+La investigación reveló
+que las compañías que lo
+recibieron tenían un promedio de 39% de ingreso
+operativo más alto y 26%
+más ventas, y su costo por
+dólar de venta fue 1.22%
+menor.

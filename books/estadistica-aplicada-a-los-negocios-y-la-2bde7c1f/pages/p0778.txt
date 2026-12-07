@@ -1,0 +1,43 @@
+Introducción a la teoría
+de decisiones
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Identificar y aplicar los
+tres componentes de una
+decisión.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+OA2 Calcular e interpretar los
+valores esperados de una
+tabla de pagos.
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA3 Explicar e interpretar la
+pérdida de oportunidad.
+OA4 Describir tres estrategias
+de la toma de decisiones.
+OA5 Calcular y describir el
+valor esperado de la
+información perfecta.
+OA6 Organizar los posibles
+resultados en un árbol de
+decisión e interpretar el
+resultado.
+Blackbeard’s Phantom Fireworks considera introducir dos nuevos
+cohetes de botella. La compañía puede agregar los dos a la línea
+actual, ninguno o sólo uno de ellos. El éxito de estos productos
+depende de los consumidores. Sus reacciones se resumen como
+“buena”, “regular” o “mala”. Los ingresos de la compañía, en miles de
+dólares, se estiman en la tabla de pagos del ejercicio 11. Calcule el
+valor monetario esperado de cada decisión. (Vea ejercicio 11a,
+objetivo 2.)

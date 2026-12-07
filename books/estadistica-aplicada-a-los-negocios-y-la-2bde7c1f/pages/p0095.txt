@@ -1,0 +1,40 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Simétrica
+(cero sesgo)
+y
+Frecuencia
+Media = 20
+Mediana = 20
+Moda = 20
+GRÁFICA 3-2 Distribución simétrica
+x
+Años
+El número de años correspondiente al punto más alto de la curva es la moda (20 años).
+Como la distribución es simétrica, la mediana corresponde al punto en el que la distribución
+se divide a la mitad (20 años). El número total de frecuencias que representan muchos años
+se encuentra compensado por el número total que representa pocos años, lo cual da como
+resultado una media aritmética de 20 años. Cualquiera de estas tres medidas sería adecuada
+para representar el centro de la distribución.
+Si una distribución no es simétrica, o sesgada, la relación entre las tres medidas cambia.
+En una distribución con sesgo positivo la media aritmética es la mayor de las tres medidas.
+¿Por qué? Porque en ella influyen, más que sobre la mediana o la moda, unos cuantos valores extremadamente altos. Por lo general, la mediana es la siguiente medida más grande en
+una distribución de frecuencias con sesgo positivo. La moda es la menor de las tres medidas.
+Una distribución sesgada no
+es simétrica.
+Si la distribución tiene un sesgo muy pronunciado, como en el caso de los ingresos semanales de la gráfica 3-3, la media no sería una medida adecuada. La mediana y la moda serían
+más representativas.
+y
+Sesgada a la derecha
+Frecuencia
+(sesgo positivo)
+x
+Ingreso semanal
+Moda
+Mediana
+Media
+$300
+$500
+$700
+GRÁFICA 3-3 Distribución con sesgo positivo
+Por el contrario, si una distribución tiene un sesgo negativo, la media es la menor medida de las tres. Por supuesto, la media es sensible a la influencia de una cantidad extremadamente pequeña de observaciones. La mediana es mayor que la media aritmética y la moda es
+la más grande de las tres medidas. De nuevo, si la distribución tiene un sesgo muy pronuncia-

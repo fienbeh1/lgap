@@ -1,0 +1,77 @@
+120 Administración de proyectos
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos de producción
+FUENTE
+ID
+B02.1
+Disminuir retrasos en entrega en 90% en un periodo de seis meses.
+Clientes. Plan estratégico
+y anual
+Alta
+B03.1
+Reducir en 50% devoluciones de producto terminado en un lapso de
+seis meses.
+Clientes. Plan estratégico
+y anual
+Alta
+B03.2
+Abatir paros no previstos en 90% en un periodo de seis meses.
+Clientes. Plan estratégico
+y anual
+Alta
+Clientes. Plan estratégico
+y anual
+Media
+B04
+Contar con procesos defi nidos, documentados y actualizados que faciliten su aprendizaje y administración, de preferencia bajo el estándar
+ISO 9000.
+Los objetivos B02.1, B03.1, B03.2 y B04 se convierten en requisitos de alto nivel para el proyecto.
+ID
+REQUISITOS DE PRODUCTOS/SERVICIOS
+FUENTE
+F01
+La fi rma consultora, en acuerdo con los clientes, determinará los procesos que
+deben ser mejorados para lograr los objetivos del proyecto.
+Clientes
+Alta
+F02
+Para cada proceso objeto de estudio, la fi rma consultora deberá identifi car los problemas actuales empleando el método de su elección e involucrando a los clientes.
+Clientes
+Alta
+Clientes
+Alta
+F03
+La fi rma consultora, en acuerdo con los clientes, deberá determinar, para cada
+proceso objeto de estudio, los indicadores a evaluar, así como su medición actual
+(línea base) para, una vez implantados los nuevos procesos, medir la mejora. Involucrará a los clientes para este fi n.
+F04
+En colaboración con los clientes, la fi rma consultora deberá proponer mejoras a los
+procesos analizados.
+Clientes
+Alta
+F05
+La fi rma consultora elaborará un informe de resultados para las fases de análisis,
+propuesta de mejoras e implantación.
+Clientes
+Alta
+E01
+La fi rma consultora deberá entregar el nuevo Manual de procesos.
+Clientes
+Alta
+E02
+La fi rma consultora deberá entregar el nuevo Manual organizacional.
+Clientes
+Alta
+E03
+Clientes y consultores evaluarán los logros de forma conjunta, de acuerdo con el
+cronograma del proyecto.
+Clientes
+Alta
+E04
+Los manuales se ajustarán a los formatos sugeridos por el estándar ISO 9000.
+Clientes
+Media
+…
+…….
+……
+…….

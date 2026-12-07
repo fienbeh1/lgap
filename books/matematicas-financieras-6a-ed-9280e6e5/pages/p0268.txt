@@ -1,0 +1,78 @@
+el Simulador de Índices Individuales que se encuentra en: http://www.inegi.org.mx/est/
+contenidos/Proyectos/INP/simulador.aspx.
+La tasa de inflación, expresada en porcentaje, será simbolizada mediante la letra
+griega l (lambda). Para calcular la tasa de inflación en un período dado se emplea una
+versión de la ecuación (2.1). Esto es,
+O =
+−
+I
+I
+(6.11)
+en donde I1 es el índice de precios al inicio de un período, e I2 es el índice de precios al
+final del período.
+Ejemplo 6.42
+El inpc en diciembre del 2013 fue de 111.508 y el de diciembre del 2014 fue de 116.059.
+Compruebe que la tasa de inflación para el 2014 fue del 4.08% anual, como se mencionó anteriormente.
+Solución
+O =
+−
+=
+=
+116.059
+111.508
+0.0408
+4.08% anual
+La inflación ocurrida en el 2014 fue del 4.08%, lo cual indica que los precios en el
+2014 subieron 4.08% en relación a los precios del 2013.
+■
+Debido a que la inflación muestra un efecto compuesto, es decir, los precios de los bienes y servicios aumentan de manera semejante al interés compuesto, la fórmula del
+interés compuesto es utilizada para resolver problemas relacionados con la inflación,
+haciendo los siguientes cambios: en la ecuación (6.2), la tasa de interés por período (i)
+se sustituye por la tasa de inflación por período(l); el capital(P) se sustituye por VR (el
+valor real o valor en pesos constantes), y el monto (F) se sustituye por VC (el valor futuro en
+pesos corrientes). Esto es,
+En la página http://www.
+inegi.org.mx/sistemas/indiceprecios/CalculadoraInflacion.aspx se encuentra una
+calculadora de inflación, la
+cual le permite conocer cuál
+ha sido la inflación en un
+determinado período. Usted
+puede utilizar la calculadora y verificar el resultado
+obtenido en este y varios de
+los ejemplos mostrados más
+adelante.
+O
+=
++
+VC
+VR (1
+) n
+(6.12)
+en donde n es el número de períodos.
+A continuación se dan las definiciones de pesos constantes y pesos corrientes:
+r Pesos constantes, o pesos reales, son aquellos pesos con poder adquisitivo en un
+momento específico, el cual se toma como base. Por lo general, se utiliza como base
+un determinado año, el cual se escoge bajo ciertos criterios. Así, por ejemplo, se
+habla de “pesos constantes del 2005”, queriendo indicar con esto “pesos con poder
+adquisitivo de 2005”, siendo entonces el 2005 el año base.
+r Pesos corrientes, o pesos actuales, son los pesos con poder adquisitivo del momento en que se tienen. También se le llama pesos nominales.
+Los pesos corrientes pueden convertirse en pesos constantes, los cuales representan el valor real del dinero en el momento o año que se ha tomado como base.
+Cuando no hay inflación, no hay diferencia entre pesos constantes y pesos corrientes.
+Los pesos corrientes se transforman en pesos constantes al descontar la inflación
+ocurrida en el período. Para obtener los pesos constantes (o valor real del dinero) de
+una cantidad de dinero VC, expresada en pesos corrientes, se despeja VR de la ecuación (6.12):
+O
+=
++
+VR
+VC
+(1
+) n
+(6.13)
+Las expresiones pesos constantes y pesos corrientes se
+pueden sustituir por dólares
+constantes y dólares corrientes, euros constantes y euros
+corrientes, etc., dependiendo
+de la unidad monetaria
+utilizada.
+Interés compuesto e inflación

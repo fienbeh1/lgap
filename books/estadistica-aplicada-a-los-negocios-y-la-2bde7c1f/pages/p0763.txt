@@ -1,0 +1,94 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Número
+Número
+Fecha
+muestreado
+Defectos
+Fecha
+muestreado
+Defectos
+10-Oct
+17-Oct
+11-Oct
+18-Oct
+12-Oct
+19-Oct
+13-Oct
+20-Oct
+14-Oct
+21-Oct
+Elabore el diagrama del porcentaje defectuoso de este proceso. ¿Cuáles son los límites de
+control superior e inferior? Interprete los resultados. ¿Parece que el proceso está fuera de control durante el periodo?
+El primer paso es determinar la proporción media de defectos. Utilice la fórmula (19-6).
+Solución
+p
+Número total de defectos
+Número total de artículos muestreados
+2 000
+.098
+Por lo tanto, se estima que 0.098 de los espejos producidos durante el periodo no cumplen las
+especificaciones.
+Número
+Fracción
+Número
+Fracción
+Fecha
+muestreado
+Defectos
+defectuosa
+Fecha
+muestreado
+Defectos
+defectuosa
+10-Oct
+0.02
+17-Oct
+0.14
+0.00
+0.18
+0.18
+0.00
+0.18
+0.16
+11-Oct
+0.08
+18-Oct
+0.12
+0.08
+0.18
+0.10
+0.12
+0.06
+0.02
+12-Oct
+0.18
+19-Oct
+0.08
+0.06
+0.10
+0.20
+0.04
+0.04
+0.10
+13-Oct
+0.04
+20-Oct
+0.00
+0.08
+0.00
+0.18
+0.08
+0.08
+0.14
+14-Oct
+0.12
+21-Oct
+0.10
+0.18
+0.02
+0.04
+0.18
+0.08
+0.18
+Total
+2 000

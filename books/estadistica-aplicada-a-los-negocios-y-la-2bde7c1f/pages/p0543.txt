@@ -1,0 +1,60 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+a) ¿Cuál es el nombre completo de la ecuación?
+b) Interprete el número 64 100.
+c) ¿Cuáles son las ventas mensuales estimadas en una región particular con una población de
+796 000, un ingreso per cápita de $6 940 y una tasa de desempleo de 6.0%?
+2.
+Thompson Photo Works compró varias máquinas nuevas de procesamiento muy complejas. El
+departamento de producción necesitó ayuda respecto de las aptitudes necesarias para un operador de estas máquinas. ¿La edad es un factor? ¿Es importante el tiempo de servicio como operador (en años)? A fin de explorar más a fondo los factores necesarios para estimar el desempeño
+de las nuevas máquinas de procesamiento, se señalaron cuatro variables:
+X1  Tiempo del empleado en la industria.
+X2  Calificación en la prueba de aptitud mecánica.
+X3  Calificaciones anteriores en el trabajo.
+X4  Edad.
+El desempeño de la máquina nueva se designa Y.
+Se seleccionaron 30 empleados al azar. Se recopilaron datos de cada uno, y se registraron sus
+desempeños en las máquinas nuevas. Algunos resultados son:
+Desempeño
+Tiempo
+Calificación
+Desempeño
+en la máquina
+en la
+en aptitud
+anterior
+nueva,
+industria,
+mecánica,
+en el trabajo,
+Edad,
+Nombre
+Y
+X1
+X2
+X3
+X4
+Mike Miraglia
+Sue Trythall
+La ecuación es:
+Yˆ  11.6  0.4X1  0.286X2  0.112X3  0.002X4
+a) ¿Cómo se le denomina a esta ecuación?
+b) ¿Cuántas variables dependientes hay?, ¿cuántas independientes?
+c) ¿Cómo se denomina al número 0.286?
+d) Conforme aumenta la edad en un año, ¿cuánto aumenta el desempeño estimado en la nueva
+máquina?
+e) Carl Knox solicitó trabajo en Photo Works. Konx ha estado en el negocio durante seis años, y
+obtuvo una calificación de 280 en la prueba de aptitud mecánica. La calificación del desempeño anterior en el trabajo de Carl fue 97, y tiene 35 años de edad. Estime su desempeño en
+la nueva máquina.
+3.
+Se estudió una muestra de empleados de General Mills para determinar el grado de satisfacción
+con su vida actual. Se empleó un índice especial, denominado índice de satisfacción. Se estudiaron seis factores, a saber, la edad en la que se casaron por primera vez (X1), el ingreso anual (X2),
+el número de hijos vivos (X3), el valor de todos sus bienes (X4), el estado de salud en forma de índice (X5) y el número promedio de actividades sociales por semana, como jugar al boliche y bailar
+(X6). Suponga que la ecuación de regresión múltiple es:
+Yˆ  16.24  0.017X1  0.0028X2  42X3  0.0012X4  0.19X5  26.8X6
+a) ¿Cuál es índice de satisfacción estimado de una persona que se casó por primera vez a los 18
+años, con un ingreso anual de $26 500, tres hijos vivos, bienes por $156 000, un índice de estado de salud de 141, y tiene 2.5 actividades sociales a la semana en promedio?
+b) ¿Qué daría más satisfacción: un ingreso adicional de $10 000 al año o dos actividades sociales más a la semana?
+4.
+Cellulon, fabricante de aislamiento para casas, desea desarrollar guías para informar a constructores y consumidores sobre la forma en que el espesor del aislamiento del ático de una casa y la
+temperatura externa afectan el consumo de gas natural. En el laboratorio modificó el espesor del
+aislamiento y la temperatura. Algunos resultados son:

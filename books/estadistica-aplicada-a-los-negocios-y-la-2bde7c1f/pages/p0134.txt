@@ -1,0 +1,33 @@
+4.3 Gráficas de tallo y hojas
+Ejercicios
+1. Describa las diferencias entre un histograma y un diagrama de puntos. ¿Cuándo podría resultar
+mejor un diagrama de puntos que un histograma?
+2. Explique las diferencias entre un histograma y un diagrama de tallo y hojas.
+3. Considere el siguiente diagrama.
+a) ¿Qué nombre recibe este diagrama?
+b) ¿Cuántas observaciones hay en el estudio?
+c) ¿Cuáles son los valores máximo y mínimo?
+d ) ¿En torno a qué valores tienden a acumularse las observaciones?
+4. El siguiente diagrama informa el número de teléfonos celulares que vendió Radio Shack durante
+los pasados 26 días.
+a) ¿Cuáles son los números máximo y mínimo de teléfonos celulares vendidos en un día?
+b) ¿Cuál es el número típico de teléfonos celulares vendidos?
+5. La primera fila del diagrama de tallo y hojas es la siguiente: 62 @ 1 3 3 7 9. Suponga que se trata
+de números enteros.
+a) ¿Cuál es el posible rango de los valores de esta fila?
+b) ¿Cuántos valores de datos hay en esta fila?
+c) Haga una lista de los valores reales de esta fila de datos.
+6. La tercera fila de un diagrama de tallo y hojas aparece de la siguiente manera: 21 @ 0 1 3 5 7 9.
+Suponga que los valores son números enteros.
+a) ¿Cuál es el posible rango de los valores de esta fila?
+b) ¿Cuántos valores de datos hay en esta fila?
+c) Elabore una lista de los valores reales de esta fila de datos.
+7. El siguiente diagrama de tallo y hojas del software de Minitab muestra el número de unidades
+producidas por día en una fábrica.
+0133559
+(7)
+0236778
+00156
+a) ¿Cuántos días se registraron?
+b) ¿Cuántas observaciones hay en la primera clase?
+c) ¿Cuál es el valor mínimo y el valor máximo?

@@ -1,0 +1,88 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+9.1 Introducción
+En el capítulo anterior se inició el estudio de la estadística inferencial. En él se presentaron las
+razones y métodos de muestreo. Las razones del muestreo son las siguientes:
+• Entrar en contacto con toda la población consume demasiado tiempo.
+• El costo de estudiar todos los elementos de la población es muy alto.
+• Por lo general, los resultados de la muestra resultan adecuados.
+• Algunas pruebas resultan negativas.
+• Es imposible revisar todos los elementos.
+Estadística en acción
+Existen varios métodos de muestreo. El aleatorio simple es el que más se utiliza. En este
+tipo de muestreo, cada miembro de la población posee las mismas posibilidades de ser seleccionado como parte de la muestra. Otros métodos de muestreo son el sistemático, el estratificado y el muestreo por conglomerados.
+El capítulo 8 presenta información relacionada con la media, la desviación estándar o la
+forma de la población. En la mayoría de las situaciones de negocios, dicha información no se
+encuentra disponible. En realidad, el propósito del muestreo es calcular de forma aproximada
+algunos de estos valores. Por ejemplo, se selecciona una muestra de una población y se utiliza la media de la muestra para aproximar la media de la población.
+En este capítulo se estudian diversos aspectos importantes del muestreo. El primer paso
+es el estudio del estimador puntual. Un estimador puntual consiste en un solo valor (punto)
+deducido de una muestra para estimar el valor de una población. Por ejemplo, suponga que
+elige una muestra de 50 ejecutivos de nivel medio y le pregunta a cada uno de ellos la cantidad
+de horas que laboró la semana pasada. Se calcula la media de esta muestra de 50 y se utiliza
+el valor de la media muestral como estimador puntual de la media poblacional desconocida.
+Ahora bien, un estimador puntual es un solo valor. Un enfoque que arroja más información consiste en presentar un intervalo de valores del que se espera que se estime el parámetro poblacional. Dicho intervalo de valores recibe el nombre de intervalo de confianza.
+En los negocios, a menudo es necesario determinar el tamaño de una muestra. ¿Con
+cuántos electores debe ponerse en contacto una compañía dedicada a realizar encuestas con
+el fin de predecir los resultados de las elecciones? ¿Cuántos productos se necesitan analizar
+para garantizar el nivel de calidad? En este capítulo también se explica una estrategia para
+determinar el tamaño adecuado de la muestra.
+9.2 Estimadores puntuales e intervalos
+de confianza de una media
+Un estimador puntual es un estadístico único para calcular un parámetro poblacional.
+Suponga que Best Buy, Inc., desea estimar la edad media de los compradores de televisores
+de plasma de alta definición; selecciona una muestra aleatoria de 50 compradores recientes,
+determina la edad de cada uno de ellos y calcula la edad media de los compradores de la
+muestra. La media de esta muestra es un estimador puntual de la media de la población.
+ESTIMADOR PUNTUAL Estadístico calculado a partir de información de la muestra para estimar
+el parámetro poblacional.
+Los siguientes ejemplos ilustran los estimadores puntuales de medias poblacionales.
+1.
+El turismo constituye una fuente importante de ingresos para muchos países caribeños,
+como Barbados. Suponga que la Oficina de Turismo de Barbados desea un cálculo aproximado de la cantidad media que gastan los turistas que visitan el país. No resultaría viable ponerse en contacto con cada turista. Por consiguiente, se selecciona al azar a 500
+turistas en el momento en que salen del país y se les pregunta los detalles de los gastos
+que realizaron durante su visita a la isla. La cantidad media que gastó la muestra de 500
+turistas constituye un cálculo aproximado del parámetro poblacional desconocido. Es
+decir, la media muestral es el estimador puntual de la media poblacional.
+En un lugar visible de la
+ventanilla de todos los
+automóviles nuevos aparece una calcomanía con
+un cálculo aproximado
+del ahorro de gasolina,
+según lo requiere la
+Environmental
+Protection Agency (EPA).
+Con frecuencia, el ahorro
+de gasolina constituye un
+factor importante para
+que el consumidor elija
+un automóvil nuevo,
+debido a los costos del
+combustible o a cuestiones ambientales. Por
+ejemplo, los cálculos
+aproximados del rendimiento de combustible
+de un BMW 328i Sedán
+2010 (automático de 6
+cilindros) son de 18
+millas por galón (mpg)
+en la ciudad y de 28 mpg
+en carretera. La EPA
+reconoce que el verdadero ahorro de gasolina
+puede diferir de los
+cálculos aproximados:
+“Ninguna prueba puede
+simular todas las combinaciones de condiciones
+y clima posibles, del
+comportamiento del conductor y hábitos en el
+cuidado del automóvil.
+El millaje real depende
+de cómo, cuándo y
+dónde se maneje el vehículo. La EPA descubrió
+que las mpg que obtiene
+la mayoría de los conductores difieren de los
+cálculos aproximados por
+unas cuantas mpg.” De
+hecho, la calcomanía del
+parabrisas también incluye una estimación del
+intervalo relativo al ahorro de combustible: 14 a
+22 mpg en ciudad y de
+23 a 33 mpg en carretera.

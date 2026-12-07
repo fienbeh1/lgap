@@ -1,0 +1,36 @@
+Ejercicios del capítulo
+35. El siguiente histograma muestra los resultados en el primer examen de una clase de estadística.
+Frecuencia
+50 60 70 80 90 100
+Resultado
+a) ¿Cuántos estudiantes presentaron el examen?
+b) ¿Cuál es el intervalo de clase?
+c) ¿Cuál es el punto medio de la primera clase?
+d) ¿Cuántos estudiantes obtuvieron un resultado inferior a 70?
+36. La siguiente gráfica resume el precio de venta de casas vendidas el mes pasado en la zona de
+Sarasota, Florida.
+Frecuencia
+Porcentaje
+Precio de venta (miles de dólares)
+a) ¿Qué nombre recibe la gráfica?
+b) ¿Cuántas casas se vendieron el mes pasado?
+c) ¿Cuál es el intervalo de clase?
+d) ¿En menos de qué cantidad se vendió 75% de las casas?
+e) ¿En menos de qué precio se vendieron 175 casas?
+37. Una cadena de tiendas deportivas que satisface las necesidades de los esquiadores principiantes,
+con matriz en Aspen, Colorado, planea llevar a cabo un estudio sobre la cantidad de dinero que
+un esquiador novato gasta en su compra inicial de equipo y provisiones. Con base en estas cantidades, desea analizar la posibilidad de ofrecer equipo, como un par de botas y un par de esquíes,
+para inducir a los clientes a comprar más. Una muestra de los comprobantes de la caja registradora reveló las siguientes compras iniciales:
+$140
+$ 82
+$265
+$168
+$ 90
+$114
+$172
+$230
+$142
+a) Sugiera un intervalo de clase. Utilice seis clases y fije en $70 el límite inferior de la primera clase.
+b) ¿Cuál sería el mejor intervalo de clase?
+c) Organice los datos en una distribución de frecuencias utilizando un límite inferior de $80.
+d) Interprete sus hallazgos.

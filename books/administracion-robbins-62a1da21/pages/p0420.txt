@@ -1,0 +1,77 @@
+Figura 17–3
+Fuentes de información para
+la medición del desempeño
+Capítulo Diecisiete Introducción al control 401
+Ventajas
+Desventajas
+• Obtener información de primera mano.
+• La información no se filtra.
+• Cobertura intensiva de las
+actividades laborales.
+• Sujetas a sesgos personales.
+• Consumen mucho tiempo.
+• Molestas.
+Observaciones
+personales
+• Fáciles de visualizar.
+• Efectivos para mostrar las relaciones.
+• Proporcionan información limitada.
+• Ignoran los factores subjetivos.
+Reportes
+estadísticos
+Reportes orales
+• Forma rápida de obtener
+información.
+• Permiten la retroalimentación verbal
+y no verbal.
+• La información se filtra.
+• La información no se puede
+documentar.
+Reportes escritos
+• Integrales.
+• Formales.
+• Fáciles de archivar y recuperar.
+• Toma más tiempo prepararlos.
+agencia gubernamental podría medir el número de solicitudes mecanografiadas por día, las
+peticiones de clientes completadas por hora, o el tiempo promedio para procesar el papeleo.
+La mayoría de las actividades laborales se pueden expresar en términos cuantificables,
+pero cuando esto no es posible, los gerentes deben recurrir a mediciones subjetivas. Aunque
+estas medidas pueden tener limitaciones, tenerlas es mejor que no contar con estándar
+alguno y no llevar a cabo ningún tipo de control.
+PASO 2: COMPARACIÓN
+El paso de comparación determina la variación entre el desempeño real y un estándar. Aun
+cuando se puede esperar alguna variación en el desempeño en todas las actividades, es crítico determinar un rango de variación aceptable (vea la figura 17-4). Las desviaciones fuera
+de este rango requieren de atención. Trabajemos mediante un ejemplo.
+Chris Tanner es gerente de ventas de Green Earth Gardening Supply, un distribuidor
+de plantas y semillas de especialidad en el Pacífico del Noroeste. Chris prepara un reporte
+durante la primera semana de cada mes que describe las ventas del mes anterior, clasificadas por línea de productos. La figura 17-5 muestra los objetivos de ventas (estándar) y las
+ventas reales para el mes de junio. Después de ver los números, ¿debería Chris preocuparse? Las ventas fueron un poco más altas que lo planeado originalmente pero, ¿significa
+eso que no hubo desviaciones importantes? Eso depende de lo que Chris crea que es importante, es decir, fuera del rango de variación aceptable. Aun cuando el desempeño general fue
+Figura 17–4
+Rango de variación aceptable
+Medición del desempeño
+Límite
+superior
+aceptable
+Rango
+de variación
+aceptable
+Estándar
+Límite
+inferior
+aceptable
+t
+t + 1
+t + 2
+t + 3
+t + 4
+t + 5
+Periodo (t)
+rango de variación
+Parámetros aceptables de varianza entre el desempeño
+real y un estándar.
+proceso de control
+Proceso de tres pasos en el que se mide el desempeño
+real, se compara éste contra un estándar y se toman
+acciones administrativas para corregir cualquier desviación
+o para hacerse cargo de los estándares inadecuados.

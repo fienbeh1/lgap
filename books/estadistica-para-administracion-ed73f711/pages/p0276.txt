@@ -1,0 +1,93 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+⎠⎟
+⎡
+⎤
+N
+n
+N
+s
+⎛
+⎞
+E
+n
+⎦
+⎥
+⎥
+[2]
+⎣
+⎢
+⎢
+⎝⎜
+N
+n
+N
+E
+s
+[ ]
+⎛
+⎞
+⎠⎟
+⎝⎜
+n
+cuya solución es:
+n
+N
+s
+N
+E
+1s
+(
+1) 4
+donde:
+n 5 tamaño de la muestra.
+N 5 tamaño de la población.
+s2 5 varianza poblacional.
+E 5 error de estimación.
+Esta ecuación presenta un problema serio ya que, en la práctica, la varianza poblacional (s2) es
+desconocida. Para solucionar este problema, el investigador puede recurrir a una varianza muestral (S 2) que haya obtenido con un estudio previo y sustituirla en la ecuación anterior, obteniendo
+así la fórmula para conocer el tamaño de una muestra que permite estimar la media poblacional.
+n
+NS
+(
+1) 4
+N
+E
+S
+El contador general de una empresa de manufactura debe estimar el promedio de cuentas por
+cobrar de su empresa. Aunque no cuenta con los datos anteriores, un estudio previo demuestra
+que la varianza fue de 625 pesos2 (S2). El contador desea establecer el tamaño de muestra necesario para estimar la media poblacional, si sabe que hay 1 200 cuentas abiertas (N) y desea un error
+de estimación (E) de $5.00.
+EJEMPLO 12
+Datos
+N 5 1 200
+S 2 5 625
+E 5 5
+Solución
+(
+1) 4
+n
+NS
+1200(625)
+750 000
+390 625
+92.375
+N
+E
+S
+⎡
+(1199) 25
+⎤
+⎦⎥
+⎤
+⎡
+⎣⎢
+(1200
+1) 5
+⎣⎢
+⎦⎥
+Lo anterior significa que hay que estudiar alrededor de 92 cuentas para estimar la media poblacional de cuentas por cobrar, con un error de estimación de $5.00.
+El administrador de una cadena de tiendas de ropa en la ciudad de Guadalajara, Jalisco desea
+estimar el promedio de tarjetahabientes que pagan el total de adeudo a tiempo, por estudios anteriores se sabe que la desviación estándar es de 30 tarjetahabientes. Él desea establecer el tamaño
+de muestra necesario para estimar la media poblacional con un error de 62. Sí sabe existen 6 500
+tarjeta otorgadas por la cadena de tiendas de ropa. ¿De qué tamaño es la muestra?
+EJEMPLO 13

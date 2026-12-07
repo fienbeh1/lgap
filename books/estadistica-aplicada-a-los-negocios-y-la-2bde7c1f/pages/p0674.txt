@@ -1,0 +1,42 @@
+17.2 Prueba de bondad de ajuste: frecuencias esperadas iguales
+17.1 Introducción
+En los capítulos 9 a 12 se analizaron datos a escala de intervalo o de razón, como los pesos
+de lingotes de acero, ingresos de minorías y años de empleo. Se realizaron pruebas de hipótesis respecto de una sola media de población, dos medias y tres o más medias. Para efectuar estas pruebas se supuso que las poblaciones siguen la distribución de probabilidad
+normal. Sin embargo, hay algunas en las cuales no es necesaria una suposición respecto de
+la forma de la población. A estas pruebas se les conoce como no paramétricas. Esto significa
+que no es necesario suponer que existe una población normal.
+También hay pruebas exclusivas para datos a escala de medición nominal. Recuerde del
+capítulo 1 que los datos nominales son los “más bajos” o más primitivos. En este tipo de medición, los datos se clasifican en categorías donde no hay un orden natural, como el género de
+los representantes del Congreso, el estado donde nacieron los estudiantes o la marca de mantequilla de maní que compró. En este capítulo aparece un nuevo estadístico de prueba, el estadístico ji cuadrada.
+17.2 Prueba de bondad de ajuste:
+frecuencias esperadas iguales
+La prueba de bondad de ajuste es una de las pruebas estadísticas de uso más común. Es particularmente útil porque requiere sólo un nivel nominal de medición. Por ello es posible llevar
+a cabo una prueba de hipótesis con datos que han sido clasificados en grupos. La primera
+ilustración de esta prueba supone el caso en que las frecuencias esperadas de las celdas son
+iguales. Como su nombre lo indica, el propósito de la prueba de bondad de ajuste es comparar una distribución observada con una distribución esperada. Un ejemplo describirá la situación de una prueba de hipótesis.
+OA1 Realizar una prueba de
+hipótesis para comparar un
+conjunto observado de
+frecuencias con una
+distribución esperada.
+Ejemplo
+Bubba’s Fish and Pasta es una cadena de restaurantes ubicados a lo largo de la costa del
+Golfo de Florida. Bubba, el propietario, desea añadir filete a su menú. Antes de hacerlo, decide contratar a Magnolia Research, LLC, para que lleve a cabo una encuesta entre personas
+adultas para saber cuál es su platillo favorito cuando comen fuera de casa. Magnolia seleccionó una muestra de 120 adultos y les pidió que indicaran su comida favorita cuando salen a
+cenar. Los resultados se reportan en la siguiente tabla.
+TABLA 17-1 Plato fuerte seleccionado por una muestra de 120 adultos
+Plato favorito
+Frecuencia
+Pollo
+Pescado
+Carne
+Pasta
+Total
+¿Es razonable concluir que no hay preferencia entre los cuatro platillos?
+Solución
+Si no existe diferencia entre la popularidad de los cuatro platillos, se podría esperar que las frecuencias observadas fueran iguales, o casi iguales. Para decirlo de otro modo, se esperaría
+que el mismo número de adultos indicara que prefiere pollo o pescado. Así, cualquier discrepancia entre las frecuencias observadas y esperadas se atribuye al azar, o a un error de muestreo.
+¿Cuál es el nivel de medición en este problema? Observe que cuando se selecciona a una
+persona, sólo se le puede clasificar en una de las categorías de platillos preferidos. No se
+obtiene ningún tipo de lectura o medición. La “medida” o “clasificación” se basa en el platillo
+seleccionado. Además, no existe un orden natural entre los platillos. No se supone que algu-

@@ -1,0 +1,59 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+independientes. Algunas veces a esto se le denomina modelo de la relación. En símbolos se
+escribe:
+Yˆ    1X1  2 X2  . . .  k Xk
+Esta ecuación es análoga a la fórmula (14-1), excepto que ahora los coeficientes se denotan
+con letras griegas. Con las letras griegas se denotan parámetros poblacionales. Así, con cierto conjunto de suposiciones, las cuales se analizarán en breve, los valores calculados de a y
+bj son estadísticos muestrales. Estos estadísticos muestrales son estimadores puntuales de
+los parámetros poblacionales correspondientes
+y
+Por ejemplo, el coeficiente de regresión
+de la muestra b2 es un estimador puntual del parámetro poblacional
+La distribución muestral de estos estimadores puntuales sigue la distribución de probabilidad normal. Estas distribuciones muestrales se centran en sus valores de los parámetros respectivos. En otras
+palabras, las medias de las distribuciones muestrales son iguales a los valores de los parámetros que se estimarán. Así, con las propiedades de las distribuciones muestrales de estos estadísticos, es posible inferir acerca de los parámetros poblacionales.
+2.
+j.
+
+Prueba global: prueba del modelo de regresión múltiple
+Es posible demostrar la capacidad de las variables independientes X1, X2,…, Xk para explicar
+el comportamiento de la variable dependiente Y. Para expresarlo en forma de pregunta: ¿Es
+posible estimar la variable dependiente sin basarse en las variables independientes? A esta
+prueba se le denomina prueba global. Básicamente, mediante esta prueba se investiga si es
+posible que todas las variables independientes tengan coeficientes de regresión cero.
+OA4 Realizar una prueba de
+hipótesis para determinar si
+los coeficientes de regresión
+difieren de cero.
+Para relacionar esta pregunta con el ejemplo del costo de calefacción, se comprobará si
+las variables independientes (cantidad de aislamiento del ático, temperatura externa diaria
+media y antigüedad del calentador) sirven para calcular el costo de calefacción de la casa.
+Para probar una hipótesis, primero se formulan las hipótesis nula y alternativa. En el ejemplo
+del costo de calefacción, hay tres variables independientes. Recuerde que b1, b2 y b3 son coeficientes de regresión de la muestra. A los coeficientes correspondientes en la población se les
+asignan los símbolos 1, 2 y 3. Ahora se comprueba si todos los coeficientes de regresión
+en la población son cero. La hipótesis nula es:
+H0: 1  2  3  0
+La hipótesis alternativa es:
+No todas las i son 0.
+H1:
+Si la hipótesis nula es verdadera, eso implica que todos los coeficientes de regresión son cero
+y, por lógica, no son útiles para estimar la variable dependiente (costo de calefacción). De ser
+así, habría que buscar algunas otras variables independientes, o tomar una aproximación distinta, para predecir el costo de calefacción de la casa.
+Para probar la hipótesis nula de que todos los coeficientes de regresión múltiple son cero,
+se emplea la distribución F presentada en el capítulo 12. Use un nivel de significancia 0.05.
+Recuerde estas características de la distribución F:
+1.
+Existe una familia de distribuciones F. Cada vez que los grados de libertad en el
+numerador o en el denominador cambian, se crea una nueva distribución F.
+2.
+La distribución F no puede ser negativa. El menor valor posible es 0.
+3.
+Es una distribución continua. La distribución puede tomar un número infinito de valores entre 0 y el infinito positivo.
+4.
+Es sesgada de manera positiva. La cola de la distribución se encuentra a la derecha.
+Conforme el número de grados de libertad aumenta, tanto en el numerador como en el
+denominador, la distribución se aproxima a la distribución de probabilidad normal. Es
+decir, la distribución se moverá hacia una distribución simétrica.
+5.
+Es asintótica. Conforme aumentan los valores de X, la curva F se aproximará al eje
+horizontal, pero nunca lo tocará.
+A continuación se recurre al estadístico F para probar la hipótesis global. Como en el capítulo 12, es el rango de dos varianzas. En este caso, el numerador es la suma de los cuadra-

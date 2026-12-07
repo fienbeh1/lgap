@@ -1,0 +1,74 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+C. La varianza es la media de las desviaciones al cuadrado de la media aritmética.
+1. La fórmula de la varianza de la población es la siguiente:
+2  ©(X  )2
+N
+2. La fórmula de la varianza de la muestra es la siguiente:
+s2  ©(X  X)2
+n  1
+(3-8)
+(3-10)
+3. Las principales características de la varianza son:
+a) Todas las observaciones se utilizan para realizar el cálculo.
+b) No influyen excesivamente sobre ella observaciones extremas.
+c) Resulta de alguna manera difícil trabajar con las unidades, pues son las unidades originales elevadas al cuadrado.
+D. La desviación estándar es la raíz cuadrada de la varianza.
+1. Las principales características de la desviación estándar son:
+a) Se expresa en las mismas unidades de los datos originales.
+b) Es la raíz cuadrada de la distancia promedio al cuadrado de la media.
+c) No puede ser negativa.
+d) Es la medida de dispersión que se informa con más frecuencia.
+2. La fórmula de la desviación estándar de la muestra es:
+s  B
+©(X  X)2
+s  B
+n  1
+3. La fórmula de la desviación estándar para datos agrupados es:
+©f(M  X)2
+n  1
+III. Se interpretó la desviación estándar empleando dos medidas.
+(3-11)
+(3-13)
+A. El teorema de Chebyshev establece que independientemente de la forma de la distribución, por
+lo menos 1  1/k2 de las observaciones se encontrarán a k desviaciones estándares de la media,
+siendo k mayor que 1.
+B. La regla empírica afirma que en el caso de una distribución en forma de campana, alrededor de
+68% de los valores se encontrarán a una desviación estándar de la media; 95%, a dos y casi
+todas, a tres.
+Clave de pronunciación
+SÍMBOLO
+
+Media de población
+mu
+
+Operación de suma
+sigma
+X
+Suma de un grupo de valores
+sigma X
+X
+Media de la muestra
+X barra
+Xw
+Media ponderada
+X barra subíndice w
+MG
+Media geométrica
+M G
+fM
+Suma del producto de las frecuencias
+y los puntos medios de clase
+sigma f M
+2
+Varianza de la población
+sigma cuadrado
+
+Desviación estándar de la población
+sigma
+Ejercicios del capítulo
+63. La empresa de contabilidad Crawford and Associates está formada por cinco socios. El día de
+ayer, éstos atendieron a seis, cuatro, siete y cinco clientes, respectivamente.
+a) Calcule el número medio y el número mediano de clientes que cada socio atendió.
+b) La media, ¿es muestral o poblacional?
+c) Verifique que (X  )  0.
+

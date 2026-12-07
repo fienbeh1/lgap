@@ -1,0 +1,139 @@
+−
+a
+a
+n 1 , comenzando con
+a
+.
+6. Escriba los siguientes cinco términos de la sucesión
+=
+n
+7. Verifique que el par de sucesiones dadas son equivalentes, calculando los
+seis primeros términos de cada sucesión.
+n 1 y
+=
+−
+a
+a
+n
+n 1 , con
+a
+a)
+=
+−
+a
+3(2
+)
+n
+b)
+=
+−
+a
+n
+n
+y
+=
++
+−
+a
+a
+n
+n 1
+, con
+= −
+a
+8. Exprese mediante una fórmula recursiva las siguientes sucesiones.
+a) 16, 20, 24, 28, …
+c) 400, 200, 100, 50, …
+d) 2, 4, 16, 256,. …
+e) 5, 11, 23, 47, …
+f) 10, 33, 102, 309, …
+9. Calcule las sumas parciales S
+S
+S
+S
+S
+,
+,
+,
+y
+5 utilizando la sucesión 5, 9,
+13, 17, 21, 25,. . .
+En los ejercicios 10 y 11 utilice la sucesión dada y calcule las primeras tres
+sumas parciales.
+n
+⎠⎟
+a
+n
+⎞
+⎛
+10.
+=
+⎝⎜
+n 1
+11.
+=
+−
+a
+5(0.7)
+n
+12. Calcule la suma o serie de los primeros seis términos de las siguientes
+sucesiones.
+a)
+a
+n
+n
+n
+b)
+a
+n
+n 1
+c)
+= −
+−
+a
+( 3)
+n
+n
+d)
+a
+1.5(2 )
+n
+e)
+=
+−
+a
+a
+3.5
+n
+n 1 , con
+a
+g)
+=
++
+−
+a
+a
+2.5
+n
+n 1
+, comenzando con
+a
+13. Para cada una de las siguientes igualdades observe que hay un patrón.
+Indique cuál sería la siguiente igualdad y verifique el resultado.
+a)
+=
++
+=
++
++
+=
++
++
++
+=
++
++
++
++
+=
+Matemáticas financieras

@@ -1,0 +1,43 @@
+20.3 Un caso que supone la toma de decisiones en condiciones de incertidumbre
+la demanda de su camioneta F-150 permanecerá alta. Banana Republic no puede determinar
+si equipos de clima cálido o frío jugarán la final de basquetbol de la NCAA.
+Es necesario un pago para comparar las combinaciones entre la opción de decisión y el
+estado de la naturaleza. Ford puede estimar que si ensambla las cerraduras de las puertas en
+su planta en Sandusky y la demanda por las camionetas F-150 baja, el pago será de $40 000.
+Si, por lo contrario, compra las cerraduras ensambladas y la demanda es alta, el pago estimado es de $22 000.
+Los elementos principales de una decisión en condiciones de incertidumbre se identifican
+de manera esquemática:
+Suceso
+Acción
+Resultado
+Pago
+Consecuencia
+Explicaciones
+Incertidumbre respecto de la demanda futura.
+Estado de la naturaleza (demanda futura) desconocido.
+Quien toma la decisión no tiene control sobre el estado de la naturaleza.
+
+Dos o más cursos de acción abiertos para quien toma la decisión.
+Quien toma la decisión debe evaluar opciones.
+Quien toma la decisión selecciona un curso de acción con base en ciertos criterios.
+Según el conjunto de circunstancias, estos criterios pueden ser cuantitativos,
+psicológicos, sociológicos, etcétera.
+
+
+Ganancia.
+Equilibrio.
+Pérdida.
+En muchos casos es posible mejorar la toma de decisiones si se establecen probabilidades para los estados de la naturaleza, las cuales pueden tener como base datos históricos o
+estimaciones subjetivas. Ford puede estimar la probabilidad de una demanda alta continua
+como 0.70. GE puede estimar que la probabilidad de que Amana y otros fabricantes aumenten los precios de sus refrigeradores será de 0.25.
+20.3 Un caso que supone la toma de decisiones
+en condiciones de incertidumbre
+Desde ahora hay que destacar que esta descripción de caso sólo incluye los conceptos fundamentales de la toma de decisiones. El propósito de examinar el caso es explicar el procedimiento lógico. El primer paso es establecer una tabla de pagos.
+Tabla de pagos
+Bob Hill, un inversionista pequeño, tiene $1 100 que desea invertir, para lo cual estudió varias
+acciones comunes y redujo sus opciones a tres: Kayser Chemicals, Rim Homes y Texas
+Electronics. Bob estima que, si invirtiera sus $1 100 en Kayser Chemicals y a fin del año se
+desarrolla un mercado fuerte a la alza (es decir, que haya un aumento considerable de los precios de las acciones), el valor de sus acciones sería de más del doble, es decir, $2 400. Sin
+embargo, si hubiera un mercado a la baja (es decir, si declinan los precios de las acciones), el
+valor de sus títulos de Kayser disminuiría a $1 000 al final del año. Sus predicciones respecto
+del valor de su inversión de $1 100 en las tres acciones en un mercado a la alza y en un mercado a la baja aparecen en la tabla 20-1. Ésta es una tabla de pagos.

@@ -1,0 +1,50 @@
+4.4 Otras medidas de posición
+4.4 Otras medidas de posición
+La desviación estándar es la medida de dispersión que más se utiliza. No obstante, existen
+otras formas de describir la variación o dispersión de un conjunto de datos. Un método consiste en determinar la ubicación de los valores que dividen un conjunto de observaciones en
+partes iguales. Estas medidas incluyen los cuartiles, deciles y percentiles.
+OA3 Identificar y calcular
+medidas de posición.
+Los cuartiles dividen a un conjunto de observaciones en cuatro partes iguales. Para explicarlo mejor, piense en un conjunto de valores ordenados de menor a mayor. En el capítulo 3
+denominamos mediana al valor intermedio de un conjunto de datos ordenados de menor a
+mayor. Es decir que 50% de las observaciones son mayores que la mediana y 50% son menores. La mediana constituye una medida de ubicación, ya que señala el centro de los datos. De
+igual manera, los cuartiles dividen a un conjunto de observaciones en cuatro partes iguales.
+El primer cuartil, que se representa mediante Q1, es el valor debajo del cual se presenta 25%
+de las observaciones, y el tercer cuartil, que simboliza Q3, es el valor debajo del cual se presenta 75% de las observaciones. Lógicamente, Q2 es la mediana. Q1 puede considerarse
+como la mediana de la mitad inferior de los datos y Q3 como la mediana de la parte superior
+de los datos.
+Los cuartiles dividen un grupo
+de datos en cuatro partes.
+Asimismo, los deciles dividen un conjunto de observaciones en 10 partes iguales y los
+percentiles en 100 partes iguales. Por lo tanto, si su promedio general en la universidad se
+encuentra en el octavo decil, usted podría concluir que 80% de los estudiantes tuvieron un
+promedio general inferior al suyo y 20%, un promedio superior. Un promedio general ubicado
+en el trigésimo tercer percentil significa que 33% de los estudiantes tienen un promedio general más bajo y 67% un promedio general más alto. Con frecuencia, en Estados Unidos, las calificaciones que se expresan en percentiles se utilizan para dar a conocer resultados relacionados con pruebas estandarizadas como SAT, ACT, GMAT (que se emplean para determinar el
+ingreso en algunas maestrías de administración de empresas) y LSAT (que sirve para determinar el ingreso a la escuela de leyes).
+Cuartiles, deciles y percentiles
+Para formalizar el proceso de cálculo, suponga que Lp representa la ubicación de cierto percentil que se busca. De esta manera, si quiere encontrar el trigésimo tercer percentil, utilizaría
+L33; y si buscara la mediana, el percentil 50o., entonces L50. El número de observaciones es n;
+por lo tanto, si desea localizar la mediana, su posición se encuentra en (n  1)/2, o podría
+escribir esta expresión como (n  1)(P/100), en la que P representa el percentil que busca.
+(4-1)
+Lp  (n  1) P
+Un ejemplo ayudará a explicar la fórmula anterior.
+Ejemplo
+En seguida aparecen las comisiones que ganó el último mes una muestra de 15 corredores de
+bolsa de la oficina de Salomon Smith Barney’s Okland, California. Esta compañía de inversiones tiene oficinas a lo largo de Estados Unidos.
+$2 038
+$1 758
+$1 721
+$1 637
+$2 097
+$2 047
+$2 205
+$1 787
+$2 287
+1 940
+2 311
+2 054
+2 406
+1 471
+1 460
+Localice la mediana, el primer y el tercer cuartiles de las comisiones ganadas.

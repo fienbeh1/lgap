@@ -1,0 +1,51 @@
+11.2 Pruebas de hipótesis de dos muestras: muestras independientes
+está diseñado para reducir el tiempo que los clientes pierden en la fila de
+la caja.
+El aparato de Fast Lane se acaba de instalar en la sucursal de la calle
+Byrne de FoodTown. La gerente de la tienda desea saber si el tiempo
+medio de pago con el método tradicional es mayor que con Fast Lane, para
+lo cual reunió la información siguiente sobre la muestra. El tiempo se mide
+desde el momento en que el cliente ingresa a la fila hasta que sus bolsas
+están en el carrito. De aquí que el tiempo incluye tanto la espera en la fila
+como el registro. ¿Cuál es el valor p?
+Desviación estándar
+Tamaño de
+Tipo de cliente
+Media muestral
+de la población
+la muestra
+Tradicional
+5.50 minutos
+0.40 minutos
+Fast Lane
+5.30 minutos
+0.30 minutos
+Solución
+Para responder la pregunta anterior emplee el procedimiento de prueba de hipótesis de cinco
+pasos.
+Paso 1: Formule las hipótesis nula y alternativa. La hipótesis nula es que no hay diferencia entre los tiempos medios de pago de los dos grupos. En otras palabras, la
+diferencia de 0.20 minutos entre el tiempo medio de pago con el método tradicional y el tiempo medio de pago con Fast Lane se debe a la casualidad. La hipótesis alternativa es que el tiempo medio de quienes utilizan el método tradicional es
+mayor. Si
+se refiere al tiempo medio de pago de la población de clientes tradicionales y
+al tiempo medio de pago de los clientes que emplean Fast Lane, las
+hipótesis nula y alternativa son:
+f
+s
+H0: s  f
+H1: s 7 f
+Paso 2: Seleccione el nivel de significancia. Éste es la probabilidad de que rechace la
+hipótesis nula cuando en realidad es verdadera. Esta posibilidad se determina
+antes de seleccionar la muestra o de realizar algún cálculo. Los niveles de significancia 0.05 y 0.01 son los más comunes, pero también se emplean otros valores, como 0.02 y 0.10. En teoría, se puede seleccionar cualquier valor entre 0 y 1
+para el nivel de significancia. En este caso se seleccionó el nivel de significancia
+0.01.
+Paso 3: Determine el estadístico de prueba. En el capítulo 10 empleó la distribución
+normal estándar (es decir, z) y t como estadísticos de prueba. En este caso se usa
+la distribución z como el estadístico de prueba debido a que las desviaciones
+estándares de las dos poblaciones se conocen.
+Paso 4: Formule una regla de decisión. Esta regla se basa en las hipótesis nula y alternativa (es decir, prueba de una o dos colas), en el nivel de significancia y en el
+estadístico de prueba empleado. Seleccionó el nivel de significancia 0.01 y la distribución z como el estadístico de prueba, y desea determinar si el tiempo medio
+de pago es mayor con el método tradicional. Se formula la hipótesis alternativa
+que indica que el tiempo medio de pago de quienes emplean el método tradicional es mayor. De aquí, la región de rechazo se encuentra en la cola superior de la
+distribución normal (una prueba de una cola). Para determinar el valor crítico,
+coloque 0.01 del área total en la cola superior. Esto significa que 0.4900 (0.5000
+ 0.0100) del área se ubica entre el valor z de 0 y el valor crítico. Después, busque en el cuerpo del apéndice B.1 un valor ubicado cerca de 0.4900, que es 2.33.

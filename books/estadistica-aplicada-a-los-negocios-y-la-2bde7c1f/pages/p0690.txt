@@ -1,0 +1,36 @@
+17.6 Enfoques gráficos y estadísticos para confirmar la normalidad
+Ejercicios
+13. Consulte el ejercicio 61 del capítulo 3. El IRS estaba interesado en el número de declaraciones de
+impuestos individuales preparadas por pequeñas firmas contables. Seleccionó al azar una muestra de 50 despachos contables que tuvieran 10 empleados o menos en el área de Dallas-FortWorth. La siguiente tabla de frecuencias reporta los resultados del estudio. Suponga que la media
+muestral es 44.8 clientes y que la desviación estándar de la muestra es 9.37 clientes. ¿Es razonable concluir que los datos muestrales provienen de una población que sigue una distribución de
+probabilidad normal? Utilice un nivel de significancia de 0.05.
+Número de clientes
+Frecuencia
+20 a 30
+30 a 40
+40 a 50
+50 a 60
+60 a 70
+14. Consulte el ejercicio 62 del capítulo 3. Los gastos publicitarios son un componente significativo
+del costo de venta de los bienes. Abajo se presenta una distribución de frecuencia que muestra
+los gastos publicitarios de 60 compañías manufactureras ubicadas en el Sudoeste de Estados
+Unidos. El gasto medio es de $52.0 millones, y la desviación estándar, $11.32 millones. ¿Es razonable concluir que los datos muestrales provienen de una población que sigue una distribución de
+probabilidad normal? Utilice un nivel de significancia de 0.05.
+Gastos publicitarios
+(millones de dólares)
+Número de compañías
+25 a 35
+35 a 45
+45 a 55
+55 a 65
+65 a 75
+Total
+15. Consulte el ejercicio 72 del capítulo 3, página 96. La Asociación Americana de Diabetes recomienda una lectura de glucosa sanguínea de menos de 130 para quienes tienen diabetes Tipo 2. La
+glucosa sanguínea mide la cantidad de azúcar en la sangre, y la diabetes Tipo 2 suele aparecer en
+adultos mayores. A continuación se presentan las lecturas de febrero de una persona mayor
+recientemente diagnosticada.
+¿Es razonable concluir que estas cifras siguen una distribución normal? Utilice un nivel de significancia de 0.05. Mediante el siguiente análisis, pruebe la hipótesis nula de que la distribución de
+tiempos es normal. Cite dos razones que avalen su decisión.
+16. Consulte el ejercicio 80 del capítulo 3, página 97. Creek Ratz es una popular cadena de restaurantes ubicada a lo largo de la costa norte de Florida. En ellos sirven una variedad de platillos de carne
+y mariscos. Durante la temporada de verano, no toman reservaciones ni aceptan “lugares previa
+cita”. La administración está preocupada por el tiempo que un cliente debe esperar antes de ser

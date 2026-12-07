@@ -1,0 +1,159 @@
+Respuestas a las autoevaluaciones
+Rechace H0; acepte H1. Hay evidencia de una diferencia en las distancias recorridas por las dos pelotas de
+golf.
+18-6
+18-4 a) n  10 (debido a que no hubo cambio para A.A)
+b)
+Diferencia
+DifeabsoAntes
+Después
+rencia
+luta
+Rango
+R
+R
+Rangos
+Englewood
+West Side
+Great Northern
+Sylvania
+9.5
+9.5
+1
+1.5
+1.5
+2
+3.0
+3.0
+5.0
+5.0
+10
+8.0
+8.0
+18
+10.0
+10.0
+—
+—
+—
+—
+—
+12
+9.0
+9.0
+1.5
+1.5
+3
+5.0
+5.0
+6
+7.0
+7.0
+3
+5.0
+5.0
+48.5
+6.5
+©R1  89 ©R2  16 ©R3  85.5 ©R4  62.5
+n1  6
+n2  5
+n3  5
+n4  6
+H0: Las distribuciones de las poblaciones son
+idénticas.
+H1: Las distribuciones de las poblaciones no son
+idénticas.
+H0: La producción es la misma.
+H1: La producción aumentó.
+H 
+22(22  1) c (89)2
+ (16)2
+ (85.5)2
+ (62.5)2
+d
+La suma de los rangos con signos positivos es 6.5; la
+suma negativa es 48.5. Del apéndice B.7, prueba de
+una cola, n  10, el valor crítico es 10. Como 6.5 es
+menor que 10, se rechaza la hipótesis nula y se acepta
+la hipótesis alternativa. Los nuevos procedimientos
+aumentaron la producción.
+c) No es necesaria una suposición respecto de la forma
+ 3(22  1)
+ 13.635
+El valor crítico de k  1  4  1  3 grados de libertad es 11.345. Como el valor calculado de 13.635 es
+mayor que 11.345, se rechaza la hipótesis nula. Conclusión: los índices de movimientos no son iguales.
+18-7 a)
+de la distribución.
+18-5 H0: No hay diferencia entre las distancias recorridas por
+XL-5000 y D2.
+H1: Hay una diferencia entre las distancias recorridas por
+Rangos
+X
+Y
+X
+Y
+d
+d2
+XL-5000 y D2.
+No rechace H0 si el valor calculado z aparece entre 1.96 y
+1.96 (del apéndice B.1); de lo contrario, rechace H0 y
+acepte H1. n1  8, el número de observaciones en la primera muestra.
+5.5
+4.5
+20.25
+3.0
+6.0
+36.00
+8.5
+0.5
+0.25
+1.0
+3.0
+9.00
+3.0
+7.0
+49.00
+7.0
+5.0
+25.00
+5.5
+2.5
+6.25
+10.0
+5.0
+25.00
+3.0
+4.0
+16.00
+8.5
+2.5
+6.25
+193.00
+XL-5000
+D2
+Distancia
+Rango
+Distancia
+Rango
+11.5
+11.5
+Total
+89.5
+46.5
+rs  1  6(193)
+10(99)  .170
+t  .170A
+b) H0:   0; H1:  
+ 0. Rechace H0 si t  2.306 o bien
+t  2.306.
+10  2
+1  ( 0.170)2  0.488
+W  89.5
+A
+89.5  8(8  8  1)
+H0 no se rechaza. No se demostró una relación entre
+las dos pruebas.
+z 
+(8)(8)(8  8  1)
+ 21.5
+9.52  2.26

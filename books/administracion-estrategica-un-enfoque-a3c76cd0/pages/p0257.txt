@@ -1,0 +1,43 @@
+
+Capítulo 7 &TUSBUFHJBZUFDOPMPHÓB
+basadas en silicio. Entre éstas se encuentran las computadoras moleculares independientes, la tecnología de microprocesadores tridimensionales, la tecnología de computación
+cuántica y el ADN para realizar cálculos.19
+¿Qué tiene que ver todo esto con los cambios de paradigma? De acuerdo con Foster,
+cuando una tecnología alcanza su límite natural, la atención gira alrededor de posibles
+tecnologías alternas, y tarde o temprano una de esas alternativas podría comercializarse
+y reemplazar a la tecnología establecida. Es decir, la probabilidad de que ocurra un
+cambio de paradigma aumenta. De esta forma, en algún momento en las dos siguientes
+décadas, otro cambio de paradigma podría sacudir las bases de la industria del cómputo,
+cuando tecnologías distintas reemplacen las computadoras basadas en silicio. Si la historia sirve de guía, cuando esto suceda, muchas de las empresas participantes en la
+industria del cómputo actual caerán en decadencia y nuevas empresas se erigirán como
+las dominantes del mercado.
+Foster va un poco más allá, al observar que al inicio, los competidores por la tecnología de reemplazo no son tan eicaces como la tecnología establecida para producir los
+atributos y características que los consumidores demandan en un producto. Por ejemplo,
+en los primeros años del siglo xx, los automóviles comenzaban a fabricarse. Eran valorados por su capacidad de mover a las personas de un lugar a otro, pero también lo eran
+el caballo y el carro (la tecnología establecida). Cuando los automóviles aparecieron por
+primera vez, el caballo y el carro eran mucho mejores que ellos para hacerlo (igura 7.6).
+Después de todo, los primeros automóviles eran lentos, ruidosos y se descomponían con
+facilidad. Además, necesitaban una red de caminos pavimentados y gasolineras para
+ser realmente útiles, y esa red no existía, así que para la mayoría de las aplicaciones, el
+caballo y el carro aún eran el modo preferido de transporte, sin mencionar el hecho de
+que eran más baratos.
+No obstante, esta comparación ignoraba el hecho de que a principios del siglo xx, la
+tecnología de los automóviles estaba en los inicios de su curva S y a punto de experimentar drásticas mejoras en su desempeño a medida que los problemas más importantes de
+ingeniería se iban resolviendo (y que los caminos y gasolineras se construían). En cambio, después de 3 000 años de mejora y reinación continuas, el caballo y el automóvil
+estaban casi al inal de su curva S de la tecnología. El resultado fue que el automóvil que
+mejoraba con rapidez pronto reemplazó al caballo y al carro como el modo preferido de
+transporte. En el tiempo T1 en la igura 7.6, el caballo y el carro aún eran superiores al
+automóvil. Para el tiempo T2, el automóvil había sobrepasado al caballo y al carro.
+Figura 7.6 5FDOPMPHÓBTFTUBCMFDJEBTZTVDFTPSBT
+Discontinuidad
+Desempeño/funcionalidad
+de los atributos deseados
+Tecnología
+establecida
+(caballo y carro)
+Tecnología
+sucesora
+(automóvil)
+T1
+T2
+Tiempo

@@ -1,0 +1,43 @@
+5.4 Algunas reglas para calcular probabilidades
+c) Los eventos “seleccionar una tienda con salchichonería” y “seleccionar una tienda con farmacia”, ¿son mutuamente excluyentes?
+d ) ¿Qué nombre se da al evento “seleccionar una tienda con farmacia, florería y salchichonería”?
+e) ¿Cuál es la probabilidad de seleccionar una tienda que no incluya los tres departamentos?
+22. Un estudio llevado a cabo por el National Service Park reveló que 50% de los vacacionistas que
+se dirigen a la región de las Montañas Rocallosas visitan el parque de Yellowstone, 40% los Tetons
+y 35% ambos lugares.
+a) ¿Cuál es la probabilidad de que un vacacionista visite por lo menos una de estas atracciones?
+b) ¿Qué nombre recibe la probabilidad de 0.35?
+c) ¿Los eventos son mutuamente excluyentes? Explique su respuesta.
+Reglas de la multiplicación
+Cuando empleamos las reglas de la adición en la sección anterior, determinamos la probabilidad de combinar dos eventos. En esta sección estimará la probabilidad de que la ocurrencia
+de dos eventos sea simultánea. Por ejemplo, una empresa de marketing desea calcular la probabilidad de que una persona de 21 años de edad o mayor compre una Hummer. Los diagramas de Venn ilustran este hecho como la intersección de dos eventos. Para determinar la probabilidad de dos eventos que se presentan simultáneamente emplee la regla de la multiplicación. Hay dos reglas de la multiplicación, la regla especial y la regla general.
+Regla especial de la multiplicación
+La regla especial de la multiplicación requiere que
+dos eventos, A y B, sean independientes, y lo son si el hecho de que uno ocurra no altera la
+probabilidad de que el otro suceda.
+INDEPENDENCIA Si un evento ocurre, no tiene ningún efecto sobre la probabilidad de que otro
+evento acontezca.
+Una forma de entender la independencia consiste en suponer que los eventos A y B ocurren en diferentes tiempos. Por ejemplo, cuando el evento B ocurre después del evento A,
+¿influye A en la probabilidad de que el evento B ocurra? Si la respuesta es no, entonces A y
+B son eventos independientes. Para ilustrar la independencia, supongamos que se lanzan al
+aire dos monedas. El resultado del lanzamiento de una moneda (cara o cruz) no se altera por
+el resultado de cualquier moneda lanzada previamente (cara o cruz).
+En el caso de dos eventos independientes A y B, la probabilidad de que A y B ocurran se
+determina multiplicando las dos probabilidades, tal es la regla especial de la multiplicación,
+cuya expresión simbólica es la siguiente:
+P(A y B)  P(A)P(B)
+(5-5)
+OA5 Calcular probabilidades mediante las reglas de la
+multiplicación.
+En el caso de tres eventos independientes, A, B y C, la regla especial de la multiplicación
+que se utiliza para determinar la probabilidad de que los tres eventos ocurran es:
+P(A y B y C)  P(A)P(B)P(C)
+Ejemplo
+Una encuesta que llevó a cabo la American Automobile Association (AAA) reveló que el año
+pasado 60% de sus miembros hicieron reservaciones en líneas aéreas. Dos de ellos fueron
+seleccionados al azar. ¿Cuál es la probabilidad de que ambos hicieran reservaciones el año
+pasado?
+Solución
+La probabilidad de que el primero haya hecho una reservación el año pasado es de 0.60, que
+se expresa como P(R1)  .60, en la que R1 representa el hecho de que el primer miembro hizo
+una reservación.

@@ -1,0 +1,61 @@
+Métodos de trabajo 59
+obteniendo conforme se avanza en el desarrollo. Este ciclo de vida modela un proceso
+de aprendizaje del equipo del proyecto que se va dando sobre la marcha sobre el área de
+aplicación del proyecto o de las tecnologías a aplicar
+Se sugiere utilizar este ciclo en proyectos en los que no se tiene dominio sobre la tecnología o es relativamente escasa la experiencia en el área de aplicación.
+Evalúa los
+resultados
+Llévala a
+cabo
+¿Cuáles son tus metas?
+¿Qué alternativas
+existen?
+¿Cuáles son tus
+beneficios y
+riesgos?
+Selecciona la mejor
+Figura 2.8 Ciclo de vida en espiral
+Ciclo de vida en espiral
+En este modelo el esfuerzo de desarrollo es de tipo iterativo. Las fl echas cada vez mayores indican la acumulación de costos del desarrollo. Cada vez que se cierra un ciclo,
+consistente en las etapas de defi nición de metas, generación de alternativas de solución y
+selección de una de ellas, ejecución de la misma y evaluación, se inicia otro. Este modelo
+no es restrictivo del tipo de método, técnica o ciclo de vida a utilizar para cada iteración
+en la etapa correspondiente a la ejecución.
+Se sugiere utilizarlo principalmente en proyectos de riesgo.
+Factores
+Ciclo de vida
+Recursos
+Conocimientos
+Experiencia
+Tiempo
+Riesgo
+Cascada
+Sí
+Sí
+Sí
+Sí
+No
+Incremental
+No
+Sí
+Sí
+No
+Sí
+Evolutivo
+Sí
+No
+No
+Sí
+Sí
+Espiral
+Sí
+Sí
+Sí
+Sí
+Sí
+Tabla 2.12 Factores que infl uyen en la selección de un ciclo de vida
+A este nivel es conveniente refl exionar sobre si se elige un ciclo de vida para el proyecto
+o éste nos es impuesto; y si así es, por quién. También es útil preocuparse por los elementos que debemos atender en la selección del ciclo de vida; entre otros: prioridades,
+incertidumbre, disponibilidad de recursos, urgencias, dominio del área de aplicación,
+dominio de la tecnología a usar, riesgos y aprendizajes. Y, adicionalmente, prevenir: ¿qué
+pasa si decidimos mal el ciclo de vida para un proyecto?

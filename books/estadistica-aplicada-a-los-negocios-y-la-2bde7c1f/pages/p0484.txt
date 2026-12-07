@@ -1,0 +1,120 @@
+Test de práctica
+b) Escriba todos los pares de hipótesis nula y alternativa que aplicaría en una prueba ANOVA de
+dos vías.
+c) La siguiente es la captura de pantalla de un software estadístico. Utilice el nivel de significancia de 0.05 para verificar interacciones.
+Fuente
+DF
+SS
+MS
+F
+P
+Especialidad
+329.20
+109.732
+3.39
+0.034
+Año
+7.32
+3.659
+0.11
+0.894
+Interacción
+183.57
+30.595
+0.94
+0.482
+Error
+777.29
+32.387
+Total
+1297.37
+d) Si lo considera adecuado, pruebe otras hipótesis con un nivel de significancia de 0.05. Si no es
+adecuado, describa por qué no debe hacer las pruebas.
+Casos
+A.
+Century National Bank
+Consulte la descripción del Century National Bank al final del
+repaso de los capítulos 1 a 4, en la página 141.
+bilidades es tener enfermeras suficientes para que se atienda con
+prontitud a los pacientes. Es muy estresante para los pacientes
+esperar mucho para recibir atención de emergencia, aunque sus
+necesidades no sean de vida o muerte. La señora Dempsey reunió la información siguiente respecto del número de pacientes
+durante las últimas semanas. El centro no atiende los fines de
+semana. ¿Da la impresión de que hay algunas diferencias en el
+número de pacientes atendidos el día final de la semana? Si hay
+diferencias, ¿cuáles días parecen ser los más ocupados? Redacte un breve reporte que resuma sus hallazgos.
+Con muchas opciones disponibles, los clientes ya no dejan
+que su dinero permanezca en una cuenta de cheques. Durante
+muchos años, el saldo medio de una cuenta de cheques fue de
+$1 600. ¿Indican los datos muestrales que el valor del saldo
+medio de la cuenta disminuyó a niveles inferiores de este valor?
+En años recientes también se observó un aumento del uso
+de cajeros automáticos. Cuando el señor Selig asumió la responsabilidad del banco, el número medio de transacciones mensuales por cliente eran 8; ahora él cree que aumentó a más de 10. En
+realidad, a la agencia de publicidad que prepara comerciales de
+televisión para el banco le gustaría usar este dato en el nuevo
+comercial que diseña. ¿Hay evidencia suficiente para concluir
+que el número medio de transacciones por cliente es mayor a 10
+por mes? ¿Puede afirmar la agencia de publicidad que la media
+es mayor de 9 al mes?
+Fecha
+Día
+Pacientes
+29-9-06
+Lunes
+30-9-06
+Martes
+1-10-06
+Miércoles
+2-10-06
+Jueves
+3-10-06
+Viernes
+6-10-06
+Lunes
+7-10-06
+Martes
+8-10-06
+Miércoles
+9-10-06
+Jueves
+10-10-06
+Viernes
+13-10-06
+Lunes
+14-10-06
+Martes
+15-10-06
+Miércoles
+16-10-06
+Jueves
+17-10-06
+Viernes
+20-10-06
+Lunes
+21-10-06
+Martes
+22-10-06
+Miércoles
+23-10-06
+Jueves
+24-10-06
+Viernes
+El banco tiene sucursales en cuatro ciudades distintas: Cincinnati, Ohio; Atlanta, Georgia; Louisville, Kentucky, y Erie, Pennsylvania. Al señor Selig le gustaría saber si hay alguna diferencia
+entre los saldos medios de las cuentas de cheques de las cuatro
+sucursales. Si hay diferencias, ¿en cuáles sucursales se presentan?
+El señor Selig también tiene interés en los cajeros automáticos del banco. ¿Hay alguna diferencia en el uso de los cajeros
+automáticos de las sucursales? Asimismo, ¿los clientes que poseen tarjetas de débito tienden a usar cajeros automáticos en
+forma distinta de los que no las tienen? ¿Hay alguna diferencia
+en el uso de los cajeros automáticos por parte de quienes tienen
+cuentas de cheques que pagan interés en comparación con las
+que no lo pagan? Prepare un reporte para el señor Selig que responda estas preguntas.
+B. Bell Grove Medical Center
+La señora Gene Dempsey es gerente del centro de atención de
+emergencia del Bell Grove Medical Center. Una de sus responsaTest de práctica
+Parte 1: Objetivo
+1. Una afirmación sobre el valor de un parámetro poblacional que siempre incluye el signo de igual se llama
+.
+1.
+2. La probabilidad de rechazar una hipótesis verdaderamente nula se denomina
+.
+2.

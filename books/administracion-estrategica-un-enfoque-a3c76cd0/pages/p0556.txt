@@ -1,0 +1,84 @@
+Sección A: Casos de negocios: Nacionales y globales
+C76
+se depositan en un índice en tiempo de ejecución, que es
+una base de datos que está lista para servir a los usuarios. El índice en tiempo de ejecución forma un puente
+entre el extremo posterior de un motor, el buscador y el
+índice, y el extremo anterior, el procesador de consultas
+y la interfaz de usuario. El procesador de consultas toma
+la entrada de palabra clave del usuario, la transporta al
+índice en tiempo de ejecución, donde un algoritmo hace
+concordar la palabra clave con las páginas, las clasiica
+por relevancia y después presenta los resultados al usuario, desplegados en la interfaz de usuario.
+correo electrónico (gmail); Google Desktop (que permite
+a los usuarios buscar archivos en sus computadoras);
+programas gratuitos en línea de procesamiento de textos
+y hojas de cálculo que tienen mucho de la apariencia,
+toque y funcionalidad del Word y Excel de Microsoft; y
+en septiembre de 2008, su propio navegador de internet.
+Estos productos alimentaron las especulaciones de que
+las ambiciones de Google se extendieran más allá de la
+búsqueda, y de que la empresa estuviera tratando de
+posicionarse como una plataforma que soportara un ecosistema que rivalizaría con la promovida por Microsoft,
+por mucho tiempo el jugador dominante en la industria
+del software. Sin embargo, los competidores de Google
+no piensan quedarse con los brazos cruzados. Tanto
+Yahoo! como Microsoft invirtieron grandes cantidades
+de dinero para buscar una forma de aumentar su participación. Varias empresas más pequeñas, como Ask.com
+y snap.com, también estaban tratando de aumentar su
+participación. Además, pocos nuevos productos de Google habían ganado participación de mercado de manos
+de competidores consolidados, lo cual sugería que quizá
+la empresa se hubiera extralimitado.
+La infraestructura de computación y almacenamiento
+de datos que se requiere para soportar un motor de
+búsqueda es signiicativa. Debe ajustarse al continuo
+crecimiento de la web y a las demandas del motor de búsqueda. En 2007, Google tenía $2 700 millones en activos de tecnología de información en su balance general,
+cerca de 400 000 computadoras coniguradas en clusters
+de gran escala dedicadas al trabajo de hacer funcionar
+su motor de búsqueda, y un gasto de alrededor de $600
+millones para mantener su sistema.7
+Los primeros días
+de la búsqueda
+Motores de búsqueda6
+Un motor de búsqueda conecta las palabras clave que los
+usuarios teclean (consultas) a una base de datos creada a
+partir de páginas web (un índice). Ésta produce una lista
+de vínculos a páginas (y resúmenes de contenidos) que
+considera los más relevantes para una consulta.
+La búsqueda por la web no comenzó con Google. El primer motor de búsqueda en internet fue Archie. Creado
+en 1990, antes de que la World Wide Web irrumpiera
+en escena, Archie conectaba a usuarios por medio de
+consultas a las máquinas que almacenaban los documentos deseados. El siguiente motor de búsqueda fue
+Veronica, mejor que Archie en cuanto a que los buscadores se conectaban directamente a los documentos que
+habían consultado.
+Los motores de búsqueda constan de cuatro componentes principales: un buscador, un índice, un índice
+en tiempo de ejecución y un procesador de consultas (la
+interfaz que conecta a los usuarios al índice). El buscador
+es una pieza de software que busca en cada vínculo de
+la web, recaba las páginas que encuentra y las manda
+de vuelta al índice. Una vez en el índice, las páginas web
+se analizan mediante algoritmos soisticados que se ven
+como patrones estadísticos. El algoritmo clasiica las
+páginas de Google, por ejemplo, busca los vínculos en
+una página, el texto en torno a éstos y la popularidad
+de las páginas que se unen a esa página, para determinar
+la relevancia de una página para una búsqueda determinada (de hecho, el algoritmo de Google busca en más
+de 100 factores para determinar la relevancia de una
+página para el término de una consulta).
+La web comenzó a despegar después de 1993, con
+la proliferación de sitios web, de 130 a más de 600 000
+para 1996. A medida que esta expansión ocurría, hallar
+información deseada en la web era cada vez más difícil. El primer motor de búsqueda basado en la web fue
+el WWW Wander, desarrollado por Matthew Gray en el
+MIT. Sin embargo, éste pronto fue superado por el Web
+Crawler, diseñado por Brian Pinkerton de la Universidad de Washington. Web Crawler fue el primer motor
+de búsqueda en indexar el texto completo de las páginas web, no sólo el título. AOL compró Web Crawler
+por $1 millón en 1995. Esto marcó la primera vez que
+alguien asignaba un valor económico a un motor de
+búsqueda.
+Una vez analizadas, las páginas se etiquetan. La etiqueta contiene información acerca de las páginas, por
+ejemplo, si tiene contenido pornográico o publicidad no
+deseada, si están escritas en un idioma determinado o si
+no se actualizan con frecuencia. Las páginas etiquetadas
+En diciembre de 1995 surgió el siguiente motor de
+búsqueda, Alta Vista. Desarrollado por un empleado en
+Digital Equipment (DEC), Louis Monier, Alta Vista, al

@@ -1,0 +1,107 @@
+Problemas
+su queja. Con base en esta muestra, la gerencia de servicios a clientes quiere estimar la proporción de la población de
+clientes (más de 10 millones en telefonía fija) que están satisfechos con la atención recibida a sus quejas. El nivel de confianza que se quiere para la estimación es de 90 o 95%.
+17. Una encuesta de la Secretaría de Economía a los directores de 400 empresas medianas en México encontró que 65% de
+ellos considera el flujo de efectivo como el indicador más importante de la salud financiera de su compañía. Suponga que
+esta muestra es válida para todas las empresas medianas en México. Determine un intervalo de confianza de 95% y otro de
+99% para la proporción de directivos que consideran al flujo de efectivo como el indicador más importante de la salud financiera de su compañía.
+18. Se obtuvo una muestra de 56 familias en las que se midió su ingreso semanal en una comunidad de la sierra de Chiapas.
+Los datos de ingreso semanal se muestran en el cuadro 7.15. Se desea estimar un intervalo de confianza de 90% y otro de
+95% para el ingreso medio semanal de esa comunidad.
+Cuadro 7.15 Ingreso semanal ($) por familia en una comunidad de Chiapas
+1 228
+1 251
+1 297
+1 082
+1 191
+1 416
+1 341
+1 241
+1 149
+1 210
+1 407
+1 015
+1 230
+1 152
+1 135
+1 356
+1 066
+1 449
+1 223
+1 288
+1 346
+1 159
+1 235
+1 490
+1 461
+1 064
+1 223
+1 044
+1 032
+1 358
+1 355
+1 283
+1 116
+1 116
+1 192
+1 119
+1 161
+1 033
+1 168
+1 257
+ducto. Mercadotecnia desea estimar un intervalo para la
+proporción de compradores potenciales del producto con
+un nivel de confianza de 95%.
+19. Una muestra de 85 trabajadores de una zona industrial
+mostró que su gasto diario en comida tenía un promedio
+de $59.50 y una desviación estándar de $4.50. Los empresarios de la zona quieren invertir en un comedor industrial, por lo que desean estimar un intervalo del gasto
+promedio en este rubro al 95% y al 99% de nivel de
+confianza. Si el precio estimado de venta para su plato
+económico es de $62.00, ¿convendrá colocar el comedor
+industrial?
+22. Una cadena de restaurantes quiere analizar a sus clientes
+para determinar si cuidan su alimentación y prefieren comida light. Se tomó una muestra aleatoria de 50 clientes,
+que proporcionó la siguiente información:
+1. 18 clientes ordenaron platillos light.
+2. Gastaron en promedio: 5 35.45 dólares; S 5 5.65
+dólares.
+a) Estimar un intervalo de confianza de 90% para el
+20. En el área de matemáticas de una universidad en México
+se aplican dos métodos de enseñanza distintos (A1 y B1)
+en la carrera de administración. Se evalúa a cada grupo
+mediante un examen diagnóstico único para determinar
+si usan de manera adecuada los conceptos de matemáticas enseñados con ambos métodos. Los resultados por
+grupo (50 alumnos en cada grupo) se muestran en el
+cuadro 7.16. La coordinación de matemáticas desea estimar si el promedio en el aprendizaje muestra diferencias al utilizar un método u otro, y para ello establece un
+nivel de confianza de 90%.
+gasto promedio de los clientes que concurren a esa
+cadena de restaurantes.
+b) Estimar un intervalo de confianza de 90% para la
+proporción poblacional de clientes que prefieren
+la comida light.
+23. Bancomer tiene interés en estimar la cantidad promedio
+de los depósitos mensuales que realizan sus clientes en
+el banco. ¿Qué tan grande debe ser la muestra que se
+tome para tener una aproximación de 6$250.00 del promedio real con 98% de confianza? Por la base de datos
+de los depósitos realizados en los meses anteriores, el
+banco sabe que la desviación estándar de los depósitos
+mensuales para todos los clientes es de $800.00.
+Cuadro 7.16
+Grupo
+Media de calificación
+Desviación estándar
+(puntos)
+(puntos)
+24. El Partido Acción Ciudadana quiere estimar el promedio
+real de votantes que apoyan a su partido. El presidente
+del partido quiere que la estimación sea de 630 del promedio real con una confianza de 90%. Si el secretario del
+partido estimó una desviación estándar poblacional de
+380 votantes, ¿qué tan grande debe ser la muestra?
+A1
+8.5
+1.2
+B1
+7.9
+1.0
+21. En una muestra aleatoria de 130 clientes potenciales de
+un producto, 69 han manifestado que comprarían el pro-

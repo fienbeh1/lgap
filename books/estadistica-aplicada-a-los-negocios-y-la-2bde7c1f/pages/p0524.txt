@@ -1,0 +1,67 @@
+Clave de pronunciación
+VI. El error estándar de estimación mide la variación alrededor de la recta de regresión.
+A. Está en las mismas unidades que la variable dependiente.
+B. Se basa en las desviaciones al cuadrado de la recta de regresión.
+C. Los valores pequeños indican que los puntos se concentran estrechamente en la recta de regresión.
+D. Se calcula utilizando la siguiente fórmula:
+sy # x  B
+©(Y  Yˆ )2
+(13-7)
+n  2
+VII. El coeficiente de determinación es la fracción de la variación de una variable dependiente que se
+explica por la variación de la variable independiente.
+A. Varía de 0 a 1.0.
+B. Es el cuadrado del coeficiente de correlación.
+C. Se calcula a partir de la siguiente fórmula:
+r 2
+SSR
+SS Total
+SSE
+SS Total
+(13-8)
+VIII. La inferencia respecto de la regresión lineal se basa en las siguientes suposiciones.
+A. Para un valor dado de X, los valores de Y están normalmente distribuidos respecto de la recta
+de regresión.
+B. La desviación estándar de cada una de las distribuciones normales es la misma para todos los
+valores de X, y se estima mediante el error estándar de estimación.
+C. Las desviaciones de la recta de regresión son independientes, sin un patrón debido al tamaño o
+la dirección.
+IX. Hay dos tipos de estimaciones de intervalo.
+A. En un intervalo de confianza, el valor medio de Y se estima para un valor dado de X.
+Yˆ 
+ t(sy # x) B
+1. Se calcula a partir de la fórmula.
+n  (X  X)2
+(13-10)
+©(X  X)2
+2. El ancho del intervalo es afectado por el nivel de confianza, el tamaño del error estándar de
+estimación y el tamaño de la muestra, así como por el valor de la variable independiente.
+B. En un intervalo de predicción, el valor individual de Y se estima para un valor dado de X.
+Yˆ 
+ tsy # x B1  1
+1. Se calcula a partir de la siguiente fórmula.
+n  (X  X)2
+(13-11)
+©(X  X)2
+2. La diferencia entre las fórmulas (13-10) y (13-11) es el 1 debajo del radical.
+a) El intervalo de predicción será más amplio que el nivel de confianza.
+b) El intervalo de predicción también se basa en el nivel de confianza, el tamaño del error
+estándar de estimación, el tamaño de la muestra y el valor de la variable independiente.
+Clave de pronunciación
+SÍMBOLO
+©XY
+Suma de los productos de X y Y
+Suma X Y
+
+Coeficiente de correlación
+Rho
+en la población
+Yˆ
+Valor estimado de Y
+Y prima
+Coeficiente de determinación
+r al cuadrado
+r2
+sy # x
+Error estándar de estimación
+s subíndice y punto x

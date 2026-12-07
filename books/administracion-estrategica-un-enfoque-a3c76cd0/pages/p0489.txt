@@ -1,0 +1,44 @@
+C9
+Introducción: Análisis de un estudio de caso y redacción de un análisis del mismo
+La utilidad neta se calcula al restar de sus ingresos totales los costos totales que supone
+operar la empresa (ingresos totales – costos totales). Los costos totales son 1) costos de
+los bienes vendidos, 2) gastos de ventas, generales y administrativos, 3) gastos en investigación y desarrollo y 4) otros gastos. La utilidad neta se puede calcular antes o después
+de impuestos, aunque muchos analistas inancieros preieren la cifra antes de impuestos.
+El capital invertido es la cantidad que se invirtió en las operaciones de una empresa, es
+decir, propiedad, planta, equipo, inventarios y otros activos. El capital invertido proviene
+de dos fuentes principales: la deuda con rendimiento por intereses y el capital de los
+accionistas. La deuda con rendimiento por intereses es el dinero que la empresa pide
+prestado a los bancos y a aquellas personas que compran sus bonos. El capital de los
+accionistas es el dinero recaudado de vender las acciones al público, más las utilidades
+que la empresa ha retenido en años previos y que están disponibles para inanciar las
+inversiones presentes. El ROIC mide la eicacia con la que una empresa está usando
+los fondos de capital disponibles para inversiones. Como tal, se reconoce que es una
+medida excelente del valor que una empresa está creando.1 Recuerde que el ROIC de
+una empresa puede descomponerse en sus partes constitutivas.
+Rendimiento sobre el activo total (ROA) Esta razón mide las utilidades obtenidas
+del empleo de los activos. Se deine de la manera siguiente:
+Utilidad neta
+Rendimiento sobre el activo total =
+Activo total
+Rendimiento sobre el capital de los accionistas (ROE) Esta razón mide el porcentaje de utilidad obtenido de la inversión común de los accionistas en la empresa. Se
+deine de la manera siguiente:
+Utilidad neta
+Rendimiento sobre el capital de los accionistas =
+Capital de los accionistas
+Si una empresa no tiene deudas, esta razón será la misma que el ROIC.
+Razones de liquidez
+La liquidez de una empresa es su capacidad para cumplir con sus obligaciones a corto
+plazo. Un activo se considera líquido si puede convertirse con facilidad en efectivo. Los
+activos líquidos son activos circulantes como efectivo, títulos negociables, cuentas por
+cobrar, entre otros. Por lo general se utilizan dos razones de liquidez.
+Razón circulante La razón circulante mide el grado al cual las demandas de los acreedores a corto plazo están cubiertas por los activos que se pueden convertir con rapidez
+en efectivo. La mayoría de las empresas debe tener una razón de por lo menos 1, debido
+a que no cumplir con estos compromisos podría llevar a la empresa a la quiebra. La
+razón se deine de la siguiente manera:
+Activo circulante
+Razón circulante =
+Pasivo circulante
+Razón rápida (o prueba del ácido) La razón rápida mide la capacidad de una
+empresa para pagar las deudas con los acreedores de corto plazo sin tener que vender sus
+1Tom Copeland, Tim Koller y Jack Murrin, Valuation: Measuring and Managing the Value of
+Companies (Nueva York: Wiley, 1996).

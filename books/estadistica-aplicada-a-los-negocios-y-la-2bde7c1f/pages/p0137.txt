@@ -1,0 +1,54 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+Solución
+El primer paso consiste en ordenar las comisiones ganadas de menor a mayor.
+$1 460
+$1 471
+$1 637
+$1 721
+$1 758
+$1 787
+$1 940
+$2 038
+2 047
+2 054
+2 097
+2 205
+2 287
+2 311
+2 406
+El valor mediano es la observación que se encuentra en el centro. El valor central, o L50, se localiza en (n  1) (50/100), en la que n representa el número de observaciones. En este caso es
+la posición número 8, determinada por (15  1)(50/100). La octava comisión más grande es de
+$2 038. Así que ésta es la mediana y la mitad de los corredores obtiene comisiones mayores que $2 038, y la mitad gana menos de $2 038.
+Recordemos la definición de cuartil. Los cuartiles dividen a un conjunto
+de observaciones en cuatro partes iguales. Por consiguiente, 25% de las
+observaciones serán menores que el primer cuartil. Setenta y cinco por ciento de ellas serán menores que el tercer cuartil. Para localizar el primer cuartil,
+utilice la fórmula (4-1), en la cual n = 15 y P = 25:
+100  (15  1) 25
+100  4
+L25  (n  1) P
+para localizar el tercer cuartil, n = 15 y P = 75:
+100  (15  1) 75
+100  12
+L75  (n  1) P
+Por lo tanto, los valores del primer y tercer cuartiles se localizan en las posiciones 4 y 12. El cuarto valor en la serie ordenada es $1 721 y el decimosegundo es $2 205. Éstos constituyen el primer y tercer cuartiles.
+En el ejemplo anterior, la fórmula de localización arrojó un número entero. Es decir que al
+buscar el primer cuartil había 15 observaciones, así que la fórmula de localización indica
+que debería encontrar el cuarto valor ordenado. ¿Si hubiera 20 observaciones en la muestra,
+es decir n = 20, y quisiera localizar el primer cuartil? De acuerdo con la fórmula de localización (4-1):
+100  (20  1) 25
+100  5.25
+L25  (n  1) P
+Localizaría el quinto valor en la serie ordenada y en seguida se desplazaría una distancia de
+0.25 entre los valores quinto y sexto y señalaría a éste como el primer cuartil. Como en el caso
+de la mediana, el cuartil no necesita ser uno de los valores exactos del conjunto de datos.
+Para explicarlo más a fondo, suponga que un conjunto de datos contiene los seis valores:
+91, 75, 61, 101, 43 y 104. Trate de localizar el primer cuartil. Ordene los valores de menor a
+mayor: 43, 61, 75, 91, 101 y 104. El primer cuartil se localiza en
+100  (6  1) 25
+100  1.75
+L25  (n  1) P
+La fórmula de localización indica que el primer cuartil se ubica entre el primero y segundo valores, lo que representa 0.75 de la distancia entre ellos. El primer valor es 43 y el segundo 61.
+De esta manera, la distancia entre estos valores es 18. Al localizar el primer cuartil, necesita
+desplazarse una distancia de 0.75 entre el primero y segundo valores; así, 0.75(18) = 13.5.
+Para completar el procedimiento, sume 13.5 al primer valor e indique que el primer cuartil
+es 56.5.

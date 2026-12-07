@@ -1,0 +1,117 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Paso 4: Se formula una regla para tomar decisiones. Los valores críticos de t aparecen
+en el apéndice B.2, una parte del cual se reproduce en la tabla 10-1. La columna
+extrema izquierda de la tabla está rotulada como gl, que representa los grados de
+libertad. El número de grados de libertad es el total de observaciones incluidas en
+la muestra menos el número de poblaciones muestreadas, lo cual se escribe
+n 1. En este caso, el número de observaciones de la muestra es de 26, y se
+muestrea una población, así que hay 26 1  25 grados de libertad. Para determinar el valor crítico, primero localice el renglón con los grados de libertad adecuados. Este renglón se encuentra sombreado en la tabla 10-1. Luego determine
+si la prueba es de una o de dos colas. En este caso, es una prueba de una cola,
+así que busque la sección de la tabla rotulada una cola. Localice la columna con
+el nivel de significancia elegido. En este ejemplo, el nivel de significancia es de
+0.01. Desplácese hacia abajo por la columna rotulada 0.01 hasta intersecar el renglón con 25 grados de libertad. El valor es de 2.485. Como se trata de una prueba de una cola y la región de rechazo se localiza en la cola izquierda, el valor
+crítico es negativo. La regla de decisión consiste en rechazar H0 si el valor de t es
+menor a 2.485.
+TABLA 10-1 Parte de la tabla de la distribución t
+Intervalos de confianza
+80%
+90%
+95%
+98%
+99%
+99.9%
+Nivel de significancia de una prueba de una cola, 
+gl
+0.10
+0.05
+0.025
+0.01
+0.005
+0.0005
+Nivel de significancia de una prueba de dos colas, 
+0.20
+0.10
+0.05
+0.02
+0.01
+0.001
+o
+o
+o
+o
+o
+o
+o
+1.323
+1.721
+2.080
+2.518
+2.831
+3.819
+1.321
+1.717
+2.074
+2.508
+2.819
+3.792
+1.319
+1.714
+2.069
+2.500
+2.807
+3.768
+1.318
+1.711
+2.064
+2.492
+2.797
+3.745
+1.316
+1.708
+2.060
+2.485
+2.787
+3.725
+1.315
+1.706
+2.056
+2.479
+2.779
+3.707
+1.314
+1.703
+2.052
+2.473
+2.771
+3.690
+1.313
+1.701
+2.048
+2.467
+2.763
+3.674
+1.311
+1.699
+2.045
+2.462
+2.756
+3.659
+1.310
+1.697
+2.042
+2.457
+2.750
+3.646
+Paso 5: Se toma una decisión y se interpreta el resultado. De acuerdo con la pantalla
+de Minitab, a la derecha del histograma, el costo medio por queja de la muestra de 26 observaciones es de $56.42. La desviación estándar de esta muestra es
+de $10.04. Al sustituir estos valores en la fórmula (10-2) y calcular el valor de t:
+s1n  $56.42 $60
+$10.04126  1.818
+t  X 
+Como 1.818 se localiza en la región ubicada a la derecha del valor crítico de
+2.485, la hipótesis nula no se rechaza con el nivel de significancia de 0.01. No
+se demostró que las medidas de reducción de costos hayan bajado el costo
+medio por queja a menos de $60. En otras palabras, la diferencia de $3.58
+($56.52 $60) entre la media muestral y la media poblacional puede deberse al
+error de muestreo. El valor calculado de t aparece en la gráfica 10-6. Éste se
+encuentra en la región en que la hipótesis nula no se rechaza.

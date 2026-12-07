@@ -1,0 +1,39 @@
+Métodos de trabajo 37
+de desarrollo y administración de requisitos; éstos en actividades (recolección, análisis, control de
+cambios, control de versiones y seguimiento de estatus), y éstas, a su vez, en tareas.
+E. Implantación
+Equipo de implantación
+Los principales participantes en el equipo de implantación fueron:
+Director general.
+Administrador del proyecto (consultor líder).
+Miembros del equipo de desarrollo (gerente de Proyectos y programadores contratados).
+Otros consultores.
+•
+•
+•
+•
+F. Plan de implantación
+Se manejó como un programa de trabajo a tres años. Inicialmente se asociaron tres proyectos
+al programa. El primer proyecto duró ocho meses y consistió en la implantación de un sistema
+administrativo en una importadora y distribuidora de herramientas, a partir de un ERP desarrollado
+anteriormente por Disa. Se aplicaron los nuevos subprocesos de requisitos. El segundo proyecto
+duró dos meses y consistió en capacitación y examen de dominio de los nuevos procesos para el
+personal involucrado. El tercer proyecto iniciaría al siguiente año y se orientaría a evaluar los resultados de la aplicación de los planes de acción y de los nuevos procesos en la organización y en
+los proyectos de desarrollo ejecutados durante el periodo. Los resultados de este último proyecto
+constituirían el insumo para el próximo ciclo de mejoras. Los principales indicadores a evaluar fueron: satisfacción de los clientes, tiempo de desarrollo, disminución de costo por puntos de función,
+aumento de productividad, grado de documentación.
+G. Administración de la mejora continua
+Se puso en marcha un sistema de documentación con soporte de un software para administración de documentos que incluye control de versiones.
+Se defi nió el siguiente procedimiento para administrar cambios:
+•
+•
+1. Control de cambios.
+1.1. Crear una solicitud de cambios.
+1.2. Evaluar la solicitud de cambios (factibilidad técnica, económica y organizacional). Se
+realizan análisis de impacto, de riesgos y otras valoraciones.
+1.2.1. Para realizar el análisis de impacto se debe:
+1.2.1.1. Seguir listas de chequeo G3 y G4.
+1.2.1.2. Usar la información de trazabilidad disponible (matrices de rastreabilidad G9, referencias cruzadas en documentos, etcétera).
+1.2.1.3. Estimar esfuerzo del cambio de requerimientos (usar plantilla G5).
+1.2.1.4. Estimar el impacto y documentar el análisis del mismo.
+1.3. Tomar la decisión de efectuar o no el cambio.

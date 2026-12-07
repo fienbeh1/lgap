@@ -1,0 +1,30 @@
+Bibliografía
+Adams, John R. et al., Principles of Project Management, Project Management Institute, 1997.
+Ambler, S. y R. Jeffries, Agile Modeling, Wiley, 2002.
+Arreola Rubalcava, Eduardo y Agustín Zambrano Brambila, Manual del usuario. Método 52
+de formulación y evaluación de proyectos, 2007.
+Beck, K. et al., “Manifesto for Agile Software Development”, 2001,
+http://www.agilemanifesto.org
+Booch, G., Object Oriented Analysis and Design, 2a. ed., Benjamin Cummings, 1994.
+, I. Jacobson y J. Rumbaugh, The UML specifi cation documents, Rational Software Corp.,
+Santa Clara, CA, 1997.
+Cadena, Gustavo et al, Administración de proyectos de innovación tecnológica, UNAM,
+1986.
+CCON0147.03 Consultoría general, Consejo Nacional de Normalización y Certifi cación,
+tercera generación, México, 2002.
+De la Torre, Joaquín y Berenice Zamarrón, Evaluación de proyectos de inversión, Prentice Hall,
+2002.
+DeMarco, Tom, Structured Analysis and System Specifi cation, Yourdon Press, Nueva York,
+1978.
+Escorsa Castells, Pere y Jaume Valls Pasola, Tecnología e innovación en la empresa, 2a. ed.,
+Alfaomega, 2005.
+Feigenbaum, Armand V., Control total de la calidad, CECSA, 1997.
+Fleming, Quentin W. y Joel M. Koppelman, Earned Value Project Management, 3a. ed., Project Management Institute, 2005.
+Gane, C. y T. Sarson, Structured System Analysis: Tools and Techniques, Prentice Hall, Englewood Cliffs, NJ, 1979.
+Guía de los fundamentos de la dirección de proyectos, Project Management Institute, 2004.
+Guzmán Peña, Ana Rosa, Álvaro Rafael Pedrosa Zapata y Francisco Rivera Martínez, Metodología para la gestión de la innovación y la tecnología, ITESO, 2006.
+Harrington, H. James, Erik K. C. Esseling y Harm Van Nimwegen, Business Process Improvement Workbook, McGraw-Hill, 1997.
+IEEE Standards Software Engineering, vols. 1 al 4, IEEE, 1999.
+IEEE Std. 982.2-1988, IEEE Guide for the Use of IEEE Standard Dictionary of Measures to Produce
+Reliable Software, 1988.
+1074-1997, IEEE Standard for Developing System Requirements Specifi cations, IEEE Computer Society Press, Los Alamitos, CA, 1997.

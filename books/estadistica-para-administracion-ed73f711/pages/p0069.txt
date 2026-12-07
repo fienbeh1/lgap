@@ -1,0 +1,30 @@
+.SQ@RQDOQDRDMS@BHNMDRFQƥB@R
+Gráfica 14
+Instituciones de Educación Superior en México, 2003
+Número
+Fuente: Elaborada por el Centro de Investigaciones Interdisciplinarias en Ciencias y Humanidades, UNAM (2003), con datos de
+ANUIES.
+F
+Figura 1.32
+Gráfica 15
+Instituciones de educación superior en México, 2003
+Fuente: Elaborada por el Centro de Investigaciones Interdisciplinarias en Ciencias y Humanidades, UNAM (2003), con datos de
+ANUIES.
+F
+Figura 1.33
+El proceso de construcción de gráficas de barras o gráficas de columnas en Excel se efectúa
+mediante los pasos siguientes:
+1. En la construcción de la gráfica de barras o columnas se utilizan dos columnas de la hoja electrónica; la primera deberá contener la frecuencia absoluta ( ƒi ) o el porcentaje de acuerdo con
+el diagrama de barras que se quiera construir; y la segunda contiene la variable cualitativa o
+cuantitativa discreta.
+2. Seleccionar el conjunto de celdas de la barra o columna con el rango de información de la
+gráfica (frecuencia absoluta o porcentaje), y oprimir el botón del asistente que permite crear
+gráficos
+.
+3. Aparece una nueva ventana (primer paso) del asistente de gráficos. Se selecciona la opción de
+gráfica de barras y subtipo de gráfica 1, si lo que se quiere es construir un gráfico de barras o
+bien, se selecciona gráfica de columnas, subtipo de gráfica 1, si lo deseado es una gráfica de
+columnas; después de la selección, se oprime el botón “Siguiente” para pasar al segundo paso
+del asistente.
+4. En el tercer paso del asistente, se especifica el título de la gráfica, la etiqueta del eje X (equis) y
+la del eje de las Y. Posteriormente, se oprime “Siguiente”.

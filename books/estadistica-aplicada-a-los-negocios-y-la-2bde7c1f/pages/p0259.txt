@@ -1,0 +1,49 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+La probabilidad asociada con un valor z de 1.00 se encuentra disponible en el apéndice B.1,
+una parte del cual se presenta a continuación. Para localizar la probabilidad, descienda por la
+columna izquierda hasta 1.0 y en seguida vaya a la columna con el encabezado 0.00. El valor
+es 0.3413.
+z
+0.00
+0.01
+0.02
+0.7
+.2580
+.2611
+.2642
+0.8
+.2881
+.2910
+.2939
+0.9
+.3159
+.3186
+.3212
+1.0
+.3413
+.3438
+.3461
+1.1
+.3643
+.3665
+.3686
+El área bajo la curva normal entre $1 000 y $1 100 es de 0.3413. También puede decir que
+34.13% de los supervisores de turno en la industria del vidrio gana entre $1 000 y $1 100 semanales, o que la probabilidad de seleccionar a un supervisor cuyo ingreso oscile entre $1 000
+y $1 100 es de 0.3413.
+Esta información se resume en el siguiente diagrama.
+.3413
+Escala de z
+1.0
+$1 000
+Escala en dólares
+$1 100
+En el ejemplo anterior interesaba la probabilidad entre la media y un valor dado.
+Cambiemos la pregunta. En lugar de querer conocer la probabilidad de seleccionar al azar a
+un supervisor que gane entre $1 000 y $1 100, suponga que quiere determinar la probabilidad
+de seleccionar a un supervisor que gane menos de $1 100. En notación probabilística, este
+enunciado se escribe como P(ingreso semanal < $1 100). El método de solución es el mismo.
+Determine la probabilidad de seleccionar a un supervisor que gane entre $1 000, la media y
+$1 100. Esta probabilidad es 0.3413. En seguida, recuerde que la mitad del área, o probabilidad, se encuentra sobre la media, y la otra mitad, debajo de ella. En consecuencia, la probabilidad de seleccionar a un supervisor que gane menos de $1 000 es de 0.5000. Por último,
+sume las dos probabilidades, de modo que 0.3413  0.5000  0.8413. Alrededor de 84% de
+los supervisores de la industria del vidrio gana menos de $1 100 mensuales (vea el siguiente
+diagrama).

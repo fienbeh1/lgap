@@ -1,0 +1,45 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+Ejercicios del capítulo
+27. Se le preguntó a una muestra de estudiantes que asiste a la Southeast Florida University por la
+cantidad de actividades sociales en las que participaron la semana pasada. El diagrama que aparece en seguida se construyó a partir de datos tomados de la muestra.
+Actividades
+a) ¿Cuál es el nombre que se da a este diagrama?
+b) ¿Cuántos estudiantes se incluyeron en el estudio?
+c) ¿Cuántos estudiantes informaron que no asistían a ninguna actividad social?
+28. Doctor’s Care es una clínica ambulatoria que tiene sucursales en Georgetown, Monks Corners y
+Aynor, y en la cual los pacientes reciben tratamiento por lesiones menores, resfriados, gripes y se
+les practican exámenes físicos. Los siguientes diagramas muestran la cantidad de pacientes que
+se trataron en las tres sucursales el mes pasado.
+Ubicación
+Georgetown
+Monk Corners
+Aynor
+Pacientes
+Describa el número de pacientes atendidos en las tres sucursales cada día. ¿Cuáles son los números máximo y mínimo de pacientes que se atendieron en cada una de las sucursales?
+29. A continuación se proporciona el tamaño de la pantalla de 23 televisores LCD. Elabore un diagrama de tallos y hojas de esta variable
+30. La siguiente tabla muestra las 25 compañías (ordenadas por capitalización del mercado) que operan en el área de Washington, DC, junto al año en que fueron fundadas y el número de empleados.
+Elabore un diagrama de tallo y hojas de estas variables y escriba una breve descripción de sus
+hallazgos.
+Compañía
+Año de fundación
+Empleados
+AES Corp.
+30 000
+American Capital Strategies Ltd.
+AvalonBay Communities Inc.
+1 767
+Capital One Financial Corp.
+31 800
+Constellation Energy Group Inc.
+9 736
+Coventry Health Care Inc.
+10 250
+Danaher Corp.
+45 000
+Dominion Resources Inc.
+17 500
+Fannie Mae
+6 450
+Freddie Mac
+5 533
+(continúa)

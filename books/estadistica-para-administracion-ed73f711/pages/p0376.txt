@@ -1,0 +1,20 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+b) Relación inversa.
+En un parque industrial del centro del país existen diferentes empresas. Los administradores de estas afirman que al aumentar el número de trabajadores ausentes, disminuye el número
+de artículos producidos.
+C
+Cuadro 9.2 Número de trabajadores ausentes y número de
+artículos producidos
+Número de trabajadores ausentes
+Número de artículos producidos
+En la figura 9.2 se aprecia que la relación existente entre las variables es inversa. Si se trazara una línea recta, esta presentaría una pendiente negativa; para comprobar esta afirmación,
+dibuje la línea sobre un papel transparente.
+Número de artículos producidos
+Número de trabajadores ausentes
+F Figura 9.2 Relación inversa entre las variables número de trabajadores ausentes
+y número de artículos producidos.
+c) No existe relación entre las dos variables.
+Con las mismas empresas de los ejemplos de los incisos a) y b) se desea saber si el número
+de trabajadores con obesidad tiene que ver con el número de artículos defectuosos.
+En la figura 9.3 se observa que las dos variables no presentan ninguna relación, ya que los
+datos están dispersos, razón por la que no existe ninguna tendencia en el diagrama de dispersión. Así, al no existir dicha tendencia, se considera que la relación entre variables es cero.

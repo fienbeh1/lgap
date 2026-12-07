@@ -1,0 +1,50 @@
+El efecto de la infl ación en propiedades, planta y equipo
+de 100% en tres años). En algunos otros países se ha discontinuado la actualización por infl ación y en
+otros países, como México, se han planteado esquemas de aplicación o no-aplicación dependiendo del
+crecimiento en los precios. En general, la solución de los problemas que ocasiona la infl ación consiste
+en aplicar algún método para actualizar los activos fi jos en unidades monetarias de la fecha en que se
+elaboren los estados fi nancieros. Para ello existen dos métodos:
+• Índice general de precios.
+• Valor actual.
+El método de índices de precios consiste en convertir las unidades monetarias reportadas en los
+estados fi nancieros sobre una base histórica, en unidades de poder adquisitivo de la fecha de elaboración
+de los estados fi nancieros más recientes. Para ello debe realizarse una serie de cálculos, usando un índice que refl eje los cambios de poder adquisitivo de la moneda. El procedimiento consiste en multiplicar
+la cantidad histórica en que se registró el activo por una fracción, en la que el numerador es el Índice
+General de Precios al Consumidor (IGPC) de la fecha de elaboración de los estados fi nancieros y el denominador es el IGPC de la fecha de adquisición de los activos. El IGPC es un indicador de la infl ación
+que dicta el Banco Central y que se publica mensualmente. El objetivo es que todas las empresas tengan
+el mismo índice para efectuar comparaciones entre ellas. Por ejemplo, se tiene una máquina comprada
+en el 2014 con un valor de $400 000; si estamos en el año 2019, la fórmula para actualizar el activo es:
+IGPC al fi nal de 2019 = $400 000
+IGPC a la fecha de adquisición (2014)
+El resultado del cálculo anterior representa el costo de la máquina en unidades monetarias del fi nal
+del año 2019. Por ejemplo, América Central, S. A., adquirió un terreno el 1 de mayo de 2014 con un
+valor de $1 000 000. No se ha hecho ajuste alguno por infl ación. Para el cierre del año 2018 se actualiza
+el terreno de la siguiente manera:
+IGPC abril 2014 = 170.5
+IGPC diciembre 2019 = 260.8
+Cálculo de la actualización:
+260.8
+170.5 = $1 000 000 = $1 529 619
+El registro contable de la actualización por el método de índices de precios es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2019
+Terreno
+$529 619
+Actualización
+$529 619
+Para registrar la actualización del terreno.
+Observe que solo se registra la diferencia entre el valor histórico y el valor actualizado (1 000 000 –
+1 529 619 = 529 619).
+Por otro lado, el método de actualización , basado en el valor actual, pretende incluir en los estados fi nancieros valores más apegados a la realidad, tanto en el renglón de activos fi jos como en el de
+inventarios. Este valor se obtiene con la ayuda de un perito valuador, quien lo determina a través de la
+experiencia.
+El monto del valor actual se calcula obteniendo la diferencia resultante de comparar el valor neto de
+reemplazo de un activo determinado menos su valor en libros (costo menos depreciación acumulada),
+esto es:
+Valor neto de reemplazo – valor en libros = monto del valor actual
+Por ejemplo, Compañía de América Central, S. A., posee un terreno con valor de $600 000 al 31 de
+diciembre de 2014. Al cierre del ejercicio de 2017, un perito valuador determina que el valor del terreno
+es de $750 000.

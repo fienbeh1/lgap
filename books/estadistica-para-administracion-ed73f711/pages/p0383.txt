@@ -1,0 +1,50 @@
+Análisis de regresión con el método de mínimos cuadrados
+El método de mínimos cuadrados permite encontrar la línea recta con el mejor ajuste (o de predicción), al minimizar el error entre los puntos estimados de la recta de estimación o recta de regresión muestral (que se utilizan para trazarla) y los puntos reales (u observados). En términos generales, dicha recta está representada por la siguiente expresión:
+yi 5 a 1 bxi
+(9.4)
+donde:
+yi 5 valores estimados de Y para la observación i.
+xi 5 valor de X para la observación i.
+a 5 intersección de la muestra en Y.
+b 5 pendiente de la muestra.
+y representa los valores individuales de los puntos estimados, que están sobre la línea de estimación, en tanto que y representa los valores individuales de los puntos medidos (u observados) en
+el eje de las ordenadas.
+Con la ecuación (9.4) se puede obtener un número muy grande de soluciones. A la pregunta
+¿qué línea se ajusta mejor?, la respuesta sería: la que tenga el mejor ajuste. Existen tres métodos
+para encontrar la recta que mejor ajusta a los datos de un problema de regresión lineal: la suma de
+diferencias individuales, la suma de valores absolutos y la suma de cuadrados, los cuales se describen
+a continuación.
+Suma de diferencias individuales
+Este método consiste en medir el error de cada punto de la línea de estimación y el valor del punto medido u observado, y posteriormente sumar todas las diferencias (errores), como se muestra
+en el cuadro 9.7 y en las las gráficas a y b de la figura 9.10.
+C
+Cuadro 9.7 Suma de errores
+Gráfica a
+Gráfica b
+y 2 yˆ
+Error
+y 2 yˆ
+Error
+10 2 8 5
+8 2 2 5
+2 2 6 5
+1 2 5 5
+6 2 4 5
+6 2 8 5
+Total
+Total
+Gráfica a
+y
+Gráfica b
+y
+Línea de estimación
+Línea de estimación
+Error <2
+Error  2
+Error  6
+Error  2
+Error <4
+Error <4
+x
+x
+F Figura 9.10 Dos rectas de estimación diferentes ajustadas a tres puntos reales.

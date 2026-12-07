@@ -1,0 +1,26 @@
+This section describes business models with similar characteristics,
+similar arrangements of business model Building Blocks, or similar
+behaviors. We call these similarities business model patterns. The
+patterns described in the following pages should help you understand
+business model dynamics and serve as a source of inspiration for
+your own work with business models.
+We’ve sketched out five business model patterns built on important
+concepts in the business literature. We’ve “translated” these into
+the language of the Business Model Canvas to make the concepts
+comparable, easy to understand, and applicable. A single business
+model can incorporate several of these patterns.
+Concepts upon which our patterns are based include Unbundling,
+the Long Tail, Multi-Sided Platforms, FREE, and Open Business Models.
+New patterns based on other business concepts will certainly emerge
+over time.
+Our goal in defining and describing these business model patterns is
+to recast well-known business concepts in a standardized format — the
+Business Model Canvas — so that they are immediately useful in your
+own work around business model design or invention.
+Patterns
+Unbundling Business
+Models
+66 The Long Tail
+Multi-Sided Platforms
+88 FREE as a Business Model
+108 Open Business Models

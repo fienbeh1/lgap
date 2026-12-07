@@ -1,0 +1,49 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Ejercicios
+1. Hay personas que apoyan la reducción de los impuestos federales con el fin de incrementar los
+gastos del consumidor, aunque otros están en contra. Se seleccionan dos personas y se registran
+sus opiniones. Si ninguna está indecisa, elabore una lista de los posibles resultados.
+2. Un inspector de control de calidad selecciona una pieza para probarla. Luego, la declara aceptable, reparable o chatarra. Entonces se prueba otra pieza. Elabore una lista de los posibles resultados de este experimento relacionado con dos piezas.
+3. Una encuesta de 34 estudiantes en la Wall College of Business mostró que éstos tienen las
+siguientes especialidades:
+Contabilidad
+Finanzas
+Economía
+Administración
+Marketing
+Suponga que elige a un estudiante y observa su especialidad.
+a) ¿Cuál es la probabilidad de que el estudiante tenga una especialidad en Administración?
+b) ¿Qué concepto de probabilidad utilizó para hacer este cálculo?
+4. Una compañía grande que debe contratar un nuevo presidente prepara una lista final de cinco candidatos, todos con las mismas cualidades. Dos de ellos son miembros de un grupo minoritario.
+Para evitar que el prejuicio influya en el momento de elegir al presidente, la compañía decide elegirlo por sorteo.
+a) ¿Cuál es la probabilidad de que uno de los candidatos que pertenece a un grupo minoritario
+sea contratado?
+b) ¿Qué concepto de probabilidad utilizó para hacer este cálculo?
+5. En cada uno de los siguientes casos, indique si se utilizó la probabilidad clásica, empírica o subjetiva.
+a) Un jugador de béisbol consigue 30 hits en 100 turnos al bate. La probabilidad de que consiga
+un hit en su siguiente turno es de 0.3.
+b) Para estudiar problemas ambientales se forma un comité de estudiantes con siete miembros.
+¿Cuál es la probabilidad de que cualquiera de los siete sea elegido vocero del equipo?
+c) Usted compra uno de 5 millones de boletos vendidos por el Lotto Canada. ¿Cuáles son las
+posibilidades de que gane un millón de dólares?
+d ) La probabilidad de un terremoto al norte de California en los próximos 10 años es de 0.80.
+6. Una empresa promoverá a dos empleados de un grupo de seis hombres y tres mujeres.
+a) Elabore una lista de los resultados de este experimento, si existe un interés particular por la
+igualdad de género.
+b) ¿Qué concepto de probabilidad utilizaría para calcular estas probabilidades?
+7. Se eligió una muestra de 40 ejecutivos de la industria del petróleo para someter a prueba un cuestionario. Una pregunta relacionada con cuestiones ambientales requería un sí o un no.
+a) ¿En qué consiste el experimento?
+b) Indique un posible evento.
+c) Diez de los 40 ejecutivos respondieron que sí. Con base en estas respuestas de la muestra,
+¿cuál es la probabilidad de que un ejecutivo de la industria del petróleo responda que sí?
+d ) ¿Qué concepto de probabilidad se ilustra?
+e) ¿Los posibles resultados son igualmente probables y mutuamente excluyentes?
+8. Una muestra de 2 000 conductores con licencia reveló la siguiente cantidad de violaciones al límite de velocidad.
+Cantidad de violaciones
+Cantidad de conductores
+1 910
+5 o más
+Total
+2 000
+a) ¿En qué consiste el experimento?
+b) Indique un posible evento.

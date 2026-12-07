@@ -1,0 +1,46 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+1.
+Se establecen la hipótesis nula (H0) y la hipótesis alternativa (H1).
+2.
+Se selecciona el nivel de significancia, es decir, .
+3.
+Se selecciona un estadístico de prueba adecuado.
+4.
+Se formula una regla de decisión con base en los pasos 1, 2 y 3 anteriores.
+5.
+Se toma una decisión en lo que se refiere a la hipótesis nula con base en la información
+de la muestra. Se interpretan los resultados de la prueba.
+Antes de llevar a cabo una prueba de hipótesis, es importante diferenciar entre una prueba de significancia de una cola y una prueba de dos colas.
+10.5 Pruebas de significancia
+de una y dos colas
+Consulte la gráfica 10-1. En ella se describe una prueba de una cola. La región de rechazo se
+localiza sólo en la cola derecha (superior) de la curva. Para ilustrarlo, suponga que el departamento de empaque de General Foods Corporation se preocupa porque algunas cajas de
+Grape Nuts exceden considerablemente el peso. El cereal se empaca en cajas de 453 gramos,
+por lo que la hipótesis nula es H0:  
+ 453, que se lee: “la media poblacional () es igual o
+menor que 453”. Por consiguiente, la hipótesis alternativa es H0:  
+ 453, que se lee: “ es
+mayor que 453”. Observe que el signo de desigualdad en la hipótesis alternativa (
+) señala
+hacia la región de rechazo ubicada en la cola superior. (Vea la gráfica 10-1.) También observe
+que la hipótesis nula incluye el signo igual. Es decir, H0:  
+ 453. La condición de igualdad
+siempre aparece en H0 y jamás en H1.
+OA5 Distinguir entre
+las pruebas de hipótesis
+de una y dos colas.
+La gráfica 10-2 representa un caso en el que la región de rechazo se encuentra en la cola
+izquierda (inferior) de la distribución normal. Como ejemplo, considere el problema de los fabricantes de automóviles. Por ejemplo, las grandes compañías de renta de autos y otras empresas que compran grandes cantidades de neumáticos desean que duren un promedio de
+60 000 millas en condiciones normales. Por consiguiente, rechazarán un envío de neumáticos
+si las pruebas revelan que la vida de éstas es mucho menor a 60 000 millas en promedio. Con
+gusto aceptarán el envío si la vida media es mayor a 60 000 millas. Sin embargo, esta posibilidad no les preocupa. Sólo les interesa si cuentan con evidencias suficientes para concluir que
+los neumáticos tendrán un promedio de vida útil inferior a 60 000 millas. Por lo tanto, la prueba se plantea de manera que satisfaga la preocupación de los fabricantes de automóviles respecto de que la vida media de los neumáticos sea menor a 60 000 millas. Este enunciado
+Región
+de rechazo
+No se
+rechaza H0
+Escala de z
+–1.65
+Valor crítico
+GRÁFICA 10-2 Distribución muestral del estadístico z, prueba de cola izquierda, nivel
+de significancia de 0.05

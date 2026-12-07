@@ -1,0 +1,79 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+54. Suponga que Hacienda estudia la categoría de las contribuciones para la beneficencia. Se seleccionó una muestra de 25 declaraciones de parejas jóvenes de entre 20 y 35 años de edad con un
+ingreso bruto de más de $100 000. De estas 25 declaraciones, cinco incluían contribuciones de
+beneficencia de más de $1 000. Suponga que cuatro de estas declaraciones se seleccionan para
+practicarles una auditoría completa.
+a) Explique por qué resulta adecuada la distribución hipergeométrica.
+b) ¿Cuál es la probabilidad de que exactamente una de las cuatro declaraciones auditadas tuvieran deducciones de beneficencia de más de $1 000?
+c) ¿Cuál es la probabilidad de que por lo menos una de las cuatro declaraciones auditadas tuvieran deducciones de beneficencia de más de $1 000?
+55. El despacho de abogados Hagel and Hagel se localiza en el centro de Cincinnati. La empresa tiene
+10 socios; 7 viven en Ohio y 3 en el norte de Kentucky. La señora Wendy Hagel, la gerente, desea
+nombrar un comité de 3 socios que estudien la posibilidad de mudar el despacho al norte de
+Kentucky. Si el comité se selecciona al azar de entre los 10 socios, ¿cuál es la probabilidad de que:
+a) un miembro del comité viva en el norte de Kentucky y los otros en Ohio?
+b) por lo menos 1 miembro del comité viva en el norte de Kentucky?
+56. Información reciente que publicó la Environmental Protection Agency indica que Honda es el fabricante de cuatro de los nueve vehículos más económicos en lo que se refiere al consumo de gasolina.
+a) Determine la distribución de probabilidad del número de autos Honda en una muestra de tres
+autos elegidos entre los nueve más económicos.
+b) ¿Cuál es la posibilidad de que en la muestra de tres por lo menos haya un Honda?
+57. El cargo de jefe de la policía en la ciudad de Corry, Pennsylvania, se encuentra vacante. Un comité de búsqueda, integrado por los residentes de esa población tiene la responsabilidad de recomendar al alcalde de la ciudad el nuevo jefe de policía. Hay 12 candidatos, 4 de los cuales son
+mujeres o miembros de una minoría. El comité decide entrevistar a los 12 candidatos. Primero
+seleccionaron al azar a cuatro candidatos para entrevistarlos el primer día, ninguno de los cuales
+resultó ser mujer ni miembro de una minoría. El periódico local, Corry Press, en una de sus columnas editoriales, sugiere que hay discriminación. ¿Cuál es la probabilidad de que así sea?
+58. En la lista siguiente aparece la población por estado de los 15 con mayor población. Asimismo, se
+incluye información sobre el hecho de que un límite del estado está en el golfo de México, el
+Océano Atlántico o el Océano Pacífico (línea costera).
+Rango
+Estado
+Población
+Línea costera
+California
+36 553 215
+Sí
+Texas
+23 904 380
+Sí
+Nueva York
+19 297 729
+Sí
+Florida
+18 251 243
+Sí
+Illinois
+12 852 548
+No
+Pennsylvania
+12 432 792
+No
+Ohio
+11 466 917
+No
+Michigan
+10 071 822
+No
+Georgia
+9 544 750
+Sí
+Carolina del Norte
+9 061 032
+Sí
+Nueva Jersey
+8 685 920
+Sí
+Virginia
+7 712 091
+Sí
+Washington
+6 468 424
+Sí
+Massachusetts
+6 449 755
+Sí
+Indiana
+6 345 289
+No
+Observe que 5 de los 15 estados no tienen costa. Suponga que se seleccionan tres estados al
+azar. ¿Cuál es la probabilidad de que:
+a) ninguno de los estados seleccionados tenga costa?
+b) exactamente un estado tenga costa?
+c) por lo menos un estado seleccionado tenga costa?

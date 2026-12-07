@@ -1,0 +1,49 @@
+3. ¿Cuál es la diferencia entre abono y amortización?
+4. Una deuda de $200 000 se va a pagar en un año y medio mediante abonos
+trimestrales iguales vencidos. Si la tasa de interés es del 26.4% capitalizable cada trimestre, encuentre el valor del pago trimestral y elabore la tabla
+de amortización.
+5. Víctor contrae hoy una deuda de $70 000, la cual amortizará mediante
+5 cuotas mensuales iguales, la primera de las cuales vence dentro de un
+mes. Si la tasa de interés es del 2.5% mensual, ¿cuál es el valor del pago
+mensual? Elabore la tabla de amortización
+6. Un adeudo de $500 000 se liquida mediante 5 pagos bimestrales vencidos.
+Si la tasa de interés es del 22.2% anual capitalizable cada bimestre, construya la tabla de amortización.
+7. Resuelva el ejercicio 6 mediante amortización constante y compare los
+resultados obtenidos. ¿Cuál método de amortización conviene desde el
+punto de vista del deudor?
+8. Efraín paga una deuda mediante 5 abonos mensuales vencidos de $1500
+cada uno, los cuales incluyen intereses del 22% anual capitalizable cada mes.
+Encuentre el valor original de la deuda y elabore la tabla de amortización.
+9. Elabore la tabla de amortización del problema anterior mediante amortización constante y compare los resultados.
+10. En la sección anterior se mencionó que en México los intereses ordinarios
+y moratorios de créditos personales, automotrices, de tarjeta de crédito,
+etc., así como las comisiones y anualidades que se cobran a los tarjetahabientes, deben pagar el impuesto al valor agregado (iva). Resuelva el
+ejercicio 8 introduciendo dos nuevas columnas: una que muestre el iva
+del 16% de los intereses y otra que muestre el abono total que se deberá
+realizar, el cual es la suma del abono más el iva de los intereses. Así, la
+tabla de amortización deberá tener los siguientes encabezados:
+Mes
+Amortización
+Intereses
+Abono
+Saldo
+insoluto
+iva de los
+Abono
+intereses
+total
+11. Óscar compra una computadora laptop cuyo precio de contado es de
+$16 600. La compra se efectúa a crédito pagando 4 abonos mensuales
+anticipados. Si la tasa de interés es del 32% capitalizable cada mes, calcule
+el valor del pago mensual y elabore la tabla de amortización.
+12. Para adquirir un automóvil a crédito se debe dar un enganche de $39 900
+y el resto a pagar en 4 años, mediante pagos mensuales de $6065.70. Si la
+tasa de interés es del 13% anual capitalizable cada mes,
+a) calcule el precio de contado del automóvil,
+b) calcule la cantidad total que se paga por el automóvil,
+c) calcule el interés total cobrado y
+d) elabore los primeros cinco renglones de la tabla de amortización.
+13. Una deuda de $150 000 debe amortizarse mediante 8 pagos mensuales
+vencidos. Los 3 primeros pagos serán por $10 000 cada uno, los siguientes
+3 pagos serán por $20 000 cada uno y el séptimo pago será por $30 000. Si
+Amortización y fondos de amortización

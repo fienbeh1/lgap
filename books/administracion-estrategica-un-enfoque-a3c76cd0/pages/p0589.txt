@@ -1,0 +1,85 @@
+C109
+Caso 7 SGI frente a Dell: La competencia en la industria de los servidores y de la computación en nube
+En resumen, la computación en nube son las capacidades de software en internet que se subcontratan, se pagan
+según el uso y cuando se solicita o a las que las empresas
+pueden tener acceso a cambio de una cuota; suelen ser
+gratuitas para los usuarios individuales (pues las empresas que proveen de servicios de internet a los individuos
+obtienen sus ingresos de la publicidad en línea). Se utilizó
+la metáfora de la nube debido a que en el futuro, a medida
+que más y más servicios de software como el correo electrónico, el almacenamiento de datos y el software de
+negocios, se ubiquen en decenas de miles de centros físicos
+de bases de datos por todo el mundo, la identidad de tales
+proveedores de servicios será ignorada por los usuarios.
+Hoy, por ejemplo, la mayoría de los usuarios individuales
+de internet no tiene idea de cuáles son las empresas de
+TI que en realidad les envían las páginas web que solicitan; por lo general, los sitios web que visitan tienen un
+contrato con empresas que alojan esos sitios web o que
+almacenan datos, y que son las que en realidad proveen
+las páginas web que los visitantes solicitan.
+y las ventas de sus servidores se desplomaron. Esto precipitó el colapso del precio de sus acciones. La meta de Dell
+era clara: impedir que SGI obtuviera una ventaja competitiva sostenida, que lograría en caso de que los clientes se
+sintieran atraídos por sus ofertas de racks de servidores
+de precio bajo. En consecuencia, SGI tuvo que acelerar
+el desarrollo de servidores en rack aún más eicientes y
+soluciones de clusters computacionales para los centros
+de bases de datos de las empresas, en especial dada la
+creciente popularidad de la computación en nube.
+Crecimiento de la computación en nube
+En 2007, el término computación en nube se empezó a
+popularizar gracias a empresas como Google, Amazon.
+com e IBM, para referirse a un nuevo tipo emergente de
+información o servicio computacional que estaría disponible para empresas e individuos de la misma forma en que lo
+estaban los servicios como el agua o la electricidad. En esencia, el motor detrás de la computación en nube era crear 1)
+una plataforma global de hardware y software basada en
+internet proporcionada por 2) una red de miles de empresas de tecnología de información (TI) interconectadas que
+tuvieran 3) la capacidad de ofrecer, bajo demanda, una
+gama completa de aplicaciones de software, servicios,
+almacenamiento de base de datos y servicios de computación a millones de empresas y a miles de millones de
+usuarios individuales. Se empleó la palabra nube para enfatizar el hecho que los usuarios de la computación en nube
+ni siquiera saben cuáles son los proveedores especíicos que
+satisfacían sus necesidades de cómputo o de procesamiento
+de información; el principal interés de los usuarios es tener
+la capacidad de enviar, recibir y procesar datos e información de manera coniable y segura a bajo costo.
+Si la idea de la computación en nube fructiica en el
+futuro, entonces hasta las empresas más grandes pueden
+dejar de operar sus centros de bases de datos y tener que
+trasladar toda su información y operaciones de cómputo a proveedores de TI basados en internet, pues esas
+empresas serán capaces de realizar por ellas sus funciones
+informáticas a un costo mucho más bajo que la misma
+empresa. Por ejemplo, en 2009, IBM anunció su propia
+iniciativa de computación en nube llamada “Blue Cloud”.
+Blue Cloud tiene el objetivo de mostrar a las grandes
+empresas que no necesitan poseer y operar sus centros de
+bases de datos y mantener redes físicas de servidores corporativos. En su lugar, IBM ofrecería poderosos racks de
+servidores basados en nubes y mainframe con software
+incluido que automatice, autoadministre y mantenga la
+red de computación en nube, lo que salvaguardará cualquier base de datos y aplicaciones de la empresa y las
+pondrá a disposición bajo demanda. La infraestructura
+de nube de IBM será distribuida por todo el mundo en
+gigantescos centros de datos accesibles a nivel global que
+contendrán cientos de miles de servidores con capacidad
+para soportar los lujos de datos en tiempo real requeridos para aplicaciones como búsqueda, redes sociales y
+comercio electrónico móvil. IBM airma que Blue Cloud
+ahorrará mucho dinero a las empresas: será una solución
+rentable y ahorradora de energía.
+Los dos principales usos de la computación en nube
+para las empresas y usuarios individuales son las aplicaciones y la infraestructura. Ejemplos de aplicaciones
+son los sistemas corporativos de correo electrónico y los
+poderosos programas de software en línea para usuarios
+individuales, como el correo electrónico, la transmisión
+de mensajes, el almacenamiento en línea de documentos
+y el procesamiento de textos, además de la capacidad
+de acceso a YouTube, motores de búsqueda, Wikipedia,
+Facebook, entre otros. La dimensión de la infraestructura de la computación en nube es más importante para
+las empresas que ofrecen estas aplicaciones de internet
+a los usuarios o que las utilizan para administrar sus
+negocios. Estas empresas contratan a un proveedor de
+servicios o aplicaciones de TI perteneciente a la infraestructura de red en nube para almacenar y acceder a
+recursos de software y servicios de administración de base
+de datos, necesarios para controlar sus funciones internas de cadena de valor u ofrecer aplicaciones/servicios
+en internet a usuarios individuales.
+Capacidad de almacenamiento
+de los centros de datos móviles
+Una idea, que se originó en Europa, consistía en ofrecer
+a las empresas una forma rápida y eiciente de aumentar y mejorar las capacidades de su cluster computacional
+y sus centros de bases de datos al alojar una solución

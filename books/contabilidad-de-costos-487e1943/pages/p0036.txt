@@ -1,0 +1,28 @@
+En las grandes fábricas puede haber varios departamentos de producción y de servicios, lo cual
+depende de las funciones que se realicen y de la estructura de organización de la planta. Los
+productos se fabrican en los departamentos de producción, y los departamentos de servicios
+están a disposición de los departamentos de producción; pero pueden incluir actividades tales
+como las de un taller de máquinas, una planta generadora, un departamento de contabilidad de
+costos o servicios de construcción.
+Nótese que en el anexo, las materias primas y la mano de obra directa, así como varios de los
+costos generales de fábrica, son cargos directos a los tres departamentos; y que los otros costos
+de gastos generales son indirectos y están asignados a dichos departamentos. Los costos del
+departamento de servicios, formados por cargos directos e indirectos, se convierten en costos
+indirectos de los departamentos de producción a los cuales están asignados.
+Se supone que durante un periodo se hacen dos órdenes en el departamento de producción Y,
+y el costo total del departamento se carga a estas órdenes; entonces las materias primas y la
+mano de obra directa pueden identificarse directamente con las órdenes y se convierten- en
+cargos de la orden directa. Por otra parte, los gastos generales de fabricación están constituidos
+por los costos de la orden indirecta y deben asignarse o aplicarse a las órdenes. Obsérvese que
+en el departamento Y, los gastos generales totales ($ 600) ascienden a 150% de la mano de
+obra directa ($ 400). Este índice de gastos generales se usa para aplicar los gastos generales
+totales de departamentos a las diferentes órdenes que se realizan.
+En el caso de la orden 1, esto da por resultado una aplicación de gastos generales de $360 000
+(150% X $ 240 000).
+Costos Totales y Unitarios
+Normalmente los contadores de costos calculan el costo unitario de un producto fabricado
+mediante un proceso de promedios. Este costo unitario promedio se obtiene dividiendo los
+costos totales incurridos durante un período determinado por el número de unidades
+producidas. El método se ilustra en el anexo 1-2, a los $9 300 se les llama costo total promedio
+del producto por unidad, costo de fabricación promedio por unidad, o simplemente coste
+unitario total promedio. Debido a que los costos unitarios generalmente son costos promedio,

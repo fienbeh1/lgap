@@ -1,0 +1,58 @@
+406 Parte Cinco Control
+Figura 17–8
+Tipos de control
+Aportación
+Control
+preventivo
+Anticipa
+los problemas
+Procesos
+Resultados
+Control
+concurrente
+Control de
+retroalimentación
+Corrige
+los problemas
+Corrige
+los problemas
+cuando
+ocurren
+después de
+que ocurren
+Los gerentes pueden implementar controles antes de que comience una actividad, durante
+el tiempo en que se desarrolla una actividad, y después de que se ha completado una actividad. El primer tipo se llama control preventivo; el segundo, control concurrente, y el
+último, control de retroalimentación (vea la figura 17-8).
+Control preventivo. El tipo de control más deseable, el control preventivo previene problemas porque se da antes de la actividad real.11 Por ejemplo, cuando McDonald’s abrió su
+primer restaurante en Moscú, envió expertos en control de calidad de la compañía para
+ayudar a los granjeros rusos a aprender técnicas para cultivar papas de alta calidad y
+para ayudar a los panaderos a aprender procesos para hornear panes de alta calidad. ¿Por
+qué? McDonald’s exige calidad de producto sin importar la ubicación geográfica. La compañía quiere que una hamburguesa con queso en Moscú sepa igual que una en Omaha.
+Otro ejemplo de control preventivo son los programas de mantenimiento preventivo de
+las aeronaves que llevan a cabo las principales aerolíneas. Éstos están diseñados para detectar
+y, con suerte, prevenir daños estructurales que puedan resultar en un accidente.
+La clave para el control preventivo es tomar acción administrativa antes de que el problema ocurra. De esa manera, se pueden prevenir los problemas en vez de corregirlos
+después de haber causado cualquier daño, como productos de baja calidad, clientes insatisfechos, pérdidas en las ganancias y otros. Sin embargo, el control preventivo requiere
+información oportuna y precisa que no siempre es fácil de conseguir. Por lo que a menudo
+los gerentes terminar por utilizar los otros dos tipos de control.
+Control concurrente. Como su nombre lo indica, el control concurrente se da mientras una
+actividad está en progreso. Por ejemplo, Nicholas Fox es director de administración de
+productos de negocios de Google. Él y su equipo supervisan de cerca uno de los negocios
+más rentables de Google, los anuncios en línea. Examinan “la cantidad de búsquedas, el
+ritmo al que los usuarios acceden a los anuncios, las ganancias que esto genera; todo se
+registra hora tras hora, se compara contra los datos de la semana anterior y se grafica”.12 Si
+detectan algo que no está funcionando bien, lo arreglan.
+La forma de control concurrente mejor conocida es la supervisión directa. Otro término
+para ésta es administración de corredor, que describe a un gerente que está en el área
+laboral, e interactúa directamente con los empleados. Por ejemplo, el director de Nvidia,
+Jen-Hsun Huang, demolió su cubículo y lo reemplazó por una mesa de conferencias a
+fin de estar disponible para los empleados en todo momento y discutir lo que esté sucediendo.13 Incluso el director de GE, Jeff Immelt, dedica 60 por ciento de su semana laboral a viajar y hablar con los empleados, y visitar las diferentes plantas de la compañía.14
+Todos los gerentes pueden obtener beneficios del control concurrente porque ayuda a
+corregir problemas antes de que se vuelvan demasiado costosos.
+Control de retroalimentación. El tipo de control más popular reside en la retroalimentación.
+En el control de retroalimentación el control se da después de que la actividad se ha realizado. Por ejemplo, Denver Mint descubrió las monedas defectuosas de Wisconsin con el
+control de retroalimentación. El daño ya había ocurrido, aunque la compañía corrigió
+el problema cuando se descubrió. Y ése es el mayor problema con este tipo de control. Para
+cuando un gerente tiene la información, los problemas ya han ocurrido, lo que da como
+resultado desperdicios o daños. Sin embargo, en muchas áreas laborales (por ejemplo, en
+las áreas financieras), la retroalimentación es el único tipo de control viable.

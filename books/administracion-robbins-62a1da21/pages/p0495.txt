@@ -1,0 +1,51 @@
+476 Apéndice B
+planeación tiene que ver con la decisión de las actividades necesarias para la terminación del
+libro, el orden en el que se deben llevar a cabo las actividades, y el tiempo que se requiere
+para cada actividad. La barra que se coloca en el marco de tiempo refleja su secuencia de
+planeación. El sombreado representa el progreso real. La gráfica sirve también como una
+herramienta de control debido a que el gerente puede apreciar las desviaciones a partir del
+plan. En este ejemplo, tanto el diseño de la portada como la impresión de las primeras páginas se encuentran retrasados. El diseño de la portada está retrasado por casi tres semanas
+(observe que no hay avance real, mostrado por la línea azul, en la fecha de reporte), y la
+impresión está retrasada por dos semanas (observe que la fecha de reporte, el progreso real,
+representado por la línea azul, es de aproximadamente seis semanas; está fuera del objetivo
+de conclusión en dos meses). Dada esta información, el gerente podría tener que tomar
+una decisión para recuperar esas dos semanas perdidas o asegurarse de que no ocurran más
+retrasos. En este punto, el gerente podría esperar que el libro se publicara al menos con dos
+semanas de retraso respecto a lo planeado, si no se toma acción alguna.
+Gráficas de carga. Una gráfica de Gantt modificada es una gráfica de carga. En lugar de
+enlistar las actividades en el eje vertical, una gráfica de carga enlista departamentos completos o recursos específicos. Este arreglo permite a los gerentes planear y controlar la
+capacidad de utilización. En otras palabras, las gráficas de carga programan la capacidad
+de las áreas de trabajo.
+Por ejemplo, la figura B-6 muestra una gráfica de carga para seis editores de producción de la misma compañía editorial. Cada editor supervisa la producción y el diseño de
+varios libros. Al revisar una gráfica de carga, el editor ejecutivo, quien supervisa a los seis
+editores de producción, se puede dar cuenta quién tiene capacidad para tomar un nuevo
+libro. Si todos tienen el calendario completo, el editor ejecutivo podría decidir no aceptar proyectos nuevos, aceptar nuevos proyectos y retrasar otros, que los editores trabajen
+tiempo extra, o emplear más editores de producción. Como se puede ver en la figura,
+solamente Antonio y Mauricio tienen el calendario completo para los próximos seis meses.
+Los demás editores tienen algo de tiempo libre y podrían aceptar nuevos proyectos o estar
+disponibles para ayudar a otros editores que se encuentran retrasados.
+Análisis de una red PERT. Las gráficas de Gantt y de carga son útiles mientras las actividades
+calendarizadas sean pocas en número e independientes entre sí. ¿Pero qué sucede si el
+gerente tiene que planear un proyecto grande, como la organización de departamentos, la
+implementación de un programa de reducción de costos, o el desarrollo de un nuevo producto que requiera información para la coordinación de comercialización, producción
+y diseño de producto? Dichos proyectos requieren la coordinación de cientos e incluso
+miles de actividades, algunas de las cuales se deben realizar de manera simultánea y otras
+no pueden comenzar sino hasta que sus actividades precedentes se hayan completado. Si
+construye un edificio, obviamente no puede comenzar a colocar las paredes sino hasta que
+termine de poner los cimientos. ¿De qué manera pueden los gerentes calendarizar un proyecto tan complejo? El programa de evaluación y técnica de revisión (PERT, por sus siglas
+en inglés) es apropiado para estos proyectos.
+Una red PERT es un diagrama de flujo que representa la secuencia de actividades necesarias para completar un proyecto y el tiempo o costo asociado con cada actividad. Con
+una red PERT, un gerente debe pensar en lo que se debe hacer, determinar cuáles eventos dependen de otros, e identificar los puntos con problemas potenciales. PERT facilita
+también la comparación de los efectos que podrían tener acciones alternativas sobre el
+calendario y los costos. De esta manera, PERT permite a los gerentes registrar el progreso
+Figura B–6
+Una gráfica de carga
+Mes
+Editores
+Ana
+Antonio
+Kim
+Mauricio
+David
+Penélope
+Calendario de trabajo

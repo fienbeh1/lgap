@@ -1,0 +1,48 @@
+XII
+Contenido
+Gráfica de barras agrupadas ...
+Gráficas de barras de desviaciones..
+“Japón, peor que el peor pronóstico’
+Mapas estadísticos.
+Gráficas pictóricas.
+Problemas
+Respuestas..
+Capítulo 2
+Estadística descriptiva (Parte 2)
+Medidas descriptivas de los datos estadísticos muestrales
+Medidas de tendencia central y de posición.....
+Media aritmética ..
+Cálculo de la media aritmética en Excel ..
+Datos agrupados en frecuencias .
+Datos agrupados en intervalos de clase y frecuencia ..
+Media ponderada..
+Media geométrica ..
+Cálculo de la media geométrica en Excel ...
+Mediana
+Cálculo de la mediana para variables cuantitativas
+Cálculo de la mediana para variables cualitativas
+Cálculo de la mediana para datos agrupados en intervalos de clase.
+Cálculo de la mediana de datos numéricos no agrupados en Excel.
+Moda..
+Cálculo de la moda para datos agrupados ..
+Cálculo de la moda para datos no agrupados en Excel ...
+Medidas de posición..
+Intervalos interfractílicos
+Cuartiles .
+Cálculo de un cuartil de datos no agrupados en Excel.
+Deciles ..
+Percentiles.
+Cálculo de un percentil de datos no agrupados en Excel ...
+Medidas de dispersión o de variabilidad..
+Rango, amplitud o recorrido...
+Cálculo del rango en Excel...
+Desviación absoluta promedio.
+Cálculo de la desviación absoluta promedio de datos
+no agrupados en Excel ....
+Varianza....
+Cálculo de la varianza muestral o poblacional para datos
+no agrupados en Excel.
+Desviación estándar..
+Cálculo de la desviación estándar muestral o poblacional en Excel
+Distribución de frecuencia normal...
+Teorema de Chebyshev .

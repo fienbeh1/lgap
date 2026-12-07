@@ -1,0 +1,87 @@
+CAPÍTULO 17 Bienes públicos y recursos comunes
+cantidad eficiente, a la que el beneficio marginal social,
+BMS, es igual al costo marginal social, CMS. Si los barcos que tienen derecho a pescar son los únicos en
+hacerlo, el resultado es eficiente.
+intervención gubernamental y, en este caso, las cuotas
+de producción son el mecanismo más sencillo.
+Cuotas de producción En el capítulo 6 (páginas 141142), cuando analizamos los efectos de una cuota de
+producción, aprendimos que ésta abre una brecha entre
+el beneficio marginal social y el costo marginal social
+y crea una pérdida irrecuperable. No obstante, en ese
+ejemplo anterior, el mercado era eficiente sin una cuota.
+Cuando se trata del uso de un recurso común, el mercado es ineficiente y genera un exceso de producción.
+Por lo tanto, una cuota que limite la producción puede
+ofrecer un resultado más eficiente.
+Existen dos problemas para implementar una cuota.
+En primer lugar, a todos los propietarios de barcos les
+conviene hacer trampa y enviar más barcos que el número permitido por la cuota. La razón es que el beneficio
+marginal privado excede el costo marginal, así que, al
+enviar más barcos, cada propietario de barcos obtiene
+un ingreso mayor. Si suficientes propietarios de barcos
+quebrantan la cuota, ocurre nuevamente una producción excesiva y la tragedia de los comunes se mantiene.
+Una cuota podría imponerse sobre el número de barcos o sobre la captura. En nuestro ejemplo, la captura
+está determinada por el número de barcos, así que imponer una cuota sobre el número de barcos equivale a
+imponerla sobre la captura. Definiremos la cuota en
+términos del número de barcos que tienen permiso
+para pescar.
+En segundo lugar, por lo general el costo marginal no
+es el mismo para cada productor, como aquí asumimos.
+Algunos productores poseen una ventaja comparativa
+en el uso de un recurso. La eficiencia requiere que las
+cuotas se asignen a los productores cuyo costo marginal
+sea más bajo. Sin embargo, el organismo gubernamental
+que asigna las cuotas no cuenta con información acerca
+del costo marginal individual de productores. Aunque
+el gobierno tratara de obtener esta información, los
+productores tendrían un incentivo para mentir sobre
+sus costos para obtener una cuota mayor.
+La figura 17.9 muestra una cuota que logra el uso eficiente de un recurso común. La cuota limita el número
+de barcos a 4 000, ya que es el número que captura la
+Así, una cuota puede funcionar sólo si es posible vigilar las actividades de cada productor y si todos tienen el
+mismo costo marginal. Cuando es muy difícil o costoso
+supervisarlos o cuando sus costos marginales varían, una
+cuota de producción no puede producir un resultado
+eficiente.
+FIGURA 17.9
+Uso de una cuota para
+aprovechar un recurso
+común de manera eficiente
+Captura sostenible por barco (toneladas por mes)
+Cuota sobre
+el número
+de barcos
+Cuotas individuales transferibles Cuando es difícil
+vigilar a los productores y sus costos marginales difieren
+entre sí, puede ser eficaz un sistema de cuotas más elaborado. Una cuota individual transferible (CIT) es un límite
+de producción que se asigna a un individuo, el cual
+tiene la libertad de transferir dicha cuota a alguien más.
+Surge un mercado de CIT y éstas se transfieren a su
+precio de mercado.
+Resultado
+eficiente
+El precio de mercado de una CIT es el valor más alto
+que alguien está dispuesto a pagar por ella. Este precio
+equivale al beneficio marginal menos el costo marginal.
+El precio de una CIT sube a este nivel debido a que
+quienes no tienen una cuota estarán dispuestos a pagar
+esa cantidad para adquirir el derecho a pescar.
+CM = CMS
+BM
+BMS
+Barcos (miles)
+Los que sí poseen una cuota podrían venderla a este
+precio, de modo que no venderla significaría incurrir en
+un costo de oportunidad. El resultado es que el costo
+marginal de pescar, el cual ahora incluye el costo de
+oportunidad de la CIT, es igual al beneficio marginal
+social de la cantidad eficiente.
+La cuota que se establece para el número de barcos que
+tienen permiso para pescar es de 4 000, que es el número
+de barcos que captura la cantidad de peces a la que el
+beneficio marginal social, BMS, es igual al costo marginal
+social, CMS. Si se vigila el cumplimiento de la cuota, el
+resultado es eficiente.
+La figura 17.10 muestra cómo funcionan las CIT.
+Cada barco tiene un costo marginal equivalente a 20
+toneladas por mes. El resultado eficiente se logra con
+animación

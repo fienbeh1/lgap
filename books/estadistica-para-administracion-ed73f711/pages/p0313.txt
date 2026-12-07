@@ -1,0 +1,83 @@
+Inferencia estadística para muestras grandes
+En estos casos, el error de muestreo se calcula como el valor absoluto de la diferencia entre ( p) y
+p, es decir, ) p 2 p ).
+Como el tamaño de la muestra es grande, entonces hay una probabilidad de (1 2 a) que el
+valor de la proporción poblacional provoque un error muestral igual que Zsp o menos. Este margen de error permite establecer el intervalo de confianza para una proporción de la población
+mediante la ecuación siguiente:
+p 6 Zsp
+(7.9)
+donde:
+(sp) 5 error estándar de la proporción, el cual se define como:
+(
+)
+s 5
+p
+p
+n
+p
+por lo que el intervalo de confianza para una proporción de la población puede obtenerse también
+mediante la ecuación (7.10):
+n
+(
+)
+⎡
+p
+Z
+p
+p
+⎤
+⎦
+⎥
+⎥
+(7.10)
+⎣
+⎢
+⎢
+Rodríguez y Rodríguez Asociados, una compañía consultora en auditoría contable, quiere determinar la frecuencia de error que presenta la contabilidad de uno de sus clientes respecto a los tipos
+de errores que contiene la facturación y que violan las políticas de control del área administrativa de la empresa. En una muestra de 80 facturas, ocho contienen algún error administrativo
+(tachaduras, modificaciones de fecha, cambio de cantidades, etc.). El auditor quiere desarrollar un
+intervalo de confianza de 90% de la proporción poblacional de facturas que violan las normas
+administrativas establecidas en esa compañía.
+EJEMPLO 13
+Datos
+n 5 80
+x 5 8
+1 2 p 5 0.9
+Z0.90 5 1.64
+Solución
+Primero se determina la proporción muestral:
+0.1
+p
+x
+n
+El intervalo estará dado por:
+0.1
+(1.64)(0.0335)
+0.1
+0.055
+p
+Z
+p
+p
+n
+(
+)
+⎡
+⎦⎥
+⎤
+0.1
+(1.64)
+(0.1)(0.9)
+⎡
+⎤
+⎣
+⎢
+⎢
+⎦
+⎥
+⎥
+⎣⎢
+0.045 d 0.10 S 0.155
+0.045 # p # 0.155
+Esto significa que con 90% de confianza, el auditor puede afirmar que las facturas que violan las
+normas administrativas de esa compañía está entre 4.5% y 15.5%.

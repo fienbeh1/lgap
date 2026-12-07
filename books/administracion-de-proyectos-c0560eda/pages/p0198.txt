@@ -1,0 +1,28 @@
+174 Administración de proyectos
+El MS Project nos provee diversos reportes sobre costeo del proyecto, entre los cuales encontramos el presupuesto que
+a continuación se muestra simplifi cado.
+COSTO
+Proyecto de mejora de procesos administrativos
+$509 804.00
+Administración del proyecto (general)
+$39 904.00
+Iniciación
+$2 904.00
+Planifi cación
+$35 000.00
+Control
+$0.00
+Cierre
+$2 000.00
+Seguimiento fi nanciamiento
+$7 500.00
+Propuesta y contratación
+$2 000.00
+Reporteo periódico
+$1 500.00
+Cierre fi nanciero
+$4 000.00
+Reporte análisis situacional
+$90 400.00
+Manual de proceso y organizacional
+$368 000.00

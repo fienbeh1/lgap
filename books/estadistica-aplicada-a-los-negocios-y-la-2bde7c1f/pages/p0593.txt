@@ -1,0 +1,105 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+La relación lineal en el caso simple que implica una variable independiente y una variable dependiente se describe por la ecuación
+En el caso de tres variables independientes, X1, X2 y X3,
+la misma ecuación de regresión múltiple es la siguiente:
+La regresión y la correlación
+múltiple se ocupan de la relación entre dos o más variables independientes y la
+variable dependiente.
+Yˆ  a  bx.
+Yˆ  a  b1X1  b2X2  . . .  bkXk
+Despejar b1, b2, . . . , bk implicaría cálculos muy tediosos. Por fortuna, este problema se resuelve de manera rápida con uno de los muchos paquetes de software estadístico y paquetes de hojas de
+cálculo. En la captura de pantalla de la mayoría de los programas de software se reportan varias mediciones, como el coeficiente de determinación, el error estándar de estimación múltiple, los resultados
+de la prueba global y la prueba de las variables individuales.
+La computadora es muy útil
+para calcular la regresión y
+la correlación múltiple.
+Glosario
+Capítulo 13
+Análisis de correlación
+Grupo de técnicas estadísticas para
+medir la fuerza de la relación entre dos variables.
+Coeficiente de correlación
+Medida de la fuerza de asociación
+entre dos variables.
+Coeficiente de determinación
+Proporción de la variación total
+de la variable dependiente que se explica por la variable independiente. Adopta cualquier valor entre 0 y 1.00 inclusive. Este
+coeficiente se calcula al elevar al cuadrado el coeficiente de
+correlación, r.
+Diagrama de dispersión
+Gráfica que representa de manera
+visual la relación entre dos variables.
+Ecuación de regresión lineal
+Ecuación matemática que define
+la relación entre dos variables. Tiene la forma
+Se
+emplea para predecir Y con base en un valor X seleccionado. Y
+es la variable dependiente, y X, la independiente.
+Error estándar de estimación
+Mide la dispersión de los valores Y reales respecto de la recta de regresión. Se reporta en las
+mismas unidades que la variable dependiente.
+Método de mínimos cuadrados
+Técnica para llegar a la ecuación de regresión minimizando la suma de los cuadrados de las
+distancias verticales entre los valores Y actuales y los valores Y
+anticipados.
+Prueba t de la significación de r
+Fórmula para responder si la
+correlación entre la población de donde se seleccionó la muestra
+es cero. El estadístico de prueba es t, y el número de grados de
+libertad, n  2.
+Ecuación de regresión múltiple
+Relación entre la forma de
+una ecuación matemática y diversas variables independientes y
+una variable dependiente. La forma general es
+ a  b1X1 
+Yˆ
+b2X2  b3X3  . . .  bkXk. Se utiliza para estimar Y con k variables independientes, Xi.
+Factor de inflación de la varianza
+Prueba para detectar la
+correlación entre variables independientes.
+Homoscedasticidad
+El error estándar de estimación es el mismo para todos los valores ajustado de la variable dependiente.
+Interacción
+Caso en el cual una variable independiente (como
+X2) afecta la relación entre otra variable independiente (X1) y la
+variable dependiente (Y).
+Matriz de correlación
+Enumeración de todos los coeficientes
+de correlación simples posibles. Una matriz de correlación incluye las correlaciones entre cada una de las variables independientes y la variable dependiente, así como las que existen entre
+todas las variables independientes.
+Multicolinealidad
+Condición que se presenta en el análisis de
+regresión múltiple si las variables independientes se correlacionan entre sí.
+Prueba global
+Prueba para determinar si alguna de las variables del conjunto de variables independientes tiene coeficientes
+de regresión diferentes de cero.
+Prueba individual
+Prueba para determinar si una variable independiente particular tiene coeficientes de regresión diferentes de
+cero.
+Regresión por pasos
+Proceso paso por paso para determinar
+la ecuación de regresión. Sólo las variables independientes con
+coeficientes de regresión distintos de cero entran en la ecuación
+de regresión. Se agrega una variable independiente a la vez a la
+ecuación de regresión.
+Residuo Diferencia entre el valor real de la variable dependiente
+y el valor estimado de la variable dependiente, es decir,
+Variable ficticia
+Variable cualitativa. Asume sólo uno de dos
+resultados posibles.
+Variables cualitativas
+Variable de escala nominal que se codifica para asumir sólo uno de dos resultados posibles. Por ejemplo, una persona se considera empleada o desempleada.
+Yˆ  a  bX.
+t  r1n  2
+11  r2
+(13-2)
+Variable dependiente
+Variable por predecir o estimar.
+Variable independiente
+Variable que proporciona la base para
+la estimación.
+Y  Yˆ.
+Capítulo 14
+Autocorrelación
+Correlación de varianzas residuales sucesivas. Esta condición sucede con frecuencia cuando se implica el
+tiempo en el análisis.

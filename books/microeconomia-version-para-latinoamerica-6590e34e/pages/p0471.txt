@@ -1,0 +1,93 @@
+Análisis económico
+■
+El mercado del petróleo es un mercado global, por
+lo que la demanda y la oferta mundiales determinan
+el precio.
+■
+Tanto la demanda como la oferta dependen de las
+expectativas sobre el precio futuro del petróleo.
+■
+Un aumento futuro esperado de la producción incrementa la oferta futura esperada y disminuye el precio
+futuro esperado. Un precio futuro esperado más bajo
+disminuye inmediatamente la demanda, aumenta la
+oferta y reduce el precio corriente.
+■
+El monto en que disminuye el precio corriente depende de: (1) el número de años en el futuro cuando
+se espera que ocurra el cambio en la oferta, (2) el
+aumento esperado en la oferta y (3) la elasticidad
+de la demanda.
+■
+Con base en la información proporcionada en el
+artículo periodístico, se espera que la producción
+aumentará en 2015 y esté en plena operación
+para 2021.
+■
+La demanda de petróleo es inelástica y asumiremos
+que la elasticidad es de 0.1.
+■
+Una elasticidad de la demanda igual a 0.1 significa
+que un aumento de 10 por ciento en el precio ocasiona una disminución de 1 por ciento en la cantidad
+demandada, siempre que todo lo demás permanezca
+constante
+■
+Además significa que un aumento de 1 por ciento
+en la cantidad ofrecida ocasiona una disminución
+de 10 por ciento en el precio, siempre que todo
+lo demás permanezca constante.
+■
+La producción mundial de petróleo en 2009 era aproximadamente de 85 millones de barriles diarios. Por
+lo tanto, un aumento de 3.6 mbd corresponde a un
+incremento de cerca de 4 por ciento.
+■
+Este aumento porcentual en la cantidad disminuiría el
+precio mundial en 40 por ciento.
+■
+Se espera que esta disminución porcentual en el
+precio ocurra cuando la producción esté en plena
+operación en 2021.
+Precio (dólares por barril)
+Precio de equilibrio
+antes de la proyección.
+Oantes
+Odespués
+La decisión de perforar y la
+proyección de la producción
+en 2021aumentan inmediatamente la oferta, disminuye
+la demanda y reduce el
+precio.
+Dantes
+Ddespués
+Precio de equilibrio
+después de la
+proyección.
+Cantidad (millones de barriles por día)
+Figura 1 El mercado global de petróleo crudo
+■
+Para traducir la disminución del precio a los efectos
+que tendrá en 2009, utilizamos el principio de
+Hotelling y el concepto de valor presente
+(vea la Nota matemática).
+■
+El principio de Hotelling nos dice que se espera que el
+precio aumente a una tasa igual a la tasa de interés.
+■
+Asuma una tasa de interés de 2 por ciento anual.
+Entonces, se espera que el precio en 2021 sea
+27 por ciento más alto que el precio en 2009.
+(1.0212 = 1.27).
+■
+Como se espera que el precio en 2021 disminuya en
+40 por ciento, el precio corriente bajará 40/1.27,
+o 31.50 por ciento.
+■
+La figura ilustra lo que ocurre en 2009 si se toma la
+decisión de producir petróleo de altamar. La demanda
+disminuye y la oferta aumenta inmediatamente para
+reflejar el precio futuro esperado más bajo, por lo
+que el precio baja inmediatamente.
+■
+En la figura se asume que el precio en 2009 será de
+130 dólares por barril. Por lo tanto, una disminución
+de 31.50 por ciento en el precio significa que el
+precio disminuirá 41 dólares pasando de 130 a
+89 dólares.

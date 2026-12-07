@@ -1,0 +1,102 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+4.
+Muchos corredores de bolsa nuevos no se atreven a realizar presentaciones frente a banqueros y
+otros grupos. Al detectar esta falta de autoestima, la gerencia organizó un seminario de motivación para una muestra de corredores de bolsa nuevos y contrató a Career Boosters para que diera
+un curso de tres semanas. Antes de la primera sesión, Career Boosters midió el nivel de autoestima de cada participante, y lo midió de nuevo después del seminario de tres semanas. Los niveles
+de autoestima antes y después de los 14 participantes en el curso aparecen en la siguiente tabla.
+La autoestima se clasificó como negativa, baja, alta o muy alta.
+Corredor
+Antes del
+Después
+Corredor
+Antes del
+Después
+de bolsa
+seminario
+del seminario
+de bolsa
+seminario
+del seminario
+J.M. Martin
+Negativa
+Baja
+F.M. Orphey
+Baja
+Muy alta
+T.D. Jagger
+Negativa
+Negativa
+C.C. Ford
+Baja
+Alta
+A.D. Hammer
+Baja
+Alta
+A.R. Utz
+Negativa
+Baja
+T.A. Jones, Jr.
+Muy alta
+Baja
+M.R. Murphy
+Baja
+Alta
+B.G. Dingh
+Baja
+Alta
+P.A. Lopez
+Negativa
+Baja
+D.A. Skeen
+Baja
+Alta
+B.K. Pierre
+Baja
+Alta
+C.B. Simmer
+Negativa
+Alta
+N.S. Walker
+Baja
+Muy alta
+El propósito del estudio es determinar si Career Boosters fue eficaz para aumentar la autoestima de los corredores de bolsa nuevos. Es decir, ¿el nivel de autoestima fue más alto después del
+seminario que antes? Utilice un nivel de significancia de 0.05.
+a) Formule las hipótesis nula y alternativa.
+b) Con un nivel de significancia de 0.05, indique la regla de decisión, ya sea en palabras o en
+forma gráfica.
+c) Apunte sus conclusiones acerca del seminario ofrecido por Career Boosters.
+. En este caso,   0.50, por lo que puede reducir las ecuaciones a 
+  .50n
+y
+, respectivamente.
+El estadístico de prueba z es:
+ .501n
+ 1n(1  )
+Uso de la aproximación normal a la binomial
+Si el número de observaciones en la muestra es mayor que 10, puede utilizar la distribución normal para aproximar la binomial. Recuerde que en la sección 6.5 del capítulo 6 calculó la media de la distribución normal a partir de 
+  n y la desviación estándar de
+PRUEBA DE LOS SIGNOS, n  10
+(18-1)
+z  (X 
+ .50) 
+Si el número de signos “” más o “” menos es mayor que n/2, emplee la siguiente fórmula
+como estadístico de prueba:
+PRUEBA DE LOS SIGNOS, n  10,
+(18-2)
+SIGNOS  MAYORES QUE n/2
+z  (X  .50) 
+.501n
+ (X  .50)  .50n
+Si el número de signos “” más o “” menos es menor que n/2, el estadístico de prueba z
+es:
+PRUEBA DE LOS SIGNOS, n  10,
+(18-3)
+SIGNOS  MENORES QUE n/2
+z  (X  .50) 
+.501n
+ (X  .50)  .50n
+En las fórmulas anteriores, X es el número de signos más o menos. El valor 0.50 o bien 0.50
+es el factor de corrección de continuidad, que se estudió en la sección 7.5 del capítulo 7. En
+resumen, se aplica cuando una distribución continua como la normal (que se está utilizando)
+sirve para aproximar una distribución discreta (la binomial).
+El siguiente ejemplo ilustra los detalles de la prueba del signo cuando n es mayor que 10.

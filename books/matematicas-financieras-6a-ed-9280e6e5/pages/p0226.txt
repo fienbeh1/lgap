@@ -1,0 +1,25 @@
+Ejemplo 4
+Antonio desea invertir $200 000 en un fondo de inversión. La tasa de interés es del
+13% anual capitalizable cada mes, y la inversión será de un año. Si Antonio desea
+conocer el monto e interés ganados mes a mes, prepare una hoja de cálculo que
+muestre estos resultados.
+Solución
+En la figura 6.15 se muestra una forma de solucionar el problema. En la celda B5 se
+inserta la fórmula para calcular el monto compuesto:
+200 000*(10.13/12)^A5
+En la celda C5 se inserta la fórmula que proporciona el interés ganado:
+B5  200 000
+Figura 6.15
+Una vez introducidas las fórmulas, éstas se copian en las demás celdas. La
+figura 6.16 muestra el resultado final.
+Figura 6.16
+■
+Ejemplo 5
+¿Cuál es el monto al cabo de 6 meses si el día de hoy se invierten $18 700 al 9% anual
+capitalizable cada mes para el primer mes, con incrementos de 50 puntos base para
+los próximos 5 meses?
+Solución
+En la tabla siguiente se muestran las tasa de interés mensual que se van a aplicar al
+capital.
+Interés compuesto e inflación
+Interés compuesto e inflación

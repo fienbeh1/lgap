@@ -1,0 +1,40 @@
+Conceptos de proyectos y otros términos útiles 7
+1.3 Otros conceptos útiles
+Nos parece relevante incluir en este capítulo los conceptos de metodología, método, técnica y tecnologías y hacer una distinción de sus tipos.
+Metodología
+Sistema de prácticas, técnicas, procedimientos y normas utilizado por quienes trabajan
+en una disciplina.
+Ejemplo. En consultoría se utiliza una serie de pasos, como son los de iniciación, diagnóstico de la situación actual, propuesta de mejora, planifi cación de la mejora, aplicación de la misma y evaluación de resultados. En México un consultor profesional se rige
+por la norma de consultoría general CONOCER02, así como por un código de ética estricto,
+y sigue una serie de procedimientos formales para realizar su trabajo. Utiliza además un
+método formal de administración de proyectos como el del PMI. Todo este bagaje constituye su metodología de trabajo.
+Método
+Forma de trabajo que implica un arreglo ordenado de manera lógica, generalmente con
+pasos a seguir. [Diccionario Merriam Webster.]
+Ejemplo. El método de consultoría está constituido justamente por los pasos listados
+en el ejemplo anterior, que son: iniciación, diagnóstico de la situación actual, propuesta de
+mejora, planifi cación de la mejora, aplicación de la misma y evaluación de resultados.
+Técnica
+Procedimiento sistemático defi nido y utilizado por una persona para realizar una actividad
+con el fi n de generar un producto o un resultado, o prestar un servicio, y que puede emplear
+una o más herramientas.
+Ejemplo. Para realizar su trabajo, un consultor utiliza, entre otras, una técnica de entrevista que le permite obtener de su cliente o destinatario, o de otros interesados en el
+proyecto, información pertinente para su labor.
+Entendemos que una metodología puede incluir métodos, y éstos, a su vez, técnicas
+específi cas, en un esquema de mayor a menor grado de generalidad.
+Tecnologías
+Conjunto de métodos, procedimientos, herramientas, maquinaria o equipo y saberes
+prácticos que se usan en la fabricación o mejora de un producto o servicio. [PNT 01.]
+Podemos clasifi car las tecnologías de diversas maneras. Una forma práctica y útil es la
+siguiente.
+•
+Tecnología de maquinaria y equipo
+Tecnología de operaciones
+Tecnología de producto
+Tecnología de proceso
+•
+•
+•
+En conjunto, estas tecnologías conforman el paquete tecnológico con el que se trabajará
+en un proyecto. [Administración de proyectos de innovación tecnológica, Gustavo Cadena et al.,
+UNAM.]

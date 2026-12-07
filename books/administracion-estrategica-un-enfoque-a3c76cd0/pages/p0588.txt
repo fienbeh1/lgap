@@ -1,0 +1,85 @@
+Sección A: Casos de negocios: Nacionales y globales
+C108
+independiente. En el diseño, todos los servidores individuales en un bastidor de alta densidad están conectados
+a un solo conjunto de hardware de almacenamiento y
+creación de redes ubicado en cada bastidor de servidores, y un ventilador enfría a todos ellos. El diseño de SGI
+reduce en gran medida la cantidad de calor generada
+por cada bastidor y su solución de enfriamiento también
+reduce de forma signiicativa los costos de energía asociados con enfriar sus racks y clusters de servidores y al
+mismo tiempo permite que operen a su máxima eiciencia. De hecho, SGI airma tener la solución más eiciente
+en el consumo de energía de todos los principales fabricantes de servidores.
+con el tiempo; parecía como si la empresa hubiera encontrado un nuevo modelo de negocio rentable para competir contra gigantes como HP e IBM. SGI realizó una
+oferta pública inicial de sus acciones en junio de 2005 a
+$12 por acción, para el otoño de 2005, este valor había
+aumentado a $55, pues las ventas de los racks continuaban en ascenso. Los inversionistas pensaron que SGI
+había encontrado un nicho en el mercado ya maduro y
+de bajas utilidades de los servidores en rack. Sus diseños
+avanzados para los servidores en bastidor de alta densidad, compactos y ahorradores de energía satisfacían
+las necesidades de empresas de internet como Amazon,
+Facebook, Yahoo! y la división en línea de Microsoft que
+crecían a un ritmo vertiginoso. Estas empresas estaban
+expandiendo con rapidez sus bases de datos centrales físicas para hacer frente al inmenso incremento en el uso de
+internet, pero querían expandir su capacidad y al mismo
+tiempo reducir los costos operativos al adoptar racks de
+servidores más eicientes en el uso de energía.
+Además, sus racks de servidores personalizados ofrecen a los clientes una lexibilidad de coniguración sin
+igual y un espacio físico mucho menor que ayuda a reducir de manera radical los costos totales de administrar
+la base de datos central de una empresa. “Por medio de
+nuestro programa único de producción a la medida, los
+servidores SGI están conigurados con los mejores componentes en su tipo y que son el estándar de la industria
+(procesadores, memoria, disco duro, RAID, fuentes de
+poder, etc.) a in de ofrecer la coniguración ideal para las
+necesidades especiales de aplicación y potencia óptima de
+un centro de datos”. De hecho, para ofrecer la mejor solución personalizada a las necesidades de cada empresa o
+cliente, SGI se asoció con fabricantes líderes de hardware
+y software para ofrecer la más vanguardista combinación
+tecnológica de servidores para satisfacer sus necesidades.
+Por ejemplo, SGI puede elaborar servidores en rack a la
+medida mediante chips Intel o AMD que operan en conjunto con cualquier sistema operativo (Linux, Windows,
+Solaris, etc.), por lo que pueden ser compatibles con las
+plataformas existentes de servidores de cada cliente.
+Sin embargo, el éxito de la empresa en desarrollo no
+pasó desapercibido; las principales empresas de servidores comenzaron a analizar el modelo de negocio de SGI;
+al percatarse de sus ventajas, se concentraron en vencer
+a la empresa en su propio juego. IBM, HP y, en especial,
+Dell, comenzaron a experimentar con nuevas formas de
+diseñar racks de servidores para aumentar su capacidad
+y reducir su consumo de energía. Los comprometidos
+ingenieros de SGI se esforzaron en proteger su ventaja
+de pioneros, pero no contaban con los recursos de los
+grandes fabricantes de servidores.
+Para 2006, el líder en costos, Dell, se dio cuenta del
+desafío que para su liderazgo suponía la intromisión de
+SGI en el segmento de bajo costo del mercado de servidores en rack, si éste continuaba aumentado su base
+instalada de clientes. Así que creó una nueva unidad
+de negocios y contrató a un nuevo equipo de hábiles
+ingenieros para que aprendieran a construir servidores
+personalizados y ahorradores de energía que pudieran competir contra SGI. Dell estaba muy preocupada
+en especial por proteger su ventaja en el segmento de
+importancia crucial, el de las empresas de internet, que
+se estaba expandiendo con rapidez debido al creciente
+énfasis de la computación en nube. Y, debido a que el
+núcleo de los servidores de alta densidad de SGI eran
+los componentes que compraba a otras empresas de alta
+tecnología, como los chips de Intel y AMD, lo único
+que SGI tenía para protegerse del ataque de Dell era
+su diseño patentado para servidores y su tecnología de
+enfriamiento, también patentada.
+La capacidad de SGI para ofrecer una solución de
+servidores ahorradores de energía y que podía adaptarse
+a las necesidades especíicas de los clientes, atrajo a grandes y medianas empresas, pues así dejaban de ser cautivas
+de la tecnología de algún fabricante determinado, como
+Sun, HP o IBM. Muchas grandes empresas estaban dispuestas a experimentar con las soluciones de servidores
+SGI y, en poco tiempo, empresas de internet como Amazon.com y Yahoo!; de alta tecnología como Electronic
+Arts, Microsoft, Nvidia, Oracle, e instituciones públicas
+como Lawrence Livermore National Laboratory y grandes universidades estatales estaban experimentando con
+sus innovadoras soluciones de servidores en rack ahorradores de energía y de alta densidad.
+Para 2007, Dell había ingresado al mercado con sus
+servidores de precio bajo y personalizados orientados a
+las empresas de internet, así como a su base instalada de
+clientes. Al hacerlo, creó una guerra de precios que, para
+inales de 2007, diezmó los márgenes de utilidad de SGI
+Nuevas cuestiones competitivas
+El modelo de negocios de SGI generó crecientes compras
+de sus servidores en racks de alta densidad, por lo que
+sus ingresos también aumentaron de manera constante

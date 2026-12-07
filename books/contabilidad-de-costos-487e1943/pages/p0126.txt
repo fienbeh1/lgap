@@ -1,0 +1,3 @@
+Para cada producto fabricado se prepara una tarjeta de costo estándar. Esta tarjeta revela las
+distintas operaciones por las cuales atraviesa el producto, los materiales que se utilizan, y el
+costo unitario y total de las materias primas, mano de obra directa y costos indirectos de

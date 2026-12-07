@@ -1,0 +1,38 @@
+Demostración
+La base de un sistema de logaritmos no puede ser negativa, porque si lo fuera sus potencias pares serían positivas, las impares serían negativas y se tendría un conjunto
+de números alternados positivos y negativos; por lo tanto, algunos números positivos
+no tendrían logaritmo.
+Usando como base lo expuesto en el párrafo anterior, el logaritmo de un número
+negativo sería un número L tal que bL sea un número negativo. Tal número no existe
+en el conjunto de los números reales; por lo tanto, el logaritmo de cero y los logaritmos
+de los números negativos no existen como número reales.
+En matemáticas superiores se demuestra que los logaritmos de los números negativos son números complejos.
+■
+Ejemplos:
+log8 (52) no existe como número real
+log20 (9) no existe como número real
+Teorema 2
+El logaritmo del número 1 es igual a cero; esto es:
+logb 1  0
+Demostración
+Se sabe que b0  1 para toda b  0. Utilizando la definición de logaritmo (1.1), se tiene
+que: logb 1  0. ■
+Ejemplos:
+log12 1  0
+log10 1  0
+Teorema 3
+El logaritmo del número b, en la base b, es igual a 1; esto es:
+logb 1  1
+Ejemplos:
+log4 4  1
+log18 18  1
+Teorema 4
+El logaritmo del producto de dos números positivos es igual a la suma de los logaritmos de dichos números; esto es:
+logb MN  logb M  logb N
+Demostración
+Sea:
+bu  M
+(1)
+bv  N
+(2)
+Preliminares

@@ -1,0 +1,37 @@
+18.5 Prueba de Kruskal-Wallis: análisis de la varianza por rangos
+Al despejar H, se obtiene
+H 
+n(n  1) c (©R1)2
+ (©R2)2
+ (©R3)2
+d  3(n  1)
+n1
+n2
+n3
+
+21(21  1) c 58.52
+ 1202
+ 52.52
+d  3(21  1)  5.38
+Como el valor calculado de H (5.38) es menor que el valor crítico de 5.991, no se rechaza
+la hipótesis nula. No hay evidencia suficiente para concluir que existe una diferencia entre los
+tiempos de espera en los tres hospitales.
+Es posible también realizar el procedimiento de Kruskal-Wallis con el software de Minitab.
+La captura de pantalla del ejemplo respecto del conocimiento de los principios de administración de ejecutivos de varias industrias es el siguiente. El valor calculado de H es 5.38, y el valor
+p que se reporta en la salida es 0.068, lo que concuerda con los cálculos anteriores.
+Recuerde, del capítulo 12, que los supuestos para la aplicación de la técnica del análisis
+de la varianza son: 1) las poblaciones están normalmente distribuidas, 2) estas poblaciones
+tienen desviaciones estándares iguales y 3) las muestras se seleccionan de manera independiente. Si se cumplen estas suposiciones en el ejemplo de los tiempos de espera en los hospitales, utilice la distribución F como estadístico de prueba. Si no es así, aplique la prueba de
+Kruskal-Wallis sin distribución. Para resaltar las similitudes entre estos dos enfoques, se
+resuelve el ejemplo respecto del conocimiento de los principios de administración de ejecutivos mediante la técnica ANOVA.
+Para iniciar, formule las hipótesis nula y alternativa de los tres grupos.
+H0
+:
+
+
+: No todas las medias de tratamiento son iguales.
+H1
+Para un nivel de significancia de 0.05, con k  1  3  1  2 grados de libertad en el
+numerador y n  k  21  3  18 grados de libertad en el denominador, el valor crítico de F
+es 3.55. La regla de decisión es rechazar la hipótesis nula si el valor calculado de F es mayor
+que 3.55. La captura de pantalla con Excel es la siguiente.

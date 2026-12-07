@@ -1,0 +1,55 @@
+Distribución de probabilidad hipergeométrica
+La relación matemática que permite calcular una distribución de probabilidad hipergeométrica es:
+C
+C
+( )
+P x
+y
+x N
+y
+n
+x
+(4.4)
+C
+N
+n
+donde:
+C 5 símbolo de las combinaciones.
+N 5 tamaño de la población.
+n 5 tamaño de la muestra.
+y 5 número de éxitos en la población.
+x 5 número de éxitos en la muestra.
+N 2 y 5 número de fracasos en la población.
+n 2 x 5 número de fracasos en la muestra.
+El administrador del establo Santa Clara cuenta con diez vacas Holstein de alto rendimiento, pero
+al revisarlas el veterinario, detecta en cuatro de ellas una enfermedad contagiosa. ¿Qué probabilidad hay de que en una muestra de tres vacas, dos de ellas presenten la enfermedad contagiosa?
+EJEMPLO 13
+Datos
+N 5 10 n 5 3 y 5 4 x 5 2
+Solución
+P x
+C
+C
+N
+n
+( )
+y
+x
+N
+y
+n
+x
+C
+P x
+C
+C
+C
+( )
+( )( )
+( )
+6 6
+0.30
+P x
+La respuesta, con el uso de las funciones en Excel, se muestra en la figura 4.6 .
+F
+Figura 4.6 Distribución de probabilidad hipergeométrica.

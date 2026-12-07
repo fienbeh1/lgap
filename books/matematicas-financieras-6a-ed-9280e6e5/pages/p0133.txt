@@ -1,0 +1,73 @@
+Las UBTBTEFJOUFSÊTBDUJWBTson las tasas de interés que las instituciones bancarias DPCSBO por los distintos tipos de crédito a los usuarios de los mismos; las UBTBTEF
+JOUFSÊTQBTJWBT son las tasas de interés que las instituciones bancarias QBHBO a los
+ahorradores o inversionistas.
+La tiie, introducida por el Banco de México en marzo de 1995, es una tasa de interés
+a distintos plazos, siendo el de 28 días el plazo más común, que se utiliza como tasa de
+referencia en transacciones e instrumentos financieros. La tiie se calcula diariamente
+con cotizaciones proporcionadas a las 12:00, hora de la Ciudad de México, por no menos
+de seis bancos. Las tasas sometidas son los precios reales a los cuales las instituciones
+bancarias están dispuestas a prestar o a pedir prestado al Banco de México. Éste usa una
+fórmula con las tasas sometidas, que da como resultado una tasa equilibrada.
+El cpp es el DPTUPQPSDFOUVBMQSPNFEJPEFDBQUBDJÓO y se refiere al costo promedio
+ponderado que pagan las distintas instituciones financieras por la captación de los recursos en los distintos instrumentos del sistema bancario. La ponderación se obtiene
+al multiplicar la tasa de interés por su peso en la captación de los distintos instrumentos de las instituciones financieras. El cálculo del cpp lo realiza el Banco de México desde agosto de 1975 y lo publica entre los días 16 y 20 de cada mes, en el Diario Oficial de la
+Federación. Como el cpp es una tasa oficial, no está sujeta a negociación de los clientes.
+El procedimiento de cálculo
+de la tiie se establece en la
+Circular 2019/95 emitida por
+el Banco de México, la cual
+se puede consultar en la
+página de Internet del Banco
+de México: www.banxico.
+gob.mx
+A fin de reflejar la existencia de nuevos instrumentos en el mercado financiero
+mexicano, el Banco de México inició el 13 de febrero de 1996 la estimación mensual
+del DPTUPEFDBQUBDJÓOBQMB[P (ccp), el cual mide lo que pagan las distintas instituciones financieras por los depósitos a plazo. El ccp puede ser utilizado como referencia
+para determinar la tasa de interés de créditos denominados en pesos. El Banco de
+México publica el ccp en el Diario Oficial de la Federación entre los días 21 y 25 de cada mes.
+1BSB
+TBCFS
+más
+T
+m
+Los cetes ($FSUJàDBEPTEFMB5FTPSFSÎBEFMB'FEFSBDJÓO) son títulos de crédito al
+portador denominados en moneda nacional a cargo del gobierno federal. La tasa de
+interés de los cetes emitidos a 28 días de plazo en muchas ocasiones se utiliza como
+tasa de referencia.
+Para ampliar estos
+temas, se pueden
+visitar las siguientes
+páginas de Internet:
+r #BODPEF.ÊYJDP
+www.banxico.gob.mx
+r "TPDJBDJÓOEF#BO
+.FYJCPS es una tasa de interés interbancaria mexicana de referencia, determinada
+diariamente con base en cotizaciones proporcionadas por doce bancos mexicanos,
+calculada y difundida por Reuters de México, S.A. de C.V. Es una tasa privada en la que
+no participa el gobierno.
+queros de México:
+www.abm.com.mx
+r /BDJPOBM
+Mexibor fue aprobada por el Banco de México el 26 de julio del 2002 para ser usada
+como tasa de referencia oficial para acordar operaciones pasivas y activas, y opera a
+plazos de 1, 3, 6, 9 y 12 meses y de forma continua.
+Financiera: www.
+nafin.com
+r 3FVUFSTEF.ÊYJDP
+http://mx.reuters.com
+Las tasas de interés que utilizan las instituciones financieras y tiendas comerciales
+para el cálculo de los intereses se determinan, en la mayoría de los casos, sumando
+QVOUPT QPSDFOUVBMFT a las tasas de referencia antes mencionadas. Un QVOUP QPSDFOUVBM es una unidad de un 100%, de forma que 100 puntos porcentuales equivalen
+a 100%. Cada institución financiera y tienda comercial deciden, de acuerdo con su
+percepción de riesgo y su política de crédito, los puntos porcentuales que aplicarán a
+la tasa de referencia utilizada.
+&KFNQMP
+Suponga que la tasa de interés aplicable a los clientes que compran a crédito en cierta
+tienda departamental es igual a la tiie más 38 puntos porcentuales. Si la tiie es del
+3.2925% anual, obtenga la tasa de interés aplicable.
+4PMVDJÓO
+Como los puntos porcentuales son números expresados en porcentaje, la tasa de interés aplicable a los clientes se obtiene simplemente sumando los puntos porcentuales
+a la tasa de referencia. Esto es,
+Tasa de interés = 3.2925 + 38 = 41.2925% anual
+■
+Matemáticas financieras

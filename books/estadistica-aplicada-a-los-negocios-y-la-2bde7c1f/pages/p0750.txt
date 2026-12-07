@@ -1,0 +1,40 @@
+19.4 Diagramas de diagnóstico
+VARIACIÓN ALEATORIA Variación atribuible al azar. Este tipo de variación no se elimina por
+completo a menos que haya un cambio importante en las técnicas, tecnologías, métodos,
+equipamiento o materiales propios del proceso.
+Algunos ejemplos de fuentes de variación aleatoria son la fricción interna en una máquina, variaciones ligeras en las condiciones del material o del proceso (como la temperatura del
+molde para hacer botellas de vidrio), condiciones atmosféricas (como temperatura, humedad
+y el contenido de polvo del aire) y vibraciones transmitidas a una máquina por un montacargas que pasa a su lado.
+Si el agujero taladrado en una pieza de acero es demasiado grande debido a una broca
+sin filo, la broca se debe afilar, o insertar una broca nueva. Un operador que calibra la máquina de manera incorrecta se puede reemplazar o volver a capacitar. Si el rollo de acero que se
+utilizará en el proceso no tiene la resistencia a la tensión adecuada, se debe rechazar. Éstos
+son ejemplos de variación asignable.
+VARIACIÓN ASIGNABLE Variación que no es aleatoria. Se elimina o reduce cuando se investiga
+el problema y se encuentra la causa.
+Hay varias razones a las que debemos poner atención respecto de la variación. Dos de
+ellas se mencionan a continuación:
+1.
+Cambiará la forma, dispersión y ubicación central de la distribución de la característica del
+producto que se mide.
+2.
+Por lo general, la variación asignable es corregible, en tanto que normalmente la variación
+aleatoria no se puede corregir o estabilizar de manera económica.
+19.4 Diagramas de diagnóstico
+Existen diversas técnicas de diagnóstico para investigar problemas de calidad. Dos de las más
+relevantes son los diagramas de Pareto y los diagramas de esqueleto de pez.
+Diagramas de Pareto
+El análisis de Pareto es una técnica para llevar la cuenta del número de defectos de un producto o servicio. Su nombre le fue impuesto en honor de un científico italiano del siglo XIX,
+Wilfredo Pareto, quien observó que la mayor parte de la “actividad” de un proceso se debe a
+relativamente pocos “factores”. Su concepto, con frecuencia denominado regla 80-20, es que
+80% de la actividad se debe a 20% de los factores. Al concentrarse en 20% de los factores,
+los gerentes pueden dedicarse a 80% del problema. Por ejemplo, Emily’s Family Restaurant,
+ubicado en el cruce de las carreteras interestatales 75 y 70, investiga las “quejas de los clientes”. Las cinco quejas escuchadas con más frecuencia son: servicio descortés, comida fría,
+larga espera por una mesa, pocas opciones en el menú y niños indisciplinados. Suponga que
+el servicio descortés es lo más frecuente y la comida fría aparece en segundo lugar. Estos dos
+factores representan más de 85% de las quejas, y de aquí que sean los dos que se deben
+atender primero, pues producirán la mayor reducción de las quejas.
+OA3 Utilizar el diagrama de
+Pareto para identificar causas
+de variación.
+Para elaborar un diagrama de Pareto, inicie con la cuenta del tipo de defectos. Luego, clasifique los defectos en términos de la frecuencia en que ocurren de mayor a menor. Por último, elabore una tabla de barras verticales, cuya altura corresponda a la frecuencia de cada
+defecto. El siguiente ejemplo ilustra estas ideas.

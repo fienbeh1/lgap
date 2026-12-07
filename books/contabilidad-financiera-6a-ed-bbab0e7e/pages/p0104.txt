@@ -1,0 +1,82 @@
+Cuestionario
+(continuación)
+Cuenta
+Debe
+Haber
+2040-1
+Anticipos de clientes
+40 000
+2050-2
+Documentos por pagar a largo plazo
+40 000
+3010-1
+Capital social
+300 000
+3030-1
+Dividendos
+8 000
+4010-2
+Ingresos por servicios
+160 000
+5020-4
+Gasto por publicidad
+20 000
+5030-1
+Gasto por sueldos y salarios
+55 000
+5030-7
+Gasto por servicios públicos
+2 900
+5030-13
+Gasto por mantenimiento
+1 300
+5050-1
+ISR
+10 500
+Totales
+$780 500
+$780 500
+Resumen
+En este capítulo se explican los fundamentos básicos de la
+contabilidad, que son los siguientes:
+de cada una de las cuentas usadas en el sistema de contabilidad de una organización económica.
+Las reglas para el registro contable son la base para comenzar a cuantifi car las operaciones de negocios y se fundamentan en la premisa de “a todo cargo corresponde un
+abono”. Un cargo representa un aumento para las cuentas
+de activos y gastos, y una disminución para las cuentas de
+pasivo, capital e ingresos; un abono será un aumento para las
+cuentas de pasivo, capital e ingresos, y una disminución para
+las cuentas de activos y gastos.
+• La ecuación contable básica .
+• La base acumulada o devengada .
+La ecuación contable básica muestra, por un lado, los
+activos totales y, por otro, las fuentes de fi nanciamiento, así
+como los derechos legales y económicos sobre dichos activos. En este capítulo se analizó el efecto que tienen en la
+igualdad contable algunas transacciones de negocios.
+La base acumulada o devengada parte de la premisa de
+que los ingresos y gastos deben registrarse cuando se ganan
+o incurren, no cuando se reciben o pagan; a diferencia de
+la base efectivo, que reconoce los ingresos y gastos cuando
+existe una entrada o salida de efectivo.
+El estudio de la contabilización de operaciones deberá
+visualizarse como la ventana de un sistema computarizado
+en el que existen cuatro menús principales: registro, ajustes,
+estados fi nancieros y cierre; cada uno requiere de la elaboración de cuatro procedimientos: analizar la información,
+registrarla en el diario, hacer los pases al mayor general y
+elaborar la balanza de comprobación correspondiente.
+Las transacciones de negocios se clasifi can en grupos
+de partidas similares llamadas cuentas , en las cuales se registran los aumentos y las disminuciones. Una forma didáctica comúnmente usada es la cuenta T, compuesta por dos
+columnas: una para el cargo y otra para el abono. Según la
+naturaleza de la cuenta, es decir, si corresponde a una cuenta
+de activo, pasivo o capital, el lado que se utiliza para registrar los aumentos o las disminuciones será diferente.
+En este capítulo se ejemplifi có, mediante un caso demostrativo, cómo se elabora el registro contable . El resultado fi nal de este módulo es la balanza de comprobación antes
+de ajustes y será el punto de partida para comenzar con los
+ajustes , que es el tema del siguiente capítulo.
+El catálogo de cuentas representa la estructura del sistema contable y es un listado que contiene el número y nombre
+Cuestionario
+1. Describe cada uno de los componentes de la ecuación
+contable básica .
+2. ¿De qué manera los ingresos y gastos afectan a la ecuación contable básica ?
+3. Explica la diferencia entre contabilidad base efectivo y
+contabilidad base acumulada o devengada .
+4. ¿Cuál es tu opinión acerca de la utilización del método
+base efectivo en un negocio?

@@ -1,0 +1,34 @@
+32 Administración de proyectos
+2.2.3 Mejora de procesos de negocios [Harrington et al. 97],
+[Guzmán et al. 06]
+Fase I-Organización. Organizándose para la mejora de procesos
+Fase II-Documentación. Seleccionando una técnica de documentación
+Fase III-Análisis. Defi niendo oportunidades de mejora
+Fase IV-Diseño. Diseñando el nuevo proceso administrativo de negocios
+Fase V-Implantación. Instalando la solución del estado futuro
+Fase VI-Administración. Administrando la organización del proceso administrativo de negocios para su mejora
+continua
+Tabla 2.3 Método de mejora de procesos
+Esta propuesta para la mejora de procesos de negocios considera, como vemos en la tabla 2.3, seis fases de trabajo. Incluye adicionalmente las cuatro variantes siguientes para
+realizar la mejora: técnica de análisis-solución rápida, benchmarking de procesos, rediseño
+de procesos y reingeniería de procesos.
+Durante la fase de organización, de acuerdo con los autores, se crea un equipo de
+administración del proyecto que deberá controlarlo y monitorearlo en su totalidad; adicionalmente se crea un equipo de mejora por cada proceso a trabajar. En la fase de documentación se pretende elegir la mejor técnica de documentación en función de una serie
+de constituyentes propios del proceso a mejorar. Ejemplos de factores a considerar son la
+naturaleza del proceso, la información del mismo, los departamentos o áreas de trabajo
+incluidos en la mejora, la tecnología asociada con el proceso, situación geográfi ca, etc.
+Las técnicas de documentación a seleccionar son las siguientes: diagrama de estructura
+organizacional, diagrama de principios de procesos de negocio, diagrama global de proceso, diagrama detallado de proceso y diagrama de instrucciones, entre otros.
+La fase de análisis —según propone Harrington—, se desglosa en tres pasos:
+a) La realización del análisis propiamente dicho.
+b) La discusión de los resultados con los miembros del staff.
+c) El reporte al equipo de trabajo.
+Algunos aspectos de la empresa que se deben analizar son: la efi cacia de la administración de la información; la efi cacia y efi ciencia de los archivos de datos; los ciclos de tiempo y efi cacia de los procesos de negocio analizados; la manera en que están agrupadas
+diversas actividades del proceso; la existencia de actividades duplicadas; la oportunidad
+de estandarizar las operaciones, etcétera.
+Una alternativa a esta forma de análisis de procesos de negocios la encontramos en
+la Metodología para la gestión de la tecnología (Megestec), desarrollada en el contexto
+del Programa de gestión de la innovación y la tecnología del ITESO. La propuesta para la fase de
+análisis consiste en los pasos siguientes:
+a) Determinar el perfil general de la empresa.
+b) Elaborar el inventario de los procesos de negocio.

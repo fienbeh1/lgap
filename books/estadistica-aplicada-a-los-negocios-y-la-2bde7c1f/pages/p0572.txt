@@ -1,0 +1,76 @@
+14.9 Repaso de la regresión múltiple
+TABLA 14-3 Información de la muestra de 25 préstamos del Banco de Nueva Inglaterra
+Ingreso (miles
+Valor (miles
+Préstamo
+de dólares)
+de dólares)
+Educación
+Edad
+Hipoteca
+Género
+100.7
+99.0
+102.0
+o
+o
+o
+o
+o
+o
+o
+102.3
+100.2
+96.3
+correlación revelará también aquellas variables independientes que están altamente relacionadas y que son posiblemente redundantes. La matriz de correlación se muestra a continuación:
+Ingreso (miles
+Valor (miles
+de dólares)
+de dólares
+Educación
+Edad
+Hipoteca
+Género
+Ingreso (miles
+de dólares)
+1.0000
+Valor (miles
+de dólares)
+0.7197
+1.0000
+Educación
+0.1880
+0.1437
+1.0000
+Edad
+0.2426
+0.2195
+0.6209
+1.0000
+Hipoteca
+0.1157
+0.3579
+0.2103
+0.0379
+1.0000
+Género
+0.4856
+0.1841
+0.0619
+0.1558
+0.1290
+1.0000
+¿Qué nos revela esta matriz de correlación?
+1.
+El ingreso familiar está fuertemente relacionado con el valor de la casa. Existe también una
+correlación moderada entre el género de la persona que solicita el crédito y el ingreso familiar. Estas dos correlaciones están resaltadas en amarillo en la matriz de correlación.
+2.
+El monto de la hipoteca tiene una correlación débil con el ingreso familiar. Esta correlación
+se identifica en rojo.
+3.
+Todas las posibles correlaciones entre las variables independientes están resaltadas en
+letras azules. Nuestro estándar es buscar correlaciones que excedan un valor absoluto de
+0.700. Ninguna de las variables independientes está fuertemente correlacionada con las
+demás. Esto indica que no hay probabilidad de multicolinealidad.
+Después, calculamos la ecuación de la regresión múltiple utilizando todas las variables
+independientes. A continuación se muestra la captura de pantalla.

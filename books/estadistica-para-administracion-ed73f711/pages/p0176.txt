@@ -1,0 +1,64 @@
+Capítulo 3 Probabilidad
+Sucesos:
+A: forma de pago con tarjeta de crédito.
+B: forma de suscripción por internet.
+C: forma de pago en efectivo.
+P(A y B) 5 P(A y B)
+P A
+B 5
+(
+)
+0.08
+y
+El resultado anterior indica que 469 personas compraron su suscripción pagando con tarjeta de
+crédito por medio de internet, de un total de 5 831 suscripciones.
+Calcular la probabilidad de que una persona haya realizado su suscripción pagando en efectivo y por internet (A: suscripción por internet, C: forma de pago en efectivo).
+El suceso A y C 5 f, entonces
+P(A y C) 5 P(A y C)
+P A
+B 5
+(
+)
+5 831
+y
+P(A y B) 5 0
+El resultado anterior indica que ninguna persona puede comprar su suscripción pagando en efectivo por medio de internet; ya que no es posible realizar esta operación.
+b) Cuando los sucesos son mutuamente excluyentes y se quiere calcular la probabilidad conjunta
+de los sucesos, esta será igual que cero, porque dos o más sucesos no pueden ocurrir en forma
+simultánea o no tienen elementos en común.
+Sean los sucesos A y B mutuamente excluyentes; en este caso, no hay intersección entre
+ellos, por lo que la probabilidad conjunta es igual que 0.
+P(A y B) 5 P(A y B) 5 0
+Se tomó una muestra representativa de personas que viven en las cabeceras municipales y localidades más importantes en el estado de Morelos y se les aplicó un cuestionario para conocer el
+indicador de cultura cívica por grupos de edades. Los resultados se muestran en el cuadro 3.11:
+EJEMPLO 7
+C
+Cuadro 3.11 Espacio muestral
+(años)
+Muy baja (%)
+Baja (%)
+Alta (%)
+Muy alta (%)
+Grupos de edad
+18-29
+14.52
+27.41
+32.80
+25.27
+30-44
+11.56
+23.13
+31.29
+34.01
+44 o más
+10.22
+27.00
+30.66
+32.12
+Fuente: Base de datos del proyecto de investigación “Percepción ciudadana en el estado de Morelos”, 2000.
+Sucesos:
+A: grupo de edad de 18 2 29.
+B: grupo de edad de 30 2 44.
+Calcular la probabilidad conjunta del suceso A y del suceso B.
+P(A y B) 5 P(A y B)
+P(A y B) 5 0

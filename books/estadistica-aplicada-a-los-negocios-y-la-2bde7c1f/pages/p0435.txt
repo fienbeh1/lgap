@@ -1,0 +1,44 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Enumerar las
+características de la
+distribución F y localizar
+valores en una tabla F.
+OA2 Realizar una prueba de
+hipótesis para determinar si
+las varianzas de dos
+poblaciones son iguales.
+OA3 Describir el enfoque
+ANOVA para probar
+diferencias en medias
+muestrales.
+OA4 Organizar datos en una
+tabla ANOVA para su análisis.
+OA5 Realizar una prueba de
+hipótesis entre tres o más
+medias de tratamiento y
+describir los resultados.
+OA6 Desarrollar los intervalos
+de confianza de la diferencia
+entre medias de tratamiento e
+interpretar los resultados.
+OA7 Realizar una prueba de
+hipótesis entre medias de
+tratamiento con una variable
+de bloqueo.
+OA8 Realizar una ANOVA de
+dos vías con interacción y
+describir los resultados.
+Análisis de la varianza
+Un fabricante de computadoras está a punto de presentar una nueva
+computadora personal más rápida. Sin duda, la máquina nueva es más
+rápida, pero las pruebas iniciales indican que el tiempo de procesamiento
+varía más, variación que depende del programa que se ejecute, y de la
+cantidad de datos de entrada y salida. Una muestra de 16 corridas de la
+computadora, con diversos trabajos de producción, reveló que la desviación
+estándar del tiempo de procesamiento de la máquina nueva fue de 22
+(centésimas de segundo) y de 12 (centésimas de segundo) la del modelo
+actual. Con un nivel de significancia de 0.05, ¿puede concluir que el tiempo
+de procesamiento de la máquina nueva varía más? (ejercicio 24, objetivo 2).

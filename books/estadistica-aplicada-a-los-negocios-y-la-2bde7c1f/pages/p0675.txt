@@ -1,0 +1,46 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+no de los platillos sea mejor que otro. Por lo pronto, la
+escala nominal es apropiada.
+Si los platillos son igualmente populares, se esperaría que 30 adultos eligieran cada uno de ellos. ¿Por qué
+es esto? Si hay 120 adultos en la muestra, y cuatro categorías, lo esperado sería que una cuarta parte de los
+encuestados elegirían cada platillo. Por lo tanto, la frecuencia esperada de cada categoría o celda sería 30,
+calculada mediante 120/4, asumiendo que no existe preferencia por ninguno de los platillos. Esta información se
+resume en la tabla 17-2. Un examen de los datos indica
+que la carne es el platillo seleccionado con más frecuencia (35 de 120), y que el pescado es el que cuenta con
+menos preferencia (24 de 120). ¿Se debe al azar esta
+diferencia entre los números de veces que cada platillo
+es seleccionado, o se debe concluir que los platillos no
+tienen el mismo grado de popularidad?
+TABLA 17-2 Frecuencias observadas y esperadas de la encuesta entre 120 personas adultas
+Frecuencia
+Frecuencia
+Plato favorito
+observada, fo
+esperada, fe
+Pollo
+Pescado
+Carne
+Pasta
+Total
+Para dilucidar este problema, se utiliza el procedimiento de la prueba de hipótesis en cinco
+pasos.
+Paso 1: Formule las hipótesis nula y alternativa. La hipótesis nula, H0, es que no hay
+diferencia entre el conjunto de frecuencias observadas y el conjunto de frecuencias esperadas. En otras palabras, que cualquier diferencia entre los dos conjuntos de frecuencias se puede atribuir al error de muestreo. La hipótesis alternativa,
+H1, es que hay una diferencia entre los conjuntos observado y esperado de frecuencias. Si se rechaza la hipótesis nula y se acepta la hipótesis alternativa, se
+concluye que las preferencias no se distribuyen de igual forma entre las cuatro
+categorías (celdas).
+H0: No hay diferencia entre las proporciones de adultos que eligen cada platillo.
+H1: Existe diferencia entre las proporciones de adultos que eligen cada platillo.
+Paso 2: Seleccione el nivel de significancia. Seleccione el nivel de significancia 0.05. La
+probabilidad de que rechace la hipótesis nula verdadera es 0.05.
+Paso 3: Seleccione el estadístico de prueba. El estadístico de prueba sigue la distribución ji cuadrada, designada como 2.
+2  © c (fo  fe)2
+d
+(17-1)
+fe
+con k  1 grados de libertad, donde:
+k es el número de categorías.
+es la frecuencia observada en una categoría particular.
+fo
+es la frecuencia esperada en una categoría particular.
+fe

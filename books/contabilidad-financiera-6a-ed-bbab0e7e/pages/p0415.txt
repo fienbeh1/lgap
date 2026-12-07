@@ -1,0 +1,31 @@
+Capítulo 12 Pasivos
+(continuación)
+Figura 12.10 Ilustración de diferentes instrumentos de deuda a largo plazo utilizados por Grupo Bimbo, S. A.
+Fuente: Informe anual 2011 de GRUPO BIMBO. La información mostrada es exclusivamente para fi nes académicos ilustrativos
+y no pretende juzgar o evaluar la situación fi nanciera de la empresa.
+Tratamiento contable
+Ya se mencionó que las obligaciones pueden emitirse a su valor nominal (valor de la obligación a
+su fecha de vencimiento) y colocarse por arriba o abajo de este valor, según la relación entre la tasa
+de interés ofrecida por las obligaciones y la prevaleciente en el mercado. Si son colocadas por debajo de
+su valor nominal , se dice que se emitieron con descuento. Por el contrario, si se colocaron por arriba
+de su valor nominal, se dice que se emitieron con prima.
+Cuando se efectúa una emisión de obligaciones , la cuenta bancos se carga y la cuenta obligaciones
+por pagar se abona por la cantidad obtenida de la emisión. Por ejemplo, para ilustrar cómo se realiza
+una emisión de obligaciones, el 1 de enero de 2014 la compañía Textil del Norte, S. A., emitió 100 000
+obligaciones con un valor de $10 cada una, con fecha de vencimiento del 1 de enero de 2019 y con un
+rendimiento de 15% anual.
+Si las obligaciones se emitieron a su valor nominal, la cuenta bancos se cargaría por $1 000 000 y
+la cuenta obligaciones por pagar se abonaría por la misma cantidad.
+Fecha
+Detalle
+Debe
+Haber
+Enero 01
+Bancos
+$1 000 000
+Obligaciones por pagar
+$1 000 000
+Emisión de obligaciones al valor nominal.
+En caso de que las obligaciones se hubiesen colocado a un precio de $12 cada una, es decir, $2
+por arriba de su valor nominal, la cuenta bancos se cargaría por $1 200 000. La cuenta obligaciones por
+pagar se abonaría por $1 000 000 y la de prima en emisión de obligaciones se abonaría por $200 000.

@@ -1,0 +1,89 @@
+Planifi cación del proyecto 175
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos de producción
+En relación con el costeo del proyecto, necesitamos conocer los costos directos, es decir, lo que cuesta la fuerza
+de trabajo, y los costos indirectos, que versan sobre el equipo, las ofi cinas y los autos a utilizar durante el trabajo de
+consultoría.
+A continuación se muestra la hoja de recursos que nos proporciona el MS Project, donde encontramos las columnas
+de los recursos, su tipo, las tasas estándar y de horas extra obtenidas del tabulador respectivo, lo cual nos permitirá
+costear cada actividad del proyecto una vez que asignemos los recursos a cada tarea defi nida, de las cuales ya conocemos el trabajo necesario en horas para llevarlas a cabo.
+RECURSO
+TIPO
+GRUPO
+TASA
+ACUMULAR
+Administrador
+Trabajo
+D
+Administradores
+100%
+$1 000.00/h
+$1 000.00/h
+Prorrateo
+Consultor 1
+Trabajo
+C1
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 2
+Trabajo
+C2
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 3
+Trabajo
+C3
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 4
+Trabajo
+C4
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 5
+Trabajo
+C5
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 6
+Trabajo
+C6
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 7
+Trabajo
+C7
+Consultores
+100%
+$300.00/h
+$300.00/h
+Prorrateo
+Consultor 8
+Trabajo
+C8
+Consultores
+100%
+$300.00/h
+$300.00/h
+Fin
+Entre los recursos tenemos los de trabajo, o sea los consultores y el administrador del proyecto, y los materiales o
+indirectos. Estos últimos los podemos asignar una sola vez en la primera tarea y quedarían a nivel de todo el proyecto,
+como podemos ver en el Diagrama de Gantt.

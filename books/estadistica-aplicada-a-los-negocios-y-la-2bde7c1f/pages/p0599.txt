@@ -1,0 +1,34 @@
+CAPÍTULO 15 Números índice
+15.1 Introducción
+En este capítulo se analiza una útil herramienta descriptiva denominada índice. Un índice
+expresa el cambio relativo de un valor de un periodo a otro. Sin duda, conoce índices como el
+Índice de Precios al Consumidor, que en Estados Unidos es publicado cada mes por el U.S.
+Department of Labor. Hay muchos índices, como el Dow Jones Industrial Average (DJIA),
+Nasdaq, NIKKEI 225 y Standard & Poor’s 500 Stock Average. El gobierno federal estadounidense publica índices de manera periódica en revistas de negocios como BusinessWeek y
+Forbes, en la mayoría de los periódicos y en internet.
+¿Qué importancia tiene un índice? ¿Por qué es tan importante y popular el Índice de Precios al Consumidor? Como su nombre lo indica, mide
+el cambio de precios de un grupo grande de artículos que compran los
+consumidores. El Departamento de la Reserva Federal, grupos de consumidores, sindicatos, gerentes, organizaciones de personas de la tercera
+edad, y otras organizaciones de negocios y de la economía se preocupan
+por los cambios de precios. Estos grupos vigilan muy de cerca el Índice de
+Precios al Consumidor, así como el Índice de Precios al Productor, que
+mide las fluctuaciones de los precios en todas las etapas de la producción.
+Con el fin de combatir aumentos de precios repentinos, con frecuencia la
+Reserva Federal estadounidense aumenta la tasa de interés para “enfriar”
+la economía. De igual forma, el Promedio Industrial Dow Jones, que se
+actualiza de manera continua, describe el cambio general de precios de
+las acciones comunes de 30 grandes compañías.
+Algunos índices del mercado accionario aparecen a diario en la sección financiera de la mayoría de los periódicos. Muchos se reportan en
+tiempo real, como en la sección de negocios del sitio en internet de USA
+Today (http://www.usatoday.com/money/default.htm). A continuación se
+presenta el Promedio Industrial Dow Jones, el Nasdaq y el S&P 500 del
+sitio de internet de USA Today.
+15.2 Números índice simples
+¿Qué es un número índice? Un índice o número índice mide el cambio que se produce en un
+artículo en particular (un producto o servicio) entre dos periodos.
+OA1 Calcular e interpretar
+un índice simple.
+NÚMERO ÍNDICE Número que expresa el cambio relativo de precio, cantidad o valor comparado con un periodo base.
+Si el número índice se utiliza para medir el cambio relativo de una sola variable, como los salarios por hora en la manufactura, es un índice simple. Es la razón de dos variables, y dicha
+razón se convierte en un porcentaje. Los siguientes cuatro ejemplos servirán para ilustrar el
+uso de los números índices. Como se observa en la definición, su uso principal en los negocios es mostrar el cambio de uno o más aspectos de un periodo a otro.

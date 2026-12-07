@@ -1,0 +1,78 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+supuesto de que la hipótesis nula sea verdadera) de obtener un valor del estadístico de la
+prueba por lo menos tan extremo como el valor real que se obtuvo. Este proceso compara
+la probabilidad, denominada valor p, con el nivel de significancia. Si el valor p es menor que
+el nivel de significancia, H0 se rechaza. Si es mayor que el nivel de significancia, H0 no se
+rechaza.
+VALOR p Probabilidad de observar un valor muestral tan extremo o más que el valor observado, si la hipótesis nula es verdadera.
+Estadística en acción
+La determinación del valor p no sólo da como resultado una decisión respecto de H0, sino
+que brinda la oportunidad de observar la fuerza de la decisión. Un valor p muy pequeño, como
+0.0001, indica que existe poca probabilidad de que H0 sea verdadera. Por otra parte, un valor
+p de 0.2033 significa que H0 no se rechaza y que existe poca probabilidad de que sea falsa.
+¿Cómo calcular el valor p? Para ilustrarlo se recurre al ejemplo en el que se probó la hipótesis nula relativa a que la cantidad de escritorios producidos a la semana en Fredonia fue de
+200. No se rechazó la hipótesis nula, pues el valor z de 1.55 cayó en la región comprendida
+entre 2.58 y 2.58. Se decidió no rechazar la hipótesis nula si el valor calculado de z caía en
+esta región. La probabilidad de hallar un valor z de 1.55 o más es de 0.0606, que se calcula
+mediante la diferencia de 0.5000 0.4394. En otras palabras, la probabilidad de obtener una
+mayor de 203.5 si   200 es de 0.0606. Para calcular el valor p, es necesario concentrarse en la región menor a 1.55, así como en los valores superiores a 1.55 (pues la región de
+rechazo se localiza en ambas colas). El valor p de dos colas es de 0.1212, que se calcula así:
+2(0.0606). El valor p de 0.1212 es mayor que el nivel de significancia de 0.01 que se estableció al inicio, así que no se rechaza H0. En la siguiente gráfica se muestran los detalles. En
+general, el área se duplica en una prueba de dos colas. Entonces, el valor p se compara con
+facilidad con el nivel de significancia. Se aplica la misma regla de decisión en el caso de una
+prueba de una cola.
+Existe una diferencia
+entre estadísticamente
+significativo y prácticamente significativo. Para
+explicarlo, suponga que
+crea una nueva píldora
+para adelgazar y la prueba en 100 000 personas.
+Concluye que la persona
+común que toma la píldora durante dos años
+pierde una libra. ¿Cree
+usted que mucha gente
+se interesaría en tomar la
+píldora para perder una
+libra? Los resultados de
+ingerir la nueva píldora
+fueron estadísticamente
+significativos, pero no
+prácticamente significativos.
+X
+Valor p
+
+.0606
+.0606
+Región de rechazo
+Región de rechazo
+=
+= .005
+α
+_
+.01
+___
+α
+_
+.01
+___
+=
+= .005
+–2.58 –1.55
+2.58
+1.55
+Escala de z
+Un valor p es una manera de expresar la probabilidad de que H0 sea falsa. Pero, ¿cómo
+interpretar un valor p? Ya se mencionó que si el valor p es menor que el nivel de significancia,
+se rechaza H0; si es mayor que el nivel de significancia, no se la rechaza. Asimismo, si el valor
+p es muy grande, es probable que H0 sea verdadera. Si el valor p es pequeño, es probable que
+H0 no lo sea. El siguiente recuadro permite interpretar los valores p.
+INTERPRETACIÓN DE LA IMPORTANCIA DE LA EVIDENCIA EN CONTRA DE H0 Si el valor p es menor
+que
+a)
+0.10, hay cierta evidencia de que H0 no es verdadera.
+b)
+0.05, hay evidencia fuerte de que H0 no es verdadera.
+c)
+0.01, hay evidencia muy fuerte de que H0 no es verdadera.
+d)
+0.001, hay evidencia extremadamente fuerte de que H0 no es verdadera.

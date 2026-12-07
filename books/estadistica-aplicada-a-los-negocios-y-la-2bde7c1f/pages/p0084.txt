@@ -1,0 +1,48 @@
+3.2 La media poblacional
+que considera la comisión de todos los asociados de ventas. Otros ejemplos de media poblacional serían los siguientes:
+• El precio de cierre promedio de las acciones de Johnson & Johnson durante los últimos 5
+días es de $64.75.
+• La semana pasada, los seis soldadores del departamento de soldadura de Butts Welding,
+Inc., trabajaron, en promedio, 6.45 horas extras.
+• Caryn Tirsch inició el mes pasado un sitio web dedicado a la jardinería orgánica. La media
+aritmética de visitas a su sitio durante los 31 días de julio fue de 84.36.
+En el caso de los datos en bruto, que no han sido agrupados en una distribución de frecuencias, la media poblacional es la suma de todos los valores observados en la población
+dividida entre el número de valores de la población. Para determinar la media poblacional, aplique la siguiente fórmula:
+Suma de todos los valores observados en la población
+Media poblacional 
+Número de valores en la población
+En lugar de escribir las instrucciones completas para calcular la media poblacional (o cualquier otra medida), resulta más conveniente utilizar símbolos matemáticos adecuados. La
+media de una población con símbolos matemáticos es:
+OA2 Identificar y calcular la
+media aritmética.
+(3-1)
+  X
+N
+en la cual:
+
+representa la media poblacional; se trata de la letra minúscula griega mu.
+N
+es el número de valores en la población.
+X
+representa cualquier valor particular.
+∑
+es la letra mayúscula griega sigma e indica la operación de suma.
+∑X es la suma de X valores en la población.
+Cualquier característica medible de una población recibe el nombre de parámetro. La media
+de una población es un parámetro.
+PARÁMETRO Característica de una población.
+Ejemplo
+Hay 42 salidas en la I-75 que atraviesa el estado de Kentucky. A continuación aparece la lista
+de distancias entre salidas (en millas).
+¿Por qué esta información representa una población? ¿Cuál es la media aritmética de millas
+entre salidas?
+Solución
+Es una población porque se toma en cuenta a todas las salidas en Kentucky. Sume las distancias entre cada una de las 42 salidas. La distancia total es de 192 millas. Para determinar la
+media aritmética, divida este total entre 42. Así, la media aritmética es 4.57 millas, calculada
+mediante la operación 19242. De acuerdo con la fórmula (3-1):
+N  11  4  10  # # #  1
+  ©X
+ 192
+42  4.57
+¿Cómo interpretar el valor 4.57? Es el número típico de millas entre salidas. Como se ha
+tomado en cuenta a todas las salidas de Kentucky, este valor es un parámetro poblacional.

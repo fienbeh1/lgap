@@ -1,0 +1,67 @@
+la inflación, a diferencia de las inversiones tradicionales, cuyas tasas de interés nominales, aun siendo muy altas, pueden quedar por debajo de la tasa de inflación,
+generándose tasas reales negativas.
+Las udi iniciaron su cotización al día 4 de abril de 1995. Su valor ese día fue de
+$1.00 por cada udi. A partir de ese momento su valor se incrementa diariamente
+de acuerdo con la tasa de inflación. Este valor es oficial y lo publica todos los días el
+Banco de México en el Diario Oficial de la Federación.
+El Banco de México es el organismo encargado de calcular y publicar el valor en
+moneda nacional de las udi para cada día, conforme a lo siguiente: a más tardar el
+día 10 de cada mes se publicará el valor correspondiente a los días 11 a 25 de dicho
+mes, y a más tardar el día 25 de cada mes se publicará el valor correspondiente a los
+días 26 de ese mes al 10 del mes inmediato siguiente.
+La variación porcentual del valor de la udi del 10 al 25 de cada mes será igual a la
+variación del inpc en la segunda quincena del mes inmediato anterior. La variación
+del valor de la udi del 25 de un mes al 10 del mes inmediato siguiente será igual a
+la variación del inpc en la primera quincena del mes referido en primer término. La
+variación será uniforme a través de los días, para garantizar que quienes requieran
+hacer operaciones tengan un mínimo de certidumbre y un esquema de máxima facilidad para hacer los cálculos correspondientes.
+Invertir en instrumentos financieros en udi es bueno cuando la inflación es alta.
+En estos momentos de estabilidad económica quizá no convenga la inversión en udi,
+ya que la tasa real es muy pequeña o nula y sólo se compensa la inflación.
+Ejemplo 1
+Sandra invierte $280 000 en un instrumento denominado en unidades de inversión.
+El plazo es de 6 meses y la tasa de interés real es del 3% anual capitalizable cada mes.
+Si la inversión se efectuó el 10 de febrero del 2015, cuando la udi tenía un valor de
+5.279733 pesos, y el vencimiento fue el 10 de agosto del mismo año, cuando la udi
+valía 5.287887, calcule el monto de la inversión en pesos.
+Solución
+Valor en udi del capital invertido
+280 000
+5.279733
+53 032.98481
+udi
+El monto obtenido al invertir las udi es:
+udi
+⎠
+⎟⎟
+=
+F
+53 032.98481 1
+0.03
+53 833.46803
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Como la udi vale $5.287887 en la fecha de vencimiento de la inversión, entonces
+el monto en pesos es:
+F
+(53 833.46803)(5.287887)
+$284 665.30
+■
+Ejemplo 2
+Una persona adquiere hoy a crédito una computadora que cuesta $18 500 de contado
+y acuerda pagarla en 6 mensualidades vencidas, sin enganche. La operación se lleva
+a cabo a través de un crédito bancario pactado en udi con una tasa de interés real del
+10% anual capitalizable cada mes. Si en el momento en que se celebra la operación
+el valor de la udi es de $5.285094 y se supone una inflación mensual del 0.5%, calcule el
+pago mensual en pesos.
+Solución
+Valor de la deuda en udi 
+18 500
+5.285094
+3500.410778 udi
+Matemáticas financieras
+Matemáticas financieras

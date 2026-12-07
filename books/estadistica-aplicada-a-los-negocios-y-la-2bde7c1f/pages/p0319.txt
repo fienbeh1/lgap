@@ -1,0 +1,84 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+39. La calificación media SAT de estudiantes atletas de la División I es de 947, con una desviación
+estándar de 205. Si selecciona una muestra aleatoria de 60 estudiantes, ¿cuál es la probabilidad
+de que la media se encuentre por debajo de 900?
+40. Suponga que lanza un dado dos veces.
+a) ¿Cuántas muestras se pueden seleccionar?
+b) Enumere cada una de las muestras posibles y calcule la media.
+c) En una gráfica similar a la 8-1, compare la distribución muestral de la media con la distribución
+de la población.
+d ) Calcule la media y la desviación estándar de cada distribución y compárelas.
+41. La siguiente tabla contiene una lista de los 50 estados asignados con los números 0 a 49.
+Número
+Estado
+Número
+Estado
+Alabama
+Montana
+Alaska
+Nebraska
+Arizona
+Nevada
+Arkansas
+New Hampshire
+California
+New Jersey
+Colorado
+New Mexico
+Connecticut
+New York
+Delaware
+North Carolina
+Florida
+North Dakota
+Georgia
+Ohio
+Hawaii
+Oklahoma
+Idaho
+Oregon
+Illinois
+Pennsylvania
+Indiana
+Rhode Island
+Iowa
+South Carolina
+Kansas
+South Dakota
+Kentucky
+Tennessee
+Louisiana
+Texas
+Maine
+Utah
+Maryland
+Vermont
+Massachusetts
+Virginia
+Michigan
+Washington
+Minnesota
+West Virginia
+Mississippi
+Wisconsin
+Missouri
+Wyoming
+a) Usted pretende seleccionar una muestra de ocho elementos de la lista. Los números aleatorios
+seleccionados son 45, 15, 81, 09, 39, 43, 90, 26, 06, 45, 01 y 42. ¿Qué estados se incluyen en
+la muestra?
+b) Usted desea utilizar una muestra sistemática de cada sexto elemento y elige el dígito 02 como
+punto de partida. ¿Qué estados incluirá?
+42. Human Resource Consulting (HRC) lleva a cabo un sondeo con una muestra de 60 empresas con
+el fin de estudiar los costos del cuidado de la salud del cliente. Uno de los elementos que se estudia es el deducible anual que deben pagar los empleados. La Bureau of Labor estatal informa que
+la media de esta distribución es de $502, con una desviación estándar de $100.
+a) Calcule el error estándar de la media muestral de HRC.
+b) ¿Cuál es la probabilidad de que HRC encuentre una media muestral entre $477 y $527?
+c) Calcule la probabilidad de que la media muestral oscile entre $492 y $512.
+d ) ¿Cuál es la probabilidad de que la media muestral sea superior a $550?
+43. La década pasada, el número medio de miembros de la Information Systems Security Association,
+que tenían experiencia en ataques por negación de servicios cada año es de 510, con una desviación estándar de 14.28 ataques. Suponga que nada cambia en este ambiente.
+a) ¿Cuál es la probabilidad de que este grupo sufra un promedio de más de 600 ataques los próximos 10 años?
+b) Calcule la probabilidad de que experimenten un promedio de entre 500 y 600 ataques durante
+los próximos 10 años.
+c) ¿Cuál es la probabilidad de que experimenten un promedio de menos de 500 ataques durante
+los próximos 10 años?

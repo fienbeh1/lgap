@@ -1,0 +1,48 @@
+Qué es el comportamiento organizacional CAPÍTULO 1
+los datos reunidos en las transacciones realizadas en las tiendas. Esto les permitió crear
+las estrategias de marketing más personalizadas de la historia. La industria de la venta de
+libros es un caso especial: antes de las ventas en línea, las librerías tradicionales podían
+reunir datos sobre las ventas de libros tan sólo para hacer proyecciones acerca de los
+intereses y las tendencias de los clientes. Con el surgimiento de Amazon, de pronto era
+posible obtener una amplia gama de información sobre las preferencias de los clientes:
+qué mercancía compraban, qué productos observaban, de qué manera navegaban en
+el sitio y qué factores los influían (como promociones, reseñas y presentación de la
+página). Entonces, el desafío para Amazon fue identificar cuáles estadísticas eran persistentes, las cuales producían resultados relativamente constantes al paso del tiempo, y
+predictivas, es decir, las que mostraban causalidad de manera constante entre ciertos
+datos y resultados. La compañía utilizó esas estadísticas para desarrollar algoritmos con
+la finalidad de predecir cuáles libros elegirían los clientes para leer a continuación.
+Después, Amazon podría basar sus decisiones de compras de mayoreo en la retroalimentación proporcionada por los clientes, tanto a través de los métodos pasivos de elección
+como mediante la solicitud de recomendaciones de los nuevos títulos.
+Uso actual Sin importar cuántos terabytes de datos puedan recopilar las empresas ni
+de cuántas fuentes los obtengan, algunas de las razones para los análisis de datos son
+las siguientes: predecir cualquier evento, desde la compra de un libro hasta la falla de
+un traje espacial; detectar la cantidad de riesgo en la que se incurre en un momento
+dado, desde el riesgo de un incendio hasta el incumplimiento de un préstamo; y prevenir catástrofes grandes y pequeñas, desde el accidente de un avión hasta el exceso de
+inventario de productos.22 Con el uso de datos masivos, el contratista estadounidense
+de defensa BAE Systems se protege de ataques cibernéticos; Bank of the West de San
+Francisco utiliza datos de clientes para crear sistemas de fijación de precios escalonados; y Graze.com de Londres analiza las preferencias de los clientes, para seleccionar
+las muestras de bocadillos que envía con sus pedidos.23
+Naturalmente, compañías de tecnología como Google y Facebook han utilizado datos
+masivos, ya que dependen de la publicidad para obtener ganancias, de manera que necesitan predecir el comportamiento de los usuarios. Empresas como Netflix y Uber también
+utilizan datos masivos para predecir dónde y cuándo los clientes querrán utilizar sus servicios virtuales, aunque sus utilidades provienen de las personas suscritas a sus servicios. Para
+establecer las primas para sus clientes, las compañías aseguradoras predicen el comportamiento de aquéllos para evaluar riesgos, como la posibilidad de que ocurran accidentes
+de tránsito. Incluso museos como el Solomon R. Guggenheim Museum de Nueva York,
+el Dallas Museum of Art y el Minneapolis Institute of Arts analizan datos de transmisores,
+kioscos y encuestas para atender a los visitantes que pagan sus entradas.24
+Detallistas en línea como eBay y Amazon, que comercializan productos tangibles a
+través de plataformas digitales, también utilizan los datos masivos para predecir cuáles productos venderán más. En el caso de organizaciones como Nielson Holdings, que miden
+las audiencias de radio y televisión, los productos que venden son resultado de los análisis
+de datos. Incluso otras organizaciones recopilan datos masivos, aunque no los utilizan de
+manera directa. A menudo se trata de compañías que no realizan sus principales negocios
+en línea. Kroger, una cadena de abarroterías estadounidense, recopila información electrónicamente de 55 millones de clientes que poseen tarjetas de lealtad, y vende los datos
+a los proveedores que ofrecen sus artículos en los anaqueles de Kroger.25 En ocasiones,
+incluso compañías de tecnología simplemente venden sus datos: Twitter vende 500 millones de tweets por día a cuatro empresas de asimilación de datos.26
+Nuevas tendencias Mientras que la accesibilidad a los datos incrementa las habilidades
+de la organización para predecir las tendencias del comportamiento humano, el uso de
+los datos masivos para comprender, ayudar y administrar a las personas es relativamente
+nuevo, aunque prometedor. De hecho, un estudio realizado con 10,000 trabajadores en
+China, Alemania, India, Reino Unido y Estados Unidos reveló que los empleados esperan
+que la siguiente transformación en la forma como labora el personal dependerá más de
+los avances tecnológicos que de cualquier otro factor, como los cambios demográficos.27
+La buena noticia para el futuro de los negocios es que los investigadores, los medios
+de comunicación y los líderes de las empresas han identificado el potencial de la administración y la toma de decisiones impulsadas por los datos.

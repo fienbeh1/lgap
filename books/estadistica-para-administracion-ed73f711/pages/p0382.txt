@@ -1,0 +1,43 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Como puede observarse en la figura 9.8, el valor de la ordenada al origen es de cuatro (a 5 4),
+que es el punto (0,4) de intersección con la recta del eje de las ordenadas (Y).
+A continuación deberá calcularse la pendiente de la línea recta, seleccionando los puntos (2,7)
+y (6,13), y al sustituir los valores en la ecuación (9.3) se tiene:
+b
+Después de calcular los valores de la ordenada al origen (a) y la pendiente (b), para conocer la
+ecuación de la línea se sustituyen en la ecuación (9.2).
+5 1
+y
+x
+Si se conoce la ecuación de la línea recta y se selecciona cualesquier valor de x, se tendrá un
+valor en y.
+Por ejemplo, si se selecciona el valor de x 5 5 y este se sustituye en la ecuación de la línea, se
+tiene:
+5 1
+2 (5)
+y
+Este resultado se interpreta de la siguiente forma: cuando x 5 5, el valor de y 5 23
+var la figura 9.6 se advierte que estas dos coordenadas (x, y) están sobre la recta encontrada.
+2 . Al obserAnálisis de regresión con el método de mínimos cuadrados
+Imagine si los problemas que se presentaran fueran como el caso analizado, donde todos los puntos caen sobre la línea. No existiría ninguna dificultad y todo sería ideal, pero sabemos que eso no
+sucede, y se presentan casos donde se tiene una nube de puntos que no describen con claridad la
+línea recta (figura 9.9a)) o no caen sobre ella (figura 9.9b) y 9.9c)); por tanto, deberá analizarse
+cómo calcular una ecuación de línea recta y trazarla en medio del conjunto de puntos en el diagrama de dispersión.
+Existe una manera de darle solución a este problema, la cual consiste en encontrar la línea
+recta que minimice las distancias entre los datos (nube de puntos) y la recta; es decir, la línea recta
+de mejor ajuste. Lo anterior se consigue mediante el método matemático denominado regresión de
+mínimos cuadrados, método de ajuste desarrollado en el siglo XIX debido a los trabajos de Laplace en Francia y C. F. Gauss en Alemania.
+Dispersión (sin relación)
+a)
+y
+x
+Recta inversa con poca dispersión
+Recta directa con poca dispersión
+b)
+c)
+y
+y
+x
+x
+F Figura 9.9 Relación posible entre el eje x y y, con la línea de mejor
+ajuste.

@@ -1,0 +1,23 @@
+&QƥB@R
+F
+Figura 1.26
+6. En el cuarto paso del asistente, se debe indicar si se desea que el gráfico se agregue como un
+objeto en la misma hoja electrónica, o bien, en otra hoja nueva. En este momento se oprime
+“Finalizar”, y con ello se obtiene un polígono de frecuencias.
+Ojivas
+La ojiva es un polígono abierto en el extremo superior, que se construye para una frecuencia acumulada o para una frecuencia acumulada relativa, o bien, para la frecuencia acumulada relativa
+expresada en porcentaje (ojiva porcentual).
+La ojiva se obtiene al unir por segmentos de recta, los puntos situados a una altura igual a la
+frecuencia acumulada o la frecuencia acumulada relativa de cada clase (eje Y ) con los límites
+reales superiores de estas (eje X ). Para llevar a cabo su construcción, se requiere crear un primer
+intervalo ficticio (o falso) con frecuencia acumulada cero. Este gráfico nos permite analizar cuántas observaciones están por debajo de un determinado valor.
+Con los datos del cuadro 1.34 se construyen la ojiva (frecuencia acumulada) y la ojiva porcentual (frecuencia acumulada relativa por cien), como se muestra en las figuras 1.27 y 1.28, respectivamente.
+Para construir la ojiva con la frecuencia acumulada (figura 1.27), se debe crear un intervalo
+ficticio inicial (4.15 – 4.95) cuya frecuencia acumulada es cero, por lo que debajo del límite real
+superior (4.95) del intervalo ficticio no hay acumulada ninguna calificación de los alumnos del
+examen propedéutico para la maestría en Administración. Debajo del segundo límite real superior (5.75) hay acumuladas tres calificaciones de alumnos; debajo del tercer límite real superior
+(6.55) hay acumuladas siete; debajo del cuarto límite real superior (7.35) hay 15; y, así sucesivamente, hasta el último intervalo debajo del cual se acumulan las 27 calificaciones.
+La interpretación de estos gráficos es simple y muy útil; por ejemplo, de la ojiva (figura 1.27)
+puede observarse que 15 alumnos obtuvieron una calificación inferior o igual que 7.35. Con la
+ojiva de la figura 1.28 se interpreta que 56% de los alumnos del curso propedéutico para la maestría en Administración obtuvo resultados inferiores o iguales que 7.35 y solo tres de ellos, 11% de
+los alumnos del examen propedéutico, obtuvieron una calificación inferior o igual a 5.75.

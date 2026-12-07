@@ -1,0 +1,21 @@
+CAPÍTULO 16 Series de tiempo y proyección
+¿Cuántas mecedoras más se venderán si los gastos en publicidad aumentan $1 000 000?
+Debe tener cuidado con las unidades de los datos. Las ventas están en miles de mecedoras,
+y el gasto en publicidad, en millones de dólares. La ecuación de regresión es:
+Yˆ  43.80  35.950X
+Esta ecuación indica que un aumento de 1 en X dará como resultado un aumento de 35.95 en
+Y. En consecuencia, un aumento de $1 000 000 en publicidad aumentará las ventas en 35 950
+mecedoras. En otras palabras, costará $27.82 en gastos publicitarios adicionales vender una
+mecedora, lo cual se determina por $1 000 000/35 950.
+¿Qué sucede con el problema potencial de autocorrelación? Muchos paquetes de software, como Minitab, calcularán el valor de la prueba de Durbin-Watson y darán salida a los
+resultados. Para comprender la naturaleza de la prueba y ver los detalles de la fórmula (16-4),
+se utiliza una hoja de cálculo de Excel.
+-
+Para investigar la posibilidad de autocorrelación es necesario determinar los residuos de cada
+observación, encontrar los valores ajustados, es decir, , en cada uno de los 20 meses. Esta
+información aparece en la cuarta columna, la D. Luego se encuentra el residuo, que es la diferencia entre el valor real y los valores ajustados. Por lo tanto, en el primer mes:
+Yˆ
+Yˆ  43.80  35.950X  43.80  35.950(5.5)  153.925
+e1  Y1  Yˆ1  153  153.925  0.925
+El residuo, reportado en la columna E, es un poco diferente debido al redondeo del software.
+Observe en particular la serie de cinco residuos negativos en las filas 9 a 13. En la columna F

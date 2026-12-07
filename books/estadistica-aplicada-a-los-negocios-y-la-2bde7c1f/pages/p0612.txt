@@ -1,0 +1,87 @@
+15.8 Índices para propósitos especiales
+Cantidad
+Cantidad
+producida
+producida
+en 1995
+en 2009
+Precio
+(millones
+Precio
+(millones
+Grano
+en 1995
+de bushels)
+en 2009
+de bushels)
+Avena
+$1.52
+$5.95
+Trigo
+2.10
+9.80
+Maíz
+1.48
+6.00
+Cebada
+3.05
+3.29
+Con 1995 como periodo base, encuentre el índice de valores de los granos que se produjeron en
+agosto de 2009.
+10. Johnson Wholesale Company fabrica productos diversos. Los precios y las cantidades que produjo en abril de 1994 y abril de 2009 son:
+Cantidad
+Cantidad
+Precio
+Precio
+producida
+producida
+Producto
+en 1994
+en 2009
+en 1994
+en 2009
+Motor pequeño (pieza)
+$23.60
+$28.80
+1 760
+4 259
+Compuesto depurador (galón)
+2.96
+3.08
+86 450
+62 949
+Clavos (libra)
+0.40
+0.48
+9 460
+22 370
+Con abril de 1994 como periodo base, encuentre el índice de valores de los artículos producidos
+en abril de 2009.
+15.8 Índices para propósitos especiales
+Muchos índices importantes se elaboran y publican por organizaciones privadas. J.D. Power
+& Associates realiza encuestas entre compradores de automóviles para determinar la satisfacción de los clientes con sus vehículos después de un año de poseerlo. Este índice especial se
+denomina Índice de Satisfacción del Consumidor. Con frecuencia, instituciones financieras,
+compañías de servicios y centros de investigación de universidades elaboran índices sobre el
+empleo, jornadas laborales y salarios, y ventas al menudeo de las regiones donde se ubican.
+Muchas asociaciones comerciales elaboran índices de precios y cantidades vitales de su área
+particular de interés. ¿Cómo se elaboran estos índices especiales? Un ejemplo, simplificado,
+por supuesto, ayudará a explicar algunos detalles.
+Ejemplo
+La Seattle Chamber of Commerce desea elaborar una medida de la actividad de negocios
+general de la zona noroeste de Estados Unidos. Con este fin, al director de desarrollo económico se le asignó desarrollar un Índice General de Actividades de Negocios del Noroeste.
+Solución
+Después de muchas ideas e investigaciones, el director llegó a la conclusión de que se deben
+considerar cuatro factores: las ventas en tiendas departamentales de la región (que se reportan en millones de dólares), el índice de empleo regional (que tiene como base el año 2000 y lo
+reporta el estado de Washington), los embarques en transportes de carga (reportados en millones) y las exportaciones del muelle de Seattle (reportadas en miles de toneladas). En la tabla
+15-5 se reporta información reciente sobre estas variables.
+TABLA 15-5 Datos para calcular el Índice General de Actividades de Negocios del Noroeste
+Ventas
+Embarques
+de tiendas
+Índice
+en transporte
+Año
+departamentales
+de empleo
+de carga
+Exportaciones

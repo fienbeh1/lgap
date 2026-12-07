@@ -1,0 +1,18 @@
+1.13.9 Cuando la demanda está en
+función del precio de otro bien.
+D𝑥𝑥= f (P𝑦𝑦) ceteris paribus (CP)
+ΔD𝑥𝑥 / ΔP𝑦𝑦 > 0, significa que:
+Si el P𝑦𝑦 ↑ CP → D𝑥𝑥↑ (la
+curva
+de
+demanda se traslada a la derecha).
+Si la P𝑦𝑦 ↓ CP → D𝑥𝑥↓ (la curva de
+demanda se traslada a la izquierda). Si
+este es el caso, entonces el bien (X) y
+(Y) son sustitutos.
+Figura 1.27 Muestra los cambios en la demanda del bien
+(X) cuando cambia la renta real, manteniéndose constante
+el precio. Al aumentar la renta de 50 a 80 soles la
+demanda disminuye de 10 a 6 unidades, presentándose
+traslados de la curva de demanda del punto (A) al punto
+(C); de igual modo, cuando disminuye la renta.

@@ -1,0 +1,45 @@
+Ejemplo 2.3
+El precio de lista de una calculadora financiera es de $1900. Si una tienda la vende con
+un descuento del 18.5%, ¿cuál es el precio final de la calculadora?
+Solución
+Descuento  18.5% de 1900  (0.185) (1900)  $351.50
+Precio final  $1900  $351.50  $1548.50
+■
+Ejemplo 2.4
+¿Cuál será la cantidad total a pagar por la calculadora del ejemplo anterior si al precio
+final se le debe sumar el impuesto al valor agregado (iva)?
+Solución
+Actualmente, la tasa general del iva es del 16% del precio final de un bien o servicio.
+Por lo tanto,
+iva  16% de 1548.50  (0.16) (1548.50)  $247.76
+Cantidad total a pagar por la calculadora  1548.50  247.76  $1796.26
+■
+El iva (impuesto al valor
+agregado) es un impuesto
+al consumo inventado por
+el francés Maurice Lauré en
+1954. Actualmente, en México se cobra una tasa general
+de iva del 16%.
+Ejemplo 2.5
+¿Qué porcentaje de 2500 es 900?
+Solución
+En este caso, 2500 es la base y 900 es el producto. Sea x el porcentaje buscado expresado en forma decimal; es decir, el porcentaje dividido entre 100. Como x% de 2500 debe
+ser igual a 900, entonces es posible formar la siguiente ecuación:
+Por lo tanto,
+Ejemplo 2.6
+(x)(2500)  900
+x
+0.36
+36%
+■
+Según una nota periodística, en la Zona Metropolitana de Guadalajara el número de
+automóviles particulares pasó de 720 713 unidades en el 2001 a 1 782 030 en el 2012.
+Calcule el porcentaje de incremento.
+Solución
+El incremento en el número de automóviles fue de 1 782 030  720 713  1 061 317. Si
+x es el porcentaje de aumento expresado en forma decimal, entonces x% de 720 713
+debe ser igual al incremento; esto es:
+x
+( )(720 713)
+1 061 317
+Porcentaje y sus aplicaciones

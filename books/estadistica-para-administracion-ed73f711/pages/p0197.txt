@@ -1,0 +1,45 @@
+Leyes de la probabilidad
+Al calcular la probabilidad de uno de los sucesos (de uno y solo de uno), su probabilidad debe
+ser mayor que 0, pero nunca igual que 1.
+Propiedades:
+a)	Ci y Cj 5 f para toda i Z j
+b)	xj
+i 5 1 Ci 5 S
+c) P(Ci) . 0 para toda i 5 1, 2, ..., j
+C1
+A C
+y
+A
+C 4
+A C
+y
+C 2
+A C
+y
+y
+A
+C 5
+C 5
+C 3
+A C
+y
+y
+A
+C6
+C6
+F
+Figura 3.2
+Ahora se asocia un suceso A con respecto al espacio muestral S y este se encuentra dividido en
+C1, C2, ..., Cj sucesos. El tamaño del suceso A asociado con el espacio muestral se escribe de la
+forma siguiente:
+A 5 (A y C1) x (A y C2) x … x (A y Cj )
+(3.1)
+Puede darse el caso de que algunos de los sucesos sean imposibles, lo que invalidaría la expresión anterior.
+Para conocer la probabilidad de A, a partir de la ecuación (3.1), se plantea de la siguiente manera:
+A 5 P(A y C1) x P(A y C2) x … x P(A y Cj )
+(3.1a)
+Como los sucesos son mutuamente excluyentes entre sí, se realiza la adición de todos los sucesos, quedando de la forma siguiente:
+P(A) 5 P(A y C1) 1 P(A y C2) 1 … 1 P(A y Cj )
+(3.2)
+Cada uno de los P(A y Ci ) es la probabilidad de ocurrencia conjunta de sucesos. La ecuación
+(3.2) puede representarse utilizando la probabilidad condicional, ya que la partición del espacio

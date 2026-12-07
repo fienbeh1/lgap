@@ -1,0 +1,32 @@
+14.4 Inferencias en la regresión lineal múltiple
+dos de la regresión dividida entre sus grados de libertad, k. El denominador es la suma de los
+cuadrados del error dividida entre sus grados de libertad, n  (k  1). La fórmula es:
+(14-5)
+F 
+SSR k
+SSE [n  (k  1)]
+A partir de la tabla ANOVA, el estadístico F es:
+F 
+SSR k
+SSE[n  (k  1)]  MSR
+MSE  21.90
+Recuerde que el estadístico F prueba la hipótesis nula básica de que dos varianzas o, en
+este caso, dos medias cuadradas, son iguales. Recuerde también que siempre ponemos a la
+mayor de las varianzas en el numerador. En nuestra prueba de hipótesis global de regresión
+múltiple, rechazaremos la hipótesis nula, H0, de que todos los coeficientes de regresión son
+cero cuando la media cuadrada de la regresión es mayor en comparación con la media cuadrada del residuo. Si esto es cierto, el estadístico F será relativamente grande, y estará en la
+cola de la extrema derecha de la distribución F; el valor p será pequeño, esto es, menor que
+nuestra elección de nivel de significancia de 0.05. Por ello, rechazaremos la hipótesis nula.
+Como con otros métodos de prueba de hipótesis, la regla de decisión puede basarse en
+cualquiera de dos procedimientos: 1) comparar el estadístico de prueba con un valor crítico,
+o 2) calcular un valor p basado en el estadístico de prueba y comparando el valor p con el nivel
+de significancia. Utilizando el método del valor crítico, se calcula primero el valor crítico de F
+que requiere tres piezas de información: 1) el numerador grados de libertad, 2) el denominador grados de libertad, y 3) el nivel de significancia. Los grados de libertad para el numerador
+y el denominador se determinan en la siguiente tabla ANOVA en Excel. La captura de pantalla
+de la tabla ANOVA se resalta en color verde. El número superior en la columna identificada “gl”
+es 3, para indicar que hay tres grados de libertad en el numerador. Este valor corresponde
+al número de variables independientes. El número a la mitad de la columna “gl” (16) indica
+que hay 16 grados de libertad en el denominador. El número 16 se determina por medio de
+n  (k  1)  20  (3  1)  16.
+El valor crítico de F se encuentra en el apéndice B.4. Utilice la tabla con el nivel de significancia 0.05, al moverse por renglones a 3 grados de libertad en el numerador, y luego hacia
+abajo a 16 grados de libertad en el denominador se lee el valor crítico. Éste es 3.24. Las regiones de rechazo y aceptación de H0 se muestran en el siguiente diagrama.

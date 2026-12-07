@@ -1,0 +1,52 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Ejercicios
+21. Remítase al ejercicio 5. La ecuación de regresión es
+, el tamaño de la
+muestra es 8, y el error estándar de la pendiente es 0.22. Aplique el nivel de significancia
+0.05. ¿Podemos concluir que la pendiente de la recta de regresión es menor a cero?
+22. Refiérase al ejercicio 6. La ecuación de regresión es
+, el tamaño de la
+muestra es 12, y el error estándar de la pendiente es 0.23. Aplique el nivel de significancia
+0.05. ¿Podemos concluir que la pendiente de la recta de regresión es menor a cero?
+23. Remítase al ejercicio 17. La ecuación de regresión es
+, el tamaño de la muestra es 12, y el error estándar de la pendiente es 0.03. Aplique el nivel de significancia 0.05.
+¿Podemos concluir que la pendiente de la recta de regresión es distinta a cero?
+Yˆ  29.29  0.96X
+Yˆ  11.18  0.49X
+Yˆ  1.85  .08X
+24. Refiérase al ejercicio 18. La ecuación de regresión es
+, el tamaño de la
+muestra es 9, y el error estándar de la pendiente es 0.0032. Aplique el nivel de significancia
+0.05. ¿Podemos concluir que la pendiente de la recta de regresión es menor a cero?
+Yˆ  9.9198  0.00039X
+13.7 Evaluación de la capacidad
+predictora de una ecuación de regresión
+Error estándar de estimación
+Los resultados del análisis de regresión de Copier Sales of America muestran una relación significativa entre el número de llamadas de ventas y el número de ventas que se concretó. Al
+sustituir el nombre de las variables en la ecuación, ésta puede ser escrita como:
+OA6 Evaluar una ecuación
+de regresión para predecir la
+variable dependiente.
+Número de copiadoras vendidas  18.9476  1.1842 (Número de llamadas de ventas)
+La ecuación puede ser usada para estimar el número de copiadoras vendidas por cada
+“número de llamadas de ventas” dentro del rango de los datos. Por ejemplo, si el número de
+llamadas de ventas es 30, se puede predecir el número de copiadoras vendidas. Es 54.4736,
+determinado por 18.9476  1.1842(30). Sin embargo, los datos muestran dos representantes
+con ventas de 60 y 70 copiadoras. ¿La ecuación de regresión es un buen predictor del
+“Número de copiadoras vendidas”?
+En realidad, el pronóstico perfecto, que implica encontrar el resultado exacto, es imposible en economía y negocios. Por ejemplo, los ingresos anuales de las ventas de gasolina (Y)
+con base en el número de registros de automóviles (X) desde una cierta fecha, sin duda que
+se podrían calcular con cierta precisión, pero el pronóstico no sería exacto hasta el dólar
+más cercano, o tal vez ni siquiera hasta los miles de dólares más cercanos. Incluso, en ocasiones, los pronósticos de resistencia a la tensión de varillas de acero con base en los diámetros exteriores de las varillas son inexactos debido a ligeras diferencias en la composición del
+acero.
+Por ello, es necesario contar con una medida para describir cuán preciso es el pronóstico de Y con base en X, o a la inversa, qué tan inexacta puede ser la estimación. Esta medida
+se denomina error estándar de estimación. El error estándar del estimado está simbolizado
+por
+. El subíndice
+se interpreta como el error estándar de y para un valor dado de x.
+Es el mismo concepto que el de la desviación estándar que se analizó en el capítulo 3. La desviación estándar mide la dispersión respecto de la media. El error estándar de estimación mide
+la dispersión respecto de la recta de regresión.
+y # x
+sy # x
+ERROR ESTÁNDAR DE ESTIMACIÓN Medida de la dispersión de los valores observados respecto
+de la recta de regresión para un valor dado de X.

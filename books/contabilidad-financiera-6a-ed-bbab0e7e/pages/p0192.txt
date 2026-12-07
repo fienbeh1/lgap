@@ -1,0 +1,43 @@
+Apéndice 5.1
+18. Debido a la gran actividad que ha tenido Compunet, S.A., el 25 de octubre se compró a crédito
+equipo computacional adicional para brindar una mejor atención a los clientes. El total de la factura
+asciende a $18 500 y se pagará a 30 días.
+19. El día 26 un empleado de Compunet, S.A., pidió un préstamo de $5 000, los cuales le fueron prestados con el cheque 4032 y que deberá pagar en un plazo de 15 días.
+20. El día 30 se realizó el pago fi nal de las computadoras adquiridas el 10 de octubre; para cubrir dicho
+pago se expidió el cheque número 4033.
+21. Se facturó y cobró el servicio brindado a Delicatessen el 22 de octubre.
+22. El día 30 se declararon y pagaron dividendos a los socios por un total de $12 000 con el cheque
+número 4034.
+23. Para el mes siguiente se tendrá que pagar por concepto de impuesto sobre la renta un total de
+$15 000.
+Módulo 1: registro de transacciones
+Análisis de la información
+A continuación se presenta el análisis detallado de cada una de las transacciones presentadas anteriormente.
+Transacción 1
+Activo: en la cuenta de Bancos, ya que se realizó la apertura de una cuenta bancaria; por tanto, se
+debe hacer un cargo por $300 000 (4 socios * 75 000) para aumentar el activo.
+Capital: la cuenta de Capital social aumenta por $300 000 con la contribución de los tres socios; por
+lo tanto, se debe hacer un abono para aumentar el capital.
+Transacción 2
+Activo: disminuye la cuenta de Bancos porque se realizó un pago, lo cual disminuye el saldo de la
+cuenta de cheques; por tanto, se debe realizar un abono por $30 000.
+Activo: aumenta en la cuenta de Seguro pagado por anticipado ya que la renta aún no se ha utilizado,
+lo cual representa un activo; por tanto, se debe realizar un cargo por $30 000.
+Transacción 3
+Activo: disminuye la cuenta de Bancos porque se realizó un pago, lo cual disminuye el saldo de la
+cuenta de cheques; por tanto, se debe realizar un abono por $26 200.
+Activo: aumenta la cuenta de Mobiliario y equipo de ofi cina, la cual es una cuenta de activo que
+deberá cargarse por $21 000.
+Activo: aumenta la cuenta de Accesorios de ofi cina por la compra de artículos de papelería y consumibles; se deberá hacer un cargo de $5 200.
+Transacción 4
+Activo: aumenta por la compra del equipo de cómputo, se deberá registrar un cargo a dicha cuenta
+por $23 000.
+Pasivo: una parte de la compra se acordó pagar en 20 días, por lo que es considerada una venta a
+crédito, lo cual para Compunet es una obligación de pago que se deberá registrar como un pasivo,
+para ello la cuenta de Proveedores se deberá aumentar con un abono de $11 500.
+Activo: disminuye la cuenta de Bancos por la parte que se pagó de contado y se debe realizar un
+abono por $11 500.
+Transacción 5
+Activo: aumenta debido a que el vehículo representa un activo para la empresa, por ello debe realizarse un cargo por $80 000 a la cuenta de Equipo de transporte.
+Activo: disminuye la cuenta de Bancos porque una parte de esta compra se realizó mediante un pago
+con la cuenta de cheques; por lo que se debe realizar un abono por $28 000.

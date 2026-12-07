@@ -1,0 +1,43 @@
+12.5 La prueba ANOVA
+Autoevaluación 12-2
+Citrus Clean es un nuevo limpiador multiusos a prueba en el mercado, del cual se han colocado
+exhibidores en tres lugares distintos dentro de varios supermercados. A continuación se reporta la
+cantidad de botellas de 12 onzas que se vendieron en cada lugar del supermercado.
+Cerca del pan
+Cerca de la cerveza
+Cerca de otros limpiadores
+A un nivel de significancia de 0.05, ¿hay alguna diferencia entre los promedios de botellas que se
+vendieron en los tres lugares?
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la regla de decisión?
+c)
+Calcule los valores de SS total, SST y SSE.
+d)
+Elabore una tabla ANOVA.
+e)
+¿Cuál es su decisión respecto de la hipótesis nula?
+Ejercicios
+7.
+La siguiente es información muestral. Verifique la hipótesis de que las medias de tratamiento son
+iguales. Utilice el nivel de significancia de 0.05.
+Tratamiento 1
+Tratamiento 2
+Tratamiento 3
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión?
+c) Calcule los valores SST, SSE y SS total.
+d) Elabore una tabla ANOVA.
+e) Declare su decisión respecto de la hipótesis nula.
+8.
+La siguiente es información muestral. Verifique la hipótesis con un nivel de significancia de 0.05 de
+que las medias de tratamiento son iguales.
+Tratamiento 1
+Tratamiento 2
+Tratamiento 3
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión?
+c) Calcule SST, SSE y SS total.
+d) Elabore una tabla ANOVA.
+e) Declare su decisión respecto de la hipótesis nula.

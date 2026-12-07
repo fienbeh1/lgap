@@ -1,0 +1,27 @@
+12.7 Análisis de la varianza de dos vías
+A un nivel de significancia de 0.05, ¿hay alguna diferencia entre los tiempos de recorrido
+medios a lo largo de las cuatro rutas? Si elimina el efecto de los conductores, ¿hay alguna diferencia entre los tiempos de recorrido medios?
+Solución
+Para iniciar, realice una prueba de hipótesis con ANOVA de una vía. Es decir, sólo considere las
+cuatro rutas. Con esta condición, la variación entre los tiempos del recorrido se debe a los tratamientos o es aleatoria. La hipótesis nula y la alternativa para comparar los tiempos de recorrido medios por las cuatro rutas son:
+H0: 1  2  3  4
+H1: No todas las medias de tratamiento son iguales.
+Hay cuatro rutas, por lo cual los grados de libertad del numerador son k  1  4  1  3. Hay
+20 observaciones. Por consiguiente, los grados de libertad del denominador son n  k  20 
+4  16. Del apéndice B.4, con el nivel de significancia de 0.05, el valor crítico de F es 3.24. La
+regla de decisión es rechazar la hipótesis nula si el valor calculado de F es mayor que 3.24.
+Para realizar los cálculos emplee Excel. El valor calculado de F es 2.482, por lo que la decisión es no rechazar la hipótesis nula. Concluye que no hay una diferencia entre los tiempos de
+recorrido medios a lo largo de las cuatro rutas. No hay una razón para seleccionar una de las
+rutas como más rápida que las demás.
+Tratamientos
+(Ruta)
+Error
+De la captura de pantalla de Excel anterior, los tiempos de recorrido medios a lo largo de
+las rutas fueron: 20.6 minutos por la carretera 6, 21.4 minutos por la West End, 25.4 minutos
+por Hickory Street y 23.8 minutos por la ruta 59. Se concluye que es razonable atribuir estas
+diferencias a la casualidad. De la tabla ANOVA se observa que: SST es 72.8, SSE es 156.4 y
+SS total es 229.2.
+En el ejemplo anterior se consideró la variación debida a los tratamientos (rutas) y se tomó
+toda variación restante como aleatoria. Si se pudiera considerar el efecto de los diversos conductores, se podría reducir el término SSE, lo cual generaría un valor mayor de F. A la segunda variable de tratamiento, en este caso los conductores, se le conoce como variable de bloqueo.
+VARIABLE DE BLOQUEO Una segunda variable de tratamiento que, cuando se incluye en el
+análisis ANOVA, tendrá el efecto de reducir el término SSE.

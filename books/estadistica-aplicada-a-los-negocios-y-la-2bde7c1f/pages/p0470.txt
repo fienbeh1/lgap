@@ -1,0 +1,29 @@
+Ejercicios del capítulo
+Goust
+Jet Red
+Cloudtran
+a) Utilice el nivel de significancia de 0.05 y el proceso de prueba de hipótesis de cinco pasos para
+comprobar si existen diferencias entre los tiempos medios de vuelo de las tres aerolíneas.
+b) Desarrolle un intervalo de confianza de 95% para la diferencia entre las medias entre Goust y
+Cloudtran.
+31. La ciudad de Maumee comprende cuatro distritos. Andy North, jefe de la policía, desea determinar si hay una diferencia entre los números medios de delitos cometidos en los cuatro distritos.
+Para esto registra el número de delitos reportados en cada distrito durante seis días. Con un nivel
+de significancia de 0.05, ¿el jefe de la policía puede concluir que hay una diferencia entre los
+números medios de delitos?
+Número de delitos
+Rec Center
+Key Street
+Monclova
+Whitehouse
+32. En un estudio del efecto de los comerciales de televisión sobre los niños de 12 años se midió el
+tiempo de su atención, en segundos. Los comerciales fueron de ropa, alimentos y juguetes. Con
+un nivel de significancia de 0.05, ¿hay alguna diferencia entre los lapsos de atención promedio de
+los niños con respecto a los diversos comerciales? ¿Existen diferencias significativas entre pares
+de promedios? ¿Recomendaría dejar de transmitir uno de los tres tipos de comerciales?
+Ropa
+Alimentos
+Juguetes
+33. Cuando únicamente se implican dos tratamientos, ANOVA y la prueba t de Student (capítulo 11)
+dan como resultado las mismas conclusiones. De igual forma, t2  F. Como ejemplo, suponga que
+se dividió al azar a 14 estudiantes en dos grupos, uno de 6 estudiantes y el otro de 8. A un grupo se
+le educó con una combinación de lectura y enseñanza programada, y al otro, con una combina-

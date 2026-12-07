@@ -1,0 +1,51 @@
+20.3 Un caso que supone la toma de decisiones en condiciones de incertidumbre
+Ejercicios
+3.
+Consulte el ejercicio 1. Elabore una tabla de pérdida de oportunidad. Determine la pérdida de oportunidad de cada decisión.
+4.
+Consulte el ejercicio 2, referente a Wilhelms Cola Company. Elabore una tabla de pérdida de oportunidad y determine la pérdida de oportunidad de cada decisión.
+Pérdida de oportunidad esperada
+Las pérdidas de oportunidad de la tabla 20-4 pasan por alto la experiencia histórica de los
+movimientos del mercado. Recuerde que la probabilidad de un mercado al alza es 0.60, y la
+de un mercado a la baja, 0.40. Estas probabilidades y las pérdidas de oportunidad se combinan para determinar la pérdida de oportunidad esperada. En la tabla 20-5 se presentan los
+cálculos de la decisión de comprar acciones de Rim Homes. La pérdida de oportunidad esperada es de $140.
+Si interpreta lo anterior, la pérdida de oportunidad esperada de $140 significa, en el largo
+plazo, que el inversionista perdería la oportunidad de obtener una ganancia adicional de $140
+por comprar acciones de Rim Homes. Incurriría en esta pérdida esperada debido a que no predijo con precisión la tendencia del mercado de valores. En un mercado al alza, ganaría $200
+adicionales si comprara acciones comunes de Kayser Chemicals, pero en un mercado a la
+baja, ganaría $50 adicionales si compra acciones de Texas Electronics. Cuando se ponderan
+con la probabilidad del suceso, la pérdida de oportunidad esperada es de $140.
+TABLA 20-5 Pérdida de oportunidad esperada del suceso de comprar acciones de Rim Homes
+Probabilidad
+Pérdida de
+Estado de
+Pérdida de
+del estado de
+oportunidad
+la naturaleza
+oportunidad
+la naturaleza
+esperada
+Mercado al alza, S1
+$200
+.60
+$120
+Mercado a la baja, S2
+.40
+$140
+Los cálculos se resumen en la ecuación siguiente:
+(20-2)
+EOL(Ai)  © ˛[P(Sj)  R(Ai, Sj)]
+donde:
+EOL(Ai) se refiere a la pérdida de oportunidad esperada con una decisión alternativa
+esperada.
+P(Sj)
+se refiere a la probabilidad asociada con los estados de la naturaleza j.
+R(Ai, Sj) se refiere al arrepentimiento o pérdida de una combinación particular de un estado de la naturaleza y una alternativa de la decisión.
+EOL (A2), el arrepentimiento o pérdida de oportunidad esperada, al seleccionar Rim Homes, se
+calcula como sigue:
+EOL(A2)  [P(S1)  R(A2, S1)]  [P(S2)  R(A2, S2)]
+ .60($200)  .40($50)  $140
+Las pérdidas de oportunidad esperada de las tres alternativas de la decisión se dan en la tabla
+20-6. La pérdida de oportunidad esperada menor es $60, que significa que, en promedio, el
+inversionista se arrepentiría menos si compra acciones de Kayser Chemicals.

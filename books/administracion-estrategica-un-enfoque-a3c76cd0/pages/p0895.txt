@@ -1,0 +1,80 @@
+C415
+Caso 30 IBM en 2009
+Gerstner encargó a la división de software que enfocara sus esfuerzos en el desarrollo de programas de aplicación de negocios que permitiera mejorar el desempeño
+de la cadena de valor de una empresa, junto con software “de nivel intermedio” (middleware) diseñado para
+vincular los diversos componentes de hardware de una
+empresa (mainframe, servidores, computadoras personales y portátiles). Para seguir el paso a los competidores
+en estas áreas, Gerstner adquirió compañías de software
+que poseían soluciones únicas para ofrecer a los clientes novedosas aplicaciones de negocios que les permitieran aprovechar mejor sus redes de computadora. Una
+de las empresas que IBM adquirió a un costo superior
+a los $3 000 millones en 1995 fue Lotus, la cual había
+desarrollado el popular software de colaboración Lotus
+Notes. Este software creaba una intranet corporativa,
+una red de información interna de una empresa que permite a los gerentes de todo nivel compartir con rapidez
+información tanto a nivel interno de sus departamentos
+y divisiones como entre divisiones.
+ción de las ventas de las mainframe como resultado de la
+creciente popularidad de los servidores de red y computadoras personales de bajo costo, Gerstner ordenó a los
+gerentes de las unidades de hardware hacer todo lo posible por reducir costos en el área de computación mainframe, mientras incrementaban la escalabilidad de sus
+computadoras. Escalabilidad signiica que una computadora puede ser adaptada, diseñada y construida para
+atender las necesidades de empresas de diferente tamaño
+y de tareas computacionales de diferente dimensión,
+desde bases de datos de administración global hasta la
+operación de una pequeña cadena de restaurantes. IBM
+comenzó a posicionar sus mainframe más pequeñas
+como “servidores empresariales”. A la fuerza de ventas
+se le pidió que enfatizara a los clientes que era posible
+fabricar computadoras en tamaños y precios en función
+de sus necesidades únicas, aunque aún se requeriría una
+computadora central mainframe en el centro de un sistema de TI de una empresa. Además, IBM deseaba vender
+a sus clientes software y servicios tales como mantenimiento y actualización de su software, y administración
+de sus bases de datos, de modo que de manera deliberada ijó precios bajos para su hardware, pues sabía que
+después podría generar más ingresos en la entrega de
+nuevo software y servicios.
+En su esfuerzo por desarrollar experiencia en software intermedio, Gerstner también adquirió compañías
+de software que contaban con el “middleware” necesario
+para vincular el hardware y el software proporcionado
+por cualquier compañía de software en todos los niveles
+de cómputo. En otras palabras, quería que IBM controlara
+el middleware necesario para ofrecer a los clientes una
+solución “transparente” a sus necesidades de cómputo
+sin importar su sistema de legado. Un sistema de legado
+es el sistema actual de TI de una empresa en un momento
+determinado. Si IBM contaba con el middleware necesario para conectar cualquier tipo de hardware y software
+de TI, sería capaz de actualizar a cualquier cliente que
+deseara mejorar su sistema de legado para aprovechar
+las nuevas y avanzadas aplicaciones de TI ofrecidas por
+cualquier empresa. Este enfoque revolucionario formaba
+parte de la estrategia de “estándares abiertos” de Gerstner diseñada para poner a disposición de todo tipo de
+clientes los propios servicios de IBM.
+Cambios en el software
+Los vertiginosos cambios en el software resultaron ser un
+desafío muy difícil para Gerstner y sus directivos. Antes
+de que IBM cometiera el error de permitir que Microsoft
+proporcionara el sistema operativo MS-DOS para su
+computadora personal, era el vendedor de software más
+grande del mundo (sobre todo para mainframe y sus
+aplicaciones). Ahora, Microsoft se había adueñado de
+esta posición y existían otros desafíos representados por
+los proveedores de software de aplicación especializado
+como Oracle, líder en el mercado de administración de
+bases de datos, mientras que la popularidad de empresas
+como SAP, la empresa alemana cuyo software de Planeación de los Recursos Empresariales (ERP) estaba en
+crecimiento. El software ERP permite a una empresa integrar sus actividades de cadena de valor y conecta a las
+mainframe con servidores y éstos con PC. Proporciona a
+los directivos de una empresa en todo nivel, información
+completa en tiempo real sobre sus actividades; el software ERP se ha convertido en la columna vertebral de la
+mayoría de los sistemas de TI en empresas grandes. La
+oferta de IBM en estas áreas de aplicación era mínima;
+las empresas mencionadas habían obtenido la ventaja de
+ser los primeros jugadores lo que representaba un difícil
+desafío para IBM.
+Cambios en servicios y consultoría
+El impulso de Gerstner por concentrar los esfuerzos de los
+empleados de IBM en la satisfacción de las necesidades de
+los clientes se veía en gran medida inluido por el éxito sostenido del grupo de servicios de cómputo de IBM, el cual
+contribuyó con alrededor de 20% de sus ingresos en 1995.
+Gerstner reconoció que esta división poseía el modelo de
+negocio centrado en el cliente que IBM necesitaba para
+incrementar sus ingresos en el futuro, en especial si sus ventas de software y hardware declinaban. Además, Gerstner
+estaba familiarizado con el modelo de negocio que Jack

@@ -1,0 +1,68 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Cuando la varianza se usa como medida descriptiva, se puede considerar como un cálculo
+intermedio para obtener la desviación estándar (muestral o poblacional). Este paso intermedio es necesario para regresar a la unidad original, el cual se logra al obtener la raíz cuadrada
+del valor de la varianza.
+Cálculo de la varianza muestral o poblacional para datos
+no agrupados en Excel
+Este cálculo se obtiene mediante las funciones siguientes:
+Varianza muestral: 5VAR(rango de datos de la muestra)
+Varianza poblacional: 5VARP(rango de datos de la población)
+Si la muestra de los datos del ejemplo 2.35 se captura en una hoja electrónica en las celdas C4 a
+C13, la varianza muestral puede calcularse en la celda F7 como:
+EJEMPLO 38
+5VAR(C4:C13) cuyo resultado es 5.34 (varianza corregida o cuasivarianza).
+Desviación estándar
+Se denomina así a la medida de dispersión promedio más importante. Debido a la dificultad de
+poder medir con la varianza el grado de dispersión en un conjunto de datos, se puede crear este
+nuevo estadístico, que es igual a la raíz cuadrada positiva de la varianza; es decir, en la desviación
+estándar, las unidades con que se mide este nuevo estadístico de dispersión serán las mismas que
+tienen las observaciones y la media aritmética de estas.
+Se dice que la desviación estándar es la raíz cuadrada del promedio de los cuadrados de las
+desviaciones que hay de las observaciones con respecto a la media aritmética.
+En matemáticas, el cálculo de la desviación estándar S para una muestra y el de s (sigma) para
+una población se expresan en las ecuaciones (2.28) y (2.29), respectivamente:
+n
+n
+∑
+∑
+(
+)
+( )
+x
+X
+d
+i
+i
+i
+i
+(2.28)
+s
+n
+n
+N
+N
+2 m
+∑
+∑
+(
+)
+( )
+x
+d
+i
+i
+i
+i
+(2.29)
+s 5
+N
+N
+donde:
+xi 5 observación i en la muestra o en la población.
+X 5 media aritmética de la muestra.
+m 5 media aritmética de la población.
+n 5 número total de datos en la muestra.
+N 5 número total de datos en la población.
+di 5 desviaciones de cada observación con respecto a la media muestral o a la media poblacional, respectivamente.
+Cuando los datos se agrupan en una tabla de distribución de frecuencias, el cálculo de la desviación estándar para una muestra o para una población se efectúa con las relaciones 2.30 y 2.31,
+según sea el caso.

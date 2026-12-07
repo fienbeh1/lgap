@@ -1,0 +1,57 @@
+7.3 La familia de distribuciones de probabilidad normal
+4.
+De acuerdo con el Insurance Institute of America, una familia de cuatro miembros gasta entre $400
+y $3 800 anuales en toda clase de seguros. Suponga que el dinero que se gasta tiene una distribución uniforme entre estas cantidades.
+a) ¿Cuál es la media de la suma que se gasta en seguros?
+b) ¿Cuál es la desviación estándar de la suma que se gasta?
+c) Si elige una familia al azar, ¿cuál es la probabilidad de que gaste menos de $2 000 anuales en
+seguros?
+d) ¿Cuál es la probabilidad de que una familia gaste más de $3 000 anuales?
+5.
+Las precipitaciones de abril en Flagstaff, Arizona, tienen una distribución uniforme de entre 0.5 y
+3.00 pulgadas.
+a) ¿Cuáles son los valores de a y b?
+b) ¿Cuál es la precipitación media del mes? ¿Cuál es la desviación estándar?
+c) ¿Cuál es la probabilidad de que haya menos de 1 pulgada de precipitación en el mes?
+d) ¿Cuál es la probabilidad de que haya exactamente 1 pulgada de precipitación en el mes?
+e) ¿Cuál es la probabilidad de que haya más de 1.5 pulgadas de precipitación en el mes?
+6.
+Los clientes con problemas técnicos en su conexión de internet pueden llamar a un número 01800 para solicitar asistencia técnica. El técnico tarda entre 30 segundos y 10 minutos para resolver el problema. La distribución de este tiempo de asistencia tiene una distribución uniforme.
+a) ¿Cuáles son los valores de a y b en minutos?
+b) ¿Cuál es el tiempo medio que se requiere para resolver el problema? ¿Cuál es la desviación
+estándar del tiempo?
+c) ¿Qué porcentaje de los problemas consumen más de 5 minutos para ser resueltos?
+d) Suponga que intenta determinar 50% de los tiempos de resolución de los problemas. ¿Cuáles
+son los puntos extremos de estos dos tiempos?
+7.3 La familia de distribuciones
+de probabilidad normal
+A continuación se estudia la distribución de probabilidad normal. A diferencia de la distribución uniforme [vea la fórmula (7-3)], la distribución de probabilidad normal tiene una fórmula
+muy compleja.
+(7-4)
+2 2
+d
+P(x) 
+12 e
+ c (X  )2
+Sin embargo, no se preocupe por la complejidad de esta fórmula. Usted ya conoce varios de
+estos valores. Los símbolos  y  son la media y la desviación estándar. La letra griega  es
+una constante matemática natural, cuyo valor es aproximadamente 22/7 o 3.1416. La letra e
+también es una constante matemática. Es la base del sistema de logaritmos naturales y es
+igual a 2.718; y X es el valor de una variable aleatoria continua. Así, una distribución normal se
+basa —se define— en su media y su desviación estándar.
+No necesitará hacer cálculos con la fórmula (7-4). Más bien, requerirá una tabla, la cual
+aparece en el apéndice B.1, para buscar las diversas probabilidades.
+La distribución de probabilidad normal posee las siguientes características principales.
+• Tiene forma de campana y posee una sola cima en el centro de la distribución. La media
+aritmética, la mediana y la moda son iguales, y se localizan en el centro de la distribución.
+El área total bajo la curva es de 1.00. La mitad del área bajo la curva normal se localiza a
+la derecha de este punto central, y la otra mitad, a la izquierda.
+• Es simétrica respecto de la media. Si hace un corte vertical, por el valor central, a la curva
+normal, las dos mitades son imágenes especulares.
+• Desciende suavemente en ambas direcciones del valor central. Es decir, la distribución es
+asintótica. La curva se aproxima más y más al eje X, sin tocarlo. En otras palabras, las
+colas de la curva se extienden indefinidamente en ambas direcciones.
+• La localización de una distribución normal se determina a través de la media, . La dispersión o propagación de la distribución se determina por medio de la desviación estándar, .
+OA3 Enumerar las características de la distribución de
+probabilidad normal.
+Estas características se muestran en la gráfica 7-3.

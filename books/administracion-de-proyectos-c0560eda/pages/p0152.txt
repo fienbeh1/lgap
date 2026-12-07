@@ -1,0 +1,66 @@
+128 Administración de proyectos
+Incremento 1 (excepto
+F03.4, que se deja
+para incremento 4)
+F03
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de compras:
+Entrevistas a clientes y usuarios.
+F03.1 Orden de compra
+Benchmark
+F03.2 Registro de compra
+F03.3 Administración de proveedores
+F03.4 Reportes de cobranza
+F04
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de cuentas por pagar:
+Incremento 1 (excepto
+F04.4 y F04.5, que se
+dejan para incremento
+5)
+Entrevistas a clientes y usuarios.
+F04.1 Pago
+Benchmark
+F04.2 Notas de crédito
+F04.3 Notas de cargo
+F04.4 Antigüedad de saldos
+F04.5 Reportes de pago
+F05
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de inventarios:
+Entrevistas a clientes y usuarios.
+Incremento 1
+F05.1 Entradas
+Benchmark
+F05.2 Salidas
+F05.3 Inventario físico
+F05.4 Ajustes
+F05.5 Administración de productos
+F06
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de producción:
+Entrevistas a clientes y usuarios.
+Incremento 3
+F06.1 Control de piso
+Benchmark
+F06.2 Stage Back
+F06.3 Planifi cación de la producción
+F06.4 Mantenimiento preventivo y correctivo
+F06.5 Reportes de producción
+F07
+El sistema debe ser capaz de permitir las siguientes actividades del
+proceso de bancos:
+Entrevistas a clientes y usuarios.
+Incremento 5
+F07.1 Elaboración de cheques
+Benchmark
+F07.2 Cancelación de cheques
+F07.3 Póliza de cheque
+F07.4 Conciliación bancaria
+F07.5 Reportes de bancos
+F08
+El sistema deberá permitir la colaboración en los procesos que requieran la intervención de varios actores respecto del control de versiones
+y de estatus, administración de fechas y mensajería.
+Director
+Incremento 4
+Gerentes

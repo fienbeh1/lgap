@@ -1,0 +1,77 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Una extensión natural de la media ponderada que se analizó en el capítulo 3 es para calcular un promedio móvil ponderado. Esto implica seleccionar una posible ponderación distinta para cada valor de datos y luego calcular un promedio ponderado de los valores n más
+recientes como valor uniformizado. En la mayoría de las aplicaciones se emplea el valor uniformizado como una proyección al futuro. Por lo tanto, a la observación más reciente se le da
+la ponderación mayor, la cual disminuye con valores de datos más antiguos. Observe que,
+tanto en el promedio móvil simple como en el promedio móvil ponderado, la suma de las ponderaciones es igual a 1.
+Por ejemplo, suponga que calcula un promedio móvil ponderado de dos años para los
+datos de la tabla 16-3, y se obtiene una ponderación del doble al valor más reciente. En otras
+palabras, se asigna una ponderación de 2/3 al último año y de 1/3 al valor inmediatamente
+anterior a ése. Luego, las ventas “proyectadas” para 2003 se determinan mediante (1/3)($8) 
+(2/3)($11)  $10. El siguiente promedio móvil se calcularía como (1/3)($11)  (2/3)($9) 
+$9.667. De la misma manera, el promedio móvil final, o ponderado, de 2010, sería (1/3)($8) 
+(2/3)($12)  $10.667. En resumen, la técnica de utilizar promedios móviles tiene el objetivo de
+identificar la tendencia de largo plazo en una serie de tiempo (pues suaviza las fluctuaciones
+de corto plazo). Se utiliza para revelar cualesquiera fluctuaciones cíclicas y estacionales.
+Ejemplo
+Cedar Fair opera siete parques de diversiones y cinco parques acuáticos independientes. Su
+asistencia combinada (en miles) durante los últimos 17 años aparece en la siguiente tabla. Un
+socio le pide estudiar la tendencia de la asistencia. Calcule un promedio móvil de tres años y un promedio móvil ponderado de tres
+años con ponderaciones de 0.2, 0.3 y 0.5 para años sucesivos.
+Asistencia
+Año
+(miles)
+5 761
+6 148
+6 783
+7 445
+7 405
+11 450
+11 224
+11 703
+11 890
+12 380
+12 181
+12 557
+12 700
+19 300
+22 100
+22 720
+21 136
+Solución
+El promedio móvil de tres años es:
+Asistencia
+Promedio
+Año
+(miles)
+móvil
+Determinado por
+5 761
+6 148
+6 231
+(5 761 
+6 148 
+6 783)3
+6 783
+6 792
+(6 148 
+6 783 
+7 445)3
+7 445
+7 211
+(6 783 
+7 445 
+7 405)3
+7 405
+8 767
+(7 445 
+7 405  11 450)3
+11 450
+10 026
+(7 405  11 450  11 224)3
+11 224
+11 459
+(11 450  11 224  11 703)3
+11 703
+11 606
+(11 224  11 703  11 890)3
+(continúa)

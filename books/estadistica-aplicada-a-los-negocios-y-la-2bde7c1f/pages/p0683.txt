@@ -1,0 +1,29 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+En el caso de esta prueba, con un nivel de significancia de 0.05, rechace H0 si el valor calculado de ji cuadrada es mayor que 12.592. El valor calculado es 14.01, por lo que se rechaza la hipótesis nula de que las frecuencias observadas representan una muestra aleatoria de
+la población de los valores esperados. Examine la captura de pantalla de MegaStat. Más de
+98% del valor calculado de ji cuadrada se explica por las tres categorías de vicepresidentes
+([4.500  0.250  9.000]/14.008  0.9815), lo cual es lógico, pues a estas tres categorías se
+les dio mucha ponderación.
+El dilema se resuelve mediante la combinación de categorías si es lógico hacerlo. En el
+ejemplo anterior se combinaron tres categorías de vicepresidentes, lo que satisface la pauta
+de 20%.
+Nivel de
+administración
+fe
+fo
+Capataz
+Supervisor
+Gerente
+Gerencia de
+nivel medio
+Vicepresidente
+Total
+El valor calculado de ji cuadrada con las categorías revisadas es 7.26. Vea la siguiente captura de pantalla de MegaStat. Este valor es menor que el valor crítico de 9.488 para el
+nivel de significancia 0.05. Por lo tanto, la hipótesis nula no se rechaza con el nivel de significancia de 0.05. Esto indica que no hay una diferencia relevante entre las distribuciones
+observada y esperada.
+Autoevaluación 17-2
+La American Accounting Association clasifica las cuentas por cobrar como “actuales”, “atrasadas”
+e “irrecuperables”. Las cifras de la industria muestran que 60% de las cuentas por cobrar es actual,
+30% atrasado y 10% irrecuperable. Massa and Barr, despacho de abogados de Greenville, Ohio,
+tiene 500 cuentas por cobrar: 320 son actuales, 120 están atrasadas y 60 son irrecuperables.
+¿Concuerdan estas cifras con la distribución de la industria? Utilice el nivel de significancia 0.05.

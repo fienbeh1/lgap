@@ -1,0 +1,27 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+LCS
+Rango de llamadas
+(en minutos)
+9 10 11 12 1
+9 10
+a.m.
+p.m.
+Hora
+GRÁFICA 19-5 Diagrama de control de rangos de la duración de las llamadas de los clientes a
+Statistical Software, Inc.
+Minitab presenta un diagrama de control de la media y el rango. La siguiente es la captura de pantalla del ejemplo de Statistical Software. Los datos están en la tabla 19-1. Las pequeñas diferencias entre los límites de control se deben al redondeo.
+19.6 Situaciones bajo control
+y fuera de control
+Tres ilustraciones de procesos bajo control y fuera de control son los siguientes:
+1.
+El diagrama de la media y el de rangos en conjunto indican que el proceso está bajo control. Observe que la media y los rangos de las muestras se agrupan cerca de las líneas
+centrales. Algunos están arriba y otros debajo de las líneas centrales, lo que indica que el
+proceso es muy estable; es decir, no hay una tendencia visible para que la media y los rangos se desplacen hacia las áreas fuera de control.
+OA7 Comparar las gráficas
+de calidad bajo control y
+fuera de control.
+Gráfica de la media
+LCS
+X
+LCI
+Todo está bien.

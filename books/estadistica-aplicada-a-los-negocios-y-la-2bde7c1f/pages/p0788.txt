@@ -1,0 +1,64 @@
+20.6 Análisis de sensibilidad
+TABLA 20-8 Pagos esperados de tres conjuntos de probabilidades
+Pagos esperados
+Experiencia histórica
+Estimación del hermano
+Estimación del primo
+(probabilidad de 0.60
+(probabilidad de 0.40
+(probabilidad de 0.50
+de que suba, de 0.40
+de que suba, de 0.60
+de que suba, de 0.50
+Compra
+de que baje)
+de que baje)
+de que baje)
+Kayser Chemicals
+$1 840
+$1 560
+$1 700
+Rim Homes
+1 760
+1 540
+1 650
+Texas Electronics
+1 600
+1 450
+1 525
+Autoevaluación 20-4
+Consulte la tabla 20-9 y verifique que:
+a)
+Los pagos esperados de Texas Electronics con el conjunto de probabilidades del hermano son
+de $1 450.
+b)
+TEl pago esperado de Kayser Chemicals con el conjunto de probabilidades del primo es de
+$1 700.
+Una comparación de los tres conjuntos de pagos de la tabla 20-8 revela que la mejor
+opción aún sería comprar acciones de Kayser Chemicals. Como es de esperarse, hay algunas
+diferencias entre los valores futuros esperados de cada una de las tres acciones.
+Si hay cambios drásticos en las probabilidades asignadas, los valores esperados y la decisión óptima pueden cambiar. Por ejemplo, suponga que el pronóstico de un alza del mercado
+fue de 0.20, y de una baja, de 0.80. Los pagos esperados serían como aparecen en la tabla
+20-9. En el largo plazo, lo mejor sería comprar acciones de Rim Homes. Por lo tanto, el análisis de sensibilidad permite ver cuán precisas deben ser las estimaciones de probabilidad a fin
+de sentirse cómodo con su opción.
+TABLA 20-9 Valores esperados en la compra de tres acciones
+Pago
+Compra
+esperado
+Kayser Chemicals
+$1 280
+Rim Homes
+1 320
+Texas Electronics
+1 300
+Autoevaluación 20-5
+¿Existe alguna opción de probabilidades cuya mejor alternativa sea comprar acciones de Texas
+Electronics? (Sugerencia: La puede obtener de manera algebraica o con el método de prueba y
+error. Intente con una probabilidad un tanto extrema de un alza del mercado.)
+Ejercicios
+7. Consulte los ejercicios 1, 3 y 5. Calcule el valor esperado con la información perfecta.
+8. Consulte los ejercicios 2, 4 y 6. Calcule el valor esperado con la información perfecta.
+9. Consulte el ejercicio 1. Revise las probabilidades siguientes: P (S1)  0.50, P (S2)  0.20 y P (S3)
+ 0.30. ¿Cambia la decisión?
+10. Consulte el ejercicio 2. Invierta las probabilidades; es decir, sea P (S1)  0.30 y P (S2)  0.70.
+¿Cambia su decisión?

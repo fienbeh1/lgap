@@ -1,0 +1,13 @@
+Capítulo 4
+Variable aleatoria y
+distribuciones discretas
+de probabilidad
+Introducción
+El concepto de una variable que es aleatoria se asocia directamente con los conceptos de probabilidad, revisados en el capítulo anterior; así que se ampliaran un poco esos conceptos en este capítulo.
+Variable aleatoria
+Una variable aleatoria (VA) es aquella variable que toma diferentes valores numéricos mediante un
+proceso de contar o medir, como producto de un experimento aleatorio.
+Esta variable es un valor o magnitud que cambia de una ocurrencia a otra sin seguir una secuencia predecible, es decir, en forma aleatoria.
+Cabe recordar que un experimento aleatorio es aquel del cual se conocen sus resultados (espacio muestral), pero no se sabe cuál de ellos (qué punto muestra) es el que sucederá; es decir, el resultado del experimento está libre de una determinación, lo que significa que es aleatorio.
+Por ejemplo, considérese como experimento un partido de fútbol entre el equipo A y el B, cuya
+variable aleatoria asociada con este experimento mostrará los posibles resultados de este juego.

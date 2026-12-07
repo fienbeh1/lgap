@@ -1,0 +1,47 @@
+Capítulo 4 Ajustes
+Ajuste 6
+Con los activos fi jos, como el camión que adquirió Servi-Mant, S.A., y el mobiliario de ofi cina, debe
+reconocerse un gasto que no genera salida de efectivo y que precisamente por ello se considera una partida virtual , conocida como depreciación . En seguida se registran dichos asientos de ajuste:
+Gasto: aumenta la cuenta de gasto por depreciación de equipo de transporte con un cargo. Para calcular el monto del gasto se debe tomar en cuenta la siguiente fórmula:
+Depreciación por periodo = Costo − Valor de rescate
+Vida útil
+Aplicando la fórmula anterior se obtiene el monto de la depreciación mensual del equipo de transporte:
+270 000 – 0
+6 × 12
+= 3 750 de depreciación mensual
+Por tanto, el gasto por depreciación de equipo de transporte es de $3 750, la cantidad por la que
+debe registrarse un cargo.
+Activo: la contracuenta de depreciación acumulada de equipo de transporte, al tener un comportamiento contrario al de las cuentas de activo, aumentará con un abono de $3 750.
+Ajuste 7
+Al igual que el ejemplo anterior, debe registrarse la depreciación del mobiliario de ofi cina; sin embargo,
+en este asiento existe una variante en el cálculo de la depreciación del periodo, puesto que se tiene un
+valor de rescate para el mobiliario de ofi cina. A continuación se presentan las cuentas afectadas en este
+asiento de ajuste:
+Gasto: se debe registrar un cargo a la cuenta de gasto por depreciación de equipo de ofi cina. En
+seguida se presenta el cálculo para obtener el monto por el cual debe hacerse el ajuste contable:
+Aplicando la fórmula del ejemplo anterior se obtiene que el cargo que debe hacerse a la cuenta es
+de $1 500 para registrar la depreciación del mes de mayo.
+120 000 – 30 000
+5 × 12
+= 1 500 de depreciación mensual
+Activo: la contracuenta de depreciación acumulada del mobiliario de ofi cina debe aumentarse con
+un abono de $1 500.
+Registro en el diario general
+A continuación se presenta el registro en el diario de los asientos de ajuste analizados:
+Servi-Mant, S.A.
+Diario general
+Hoja 4
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Anticipo de clientes
+2040-1
+$4 000
+Ingreso por servicios
+4010-2
+$4 000
+Asiento de ajuste para registrar los ingresos ganados por la prestación de servicios.
+(continúa)

@@ -1,0 +1,128 @@
+Apéndice C
+Respuestas a los ejercicios de repaso impares
+REPASO DE LOS CAPÍTULOS 1-4
+5.
+a) Diagrama de caja.
+b) La mediana es 48, el primer cuartil es 24, y el tercero es 84.
+c) Con sesgo positivo, con la cola larga a la derecha.
+d) No es posible determinar el número de observaciones.
+1.
+a) La media es 147.9. La mediana es 148.5. La desviación
+estándar es 69.24.
+b) El primer cuartil es 106. El tercer cuartil es 186.25.
+c)
+REPASO DE LOS CAPÍTULOS 5-7
+1.
+a) .035
+b) .018
+c) .648
+3.
+a) .0401
+250 300
+b) .6147
+c) 7 440
+5.
+a)
+No hay datos atípicos. La distribución es simétrica. Los bigotes
+y las cajas son más o menos iguales en ambos lados.
+ 1.18
+  1.10
+i  299  14
+d) 26  64, use 6 clases;
+ 47.5, use i  6.
+b) Cerca de 550
+c)
+  1.833
+Cantidad
+Frecuencia
+8.8  8.6
+2.0135
+REPASO DE LOS CAPÍTULOS 8 Y 9
+$
+0 a $ 50
+50 a 100
+100 a 150
+150 a 200
+200 a 250
+250 a 300
+1.
+z 
+ 0.59, .5000  .2224  .2776
+115.5
+3.
+160 2.426
+, 152.33 a 167.67
+Total
+5.
+985.5 2.571
+, 864.27 a 1 106.73
+e) Las respuestas variarán, pero incluya toda la información
+7.
+240 2.131
+, 221.35 a 258.65
+anterior.
+3.
+a) La media es $35 768. La mediana es $34 405. La desviación
+Porque 250 está en el intervalo, la evidencia no indica un aumento
+de la producción.
+estándar es $5 992.
+b) El primer cuartil es $32 030. El tercer cuartil es $38 994.
+c)
+B1.96(25)
+9.
+n 
+ 150
+R
+¢2.33
+*
+*
+0.02≤
+11.
+n  .08(.92)
+ 999
+¢2.33
+30 000 35 000 40 000
+50 000
+45 000
+55 000 60 000
+0.03≤
+13.
+n  .4(.6)
+ 1 448
+REPASO DE LOS CAPÍTULOS 10-12
+35.5  36.0
+0.9142
+Hay dos datos atípicos por encima de $50 000. La distribución
+tiene un sesgo positivo. Los bigotes y las cajas de la derecha son
+mucho más grandes que los de la izquierda.
+d)
+1.
+H0:   36; H1:   36. Rechace H0 si t  1.683.
+t 
+ 3.60
+21  20
+6.18519
+Cantidad
+Frecuencia
+Rechace H0. La altura media es menor a 36 pulgadas.
+3.
+H0:   20, H1:   20. Rechace H0 si t > 1.860.
+$24 000 a 30 000
+30 000 a 36 000
+36 000 a 42 000
+42 000 a 48 000
+48 000 a 54 000
+54 000 a 60 000
+t 
+ 0.485
+H0 no se rechaza. La cantidad media de tiempo improductivo no es
+mayor a 20 minutos.
+5.
+H0: d  0; H1: d  0. Rechace H0 si t > 1.883.
+d  0.4 sd  6.11 t 
+0.4
+6.11110  0.21
+Total
+e) Las respuestas variarán, pero incluya toda la información
+anterior.
+H0 no se rechaza. No existe diferencia en la vida de las pinturas.

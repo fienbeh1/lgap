@@ -1,0 +1,71 @@
+Distribución muestral de la media aritmética (x)
+Solución
+n
+Z
+e
+o 5
+s
+[(
+)]
+( )
+(1.96) (21)
+(3.8416)(441)
+67.8
+(5)
+Con una seguridad de 95% de estimar una verdadera proporción y con un error de ±$5, se requieren una muestra de 68 empresas del mismo ramo a entrevistar.
+Aplicando la corrección de población finita:
+n
+n
+n
+N
+o
+(
+1)
+67.8
+67.8
+(10 000
+1)
+o
+67.35
+N
+10 000
+Se requieren una muestra de 68. En este caso el factor de corrección no produjo ninguna diferencia en el tamaño de la muestra seleccionada, pero esto no suele ocurrir en lo general.
+Tamaño de muestra para estimar una proporción poblacional
+La proporción poblacional en la que el tamaño de la población se desconoce (N), pero se supone
+que presenta una distribución normal, puede calcularse a partir del establecimiento de un nivel de
+confianza y un error de estimación de la proporción, con la relación siguiente:
+n
+Z P
+P
+E
+donde:
+(1
+)
+n 5 tamaño de la muestra.
+Z 5 valor estandarizado para el nivel de confianza especificado.
+E 5 error de estimación permitido.
+P 5 proporción de la población.
+El valor de P se podría estimar con base en una muestra preliminar, pero con frecuencia se establece como P 5 0.5, ya que este garantiza un tamaño de muestra lo más grande posible, al margen
+del nivel de confianza y el error deseado en la investigación.
+Un candidato se postula para gobernar la Ciudad de México y desea estimar dentro de un punto
+porcentual la proporción de personas que votarían por él. Espera tener 90% de confianza en los
+resultados de su encuesta. ¿Qué tan grande debe ser la muestra?
+EJEMPLO 20
+Datos
+n 5 ?
+E 5 1%
+IC 5 90%
+P 5 0.5
+Solución
+n
+Z P
+P
+E
+(1
+)
+n 5
+(1.64) (0.5)(1
+0.5)
+(0.01)
+6 724
+El candidato debe obtener una muestra de 6 724 votantes potenciales para su investigación si desea tener 90% de confianza y un error de estimación de 61%.

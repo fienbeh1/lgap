@@ -1,0 +1,68 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Número de
+accidentes
+Probabilidad
+.40
+.20
+.20
+.10
+.10
+41. Croissant Bakery, Inc., ofrece pasteles con decorados especiales para cumpleaños, bodas y otras
+ocasiones. La pastelería también tiene pasteles normales. La siguiente tabla incluye el número
+total de pasteles vendidos al día, así como la probabilidad correspondiente. Calcule la media, la
+varianza y la desviación estándar del número de pasteles vendidos al día.
+Número de pasteles
+vendidos en un día
+Probabilidad
+.25
+.40
+.25
+.10
+42. Abajo se muestran los premios de la lotería Powerball y sus correspondientes pronósticos y probabilidades de ocurrencia. El precio del boleto es de un dólar. Encuentre la media y la desviación
+estándar del premio. Sugerencia: No olvide incluir el costo del boleto y su correspondiente probabilidad.
+Divisiones
+Premios
+Pronósticos
+Probabilidad
+Five plus Powerball
+$50 000 000
+146 107 962
+0.000000006844
+Match 5
+200 000
+3 563 609
+0.000000280614
+Four plus Powerball
+10 000
+584 432
+0.000001711060
+Match 4
+14 255
+0.000070145903
+Three plus Powerball
+11 927
+0.000083836351
+Match 3
+0.003424657534
+Two plus Powerball
+0.001340482574
+One plus Powerball
+0.007812500000
+Zero plus Powerball
+0.014285714286
+43. En una reciente encuesta, 35% indicó que el chocolate era su sabor favorito de helado. Suponga
+que seleccionamos una muestra de diez personas y les preguntamos cuál es su sabor favorito de
+helado.
+a) ¿Cuántas personas de la muestra esperaría usted que mencionaran al chocolate?
+b) ¿Cuál es la probabilidad de que exactamente cuatro personas incluidas en la muestra mencionen al chocolate?
+c) ¿Cuál es la probabilidad de que cuatro o más mencionen al chocolate?
+44. Treinta por ciento de la población de una comunidad del suroeste de Estados Unidos es hispanohablante. Se acusó a un hispanohablante de haber asesinado a un estadounidense que no hablaba español. De los primeros 12 posibles jurados, sólo dos son estadounidenses hispanohablantes
+y 10 no lo son. El abogado de la defensa se opone a la elección del jurado, pues dice que habrá
+prejuicio contra su cliente. El fiscal no está de acuerdo y arguye que la probabilidad de esta composición del jurado es frecuente. Calcule la probabilidad y explique los supuestos.
+45. Un auditor de Health Maintenance Services of Georgia informa que 40% de los asegurados de 55
+años de edad y mayores utilizan la póliza durante el año. Se seleccionan al azar 15 asegurados de
+los registros de la compañía.
+a) ¿Cuántos asegurados cree que utilizaron la póliza el año pasado?
+b) ¿Cuál es la probabilidad de que diez de los asegurados seleccionados hayan utilizado la póliza el año pasado?
+c) ¿Cuál es la probabilidad de que 10 o más de los asegurados seleccionados hayan utilizado la
+póliza el año pasado?

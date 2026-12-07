@@ -1,0 +1,73 @@
+130 Parte Dos Planeación
+Figura 6–8
+Evento
+Ingresos
+esperados
+×
+Probabilidad
+=
+Valor esperado de
+cada alternativa
+Nevada intensa
+$850,000
+0.3
+$255,000
+Valor esperado
+Nevada normal
+725,000
+0.5
+362,500
+Nevada ligera
+350,000
+0.2
+70,000
+$687,500
+10 años; 3 años de intensas nevadas, 5 años de nevadas normales y 2 años de poca nieve.
+Además, cuenta con buena información sobre la cantidad de ingresos generados durante
+cada época de nevadas. Puede utilizar esta información para ayudarse a tomar una decisión mediante el cálculo del valor esperado (el rendimiento esperado de cada posible
+ingreso), el cual se obtiene multiplicando los ingresos esperados por las probabilidades
+de una nevada. El resultado es el ingreso promedio que puede esperar con el tiempo, si
+las probabilidades dadas persisten. Como muestra la figura 6-8, el ingreso esperado por
+adquirir un nuevo telesquí es $687,500. Por supuesto, que esto sea suficiente para justificar
+una decisión depende de los costos involucrados en generar ese ingreso.
+Incertidumbre. ¿Qué pasa si usted enfrenta una decisión y no está seguro de los resultados y no puede incluso hacer estimaciones probabilísticas razonables? A esta condición la
+llamamos incertidumbre. Los gerentes enfrentan situaciones de toma de decisiones con
+incertidumbre. En estas condiciones, la elección de alternativas se ve influenciada por la
+cantidad limitada de información disponible y por la orientación psicológica del tomador
+de decisiones. Un gerente optimista tenderá por una opción maximax (maximizar el rendimiento máximo posible), y uno pesimista tenderá por una opción maximin (maximizar el
+rendimiento mínimo posible), y un gerente que desea reducir al mínimo sus “resultados
+inevitables” elegirá la opción minimax. Analicemos estos distintos enfoques de elección
+con un ejemplo.
+Una gerente de marketing de Visa ha determinado cuatro estrategias posibles (E1, E2,
+E3 y E4) para promover la tarjeta Visa a lo largo de la región de la Costa Oeste de Estados
+Unidos. La gerente de marketing también sabe que su principal competidor, MasterCard,
+tiene tres acciones competitivas (AC1, AC2 y AC3) que está utilizando para promover su
+tarjeta en la misma región. En este ejemplo supondremos que la gerente de Visa no tiene
+conocimientos previos que le permitan determinar las probabilidades de éxito de ninguna
+de las cuatro estrategias, de modo que formula la matriz que aparece en la figura 6-9 para
+mostrar las distintas estrategias de Visa y las utilidades resultantes, según las medidas competitivas utilizadas por MasterCard.
+En este ejemplo, si la gerente de Visa es optimista, elegirá la estrategia 4 (E4), ya que
+podría producir la ganancia más grande posible: $28 millones. Observe que esta opción
+maximiza la ganancia máxima posible (opción maximax).
+Si la gerente es pesimista, asumirá que sólo puede ocurrir lo peor. El peor resultado
+de cada estrategia es el siguiente: E1 = $11 millones, E2 = $9 millones, E3 = $15 millones y
+E4 = $14 millones. Éstos son los rendimientos más pesimistas de cada estrategia. Si eligiera
+la opción maximin, maximizaría el rendimiento mínimo; en otras palabras, seleccionaría la
+E3 ($15 millones es el más grande de los rendimientos mínimos).
+En el tercer enfoque, los gerentes reconocen que una vez que se toma una decisión,
+no necesariamente se obtendrá el rendimiento más rentable. Puede haber un “resultado
+inevitable” por las ganancias perdidas; un resultado inevitable se refiere a la cantidad de
+dinero que pudo haberse obtenido si se hubiera elegido una estrategia diferente. Los
+gerentes calculan el resultado inevitable restando de todos los rendimientos posibles
+Figura 6–9
+Matriz de rendimientos
+Respuesta de MasterCard
+(en millones de dólares)
+Estrategia de marketing de Visa
+AC1
+AC2
+AC3
+E1
+E2
+E3
+E4

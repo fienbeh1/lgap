@@ -1,0 +1,68 @@
+Capítulo 8 Pruebas de hipótesis
+Debido a que se usan las varianzas muestrales para estimar el valor desconocido de la varianza poblacional, esta prueba de hipótesis estará fundamentada, como ya se indicó, en una distribución de probabilidad t.
+En el cuadro 8.7 se muestra un resumen de las diferentes pruebas de hipótesis que pueden
+realizarse para diferencias entre medias cuando las muestras son pequeñas (n1 , 30 y n2 , 30).
+C
+Cuadro 8.7
+No hay diferencia entre los
+parámetros de las poblaciones
+El valor de la diferencia es menor
+El valor de la diferencia es mayor
+que cero
+que cero
+H0 : m1 5 m2
+H0 : m1 2 m2 # 0
+H1 : m1 2 m2 . 0
+H0 : m1 2 m2 $ 0
+H1 : m1 2 m2 , 0
+H1 : m1 Z m2
+Para probar estas hipótesis (cuadro 8.7) se utiliza el estadístico de prueba t, el cual se define con la
+ecuación siguiente:
+donde:
+y Sc es:
+(
+)
+(
+)
+2 m 2m
+X
+X
+t
+s
+X
+X
+s
+S
+n
+n
+X
+X
+c
+,
+(
+)
+(
+)
+S
+n
+S
+n
+S
+n
+n
+c
+Los pasos para la realización de esta prueba de hipótesis, como ya se señaló, son similares a
+los que se muestran en las pruebas de hipótesis anteriores; sin embargo, en este caso se considera
+que el estadístico de prueba que deberá emplearse es una distribución de probabilidad t, la cual se
+define para una diferencia entre medias poblacionales cuando las muestras son pequeñas.
+En la planta de ensamble de una empresa automotriz de la ciudad de Toluca, México, se capacitará al personal de la línea de armado de motores en un nuevo procedimiento que requiere aproximadamente tres semanas de entrenamiento. Se quiere comparar el anterior método de capacitación con el nuevo. Para ello se entrenaron a dos grupos de 10 operarios cada uno, durante tres
+semanas, en cada uno de estos métodos. Se registraron los tiempos de armado de los motores, en
+minutos, para cada operario después del entrenamiento. Los resultados del tiempo de armado de
+un motor se muestran en el cuadro 8.8. Las gerencias de Producción y Capacitación quieren saber
+si el nuevo método requiere menor tiempo para el armado del motor que el anterior. Se quiere
+probar esta hipótesis con un nivel de significancia de 0.05.
+EJEMPLO 14
+C
+Cuadro 8.8
+Método viejo (minutos)
+Método nuevo (minutos)

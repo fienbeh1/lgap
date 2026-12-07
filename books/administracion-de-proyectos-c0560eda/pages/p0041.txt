@@ -1,0 +1,36 @@
+Conceptos de proyectos y otros términos útiles 17
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de software
+El proyecto trata sobre la selección e implantación de un software integral para Plásticos decorativos. Éste considera la
+automatización de los siguientes procesos:
+Compras-recepción-inventario de materia prima-cuentas por pagar
+Ventas-facturación-entrega-cuentas por cobrar
+Producción-inventario de producto terminado
+Contabilidad y bancos
+•
+•
+•
+•
+La empresa ha contratado un despacho de consultores para que realice el trabajo en colaboración con su personal.
+Las tecnologías relativas al proceso de consultoría que se aplicarán durante el proyecto son principalmente
+las siguientes:
+Estándar IEEE 830 de redacción de requisitos
+•
+Método de consultoría de Kubr
+Método de administración de proyectos: PMI
+Método de levantamiento de requisitos de IEEE
+Método de implantación de software de Shelly
+Método de administración del cambio
+•
+•
+•
+•
+•
+Computadora de escritorio
+Software aplicativo: para administrar el proyecto, MS Project, WBS Chart Pro, Pert Chart Expert; para revisar y
+actualizar los procesos, MS Visio, MS Word.
+•
+•
+Norma CONOCER de consultoría general
+•
+Adicionalmente a éstas, en el proyecto se incluirán otras tecnologías, como son las correspondientes al software.

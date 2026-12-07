@@ -1,0 +1,69 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+negocio. La información que se requiere constituye un estimador de la proporción de compras por
+internet. ¿De qué tamaño debe ser la muestra de compradores para que el estimador se encuentre a 2 puntos porcentuales, con un nivel de confianza de 98%? Ahora se considera que 8% de
+los vehículos se compra por internet.
+12. Desde siempre, la proporción de adultos mayores de 24 años que fuman ha sido de 0.30. Hace
+poco se publicó y transmitió por radio y televisión mucha información de que el tabaquismo no
+beneficia a la salud. Una muestra de 500 adultos reveló que sólo 25% de los entrevistados fumaba. Construya el intervalo de confianza de 98% de la proporción de adultos que fuma actualmente. ¿Estaría de acuerdo en que la proporción es inferior a 30%?
+13. El auditor del estado de Ohio necesita un estimador de la proporción de residentes que juegan
+regularmente a la lotería estatal. De acuerdo con registros anteriores, alrededor de 40% juega con
+regularidad, pero el auditor quiere información actualizada. ¿De qué tamaño debe ser la muestra
+para que el estimador se encuentre a 3 puntos porcentuales, con un nivel de confianza de 98 por
+ciento?
+Caso
+Century National Bank
+Repase la descripción del Century National Bank, localizada al
+final del repaso de los capítulos 1 a 4, de la página 141. Cuando
+Selig asumió el cargo como presidente de Century hace algunos
+años, apenas comenzaba el uso de las tarjetas de débito. A Selig
+le gustaría actualizarse en el uso de estas tarjetas. Construya el
+intervalo de confianza de 95% de la proporción de clientes que
+las utiliza. ¿Es razonable concluir que más de la mitad de los
+clientes utiliza tarjeta de débito con base en el intervalo de confianza? Redacte un breve reporte interpretando los resultados.
+Test de práctica
+Parte 1: Objetivo
+1. Si cada elemento de la población tiene la misma oportunidad de ser seleccionado, estamos ante un
+.
+1.
+2. La diferencia entre la media poblacional y la media muestral recibe el nombre de
+.
+2.
+3. El
+es la desviación estándar de la distribución de la media muestral.
+3.
+4. Si aumenta el tamaño de la muestra, la varianza de la media muestral
+. (se reducirá, aumentará, no cambiará).
+4.
+5. Un solo valor utilizado para calcular el parámetro de una población recibe el nombre de
+.
+5.
+6. Un rango de valores dentro del cual se espera que se ubique el parámetro de la población recibe el nombre de
+.
+6.
+7. ¿Cuál de los siguientes factores no afecta la amplitud de un intervalo de confianza? (tamaño de la muestra, variación en la población, nivel de confianza, tamaño de la población.)
+7.
+8. La fracción de una población que tiene una característica particular recibe el nombre de
+.
+8.
+9. ¿Cuál de los siguientes elementos no es una característica de la distribución t? (con sesgo positivo, continua, media de cero,
+basada en grados de libertad).
+9.
+10. ¿Qué valor se utiliza para determinar el tamaño de muestra requerido de una proporción cuando no se dispone de un estimador
+de la proporción de la población?
+10.
+Parte 2: Problemas
+1.
+Los estadounidenses pasan un promedio (media) de 12.2 minutos (al día) en la ducha. La distribución de tiempos sigue la distribución normal, con una desviación estándar de la población de 2.3 minutos. ¿Cuál es la posibilidad de que el tiempo medio
+por día de una muestra de 12 estadounidenses sea de 11 minutos o menos?
+2.
+Un estudio reciente de 26 residentes de Conway, SC, reveló que habían vivido en su domicilio actual un promedio de 9.3 años.
+La desviación estándar de la muestra es de 2 años.
+a) ¿Cuál es la media poblacional?
+b) ¿Cuál es el mejor estimador de la media poblacional?
+c) ¿Cuál es el error estándar del estimador?
+d) Desarrolle un intervalo de confianza de 90% de la media poblacional.
+3.
+Un reciente reporte federal indicó que 27% de los niños entre los 2 y 5 años comen verduras cuando menos 5 veces a la semana. ¿Qué tan grande debe ser una muestra para calcular la proporción real de la población dentro de 2% con un nivel de confianza de 98%? Asegúrese de usar la información contenida en el reporte federal.
+4.
+Las autoridades de tránsito del área de Filadelfia desean calcular la proporción de trabajadores que laboran en el centro de la
+ciudad que utilizan transporte público para llegar a sus trabajos. Una muestra de 100 empleados reveló que 64 usan el transporte público. Construya el intervalo de confianza de 95% de la proporción de la población.

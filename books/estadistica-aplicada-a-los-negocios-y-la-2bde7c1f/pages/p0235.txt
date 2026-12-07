@@ -1,0 +1,46 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Ya se mencionó que la distribución de probabilidad de Poisson constituye una forma restrictiva de la distribución binomial. Es decir, se puede calcular una probabilidad binomial con la de
+Poisson.
+La distribución de probabilidad de Poisson se caracteriza por el número de veces que se
+presenta un evento durante un intervalo. Algunos ejemplos son:
+• El número de palabras mal escritas por página en un periódico.
+• El número de llamadas por hora que recibe Dyson Vacuum Cleaner Company.
+• El número de vehículos que vende por día Hyatt Buick GMC, en Durham, Carolina del
+Norte.
+• El número de anotaciones en un encuentro de fútbol colegial.
+En cada uno de estos ejemplos existe algún tipo de intervalo: palabras mal escritas por
+página, llamadas por hora, vehículos vendidos por día o anotaciones por partido.
+En el ejemplo anterior (el número de maletas perdidas en cada vuelo), el intervalo es un
+vuelo. Se conocía la media del número de maletas perdidas por vuelo, pero no el número de
+pasajeros ni la probabilidad de que se perdiera una maleta. Se sospechó que el número de pasajeros era lo bastante grande y que era baja la probabilidad de que un pasajero perdiera su
+maleta. En el ejemplo siguiente se aplicó la distribución de Poisson para calcular una probabilidad binomial cuando n, el número de ensayos, es grande, y , la probabilidad de un éxito,
+pequeña.
+Ejemplo
+Coastal Insurance Company asegura propiedades frente a la playa a lo largo de Virginia,
+Carolina del Norte y del Sur, y las costas de Georgia; el cálculo aproximado es que, cualquier
+año, la probabilidad de que un huracán de categoría III (vientos sostenidos de más de 110
+millas por hora) o más intenso azote una región de la costa (la isla de St. Simons, Georgia, por
+ejemplo) es de 0.05. Si un dueño de casa obtiene un crédito hipotecario de 30 años por una
+propiedad recién comprada en St. Simons, ¿cuáles son las posibilidades de que experimente
+por lo menos un huracán durante el periodo del crédito?
+Solución
+Para aplicar la distribución de probabilidad de Poisson, se comienza por determinar la media
+o número esperado de tormentas que se ajustan al criterio y que azotan St. Simons durante el
+periodo de 30 años. Es decir,
+  n  30(.05)  1.5
+Donde:
+n es el número de años, 30 en este caso.
+ es la probabilidad de que toque tierra un huracán que se ajuste al criterio.
+ es la media o número esperado de tormentas en un periodo de 30 años.
+Para determinar la probabilidad de que por lo menos una tormenta azote la isla de St. Simons,
+Georgia, primero calcule la probabilidad de que ninguna tormenta azote la costa y reste dicho
+valor de 1.
+P(x 
+ 1)  1  P(x  0)  1  0e1.5
+0!
+ 1  .2231  .7769
+Así, se concluye que las posibilidades de que un huracán de ese tipo azote la propiedad frente a la playa en St. Simons, durante el periodo de 30 años, mientras el crédito se encuentra
+vigente, son de 0.7769. En otras palabras, la probabilidad de que St. Simons sufra el azote de
+un huracán categoría III o más alta durante el periodo de 30 años es de un poco más de 75 por
+ciento.
+Se debe insistir en que el intervalo, como antes se explicó, aún existe. Es decir, se espera que haya 1.5 tormentas que azoten la costa cada periodo de 30 años. El intervalo es el periodo de 30 años.

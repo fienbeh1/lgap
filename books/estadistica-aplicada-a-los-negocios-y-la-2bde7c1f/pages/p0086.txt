@@ -1,0 +1,39 @@
+3.4 Propiedades de la media aritmética
+3.4 Propiedades de la media aritmética
+La media aritmética es una medida de ubicación muy utilizada. Cuenta con algunas propiedades importantes:
+1.
+Todo conjunto de datos de intervalo —o de nivel de razón— posee una media.
+Recuerde del capítulo 1 que los datos del nivel de razón incluyen datos como edades,
+ingresos y pesos, y que la distancia entre los números es constante.
+2.
+Todos los valores se encuentran incluidos en el cálculo de la media.
+3.
+La media es única. Sólo existe una media en un conjunto de datos. Más adelante en el
+capítulo descubrirá un promedio que podría aparecer dos o más veces en un conjunto de
+datos.
+4.
+La suma de las desviaciones de cada valor de la media es cero. Expresado simbólicamente,
+(X  X )  0
+Como ejemplo, la media de 3, 8 y 4 es 5. De esta manera:
+(X  X )  (3  5)  (8  5)  (4  5)
+ 2  3  1
+ 0
+De esta manera la media es un punto de equilibrio de un conjunto de datos. Para ilustrarlo, imagine una regla con los números 1, 2, 3, …, 9 uniformemente espaciados. Suponga que
+se colocaran tres barras del mismo peso sobre la regla en los números 3, 4 y 8 y que el punto
+de equilibrio se colocara en 5, la media de los tres números. Descubriría que la regla se equilibra perfectamente. Las desviaciones debajo de la media (3) son iguales a las desviaciones
+por encima de la media (3). El esquema es:
+La media como punto de
+equilibrio.
+2
++3
+1
+X
+_
+La media tiene un punto débil. Recuerde que el valor de cada elemento de una muestra,
+o población, se utiliza cuando se calcula la media. Si uno o dos de estos valores son extremadamente grandes o pequeños comparados con la mayoría de los datos, la media podría no
+ser un promedio adecuado para representar los datos. Por ejemplo, suponga que los ingresos
+anuales de un pequeño grupo de corredores de bolsa en Merrill Lynch es de $62 900, $61 600,
+$62 500, $60 800 y $1 200 000. El ingreso medio es de $289 560; claro, no es representativo
+del grupo, ya que todos, salvo un corredor, tienen ingresos entre $60 000 y $63 000. Un ingreso ($1.2 millones) afecta en exceso la media.
+La media se ve afectada en
+exceso por valores inusualmente grandes o pequeños.

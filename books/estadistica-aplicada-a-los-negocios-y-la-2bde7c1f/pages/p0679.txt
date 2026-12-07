@@ -1,0 +1,76 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Ejercicios
+1.
+En una prueba de bondad de ajuste de ji cuadrada hay cuatro categorías y 200 observaciones.
+Utilice el nivel de significancia 0.05.
+a) ¿Cuántos grados de libertad hay?
+b) ¿Cuál es el valor crítico de ji cuadrada?
+2.
+En una prueba de bondad de ajuste de ji cuadrada hay seis categorías y 500 observaciones. Utilice
+el nivel de significancia 0.01.
+fo
+Categoría
+A
+B
+C
+fo
+Categoría
+a) ¿Cuántos grados de libertad hay?
+b) ¿Cuál es el valor crítico de ji cuadrada?
+3.
+Las hipótesis nula y alternativa son:
+H0: Las frecuencias son iguales.
+H1: Las frecuencias no son iguales.
+a) Formule la regla de decisión, con el nivel de significancia 0.05.
+b) Calcule el valor de ji cuadrada.
+c) ¿Cuál es su decisión respecto de H0?
+4.
+Las hipótesis nula y alternativa son:
+H0: Las frecuencias son iguales.
+H1: Las frecuencia no son iguales.
+a) Formule la regla de decisión, con el nivel de significancia 0.05.
+b) Calcule el valor de ji cuadrada.
+c) ¿Cuál es su decisión respecto de H0?
+5.
+Un dado se lanza 30 veces y los números 1 a 6 aparecen como muestra en la siguiente distribución de frecuencia. Con un nivel de significancia de 0.10, ¿es posible concluir que el dado no está
+cargado?
+A
+B
+C
+D
+Resultado
+Frecuencia
+Resultado
+Frecuencia
+6.
+Classic Golf, Inc., administra cinco cursos de golf en el área de Jacksonville, Florida. El director
+quiere estudiar el número de rondas de golf que se juegan por día en los cinco cursos, por lo que
+reunió la siguiente información de una muestra. Con un nivel de significancia de 0.05, ¿hay una
+diferencia entre el número de rondas jugadas por día de la semana?
+7.
+Un grupo de compradoras en tiendas departamentales vio una línea nueva de vestidos y opinó al
+respecto. Los resultaron fueron:
+Día
+Rondas
+Lunes
+Martes
+Miércoles
+Jueves
+Viernes
+Número de
+Número de
+Opinión
+compradoras
+Opinión
+compradoras
+Sobresaliente
+Bueno
+Excelente
+Regular
+Muy bueno
+Indeseable
+Como el número mayor (47) indicó que la línea nueva es extraordinaria, el jefe de diseño piensa
+que ésta es una razón para iniciar la producción masiva de los vestidos. El jefe de mantenimiento (que de alguna manera participó en el estudio) considera que no hay una razón clara y afirma
+que las opiniones están distribuidas de manera uniforme entre las seis categorías. Además,
+dice que las pequeñas diferencias entre los diversos conteos quizá se deban a la casualidad.
+Pruebe que en la hipótesis nula no hay una diferencia relevante entre las opiniones de las compradoras. Pruebe con un nivel de riesgo de 0.01. Siga un enfoque formal, es decir, formule la hipótesis nula, la hipótesis alternativa, etcétera.

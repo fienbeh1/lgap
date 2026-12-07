@@ -1,0 +1,52 @@
+Como ejemplo, considere lo siguiente: un fabricante produce un artículo que le
+cuesta $120 producirlo. Estima en $50 los gastos de operación por ar tículo producido
+y desea obtener una utilidad de operación de $60 por artículo vendido. El precio de
+venta del artículo sería:
+donde P es el precio de venta y C el costo.
+Utilidad bruta  $50  $60  $110
+Precio de venta  $120  $110  $230
+Es costumbre que al fijar los precios de venta la utilidad bruta y la utilidad de
+operación se den como porcentaje, en lugar de una cifra en unidades monetarias. El
+porcentaje puede estar basado en el costo o en el precio de venta. Sin embargo, no
+importa en qué esté basada la utilidad, ésta siempre se suma al costo para hallar el
+precio de venta.
+Ejemplo 2.11
+El propietario de una mueblería compró varios libreros con valor de $1340 cada uno.
+La utilidad bruta para cubrir los gastos de operación y obtener una ganancia razonable es del 70% del costo. ¿Cuál es el precio en que puede vender cada librero, iva
+incluido?
+Solución
+Utilidad bruta  70% de 1340  $938
+Precio de venta sin iva  1340  938  $2278
+Precio de venta con iva  2278  16% de 2278  $2642.48
+■
+Ejemplo 2.12
+Un minorista compró 450 ventiladores en $310 cada uno. Desea añadir una utilidad
+bruta del 50% del precio de venta para cubrir los gastos de operación y la utilidad
+de operación. ¿A qué precio debe vender cada ventilador sin considerar el iva?
+Solución
+Como el precio de venta no se conoce, entonces sea x  precio de venta. La utilidad
+bruta está en función del precio de venta; esto es:
+Utilidad bruta  50% del precio de venta  50% de x  0.50x
+Por lo tanto,
+Precio de venta  costo  utilidad bruta
+x
+x
+0.50
+=
++
+x
+x
+x
+0.50
+0.50
+0.50
+$620
+−
+=
+=
+x
+=
+=
+Cada ventilador se debe vender en $620.
+■
+Matemáticas financieras

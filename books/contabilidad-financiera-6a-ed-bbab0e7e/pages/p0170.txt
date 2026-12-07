@@ -1,0 +1,90 @@
+Estados fi nancieros
+Servi-Mant, S.A.
+Diario general
+Hoja 6
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Pérdidas y ganancias
+5060-1
+$115 650
+Gasto por publicidad
+5020-4
+$20 000
+Gasto por productos químicos
+5020-5
+10 000
+Gasto por depreciación equipo de transporte
+5020-13
+3 750
+Gasto por sueldos y salarios
+5030-1
+55 000
+Gasto por materiales de
+5030-3
+ofi cina
+Gasto por renta
+5030-4
+10 000
+Gasto por servicios
+5030-7
+2 900
+Gasto por mantenimiento
+5030-13
+1 300
+Gasto por depreciación mobiliario y equipo de ofi cina
+5030-12
+1 500
+Gasto por intereses
+5040-1
+ISR
+5050-1
+10 500
+Asiento de cierre de las cuentas de gastos.
+Cierre de la cuenta de pérdidas y ganancias
+Gasto: la cuenta de pérdidas y ganancias que hasta el cierre de las cuentas de ingresos y gastos presenta un saldo acreedor, debe disminuirse con un cargo para cerrar la cuenta y dejarla en ceros. Por
+ello se debe registrar un cargo por la cantidad de $48 350.
+Capital contable: la cuenta de utilidades retenidas se debe aumentar para reconocer las utilidades de
+mayo, por ello se debe hacer un abono por $48 350.
+Servi-Mant, S.A.
+Diario general
+Hoja 6
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Pérdidas y ganancias
+5060-1
+$48 350
+Utilidades retenidas
+3020-1
+$48 350
+Asiento para cerrar la cuenta de pérdidas y ganancias y reconocer la utilidad del ejercicio.
+Cierre de la cuenta de dividendos
+Debido al reparto de dividendos que hubo en la empresa, la cuenta dividendos deberá quedar registrada
+con un saldo de cero. Por tanto, el asiento contable de cierre que se tiene que registrar es el que se presenta a continuación:
+Capital contable: disminuye la cuenta de utilidades retenidas para cerrar la cuenta de dividendos, por
+ello deberá hacerse un cargo por $8 000.
+Capital contable: la cuenta de dividendos pagados deberá abonarse por $8 000 para cerrarla, por lo
+que aumenta.
+Servi-Mant, S.A.
+Diario general
+Hoja 6
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Utilidades retenidas
+3020-1
+$8 000
+Dividendos
+3030-1
+$8 000
+Asiento de cierre de la cuenta de dividendos.

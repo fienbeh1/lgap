@@ -1,0 +1,60 @@
+Cuentas por pagar y su relación con el ciclo de compras y pagos
+una compra a crédito a la compañía Motores y Máquinas, S. A., con valor de $250 000. En este caso,
+Refacciones Originales haría el siguiente registro en sus libros de diario:
+Fecha
+Detalle
+Debe
+Haber
+Compras
+250 000
+Proveedores
+250 000
+Para registrar la compra de mercancía a crédito a la compañía Motores y Máquinas.
+Es costumbre que el comprador entregue al vendedor una orden de compra autorizando la operación. Cuando el proveedor embarca la mercancía, envía una factura
+al comprador, conocida como factura de compra , mientras que para el vendedor es
+una factura de venta . Tanto el comprador como el vendedor la utilizan para realizar
+el asiento en los registros contables. Existen muchos tipos de cuentas por pagar por
+conceptos como intereses, rentas, impuestos, etc., pero en esta sección se tratan principalmente las cuentas por pagar a proveedores.
+Facturas de compras y ventas
+Documentos fuente que sirven de base
+para registrar las operaciones.
+Cuentas por pagar y su relación
+con el ciclo de compras y pagos
+Ya se analizó en capítulos anteriores que el ciclo de operaciones de una empresa está compuesto también por cuentas por pagar . Como se observa en la fi gura 12.4 es importante relacionar esta cuenta con
+las compras de mercancías y su pago correspondiente al fi nalizar el plazo que se tiene como crédito.
+Salida de mercancía
+Entrada de mercancía
+Ventas al
+contado
+Inventario de
+mercancías
+Compras al
+contado
+Compras
+Ventas
+Efectivo
+Ventas a
+crédito
+Cobranza
+Pagos
+Clientes
+Proveedores
+• Gastos generales
+• Gastos y productos fi nancieros
+• Otros gastos y productos
+• Impuestos
+Excedente
+de efectivo
+Inversiones
+temporales
+Capital
+contable
+Pasivo a
+largo plazo
+Adquisiciones
+de activo fi jo
+Figura 12.4 Ciclo de operación de una organización económica.
+Faltante
+de efectivo
+Pasivo a
+corto plazo

@@ -1,0 +1,78 @@
+C95
+Caso 6 Intel Corporation: 1968-2008
+para que realizaran funciones aritméticas en una calculadora que estaba planeando fabricar. Intel emprendió
+el proyecto. Ted Hoff, uno de los inventores de DRAM,
+se preguntó si no tendría más sentido desarrollar una
+computadora miniaturizada para propósitos generales,
+la cual podría programarse para hacer los cálculos aritméticos para la calculadora de la empresa.
+había considerado comprar el 1103 y había comenzado
+a fabricar sus propios chips de memoria. Ahora Intel
+tenía acceso a un mercado antes cerrado que representaba 70% de todas las ventas de memorias.
+Por ese mismo tiempo, un descubrimiento accidental
+en Intel generó una segunda línea de producto: la memoria editable y programable de sólo lectura (EPROM).
+Los chips de memoria de sólo lectura (ROM) estaban
+encontrando numerosas aplicaciones en computación.
+El ROM tenía los datos deseados, por ejemplo, un programa grabado de manera permanente en sus circuitos.
+El ROM se utilizaba para almacenar programas, como
+el sistema operativo de una máquina, o una parte de
+ese sistema. El problema con el ROM es que si un ingeniero cometía un error al programar el chip, tendría
+que quemar otro chip, lo cual era un proceso lento y
+meticuloso. Dov Froham, otro antiguo investigador de
+Fairchild que trabajaba en Intel, analizó la razón de la
+falla de los chips 1103 en el proceso de manufactura.
+Encontró que la causa era que algunas de las “compuertas” dentro de los chips se habían desconectado;
+estaban lotando. Froham se dio cuenta que esta falla
+en el 1103 tenía un posible uso. Podría permitir a un
+ingeniero diseñar un chip ROM que pudiera programarse con facilidad en unos cuantos minutos. Además,
+encontró que los datos en esos chips podían borrarse y
+reeditarse al aplicarles una luz ultravioleta. Ése fue el
+nacimiento del EPROM.
+El proyecto se asignó a Federico Faggin, un ingeniero italiano responsable de algunos de los avances
+en la tecnología MOS mientras trabajaba en Fairchild.
+Aunque después, la empresa japonesa decidió no construir la calculadora, Intel se dedicó con ahínco al proyecto. Faggin, que trabajaba de 12 a 14 horas al día sin
+parar, produjo varios prototipos en poco tiempo. (Una
+fuente de irritación para Fagging era que a pesar de las
+largas horas, su jefe, que imitaba el ejemplo de Grove,
+se quejaba constantemente de que Faggin llegaba tarde
+a trabajar.)
+Debido a los esfuerzos de Faggin, para noviembre de
+1971 Intel tenía su tercer producto, el microprocesador
+4004. En un artículo en Electronic News que acompañó a
+su lanzamiento y que describía al 4004 como una computadora en chip, Gordon Moore anunció el 4004 como
+“uno de los productos más revolucionarios en la historia
+de la humanidad”. Nadie le puso mucha atención. Las
+personas en la industria de las computadoras consideraban el 4004 como una novedad fascinante. Aunque era
+pequeño y barato, podía procesar sólo 4 bits de información a la vez, lo cual lo hacía lento y por tanto inadecuado para su uso en las computadoras de la época.
+Al 4004 le siguió el microprocesador 8008, que podía
+procesar ocho bits de información a la vez. Aunque era
+más rápido, también era un producto en busca de un
+mercado. En un intento por acelerar la adopción, Intel
+comenzó a vender herramientas de desarrollo para que
+ingenieros externos desarrollaran y probaran programas
+para los nuevos microprocesadores con mayor rapidez y
+facilidad. Poco a poco, el microprocesador comenzó a
+incursionar en la industria del cómputo, sobre todo en
+los artículos periféricos como las impresoras y lectores
+de cintas.
+El chip EPROM fascinó a los ingenieros. Una vez que
+Intel resolvió el problema de manufactura y comenzó
+a producir los chips EPROM en grandes cantidades,
+la demanda aumentó. Lo que era mejor, por dos años
+Intel tenía un monopolio virtual sobre el producto.
+Mientras otras empresas trataban de producir chips
+similares, fueron incapaces de resolver los problemas
+de manufactura relacionados. Esto permitió a Intel
+ijar un precio relativamente alto por un producto cuyo
+costo era menor cada día con el aumento constante del
+volumen.
+El nacimiento del
+microprocesador
+La revolución de las
+computadoras personales
+Para 1971, Intel ya había creado dos innovaciones revolucionarias en la industria de los semiconductores: los
+chips DRAM y EPROM. La tercera, el microprocesador,
+se creó ese año. El microprocesador surgió por una consulta de una empresa japonesa. La empresa preguntó a
+Intel si podría construir un conjunto de ocho chips lógicos
+Para mediados de la década de los setenta, estaba surgiendo una nueva industria embrionaria: la industria
+de las computadoras personales. Una empresa llamada
+MITS, con sede en Albuquerque, Nuevo México, fabricó

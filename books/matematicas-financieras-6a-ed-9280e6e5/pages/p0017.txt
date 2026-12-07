@@ -1,0 +1,56 @@
+Si se utilizara una calculadora con lógica aritmética, el resultado sería el siguiente:
+12 195
+■
+El resultado anterior está equivocado debido a que la operación no se llevó a cabo
+utilizando las reglas de prioridad. En esta caso, la calculadora realizó primero la suma
+(250  21  271) y el resultado lo multiplicó por 45 (271  45  12 195).
+En general, las calculadoras científicas y las graficadoras utilizan lógica algebraica,
+y las financieras, lógica aritmética. Las calculadoras básicas también emplean lógica
+aritmética. Por lo tanto, es necesario tener cuidado al realizar operaciones aritméticas
+con una calculadora financiera o básica.
+Las calculadoras con lógica en Notación Polaca Inversa, conocida simplemente
+como notación rpn, por su sigla en inglés (Reverse Polish Notation), se basan en una
+lógica matemática no ambigua que no utiliza paréntesis en los cálculos en cadena y
+que fue desarrollada por el matemático polaco Jan Lukasiewicz (18781956). En este
+libro no se utilizará la notación rpn, de manera que si el lector utiliza una calculadora
+de este tipo deberá tener en cuenta que el procedimiento de cálculo será diferente.
+Ejemplo 1.2
+Obtenga el resultado de
+
+(14.5)(8.42)
+Solución
+
+(14.5)(8.42)
+
+
+(14.5)(70.8964)
+Primero se lleva a cabo la elevación al cuadrado.
+
+
+1027.9978
+A continuación se realiza la multiplicación.
+ 1237.9978
+Finalmente se efectúa la suma.
+Al efectuar la operación anterior con una calculadora que utilice lógica algebraica,
+la secuencia de tecleo sería:
+14.5
+8.42
+1237.9978
+■
+Ejemplo 1.3
+Calcule (16.5) (178)  (21.7) (14.3)  (10.7) (11).
+Solución
+(16.5) (178)  (21.7) (14.3)  (10.7) (11)
+ 2937  310.31  117.7
+Primero se efectúan las multiplicaciones.
+ 3129.61
+La suma y la resta se llevan a cabo al final, siguiendo
+el orden de izquierda a derecha
+Para obtener el resultado de manera directa utilizando una calculadora, la secuencia de tecleo sería la siguiente:
+16.5
+21.7
+14.3
+10.7
+3129.61
+■
+Matemáticas financieras

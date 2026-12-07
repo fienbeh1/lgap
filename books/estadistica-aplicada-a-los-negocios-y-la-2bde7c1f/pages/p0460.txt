@@ -1,0 +1,47 @@
+12.8 ANOVA de dos vías con interacción
+16. Los siguientes datos corresponden a una prueba ANOVA de dos factores.
+Tratamiento
+Bloque
+A
+B
+C
+17. Chapin Manufacturing Company opera 24 horas al día, 5 días a la semana. Los trabajadores alternan turnos cada semana. La gerencia desea saber si hay una diferencia entre los números de unidades producidas por los empleados que trabajan en diversos turnos. Se selecciona una muestra
+de cinco trabajadores y se registran las unidades producidas en cada turno. A un nivel de significancia de 0.05, ¿puede concluir que hay una diferencia entre las tasas de producción medias por
+turno o por empleado?
+Unidades producidas
+Empleado
+Matutino
+Vespertino
+Nocturno
+Skaff
+Lum
+Clark
+Treece
+Morgan
+18. En el área de Tulsa, Oklahoma, hay tres hospitales. Los siguientes datos muestran el número de
+cirugías realizadas a pacientes externos en cada uno de ellos durante la semana pasada. A un nivel
+de significancia de 0.05, ¿puede concluir que hay una diferencia entre los números medios de cirugías realizadas por cada hospital o por día de la semana?
+Número de cirugías realizadas
+Día
+St. Luke’s
+St. Vincent
+Mercy
+Lunes
+Martes
+Miércoles
+Jueves
+Viernes
+12.8 ANOVA de dos vías con interacción
+En la sección anterior se estudiaron los efectos separados o independientes de dos variables,
+rutas hacia la ciudad y conductores, respecto a los tiempos de recorrido medios. Los resultados muestrales indicaron distintos tiempos medios según las rutas. Quizás esto tan sólo se
+relacione con diferencias entre la distancia por las rutas. Los resultados también indicaron diferencias entre los tiempos de conducción medios de los diversos conductores. Tal vez esta
+diferencia se explique al diferenciar las velocidades promedio de los conductores, sin importar la ruta. Existe otro efecto que influye en el tiempo de recorrido. A éste se le denomina efecto de interacción entre la ruta y el conductor sobre el tiempo de recorrido. Por ejemplo, ¿es
+posible que uno de los conductores sea especialmente bueno conduciendo por una o más de
+las rutas? Tal vez un conductor sabe cronometrar con eficacia los semáforos o cómo evitar
+intersecciones muy congestionadas en una o más rutas. En este caso, el efecto combinado
+del conductor y la ruta también explica las diferencias entre los tiempos de recorrido medios.
+Para medir los efectos de interacción es necesario tener al menos dos observaciones en cada
+celda.
+OA8 Realizar una ANOVA
+de dos vías con interacción y
+describir los resultados.

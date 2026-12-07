@@ -1,0 +1,44 @@
+Módulo 1: Matemáticas y Sociedad Aplicaciones estadísticas en las Ciencias Sociales
+variables, y el coeficiente de correlación canónica, que analiza la relación entre dos conjuntos de
+variables, cada uno de ellos con dos o más variables.
+Estadística Inferencial
+El siguiente gran capítulo de la Estadística aplicada a las Ciencias Sociales es la
+Estadística Inferencial. Cuando se quieren hacer inferencias, es decir, suposiciones acerca de lo
+que ocurre en la población global de la que se han tomado las muestras que se están estudiando,
+se utilizan los contrastes de hipótesis. Estos contrastes permiten contestar a preguntas como:
+¿Pertenece una cierta muestra a una determinada población? ¿Pertenecen a la misma población
+dos muestras?
+Para contestar a las anteriores preguntas se adopta un nivel de significación (el máximo
+nivel de error que se asume en la decisión), y se compara con la probabilidad del estadístico de
+contraste. Entonces, si es menor la probabilidad del estadístico de contraste que el nivel de
+significación, se habla de que existen diferencias, o de que se han producido resultados
+significativos.
+Este proceso se formaliza de la siguiente manera:
+1. Fijar el nivel de significación o error alfa.
+2. Establecer una hipótesis nula y una hipótesis alternativa.
+3. Recoger los datos adecuados.
+4. Hallar el estadístico de contraste.
+5. Comparar la probabilidad del estadístico de contraste con el nivel de significación.
+El estadístico de contraste es una cierta fórmula que da como resultado un valor. Este
+valor sigue una cierta distribución. Las distribuciones que siguen estos estadísticos son, en la
+mayoría de los casos: la distribución normal, la distribución t de Student, la distribución chi
+cuadrado y la distribución F.
+Hay diferentes tipos de contrastes dependiendo del objetivo de estudio: diferencia entre
+medias, diferencia entre desviaciones típicas, diferencia entre proporciones, diferencia entre
+correlaciones, y así sucesivamente.
+Diseño Experimental
+Los principales tipos de problemas con que se enfrenta la Estadística en el campo de las
+Ciencias Sociales son los de: diferencia entre grupos, relación entre variables, estructura de los
+datos y separación entre grupos.
+En el estudio de la diferencia entre grupos lo que usualmente se trata de analizar es la
+diferencia entre medias. Y para ello se utiliza la prueba t de diferencia entre medias o el análisis
+de varianza. En ambas técnicas lo que se investiga en realidad es si la diferencia entre las
+medias de los grupos (la llamada variabilidad intergrupos) es significativamente mayor que la
+diferencia dentro de los grupos (la denominada variabilidad intragrupos). El análisis de varianza
+ocupa una gran parte del contenido de la Estadística Inferencial en las Ciencias Sociales ya que
+el número y características de las variables experimentales puede ser muy variado. Y además es
+la base del diseño experimental. Diseño experimental que trata de establecer relaciones de causa
+a efecto entre variables.
+En el estudio de las relaciones entre variables hay dos objetivos principales, uno de
+índole teórica y otro de naturaleza práctica. El primero halla índices analíticos que miden la
+Curso Universitario Interdisciplinar “Sociedad, Ciencia, Tecnología y Matemáticas” 2003

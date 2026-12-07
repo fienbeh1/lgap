@@ -1,0 +1,62 @@
+Capítulo Dieciocho Administración de operaciones 439
+Control de la calidad. Las iniciativas para el mejoramiento de la calidad no serían posibles
+sin los medios para dar seguimiento y evaluar su progreso. Ya sea que tenga que ver con los
+estándares para el control de inventarios, el porcentaje de defectos, las materias primas, u
+otras áreas de la administración de operaciones, el control de calidad es importante. Por
+ejemplo, en la planta de Northrup Grumman Corporation en Rolling Meadows, Illinois,
+se han implementado muchos controles de calidad, como pruebas automatizadas e IT que
+integran el diseño de productos, la manufactura y registra las mejoras en la calidad del proceso. Además, se impulsa a los empleados a tomar decisiones relacionadas con la aceptación
+o el rechazo de los productos a lo largo del proceso de manufactura. El gerente de planta
+comenta, “Este método es útil para dar calidad al producto en lugar de inspeccionar la calidad del producto”. Pero una de las cosas más importantes que hace la compañía es “ir a la
+guerra” con sus clientes (soldados que se preparan para la guerra o viven situaciones de combate real). De nuevo, el gerente de planta comenta, “Lo que nos distingue es que creemos
+que si podemos comprender la misión de nuestros clientes tan bien como ellos, los podemos ayudar a ser más eficaces. No esperamos a que el cliente nos pida hacer algo. Nosotros
+descubrimos qué es lo que nuestro cliente intenta hacer y luego desarrollamos soluciones”.38
+¿Quiénes son?
+Estos tipos de historias de éxito sobre el mejoramiento de la calidad no están limitadas
+solamente a las operaciones en Estados Unidos. Por ejemplo, en una planta de Delphi en
+Matamoros, México, los empleados trabajaron duro para mejorar la calidad y avanzar a grandes pasos. Por ejemplo, el índice de rechazo del cliente de productos embarcados es ahora de
+10 ppm (partes por millón), cuando era de 3000 ppm, una mejora casi de 300 por ciento.39
+Las iniciativas de calidad en muchas compañías Australianas, entre ellas Alcoa de Australia,
+Wormald Security, y Carlton y United Breweries, han provocado mejoras significativas en la
+calidad.40 Y en Valeo Klimasystemme GmbH en Bad Rodach, Alemania, los equipos de ensamblado construyen distintos sistemas de control de clima para los automóviles novedosos de
+Alemania, entre ellos Mercedes y BMW. Las iniciativas de calidad de los equipos de empleados de Valeo han provocado importantes mejoras en distintos estándares de calidad.41
+CÓMO CONTROLAMOS LA CALIDAD:
+Utilizamos el método de mejora Six
+Sigma para enfocarnos en la mejora
+de la calidad de la atención clínica.
+Además, damos seguimiento e
+informamos sobre las mediciones
+de más de 200
+indicadores.
+Para demostrar públicamente su compromiso con la calidad, muchas organizaciones alrededor del mundo se han planteado desafiantes objetivos de calidad; los dos más conocidos
+son ISO 9000 y Six Sigma.
+ISO 9000. El estándar ISO 9000 es una serie de estándares internacionales para la administración de la calidad establecida por la International Organization for Standarization
+(www.iso.org), la cual establece las bases uniformes de los procesos para garantizar que los
+productos se ajustan a las necesidades de los clientes. Estos estándares cubren todo, desde
+la revisión del contrato hasta el diseño del producto y su entrega. Los estándares ISO 9000
+son reconocidos internacionalmente para la evaluación y comparación de las compañías
+en el mercado global. De hecho, este tipo de certificación puede ser un requisito previo
+para hacer negocios globales. Lograr la certificación ISO 9000 es una prueba de que el
+sistema de operaciones de calidad se encuentra en funcionamiento.
+Una encuesta reciente sobre certificados en ISO 9000, disponible en 170 países, mostró que el número de sitios registrados a nivel mundial era de alrededor de 900,000, un
+incremento de 16 por ciento respecto del año anterior.42
+Six Sigma. Motorola popularizó el uso de los rigurosos estándares de calidad hace más de
+30 años, a través de un programa mejorado y de marca registrada llamado Six Sigma.43 Es
+muy sencillo, Six Sigma es un estándar de calidad que establece una meta de no más de
+3.4 defectos por millón de unidades o procedimientos. ¿Qué significa el nombre? Sigma
+es la letra griega que se utiliza en estadística para definir una desviación estándar a partir
+de la curva de campana. Cuanto más grande sea la sigma, menor será la desviación de la
+normal, esto es, menos defectos. En una sigma, dos tercios de aquello que se mide caen
+calidad
+Habilidad de un producto o servicio de realizar de
+manera confiable lo que se supone debe hacer y
+satisfacer las expectativas del cliente.
+ISO 9000
+Serie de estándares internacionales para la
+administración de la calidad que establecen bases
+uniformes de los procesos para garantizar que los
+productos se ajustan a las necesidades de los clientes.
+Six Sigma
+Estándar de calidad que establece una meta de
+no más de 3.4 defectos por millón de unidades o
+procedimientos.

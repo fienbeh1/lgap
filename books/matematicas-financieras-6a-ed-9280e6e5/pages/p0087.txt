@@ -1,0 +1,49 @@
+Para obtener la ecuación de variación se analiza de dos en dos el comportamiento
+de las variables que intervienen en el problema, comparando cada una de ellas con
+la incógnita, y suponiendo que las demás variables permanecen constantes. En este
+problema se tiene que, suponiendo constante el número de trabajadores, a mayor producción de camisas más días se necesitan para producirlas; entonces, estas dos cantidades son directamente proporcionales:
+C
+k d
+en donde C es el número de camisas producidas, d es el número de días y k1 es la constante de proporcionalidad.
+Si, ahora, suponemos que los días trabajados permanecen constantes, se tiene que
+a más personas trabajando, más camisas se producen; por lo tanto, estas cantidades
+son directamente proporcionales:
+C
+k T
+en donde T es el número de trabajadores y k2 es la constante de proporcionalidad.
+Las dos ecuaciones anteriores nos indican que el número de camisas producidas
+es directamente proporcional al número de días y a la cantidad de trabajadores. Por
+lo tanto,
+C
+kdT
+en donde k es la constante de proporcionalidad.
+Al sustituir los datos en la ecuación anterior, se obtiene el valor de k:
+k
+C
+dT
+(5)(30)
+El nuevo valor de C será:
+C
+(40)(3)(25)
+3000 camisas
+■
+Ejemplo 3.14
+Cinco hombres trabajando 8 horas al día han construido 80 metros de una barda en
+10 días. ¿Cuántos días necesitarán 10 hombres, trabajando 6 horas diarias, para construir 100 metros de la misma barda?
+Solución
+Si 5 hombres trabajando 8 horas/día han construido 80 metros de barda en 10 días,
+entonces, 10 hombres trabajando 6 horas/día harán 100 metros de barda en d días, donde
+d es la incógnita.
+Trabajando las variables de dos en dos, como en el ejemplo anterior, se tiene que,
+manteniendo constantes las horas de trabajo por día y la longitud de la barda, como a
+más hombres trabajando se tardan menos días en construir una barda, entonces estas
+cantidades son inversamente proporcionales:
+dH
+k1
+Ahora, manteniendo constantes el número de hombres y la longitud de la barda,
+como a menos horas de trabajo por día se tardan más días en construir una barda,
+entonces estas cantidades son inversamente proporcionales:
+donde H el número de hombres.
+dh
+k2
+Matemáticas financieras

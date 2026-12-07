@@ -1,0 +1,101 @@
+Caso demostrativo: registro de transacciones
+(continuación)
+Servi-Mant, S.A.
+Nombre: ISR por pagar
+Cuenta núm. 2030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+16 D-2
+$10 500
+$10 500
+Saldo antes de ajustes.
+10 500
+Servi-Mant, S.A.
+Nombre: anticipos de clientes
+Cuenta núm. 2040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 25, 2014
+12 D-2
+$40 000
+$40 000
+Saldo antes de ajustes.
+40 000
+Servi-Mant, S.A.
+Nombre: documentos por pagar a largo plazo
+Cuenta núm. 2050-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 15, 2014
+8 D-2
+$40 000
+$40 000
+Saldo antes de ajustes.
+40 000
+Servi-Mant, S.A.
+Nombre: capital social
+Cuenta núm. 3010-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 1, 2014
+1 D-1
+$300 000
+$300 000
+Saldo antes de ajustes.
+300 000
+Servi-Mant, S.A.
+Nombre: dividendos
+Cuenta núm. 3030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+15 D-2
+$8 000
+$8 000
+Saldo antes de ajustes.
+8 000
+Servi-Mant, S.A.
+Nombre: ingresos por servicios
+Cuenta núm. 4010-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 20, 2014
+10 D-2
+$160 000
+$160 000
+Saldo antes de ajustes.
+160 000
+Servi-Mant, S.A.
+Nombre: gasto por publicidad
+Cuenta núm. 5020-4
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 3, 2014
+4 D-1
+$20 000
+$20 000
+Saldo antes de ajustes.
+20 000
+(continúa)

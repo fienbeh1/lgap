@@ -1,0 +1,61 @@
+Ejemplo 11.4
+Una empresa productora de jugos de frutas compra una máquina llenadora rotatoria
+de 12 boquillas en $640 000, la cual tiene una vida útil de 10 años. Su valor de desecho
+será de $10 000 y se estima que se gastarán $15 000 en desmontarla y transportarla a
+una bodega. Calcule el valor en libros de la llenadora al cabo de 6 años.
+Solución
+En este caso se tiene un valor de desecho negativo, ya que al final de la vida útil de la
+máquina se tiene un ingreso de $10 000 y un gasto de $15 000, por lo tanto, el valor
+neto de desecho es de 10 000 – 15 000 = – $5000.
+El cargo anual por depreciación, de acuerdo con la ecuación (11.3), será de:
+=
+−−
+=
+D
+640 000
+( 5000)
+$64 500
+Si V6 es el valor en libros de la máquina al cabo de 6 años de uso, entonces:
+=
+−
+=
+V
+$640 000
+($64 500/año)(6 años)
+$253 000
+■
+En los ejemplos anteriores no se tomó en cuenta la inflación; sin embargo, en ocasiones ésta puede llegar a ser importante. En los dos ejemplos siguientes, la inflación
+será tomada en consideración.
+Ejemplo 11.5
+¿Cuál es el valor de reposición de un equipo industrial que tuvo un costo de 100 000
+dólares, tiene una vida útil de 8 años y la inflación promedio esperada es del 4.6%
+anual?
+Solución
+El valor de reposición se obtiene utilizando la fórmula (6.12):
+(
+)
+=
++
+=
+VC
+100 000 1
+0.046
+143 302.40
+dólares
+■
+Ejemplo 11.6
+¿Cuál es el valor de salvamento de una máquina cuyo costo fue de $454 000, tiene una
+vida útil de 5 años, se deprecia en $77 180 cada año y su valor aumenta el 5% anual
+debido a la inflación?
+Solución
+Si la máquina costó $454 000, al cabo de un año el valor de la máquina aumenta
+el 5% y se deprecia en $77 180. Por lo tanto, el valor de la máquina al cabo de un
+año será:
+=
+−
+=
+C
+(454 000)(1.05)
+77 180
+$399 520
+Matemáticas financieras

@@ -1,0 +1,43 @@
+2.2 Construcción de una tabla de frecuencias
+meras observaciones aparece en la parte inferior de la página anterior. Las variables que recopiló son:
+• Ganancia: la cantidad que obtuvo la distribuidora por la venta de cada vehículo.
+• Edad: la edad del comprador en el momento de la compra.
+• Locación: la distribuidora donde fue adquirido el vehículo.
+• Tipo de vehículo: SUV, sedán, compacto, híbrido o camión.
+• Previo: número de vehículos previamente comprados por el consumidor en cualquiera de
+las cuatro distribuidoras Applewood.
+El conjunto completo de datos se encuentra disponible en el sitio web de McGraw-Hill y en el
+apéndice A.5, que se ubica al final del libro.
+2.2 Construcción de una tabla de frecuencias
+Recuerde que, en el capítulo 1, al grupo de técnicas que se utilizan para describir un conjunto de datos se les denominó estadística descriptiva. En otras palabras, la estadística descriptiva se encarga de organizar datos con el fin de mostrar la distribución general de éstos y el
+lugar en donde tienden a concentrarse, además de señalar valores de datos poco usuales o
+extremos. El primer procedimiento que se emplea para organizar y resumir un conjunto de
+datos es una tabla de frecuencias.
+TABLA DE FRECUENCIAS Agrupación de datos cualitativos en clases mutuamente excluyentes
+que muestra el número de observaciones en cada clase.
+En el capítulo 1 se distingue entre variables cualitativas y cuantitativas. Para recordar, una
+variable cualitativa es de naturaleza no numérica; es decir, que la información es clasificable
+en distintas categorías. No hay un orden particular en estas categorías. Ejemplos de datos
+cualitativos incluyen la afiliación política (demócrata, conservador, independiente), el lugar de
+nacimiento y el método de pago al comprar en Barnes and Noble (efectivo, cheque o cargo a
+tarjeta de crédito). Por otra parte, las variables cuantitativas son de índole numérica. Ejemplos
+de datos cuantitativos relacionados con estudiantes universitarios incluyen el precio de los
+libros de texto, edad y horas que pasan estudiando cada semana del semestre.
+OA1 Hacer una tabla de
+frecuencias a partir de un
+grupo de datos.
+En los datos de Applewood Auto Group existen cinco variables para cada venta de vehículo: la edad del comprador, monto de la ganancia, distribuidora que hizo la venta, tipo
+de vehículo vendido y número de compras previas del consumidor. La distribuidora y el tipo de
+vehículo son variables cualitativas. El monto de la ganancia, la edad del comprador y el número de compras previas son variables cuantitativas.
+Suponga que la señora Ball desea resumir las ventas del mes pasado por
+locación. Para resumir estos datos cualitativos, clasifique los vehículos que se
+vendieron el mes pasado de acuerdo con la concesionaria: Tionesta, Olean,
+Sheffield o Hilltop. Utilice la concesionaria para elaborar una tabla de frecuencias con cuatro clases mutuamente excluyentes (distintivas), lo cual significa
+que un vehículo no puede pertenecer a dos de ellas. Cada vehículo se clasifica sólo en una de las cuatro concesionarias mutuamente excluyentes. La tabla
+2-1 es la tabla de frecuencias. El número de observaciones, que representa las
+ventas en cada local, recibe el nombre de frecuencia de clase. En este caso,
+la frecuencia de clase de los vehículos que se vendieron en la locación Kanees
+es 52.
+Frecuencias relativas de clase
+Es posible convertir las frecuencias de clase en frecuencias relativas de clase para mostrar la
+fracción del número total de observaciones en cada una de ellas. Así, una frecuencia relativa

@@ -1,0 +1,90 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+4. Los comandos en Minitab para la gráfica de barras c de la
+página 741 son:
+a)
+Escriba los datos del número de palabras mal escritas
+de la página 740.
+b)
+Haga clic en Stat, Control Charts, Attribute Charts, C
+y oprima Enter.
+c)
+Seleccione Variable e indique el número de palabras
+mal escritas, luego haga clic en Labels y escriba el título en el espacio proporcionado; después, haga clic en
+OK dos veces.
+Capítulo 19
+Respuestas a las autoevaluaciones
+19-1
+Gráfica de líneas X
+5.916
+LCS
+Porcentaje
+Conteo
+X
+.084
+LCI
+medicamentos
+Alimentos mal
+del personal
+Condiciones
+Error en los
+preparados
+Hora (a.m.)
+insalubres
+que hacer
+deficiente
+Atención
+Falta de
+respeto
+Nada
+LCI
+D3R
+0(4)
+Porcentaje
+acumulado
+88 100 100
+LCS
+D4R
+2.282(4)
+9.128
+Gráfica de rangos
+9.128
+LCS
+Setenta y tres por ciento de las quejas son por alimentos
+malos, atención deficiente o condiciones insalubres.
+Éstos son los factores que el administrador debe corregir.
+19-2 a)
+R
+Veces de la muestra
+LCI
+Hora (a.m.)
+Total
+Promedio
+Rango
+b) Sí. Tanto la gráfica de la media como la gráfica del
+rango indican que el proceso está bajo control.
+c  25
+12  2.083
+19-3
+X  9
+3  3 R  12
+3  4
+LCS
+2.083
+312.083
+6.413
+LCI
+2.083
+312.083
+2.247
+LCS y LCI
+X
+A2R
+Como LCI es negativo, se establece LCI  0. El turno con
+7 defectos está fuera de control.
+19-4 P(X 
+ .30 y n  20)  .036
+2 ƒ 
+0.729(4)
+LCS
+5.916 LCI
+0.084

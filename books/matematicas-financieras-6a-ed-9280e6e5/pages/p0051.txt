@@ -1,0 +1,66 @@
+2.1 Porcentaje
+Porcentaje, llamado también tanto por ciento, proviene de la palabra latina per centum,
+que significa por ciento. El cálculo del porcentaje es una de las operaciones más utilizadas en el campo comercial y financiero, ya que se emplea para indicar aumentos,
+disminuciones, utilidades, tasas de interés, tasas de descuento, etcétera.
+El término por ciento significa centésima; es decir, el porcentaje de un número N es
+una fracción con numerador N y denominador 100. El símbolo de porcentaje es %. Así,
+por ejemplo:
+15% significa
+0.15
+El símbolo % surgió como
+una deformación de la abreviatura de la palabra ciento
+(Cto). El primero en usar el
+símbolo fue el matemático
+italiano Delaporte, que en
+1685 lo empleó en su obra
+Guía del Comerciante.
+4.18% significa
+4.18
+0.0418
+210% significa
+2.10
+Asimismo, cualquier número puede ser escrito en forma de porcentaje; simplemente se multiplica por 100 y se agrega el símbolo %. Por ejemplo:
+0.25
+(0.25)(100)%
+25%
+0.0188
+(0.0188)(100)%
+1.88%
+¿Qué significa, entonces, la expresión “18% de 250”? Como 18% significa 18 centésimas, esta expresión significa: 18 centésimas de 250. Por lo tanto,
+18% de 250
+100 (250)
+(0.18)(250)
+El número 45 recibe el nombre de producto, 18% es el porcentaje y 250 se llama base.
+Ejemplo 2.1
+Obtenga el 16.75% de 2600.
+Solución
+16.75% de 2600 significa 16.75 centésimas de 2600; esto es:
+⎠
+⎟⎟
+=
+=
+16.75% de 2600
+16.75
+(2600)
+(0.1675)(2600)
+435.5
+■
+⎞
+⎛
+⎝
+⎜⎜
+=
+Ejemplo 2.2
+Raúl compró a crédito un televisor que cuesta $9650. Si dio un enganche del 25% de su
+precio, ¿de cuánto fue el pago inicial?
+Solución
+Pago inicial 
+(
+)
+=
+=
+25% de 9650
+0.25 (9650)
+$2412.50
+■
+Matemáticas financieras

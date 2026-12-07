@@ -1,0 +1,53 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+a) Seleccione una muestra aleatoria de cuatro agentes. Los números aleatorios son: 02, 59, 51,
+25, 14, 29, 77, 69 y 18. ¿Qué distribuidores se incluirán en la muestra?
+b) Utilice la tabla de números aleatorios para seleccionar su propia muestra de cuatro agentes.
+c) Una muestra consta de cada séptimo distribuidor. El número 04 se selecciona como punto de
+partida. ¿Qué agentes se deben incluir en la muestra?
+8.3 “Error” de muestreo
+En la sección anterior se estudiaron métodos de muestreo útiles para seleccionar una muestra que constituya una representación imparcial o sin sesgos de la población. Es importante
+señalar que, en cada método, la selección de cualquier posible muestra de determinado tamaño de una población tiene una posibilidad o probabilidad conocida, que constituye otra forma
+de describir un método de muestreo sin sesgo.
+Las muestras se emplean para determinar características de la población. Por ejemplo,
+con la media de una muestra se calcula la media de la población. No obstante, como la muestra forma parte o es una porción representativa de la población, es poco probable que su
+media sea exactamente igual a la media poblacional. Asimismo, es poco probable que la desviación estándar de la muestra sea exactamente igual a la desviación estándar de la población.
+Por lo tanto, puede esperar una diferencia entre un estadístico de la muestra y el parámetro de
+la población correspondiente. Esta diferencia recibe el nombre de error de muestreo.
+OA3 Definir un error de
+muestreo.
+ERROR DE MUESTREO Diferencia entre el estadístico de una muestra y el parámetro de la
+población correspondiente.
+El siguiente ejemplo aclara el concepto de error de muestreo.
+Ejemplo
+Revise el ejemplo anterior de la página 268, en el que estudió el número de habitaciones rentadas en Foxtrot Inn, en Tryon, Carolina del Norte. La población se refiere al número de habitaciones rentadas cada uno de los 30 días de junio de 2011. Determine la media de la población.
+Utilice Excel u otro software de estadística para seleccionar tres muestras aleatorias de cinco
+días. Calcule la media de cada muestra y compárela con la media poblacional. ¿Cuál es el error
+de muestreo en cada caso?
+Durante el mes se rentaron un total de 94 habitaciones. Por lo tanto, la media de las unidades
+que se rentaron por noche es de 3.13. Ésta es la media de la población. Este valor se designa
+con la letra griega .
+Solución
+N  0  2  3  . . .  3
+  ©X
+ 94
+30  3.13
+La primera muestra aleatoria de cinco noches dio como resultado el siguiente número de habitaciones rentadas: 4, 7, 4, 3 y 1. La media de esta muestra de cinco noches es de 3.8 habitaciones, que se representa como
+. La barra sobre la X recuerda que se trata de una media
+muestral, y el subíndice 1 indica que se trata de la media de la primera muestra.
+X1
+X1  ©X
+n  4  7  4  3  1
+ 19
+5  3.80
+El error de muestreo de la primera muestra es la diferencia entre la media poblacional (3.13) y
+la media muestral (3.80). De ahí que el error muestral sea (
+). La
+segunda muestra aleatoria de cinco días de la población de 30 días de junio arrojó el siguiente número de habitaciones rentadas: 3, 3, 2, 3 y 6. La media de estos cinco valores es de 3.4,
+que se calcula de la siguiente manera:
+X1    3.80  3.13  0.67
+X2  ©X
+n  3  3  2  3  6
+ 3.4
+El error de muestreo es (
+).
+X2    3.4  3.13  0.27

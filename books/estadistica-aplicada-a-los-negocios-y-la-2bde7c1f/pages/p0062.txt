@@ -1,0 +1,45 @@
+2.6 Representación gráfica de una distribución de frecuencias
+Ejemplo
+En seguida aparece la distribución de frecuencias de las ganancias por ventas de vehículos el
+mes pasado en el Applewood Auto Group.
+Ganancia
+Frecuencia
+$ 200 a $ 600
+600 a 1 000
+1 000 a 1 400
+1 400 a 1 800
+1 800 a 2 200
+2 200 a 2 600
+2 600 a 3 000
+3 000 a 3 400
+Total
+Construya un histograma. ¿Qué conclusiones obtiene de la información que se presenta en el
+histograma?
+Las frecuencias de clase se colocan en una escala ubicada en el eje vertical (eje Y), mientras que
+a lo largo del eje horizontal se colocan los límites de clase o los puntos medios de clase. Para
+ilustrar la construcción del histograma, las primeras tres clases aparecen en la gráfica 2-3.
+Solución
+Número de vehículos
+(frecuencia de clase)
+1 000
+1 400
+Ganancia (dólares)
+GRÁFICA 2-3 Construcción de un histograma
+Observe que en la gráfica 2-3 la ganancia que produjeron ocho vehículos fue de $200 a
+$600. Por consiguiente, la altura de la columna de dicha clase es 8. Hay 11 vehículos en los
+que la ganancia fue de $600 a $1 000. Por consiguiente, es lógico que la altura de dicha columna sea 11. La altura de la barra representa el número de observaciones en la clase.
+Este procedimiento se aplica en todas las clases. El histograma completo aparece en la
+gráfica 2-4. Advierta que no hay espacio entre las barras. Ésta es una característica del histograma, debida a que la variable marcada en el eje horizontal es cuantitativa y pertenece a la
+escala de medición de intervalo. En una gráfica de barras, la escala de medición es nominal y
+las barras verticales están separadas. Éstas son diferencias importantes entre el histograma y
+la gráfica de barras.
+A partir del histograma de la gráfica 2-4, es posible concluir lo siguiente:
+1.
+La ganancia que se obtuvo por la venta de un vehículo está en un rango de $200 a $3 400.
+2.
+Las ganancias se concentran entre $1 000 y $3 000. La ganancia sobre 157 vehículos, u
+87%, cayeron dentro de este rango.
+3.
+La mayor concentración, o frecuencia más alta, se encuentra en la clase de $1 800 a
+$2 200. La mitad de esta clase es $2 000. Por lo tanto, la ganancia típica en la venta de un
+vehículo es de $2 000.

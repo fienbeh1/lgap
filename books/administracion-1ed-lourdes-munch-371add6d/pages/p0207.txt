@@ -1,0 +1,30 @@
+Optimización
+Unidad VI Áreas funcionales de la empresa
+Los inventarios se refieren a la cantidad de producto almacenado,
+necesario para satisfacer las necesidades de la producción en proceso y del producto terminado en relación con los clientes.
+El inventario se refiere al registro de la cantidad de materiales
+que se almacenan en la empresa.
+Los almacenes son los lugares físicos o bodegas donde se ordena,
+organiza y guardan los materiales de la empresa.
+La optimización se refiere al logro de la máxima productividad y
+rendimiento de los materiales.
+La relación insumo-producto define los índices de productividad de
+una organización. El objetivo de la administración de materiales es lograr su máxima productividad con el mínimo de recursos. Existen varias técnicas para optimizar los recursos materiales; entre éstas, cabe
+destacar la investigación de operaciones, la simplificación del trabajo,
+la ingeniería de métodos y el MRP (por sus siglas en inglés: Material
+Requirments Planning).
+Uno de los métodos más usuales para la optimización de requerimientos de materiales es el MRP. Este sistema incluye un programa
+maestro, una lista de materiales, el flujo de procesos o sus etapas; el
+requerimiento bruto o la cantidad total necesaria de materiales; los requerimientos netos y la cantidad de materiales que deben comprarse.
+Los sistemas MRP generan la lista de materiales con base en el calendario de producción de la empresa. La lista de materiales especifica la
+cantidad y el tiempo de requisición de cada material. Esta información se
+relaciona con los inventarios y da origen al pedido minimizando tiempos
+y garantizando el abastecimiento. La optimización permite el mantenimiento suficiente de la calidad y la cantidad de los materiales, con lo cual
+evita costos excesivos de almacenaje, mermas, desperdicios y pérdida de
+clientes; consecuentemente, incrementa los rendimientos de la empresa.
+Materias primas y control de inventarios
+Las materias primas son los elementos, sustancias o insumos necesarios para producir un artículo.
+El objetivo del control de inventarios es mantener la calidad óptima
+de los materiales, y la existencia y disponibilidad inmediata de los
+mismos para que se minimicen los costos de almacenaje.
+Una de las funciones básicas de la administración de recursos materiales es el control de inventarios.

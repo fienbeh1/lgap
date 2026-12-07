@@ -1,0 +1,84 @@
+ciento anual. Puede imaginar que la respuesta es 100 dólares porque acabamos de calcular que 100 dólares invertidos hoy a 10 por ciento anual se convierten en
+110 dólares en un año. Por lo tanto, el valor presente
+de 110 dólares un año antes es de 100 dólares. Pero
+usemos la fórmula. Si colocamos las cifras en la fórmula
+anterior, tenemos que
+Valor presente =
+$110
+(1 + 0.1)
+= $110
+1.1
+= $100.
+Para calcular el valor presente de una cantidad de
+dinero dentro de dos años, se usa la fórmula:
+Cantidad de dinero
+dentro de dos años
+Valor presente 
+(1  r)2
+Use esta fórmula para calcular el valor presente de
+121 dólares dentro de dos años a una tasa de interés
+de 10 por ciento anual. Con estas cifras, la fórmula
+nos da
+Valor presente =
+$121
+(1 + 0.1)2
+= $121
+(1.1)2
+= $121
+1.21
+= $100
+Podemos calcular el valor presente de una cantidad
+de dinero dentro de n años, utilizando la fórmula
+general:
+Cantidad de dinero
+dentro de n años
+Valor presente 
+(1  r)n
+Por ejemplo, si la tasa de interés es de 10 por ciento anual, los 100 dólares que se recibirán dentro de
+10 años tienen un valor presente de 38.55 dólares.
+Es decir, si 38.55 dólares se invierten hoy a una tasa
+de interés de 10 por ciento anual, se acumularán hasta
+llegar a 100 dólares dentro de 10 años.
+Nota matemática
+Valor presente de una serie de
+cantidades futuras
+Hemos visto cómo calcular el valor presente de una cantidad de dinero dentro de uno, dos y n años. La mayor
+parte de las aplicaciones prácticas del valor presente
+calculan el valor presente de una serie de cantidades
+futuras de dinero que se extienden durante varios años.
+Un ejemplo es el pago que hace una aerolínea por el
+arrendamiento de aviones.
+Para calcular el valor presente de una serie de cantidades a lo largo de varios años, utilizamos la fórmula mencionada y la aplicamos a cada año. Después sumamos los
+valores presentes de todos los años a fin de determinar
+el valor presente de la serie de cantidades.
+Por ejemplo, suponga que una empresa espera pagar
+100 dólares por año durante los próximos cinco años, e
+imagine que la tasa de interés es de 10 por ciento anual
+(0.1 anual). El valor presente (VP) de esos cinco pagos
+de 100 dólares cada uno se calcula utilizando la siguiente fórmula:
+VP = $100
+1.1
++ $100
+1.12 + $100
+1.13 + $100
+1.14 + $100
+1.15 ,
+que es igual a
+VP = $90.91 + $82.64 + $75.13 + $68.30 + $62.09
+= $379.07.
+Como podemos ver, la empresa paga un total de
+500 dólares en cinco años, pero debido a que el dinero
+se paga en el futuro, no valdrá lo mismo que 500 dólares de hoy. Su valor presente es de sólo 379.07 dólares.
+Y cuanto más lejos en el futuro se pague ese dinero,
+menor será su valor presente. Los 100 dólares que se
+pagarán dentro de un año tienen un valor de 90.91
+dólares hoy, mientras que los 100 dólares que se pagarán
+dentro de cinco años tienen un valor de sólo 62.09 dólares en este momento.
+La decisión
+Si esta empresa pudiera alquilar una máquina durante
+cinco años a 100 dólares por año o comprarla en 500 dólares, decidiría rentarla. Sólo si la empresa pudiera comprar la máquina en menos de 379.07 dólares, tomaría
+la decisión de comprarla.
+Muchas decisiones personales y de negocios dan lugar
+a cálculos como el que acabamos de realizar. La decisión
+de comprar o rentar un apartamento, saldar un préstamo
+estudiantil o mantenerlo otro año, puede tomarse realizando los cálculos anteriores.

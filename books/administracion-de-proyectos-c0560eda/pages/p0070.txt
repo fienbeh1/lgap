@@ -1,0 +1,31 @@
+46 Administración de proyectos
+Fase 4. Efectuar una evaluación luego de la instalación del sistema
+El sistema contó con seis meses de garantía durante los cuales se reportaron algunos defectos de
+interacción hombre-máquina y se requirió modelar e incluir tres casos de excepción de procesos
+que no se habían considerado durante los requisitos. En general, la evaluación fue satisfactoria.
+Fase 5. Presentar un reporte fi nal a la administración
+Se realizó un reporte de cierre de contrato de implantación que incluyó la memoria técnica actualizada, password, confi guración y manuales. Se ejecutó el pago fi nal. Al cliente se le entregó una
+evaluación fi nal de proyecto.
+2.2.6 Formulación y evaluación de proyectos [Arreola y Zambrano 07]
+1. Análisis de mercado
+2. Estudio técnico
+3. Estudio económico
+4. Estudio fi nanciero
+5. Análisis de riesgos
+Tabla 2.6 Método 52 de formulación y evaluación de proyectos
+Estos autores consideran que el tema de la formulación y evaluación de proyectos de inversión es muy extenso y multidisciplinario, y contempla aspectos de mercado, técnicos,
+económicos y fi nancieros, así como análisis de riesgos. Actualmente este tema ha sido
+ampliamente tratado en innumerables libros, ensayos, tesis y artículos especializados.
+La mayoría, sin embargo, se limita a tratar el aspecto fi nanciero del problema. En este
+espacio haremos un resumen de la propuesta integral de Arreola y Zambrano para evaluar
+proyectos. Hay que mencionar que este método de trabajo está respaldado por un
+software llamado DECIDE® que facilita la evaluación.
+Si el lector requiere tomar una decisión respecto de algún proyecto de inversión, si va a
+tramitar algún fi nanciamiento, apoyo de gobierno o su actividad es la consultoría, los autores recomiendan que estructure y tome en cuenta los pasos que se indican en las tablas
+2.7 a la 2.11, lo que le permitirá formular y analizar adecuadamente su proyecto.
+Independientemente de la cuantía del proyecto, si éste fracasa, se pone en riesgo el capital social de una empresa o el patrimonio de una o varias personas, de ahí la importancia
+de aplicar siempre un método como el descrito para cualquier proyecto de inversión.
+El Método 52 de Arreola y Zambrano pretende ser una guía con los elementos
+indispensables para la toma de decisiones. Es posible adicionar otros temas, lo cual enriquecería el análisis. Sin embargo, si se omite alguno de los que aquí se mencionan, el
+proyecto carecerá de un soporte sólido. Ahora bien, eso no implica que no se puedan
+tratar los diversos temas paulatinamente. Según el estadio del proyecto y su complejidad

@@ -1,0 +1,78 @@
+C101
+Caso 6 Intel Corporation: 1968-2008
+Intel. Los ingenieros de Microsoft parecían estar más
+preocupados en agregar más prestaciones a sus productos que en modernizar su código para aprovechar todas
+las capacidades de los microprocesadores de Intel.
+generó quejas de varios de los clientes de Intel, que sentían
+que la empresa estaba compitiendo indirectamente contra ellos en el mercado inal y disminuyendo las barreras
+de ingreso a la industria de las PC. Después de dar marcha atrás, a principios de la década de los noventa, Intel
+salió de este negocio. Sin embargo, la empresa continuó
+produciendo tarjetas madre (grandes tarjetas de circuitos impresos que contienen a los microprocesadores),
+otros chips críticos, ranuras para conectar memoria y
+procesadores de gráicos, etcétera.
+Microsoft, por otra parte, estaba interesada en hacer
+que el sistema operativo Windows fuera tan ubicuo
+como fuera posible. Desde luego, esto suponía hacer una
+versión de Windows que se ejecutara en otros microprocesadores, como los chips RISC de nueva generación.
+Durante la década de los noventa, Microsoft estaba
+pendiente de los usuarios de las potentes estaciones
+computacionales de trabajo, muchas de las cuales utilizaban chips RISC. Esta pesadilla para Intel se volvió real
+cuando Microsoft anunció el desarrollo del Windows
+NT, una versión vanguardista de Windows que se ejecutaría en microprocesadores Intel y RISC, incluido el
+PowerPC. Lo que detuvo la pesadilla fue el desarrollo de
+Pentium Pro, que eran tan rápido y eiciente que eclipsó
+a los rivales que utilizaban la arquitectura RISC.
+La incursión de Intel en el área de las tarjetas madre
+aseguró una difusión más rápida de cada nueva generación de chips, al facilitar a las empresas de PC incorporarlas a sus máquinas. Esta maniobra enfureció a fabricantes
+de PC como Compaq e IBM quienes solían fabricar sus
+tarjetas madre. Compaq pudo ganar una ventaja competitiva al llevar al mercado antes que muchos una PC
+que contuviera la última generación de chips Intel. Utilizaron chips de AMD y al principio rehusaron participar
+en el esquema de desarrollo de marca Intel Inside. Sin
+embargo, para mediados de la década de los noventa, la
+posición de Intel había adquirido tal fuerza que la reacción de estas empresas tuvo repercusiones mínimas.
+Relejo de estas tensiones subyacentes, las relaciones
+entre Andy Grove y Bill Gates de Microsoft solían ser
+inestables, según se dice, muchas juntas terminaban en
+trifulca. Esto comenzó a cambiar a mediados de la década
+de los noventa, y quizá se debió a que, tras el fracaso del
+reto RISC ante Intel, las dos empresas y sus respectivos
+líderes reconocieron su interdependencia y decidieron
+que la cooperación era mejor que el conlicto. A partir de
+1996 se llevaban a cabo juntas entre Grove y Gates, con
+el in de coordinar la estrategia y resolver las diferencias.
+Intel continuó produciendo tarjetas madre durante
+la primera década de este siglo, a pesar de que los márgenes de utilidad eran más bajos que las ventas de los
+microprocesadores autónomos. Para 2007, alrededor de
+24% de los ingresos de Intel provenían de la venta
+de tarjetas madre. En este punto, los grandes OEM con
+alcance global (HP, Dell, Lenovo, Acer, Toshiba y Apple),
+representaban aproximadamente 50 a 53% de las ventas globales de PC y el resto estaba en manos de una
+larga ila de marcas locales menores. Hasta 2007, 18%
+de las ventas totales de Intel (chips autónomos y tarjetas madre) correspondía a Dell. Hewlett-Packard (HP)
+representaba otro 17% y ninguna otra empresa representaba más de 10 por ciento.
+La era Barrett
+En 1998, Craig Barrett sucedió a Andy Grove como
+CEO. Un antiguo profesor de ingeniería de Stanford que
+se había convertido en director de operaciones de Intel en
+1993, la gestión de Barrett como CEO estuvo marcada
+por un impulso agresivo hacia nuevos mercados. Para la
+década de los noventa, internet comenzaba a ocupar un
+lugar central en la industria de la computación y Barrett
+vio oportunidades al extender el alcance de Intel enfocado en los chips para llegar a los dispositivos inalámbricos y mecanismos de redes de cómputo. Además, a
+Barrett le preocupaba que sin diversiicación de producto
+Intel no fuera capaz de mantener su ritmo de crecimiento,
+dada la madurez del mercado de las PC en muchas naciones desarrolladas. En sus primeros tres años como CEO,
+Intel gastó $12 000 millones en adquisiciones e iniciativas
+internas de nuevos negocios diseñadas para fortalecer la
+posición de la empresa en estas áreas emergentes.
+La conexión con Microsoft
+Durante los años ochenta y gran parte de los noventa,
+la relación entre Intel y Microsoft no fue fácil. Cuando
+Microsoft lanzó Windows 3.0 en 1990, su primer sistema operativo con un GUI, la demanda de nuevas PC
+que ejecutaran programas pesados de gráicos se intensiicó. Lo mismo sucedió cuando cinco años más tarde
+hizo su aparición el Windows 95. En ambos casos, Intel
+fue el beneiciario del ciclo de mejora resultante. Era evidente que Intel necesitaba a Microsoft, pero esto no
+signiicaba que Intel lo respetara por eso. Intel se sentía
+frustrado de que Microsoft no pareciera interesado en
+optimizar su software para ejectutarlo en los chips de
+El impulso que dio Barrett a estas áreas no pudo producir rendimientos rápidos. Para 2004, Intel sólo tenía

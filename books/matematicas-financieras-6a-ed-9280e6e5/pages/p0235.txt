@@ -1,0 +1,124 @@
+Solución
+Solución 1
+Al ser la tasa efectiva una tasa de interés capitalizable cada año, entonces,
+(
+)
+=
++
+=
+F
+70 000 1
+0.10
+$112 735.70
+Solución 2
+A partir de la tasa efectiva se obtiene la tasa nominal capitalizable cada mes, utilizando la ecuación (6.6). Una vez obtenida la tasa nominal, se calcula el monto.
+=
++
+−
+⎡
+⎣⎢
+⎤
+⎦⎥
+=
+=
+i
+0.10
+0.0956897
+9.56897%
+anual capitalizable cada mes
+Por lo tanto,
+■
+⎠
+⎟⎟
+=
+F
+70 000 1
+0.0956897
+$112 735.70
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+En ocasiones es necesario conocer la tasa efectiva para un período diferente de un
+año. En este caso, es necesario modificar la fórmula de tasa efectiva anual. Si en la
+ecuación (6.5), en lugar de elevar el binomio a la potencia m (número de períodos de
+capitalización en un año), se eleva a la potencia n, donde n es el número de períodos
+de capitalización en el período considerado, se obtiene la fórmula para calcular la tasa
+efectiva en un período diferente del anual. Esto es,
+n
+⎞
+=
++
+⎛
+⎠
+⎟⎟
+−
+i
+i
+m
+⎝
+⎜⎜
+ep
+(6.7)
+donde iep es la tasa efectiva por período, el cual consta de n períodos de capitalización.
+A la tasa efectiva por período se le llama, también, tasa
+de rendimiento por período.
+Ejemplo 6.26
+Se invierten $85 000 a una tasa nominal del 18% capitalizable cada mes durante 9 meses.
+Calcule,
+a) el monto al final de los 9 meses,
+b) la tasa efectiva anual y
+c) la tasa efectiva en el período de inversión, es decir, en el período de 9 meses.
+Solución
+⎠
+⎟⎟
+=
+F
+85 000 1
+0.18
+$97 188.15
+a)
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+=
+i
+0.18
+19.561817% anual
+e
+b)
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+c) Para obtener la tasa efectiva en el período de 9 meses, se utiliza la ecuación (6.7),
+donde n es el número de períodos de capitalización que hay en el período deseado. Como la capitalización es mensual, entonces en el período de inversión
+hay 9 períodos de capitalización; por lo tanto, n  9.
+en el período de 9 meses
+⎠
+⎟⎟
+−
+=
+=
+i
+0.18
+0.14339
+14.339%
+ep
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Matemáticas financieras

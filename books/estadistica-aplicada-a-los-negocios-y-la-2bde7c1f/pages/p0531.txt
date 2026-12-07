@@ -1,0 +1,97 @@
+CAPÍTULO 13 Regresión lineal y correlación
+a) ¿Cuántas casas había en la muestra?
+b) Calcule el error estándar de estimación.
+c) Calcule el coeficiente de determinación.
+d) Calcule el coeficiente de correlación.
+e) Con un nivel de significancia de 0.05, ¿la evidencia sugiere una asociación positiva entre el
+valor de mercado de las casas y el tamaño de la casa en pies cuadrados?
+56. En la siguiente tabla se muestra el interés porcentual anual del capital (rentabilidad) y el crecimiento porcentual anual medio de las ventas de ocho compañías aeroespaciales y de la defensa.
+Compañía
+Rentabilidad
+Crecimiento
+Alliant Techsystems
+23.1
+8.0
+Boeing
+13.2
+15.6
+General Dynamics
+24.2
+31.2
+Honeywell
+11.1
+2.5
+L-3 Communications
+10.1
+35.4
+Northrop Grunmman
+10.8
+6.0
+Rockwell Collins
+27.3
+8.7
+United Technologies
+20.1
+3.2
+a) Calcule el coeficiente de correlación. Realice una prueba de hipótesis para determinar si es
+razonable concluir que la correlación entre la población es mayor que 0. Utilice el nivel de significancia 0.05.
+b) Elabore la ecuación de regresión de la rentabilidad con base en el crecimiento. ¿Podemos concluir que la pendiente de la recta de regresión es negativa?
+c) Utilice un paquete de software estadístico para determinar el residual de cada observación.
+¿Qué compañía tiene el residual mayor?
+57. En los siguientes datos aparece el precio al menudeo de 12 computadoras portátiles, seleccionadas al azar, junto con sus velocidades de procesador correspondientes en gigahertz.
+Computadora Velocidad
+Precio
+Computadora
+Velocidad
+Precio
+2.0
+$2 017
+2.0
+$2 197
+1.6
+1.6
+1 387
+1.6
+1 064
+2.0
+2 114
+1.8
+1 942
+1.6
+2 002
+2.0
+2 137
+1.0
+1.2
+1 012
+1.4
+a) Elabore una ecuación lineal que sirva para describir cómo depende el precio de la velocidad del
+procesador.
+b) Con base en su ecuación de regresión, ¿hay alguna computadora que parezca tener, de manera particular, un precio menor o mayor?
+c) Calcule el coeficiente de correlación entre dos variables. Con un nivel de significancia de 0.05
+realice una prueba de hipótesis para determinar si la correlación de la población puede ser
+mayor que 0.
+58. Una cooperativa de compras para el consumidor probó el área de calefacción efectiva de 20
+calentadores eléctricos distintos, con consumos, en vatios, distintos. Los resultados son los
+siguientes.
+Calentador
+Vatios
+Área
+Calentador
+Vatios
+Área
+1 500
+1 250
+1 500
+1 250
+1 500
+1 250
+2 000
+1 250
+1 500
+1 000
+2 000
+1 500
+1 000
+1 250
+1 500

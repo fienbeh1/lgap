@@ -1,0 +1,44 @@
+16.5 Tendencia lineal
+16.5 Tendencia lineal
+La tendencia de largo plazo de muchas series de negocios, como ventas, exportaciones y producción, con frecuencia se aproxima a una recta. En este caso, la ecuación para describir este
+crecimiento es:
+(16-1)
+Yˆ  a  bt
+OA3 Determinar una ecuación de tendencia lineal.
+donde:
+que se lee Y testada, es el valor proyectado de la variable Y de un valor seleccionado
+de t.
+a es la intersección con el eje Y. Es el valor estimado de Y cuando t  0. Otra forma de
+Yˆ
+expresar esto es: a es el valor estimado de Y donde la línea cruza el eje Y cuando t es
+cero.
+b es la pendiente de la recta, o el cambio promedio en
+por cada aumento de una unidad en t.
+t es cualquier valor de tiempo seleccionado.
+Yˆ
+La pendiente de la recta de la
+tendencia es b.
+Para ilustrar el significado de , a, b y t en un problema de serie de tiempo, en la gráfica
+16-5 se traza una recta para representar la tendencia habitual de las ventas. Suponga que esta
+compañía inició sus operaciones en 2001. Este año inicial (2001) se designa de manera arbitraria como año 1. Observe que las ventas aumentaron $2 millones en promedio cada año; es
+decir, con base en la recta trazada por los datos de ventas, éstas aumentaron de $3 millones
+en 2001 a $5 millones en 2002, a $7 millones en 2003, a $9 millones en 2004, y así sucesivamente. Por lo tanto, la pendiente, o b, es 2. Además, observe que la recta interseca el eje Y
+(cuando t  0) en $1 millón. Este punto es a. Otra manera de determinar b es ubicar el punto
+de partida de la recta en el año 1, que en este problema es 3 para 2001. Luego se ubica el
+valor en la recta del último año, que para 2009 es 19. Las ventas se incrementaron $19 millones  $3 millones  $16 millones, en ocho años (de 2001 a 2009). Por lo tanto, 16  8  2,
+que es la pendiente de la recta, o b.
+Yˆ
+Ventas (en millones de dólares)
+Tendencia
+Ventas
+2009 Años
+Códigos
+GRÁFICA 16-5 Recta ajustada a los datos de ventas
+La ecuación de la recta de la gráfica 16-5 es:
+Yˆ  1  2t
+donde:
+representa las ventas en millones de dólares.
+1 es la intercepción con el eje Y. También representa las ventas en millones de dólares del
+año 0, o 2000.
+t se refiere al incremento de ventas anual.
+Yˆ

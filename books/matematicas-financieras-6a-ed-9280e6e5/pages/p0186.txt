@@ -1,0 +1,96 @@
+tasa de descuento original, la tasa de rendimiento a la compra es igual a la tasa de
+rendimiento a la venta. Si la tasa de descuento es menor que la tasa de descuento
+original, el inversionista recibe una tasa de rendimiento mayor que lo pactado. Si la
+tasa de descuento es mayor que la tasa de descuento original, la tasa de rendimiento
+es menor que lo pactado. La tasa de descuento depende principalmente de la tasa
+de la última emisión de cetes y, en segundo lugar, de otros factores como la oferta o
+demanda de cetes y de la cantidad que se pretenda invertir.
+1BSB
+TBCFS
+más
+T
+m
+Ejemplo 2
+Supóngase que el cete del ejemplo anterior se vende anticipadamente a los 11 días
+de adquirirlo, con una tasa de descuento del 3.1% anual.
+Al vender el cete, faltando 17 días para el vencimiento, el precio será:
+⎠
+⎟⎟
+⎡
+⎤
+=
+10 1
+0.031
+(17)
+$9.985361
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+Precio del cete =
+−
+Para más información
+sobre el mercado de
+deuda y de los cetes,
+visite las siguientes
+páginas de Internet:
+r http://www.
+banxico.org.mx/
+ayuda/temasmas-consultados/
+cetes--certificadostesoreria.html
+r http://www.
+Es decir, a los 11 días se vende el cete en $9.985361, cuyo precio original fue de
+$9.976978. Por lo tanto, la ganancia de capital es de $0.008383. La tasa de rendimiento
+será:
+r
+0.008383
+(9.976978)(11)(100)(360)
+2.75% anual
+■
+Ejercicios
+1. Calcule el precio de un cete para la emisión BI151126, del 4 de junio al 26 de
+noviembre del 2015, mostrada en la figura 5.10. Asimismo verifique la tasa de
+rendimiento.
+cetesdirecto.com/
+servlet/cetes/inicio
+r www.cnbv.gob.mx
+r www.bmv.com.mx
+Las reglas para
+participar en las
+subastas de cetes
+se encuentran en
+la circular 5/2012
+emitida por el Banco
+de México, la cual
+se puede ver en la
+página:
+r http://www.
+2. Calcule el precio de un cete para la emisión BI150903, del 4 de junio al 3 de septiembre del 2015, mostrada en la figura 5.10, utilizando la tasa de rendimiento.
+Asimismo, calcule la tasa de descuento y compare el resultado con el mostrado
+en el aviso de colocación.
+3. Encuentre el precio de un cete a 28 días de plazo y la tasa de descuento, sabiendo
+banxico.org.mx/
+disposiciones/
+circulares/
+%7B5E2FBC4E8EED-E9C7-42DB7922C59C98BE%7D.
+pdf
+que la tasa de rendimiento es del 4.2% anual.
+4. El 21 de enero se lanza una emisión de cetes con fecha de vencimiento 18 de febrero y tasa de descuento del 5.31% anual. Si una persona desea invertir $1 000 000
+en cetes de esta emisión, calcule:
+a) el precio de un cete,
+b) el número de cetes comprados,
+c) la ganancia total obtenida por su inversión y
+d) la tasa de rendimiento.
+5. El señor Ávila desea invertir en cetes y le ofrecen un paquete de 105 400 cetes a
+91 días de plazo. Si la tasa de rendimiento es del 4.12% anual,
+a) ¿Cuánto deberá pagar por el paquete?
+b) ¿Cuánto recibirá en la fecha de vencimiento?
+c) ¿Cuál es la ganancia obtenida por el señor Ávila?
+d) ¿Cuál es la tasa de descuento?
+6. Una empresa invirtió $2 000 000 en cetes a 28 días de plazo y 5% de tasa de descuento. Calcule
+a) el precio de un cete,
+Interés simple y descuento simple

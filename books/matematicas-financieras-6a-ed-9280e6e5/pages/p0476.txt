@@ -1,0 +1,137 @@
+−
+⎤
+⎡
+0.1122
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+PM
+565 1
+0.1122
+18.75
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+$585.54
+=
+0.1122
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+−
+⎤
+⎡
+0.1122
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+PM
+565 1
+0.1122
+18.75
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+$583.21
+=
+0.1122
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Del 20 de diciembre del 2015 al 20 de marzo del 2016 hay 90 días, entonces la pendiente de la recta que une los dos puntos es:
+PM
+PM
+t
+t
+583.2123
+585.5380
+0.02584
+m
+PM
+Δ
+=
+=
+−
+−
+=
+−
+= −
+pesos/día
+Δ
+t
+Del 20 de diciembre del 2015 al 15 de enero del 2016 hay 26 días; por lo tanto, el
+precio de mercado del bono en la fecha de compra es:
+=
++ −
+=
+PM
+585.5380
+(
+0.02584)(26)
+$584.8662
+Para calcular el interés del cupón que vence el 20 de marzo del 2016 y que pertenece al vendedor del bono, se tiene:
+Interés correspondiente al vendedor =
+(18.75)(26)
+$5.4167
+Por lo tanto, el precio neto del bono es
+=
++
+=
+PN
+$584.8662
+5.4167
+$590.2829
+■
+Ejercicios 10.3
+1. Un bono corporativo con valor nominal de $1000 y tasa de cupón del 10%
+anual pagadero el 5 de junio y el 5 de diciembre de cada año, vence el 5 de
+diciembre del 2017 a la par. El bono fue comprado el 5 de septiembre del
+2010, con una tasa de rendimiento del 15% capitalizable cada semestre.
+Calcule el precio limpio y el precio sucio del bono.
+2. Resuelva el ejercicio anterior si la obligación se redime a 110.50.
+3. Resuelva el ejercicio 1 utilizando el método exponencial.
+4. El 19 de noviembre del 2015 el gobierno federal emitió bonos con valor
+nominal de $500 que se redimen a 118, ocho años después, pagando un interés trimestral del 13.8% anual. ¿Cuánto se pagó, a precio neto, por cada
+bono el 22 de octubre del 2018 si se ofrecieron con una tasa de rendimiento del 12.2% anual capitalizable cada trimestre?
+5. Resuelva el ejercicio anterior si el bono se redime a la par.
+6. Un bono con valor nominal de 100 dólares, vencimiento a la par y cupón
+semestral del 6% anual tiene fechas de pago el 7 de abril y el 7 de octubre
+Bonos y obligaciones

@@ -1,0 +1,49 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+nificancia de 0.05 para ver si puede determinar que hubo un incremento de la proporción que consideraba las condiciones como “buenas”. Encuentre el valor p y explique lo que significa.
+38. Se realizó un estudio para determinar si había una diferencia entre el contenido humorístico de los
+anuncios en revistas inglesas y estadounidenses. En una muestra aleatoria independiente de
+270 anuncios en revistas estadounidenses, 56 tenían contenido humorístico. Una muestra aleatoria independiente de 203 revistas inglesas encontró 52 anuncios humorísticos. ¿Estos datos proporcionan evidencia, con un nivel de significancia de 0.05, de que hay una diferencia entre las
+proporciones de anuncios humorísticos en las revistas inglesas en comparación con las estadounidenses?
+39. La encuesta de AP-Petside.com contactó a 300 mujeres casadas y a 200 hombres casados. Todos
+tenían mascotas. Cien mujeres y 36 hombres contestaron que sus mascotas sabían escuchar
+mejor que sus cónyuges. A un nivel de significancia de 0.05, ¿existe una diferencia entre las respuestas de hombres y mujeres?
+40. La National Basketball Association tiene 39 altos ejecutivos de color (presidentes o vicepresidentes) entre sus 388 directivos. Por su parte, la Major League Baseball tiene sólo 11 miembros de
+color entre sus 307 altos administradores. A un nivel de significancia de 0.05, prueba si estos datos
+revelan que la NBA tiene una participación significativamente mayor de directivos de color en los
+altos niveles de administración.
+41. Una de las preguntas más apremiantes en la industria de la música es: ¿Las tiendas de pago en
+internet son competitivas frente a los servicios gratuitos para bajar música proporcionados por los
+portales de usuarios para usuarios (P2P)? Los datos recopilados durante los últimos 12 meses
+revelaron que, en promedio, 1.65 millones de hogares usaban iTunes, de Apple, con una desviación estándar de 0.56 millones unidades familiares. Durante los mismos 12 meses, un promedio
+de 2.2 millones de familias usaban WinMx (un servicio de descarga P2P gratuito) con una desviación estándar de la muestra de 0.30 millones. Suponga que las desviaciones estándares de las
+poblaciones no son iguales. Con un nivel de significancia de 0.05, pruebe la hipótesis de que no
+hay diferencia entre los números medios de hogares que eligen cualquiera de los dos servicios de
+descarga de música.
+42. Los negocios, en particular los de la industria de preparación de alimentos, como General Mills,
+Kellog y Betty Crocker, dan cupones para fomentar la lealtad a su marca y estimular sus ventas.
+Se desea saber si los usuarios de cupones de papel son diferentes de los usuarios de cupones
+electrónicos (distribuidos por internet). En una encuesta se registró la edad de cada persona que
+usaba los cupones junto con el tipo de cupón (electrónico o de papel). La muestra de 35 usuarios
+de cupones electrónicos tenía una edad media de 33.6 años, con una desviación estándar de 10.9,
+en tanto que una muestra similar de 25 usuarios tradicionales de cupones de papel tenía una edad
+media de 39.5 años, con desviación estándar de 4.8. Suponga que las desviaciones estándares
+de las poblaciones no son iguales. Con un nivel de significancia de 0.01, compruebe la hipótesis de que no hay diferencia entre las edades medias de los grupos de usuarios de cupones.
+43. El propietario de hamburguesas Bun ‘N’ Run desea comparar las ventas por día en dos sucursales. El número medio de ventas de 10 días seleccionados al azar en la sucursal del lado norte fue
+83.55, con una desviación estándar de 10.50. En una muestra aleatoria de 12 días en la sucursal
+del lado sur, el número medio de ventas fue 78.80, con una desviación estándar de 14.25. Con un
+nivel de significancia de 0.05, ¿hay alguna diferencia entre los números medios de hamburguesas
+que venden las dos sucursales? ¿Cuál es el valor p?
+44. El departamento de ingeniería de Sims Software, Inc., desarrolló dos soluciones químicas diseñadas para aumentar la vida útil de los discos de computadora. Una muestra de discos que se trataron con la primera solución duró 86, 78, 66, 83, 84, 81, 84, 109, 65 y 102 horas. Los discos
+tratados con la segunda solución duraron 91, 71, 75, 76, 87, 79, 73, 76, 79, 78, 87, 90, 76 y 72
+horas. Suponga que las desviaciones estándares de las poblaciones no son iguales. Con un nivel
+de significancia de 0.10, ¿puede concluir que hay una diferencia entre las duraciones de los dos
+tipos de tratamientos?
+45. El centro comercial de descuento Willow Run tiene dos tiendas Haggar, una en la avenida Peach
+y la otra en la avenida Plum. Las dos tiendas están diseñadas de forma distinta, pero ambos gerentes afirman que su diseño maximiza las cantidades de artículos que los clientes comprarán por
+impulso. Una muestra de 10 clientes de la tienda de la avenida Peach reveló que gastan las cantidades siguientes, adicionales a lo planeado: $17.58, $19.73, $12.61, $17.79, $16.22, $15.82,
+$15.40, $15.86, $11.82 y $15.85. Una muestra de 14 clientes de la tienda de la avenida Plum reveló que gastan las cantidades siguientes, adicionales a lo planeado: $18.19, $20.22, $17.38, $17.96,
+$23.92. $15.87, $16.47, $15.96, $16.79, $16.74, $21.40, $20.57, $19.79 y $14.83. Con un nivel de
+significancia de 0.01, ¿hay alguna diferencia entre las cantidades medias compradas por impulso
+en las dos tiendas?
+46. El centro médico Grand Strand Family se diseñó para atender emergencias médicas menores de
+los habitantes del área de Myrtle Beach. Hay dos instalaciones, una en Little River Area y la otra

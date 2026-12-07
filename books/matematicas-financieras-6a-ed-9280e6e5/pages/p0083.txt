@@ -1,0 +1,98 @@
+Solución
+Sea:
+x  cantidad de dinero que le toca a Agustín
+y  cantidad de dinero que le toca a Susana
+z  cantidad de dinero que le toca a Arturo
+Entonces:
++
++
+=
+x
+y
+z
+200 000
+(1)
+x
+k
+( )(7800)
+(2)
+y
+k
+( )(8350)
+(3)
+z
+k
+( )(9400)
+(4)
+Despejando x, y y z de las ecuaciones (2), (3) y (4) y sustituyendo en (1), se tiene:
+Para
+saber
+más
+P
+s
+m
+Para aprender más
+sobre la variación
+proporcional inversa,
+visite las siguientes
+páginas de Internet:
+r http://quiz.uprm.
+edu/tutorial_es/
+inverse_var/inverse_
+var_right.xhtml
+r http://www.aprende
++
++
+=
+k
+k
+k
+200 000
+Factorizando el lado izquierdo por factor común:
+⎠
+⎟⎟=
+k
+200 000
+⎞
++
++
+⎛
+⎝
+⎜⎜
+Por lo tanto,
+k
+200 000
+=
+⎞
++
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+k
+564 415 967.5
+Sustituyendo el valor de k en cada una de las ecuaciones (2), (3) y (4), y despejando
+la variable se tiene:
+matematicas.
+org.mx/notas/
+funciones/
+DGB4_3_1_3.pdf
+r www.youtube.
+com/watch?
+v1qXWtv7PEMw
+x
+$72 361.02
+y
+$67 594.73
+$60 044.25
+z
+■
+Ejercicios 3.2
+1. Si y es inversamente proporcional a x y, además, se sabe que y  8
+cuando x  15, encuentre el valor de y cuando x  25.
+2. Se sabe que u es inversamente proporcional a la raíz cuadrada de v.
+También se sabe que v  39.69 cuando u  10. Calcule el valor de v cuando
+u  21.
+Matemáticas financieras

@@ -1,0 +1,37 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+tienen las empresas no concuerda con la producción de la empresa. Para despejar esta incógnita
+hay que estudiar el total de la población; para ello es preciso que los investigadores planteen lo
+siguiente:
+Para realizar el estudio, ¿cuántas personas hay que contratar?
+¿Cuántos viajes deberán hacerse por todo el país?
+¿Cuántas visitas deben hacerse a cada empresa?
+¿Cuánto tiempo duraría el estudio?
+¿Cuál sería su costo total?
+La lista podría seguir creciendo, pero la pregunta más importante es: ¿en realidad hay que conocer
+el número exacto de empleados y obreros de las empresas textiles? La respuesta es no siempre. Se
+concluye esto debido a que con una parte de la población total es factible conocer el número preciso para efectuar el estudio, siempre que el margen de error no rebase un límite. Existen diversas
+técnicas de muestreo que pueden emplearse en la solución del problema, con las que pueden obtenerse los mismos resultados que si se abarcara toda la población (lo cual se hace en un censo),
+en menor tiempo y con menos recursos financieros, humanos y materiales. Si se tiene una muestra
+que se considere representativa podrán hacerse inferencias para toda la población. En otras palabras, el objetivo principal del muestreo es realizar generalizaciones del total de elementos de la
+población sin tener que analizar cada uno de ellos.
+Hay diferentes razones para hacer un muestreo, entre las que pueden mencionarse las siguientes:
+Población infinita. No es posible analizar el total de elementos, ya que se desconoce cuál es el
+último.
+Limitaciones de tiempo. Efectuar un censo en ocasiones consume demasiado tiempo, de modo
+que cuando se reportan los resultados la población ya no existe. Por ejemplo, si la población
+está conformada por un contenedor de manzanas, con el paso de los días estas maduran y,
+posteriormente, se pudren.
+Ensayos destructivos. El examinar los elementos implica su destrucción, por lo que en un censo
+se obtendrían resultados de una población inexistente.
+Costo. Estudiar cada elemento de la población es un proceso costoso.
+Exactitud. Todas las personas que recopilan la información deben estar bien capacitadas y
+bajo una supervisión muy estricta. Mientras mayor sea el número de personas involucradas,
+menor control se tendrá sobre ellas, lo cual acarrea un mayor número de errores.
+Sin embargo, no cualquier muestra le será útil al investigador sino solo aquella que pueda considerarse como muestra representativa de la población; esta se define de la siguiente manera:
+Una muestra representativa de la población es aquella parte que contiene los elementos cuyas
+características influyen en las variables de interés que se desean estudiar, es decir en esa pequeña porción se tienen las características de la población.
+Hay dos técnicas de selección que son útiles para elegir los elementos de una muestra:
+Selección de la muestra no probabilística.
+Selección de la muestra probabilística.
+Las muestras no probabilísticas son aquellas en las que se desconoce la probabilidad de cada elemento de la población que habrá de seleccionarse y que formará parte de la muestra.
+Las razones para realizar el muestreo no probabilístico son:

@@ -1,0 +1,38 @@
+b) Escriba una fórmula recursiva para la sucesión.
+c) Escriba la fórmula que proporcione el n-ésimo término de la sucesión.
+d) Calcule a12 y S12.
+18. El décimo término de una sucesión geométrica es 2560 y el décimo quinto
+término es 81 920.
+a) Calcule el primer término y la razón común.
+b) Escriba una fórmula recursiva para la sucesión.
+c) Escriba la fórmula que proporcione el n-ésimo término de la sucesión.
+d) Calcule a7 y S7.
+19. Actualmente, un litro de jugo de naranja cuesta $22. Calcule su precio al
+cabo de 10 meses si el precio estuviera aumentando de manera constante
+en 2% cada mes.
+20. La población de Canadá a fines del 2013 era de 35 105 000 habitantes, con
+una tasa media de crecimiento del 1.2% anual. Suponiendo constante esta
+tasa de crecimiento demográfico, ¿cuál será la población estimada al final
+de 2018?
+21. Al construir un edificio se estima que el costo de cada piso es 1.22 veces el
+costo del piso anterior. Si la planta baja de un edificio destinado a oficinas
+se estima en $2 150 000, ¿cuál será el costo total del edificio, el cual constará de planta baja y 4 pisos?
+22. El gerente de una empresa realizó 30 depósitos cada mes en una cuenta
+de ahorros, el primero por $20 000, el segundo por $22 000, el tercero por
+$24 200, el cuarto por $26 620, y así sucesivamente. ¿Cuánto depositó en
+total?
+23. Si usted coloca 1 centavo en el primer cuadro de un tablero de ajedrez,
+3 centavos en el segundo cuadro, 9 centavos en el tercero, 27 centavos en
+el cuarto y así sucesivamente, triplicando cada vez la cantidad hasta cubrir los 64 cuadros, ¿cuánto dinero tendrá que colocar en la casilla número
+64 y cuánto en todo el tablero? Exprese el resultado en pesos. (Véase el
+tema especial “Leyenda sobre el tablero de ajedrez”.)
+24. Las utilidades de una compañía han ido aumentando en promedio en
+8.5% anual entre el 2010 y el 2014. Si en el 2014 las utilidades fueron de
+102.8 millones de dólares, y suponiendo que la tasa de crecimiento promedio se mantenga, encuentre
+a) las utilidades que se obtuvieron en el 2010 y
+b) las utilidades para el 2018.
+25. La población de cierta ciudad disminuyó de 1 312 800 habitantes a 1 059 317
+en 5 años. ¿Cuál es el porcentaje anual promedio de decrecimiento de esta
+población?
+26. Debido al avance de los nuevos medios digitales para transmitir información y noticias, como Internet, tabletas, teléfonos inteligentes (smartphones), la circulación de un periódico está decreciendo a razón del 5%
+Matemáticas financieras

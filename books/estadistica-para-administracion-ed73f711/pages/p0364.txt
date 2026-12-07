@@ -1,0 +1,52 @@
+Capítulo 8 Pruebas de hipótesis
+Metodología
+La prueba de hipótesis para una sola varianza poblacional es la más adecuada cuando es necesario probar la variabilidad de una distribución.
+1. La muestra debe ser tomada de una población que tiene una distribución normal.
+2. La varianza muestral (S2) se calcula de la muestra aleatoria de n observaciones.
+3. Se calculan los grados de libertad asociados a la varianza (S2).
+4. Se aplica el estadístico de prueba para una sola varianza:
+x 5
+s
+(
+1)
+n
+S
+Donde:
+x2 5 es la variable aleatoria.
+n 5 tamaño de la muestra.
+(n 2 1) 5 grados de libertad.
+S2 5 varianza muestral.
+s2 5 varianza poblacional.
+Para probar la hipótesis, se tiene que comparar el valor encontrado de x2 de la expresión anterior con el valor crítico de ji-cuadrada x2
+(g, a) el cual se busca en apéndice (tabla E-4).
+5. Con base en S2 probar la hipótesis para una sola variable poblacional aplicando la distribución x2, en donde s0
+2 es la varianza conocida o hipotética.
+Se plantea la hipótesis nula y la hipótesis alternativa.
+H0: s2 5 s0
+2 y H1: s2 . s0
+2, la regla de decisión es:
+No aceptar H0 si x2 $ x2
+(g, a), donde x2
+(g, a) es el valor crítico ji-cuadrada
+en la cola superior de la distribución.
+Si la hipótesis alternativa es H1: s2 , s0
+2, la regla de decisión es:
+No aceptar H0 si x2 # x2
+(g, a) donde x2
+(g, a) es el valor crítico ji-cuadrada
+en la cola inferior de la distribución.
+Si la hipótesis alternativa es H1: s2 Z s0
+2, la regla de decisión es:
+(g, a); donde el nivel de significación está dividido
+en la cola inferior y en la superior de la distribución.
+No aceptar H0 si x2 $ x2
+(g, a) o x2 # x2
+En una empresa familiar consideran que el proceso de producción de jarras de barro no está funcionando adecuadamente, la varianza de las jarras en 4 centímetros2. Las medidas de estas se
+distribuyen normalmente. En la actualidad con la contratación de una nueva persona el proceso
+de producción esta desajustado. El jefe de familia selecciona una muestra de nueve jarras y obtiene las siguientes medidas 9,10, 12, 7, 11, 8, 10, 12, 9. Pruebe la hipótesis de que el proceso de
+producción sigue funcionando adecuadamente con a 5 0.10.
+EJEMPLO 21
+Datos
+n 5 9
+g 5 9 2 1 5 8
+S2 5 3 centímetros2

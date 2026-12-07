@@ -1,0 +1,109 @@
+Sacando raíz n-ésima a ambos lados de la igualdad:
+=
++
+F
+P
+i
+n
+Por lo tanto,
+=
+−
+i
+F
+P
+n
+En este caso:
+P  $17 500
+F  $20 000
+n  30 quincenas
+Sustituyendo los valores:
+=
+−
+i
+20 000
+17 500
+=
+−
+=
+=
+i
+1.142857143
+0.004460967
+0.4460967%
+quincenal
+i
+(0.4460967)(24)
+10.7063% anual
+Solución 2
+=
++
+F
+P
+i
+(1
+)n
+Aplicando logaritmos decimales a ambos lados de la ecuación anterior y utilizando las
+leyes de los logaritmos en el lado derecho, se tiene
+=
++
++
+F
+P
+n
+i
+log
+log
+log(1
+)
+−
+=
++
+F
+P
+n
+i
+log
+log
+log(1
+)
+Por lo tanto,
++
+=
+−
+i
+F
+P
+n
+log(1
+)
+log
+log
+Al sustituir los valores en la expresión anterior, se obtiene:
++
+=
+−
+=
+i
+log(1
+)
+log 20 000
+log 17 500
+0.0019330649
+Por lo tanto:
++ =
+=
+i
+antilog 0.0019330649
+100.0019330649
++ =
+i
+1.004460967
+i
+0.004460967
+0.4460967% quincenal
+i
+10.7063% anual
+■
+Ejemplo 6.14
+Se desea duplicar un capital en un año. Si la capitalización se lleva a cabo cada semana, ¿a qué tasa de interés debe invertirse?
+Matemáticas financieras

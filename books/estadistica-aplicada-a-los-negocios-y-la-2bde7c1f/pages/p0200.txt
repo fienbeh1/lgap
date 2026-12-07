@@ -1,0 +1,27 @@
+5.8 Principios de conteo
+Cuando el número de permutaciones o combinaciones es grande, los cálculos son laboriosos. El software de las computadoras y las calculadoras de mano tienen funciones para
+calcular estos números. A continuación aparece una captura de pantalla de Excel que contiene la ubicación de los ocho tornos en el área de producción de Betts Machine Shop, Inc. Hay
+un total de 336 distribuciones.
+En seguida aparece la captura de pantalla de los cuatro códigos de colores de Goody
+Records. Se eligen tres colores de entre siete posibles. El número de combinaciones posibles
+es de 35.
+Autoevaluación 5-11
+1.
+Un músico piensa escribir una escala basada sólo en cinco cuerdas: B bemol, C, D, E y G. Sin
+embargo, sólo tres de las cinco cuerdas se van a utilizar en sucesión, por ejemplo: C, B bemol
+y E. No se permiten repeticiones como B bemol, B bemol y E.
+a)
+¿Cuántas permutaciones de las cinco cuerdas, tomadas de tres en tres, son posibles?
+b)
+De acuerdo con la fórmula (5-9), ¿cuántas permutaciones son posibles?
+2.
+Los 10 números del 0 al 9 se van a emplear en grupos de códigos de cuatro dígitos para identificar una prenda. El código 1083 podría identificar una blusa azul, talla mediana; el grupo de
+código 2031 podría identificar unos pantalones talla 18, etc. No están permitidas las repeticiones de números. Es decir, el mismo número no se puede utilizar dos veces (o más) en una sucesión completa. Por ejemplo, 2256, 2562 o 5559 no estarían permitidos. ¿Cuántos diferentes grupos de códigos se pueden asignar?
+3.
+En el ejemplo relacionado con Goody Records, concluyó que ocho colores tomados de tres en
+tres darían un total de 56 diferentes combinaciones.
+a)
+Aplique la fórmula (5-10) para demostrar que esto es verdadero.
+b)
+Como alternativa para codificar con colores las 42 diferentes líneas, se ha sugerido que sólo
+dos colores se coloquen en un disco. ¿Diez colores serían adecuados para codificar las 42

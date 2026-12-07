@@ -1,0 +1,97 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+Los cambios de comportamiento que sufre un fenómeno pueden expresarse mediante porcentajes,
+como se muestra en las siguientes expresiones:
+⎤
+⎦⎥
+Incremento porcentual
+valor del último dato
+valor del dato base
+valor del dato base
+(
+)
+⎡
+⎣⎢
+(
+)
+⎡
+⎤
+b
+Incremento porcentual
+(1.9)
+⎦⎥
+V
+V
+V
+u
+b
+⎣⎢
+Al realizar estos cálculos, es importante respetar los signos, en especial cuando los incrementos son negativos, ya que estos indican que hay un decremento en el fenómeno al pasar del periodo base al periodo de estudio.
+Los cálculos de los incrementos porcentuales en ocasiones arrojan resultados matemáticos correctos, pero valores estadísticamente muy pobres; ya que los valores altos, como 2300%, 550%,
+1 150%, etcétera, no permiten realizar una interpretación adecuada del incremento calculado. En
+estos casos es recomendable indicar los incrementos o decrementos en término de número de veces
+que se incrementó o disminuyó un fenómeno, en lugar de expresar el resultado como un porcentaje.
+Si se retoma la información del cuadro 1.26 y se comparan las matrículas escolares de 1974 y 1994
+en la UAM-X, estas crecieron 1 156.96% de 1974 a 1994; lo que indica que en 20 años, la matricula creció 11.56 veces con respecto a 1974.
+EJEMPLO 12
+(
+)
+⎡
+⎤
+b
+Incremento porcentual
+⎦⎥
+V
+V
+V
+u
+b
+⎣⎢
+⎤
+⎦⎥
+Incremento %
+11916
+1156.96%
+(
+)
+⎡
+⎣⎢
+Encontrar el cálculo de los incrementos anuales para las importaciones de espinacas y corazones
+de lechuga con la información estadística del cuadro de importación de estos productos (figura
+1.10).
+EJEMPLO 13
+(
+)
+⎡
+⎤
+b
+Incremento porcentual
+⎦⎥
+V
+V
+V
+u
+b
+⎣⎢
+Incremento %
+3 914123
+3 449 998
+3 449 998
+13.5%
+LECHUGA 2002-2003
+(
+)
+⎡
+⎤
+⎣⎢
+⎦⎥
+En Excel 5[(C10–C9)/C9]*100 resultado 13.5 (ver figura 1.10).
+En los resultados de la figura 1.10 puede apreciarse el decremento de las importaciones de
+corazones de lechuga de 2001 a 2002 en 5.4%, para crecer nuevamente 13.5% del año 2002 al 2003.
+En el 2004, se observa un crecimiento importante con respecto a 2003 en las importaciones de
+corazones de lechuga (65.2%) y de espinacas (63.9%).
+La manera de calcular incrementos promedio de los datos que se tienen para diferentes periodos
+no debe ser mediante un promedio aritmético, ya que esto es erróneo. Si se supone un crecimiento
+lineal, el promedio puede calcularse con la fórmula (1.10), la cual permite obtener un valor aproximado:

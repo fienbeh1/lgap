@@ -1,0 +1,56 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Núm. intervalo
+Residuos
+Frecuencia
+Porcentaje
+22.25
+6.3
+22.25
+21.75
+0.0
+21.75
+21.25
+12.5
+21.25
+20.75
+18.8
+20.75
+20.25
+18.8
+20.25
+0.25
+12.5
+0.25
+0.75
+18.8
+0.75
+1.25
+6.3
+1.25
+1.75
+6.3
+Total
+Gráfica de probabilidad para residuos
+20.0
+Frecuencia (%)
+15.0
+10.0
+5.0
+<2.5<2 <1.5<1 <0.5 0
+0.0
+Residuos
+1.5
+0.5
+F Figura 9.33 Cuadro de distribución de los valores
+de residuos y gráfica de probabilidad
+para residuos.
+Igualdad de varianza u homocedasticidad
+La suposición de igualdad de varianza se puede evaluar a partir de la gráfica de residuos con respecto a Xi. Para analizar un caso en que se contraviene la suposición de varianza, véase la figura
+9.34, en donde se observa la variabilidad de los residuos, cuyo valor se incrementa drásticamente
+conforme aumenta X, lo que indica una falta de homogeneidad entre las varianzas de Yi para el
+nivel de X.
+Suposición de igual varianza inválida
+Residuos
+X
+F Figura 9.34 Suposición de igualdad de varianza
+considerada no válida.

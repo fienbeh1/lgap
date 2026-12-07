@@ -1,0 +1,58 @@
+Descuento de documentos por cobrar
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 19, 2014
+Deudores/Omega, S.A.
+$102 500
+Documentos por cobrar
+$100 000
+Ingreso por intereses
+2 500
+Registro del documento no pagado por Omega, S.A., y de los intereses ganados.
+Suponga que el 16 de diciembre Delta, S.A., paga el documento pendiente. El asiento para registrar
+esta transacción es:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 16, 2014
+Bancos
+$102 500
+Deudores/Omega, S.A.
+$102 500
+Registro del pago no cubierto por Omega, S.A., del 19 de noviembre.
+Transferencia de documentos por cobrar
+a instituciones fi nancieras
+Este tipo de documentos se cobran en la fecha de su vencimiento o posterior a ella; sin embargo, algunos
+negocios tienen la necesidad de disponer de sus cuentas por cobrar antes de su vencimiento para mejorar
+su liquidez. En este caso, las empresas transfi eren las cuentas o documentos por cobrar a instituciones
+fi nancieras pagándoles una comisión que se denomina interés y recibiendo efectivo a
+cambio. A estas operaciones de transferencia de documentos se les conoce como factoraje o descuento de documentos . Existen dos tipos de factoraje:
+1. Factoraje sin recurso : la empresa que cede o transfi ere los documentos por cobrar no se compromete a pagarlos por parte de los clientes, es decir, no se hace
+responsable ni tiene obligación alguna de pagarlos en caso de que venzan y no
+hayan sido cobrados.
+2. Factoraje con recurso : la empresa que solicita el descuento de los documentos comparte el riesgo
+con la institución fi nanciera que los recibe; es decir, si al vencimiento del documento el deudor no
+pagó, la institución fi nanciera le cobra a la empresa que le cedió el documento por cobrar.
+Factoraje o descuento de
+documentos
+Operación de transferencia de cuentas
+o documentos por cobrar a instituciones
+financieras.
+Descuento de documentos por cobrar
+El descuento de documentos por cobrar en una institución fi nanciera es una forma de transferencia de documentos que estudiaremos más detalladamente en esta sección. Los descuentos de documentos se realizan usualmente en bancos, los cuales aceptan el documento por cobrar y entregan efectivo equivalen -
+te al valor de vencimiento del documento menos los cargos por intereses de fi nanciamiento y servicios de banco. A este cargo por interés cobrado sobre el valor de vencimiento del documento se le conoce como descuento .
+Descuento
+Cargo por interés cobrado sobre el valor
+de vencimiento del documento.
+Navega por internet y visita las páginas electrónicas de instituciones fi nancieras de factoraje fi nanciero que tienen
+como misión efectuar operaciones de descuento de documentos por cobrar de empresas privadas. Analiza los
+servicios que ofrecen de este tipo, así como las características y condiciones para efectuar dichas operaciones.
+El descuento de documentos por cobrar puede realizarse con o sin recursos. Cuando se realiza sin
+recursos, se registra como una venta y la diferencia entre el valor y el efectivo recibido se registra como
+una ganancia o pérdida en la venta del documento.
+La transacción más común es el descuento de documentos con recursos . Si el deudor no paga el
+documento al vencimiento, el banco podrá cobrar o vender el documento a la empresa que le transfi rió
+este como se mencionó en la sección de transferencia de documentos.

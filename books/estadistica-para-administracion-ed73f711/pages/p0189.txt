@@ -1,0 +1,95 @@
+Leyes de la probabilidad
+0.40
+y
+P U B
+P U
+B
+P B
+( / )
+(
+)
+(
+)
+6. De los tres grupos del tercer trimestre del turno vespertino correspondiente al Tronco Divisional de Ciencias Sociales y Humanidades en la Universidad Autónoma Metropolitana, Unidad
+Xochimilco, se encuentran inscritos un total de 97 alumnos. A partir del cuadro 3.19, calcular
+las probabilidades de los incisos a y b.
+C
+Cuadro 3.19 Espacio muestral
+Economía (E)
+Administración (A)
+Total
+Promedio # B
+Promedio . B
+Total
+a) Si un estudiante tiene promedio mayor que “B”, ¿cuál es la probabilidad de que estudie la
+licenciatura en Administración?
+(
+)
+0.26
+P x
+B
+.
+y
+[{
+}
+]
+0.15
+P A
+x
+B
+.
+P A x
+B
+P A
+x
+B
+P x
+B
+.
+.
+.
+[ {
+}]
+[
+(
+)]
+(
+)
+0.60
+y
+b) ¿Calcular la probabilidad de que un estudiante tenga promedio menor o igual que “B”,
+dado que estudia la licenciatura en Economía?
+(
+)
+0.38
+P E 5
+y
+[(
+)
+]
+0.29
+P x
+B
+E
+#
+0.73
+P x
+B E
+P E
+x
+B
+P E
+#
+#
+y
+[{
+}/ ]
+[
+(
+)]
+(
+)
+7. De las siglas GDDF (Gobierno del Distrito Federal), dado que su última letra es “F”, ¿cuál es
+la probabilidad de que aparezcan dos letras “D” juntas, al mezclar las letras?
+S 5 { GDDF, GDFD, GFDD, DGDF, DFGD, DFDG, DDGF, DDFG, FDDG, FDGD,
+FGDD, DGFD}

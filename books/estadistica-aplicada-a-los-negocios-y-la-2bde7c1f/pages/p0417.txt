@@ -1,0 +1,59 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+La siguiente es la cantidad (en miles de dólares) que gana una muestra de modelos de Calvin Klein:
+$3.1
+$3.7
+$3.6
+$4.0
+$3.8
+$3.8
+$5.9
+$4.9
+$3.6
+$3.6
+2.3
+4.0
+¿Es razonable concluir que las modelos de Claiborne ganan más? Utilice un nivel de significancia
+de 0.05 y suponga que las desviaciones estándares de las poblaciones no son iguales.
+11.5 Pruebas de hipótesis de dos muestras:
+muestras dependientes
+En la página 383 se probó la diferencia entre las medias de dos muestras independientes. Se
+comparó el tiempo medio que se requiere para montar un motor según el método de Welles
+con el de Atkins. Las muestras eran independientes, lo que significa que la muestra de los
+tiempos de ensamblado del método de Welles no estaba de ninguna manera relacionada con
+la muestra de los tiempos que insumía el de Atkins.
+OA5 Comprender la
+diferencia entre muestras
+dependientes e
+independientes.
+Sin embargo, hay situaciones en que las muestras no son independientes. En otras palabras, las muestras son dependientes o están relacionadas. Como ejemplo, la compañía Nickel
+Savings and Loan recurre a dos empresas, Schadek Appraisals y Bowyer Real State, para
+valuar los bienes raíces sobre los cuales se hacen los préstamos. Es importante que los avalúos de estas dos empresas contemplen valores similares. Para revisar la consistencia de las
+dos empresas, Nickel Savings selecciona en forma aleatoria 10 casas y pide a Schadek
+Appraisals y a Bowyer Real State que las valúen. De cada una se harán dos
+avalúos; cada casa tendrá un avalúo de Schadek Appraisals y otro de Bowyer
+Real State. Los avalúos dependen o están relacionados con la casa seleccionada. A esto también se le conoce como muestra apareada.
+Para la prueba de hipótesis el interés recae en la distribución de las diferencias entre los valores de avalúo de cada casa. De aquí, sólo hay una muestra. En palabras más formales, se investiga si la media de la distribución de las
+diferencias entre los avalúos es 0. La muestra se compone de las diferencias
+entre los avalúos determinados por Schadek Appraisals y los de Bowyer Real
+State. Si las dos empresas reportan estimaciones similares, entonces algunas
+veces los avalúos de Schadek serán los de valor mayor y otras veces lo serán
+los de Bowyer Real State. Sin embargo, la media de la distribución de las diferencias será 0. Por otro lado, si una de las empresas reporta de manera consistente los avalúos más altos, la media de la distribución de las diferencias no será 0.
+Se empleará el símbolo d para indicar la media poblacional de la distribución de las diferencias. Se supone que la distribución de las diferencias de la población sigue la distribución
+normal. El estadístico de prueba sigue la distribución t, y su valor se calcula a partir de la
+fórmula siguiente:
+OA6 Efectuar una prueba de
+hipótesis acerca de la
+diferencia media entre
+observaciones apareadas y
+dependientes.
+PRUEBA t APAREADA
+(11-9)
+t 
+d
+sd1n
+Hay n – 1 grados de libertad y
+es la media de la diferencia entre las observaciones apareadas o relacionadas.
+es la desviación estándar de las diferencias entre las observaciones apareadas o relacionadas.
+n es el número de observaciones apareadas.
+d
+sd

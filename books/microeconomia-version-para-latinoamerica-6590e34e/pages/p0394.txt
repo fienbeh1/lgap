@@ -1,0 +1,97 @@
+CAPÍTULO 15 Oligopolio
+Cuanto más grande sea el número de jugadores, más
+difícil será mantener el cártel.
+Juegos y guerras de precios Un juego repetido de
+duopolio puede ayudarnos a entender el comportamiento en el mundo real y, en particular, las guerras de precios. Algunas guerras de precios pueden interpretarse
+como la puesta en práctica de una estrategia de ojo por
+ojo. Sin embargo, el juego es un poco más complicado
+que el que hemos analizado, ya que los jugadores no
+conocen con precisión la demanda del producto.
+Al jugar una estrategia de ojo por ojo, las empresas
+tienen un incentivo para conservar el precio de monopolio. No obstante, las fluctuaciones en la demanda
+provocan fluctuaciones en el precio de monopolio y,
+algunas veces, cuando el precio cambia, a una de las
+empresas podría parecerle que esto ocurrió a causa de
+que la otra le hizo trampa. En este caso se desatará una
+guerra de precios que terminará únicamente cuando
+cada una de las empresas quede satisfecha y considere
+que la otra está lista para cooperar de nuevo. Habrá
+ciclos en los que se alternen la guerra de precios y la
+restauración de los acuerdos de colusión. Las fluctuaciones en los precios internacionales del petróleo
+podrían interpretarse de esta manera.
+Algunas guerras de precios surgen a partir de la entrada de un pequeño número de empresas en una industria que antes era un monopolio. Aunque la industria
+está compuesta por un pequeño número de empresas,
+éstas enfrentan un dilema similar al de los prisioneros
+y se ven imposibilitadas para imponer castigos efectivos
+por rebajar los precios. Esto puede explicar el comportamiento de los precios y los niveles de producción que
+enfrentó la industria de los procesadores para computadora durante 1995 y 1996. Hasta 1995, el mercado
+de los procesadores Pentium para computadoras IBM
+y similares estuvo dominado por una sola empresa,
+Intel Corporation, la cual pudo obtener las máximas
+utilidades económicas al producir la cantidad de procesadores a la que el costo marginal era igual al ingreso
+marginal. El precio de los procesadores de Intel se fijó
+a manera de asegurar que la cantidad demandada
+igualara la cantidad producida. Después, entre 1995
+y 1996, a partir de la entrada de un pequeño número
+de nuevas empresas, la industria se convirtió en un oligopolio. Si las empresas hubieran mantenido el precio
+de Intel y compartido el mercado, juntas habrían obtenido utilidades económicas iguales a las de Intel. Pero
+las empresas enfrentaban el dilema de los prisioneros,
+así que los precios se desplomaron hasta niveles
+competitivos.
+Analicemos a continuación un juego secuencial.
+Existen muchos juegos de este tipo y el que examinaremos es uno de los más simples, pero tiene una implicación interesante y le permitirá entender cómo funcionan.
+El juego secuencial que estudiaremos es un juego en el
+que una empresa pretende entrar en un mercado
+disputable.
+Un juego secuencial de entrada
+en un mercado disputable
+Si dos empresas juegan un juego secuencial, una de ellas
+toma una decisión en la primera parte del juego y la
+otra toma una decisión en la segunda parte.
+Estudiaremos un juego secuencial en un mercado
+disputable, es decir, un mercado en el cual entrar y salir
+es tan fácil que las empresas que lo conforman enfrentan la competencia de entrantes potenciales. Ejemplos
+de mercados disputables son las rutas atendidas por
+aerolíneas y por compañías navieras que operan en las
+principales vías fluviales. Estos mercados son disputables
+porque las empresas podrían entrar a ellos si se presentara la oportunidad de obtener utilidades económicas,
+y también podrían salir de ellos sin recibir castigo en
+caso de que la oportunidad de obtener utilidades
+desapareciera.
+Si se utiliza el Índice Herfindahl-Hirschman (página 238) para determinar el grado de competencia,
+un mercado disputable es en apariencia no competitivo,
+pero lo cierto es que puede comportarse como si fuera
+perfectamente competitivo. Para entender por qué,
+veamos un juego de entrada para una ruta aérea
+disputable.
+Una ruta aérea disputable Aerolíneas Veloz es la
+única empresa que da servicio en cierta ruta específica.
+Las condiciones de la demanda y los costos permiten
+que otra aerolínea más atienda dicha ruta. Aviones, S. A.
+es otra aerolínea que podría ofrecer sus servicios en
+esa ruta.
+Para describir la estructura de un juego secuencial
+utilizamos un árbol de juego como el de la figura 15.8.
+En la primera etapa, Aerolíneas Veloz debe fijar un
+precio. Una vez que el precio se ha fijado y anunciado,
+Aerolíneas Veloz no lo puede cambiar. Es decir, una
+vez fijado, Aerolíneas Veloz no podrá reaccionar a la
+decisión de Aviones, S. A. de ingresar al mercado.
+Aerolíneas Veloz puede fijar su precio en el nivel de
+monopolio o en el nivel competitivo.
+En la segunda etapa, Aviones, S. A. debe decidir si
+entrará o no al mercado. No hay lealtad por parte de
+los clientes (no existen programas de viajero frecuente),
+quienes pueden elegir la empresa que ofrezca los precios
+más bajos. Por lo tanto, si Aviones, S. A. entra al mercado y fija un precio por debajo del de Aerolíneas Veloz,
+se adueñará del negocio.
+La figura 15.8 muestra las recompensas de las diversas decisiones (las de Aerolíneas Veloz en los triángulos
+de color rojo y las de Aviones, S. A. en los triángulos
+azules).
+Para determinar su precio, el director general de
+Aerolíneas Veloz razona como sigue: supongamos
+que Aerolíneas Veloz fija el precio de monopolio; si
+Aviones, S. A. entra al mercado, gana 90 000 dólares.
+Si no lo hace, no ganará nada; por lo tanto, Aviones,
+S. A. entrará al mercado. En este caso, Aerolíneas Veloz
+perderá 50 000 dólares.

@@ -1,0 +1,46 @@
+Variables
+Escala nominal
+Es el tipo más limitado (más débil) de medición que puede tener una variable. Se utiliza para hacer
+referencia a los datos (representados por numerales) que solo pueden clasificarse en categorías, es
+decir, se aplica a aquellas variables que no pueden medirse mediante escalas numéricas (sano o
+enfermo, desacuerdo o acuerdo, poco suficiente o suficiente o insuficiente), sino únicamente medicante el conteo de cada una de las características (conteo de datos).
+Lo anterior indica que en este nivel de medición no hay un orden particular para organizar a
+los distintos grupos que forman los valores de la variable. Estas categorías o grupos son mutuamente excluyentes, es decir, que un dato al clasificarse solo puede pertenecer a un grupo de la
+clasificación. Por ejemplo, al preguntarle a un alumno de la universidad la carrera que está cursando, este solo puede responder Administración (u otra carrera), pero no puede respondernos
+que cursa las carreras de Economía y Medicina. En el caso de clasificar a un automóvil por marca,
+no puede ser al mismo tiempo Toyota y Mazda; se le clasifica solo en una.
+En este tipo de escalas, los grupos o categorías deben ser exhaustivos, lo cual significa que todos los datos de la población o muestra que habrán de clasificarse pueden ser incluidos en su
+grupo o categoría correspondiente.
+Para la pregunta ¿Qué deporte ves por televisión los domingos?, golf, automovilismo, lucha
+EJEMPLO 4
+libre, basquetbol.
+Número de instituciones de educación superior públicas y privadas en México, las categorías es
+por tipo de institución, están presentadas sin seguir un orden. Como se muestra en el cuadro 1.2.
+C
+Cuadro 1.2 México: número de instituciones de educación superior (por tipo
+de institución, 2003)
+Tipo de Institución
+Públicas
+Privadas
+Institutos
+Universidades
+Centros
+Escuelas
+Colegios
+Total
+Fuente: Elaborado por el Centro de Investigación en Ciencias y Humanidades, UNAM (2003), con datos
+de ANUIES, con adecuaciones para el tema del libro.
+Los alumnos de la Facultad de Contaduría y Administración de la UNAM, deben de clasificarse en carreras como se muestra en el cuadro estadístico 1.3.
+C
+Cuadro 1.3 Facultad de Contaduría y Administración
+de la UNAM, alumnos por carrera
+Carrera
+Alumnos
+Informática
+Contaduría
+4 760
+Administración
+3 985
+Total
+9 725
+Fuente: Datos hipotéticos.

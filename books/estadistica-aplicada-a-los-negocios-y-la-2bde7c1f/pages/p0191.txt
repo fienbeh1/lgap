@@ -1,0 +1,60 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Ejercicios
+23. Suponga que
+y
+¿Cuál es la probabilidad conjunta de A y B?
+24. Suponga que
+y
+¿Cuál es la probabilidad conjunta de X1 y Y2?
+25. Un banco local informa que 80% de sus clientes tiene cuenta de cheques; 60% tiene cuenta de
+ahorros y 50% cuenta con ambas. Si se elige un cliente al azar, ¿cuál es la probabilidad de que el
+cliente tenga ya sea una cuenta de cheques o una cuenta de ahorros? ¿Cuál es la probabilidad de
+que el cliente no tenga una cuenta de cheques ni una de ahorros?
+26. All Seasons Plumbing tiene dos camiones de servicio que se descomponen con frecuencia. Si la
+probabilidad de que el primer camión esté disponible es de 0.75, la probabilidad de que el segundo esté disponible es de 0.50 y la probabilidad de que ambos estén disponibles es de 0.30, ¿cuál
+es la probabilidad de que ningún camión se encuentre disponible?
+27. Observe la siguiente tabla.
+P(B @ A)  .30.
+P(A)  .40
+P(Y2 @ X1)  .40.
+P(X1)  .75
+Primer evento
+A3
+A2
+A1
+Segundo evento
+Total
+B1
+B2
+Total
+a) Determine P(A1).
+b) Estime
+c) Aproxime P(B2 y A3).
+28. Clean-brush Products envió por accidente tres cepillos dentales eléctricos defectuosos a una farmacia, además de 17 sin defectos.
+a) ¿Cuál es la probabilidad de que los primeros dos cepillos eléctricos vendidos no sean devuelP(B1 ƒ A2).
+tos a la farmacia por estar defectuosos?
+b) ¿De que los primeros dos cepillos eléctricos vendidos no estén defectuosos?
+29. Cada vendedor de Puchett, Sheets, and Hogan Insurance Agency recibe una calificación debajo
+del promedio, promedio y por encima del promedio en lo que se refiere a sus habilidades en ventas. A cada vendedor también se le califica por su potencial para progresar: regular, bueno o excelente. La siguiente tabla muestra una clasificación cruzada de estas características de personalidad de los 500 empleados.
+Potencial para progresar
+Habilidades en ventas
+Regular
+Bueno
+Excelente
+Debajo del promedio
+Promedio
+Por encima del promedio
+a) ¿Qué nombre recibe esta tabla?
+b) ¿Cuál es la probabilidad de que una persona elegida al azar tenga una habilidad para las ventas con calificación por encima del promedio y un excelente potencial para progresar?
+c) Construya un diagrama de árbol que muestre las probabilidades, probabilidades condicionales
+y probabilidades conjuntas.
+30. Un inversionista cuenta con tres acciones ordinarias. Cada una de ellas, independiente de las
+demás, tiene la misma probabilidad de: 1) incrementar su valor; 2) bajar su valor; 3) permanecer
+con el mismo valor. Elabore una lista de los posibles resultados de este experimento. Calcule la
+probabilidad de que por lo menos dos de las acciones aumenten de valor.
+31. La junta directiva de una pequeña compañía consta de cinco personas. Tres de ellas son líderes
+fuertes. Si compran una idea, toda la junta estará de acuerdo. El resto de los miembros débiles no
+tiene influencia alguna. Se programa a tres vendedores, uno tras otro, para que lleven a cabo una
+presentación frente a un miembro de la junta que el vendedor elija. Los vendedores son convincentes, aunque no saben quiénes son los líderes fuertes. Sin embargo, ellos se enterarán a quién
+le habló el vendedor anterior. El primer vendedor que encuentre a un líder fuerte ganará en la presentación. ¿Tienen los tres vendedores las mismas posibilidades de ganar en la presentación? Si
+no es así, determine las probabilidades respectivas de ganar.

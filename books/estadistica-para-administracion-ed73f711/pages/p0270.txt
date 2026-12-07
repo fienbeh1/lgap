@@ -1,0 +1,27 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+F
+Figura 6.10 Procedimiento con Excel.
+El Estado de México tiene una población de 30 empresas artesanales del mismo tamaño, en las
+cuales hay cierto nivel de ausentismo. Un estudio indica que en una muestra de ocho empresas la
+distribución de los días de ausentismo del personal en un año tiene una media de 18 días y una
+desviación estándar de 3 días.
+EJEMPLO 7
+a) Calcule el error típico o estándar de la distribución muestral de la media.
+b) ¿Cuál es la probabilidad de que la media muestral sea mayor de 16.5?
+c) ¿De que sea mayor de 18.25 y menor de 16.75?
+Datos
+mx 5 18 N 5 30 n 5 8 sx 5 3
+Y puesto que
+0.266
+n
+N
+, entonces se debe utilizar el multiplicador de población finita.
+Solución
+N
+n
+N
+x
+s 5 s 5
+0.924
+n
+La figura 6.11 muestra el procedimiento con Excel.

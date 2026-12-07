@@ -1,0 +1,27 @@
+Planifi cación del proyecto 231
+e) Elabore un plan de respuesta a los riesgos apoyándose en la tabla que se muestra en seguida.
+FORMATO: PARI-C1-RR
+NOMBRE DEL PROYECTO:
+Categoría
+Riesgo
+HOJA: PAGINA X DE Y
+Evento
+disparador
+Acciones
+preventivas
+Acciones
+correctivas
+Responsable
+4.7.7 Referencias a temas avanzados
+Guía de los fundamentos de la dirección de proyectos, PMI, cap. 11.
+Project Management Handbook of Checklists, Mark J. Hiltz y P. Enge, MarkCheck Publishing, Ontario, Canadá.
+The PMI Compendium of Project Management Practices, PMI, 2003.
+Project and Program Risk Management, PMI.
+Software Engineering Project Management (SEPM), Richard H. Thayer, IEEE Computer Society,
+2a. ed.
+4.7.8 Referencias a páginas Web
+Listas de verifi cación en el área de proyectos: http://www.markcheck.com/products.html
+4.7.9 Desarrollo de su proyecto
+Toca ahora trabajar en el plan de la respuesta a los riesgos. Auxiliados con técnicas específi cas, los discípulos identifi carán los correspondientes a su proyecto y los clasifi carán
+en ciertas categorías. Asimismo, cuantifi carán su probabilidad de ocurrencia y posible
+impacto en el proyecto, para pasar a determinar acciones preventivas y correctivas a cada

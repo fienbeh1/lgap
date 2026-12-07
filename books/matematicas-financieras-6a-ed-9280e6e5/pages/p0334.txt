@@ -1,0 +1,154 @@
+(2 470 000) 0.1155
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+$117 497.56
+=
+A
+=
+−
+■
+⎠
+⎟⎟
+⎡
+⎤
+0.1155
+0.1155
+⎞
+⎞
+−
++
+⎛
+⎥⎥⎥
++
+⎛
+⎢⎢⎢
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎦
+⎣
+Ejemplo 7.25
+¿Cuántos depósitos semestrales anticipados de $18 781.27 cada uno se deben realizar
+para acumular un monto de $250 000? La tasa de interés es del 5.14% semestral capitalizable cada semestre.
+Solución
+Se despeja n de la ecuación (7.5):
+=
++
+−
+⎡
+⎤
+n
+(1
+)
+1 (1
+)
+F
+A
+i
+⎢⎢⎢
+⎥⎥⎥
+i
+i
++
+⎣
+⎦
+F i
+A
+i
+i
+n
+(1
+)
+(1
+)
++
+=
++
+−
+F i
+A
+i
+i
+n
+(1
+)
+(1
+)
++
++
+=
++
+Tomando logaritmos a ambos lados de la igualdad anterior, se tiene:
+F i
+A
+i
+n
+i
+log
+(1
+)
+log(1
+)
++
++
+⎡
+⎤
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+=
++
+Por lo tanto,
+⎤
++
++
+⎡
+F i
+A
+i
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+log
+(1
+)
+n
+log(1
+)
+=
+i
++
+Entonces,
++
++
+⎡
+⎤
+log
+(250 000)(0.0514)
+(18 781.27)(1
+0.0514)
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+n
+log(1
+0.0514)
+=
++
+n  10 depósitos semestrales
+■
+Ejemplo 7.26
+¿Cuántos pagos mensuales anticipados de $1240.70 cada uno deben hacerse para
+saldar una deuda de $16 000 si hay que pagar intereses al 27% capitalizable cada
+mes?
+Anualidades vencidas, anticipadas y diferidas

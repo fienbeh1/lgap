@@ -1,0 +1,76 @@
+Estadística inferencial
+aritmética de una población, debe contarse con una muestra y sus datos, ya que la estimación del
+intervalo de confianza se calcula con la relación
+Z
+n
+m6
+s
+⎛
+⎝⎜
+⎞
+⎠⎟
+(7.1)
+donde:
+m 5 media aritmética poblacional (el parámetro buscado).
+Z 5 nivel de confianza (valor estandarizado a una distribución de probabilidad normal).
+s 5 desviación estándar poblacional (conocida).
+n 5 número de observaciones (datos) que forman la muestra.
+Pero ¿cómo estimar el intervalo de confianza si precisamente se desconoce la media poblacional
+(m)?. En estos casos se usa un estimador puntual (la media aritmética de la muestra, X ) para obtener dicho intervalo:
+X
+Z
+n
+s
+⎛
+⎝⎜
+⎞
+⎠⎟
+__
+(7.2)
+donde:
+X 5 media aritmética de la muestra.
+Z 5 nivel de confianza (valor estandarizado a una distribución de probabilidad normal).
+s 5 desviación estándar poblacional (conocida).
+n 5 número de observaciones (datos) que forman la muestra.
+Sin embargo, aquí se presenta un nuevo problema: ¿de qué muestra de la población debe tomarse
+la media muestral que permita calcular el intervalo?
+Para ilustrar el problema planteado, supóngase que se cuenta con el gasto en fotocopias al
+trimestre de los alumnos de la universidad (en pesos). Se toman cuatro muestras de 35 alumnos
+cada una. Por estudios previos se sabe que la desviación estándar poblacional es de $25.00, y que
+este gasto sigue una distribución normal. ¿Cuál es el intervalo de confianza de 95% para el gasto
+de estos alumnos en fotocopias al trimestre?
+La muestra 1 tiene un promedio de gasto de $240.00; la 2, de $255.00; la 3, de $260.00; y la 4,
+de $258.00.
+Es decir, los intervalos de confianza para cada muestra serían:
+X
+Z
+n
+s
+⎛
+⎝⎜
+⎞
+⎠⎟
+__
+donde:
+X 5 media aritmética de la muestra.
+Z 5 1.96 (con base en la normal, valor estandarizado que corresponde a 0.475 o 47.5% de
+probabilidad).
+s 5 25
+n 5 35
+Para la muestra 1:
+X
+Z
+n
+s
+⎛
+⎝⎜
+⎞
+⎠⎟
+__
+⎛
+⎝⎜
+⎞
+⎠⎟
+1.96
+240 2 8.28 y 240 1 8.28
+231.72 # m # 248.28

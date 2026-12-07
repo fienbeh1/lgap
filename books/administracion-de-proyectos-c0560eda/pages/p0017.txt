@@ -1,0 +1,37 @@
+Introducción xv
+Estructura del libro
+La obra presenta al inicio una serie de conceptos básicos sobre la administración de
+proyectos para dejar establecido un marco conceptual y un lenguaje común con el lector;
+luego muestra algunos métodos de trabajo en ciertas áreas de aplicación generales consideradas importantes en el ámbito de proyectos, los cuales se emplearán en los casos
+prácticos incluidos en el libro.
+Posteriormente se cubren —capítulo a capítulo— los diversos procesos de la administración
+de proyectos propuestos por el PMI.
+Tratándose de alumnos de nivel licenciatura, se sugiere cubrir solamente los capítulos correspondientes a conceptos, métodos, proceso de iniciación y planifi cación en lo que toca a
+alcance, tiempo y costos, así como los procesos de ejecución y control y cierre. Se deja para
+estudiantes de nivel de diplomado o posgrado la cobertura de los demás procesos de la administración de proyectos. Creemos que, dada su complejidad, esta materia debe abordarse por
+partes y permitir al alumno madurar su aprendizaje mediante la práctica profesional al terminar sus estudios de licenciatura, para posteriormente retomar el tema y profundizar en él.
+Al fi nal se incluyen una bibliografía y un anexo en el que se formaliza, en una organización
+determinada, el método de manejo de proyectos propuesto.
+Estructura de los capítulos
+Nombre del capítulo
+i. Caso Desayuno
+ii. Propósito del proceso
+iii. Roles principales en el proceso
+iv. Proceso (teoría, tipos, caracterización, lecturas o páginas recomendadas, etcétera)
+v. Documentos del proceso
+vi. Herramientas de software
+vii. Ejercicios sugeridos
+viii. Referencias a temas avanzados
+ix. Referencias a páginas Web
+x. Desarrollo del proyecto
+xi. Autoevaluación del aprendizaje (portafolio, rúbrica)
+xii. Presentación de un caso industrial práctico.
+a) Caso uno. Mejora de procesos administrativos
+b) Caso dos. Mejora de procesos de producción
+c) Caso tres. Implantación de software para producción
+Propuesta metodológica. Desarrollo de competencias
+Al inicio de cada capítulo se presenta el caso del proyecto de un desayuno y se sugiere una actividad de lectura y su discusión grupal. La idea es que el lector, de manera intuitiva, entienda
+los aspectos clave del capítulo mediante su lectura y posterior debate con sus compañeros
+y con el profesor. Probablemente nadie haga un plan integral para preparar un desayuno
+como el que se presenta aquí, pero justifi camos la inclusión de este caso porque nos provee
+de un tema muy sencillo que todos pueden entender, lo que simplifi ca su comprensión.

@@ -1,0 +1,23 @@
+Ejemplo 1
+Ana le presta a Guillermo $63 000 y acuerda pagar la deuda 20 meses después, con
+una tasa de interés del 22% anual capitalizable cada bimestre. ¿Cuánto deberá pagar
+Guillermo al cabo de 20 meses?
+Solución
+Se desea calcular el monto o valor futuro (VF) de un capital dado. En el cuadro Tasa
+se indica la tasa de interés por período de capitalización, la cual debe escribirse en la
+forma 22%/6, en donde el 6 indica la frecuencia de capitalización. En el cuadro Nper
+se indica el número total de períodos, es decir, 10 bimestres (que corresponden a
+20 meses); En el cuadro Va se indica el capital o valor presente en forma de número
+negativo, ya que desde el punto de vista de Ana, se considera una salida de dinero.
+Los cuadros Pago y Tipo se dejan en blanco ya que estos se utilizan en problemas de
+anualidades, los cuales serán estudiados en el capítulo 7. El resultado se muestra en
+la parte inferior de los cuadros de datos: $90 309.17867. Véase la figura 6.5.
+Figura 6.5
+Al hacer clic en Aceptar, la respuesta se copia en la celda activa; en este caso la
+celda A1, como se muestra en la figura 6.6.
+Figura 6.6
+Otra forma de resolver el problema es la siguiente: en la celda donde se desea que
+se muestre el resultado se escribe VF y se abre un paréntesis. Al abrir el paréntesis
+aparecen los argumentos (o variables) de la función escogida, en este caso las variables para calcular un valor futuro, como se muestra en la figura 6.7.
+Interés compuesto e inflación
+Interés compuesto e inflación

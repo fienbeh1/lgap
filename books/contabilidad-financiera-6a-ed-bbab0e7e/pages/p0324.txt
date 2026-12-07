@@ -1,0 +1,50 @@
+Compras y cuentas afi nes
+Gastos adicionales que forman parte del producto
+Como se mencionó, en el momento de realizar una compra de artículos para su venta se incurre en gastos que deben contabilizarse para que luego formen parte del costo del producto. Los gastos adicionales
+más comunes son:
+a) Fletes
+b) Seguros
+c) Impuestos de importación .
+a) Fletes
+Al adquirir el producto, siempre existe un costo de embarque, que debe pagar el comprador o el vendedor, según lo hayan acordado antes de la compra. Estos convenios de embarque aparecen en la factura
+como condiciones de embarque o condiciones de envío, en la forma siguiente:
+• Libre a bordo (LAB) punto de embarque : el comprador debe pagar todos los costos de envío.
+• Libre a bordo (LAB) punto de destino : el vendedor debe pagar todos los costos de envío.
+Los cargos por fl etes que paga el comprador son un costo adicional de la mercancía comprada, cuyo
+costo se carga a una cuenta llamada fl etes sobre compras si se utiliza el sistema periódico; si se emplea
+el sistema perpetuo, se carga a la cuenta inventarios .
+La cuenta fl etes sobre compras por lo general tiene un saldo deudor.
+Los pagos de embarque que realiza el vendedor se cargan a una cuenta llamada fl etes sobre ventas ,
+en ambos casos: sistemas periódico y perpetuo, la cual representa un gasto de venta del producto y se
+clasifi ca como tal en el estado de resultados en la sección de gastos generales.
+LAB punto de embarque
+Suponiendo que la compra de mercancía de Vidrioclaro, S. A., haya sido bajo condiciones LAB punto
+de embarque por un total de $20 000 más IVA por concepto de fl etes, a continuación se muestran los
+asientos de diario relacionados con los gastos de embarque, que forman parte del costo del producto o
+mercancía comprada.
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Fletes sobre
+compras
+$20 000
+Inventarios
+$20 000
+Bancos
+$20 000
+Bancos
+$20 000
+Para registrar el pago de fl etes sobre compras en los registros del comprador.
+LAB punto de destino
+No se registran en libros del comprador.
+b) Seguros
+En muchas ocasiones, las empresas quieren tener la seguridad de que los bienes lleguen a su destino en
+buenas condiciones. Debido al proceso que implica transportar los artículos de un lugar a otro se corre
+el riesgo de que la mercancía sufra algún deterioro o cambio que ocasiona que los bienes no cubran con
+las expectativas.
+Para cubrir los riesgos mencionados, las empresas contratan seguros . El gasto de un seguro es un
+adicional que debe formar parte del costo del producto.
+c) Impuestos de importación
+Cuando el producto proviene de otro país, es necesario pagar los impuestos correspondientes de importación en la aduana.

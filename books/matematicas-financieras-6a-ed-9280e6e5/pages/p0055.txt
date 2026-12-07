@@ -1,0 +1,35 @@
+Uso de la calculadora financiera HP 17bII
+se utiliza para obtener el porcentaje de un número dado. Si se desea obtener el 18% de 7800, se emplea la siguiente secuencia de tecleo:
+La tecla
+En el menú MAIN se encuentra el elemento COM (Comercio). Al presionar la tecla
+que se encuentra debajo de dicho elemento se tiene acceso a un conjunto de menús que permiten la solución de problemas donde está involucrado el concepto de
+porcentaje. COM muestra el siguiente menú:
+%CMB: Porcentaje de cambio o cambio porcentual.
+%TOTL: Porcentaje del total.
+ALZ%C: Alza como un porcentaje del costo.
+ALZ%P: Alza como un porcentaje del precio de venta.
+Cada uno de los cuatro elementos mencionados contiene tres variables y se puede calcular cualquiera de ellas si se conocen las otras dos.
+Antes de utilizar alguno de estos elementos de menú es conveniente borrar cualquier posible valor que pudieran contener las variables. Para esto, se entra al elemento deseado y se oprime la tecla
+(en segunda función de la tecla
+).
+MENÚ %CMB
+Este menú está formado por las variables:
+ANT: Anterior.
+NVO: Nuevo.
+%CAM: Porcentaje de cambio.
+Con este menú se resuelve el problema general siguiente: Si N1 es un número que
+se incrementa en x%, el resultado es el número N2. N1 es el número anterior o inicial,
+x% es el porcentaje de cambio y N2 es el número nuevo.
+Ejemplo 1
+El total de alumnos que tiene actualmente la escuela preparatoria Albert Einstein es
+de 950. Si el semestre pasado había un total de 780 alumnos, ¿cuál fue el porcentaje de
+aumento?
+Solución
+Resultado: 21.7948717949. El número de alumnos aumentó en 21.795%.
+■
+Recuerde que antes de introducir valores numéricos a las variables es necesario que
+éstas sean previamente borradas.
+Ejemplo 2
+En el ejemplo 2.9 se conoce el precio nuevo y el porcentaje de cambio, y se desea
+obtener el precio anterior.
+Matemáticas financieras

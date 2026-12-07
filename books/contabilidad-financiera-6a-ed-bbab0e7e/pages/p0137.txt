@@ -1,0 +1,87 @@
+Capítulo 4 Ajustes
+(continuación)
+Cuenta
+Debe
+Haber
+1060-1
+Renta pagada por anticipado
+40 000
+1070-4
+Equipo de transporte
+270 000
+1070-5
+Depreciación de equipo de transporte
+$3 750
+1070-8
+Mobiliario y equipo de ofi cina
+120 000
+1070-9
+Depreciación de mobiliario y equipo
+1 500
+2010-1
+Proveedores
+68 000
+2010-3
+Acreedores diversos
+162 000
+2020-1
+Intereses por pagar
+2030-1
+ISR por pagar
+10 500
+2040-1
+Anticipos de clientes
+36 000
+2050-2
+Documentos por pagar a largo plazo
+40 000
+3010-1
+Capital social
+300 000
+3030-1
+Dividendos
+8 000
+4010-2
+Ingresos por servicios
+164 000
+5020-4
+Gasto por publicidad
+20 000
+5020-5
+Gasto por productos químicos
+10 000
+5020-13
+Gasto por depreciación de equipo de transporte
+3 750
+5030-1
+Gasto por sueldos y salarios
+55 000
+5030-2
+Gasto por materiales de ofi cina
+5030-4
+Gasto por renta
+10 000
+5030-7
+Gasto por servicios públicos
+2 900
+5030-12
+Gasto por depreciación de mobiliario y equipo
+de ofi cina
+1 500
+5030-13
+Gasto por mantenimiento
+1 300
+5040-1
+Gasto por intereses
+5050-1
+ISR
+10 500
+Totales
+$785 950
+$785 950
+Con la información presentada en esta balanza de comprobación ajustada se procede a la elaboración y el análisis de los estados fi nancieros, que son:
+• Estado de resultados.
+• Estado de cambios en el capital contable.
+• Balance general (también conocido como estado de situación fi nanciera).
+• Estado de fl ujos de efectivo.
+Estos puntos constituyen el tema del siguiente capítulo, cuando se estudie el cierre del ciclo contable.

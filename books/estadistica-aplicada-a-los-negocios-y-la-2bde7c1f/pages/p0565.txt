@@ -1,0 +1,100 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Autoevaluación 14-4
+En un estudio de la American Realtors Association se investigó la relación entre las comisiones para
+los agentes de ventas el año pasado y el número de meses desde que obtuvieron sus licencias
+para operar en el sector. También es de interés en el estudio el género de los agentes de ventas. A
+continuación se presenta una parte de la captura de pantalla de la regresión. La variable dependiente es comisiones, reportadas en miles de dólares, y las variables independientes son los meses
+desde que se obtuvo la licencia y el género (mujer  1 y hombre  0).
+Análisis de regresión
+R2
+0.642
+R2
+ajustada 0.600
+n
+R
+0.801
+k
+Error
+estándar
+3.219
+Dep. Var.
+Commissions
+Tabla ANOVA
+Fuente
+SS
+df
+MS
+F
+p-value
+Regresión
+315.9291
+157.9645
+15.25
+.0002
+Residuo
+176.1284
+10.3605
+Total
+492.0575
+Salida de la regresión
+error
+Variables
+coeficientes
+estándar
+t
+(gl  17)
+valor p
+95% menor
+95% mayor
+Intersección
+15.7625
+3.0782
+5.121
+.0001
+9.2680
+22.2570
+Meses
+0.4415
+0.0839
+5.263
+.0001
+0.2645
+0.6186
+Género
+3.8598
+1.4724
+2.621
+.0179
+0.7533
+6.9663
+a)
+Escriba la ecuación de regresión. ¿Qué comisión esperaría para una agente que obtuvo su licencia hace 30 meses?
+b)
+¿En promedio, las agentes ganan más o menos que sus colegas masculinos? ¿Cuánto más?
+c)
+Realice una prueba de hipótesis para determinar si se debe incluir la variable independiente
+género en el análisis. Utilice el nivel de significancia 0.05. ¿Cuál es su conclusión?
+14.7 Modelos de regresión con interacción
+En el capítulo 12 se analizó la interacción entre variables independientes. Para explicar este
+tema, suponga que se estudia la pérdida de peso y, además, como se sugiere en la información actual, que la dieta y el ejercicio están relacionados. Por lo tanto, la variable dependiente es la cantidad de cambio de peso, y las variables independientes son: dieta (sí o no) y
+ejercicio (nada, moderado, significativo). El interés es saber si existe una interacción entre las
+variables independientes. Es decir, si los individuos estudiados son constantes con su dieta y
+ejercicio, ¿aumentará la cantidad media de pérdida de peso? ¿Es mayor la pérdida de peso
+total que la suma de la pérdida debida al efecto de la dieta y la pérdida debida al efecto del
+ejercicio?
+OA9 Comprender e
+interpretar la posible
+interacción entre variables
+independientes.
+Amplíe esta idea. En lugar de tener dos variables en escala nominal, dieta y ejercicio, se
+puede examinar el efecto (interacción) de varias variables en escala de razón. Otro ejemplo:
+suponga que desea estudiar el efecto de la temperatura ambiente (68, 72, 76, u 80 grados
+Fahrenheit) y el nivel de ruido (60, 70, u 80 decibeles) en el número de unidades producidas.
+En otras palabras, ¿tiene algún efecto la combinación de nivel de ruido y temperatura en el
+recinto sobre la productividad de los trabajadores? ¿Producirán más unidades en un recinto
+en calma y frío que quienes trabajan en un recinto caluroso y ruidoso?
+En el análisis de regresión, la interacción se examina como variable independiente separada. Se desarrolla una interacción de la variable de predicción al multiplicar los valores de los
+datos de una variable independiente por los valores en otra variable independiente, y, por
+ende, al crear una nueva variable independiente. Un modelo de dos variables que incluye un
+término de interacción es:
+Y    1X1  2 X2  3X1X2

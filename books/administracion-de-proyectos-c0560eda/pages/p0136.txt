@@ -1,0 +1,29 @@
+112 Administración de proyectos
+Medio (8). El alumno entrega la Documentación de requisitos en una plantilla o formato. Ésta debe considerar requisitos de clientes, usuarios y demás involucrados. De cada
+requisito se especifi ca: identifi cador, descripción, prioridad, estabilidad, fuente y criterio
+de éxito. Debe dar cuenta con evidencias de los métodos y técnicas escogidos para recolectar los requisitos (entrevista, investigación documental, cuestionario u otro).
+Máximo (10). El alumno presenta la Documentación de requisitos con las características especifi cadas en el párrafo anterior como mínimo y con evidencia de revisiones que
+demuestren que es correcta, completa y no ambigua. Además, da evidencia de haber
+trabajado en equipo y en estrecha interacción con el cliente, los usuarios y demás involucrados, incluyendo al patrocinador. Es capaz de explicar verbalmente con claridad sus
+contenidos.
+Matriz de rastreo
+Mínimo (6). El alumno entrega una matriz que permita enlazar los requisitos con los objetivos generales del proyecto o requisitos a nivel de negocio. Esto garantiza que no haya
+contradicciones con los objetivos y que se hayan identifi cado los requisitos que garanticen su implementación.
+Medio (8). Además de lo anterior, el alumno muestra una matriz para registrar el avance
+de implementación de los requisitos en las diferentes etapas del proyecto.
+Máximo (10). Además de las dos tareas anteriores, el alumno da cuenta de haber trabajado en equipo y puede explicar verbalmente la importancia de las dos matrices referidas u
+otras que haya elaborado con la fi nalidad de facilitar la administración de los requisitos.
+Defi nición del alcance
+Mínimo (6). El alumno entrega el Enunciado del alcance del proyecto. El documento
+presenta las siguientes particularidades:
+Deja en claro los productos a entregar y la metodología a aplicar en el proyecto.
+Medio (8). El alumno proporciona el Enunciado del alcance del proyecto. Este documento incluye las siguientes características: justifi ca el proyecto, delinea la metodología a
+seguir, la cual está completa; delimita el proyecto; especifi ca con claridad los productos
+a entregar, y lista los criterios y factores de éxito.
+Máximo (10). El alumno presenta el Enunciado del alcance del proyecto trabajado en
+equipo y en estrecha interacción con el cliente y el patrocinador, y explica verbalmente
+con claridad sus contenidos. El escrito tiene las siguientes peculiaridades:
+Justifi ca el proyecto a la luz de la planifi cación estratégica de la organización y otros
+criterios aplicables; defi ne la metodología a seguir, la cual está pensada de forma estratégica; delimita el proyecto; especifi ca con claridad los productos a entregar en un lenguaje
+estándar; lista los criterios de éxito del proyecto de forma cuantifi cable y acorde con la
+justifi cación presentada, y redacta los factores de éxito de forma que mejoren la probabilidad de logro del proyecto.

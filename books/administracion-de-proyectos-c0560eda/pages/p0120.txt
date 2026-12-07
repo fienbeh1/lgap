@@ -1,0 +1,38 @@
+96 Administración de proyectos
+son: entrevistas, cuestionarios y encuestas, observación, prototipos, grupos de enfoque y
+otras técnicas de trabajo en grupo.
+Una vez que los requisitos se han obtenido de las fuentes pertinentes, se someten a
+análisis. El nivel de análisis puede variar de un proyecto a otro. En algunos casos basta
+con elaborar una lista ordenada. En otros casos se deben clasifi car, asignarles una prioridad, determinar cuán estables son (con el fi n de prever posteriores cambios), probablemente hacer modelos físicos o conceptuales, determinar cuáles son los criterios de éxito,
+revisar si hay dependencias o contradicciones, etc. El trabajo resultante se registra en la
+salida del proceso Documentación de requisitos.
+En la tabla 4.2 se resumen los pasos para recolectar requisitos.
+1. Determinar fuentes de requisitos y técnicas para recabarlos
+2. Ejecutar la recolección
+3. Analizar los requisitos (clasifi car, priorizar, modelar, etcétera)
+4. Documentar los requisitos
+5. Verifi car los requisito
+Tabla 4.2 Pasos para recolectar requisitos
+La Documentación de requisitos describe cómo los requisitos individuales cumplen con
+los objetivos del negocio. Éstos comienzan a defi nirse a un alto nivel y se van detallando progresivamente. Antes de convertirse en línea base se debe verifi car que los requisitos sean:
+•
+No ambiguos (mensurables y capaces de ser probados)
+Rastreables
+Completos
+•
+•
+•
+•
+Consistentes
+Aceptables para los involucrados
+clave
+4.1.3.2 Defi nición del alcance
+Para defi nir la metodología del proyecto es necesario primero tener claro el método a
+emplear, sea de consultoría, mejora de procesos, desarrollo de software, desarrollo de
+productos, etc. Luego se necesita saber cuál es el ciclo de vida más adecuado —según las
+circunstancias en que surge el proyecto—, sea de cascada, incremental, evolutivo o espiral. (Estos métodos y ciclos de vida se explicaron en el capítulo 2 de este libro.)
+6. Determinar el método de trabajo a aplicar
+7. Defi nir el ciclo de vida del proyecto
+8. Especifi car, con base en los anteriores, la metodología del proyecto
+9. Listar los entregables del proyecto
+Tabla 4.3 Pasos para defi nir el alcance

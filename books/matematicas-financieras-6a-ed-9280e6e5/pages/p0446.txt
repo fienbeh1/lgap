@@ -1,0 +1,134 @@
+Daniel opta jubilarse mediante retiros programados; por lo tanto, recibirá una
+cantidad mensual hasta que su fondo de retiro se agote.
+Al jubilarse una persona, por lo general se considera que su nivel de gastos no
+es igual al que se tiene durante la vida laboral; por lo tanto, supongamos que Daniel
+desea obtener cada mes el 80% de su último salario mensual; esto es,
+Último salario mensual  9000 1.04
+$41 547.29
+(
+)
+=
+Entonces,
+80% del último salario mensual  $33 237.83
+La tasa de interés real que gana el fondo de pensiones es la misma que estuvo
+ganando mientras se capitalizaba; es decir, el 5% anual capitalizable cada bimestre,
+que es equivalente al 4.9896% con capitalización mensual.
+¿Cuántas mensualidades recibirá Daniel antes de que se agote el fondo? De la
+ecuación (7.2) se tiene que:
+n
+−
+⎤
+⎡
+0.049896
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+1638 750.35
+33 237.83
+=
+0.049896
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Al despejar n se tiene que:
+n
+55.3 pagos mensuales
+El dinero del fondo de retiro se agota en aproximadamente 4 años y 7 meses.
+Después de transcurrido este tiempo, ¿cómo le va a hacer Daniel para vivir? ¿Buscará
+trabajo?
+Para
+saber
+más
+P
+s
+m
+Según el Consejo Nacional de Población (Conapo), en un informe presentado el
+21 de julio del 2003, la esperanza de vida promedio de un mexicano, es de 75 años.
+Sin embargo, supongamos que Daniel no quiere correr un riesgo de sobrevivencia, es
+decir que su fondo de retiro se agote y él continúe con vida. Por tal motivo, él supone
+una esperanza de vida de 85 años; esto es, 20 años para agotar su fondo de retiro. En
+este caso, ¿cuánto dinero puede recibir cada mes?
+0.049896
+⎤
+⎡
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+A
+1638 750.35
+=
+0.049896
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎣
+⎦
+A
+$10 805.61
+Visite las siguientes
+páginas de Internet
+para obtener más
+información sobre las
+afores.
+r http://www.consar.
+gob.mx/
+r https://www.consar.
+gob.mx/principal/
+pdf/ciclo_vida_
+afore.pdf
+r http://www.retirum.
+Esta cantidad es el 26% de su último salario mensual.
+El monto acumulado en la cuenta individual de un trabajador depende, entre
+otros, de su salario, del número de años laborados y de la tasa real de interés.
+com.mx/pensionesimss.php
+r www.amafore.org
+Cuadernos educativos
+en: http://www.
+condusef.gob.
+mx/index.php/
+cuadernos-educativos
+¿Cómo lograr un retiro decoroso?
+Además del sistema de pensiones de las afores, es necesario tener un sistema alterno
+que permita elevar la tasa de reemplazo al menos al 80%, que es el valor recomendado por el Banco Mundial y la ocde (Organización para la Cooperación y el Desarrollo
+Económico). Para lograr esto se tienen varias alternativas:
+r
+SFBMJ[BSEFQÓTJUPTBMBTVCDVFOUBEFBQPSUBDJPOFTDPNQMFNFOUBSJBTEFMBBGPSF
+r
+DPOUSBUBSVOQMBOQFSTPOBMEFSFUJSP	ppr) con una empresa financiera privada,
+independiente de la afore o
+En la página www.
+cnnexpansion.com/
+midinero/2008/09/24/
+cuanto-tendrepara-mi-retiro se
+puede descargar una
+calculadora en Excel
+que permite calcular
+la cantidad de
+dinero que se tendrá
+ahorrada en la afore.
+r
+DPOUBSDPOVOQMBOQSJWBEPEFQFOTJPOFT	ppp) en la empresa en la que se trabaja.
+Otras anualidades
+Otras anualidades

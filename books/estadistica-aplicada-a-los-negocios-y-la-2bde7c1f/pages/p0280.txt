@@ -1,0 +1,57 @@
+Ejercicios del capítulo
+63. Los pesos del jamón enlatado por la compañía Henline Ham tienen una distribución normal, con
+una media de 9.20 libras y una desviación estándar de 0.25 libras. En la etiqueta aparece un peso
+de 9.00 libras.
+a) ¿Qué proporción de latas pesa menos de la cantidad que señala la etiqueta?
+b) El propietario, Glen Henline, considera dos propuestas para reducir la proporción de latas
+debajo del peso de etiqueta. Puede incrementar el peso medio a 9.25 y dejar igual la desviación estándar, o puede dejar el peso medio en 9.20 y reducir la desviación estándar de 0.25 a
+0.15 libras. ¿Qué cambio le recomienda?
+64. El Cincinnati Enquirer, en su suplemento sabatino de negocios, informó que la cantidad media de
+horas trabajadas por semana por empleados de tiempo completo es de 43.9. El artículo indicó,
+además, que alrededor de una tercera parte de los empleados de tiempo completo trabaja menos
+de 40 horas a la semana.
+a) De acuerdo con esta información, y en el supuesto de que la cantidad de horas de trabajo tiene
+una distribución normal, ¿cuál es la desviación estándar de la cantidad de horas trabajadas?
+b) El artículo indicó incluso que 20% de los empleados de tiempo completo trabaja más de 49
+horas a la semana. Determine la desviación estándar con esta información. ¿Son similares las
+dos aproximaciones de la desviación estándar? ¿Qué concluiría usted?
+65. La mayoría de las rentas de automóviles por cuatro años abarcan hasta 60 000 millas. Si el arrendador rebasa esa cantidad, se aplica una sanción de 20 centavos la milla de renta. Suponga que
+la distribución de millas recorridas en rentas por cuatro años tiene una distribución normal. La
+media es de 52 000 millas, y la desviación estándar, de 5 000 millas.
+a) ¿Qué porcentaje de rentas generará una sanción como consecuencia del exceso en millas?
+b) Si la compañía automotriz quisiera modificar los términos de arrendamiento de manera que 25
+rentas rebasaran el límite de millas, ¿en qué punto debe establecerse el nuevo límite superior?
+c) Por definición, un automóvil de bajo millaje es uno con 4 años de uso y que ha recorrido menos
+de 45 000 millas. ¿Qué porcentaje de automóviles devueltos se considera de bajo millaje?
+66. El precio de las acciones del Banco de Florida al final de cada jornada de comercialización del año
+pasado se rigió por una distribución normal. Suponga que durante el año hubo 240 jornadas de
+comercialización. El precio medio fue de $42.00 por acción, y la desviación estándar, de $2.25 por
+acción.
+a) ¿Qué porcentaje de jornadas el precio estuvo arriba de $45.00? ¿Cuántas jornadas calcularía
+usted?
+b) ¿Qué porcentaje de jornadas el precio osciló entre $38.00 y $40.00?
+c) ¿Cuál fue el precio de las acciones que se mantuvo más alto 15% de las jornadas?
+67. Las ventas anuales de novelas románticas tienen una distribución normal. Ahora bien, no se conoce la media ni la desviación estándar. Cuarenta por ciento del tiempo, las ventas son superiores a
+470 000, y 10%, superiores a 500 000. ¿Cuáles son la media y la desviación estándar?
+68. Al establecer garantías en aparatos HDTV, el fabricante pretende establecer los límites de manera
+que pocos aparatos requieran reparación con cargo a él. Por otra parte, el periodo de garantía
+debe ser lo bastante prolongado para que la compra resulte atractiva para el comprador. La media
+del número de meses que abarca la garantía de un HDTV es de 36.84, con una desviación estándar de 3.34 meses. ¿En qué punto deben establecerse los límites de garantía de manera que sólo
+10% de los aparatos HDTV requiera reparación con cargo al fabricante?
+69. DeKorte Tele Marketing Inc., considera la compra de una máquina que selecciona aleatoriamente
+y en forma automática marca números telefónicos. La compañía realiza la mayoría de sus llamadas durante la tarde, así que las llamadas a teléfonos comerciales son un desperdicio. El fabricante de la máquina argumenta que su programación reduce las llamadas a teléfonos comerciales a
+15% de todas las llamadas. Para probar lo que dice, el director de compras de DeKorte programó
+la máquina para seleccionar una muestra de 150 números telefónicos. ¿Cuál es la probabilidad de
+que más de 30% de los números seleccionados sean comerciales, asumiendo que el argumento
+del fabricante es correcto?
+70. Un detector de monóxido de carbono en el hogar de los Wheelock se activa una vez cada 200 días
+en promedio. Suponga que esta activación tiene una distribución exponencial. ¿Cuál es la probabilidad de que:
+a) haya una alarma dentro de los siguientes 60 días?
+b) pasen cuando menos 400 días antes de la siguiente alarma?
+c) pasen entre 150 y 250 días hasta la próxima alarma?
+d) Encuentre el tiempo mediano hasta la siguiente activación.
+71. El “tiempo de buteo” (el lapso que transcurre entre la aparición de la pantalla del Bios hasta que
+el primer archivo es cargado en Windows) de la computadora personal de Eric Mouser sigue una
+distribución exponencial, con una media de 27 segundos. ¿Cuál es la probabilidad de que este
+“buteo” requerirá:
+a) menos de 15 segundos?

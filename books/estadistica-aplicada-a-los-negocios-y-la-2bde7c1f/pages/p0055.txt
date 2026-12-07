@@ -1,0 +1,192 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+Regrese a la situación en que la señora Kathryn Ball, de AutoUSA, desea tablas, diagramas y
+gráficas para mostrar el precio típico de venta en diversas concesionarias. La tabla 2-4 contiene la ganancia de cada uno de los 180 vehículos que se vendieron el mes pasado en
+Applewood Auto Group. ¿Cuál es la ganancia típica de cada venta? ¿Cuál es la ganancia más
+alta? ¿Cuál la ganancia más baja? ¿Alrededor de qué valor tienden a acumularse las ganancias?
+Ejemplo
+TABLA 2-4 Precios de vehículos vendidos el mes pasado en Applewood Auto Group
+Más alto
+$1 387
+$2 148
+$2 201
+$ 963
+$ 820
+$2 230
+$3 043
+$2 584
+$2 370
+1 754
+2 207
+1 298
+1 266
+2 341
+1 059
+2 666
+2 637
+1 817
+2 252
+2 813
+1 410
+1 741
+3 292
+1 674
+2 991
+1 426
+1 040
+1 428
+1 553
+1 772
+1 108
+1 807
+2 944
+1 273
+1 889
+1 648
+1 932
+1 295
+2 056
+2 063
+2 147
+1 529
+1 166
+2 071
+2 350
+1 344
+2 236
+2 083
+1 973
+3 082
+1 320
+1 144
+2 116
+2 422
+1 906
+2 928
+2 856
+2 502
+1 951
+2 265
+1 485
+1 500
+2 446
+1 952
+1 269
+2 989
+2 692
+1 323
+1 509
+1 549
+2 070
+1 717
+1 538
+1 206
+1 761
+1 638
+2 348
+2 454
+1 797
+1 536
+2 339
+1 342
+1 919
+1 961
+2 498
+1 238
+1 606
+1 955
+1 957
+2 700
+2 357
+2 127
+1 818
+1 680
+2 199
+2 240
+2 222
+2 866
+2 430
+1 115
+1 824
+1 827
+2 482
+2 695
+2 597
+1 621
+1 704
+1 124
+1 907
+1 915
+2 701
+1 325
+2 742
+1 464
+1 876
+1 532
+1 938
+2 084
+3 210
+2 250
+1 837
+1 174
+1 626
+2 010
+1 688
+1 940
+2 639
+2 279
+2 842
+1 412
+1 761
+2 165
+1 822
+2 197
+1 220
+2 626
+2 434
+1 809
+1 915
+2 231
+1 897
+2 646
+1 963
+1 401
+1 501
+1 640
+2 415
+2 119
+2 389
+2 445
+1 461
+2 059
+2 175
+1 752
+1 821
+1 546
+1 766
+2 886
+1 731
+2 338
+1 118
+2 058
+2 487
+Más bajo
+Solución
+La tabla 2-4 muestra las ganancias que generaron las 180 ventas. Nos referimos a esta información desorganizada como datos en bruto o datos no agrupados. Con un poco de búsqueda podemos encontrar la ganancia más baja ($294) y la más alta ($3 292), pero eso es todo.
+Resulta difícil determinar una ganancia típica. También se complica la visualización del punto
+donde las ganancias tienden a acumularse. Los datos en bruto se interpretan con mayor facilidad si se organizan como una distribución de frecuencias.
+Paso 1: Defina el número de clases. El objetivo consiste en emplear suficientes agrupamientos o clases, de manera tal que se perciba la forma de la distribución. Aquí se necesita criterio. Una gran cantidad de clases o muy pocas podrían no permitir ver la conformación fundamental del conjunto de datos. En el ejemplo de la ganancia por venta
+de vehículo, tres clases no darían mucha información sobre el patrón de los datos (vea
+tabla 2-5).
+Pasos para organizar datos
+como distribución de frecuencias.
+TABLA 2-5 Ejemplo de muy pocas clases
+Ganancia por vehículo (dólares)
+Número de vehículos
+$ 200 a $1 400
+1 400 a 2 600
+2 600 a 3 800
+Total
+Una receta útil para determinar la cantidad de clases (k) es la regla de 2 a la k. Esta
+guía sugiere que se elija el menor número (k) para el número de clases, de tal manera
+que 2k (en palabras, dos elevado a la k-ésima potencia) sea mayor que el número de
+observaciones (n). En el ejemplo de Applewood Auto Group se habían vendido 180

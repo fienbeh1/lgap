@@ -1,0 +1,73 @@
+Capítulo 10 Inmuebles, planta y equipo
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 1, 2014
+Terreno
+$1 000 000
+Bancos
+$1 000 000
+Para registrar la compra de terreno y edifi cio.
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 1, 2014
+Terreno
+$100 000
+Bancos
+$100 000
+Para registrar el costo de la demolición del edifi cio.
+En el mayor la cuenta quedaría como sigue:
+Nombre: terreno
+Cuenta núm. 1070-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Noviembre 1, 2014
+1 D-1
+$1 000 000
+2 D-1
+100 000
+Noviembre 30, 2014
+Saldo fi nal
+$1 100 000
+Existen normas de información fi nanciera específi cas para determinar el costo de adquisición de
+los activos fi jos. La primera de ellas se refi ere al caso en que las propiedades se hayan adquirido sin
+costo alguno o a un costo inadecuado para expresar su signifi cado económico; para tal caso, el valor se
+determinará mediante un avalúo y en la contabilidad se deberá registrar mediante un cargo a la cuenta
+correspondiente de activo fi jo y un abono a la cuenta de superávit donado.
+Fecha
+Detalle
+Debe
+Haber
+Terreno
+$1 000 000
+Superávit donado
+$1 000 000
+Para registrar la donación de un terreno.
+Otra norma de información fi nanciera específi ca se refi ere al hecho de recibir un activo fi jo como
+aportación de capital. En este caso, los activos fi jos recibidos deben considerarse a su valor de mercado,
+es decir, el costo que se hubiese tenido que desembolsar para adquirirlo en el mercado, en la misma
+fecha que se hubiera recibido el bien.
+Vida útil y valor residual
+La NIC 16 establece que la vida útil es:
+a) El periodo durante el cual se espera utilizar el activo depreciable por parte de la entidad; o bien
+b) El número de unidades de producción o similares que se espera obtener de dicho periódo por parte de la
+entidad.
+Por lo general, una compañía estima la vida útil según la experiencia previa obtenida con activos
+similares propiedad de la empresa. Las autoridades fi scales y diversos organismos técnicos también
+establecen pautas para llegar a estimaciones aceptables.
+Por otra parte, el valor residual, de desecho o de recuperación e s una estimación
+del valor de un activo fi jo al término de su vida útil; también representa el importe
+que se obtendrá en el momento de venderlo, o cuando se deseche o retire del servicio
+activo. El valor de recuperación estimado depende del uso que se le dé al activo, así
+como de las normas de mantenimiento y reparación de la compañía. El activo no puede
+depreciarse más allá de su valor residual.
+Valor residual, de desecho o de
+recuperación
+Estimación del valor de un activo fijo al
+término de su vida útil.

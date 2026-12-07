@@ -1,0 +1,46 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+harán inferencias acerca de las poblaciones. Al analizar las distribuciones asociadas con los estadísticos muestrales, se podrá emitir una opinión en lo que se refiere a la confiabilidad de un estadístico muestral como herramienta para hacer inferencias sobre un parámetro poblacional desconocido.
+Los valores de las medias muestrales se pueden considerar como una variable aleatoria, y esta
+debe relacionarse con su frecuencia correspondiente. La asociación de todos los valores posibles
+de la media muestral con su frecuencia, calculados a partir de muestras de igual tamaño, genera
+una distribución de medias muestrales.
+La figura 6.6 ilustra la manera como se genera una distribución de medias muestrales.
+muestra 1
+muestra 2
+.
+.
+.
+.
+X 1
+X 2
+X 1
+X 2
+X k
+muestra k
+Distribución de
+medias muestrales X i
+X k
+F
+Figura 6.6 Ejemplo de distribución de medias muestrales.
+Se supone una variable aleatoria (x) que tiene el siguiente conjunto de valores: 2, 4, 6, 8. Se eligen
+muestras aleatorias de tamaño 2 con reemplazo. Encontrar:
+EJEMPLO 4
+mx, media poblacional
+sx, desviación estándar poblacional
+mx, media de la distribución muestral de medias
+sx, desviación estándar de la distribución muestral de medias
+Graficar la distribución probabilística de las medias muestrales.
+Solución
+a) Obtenga la media poblacional:
+X
+P (x )
+¼
+¼
+¼
+¼
+Total
+5m 5
+1 1 1 5
+( )
+E x
+x

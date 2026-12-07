@@ -1,0 +1,84 @@
+CAPÍTULO 15 Oligopolio
+◆Dos modelos tradicionales de
+oligopolio
+Imagine que usted opera una de las únicas tres gasolineras
+que hay en un pequeño poblado. Está tratando de decidir
+si debe reducir sus precios. Para tomar esta decisión, debe
+pronosticar cómo reaccionarán las otras empresas y calcular los efectos de dichas reacciones sobre las utilidades que
+usted obtiene. Si baja sus precios pero sus competidores
+no lo hacen, las ventas de usted aumentarán y las de los
+otros dos competidores disminuirán. Como consecuencia,
+es muy probable que las otras empresas también disminuyan sus precios y las utilidades que usted obtenga disminuyan. Por lo tanto, ¿qué hará usted?
+Se han desarrollado muchos modelos para explicar
+cómo funcionan los precios y las cantidades producidas en los mercados oligopólicos. Estos modelos se dividen en dos grandes grupos: los modelos tradicionales y
+los de la teoría de juegos. A continuación veremos ejemplos de ambos tipos, pero empezaremos con dos modelos tradicionales.
+El modelo de la curva de demanda quebrada
+El modelo de la curva de demanda quebrada del oligopolio se basa en el supuesto de que cada empresa cree
+que si su precio sube, las demás no lo harán; pero, si
+lo baja, las otras también lo harán.
+La figura 15.2 muestra la curva de demanda (D) que
+una empresa cree enfrentar. La curva de demanda se
+quiebra en el precio actual P y en la cantidad actual Q.
+A precios por arriba de P, un pequeño aumento de
+precio da lugar a una gran disminución en la cantidad
+vendida. Si una empresa aumenta sus precios, las demás
+empresas mantienen sus precios constantes y la empresa
+que hizo el aumento ahora tiene el precio más alto por
+el artículo, por lo que pierde participación de mercado.
+A precios por debajo de P, incluso una gran reducción
+en el precio provoca sólo un pequeño aumento en la
+cantidad vendida. En este caso, si una empresa baja su
+precio, las demás empresas igualan la rebaja del precio,
+por lo que la empresa que inició los cambios de precio
+no obtiene ventaja alguna sobre sus competidores.
+El quiebre en la curva de demanda crea una interrupción en la curva de ingreso marginal (IM). Para maximizar las utilidades, la empresa produce la cantidad a la que
+el costo marginal es igual al ingreso marginal. Esa cantidad, Q, ocurre donde la curva de costo marginal atraviesa la brecha AB de la curva de ingreso marginal. Si el
+costo marginal fluctúa entre A y B, como ocurre con las
+curvas de costo marginal CM0 y CM1, la empresa no cambia su precio ni su producción. Sólo si el costo marginal
+fluctúa fuera del intervalo AB la empresa cambiará su precio y su producción. Por lo tanto, el modelo de la curva
+de demanda quebrada predice que el precio y la cantidad
+son insensibles a pequeños cambios en los costos.
+Sin embargo, este modelo tiene un problema. Si el
+costo marginal aumenta lo suficiente como para provocar que la empresa suba su precio y si todas las empresas
+FIGURA 15.2
+El modelo de la curva de
+demanda quebrada
+Precio y costo (dólares)
+CM1
+P
+CM
+A
+B
+D
+IM
+Cantidad
+Q
+El precio en un mercado oligopólico es P. Cada empresa
+cree que enfrenta la curva de demanda D. A precios por
+arriba de P, un pequeño aumento de precio provoca una
+gran disminución en la cantidad vendida, ya que las demás
+empresas no aumentan sus precios. A precios por debajo
+de P, incluso una gran disminución de precio provoca sólo
+un pequeño aumento en la cantidad vendida, ya que
+las demás empresas también bajan sus precios. En vista
+de que la curva de demanda está quebrada, la curva de
+ingreso marginal, IM, tiene una interrupción en AB. Las utilidades se maximizan al producir Q. La curva de costo marginal pasa a través de la brecha en la curva de ingreso
+marginal. Los cambios en los costos marginales dentro del
+intervalo AB dejan sin cambios al precio y la cantidad.
+animación
+experimentan el mismo incremento en el costo marginal,
+todas ellas aumentarán sus precios de manera simultánea.
+La convicción de la empresa de que las demás no se
+unirán a su aumento de precio es incorrecta. Una empresa que basa sus acciones en suposiciones incorrectas
+no maximiza sus utilidades, e incluso podría terminar
+incurriendo en una pérdida económica.
+Oligopolio de empresa dominante
+Un segundo modelo tradicional explica una situación
+oligopólica en la que una empresa dominante posee
+una gran ventaja de costos en comparación con otras
+empresas, y genera buena parte de la producción de la
+industria. La empresa dominante establece el precio del
+mercado y las demás actúan como tomadoras de precio.
+Ejemplos de oligopolios de empresa dominante serían
+una gran estación de venta de gasolina o un gran centro
+comercial que domina su mercado local.

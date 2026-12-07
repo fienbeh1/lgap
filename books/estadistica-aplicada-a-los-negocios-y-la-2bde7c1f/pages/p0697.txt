@@ -1,0 +1,56 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Resumen del capítulo
+I. Las características de la distribución ji cuadrada son:
+A. El valor de ji cuadrada nunca es negativo.
+B. La distribución ji cuadrada tiene sesgo positivo.
+C. Hay una familia de distribuciones ji cuadrada.
+1. Cada vez que cambian los grados de libertad, se forma una nueva distribución.
+2. A medida que aumentan los grados de libertad, la distribución se aproxima a una distribución normal.
+II. Una prueba de bondad de ajuste indicará si un conjunto de frecuencias observadas puede provenir de una distribución normal.
+A. Los grados de libertad son k  1, donde k es el número de categorías.
+B. La fórmula para calcular el valor de ji cuadrada es
+2  © c (fo  fe)2
+d
+(17-1)
+fe
+III. La prueba de bondad de ajuste puede utilizarse también para determinar si una muestra de observaciones proviene de una población normal.
+A. Primero, encontrar la media y la desviación estándar de los datos muestrales.
+B. Agrupar los datos en una distribución de frecuencia.
+C. Convertir los límites de clase a valores z y encontrar la distribución estándar de probabilidad normal de cada clase.
+D. Encontrar la frecuencia esperada de distribución normal de cada clase, multiplicando la distribución estándar de probabilidad normal por la frecuencia de clase.
+E. Calcular el estadístico de bondad de ajuste ji cuadrada, basándose en la frecuencia de clase
+observada y esperada.
+F. Encontrar la frecuencia esperada de cada celda determinando el producto de la probabilidad de
+encontrar un valor en cada celda por el número total de celdas.
+G. Si utiliza la información de la media muestral y la desviación estándar de la muestra de los datos
+muestrales, los grados de libertad son k  3.
+IV. Una tabla de contingencia sirve para probar si hay relación entre dos rasgos o características.
+A. Cada observación se clasifica de acuerdo con dos rasgos.
+B. La frecuencia esperada se determina de la siguiente manera:
+(Total de filas)(Total de columnas)
+(17-2)
+fe
+Gran total
+C. Los grados de libertad se determinan mediante:
+gl  (Filas  1)(Columnas  1)
+D. Se emplea el procedimiento de prueba de hipótesis habitual.
+Clave de pronunciación
+SÍMBOLO
+2
+Distribución de probabilidad
+ji cuadrada
+fo
+Frecuencia observada
+f subíndice o
+fe
+Frecuencia esperada
+f subíndice e
+Ejercicios del capítulo
+21. Los vehículos que se dirigen hacia el oeste sobre Front Street pueden dar vuelta a la derecha, a la
+izquierda o seguir de frente hacia Elm Street. El ingeniero de tráfico de la ciudad considera que la
+mitad de los vehículos continuará de frente cruzando la intersección. De la mitad restante, proporciones iguales darán vuelta a la derecha e izquierda. Se observaron 200 vehículos, con los siguientes resultados. ¿Es posible concluir que el ingeniero de tráfico tiene razón? Utilice el nivel de
+significancia 0.10.
+De frente
+Vuelta a la derecha
+Vuelta a la izquierda
+Frecuencia

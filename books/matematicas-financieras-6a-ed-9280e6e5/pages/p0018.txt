@@ -1,0 +1,64 @@
+Ejemplo 1.4
+Evalúe la expresión (80  13.85  4.76) (14)  (75.5  27.9  14)  3
+Solución
+(80  13.85  4.76) (14)  (75.5  27.9  14)  3
+ (61.39) (14)  89.4  3
+Primero se efectúan las operaciones que están entre
+paréntesis.
+ 859.46  29.8
+Se realiza la multiplicación y la división.
+ 829.66
+Al final se lleva a cabo la resta.
+La secuencia de tecleo para el resultado directo es:
+13.85
+4.76
+75.5
+27.9
+829.66
+■
+Ejemplo 1.5
+Obtenga el valor de
+÷
+×
+×
+8.5
+12.
+Solución
+÷
+×
+×
+8.5
+ 2652
+Como la multiplicación y la división se encuentran en el mismo
+nivel de prioridad, el cálculo se efectúa procediendo de izquierda
+a derecha.
+La secuencia de tecleo es:
+130  5  8.5  12  2652
+■
+Ejemplo 1.6
+
+(96.3)(14.8)
+(73.4)(6.1)
+(17.6)(15)
+mediante una calculadora.
+Calcule
+Solución
+La expresión anterior significa que el resultado del numerador se divide entre el resultado del denominador. Por lo tanto, la secuencia de tecleo es:
+96.3
+14.8
+73.4
+6.1
+17.6
+7.094621212
+Otra forma de tecleo es:
+96.3
+14.8
+73.4
+6.1
+1872.98
+17.6
+7.094621212
+■
+Conviene mencionar que las respuestas obtenidas por el lector al resolver los problemas pueden diferir levemente de las respuestas dadas en el libro, ya que las aproximaciones decimales pueden variar con el método de cálculo. Igualmente, las respuestas
+pueden variar ligeramente si se utiliza una calculadora de 8 dígitos, en vez de una de
+Preliminares

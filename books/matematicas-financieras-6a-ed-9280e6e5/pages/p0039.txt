@@ -1,0 +1,40 @@
+La secuencia de tecleo es:
+4.605170186
+■
+Uso de la calculadora financiera HP 17bII
+Para obtener el logaritmo de un número es necesario entrar al menú MATH, el cual
+se encuentra como función secundaria de la tecla
+aparece en
+la parte inferior de la pantalla el menú Matemáticas, el cual consta de los siguientes
+elementos:
+. Al presionar
+LOG 10^X LN EXP N! PI
+&MFMFNFOUPNBSDBEPDPNPLOG se utiliza para obtener el logaritmo decimal de
+un número dado. Por ejemplo, para obtener el logaritmo del número 20, se teclea el
+número y a continuación se oprime la tecla que se encuentra debajo del elemento
+LOG; esto es:
+proporciona el número 1.30102999566
+&MFMFNFOUPNBSDBEPDPNP10^X se utiliza para obtener el número cuyo logaritmo se conoce. Por ejemplo, si se tiene que log N  1.079181246, entonces el valor de N
+se obtiene al teclear el número dado y enseguida se oprime la tecla que se encuentra
+debajo del elemento 10^X.
+1.0791812461
+proporciona el número 12
+Los elementos marcados como LN y EXP permiten obtener el logaritmo natural
+de un número y la operación inversa, respectivamente. La forma de operar es semejante a la mencionada para el caso de los logaritmos decimales.
+p
+Al oprimir la tecla
+se regresa al menú principal (MAIN).
+■
+Ejercicios 1.4
+
+6UJMJ[BOEPVOBDBMDVMBEPSB
+PCUFOHB
+a) log 72.956
+b) log 3 521
+c) log 10
+d) log (5.7  108)
+e) log 0.01417
+f) log (1.425  105)
+g) ln 10
+h) ln 837
+Matemáticas financieras

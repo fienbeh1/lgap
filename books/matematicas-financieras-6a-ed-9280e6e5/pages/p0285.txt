@@ -1,0 +1,17 @@
+Figura 6.24
+En el cuadro Principal se escribe 1, y en el cuadro Programación se escribe la
+matriz con las tasas de inflación mensuales en forma decimal, es decir, sin el porcentaje, de la siguiente forma:
+{0.027; 0.024; 0.031; 0.028}
+El resultado se muestra en la parte inferior de los cuadros de datos: 1.114608062.
+Véase la figura 6.25.
+Figura 6.25
+Para obtener la tasa de inflación acumulada al primer cuatrimestre del año, al
+resultado se le resta la unidad y se multiplica por 100:
+O =
+−
+=
+1.114608062
+11.461%
+■
+Matemáticas financieras
+Matemáticas financieras

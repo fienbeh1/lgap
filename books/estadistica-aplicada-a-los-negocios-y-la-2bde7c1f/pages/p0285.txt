@@ -1,0 +1,87 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+Capítulo 6
+Distribución de Poisson
+Distribución que se emplea con frecuencia para aproximar probabilidades binomiales cuando n es
+grande y p pequeño. Qué se considera grande o pequeño, no se
+define con precisión, pero una regla general consiste en que n
+debe ser igual o mayor que 20, y p, igual o menor que 0.05.
+Distribución de probabilidad
+Lista de posibles resultados
+de un experimento y la probabilidad asociada con cada uno de
+ellos.
+Distribución de probabilidad binomial
+Distribución de probabilidad con base en una variable aleatoria discreta. Sus principales características son:
+carretera federal 75 en una semana puede ser de 10, 11, 12, o
+cualquier otro número.
+Variable aleatoria continua
+Variable aleatoria que adopta una
+infinidad de valores dentro de un intervalo.
+Variable aleatoria discreta
+Variable aleatoria que adopta sólo
+ciertos valores separados.
+Capítulo 7
+Distribución de probabilidad exponencial
+Una distribución
+de probabilidad continua con sesgo positivo, descrita por un solo
+parámetro de “ritmo” (
+). Su probabilidad es 
+ con un valor inicial de 0, y declina uniformemente mientras se extiende de
+manera indefinida hacia la izquierda o la derecha. Tanto la media
+como la desviación estándar son las recíprocas del parámetro de
+ritmo 
+.
+Distribución de probabilidad normal
+Distribución continua en
+forma de campana con una media que divide la distribución
+en dos partes iguales. Además, la curva normal se extiende indefinidamente en cualquier dirección y jamás toca el eje X. La distribución queda definida por su media y desviación estándar.
+Distribución de probabilidad uniforme
+Distribución de probabilidad continua de forma rectangular. Se le describe de forma
+completa con los valores mínimo y máximo de la distribución
+para calcular la media y la desviación estándar. Asimismo, los
+valores mínimo y máximo se utilizan para calcular la probabilidad
+de cualquier evento.
+Factor de corrección de continuidad
+Se utiliza para mejorar
+la exactitud de la aproximación de una distribución discreta por
+medio de una distribución continua.
+Valor z
+Distancia entre un valor seleccionado y la media poblacional medida en unidades de desviación estándar.
+1. Cada resultado se clasifica en una de dos categorías mutuamente excluyentes.
+2. La distribución es el resultado de contar el número de éxitos.
+3. Cada prueba es independiente: la respuesta a la prueba 1
+(correcta o incorrecta) no influye en la respuesta a la prueba 2.
+4. La probabilidad de éxito es igual de una prueba a otra.
+Distribución de probabilidad hipergeométrica
+Distribución
+de probabilidad establecida en una variable aleatoria discreta.
+Sus principales características son:
+1. Hay una cantidad fija de pruebas.
+2. La probabilidad de éxito no es la misma de una prueba a
+otra.
+3. Sólo hay dos posibles resultados.
+Variable aleatoria
+Cantidad que se obtiene de un experimento
+que puede dar como resultado valores diferentes. Por ejemplo,
+la enumeración del número de accidentes (el experimento) en la
+Problemas
+1. Se dice que Proactine, un nuevo medicamento contra el acné, tiene 80% de eficacia: de cada 100
+personas que se lo aplican, 80 muestran progresos significativos. Se aplica en el área afectada en
+un grupo de 15 personas. ¿Cuál es la probabilidad de que:
+a) las 15 muestren mejoras significativas?
+b) menos de 9 muestren mejoras significativas?
+c) 12 o más personas muestren mejoras significativas?
+2. El First National Bank investiga a conciencia a las personas que solicitan créditos para realizar
+mejoras menores en sus viviendas. Su registro de retrasos en los pagos es impresionante: la probabilidad de que un propietario de vivienda no cumpla puntualmente con sus pagos es de apenas
+0.005. El banco aprobó 400 créditos para mejoras menores de vivienda. Si aplica una distribución
+de Poisson al problema:
+a) ¿Cuál es la probabilidad de que ninguno de los 400 propietarios de vivienda se retrase en los
+pagos?
+b) ¿Cuántos de los 400 se espera que se retrasen?
+c) ¿Cuál es la probabilidad de que 3 o más propietarios de vivienda se retrasen en el pago de los
+créditos para mejoras menores de vivienda?
+3. Un estudio relacionado con la asistencia de aficionados a los partidos de basquetbol de la
+Universidad de Alabama reveló que la distribución de la asistencia es normal, con una media de
+10 000 y una desviación estándar de 2 000.
+a) ¿Cuál es la probabilidad de que un partido registre una asistencia de 13 500 o más espectadores?
+b) ¿Qué porcentaje de partidos registra una asistencia de entre 8 000 y 11 500 aficionados?
+c) ¿Qué asistencia aproximada se registra en 10% de los partidos?

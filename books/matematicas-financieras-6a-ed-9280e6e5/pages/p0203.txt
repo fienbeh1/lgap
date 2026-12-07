@@ -1,0 +1,71 @@
+Por lo tanto,
+P
+20 000 000
+=
+$705 781.47
+=
+⎞
++
+⎛
+0.1245
+⎝
+⎜⎜
+⎠
+⎟⎟
+Luis debe invertir $705 781.47 de su herencia.
+■
+Ejemplo 6.10
+En la compra de un automóvil, el señor Soto da un enganche de $63 600 y acuerda
+pagar $284 278.86 diez meses después, cantidad que tiene incluidos los intereses por
+el financiamiento. Si la tasa de interés es del 13.4% compuesto cada mes, encuentre el
+precio de contado del automóvil.
+Solución
+A los $284 278.86 se deben descontar los intereses del financiamiento, y a la cantidad
+resultante se le suma el anticipo. Es decir, el precio de contado del automóvil es el
+anticipo más el valor presente de $284 278.86.
+Precio de contado del automóvil  63 600
+284 278.86
+=
+■
+$318 000
++
+⎞
++
+⎛
+0.134
+⎝
+⎜⎜
+⎠
+⎟⎟
+Ejemplo 6.11
+Alejandro está vendiendo un terreno y recibe las siguientes ofertas:
+r Daniel le ofrece $210 000 de contado y
+r Armando le ofrece un anticipo de $100 000 y el saldo en dos pagarés de $71 430
+cada uno a 6 y 10 meses de plazo.
+Considerando una tasa de interés del 1.2% mensual con capitalización mensual,
+¿cuál alternativa le conviene más?
+Solución
+Para poder comparar las alternativas es necesario trasladar todas las cantidades
+al mismo instante. Aunque la fecha de comparación puede ser cualquiera, es usual
+tomar el presente o momento actual, ya que es el momento en que se toma la
+decisión.
+El valor presente de la primera alternativa es $210 000 y el valor presente de la
+segunda es:
+=
++
++
++
+=
+VP
+100 000
+71 430
+(1 + 0.012)
+71 430
+(1
+0.012)
+$229 894.31
+A Alejandro le conviene aceptar la oferta de Armando, ya que es $19 894.31 mayor a la oferta de Daniel en el momento actual. Es necesario tener en mente que
+una modificación en la tasa de interés o en el tiempo puede conducir a una decisión
+distinta.
+■
+Matemáticas financieras

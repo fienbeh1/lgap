@@ -1,0 +1,53 @@
+Distribuciones continuas de probabilidad
+En forma gráfica (figura 5.1) se observaría una distribución de probabilidad uniforme.
+EJEMPLO 1
+0.12
+1/(b 2 a) 0.10
+0.08
+0.06
+0.04
+0.02
+a
+b
+0.00
+F
+Figura 5.1 Distribución de probabilidad uniforme.
+En esta distribución, el valor de la probabilidad es constante en el intervalo entre a y b, y cero en
+cualquier otro punto. Matemáticamente,
+, si
+P x
+b
+a
+a
+x
+b
+#
+#
+⎧
+⎨⎪
+⎩⎪
+( )
+0, en cualquier otro punto
+Un agricultor compra fertilizante orgánico para sus terrenos de siembra, de tal manera que ello le
+permita obtener mayor cantidad de productos por hectárea. Este tipo de fertilizante se vende en
+sacos de 25 kg, con un peso distribuido de manera uniforme que, según el catálogo del productor,
+puede variar de 23.5 a 26.5 kg. El agricultor necesita 23 kg para fertilizar un terreno de prueba,
+pero duda si comprar un solo saco por la variación en la cantidad que estos presentan. Si compra
+un saco, ¿qué probabilidad habría de que este contenga más de 25.5 kg?
+EJEMPLO 2
+Solución
+Intervalo de definición 5 26.5 2 23.5 5 3 kg
+Intervalo de medición 5 26.5 2 25.5 5 1 kg
+#
+#
+(25.5
+26.5)
+26.5
+25.5
+26.5
+23.5
+P
+x
+P(25.5# x # 26.5) 5 0.33
+El agricultor no debe preocuparse, ya que el peso mínimo de un saco es de 23.5 kg y él necesita
+23 kg. Por otro lado, la probabilidad de que un saco pese más de 25.5 kg es de 0.33 (33%).

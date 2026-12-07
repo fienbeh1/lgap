@@ -1,0 +1,46 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+18.6 Correlación por orden de rango
+En el capítulo 13 se analizó r, el coeficiente de correlación de una muestra. Recuerde que r
+mide la asociación entre dos variables en escala de intervalo o de razón. Por ejemplo, el coeficiente de correlación reporta el vínculo entre el salario de ejecutivos y sus años de experiencia, o entre el número de millas que un embarque tiene que recorrer y el número de días que
+tarda en llegar a su destino.
+OA6 Calcular e interpretar
+el coeficiente de correlación
+de los rangos de Spearman.
+Charles Spearman, estadístico británico, introdujo una medida para correlacionar datos
+de nivel ordinal. Esta medida permite describir la relación entre conjuntos de datos clasificados. Por ejemplo, a dos miembros del personal en la Office of Research de la University of the
+Valley se les pide clasificar 10 propuestas de investigación de la facultad con fines de recolección de fondos. Aquí interesa estudiar la relación entre las calificaciones de los dos miembros
+del personal. Es decir, ¿los empleados califican las mismas propuestas como las más valiosas
+y las menos valiosas para los fondos? El coeficiente de correlación por rangos de Spearman,
+denotado rs, proporciona una medida de la asociación.
+El coeficiente de correlación por rangos se calcula mediante la siguiente fórmula.
+(18-6)
+rs  1 
+6©d 2
+n(n2  1)
+donde:
+d es la diferencia entre los rangos por cada par.
+n es el número de observaciones por pares.
+Al igual que el coeficiente de correlación, el coeficiente de correlación por rangos adopta
+cualquier valor en el intervalo de 1.00 a 1.00. Un valor de 1.00 indica una correlación negativa perfecta, y un valor de 1.00, una correlación positiva perfecta entre los rangos. Una correlación de rangos de 0 indica que no hay asociación entre los rangos. Correlaciones de rangos
+de 0.84 y 0.80 indican una asociación fuerte, pero la primera indica una relación inversa entre
+los rangos, y la última, una relación directa.
+Ejemplo
+Lorrenger Plastics, Inc., contrata a gerentes en capacitación provenientes de universidades de
+Estados Unidos. A cada aspirante el reclutador le asigna una calificación durante la entrevista
+en el campus. Esta calificación es una expresión del potencial futuro y varía de 0 a 200; la calificación más alta indica más potencial. Si el aspirante es contratado por Lorrenger, ingresa a
+un programa de capacitación en la planta. Al terminarlo, recibe otra calificación compuesta,
+con base en pruebas, opiniones de líderes de grupo y de personal de entrenamiento, cuyo
+rango va de 0 a 100. Nuevamente, una calificación más alta indica un mayor potencial. La calificación en el campus y las calificaciones en la planta aparecen en la tabla 18-8.
+TABLA 18-8 Calificaciones en el campus y en la capacitación en la planta de recién graduados
+de la universidad
+Graduado
+Calificación en campus, X
+Calificación de capacitación, Y
+Spina, Sal
+Gordon, Ray
+Althoff, Roberta
+Alvear, Ginny
+Wallace, Ann
+Lyons, George
+Harbin, Joe
+(continúa)

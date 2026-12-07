@@ -1,0 +1,120 @@
+Ejercicios del capítulo
+Hogar
+Cantidad gastada
+Ingreso mensual
+$ 555
+$4 388
+4 558
+...
+...
+...
+1 206
+9 862
+1 145
+9 883
+a) Sea la cantidad gastada la variable dependiente y el ingreso mensual la variable independiente. Trace un diagrama de dispersión con un paquete de software estadístico.
+b) Determine la ecuación de regresión. Interprete el valor de la pendiente.
+c) Determine el coeficiente de correlación. ¿Puede concluir que es mayor que 0?
+53. En la siguiente tabla se muestra información sobre el precio por acción y el dividendo de una
+muestra de 30 compañías. Los datos muestrales se encuentran en el disco que se proporciona
+con este libro.
+Compañía
+Precio por acción
+Dividendo
+$20.00
+$ 3.14
+22.01
+3.36
+.
+.
+.
+.
+.
+.
+.
+.
+.
+77.91
+17.65
+80.00
+17.36
+a) Calcule la ecuación de regresión usando el precio de venta con base en el dividendo anual.
+Interprete el valor de la pendiente.
+b) Pruebe la significancia de la pendiente.
+c) Encuentre el coeficiente de determinación. Interprete su valor.
+d) Determine el coeficiente de correlación. Con un nivel de significancia de 0.05, ¿puede concluir
+que su valor es mayor que 0?
+54. Un empleado de carreteras realizó un análisis de regresión de la relación entre el número de accidentes fatales en zonas de construcción y el número de desempleados en el estado. La ecuación de
+regresión es Accidentes fatales  12.7  0.000114 (Desempleados) Algunos datos adicionales son:
+Factor de
+pronóstico
+Coef
+SE Coef
+T
+P
+Constante
+12.726
+8.115
+1.57
+0.134
+Desempleados 0.00011386
+0.00002896
+3.93
+0.001
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Regresión
+10354
+10354
+15.46
+0.001
+Error residual
+12054
+Total
+22408
+a) ¿Cuántos estados había en la muestra?
+b) Determine el error estándar de estimación.
+c) Encuentre el coeficiente de determinación.
+d) Determine el coeficiente de correlación.
+e) Con un nivel de significancia de 0.05, ¿sugiere la evidencia que hay una asociación positiva
+entre los accidentes fatales y el número de desempleados?
+55. El siguiente es un análisis de regresión que relaciona el valor actual de mercado en dólares con el
+tamaño en pies cuadrados de casas de Greene County, Tennessee. La ecuación de regresión es:
+Valor  37.186  65.0 Tamaño.
+Coeficiente
+de pronóstico
+Coef
+SE Coef
+T
+P
+Constante
+37186
+8.03
+0.000
+Tamaño
+64.993
+3.047
+21.33
+0.000
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Regresión
+13548662082
+13548662082
+454.98
+0.000
+Error residual
+982687392
+29778406
+Total
+14531349474

@@ -1,0 +1,40 @@
+Leyes de la probabilidad
+Los sucesos son:
+A: se elige en la primera selección una computadora sin reproductor de CD.
+B: se elige en la segunda selección una computadora sin reproductor de CD.
+En este caso se debe resolver en forma deductiva, porque no se conoce la intersección de los
+sucesos A y B, para utilizar la fórmula.
+a) Con sustitución:
+Se tiene que P(A) 5 P(B) 5 20/100, porque al seleccionar la primera computadora y ver
+que no tiene reproductor de CD, se regresa de nuevo al almacén; y se selecciona la segunda
+computadora y también no tiene reproductor de CD. Es importante mencionar que el espacio muestral permaneció constante con 100 computadoras personales.
+b) Sin sustitución:
+En la primera selección la P(A) 5 20/100, el espacio muestral es de 100 computadoras.
+Al seleccionar la primera computadora y no regresarla al almacén, entonces el espacio
+muestral se reduce a 99 computadoras (80 con reproductor de CD y 19 sin reproductor de
+CD). La probabilidad del suceso B está condicionada a la primera selección de una computadora sin reproductor de CD, para poder realizar la segunda selección consecutiva y
+que también sea una sin reproductor de CD.
+La probabilidad de B dado que ya ocurrió A:
+P(B/A) 519/99
+4. Sea el experimento realizar una auditoría en una tienda de venta de muebles para oficina. El
+auditor le pide a su ayudante extraer dos facturas al azar del cajón uno, el cual contiene 35
+facturas del primer bimestre del año, de las que 10 pertenecen al mes de enero y el resto al mes
+de febrero.
+a) Con sustitución.
+b) Sin sustitución.
+Sean los sucesos:
+A: la primera selección sea una factura del mes de enero.
+B: la segunda selección sea una factura del mes de enero.
+a) Con sustitución:
+Con sustitución se tiene que P(A) 5 P(B) 5 10/35
+b) Sin sustitución:
+En la primera selección P(A) 5 10/35, el espacio muestral es de 35 facturas.
+Al seleccionar la primera factura y no regresarla al cajón uno, el espacio muestral se
+reduce a 34 facturas (la reducción es de una unidad del tamaño original); entonces, la probabilidad del suceso B está condicionada a la primera selección de una factura del mes de
+enero. Al realizar la segunda selección consecutiva, también debe ser una factura del mes
+de enero.
+La probabilidad del suceso B, dado que ya ocurrió el suceso A, es:
+P(B/A) 5 9/34 5 0.265
+5. En una oficina de la Tesorería del Distrito Federal hay 100 máquinas calculadoras. Unas son
+eléctricas de escritorio (A), mientras que otras son electrónicas de escritorio (B); unas son
+usadas (U) y otras son nuevas (N). La compañía que da mantenimiento preventivo a este equipo, al empezar su trabajo selecciona una máquina al azar y descubre que es nueva.

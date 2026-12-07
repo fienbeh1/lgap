@@ -1,0 +1,75 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Tamaño (en
+Precio
+Tamaño (en
+Precio
+millones de
+por acción,
+millones de
+por acción,
+Compañía
+dólares), X
+Y
+Compañía
+dólares), X
+Y
+9.0
+10.8
+160.7
+11.3
+94.4
+11.3
+96.5
+10.6
+27.3
+11.2
+83.0
+10.5
+179.2
+11.1
+23.5
+10.3
+71.9
+11.1
+58.7
+10.7
+97.9
+11.2
+93.8
+11.0
+93.5
+11.0
+34.4
+10.8
+70.0
+10.7
+a) Determine la ecuación de regresión.
+b) Haga una prueba para determinar si el deslizamiento de la regresión lineal es positivo.
+c) Establezca el coeficiente de determinación. ¿Considera que el señor Profit debe estar satisfecho con el tamaño de la oferta como variable independiente?
+51. Bardi Trucking Co., ubicada en Cleveland, Ohio, hace entregas en la región de los Grandes Lagos,
+en el lado sur y en el lado norte. Jim Bardi, el presidente, estudia la relación entre la distancia de
+recorrido de un embarque y el tiempo, en días, que dura en llegar a su destino. Para investigar esta
+cuestión, el señor Bardi seleccionó una muestra aleatoria de 20 embarques del mes pasado. La
+distancia de envío es la variable independiente y el tiempo de envío es la variable dependiente. Los
+resultados son los siguientes:
+Distancia
+Tiempo de
+Distancia
+Tiempo de
+Embarque
+(millas)
+envío (días)
+Embarque
+(millas)
+envío (días)
+a) Trace un diagrama de dispersión. Con base en estos datos, ¿parece haber una relación entre
+la cantidad de millas que debe recorrer el embarque y el tiempo que tarda en llegar a su destino?
+b) Determine el coeficiente de correlación. ¿Es posible concluir que hay una correlación positiva
+entre la distancia y el tiempo? Utilice el nivel de significancia 0.05.
+c) Establezca e interprete el coeficiente de determinación.
+d) Determine el error estándar de estimación.
+e) ¿Recomendaría aplicar la ecuación de regresión para predecir el tiempo de envío? Diga por qué
+sí o por qué no.
+52. Super Markets, Inc., considera ampliarse hasta el área de Scottsdale, Arizona. Usted, como director de planeación, debe presentar un análisis de la ampliación propuesta al comité de operación
+de la junta de directores. Como parte de su propuesta, necesita incluir información sobre la cantidad que gastan por mes en abarrotes las personas de la región. Tal vez debería incluir información
+sobre la relación entre la cantidad gastada en abarrotes y el ingreso. Su asistente reunió la siguiente información muestral.

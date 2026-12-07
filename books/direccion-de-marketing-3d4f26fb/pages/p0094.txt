@@ -1,0 +1,70 @@
+PARTE 2 | IDENTIFICACIÓN DE LAS OPORTUNIDADES DE MERCADO
+Perspectiva de
+real, en menos de un segundo); su variedad (incluyendo formatos estructurados, no estructurados y semiestructurados: mensajes, imágenes, señales
+de GPS, lecturas de sensores) y su volatilidad (con cientos de nuevas fuentes de datos en aplicaciones, servicios web y redes sociales).
+marketing
+Exploración de grandes
+cantidades de datos
+Algunas empresas están sacando ventaja de los grandes conjuntos
+de datos. Tesco, la cadena británica gigante de supermercados, recolecta
+1500 millones de segmentos de datos cada mes para fijar sus precios y
+promociones; Williams-Sonoma, el detallista estadounidense de utensilios
+de cocina, utiliza la información de sus clientes para personalizar diferentes
+versiones de su catálogo. Amazon reporta que genera el 30 por ciento de
+sus ventas a través de su motor de recomendaciones (“You may also like”).
+Una estimación popular afirma que el 90 por ciento de los datos que han
+existido en la historia fueron creados en los últimos dos años, aunque esto
+nunca se ha comprobado. En un año, las personas almacenaron datos
+suficientes para llenar 60 mil bibliotecas como la del Congreso estadounidense. YouTube recibe 24 horas de video por minuto. Los cuatro mil
+millones de usuarios de teléfonos móviles del mundo proporcionan una
+fuente constante de datos. Los fabricantes están colocando sensores y
+microprocesadores en aparatos y productos, generando aún más datos.
+Muchas marcas financieras están poniendo mayor atención a los
+grandes conjuntos de datos. Bank of America hace un seguimiento de
+datos demográficos y de gastos para personalizar sus promociones —por
+ejemplo, al ofrecer tratos de regreso a la escuela a los tarjetahabientes que
+tienen hijos—. JPMorgan Chase ha mejorado sus comunicaciones con
+los nuevos tarjetahabientes para lograr un mayor compromiso. En el área
+de producción, General Electric (GE) creó un equipo de desarrolladores en
+Silicon Valley para mejorar la eficiencia de los motores para aviones, generadores, locomotoras y escáneres de TC que vende. Incluso una mejora
+del uno por ciento en la operación de una aeronave comercial ahorraría
+$2000 millones a los clientes de GE en la industria de las aerolíneas.
+El peligro, desde luego, es la sobrecarga de información. Una mayor
+cantidad de datos no es mejor, a menos que puedan ser procesados, analizados e interpretados de manera correcta. En una encuesta de altos ejecutivos de negocios estadounidenses, más del 90 por ciento reportó reunir
+más información (86 por ciento más, en promedio) que en años anteriores.
+Por desgracia, casi el mismo porcentaje dijo estar perdiendo la oportunidad
+de aumentar los ingresos debido a que no habían podido obtener los conocimientos adecuados a partir de esos datos.
+Fuentes: Schumpter, “Building with Big Data”, The Economist, 28 de mayo de
+2011; Jessica Twentyman, “Big Data is the ‘Next Frontier’”, Financial Times, 14 de
+noviembre de 2011; Jacques Bughin, John Livingston y Sam Marwaha, “Seizing
+the Potential of Big Data”, McKinsey Quarterly 4 (octubre de 2011); “Mining the Big
+Data Goldmine”, Special Advertising Section, Fortune, 2012; “Financial Brands Tap
+Big Data”, www.warc.com, 13 de septiembre de 2012; Thomas H. Davenport, Paul
+Barth y Randy Bean, “How Big Data is Different”, MIT Sloan Management Review
+54 (otoño de 2012), pp. 43-46; Andrew McAfee y Erik Brynjolfsson, “Big Data: The
+Management Revolution”, Harvard Business Review, octubre de 2012, pp. 60-68;
+Ashlee Vance, “GE Tries to Make Its Machines Cool and Connected”, Bloomberg
+Businessweek, 10 de diciembre de 2012, pp. 44-46.
+Y ahí es donde residen las oportunidades y los desafíos que plantean
+los grandes conjuntos de datos. Aunque no existe una definición universalmente aceptada, los grandes conjuntos de datos describen grupos de
+datos que no se pueden manejar de manera efectiva con las herramientas
+tradicionales de inteligencia de negocios y bases de datos. Un experto en
+la industria, James Kobielus, considera que los grandes conjuntos de datos
+son distintivos debido a: su volumen (desde cientos de terabytes, hasta
+petabytes y más allá); su velocidad (hasta e incluyendo entrega en tiempo
+Inteligencia de marketing
+El sistema de inteligencia de marketing es un conjunto de procedimientos y fuentes que utilizan los gerentes para obtener
+información diaria sobre las novedades que se presentan en el entorno del marketing. El sistema de registros internos proporciona datos de resultados, pero el sistema de inteligencia de marketing proporciona datos de acontecimientos. Los gerentes de marketing recopilan esta información leyendo libros, periódicos y publicaciones comerciales; hablando con clientes,
+proveedores, distribuidores y otros gerentes de la empresa, y siguiendo de cerca los social media en línea.
+Antes del surgimiento de internet, a veces había que salir al campo, literalmente, y observar a la competencia. Al
+describir cómo obtuvo información sobre la actividad de perforación de un rival, el empresario de gas y petróleo
+T. Boone Pickens recuerda: “Hacíamos que alguien observara con prismáticos la zona de perforación [del rival] desde
+un par de kilómetros de distancia. A nuestro competidor no le gustaba esto, pero no podía hacer nada al respecto.
+Nuestros observadores veían los empalmes y los tubos de perforación. Los contaban; cada empalme [de perforación]
+medía unos nueve metros de largo. Al sumar todos los empalmes, podíamos calcular la profundidad del pozo”. Pickens
+sabía que cuanto más profundo fuera el pozo, más costoso sería para su rival sacar el petróleo o el gas a la superficie, y
+esta información le proporcionó una ventaja competitiva inmediata.7
+La recopilación de datos para el sistema de inteligencia de marketing debe ser legal y ética. La empresa privada de inteligencia Diligence tuvo que pagar a la firma de auditoría KPMG $1.7 millones después de que su cofundador se hizo pasar
+por un agente británico de inteligencia y convenció a un miembro del equipo de auditoría para que compartiera documentos confidenciales de una compañía de inversión con sede en Bermudas para entregarla a un conglomerado ruso.8
+Las empresas pueden poner en acción ocho medidas diferentes para mejorar la cantidad y calidad de su sistema de
+inteligencia de marketing. Después de describir las primeras siete, prestaremos especial atención a la octava: la recopilación de datos para el sistema de inteligencia de marketing en internet.

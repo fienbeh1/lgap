@@ -1,0 +1,57 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+a) Formule una ecuación de regresión múltiple con el número de variables independientes de
+postores y la antigüedad de la pintura para estimar el precio en la subasta de la variable dependiente. Analice la ecuación. ¿Le sorprende que haya una relación inversa entre el número de
+postores y el precio de la pintura?
+b) Formule una variable de interacción e inclúyala en la ecuación de regresión. Explique el significado de la interacción. ¿Es significativa esta variable?
+c) Utilice el método por pasos y las variables independientes número de postores y antigüedad
+de la pintura así como la interacción entre ambas. ¿Qué variables seleccionaría?
+12. Un constructor de bienes raíces desea estudiar la relación entre el tamaño de una casa que compraría un cliente (en pies cuadrados) y otras variables. Las posibles variables independientes son
+el ingreso familiar, el número de miembros en la familia, si hay un adulto mayor viviendo con la
+familia (1 para sí, 0 para no), y los años totales de educación adicionales al bachillerato del esposo y la esposa. La información muestral se reporta en la siguiente tabla.
+Pies
+Ingreso (en miles
+Miembros
+Padre
+Familia
+cuadrados
+de dólares)
+en la familia
+adulto
+Educación
+2 240
+60.8
+2 380
+68.4
+3 640
+104.5
+3 360
+89.3
+3 080
+72.2
+2 940
+4 480
+125.4
+2 520
+83.6
+4 200
+2 800
+Formule una ecuación de regresión múltiple apropiada. ¿Qué variables independientes incluiría en
+la ecuación de regresión final? Utilice el método por pasos.
+14.9 Repaso de la regresión múltiple
+En este capítulo hemos descrito varios temas que involucran a la regresión múltiple. En esta
+sección nos enfocaremos en un solo ejemplo con una solución que repasa el procedimiento y
+le guiará en su aplicación del análisis de regresión múltiple.
+Ejemplo
+El Banco de Nueva Inglaterra es una gran institución financiera que da servicio a los estados
+de Nueva Inglaterra, así como a Nueva York y Nueva Jersey. El departamento de préstamos
+hipotecarios del banco está estudiando datos de préstamos recientes. Le interesa particularmente a qué grado factores tales como el valor de la casa que se desea comprar (en miles de
+dólares), el nivel de educación del cabeza de familia (número de años, comenzando por el primer grado), su edad, el pago mensual actual de la hipoteca (en dólares), y el género de dicha
+persona (hombre  1, mujer  0) se relacionan con el ingreso familiar. El departamento de
+préstamos hipotecarios desearía saber si estas variables son predictores eficaces del ingreso
+familiar.
+Solución
+Para comenzar, considere una muestra aleatoria de 25 solicitudes de crédito sometidas al
+Banco de Nueva Inglaterra el mes pasado. Una parte de dicha información muestral se presenta en la tabla 14-3. El conjunto completo de datos está disponible en el sitio web (www.mhhe.
+com/lind15e), y se identifica como Banco de Nueva Inglaterra.
+En seguida, desarrollaremos una matriz de correlación que mostrará la relación entre las
+variables independientes y la variable dependiente. Esto ayudará a identificar las variables independientes que se relacionan más con la variable dependiente (ingreso familiar). La matriz de

@@ -1,0 +1,57 @@
+14.4 Inferencias en la regresión lineal múltiple
+de significancia de 0.05 y el apéndice B.4, la regla de decisión es rechazar H0 si F es
+mayor que 3.59. El valor de F se calcula así:
+F
+SSR k
+SSE [n
+(k
+1)]
+165 195 2
+47 721 [20
+(2
+1)]
+29.42
+Como el valor calculado de F (29.42) es mayor que el valor crítico (3.59), se rechaza la
+hipótesis nula y se acepta la hipótesis alternativa. Se concluye que al menos uno de los
+coeficientes de regresión es diferente de 0.
+Utilizando el valor p, la prueba del estadístico F (29.42) tiene un valor p (0.000) que es
+claramente menor a 0.05. Por lo tanto, rechazamos la hipótesis nula y aceptamos la alternativa. Se concluye que cuando menos uno de los coeficientes de regresión es distinto
+a 0.
+3.
+El siguiente paso es realizar la prueba de los coeficientes de regresión de manera individual. Se desea saber si uno o ambos coeficientes de regresión son diferentes de 0. Las
+hipótesis nula y alternativa de cada una de las variables independientes son:
+Temperatura externa
+Aislamiento
+H0: 2  0
+H0: 1  0
+H1: 2  0
+H1: 1  0
+El estadístico de prueba es la distribución t con n  (k  1)  20  (2  1)  17 grados
+de libertad. Con el nivel de significancia de 0.05 y el apéndice B.2, la regla de decisión es
+rechazar H0 si el valor calculado de t es menor que 2.110 o mayor que 2.110.
+Temperatura externa
+Aislamiento
+4.934
+ 2.98
+t  b1  0
+ 5.1499  0
+t  b2  0
+ 14.718  0
+0.7019
+ 7.34
+sb1
+sb2
+En las dos pruebas se rechaza H0 y se acepta H1. Se concluye que cada uno de los coeficientes de regresión es diferente de 0. Tanto la temperatura externa como la cantidad de aislamiento son variables útiles para explicar la variación del costo de calefacción.
+Utilizando los valores p, el valor p del estadístico t temperatura es 0.000, y el del aislamiento es 0.008. Ambos valores p son menores a 0.05, así que en ambas pruebas se rechaza
+la hipótesis nula y se concluye que cada uno de los coeficientes de regresión es diferente a 0.
+Tanto la temperatura externa como la cantidad de aislamiento son variables útiles para explicar la variación del costo de calefacción.
+En el ejemplo del costo de calefacción, fue claro qué variable independiente se debía eliminar; en algunos casos no es tan claro qué variable se debe eliminar. Para explicar esto,
+suponga que se formula una ecuación de regresión múltiple con base en cinco variables independientes. Se realiza la prueba global y se determina que algunos de los coeficientes de
+regresión son diferentes de 0. Luego, se prueban los coeficientes de regresión de manera individual y se determina que tres son significativos y dos no. El procedimiento preferido es omitir la variable dependiente individual con el menor valor t absoluto o valor p mayor y volver a
+formular la ecuación de regresión con las cuatro variables restantes; después, en la nueva
+ecuación de regresión con cuatro variables independientes, se realizan las pruebas individuales. Si aún hay coeficientes de regresión que no son significativos, de nuevo se omite la variable con el menor valor t absoluto. Para describir el proceso de otra manera, se debe eliminar
+una variable a la vez. Cada vez que se elimina una variable, es necesario volver a formular la
+ecuación de regresión y verificar las variables restantes.
+Este proceso de seleccionar variables para incluirlas en un modelo de regresión se automatiza con Excel, Minitab, MegaStat u otro software estadístico. La mayoría de los sistemas
+de software incluye métodos para eliminar en secuencia y/o agregar variables independientes
+y al mismo tiempo proporcionar estimaciones del porcentaje de la variación explicada (el término R cuadrada). Dos de los métodos más comunes son la regresión por pasos y la regresión del mejor subconjunto. Consumen mucho tiempo, pero es posible calcular cada una de

@@ -1,0 +1,105 @@
+16.
+=
+−
+0.5
+z
+z
+17.
+=
+−
+m
+m 3
+18.
+x
+x
+&ODVFOUSFFMWBMPSEFw en
++
+=
+w
+(1
+)
+4.048935
+.
+x
+&ODVFOUSFFMWBMPSEFx en
+−
+=
+1.075
+0.075
+482.53
+21. Si p5.3  1024, encuentre el valor de p.
+N
+, demuestre que
+=
+−
+−
++
+N
+T
+T
+V
+V
+log
+log
+log
+log
+−
+T
+T
+⎞
+⎛
+V
+V
+⎜⎜⎜
+⎟⎟⎟
+22. Sabiendo que
+=
+⎝
+⎠
+t
+−
+A
+A e
+10, siendo A0 el área
+originalmente dañada, en cm2, y A el área dañada después de transcurridos t días, en cm2&ODVFOUSFFMOÙNFSPEFEÎBTOFDFTBSJPTQBSBRVF
+una herida de 3 cm2 se reduzca a 1 cm2.
+6OBFDVBDJÓOEFDVSBDJÓOEFMBTIFSJEBTFT
+=
+24. Los médicos utilizan yodo radiactivo en el tratamiento de la glándula tiroides. Se sabe que el yodo radiactivo se desintegra de tal forma que la
+cantidad de yodo que queda en el organismo después de t días de que
+fue administrado viene dada por
+=
+−
+M
+e
+t
+0.087 , donde M es la cantidad
+de yodo, en gramos.
+B
+ y$VÃMFTMBDBOUJEBEJOJDJBMEFZPEPBENJOJTUSBEB
+C
+ y$VÃOUPZPEPRVFEBFOFMPSHBOJTNPEFTQVÊTEFEÎBT
+D
+ y%FTQVÊTEFDVÃOUPTEÎBTTÓMPRVFEBSÃONJMJHSBNPTEFZPEP
+ &ORVÎNJDBFYJTUFVOBFTDBMBMPHBSÎUNJDBDPOPDJEBDPNPpH (potencial
+de hidrógeno), que sirve para medir la acidez o alcalinidad de una solución. La escala va del 0, que representa el punto más ácido, hasta el 14,
+RVFŇSFQSFTFOUBMPNÃTBMDBMJOP6OBTPMVDJÓOUPUBMNFOUFOFVUSBUJFOF
+un pH de 7.
+&MQ)TFPCUJFOFNFEJBOUFMBGÓSNVMB
+=
++
+pH
+log
+[H ], donde [H] es la
+concentración de iones hidrógeno en la solución, en moles/litro.
+La lluvia ácida se genera al reaccionar el agua de lluvia con los conUBNJOBOUFTBUNPTGÊSJDPT6OBMMVWJBDPOVOpH menor de 5.6 se conTJEFSBÃDJEB$JFSUPEÎB
+TFSFHJTUSÓFOMB$JVEBEEF.ÊYJDPVOBMMVWJB
+con una concentración de iones hidrógeno de 1.23  104 moles/litro.
+y)VCPMMVWJBÃDJEBFTFEÎB
+ 6OBFNQSFTBDPNQSBVOBNÃRVJOBFOEÓMBSFT-BNÃRVJOBTF
+deprecia cada año, de tal manera que su valor al cabo de n años viene
+dado por la ecuación V  95 000(0.85)n.
+a) Calcule el valor de la máquina al cabo de 5 años.
+b) Calcule en cuántos años la máquina tendrá un valor de 18 703
+dólares.
+Matemáticas financieras

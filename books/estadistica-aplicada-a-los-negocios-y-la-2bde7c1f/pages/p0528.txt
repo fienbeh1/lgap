@@ -1,0 +1,90 @@
+Ejercicios del capítulo
+Vehículo
+Costo estimado
+Edad
+Honda Insight
+$5 555
+Toyota Prius
+$17 888
+Toyota Prius
+$9 963
+Toyota Echo
+$6 793
+Honda Civic Hybrid
+$10 774
+Honda Civic Hybrid
+$16 310
+Chevrolet Prizm
+$2 475
+Mazda Protege
+$2 808
+Toyota Corolla
+$7 073
+Acura Integra
+$8 978
+Scion xB
+$11 213
+Scion xA
+$9 463
+Mazda3
+$15 055
+Mini Cooper
+$20 705
+a) Trace estos datos en un diagrama de dispersión, con el costo estimado como la variable dependiente.
+b) Calcule el coeficiente de correlación.
+c) Se realizó un análisis de regresión y la ecuación de regresión resultante es Costo estimado 
+18358  1534 Edad. Interprete el significado de la pendiente.
+d) Calcule el costo de un auto de cinco años.
+e) La siguiente es una fracción de la captura de pantalla del software de la regresión. ¿Qué le dice
+esto?
+Predictor
+Coef
+SE Coef
+T
+P
+Constante
+18358
+10.10
+0.000
+Población -1533.6
+306.3
+-5.01
+0.000
+f) Utilizando un nivel de significancia de 0.10, pruebe la significancia de la pendiente. Interprete
+el resultado. ¿Existe una relación significativa entre ambas variables?
+49. La National Highway Association estudia la relación entre el número de licitadores en un proyecto
+para una carretera y la licitación más alta (menor costo) del proyecto. De interés particular resulta
+saber si el número de licitadores aumenta o disminuye la cantidad de la oferta ganadora.
+Oferta ganadora
+Oferta ganadora
+Número de
+(millones de
+Número de
+(millones de
+Proyecto
+licitadores, X
+dólares), Y
+Proyecto
+licitadores, X
+dólares), Y
+5.1
+10.3
+8.0
+8.0
+9.7
+8.8
+7.8
+9.4
+7.7
+8.6
+5.5
+8.1
+8.3
+7.8
+5.5
+a) Determine la ecuación de regresión. Interprete la ecuación. ¿Más licitadores tienden a aumentar o a disminuir la cantidad de la oferta ganadora?
+b) Estime la cantidad de la oferta ganadora si se hubieran presentado siete licitadores.
+c) Se desea construir una nueva entrada en la carretera Ohio Turnpike. Se presentaron siete licitadores. Determine un intervalo de predicción de 95% de la oferta ganadora.
+d) Determine el coeficiente de determinación. Interprete su valor.
+50. El señor William Profit estudia compañías que se hacen públicas por primera vez. Le interesa en
+particular la relación entre el tamaño de la oferta y el precio por acción. Una muestra de 15 compañías que recién se hicieron públicas reveló la siguiente información.

@@ -1,0 +1,85 @@
+(MSDQU@KNRCDBNMƥ@MY@O@Q@K@DRSHL@BH®M
+En SPSS este valor se obtiene de la sección denominada Resumen del Modelo, bajo el nombre
+de Error tip. de la estimación (figura 9.37), cuyo valor en este problema es 879.198.
+Regresión
+[Conjunto_de_datos0]
+Variables introducidas/eliminadasa
+Modelo
+Variables
+introducidas
+Variables
+eliminadas
+Método
+Años_Antb
+.
+Introducir
+a. Variable dependiente: Gasto.
+b. Todas las variables solicitadas introducidas.
+Resumen del modelo
+Modelo
+R
+R cuadrado
+R cuadrado
+Error típ. de la
+corregida
+estimación
+.930a
+.865
+.842
+879.19769
+a. Variables predictoras: (Constante), Años_Ant.
+ANOVAa
+Modelo
+Suma de
+cuadrados
+gl
+Media
+cuadrática
+F
+Sig.
+Regresión
+29691948.000
+29691948.000
+38.412
+.001b
+Residual
+4637931.500
+772988.583
+Total
+34329879.500
+a. Variable dependiente: Gasto.
+b. Variables predictoras: (Constante), Años_Ant.
+Coeficientesa
+Coeficientes no estandarizados
+Coeficientes
+tipificados
+t
+Sig.
+B
+Error típ.
+Beta
+Modelo
+(Constante)
+1453.250
+1061.732
+1.369
+.220
+Años_Ant
+1573.000
+253.803
+.930
+6.198
+.001
+a. Variable dependiente: Gasto.
+F Figura 9.37
+Ante este panorama la pregunta sería: ¿cómo se puede interpretar el valor del error estándar
+de la estimación? Para responder es necesario recordar la interpretación de la desviación estándar:
+entre más grande es el valor de la desviación estándar, más dispersos están los puntos alrededor
+de la media; en el caso del error estándar de la estimación, a mayor valor del error, la dispersión
+se incrementará en los puntos alrededor de la línea de mejor ajuste o de regresión.
+En caso de que el valor de Se sea igual a cero, esto indicará que no hay error; por tanto, todos
+los puntos caen sobre la recta de regresión (en el caso ideal, no hay puntos dispersos) y Se termina
+convirtiéndose en el estimador perfecto de la variable dependiente.
+Intervalos de confianza para la estimación
+Al tomar como referencia el error estándar de la estimación calculado (Se) es posible formar límites alrededor de la línea de mejor ajuste; sin embargo, es necesario partir del supuesto de que los
+puntos observados presentan una distribución normal alrededor de la línea de mejor ajuste, lo

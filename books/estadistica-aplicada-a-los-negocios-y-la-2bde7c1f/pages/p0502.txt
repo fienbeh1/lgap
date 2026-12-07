@@ -1,0 +1,43 @@
+13.5 Análisis de regresión
+go, la recta trazada con una regla tiene una desventaja: en parte, su posición se basa en el criterio de la persona que traza la recta. Las rectas trazadas a mano en la gráfica 13-8 representan los criterios de cuatro personas. Todas las rectas, excepto A, parecen razonables. Esto es,
+cada línea se centra entre los datos graficados. Sin embargo, cada una generaría una estimación distinta de unidades vendidas para un número particular de llamadas de ventas.
+Copiadoras vendidas
+Copiadoras vendidas
+A
+Llamadas
+de ventas
+Llamadas
+de ventas
+GRÁFICA 13-8 Cuatro rectas superpuestas en
+GRÁFICA 13-7 Llamadas de ventas y copiadoras vendidas
+el diagrama de dispersión
+por 10 representantes de ventas
+Sin embargo, es preferible utilizar un método que resulte en una sola y mejor línea de regresión. Este método, que se denomina principio de los mínimos cuadrados, proporciona lo
+que comúnmente se conoce como recta del “mejor ajuste”.
+PRINCIPIO DE LOS MÍNIMOS CUADRADOS Determina una ecuación de regresión al minimizar la
+suma de los cuadrados de las distancias verticales entre los valores reales de Y y los valores
+pronosticados de Y.
+Para ilustrar este concepto, se trazan los mismos datos en las tres gráficas siguientes. Los
+puntos son los valores reales de Y, y los asteriscos son los valores predichos de Y para un
+valor dado de X. La recta de regresión de la gráfica 13-9 se determinó con el método de los
+mínimos cuadrados. Es la recta de mejor ajuste porque la suma de los cuadrados de las desviaciones verticales respecto de sí misma es mínima. La primera gráfica (X  3, Y  8) se desvía 2 unidades de la recta, calculada como 10  8. El cuadrado de la desviación es 4. La
+desviación al cuadrado de la gráfica en X  4, Y  18 es 16. La desviación al cuadrado de la
+gráfica en X  5, Y  16 es 4. La suma de las desviaciones al cuadrado es 24, calculada como
+4  16  4.
+Suponga que las rectas de las gráficas 13-10 y 13-11 se trazaron con una regla. La suma
+de las desviaciones verticales al cuadrado de la gráfica 13-10 es 44. En el caso de la gráfica
+Calificación de logros
+Calificación de logros
+Años de servicio
+Años de servicio
+en la compañía
+en la compañía
+una regla
+GRÁFICA 13-9 Recta de mínimos
+GRÁFICA 13-10 Recta trazada con
+cuadrados
+Calificación de logros
+Años de servicio
+en la compañía
+GRÁFICA 13-11 Recta diferente trazada
+con una regla

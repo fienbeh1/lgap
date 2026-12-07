@@ -1,0 +1,94 @@
+n
+log 0.97375
+= −
+log 1
+0.09
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+n
+3.560041 retiros mensuales
+La tabla de amortización es:
+La tabla de amortización
+está hecha desde el punto
+de vista de la institución
+financiera.
+Mes
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+70 000.00
+19 475.00
+525.00
+20 000.00
+50 525.00
+19 621.06
+378.94
+20 000.00
+30 903.94
+19 768.22
+231.78
+20 000.00
+11 135.72
+11 135.72
+83.52
+11 219.24
+0.00
+Total
+70 000.00
+1219.24
+71 219.24
+El ganador del primer premio podrá efectuar 3 retiros mensuales de $20 000 cada
+uno y un último retiro de $11 219.24 al final de cuarto mes. Observe cómo el valor del
+último retiro se obtiene de forma automática al construir la tabla; sin embargo, este
+valor también se puede obtener mediante una ecuación de valor, según se vio en el
+capítulo 7.
+■
+Ejemplo 8.15
+Una deuda de $90 000 debe amortizarse mediante 6 pagos bimestrales vencidos. Los
+3 primeros pagos serán por $15 000 cada uno, en tanto que el cuarto y el quinto pagos
+serán por $20 000 cada uno. Utilizando una tabla de amortización, obtenga el valor del
+sexto, y último, pago sabiendo que la tasa de interés es del 4.5% bimestral capitalizable cada bimestre.
+Solución
+Bimestre
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+90 000.00
+10 950.00
+4050.00
+15 000.00
+79 050.00
+11 442.75
+3557.25
+15 000.00
+67 607.25
+11 957.67
+3042.33
+15 000.00
+55 649.58
+17 495.77
+2504.23
+20 000.00
+38 153.81
+18 283.08
+1716.92
+20 000.00
+19 870.73
+19 870.73
+894.18
+20 764.91
+0.00
+Total
+90 000.00
+15 764.91
+105 764.91
+El último abono deberá ser por $20 764.91. Este resultado también se puede obtener al plantear una ecuación de valor, lo cual se deja al lector como ejercicio.
+■
+Matemáticas financieras

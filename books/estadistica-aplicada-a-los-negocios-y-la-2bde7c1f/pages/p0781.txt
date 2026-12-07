@@ -1,0 +1,66 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+TABLA 20-1 Tabla de pagos de tres acciones comunes en dos condiciones del mercado
+Mercado a la alza,
+Mercado a la baja,
+Compra
+S1
+S2
+Kayser Chemicals (A1)
+$2 400
+$1 000
+Rim Homes (A2)
+2 200
+1 100
+Texas Electronics (A3)
+1 900
+1 150
+Las diversas opciones se denominan alternativas de decisión o acciones. En esta situación hay tres. Sea A1 la compra de acciones de Kayser Chemical, A2 la adquisición de títulos
+de Rim Homes y A3 la compra de valores de Texas Electronics. Si el mercado sube o baja no
+está bajo el control de Bob Hill. Estos sucesos futuros e incontrolables son los estados de la
+naturaleza. Sea S1 el mercado al alza y S2 el mercado a la baja.
+Pagos esperados
+Si la tabla de pagos fuera la única información disponible, el inversionista podría tomar una
+acción conservadora y comprar acciones de Texas Electronics para estar seguro de tener al
+menos $1 150 al final del año (una ganancia pequeña). Sin embargo, una actitud especulativa
+podría implicar la compra de acciones de Kayser Chemicals, con la posibilidad de ganar más
+del doble en su inversión de $1 100.
+OA2 Calcular e interpretar
+los valores esperados de una
+tabla de pagos.
+Cualquier decisión de compra de una de las tres acciones comunes, tomada con base
+sólo en la tabla de pagos, pasaría por alto los registros históricos de los valores que elaboran
+Moody’s, Value Line y otros servicios de inversión acerca de los movimientos de los precios
+de acciones durante un periodo largo. Por ejemplo, un estudio de estos registros reveló que,
+durante los últimos 10 años, los precios del mercado accionario aumentaron seis veces y sólo
+declinaron cuatro veces. De acuerdo con esta información, la probabilidad de un aumento en
+el mercado es de 0.60, y la de una disminución, de 0.40.
+Si estas frecuencias históricas son confiables, la tabla de pagos y las estimaciones de las
+probabilidades (0.60 y 0.40) se combinan para llegar al pago esperado de comprar cada una
+de las acciones. El pago esperado también se denomina valor monetario esperado, abreviado EMV (por sus siglas en inglés). También se describe como pago medio. Los cálculos necesarios para llegar al pago esperado del suceso de comprar acciones de Kayser Chemicals
+aparecen en la tabla 20-2.
+TABLA 20-2 Pago esperado de la acción de comprar valores de Kayser Chemicals, EMV (A1)
+Estado de la
+Probabilidad del estado
+Valor
+naturaleza
+Pago
+de la naturaleza
+esperado
+Mercado al alza, S1
+$2 400
+.60
+$1 440
+Mercado a la baja, S2
+1 000
+.40
+$1 840
+Para explicar un cálculo del valor monetario esperado, observe que, si el inversionista
+hubiera comprado acciones de Kayser y los precios del mercado declinaran, el valor de las
+acciones sería de $1 000 al final del año (de la tabla 20-1). Sin embargo, experiencias anteriores revelan que este suceso (una declinación del mercado) sólo ocurrió 40% de las veces. Por
+lo tanto, en el largo plazo, una declinación del mercado contribuiría con $400 al pago total
+esperado de las acciones, determinado mediante $1 000  0.40. Al sumar los $400 a los
+$1 440 esperados en condiciones de mercado a la alza se obtiene $1 840, que es el pago
+“esperado” en el largo plazo.
+Estos cálculos se resumen de la siguiente manera:
+(20-1)
+EMV(A i)  © ˛[P(Sj)  V(Ai, Sj)]

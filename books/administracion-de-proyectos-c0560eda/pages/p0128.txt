@@ -1,0 +1,67 @@
+104 Administración de proyectos
+4.1.5 Herramientas de software
+TIPO DE
+NOMBRE DEL PRODUCTO/
+LICENCIA
+Tareas organizadas en una lista de descomposición del trabajo. No
+permite hacer el diagrama de EDT. Cuenta con tareas de resumen,
+otras tareas e hitos.
+KPlato
+www.koffi ce.org/kplato
+Defi nición del proyecto y estructura de descomposición del trabajo
+asociada; defi nición de hitos; manejo de subproyectos y dependencias entre proyectos.
+Open Workbench
+www.openworkbench.org
+De
+escritorio
+Permite defi nir la estructura de descomposición de tareas, la resolución automática de confl ictos entre tareas y su fi ltrado, y el uso y
+creación de plantillas de proyectos.
+TaskJuggler
+www.taskjuggler.org
+GANTT Project www.ganttproject.biz
+División del proyecto en un árbol de tareas.
+dotProject
+www.dotproject.net
+Múltiples proyectos y clientes; división del proyecto en tareas organizadas de manera jerárquica.
+Project.net www.project.net
+Manejo de fl ujos de trabajo como subproyectos.
+Web
+OSRMT Open Source Requirements
+Management Tool www.osrmt.com
+Útil para aquellos que administren requisitos de proyectos de desarrollo de software empleando artefactos de UML.
+ProjectPier www.projectpier.org
+Múltiples proyectos y clientes. Las tareas se organizan en listas que se
+asocian a fases. Las tareas se asignan a personas o compañías.
+Primavera www.primavera.com
+Administración de portafolio de proyectos integrado.
+Permite defi nir la estructura de descomposición de tareas, la resolución automática de confl ictos entre tareas y su fi ltrado, y el uso y
+creación de plantillas de proyectos.
+Microsoft Project
+www.offi ce.microsoft.com
+Va creando gráfi camente un diagrama de descomposición de la
+estructura de trabajo. En cada uno de los rectángulos se adicionan las
+especifi caciones de las tareas.
+WBS Chart Pro
+www.criticaltools.com
+De
+escritorio
+Permite defi nir la estructura de descomposición de tareas y administrarlas. Se pueden exportar datos para grafi cación de EDT con
+OmniGraffl e.
+OmniPlan
+www.omnigroup.com/applications
+Útil para especificación y administración de requisitos; permite
+el uso de plantillas en Microsoft Word® para especificación de
+requisitos de software y elaboración de planes de administración de requisitos, así como mantener una base de datos de
+requisitos en diferentes plataformas y elaborar matrices para su
+administración.
+Rational RequisitePro®
+http://www-01.ibm.com/software/
+awdtools/reqpro/
+@task www.attask.com
+Administración de tareas (asignación, reasignación, metas) y creación
+de tareas recurrentes.
+Web
+Telelogics doors®
+www.telelogic.com/products/doors/
+Permite registrar y administrar requisitos de sistemas complejos y de
+software; corre en UNIX y Windows.

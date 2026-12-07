@@ -1,0 +1,71 @@
+102 Administración de proyectos
+4.1.4.4 EDT
+La estructura de desglose del trabajo puede ser de tipo funcional, de producto o híbrida.
+Para mayor sencillez, en este texto se presentan solamente casos de esta última índole,
+donde se tratan de presentar en el segundo nivel de la EDT los productos a entregar, y en
+los subsecuentes las tareas necesarias para lograr cada uno de ellos.
+Enunciado del
+alcance
+Creación de la
+EDT
+EDT
+Documentación
+de requisitos
+Figura 4.4 Documentos asociados con la creación de la EDT
+Al fi nal del capítulo se presenta la EDT de tres casos de estudio. Se sugiere al lector elegir
+para su lectura y discusión el caso concreto que prefi era: de administración, de ingeniería
+o de tecnologías de información.
+Errores u omisiones cometidos frecuentemente
+Documentación de requisitos
+•
+•
+Hay requisitos contradictorios o
+inconsistentes.
+No se priorizan los requisitos de
+manera que se implementen primero
+los de más alta prioridad.
+No se consideran todos los tipos de involucrados como fuente de requisitos.
+Hay requisitos no alineados con
+objetivos de mayor nivel (de negocio,
+sociales, legales, etcétera.)
+Después de documentados, no se
+verifi can con la fuente para asegurarse de que fueron adecuadamente
+comprendidos.
+No se le asigna un identifi cador
+único.
+Se enuncian requisitos que no se
+pueden verifi car debido a que no son
+mensurables o son ambiguos.
+No se determina la estabilidad de
+los requisitos y, por tanto, no se
+puede estimar en qué medida irán
+cambiando durante el desarrollo
+del proyecto ni se garantiza que se
+implementen primero los menos
+factibles de cambiar.
+La especifi cación de requisitos es
+incompleta.
+•
+•
+•
+•
+•
+•
+•
+Matriz de rastreo
+•
+No se defi ne una matriz para seguir
+el avance (estatus) del requisito a
+través de las diferentes etapas del
+proyecto.
+No hay una matriz que permita que,
+si ocurre un cambio en los requisitos
+(se elimine, se modifi que o adicione
+un requisito), se puedan identifi car
+cuáles son los elementos del proyecto que se afectan.
+No hay una matriz que permita
+relacionar cada requisito detallado
+con los objetivos de alto nivel del
+proyecto.
+•
+•

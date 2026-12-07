@@ -1,0 +1,80 @@
+Capítulo 5 Estados fi nancieros y cierre
+Introducción
+Los estados fi nancieros son informes a través de los cuales los usuarios de la información fi nanciera perciben la realidad de las empresas y, en general, de cualquier
+organización económica. Dichos informes constituyen el producto fi nal del llamado
+ciclo contable . Los estados fi nancieros básicos informan sobre el desempeño fi nanciero del negocio, su rentabilidad y liquidez. En este capítulo se explicará cómo se
+prepara cada estado fi nanciero y qué utilidad tiene en el proceso de toma de decisiones. De igual forma se estudiarán algunos indicadores fi nancieros y lo relacionado
+con el procedimiento de cierre, con lo cual se da por terminado el ciclo contable.
+Estados financieros
+Informes a través de los cuales los
+usuarios de la información financiera
+perciben la realidad de las empresas y,
+en general, de cualquier organización
+económica.
+Estados fi nancieros
+Las diferentes actividades realizadas en los procesos contables de registro de transacciones y ajustes
+se efectúan con el objetivo fi nal de elaborar los estados fi nancieros. Una vez que se tiene la balanza de
+comprobación ajustada se procede a elaborar los estados fi nancieros básicos, que se interrelacionan. En
+la fi gura 5.1 se muestra la relación de las cifras obtenidas en ellos.
+Primero se elabora el estado de resultados mediante el cual se cuantifi ca la utilidad o pérdida de
+un negocio. Dicha cifra, una vez calculada, forma parte del estado de cambios en el capital contable, ya
+que es uno de los motivos principales por los que se puede modifi car esta partida. Asimismo, el saldo
+fi nal obtenido en ese informe fi nanciero corresponderá al saldo de capital contable dentro del balance
+general. En paralelo se elabora el estado de fl ujos de efectivo para explicar los motivos por los cuales
+cambió la cifra del efectivo de un año respecto del anterior. El saldo de efectivo que aparece en dicho
+informe corresponderá al saldo de la partida de efectivo dentro del balance general, y antes de proceder
+a la elaboración de estados se hará una recapitulación de lo que cada informe fi nanciero revela.
+Estado de resultados
+Ingresos
+$110 100
+(–) Gastos
+(57 500)
+Utilidad neta
+$52 600
+Estado de fl ujos de efectivo
+(+/–) Efectivo generado/utilizadooperación
+$15 750
+(+/–) Efectivo generado/utilizadofi nanciamiento
+(9 320)
+(+/–) Efectivo generado/utilizadoinversión
+3 050
+Aumento o disminución en efectivo
+9 480
+(+) Saldo efectivo al inicio
+20 120
+(=) Saldo efectivo al fi nal del periodo
+$29 600
+Figura 5.1 Estados fi nancieros.
+Estado de cambios en el capital contable
+Saldo inicial
+$250 000
+(+) Utilidad del ejercicio
+52 600
+(–) Dividendos
+(35 000)
+Saldo fi nal
+$267 600
+Balance general
+Activo
+Efectivo
+$29 600
+Inversiones temporales
+121 500
+Inmuebles, planta y equipo neto
+315 200
+Total activo
+466 300
+Pasivo
+Cuentas por cobrar
+48 700
+Préstamo bancario
+150 000
+Total pasivo
+198 700
+Capital
+Capital contable
+267 600
+Total capital contable
+267 600
+Total pasivo y capital
+$466 300

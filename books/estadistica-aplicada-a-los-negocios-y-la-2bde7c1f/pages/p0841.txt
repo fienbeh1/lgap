@@ -1,0 +1,247 @@
+63.
+Entre 0.573 y 0.653, que se determina mediante
+ 553.19
+n  a 1.96 
+0.25
+b
+27.
+554, determinado por
+.613
+2.58aB
+0.613(1
+0.613)
+1 000
+b
+. Sí, porque incluso el límite in29.
+a)
+577, que se determina mediante
+ferior del intervalo de confianza se encuentra por encima de 0.500.
+ 576.24
+n  0.60(0.40)a 1.96
+0.04 b
+65.
+a)
+Entre 0.156 y 0.184, calculado por
+0.17
+1.96B
+(0.17)(1
+0.17)
+2 700
+b)
+601, que se determina mediante
+6.5 1.989(1.7185)
+ 600.25
+n  0.50(0.50)a 1.96
+0.04 b
+b)
+Sí, porque 18% está dentro del intervalo de confianza.
+c)
+21 682; determinado por 0.17(1  0.17)[1.960.005]2
+221.1 (1.983)(47.111105)  221.1 9.12
+67.
+Entre 12.69 y 14.11, que se determina mediante 13.4
+1.96 (6.8
+).
+69.
+a)
+Para el precio de venta de 211.99 a 230.22, determinado por
+31.
+6.13 a 6.87 años, que se determina por medio de
+323 2.426a 25
+140b
+14.629 (1.983)(4.8741105)  14.629 0.943
+33.
+a)
+Entre $313.41 y $332.59, que se calcula mediante
+b)
+Para la distancia: 13.685 a 15.572, que se determina mediante
+.
+(1.96) B
+8.32 1.685(3.07140)
+b)
+$350 no es razonable, porque se encuentra fuera del intervalo
+de confianza.
+35.
+a)
+Se desconoce la población media.
+b)
+Entre 7.50 y 9.14, que se determina mediante
+c)
+Para la cochera: 0.5867 a 0.7657, que se determina por
+0.6762(1  0.6762)
+ 0.6762 0.0895
+0.6762
+450.29 1.99 a 53.69
+180 b
+d)
+Las respuestas variarán.
+71.
+a)
+Entre $438.34 y 462.24, calculado por
+68.6 2.680(8.2150)
+c)
+10 no es razonable porque se encuentra fuera del intervalo de
+confianza.
+37.
+a)
+65.49 a 71.71 horas, que se determina mediante
+830.11 1.99 a 42.19
+180 b
+b)
+Entre 820.72 y 839.50, calculado por
+1.96(161n)  4
+b)
+El valor sugerido por la NCAA se incluye en el intervalo de
+confianza. Por lo tanto, es razonable.
+c)
+Cambiar el intervalo de confianza a 95 disminuiría la amplitud
+del intervalo. El valor de 2.680 cambiaría a 2.010.
+39.
+61, determinado mediante
+41.
+Entre $13 734 y $15 028, que se encuentra por medio de
+c)
+Las respuestas variarán.
+CAPÍTULO 10
+z  (49  50)(5136)  1.2
+1.
+a) De dos colas.
+62.583 1.796(3.94112)
+14 381
+1.711(1 892 125).
+15,000 resulta razonable porque se
+encuentra dentro del intervalo de confianza.
+43.
+a)
+$62.583, que se determina por medio de $75112
+b)
+Entre $60.54 y $64.63, que se determina mediante
+b)
+Rechace H0 y acepte H1 cuando z no caiga en la región de
+1.96 a 1.96.
+c)
+1.2, que se calcula por medio de
+d)
+No se rechaza H0.
+e)
+p  0.2302, que se determina mediante 2(.5000  .3849). Una
+probabilidad de 23.02% de encontrar un valor z de este
+tamaño cuando H0 es verdadera.
+3.
+a)
+Una cola.
+b)
+Rechace H0 y acepte H1 cuando z  1.65.
+c)
+1.2, que se determina mediante
+d)
+No se rechaza H0 en el nivel de significancia de 0.05.
+e)
+p  .1151, calculado por .5000  .3849. Una probabilidad de
+11.51% de encontrar un valor z de ese tamaño o más grande.
+5.
+a)
+89.4667 2.145(8.08115)
+c)
+$60 no es razonable, porque se encuentra fuera del intervalo
+de confianza.
+45.
+a)
+89.4667, que se determina mediante 1 34215
+b)
+Entre 84.99 y 93.94, que se determina por medio de
+z  (21  20)(5136)  1.2
+c)
+Sí, porque inclusive el límite inferior del intervalo de confianza
+se encuentra por arriba de 80.
+47.
+El intervalo de confianza está entre 0.011 y 0.059, calculado por
+0.035 2.58aB
+0.035(1  0.035)
+b
+. No sería razonable concluir
+H0:
+60 000
+H1:
+60 000
+
+
+que menos de 5% de los empleados fallan en la prueba, porque
+0.05 está dentro del intervalo de confianza.
+49.
+$52.51 y $55.49, que se determina por medio de
+135 B
+(500  35)
+b) Rechace H0 si z  1.96 o z  1.96.
+c) 0.69, calculado por:
+z
+59 500
+60 000
+(5 000 148)
+0.69
+$54.00 2.032 $4.50
+500  1
+d) No se rechace H0.
+e) p  .4902, calculado por 2(.5000  .2549). La experiencia de
+51.
+369, que se encuentra por medio de n  0.60(1  0.60)(1.960.05)2
+53.
+97, que se determina mediante (1.96 
+ 500)100]2
+Crosset no difiere de la manifestada por el fabricante. Si H0 es
+cierta, la probabilidad de hallar un valor más extremo que éste
+es de 0.4092.
+7.
+a)
+H0:   6.8
+H1:   6.8
+b)
+Rechace H0 si z  1.65
+55. a)
+Entre 7 849 y 8 151, calculado por
+8 000
+2.756(300 130)
+78 2.010(9150)
+n  a (1.96)(300)
+b
+0.5136  7.2
+b)
+554, que se determina mediante
+57. a)
+Entre 75.44 y 80.56, que se determina mediante
+z  6.2  6.8
+c)
+n  a (1.65)(9)
+1.0
+b
+136 b
+b)
+221, que se encuentra mediante
+d)
+Se rechaza H0.
+e)
+p  0. El número medio de los DVD que se observó es menor a
+6.8 al mes. Si H0 es verdadera, hay pocas probabilidades de
+obtener una estadística así de pequeña.
+9.
+a)
+Se rechaza H0 si t  1.833.
+59. a)
+30, calculado por 180
+$416 2.030a $180
+(3110)  2.108
+b)
+$355.10 y $476.90, calculado por
+a 1.96(180)
+b
+t  12  10
+c)
+Alrededor de 1 245, determinado por
+b)
+c)
+Se rechaza H0. La media es mayor que 10.
+61. a)
+708.13, redondeado a 709, que se determina por 0.21(1 
+0.21)(1.960.03)2
+b)
+1 066, calculado por 0.50(0.50)(1.960.03)2

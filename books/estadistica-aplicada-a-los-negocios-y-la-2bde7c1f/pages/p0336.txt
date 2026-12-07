@@ -1,0 +1,35 @@
+9.3 Intervalos de confianza de una media poblacional
+El gerente del centro comercial supone que la población de las cantidades gastadas sigue la distribución normal. En este caso es una
+suposición razonable. Además, la técnica del intervalo de confianza resulta muy poderosa y tiende a consignar cualquier error del
+lado conservador si la población no es normal. No cabe suponer
+una condición normal cuando la población se encuentra pronunciadamente sesgada o cuando la distribución tiene colas gruesas. En
+el capítulo 18 se exponen métodos para manejar este problema en
+caso de que no sea posible suponer una condición normal. En
+este caso, resulta razonable suponer una condición normal.
+Solución
+No se conoce la desviación estándar de la población. De ahí
+que resulte adecuado utilizar la distribución t y la fórmula (9-2) para
+encontrar el intervalo de confianza. Se utiliza el software Minitab
+para hallar la media y la desviación estándar de esta muestra. Los
+resultados aparecen a continuación.
+El gerente del centro comercial no conoce la media poblacional. La media muestral constituye la mejor aproximación de dicho valor. De acuerdo con la captura de pantalla de Minitab,
+la media es de $49.35, que constituye la mejor aproximación, la estimación puntual, de la
+media poblacional desconocida.
+Se aplica la fórmula (9-2) para determinar el intervalo de confianza. El valor de t se localiza en el apéndice B.2. Hay n – 1  20 – 1  19 grados de libertad. Al desplazarse por el renglón con 19 grados de libertad a la columna del intervalo de confianza de 95%, el valor de esta
+intersección es de 2.093. Se sustituyen estos valores en la fórmula 9-2 para encontrar el intervalo de confianza.
+1n  $49.35  2.093 $9.01
+120  $49.35  $4.22
+X  t s
+Los puntos extremos del intervalo de confianza son $45.13 y $53.57. Resulta razonable concluir que la media poblacional se encuentra en dicho intervalo.
+El gerente de Inlet Square se preguntaba si la media poblacional podría haber sido $50 o
+$60. El valor de $50 se encuentra dentro del intervalo de confianza. Resulta razonable que la
+media poblacional sea de $50. El valor de $60 no se encuentra en el intervalo de confianza. De
+ahí que se concluya que no es probable que la media poblacional sea de $60.
+Los cálculos para construir un intervalo de confianza también se encuentran disponibles
+en Excel. La captura de pantalla aparece a continuación. Observe que la media de la muestra
+($49.35) y la desviación estándar de la muestra ($9.01) son las mismas que en los cálculos de
+Minitab. En la información de Excel, el último renglón de la salida también incluye el margen
+de error, que es la cantidad que se suma y se resta de la media muestral para formar los puntos extremos del intervalo de confianza. Este valor se determina a partir de la expresión
+1n  2.093 $9.01
+120  $4.22
+t s

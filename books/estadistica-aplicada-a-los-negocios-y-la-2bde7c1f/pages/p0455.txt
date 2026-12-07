@@ -1,0 +1,86 @@
+CAPÍTULO 12 Análisis de la varianza
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Factor
+86.49
+43.25
+13.09
+0.001
+Error
+42.95
+3.30
+Total
+129.44
+Intervalos de confianza de 95% para
+Desviación
+las medias con base en la desviación
+estándar
+estándar conjunta
+Nivel
+N
+Media conjunta
+----------+----------+----------+------
+Servicios
+17.400
+1.916
+(------*------)
+Detallistas 5
+11.620
+0.356
+(------*------)
+Bancarios
+15.400
+2.356
+(------*------)
+----------+----------+----------+------
+Desviación estándar 
+1.818
+12.0
+15.0
+18.0
+a) A un nivel de significancia de 0.05, ¿hay alguna diferencia entre las tasas de recuperación
+medias de los tres tipos de acciones?
+b) Suponga que se rechaza la hipótesis nula. ¿Puede el analista concluir que hay una diferencia
+entre las tasas medias de rendimiento de las acciones de servicios y de detallistas? Explique.
+12.7 Análisis de la varianza de dos vías
+En el ejemplo de las calificaciones de los pasajeros de aerolíneas, la variación total se dividió
+en dos categorías: la variación entre los tratamientos y la variación dentro de los tratamientos.
+También se denominó la variación dentro de los tratamientos como error o variación aleatoria.
+En otras palabras, sólo se consideraron dos fuentes de variación, la debida a los tratamientos
+y a las diferencias aleatorias. En el ejemplo de las calificaciones de los pasajeros de aerolíneas puede haber otras causas de variación. Estos factores pueden incluir, por ejemplo, la
+estación del año, el aeropuerto o el número de pasajeros en el vuelo.
+OA7 Realizar una prueba de
+hipótesis entre medias de
+tratamiento con una variable
+de bloqueo.
+El beneficio al considerar otros factores es que se reduce la varianza del error. Es decir, si
+se reduce el denominador del estadístico F (al reducir la varianza del error o, de manera más
+directa, el término SSE), el valor de F será mayor, lo que ocasionará el rechazo de la hipótesis
+del tratamiento de medias iguales. En otras palabras, si se puede explicar más la variación,
+habrá menos “error”. Un ejemplo aclarará la reducción de la varianza del error.
+Ejemplo
+El director de WARTA, Warren Area Transit Authority, considera ampliar el servicio de autobuses
+del suburbio de Starbrick al distrito comercial
+central de Warren. Se consideran cuatro rutas de
+Starbrick al centro de Warren: 1) por la carretera
+6, 2) por el West End, 3) por Hickory Street Bridge,
+y 4) por la ruta 59. El director realizó varias pruebas para determinar si había una diferencia entre
+los tiempos de recorrido medios por las cuatro
+rutas. Como habrá muchos conductores distintos, la prueba se diseñó para que cada conductor
+manejara a lo largo de todas ellas. A continuación se presenta el tiempo del recorrido, en minutos, de cada combinación conductor-ruta.
+Tiempo de recorrido de Starbrick a Warren (minutos)
+Conductor
+Carretera 6
+West End
+Hickory St.
+Ruta 59
+Deans
+Snaverly
+Ormson
+Zollaco
+Filbeck

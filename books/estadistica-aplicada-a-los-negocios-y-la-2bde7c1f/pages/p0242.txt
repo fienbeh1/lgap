@@ -1,0 +1,52 @@
+Ejercicios del capítulo
+59. Las ventas de automóviles Lexus en la zona de Detroit se rigen por una distribución de Poisson
+con una media de 3 al día.
+a) ¿Cuál es la probabilidad de que ningún Lexus se venda determinado día?
+b) ¿Cuál es la probabilidad de que durante 5 días consecutivos se venda por lo menos un Lexus?
+60. Suponga que 1.5% de las antenas de los nuevos teléfonos celulares Nokia tiene defectos. En una
+muestra aleatoria de 200 antenas, calcule las siguientes probabilidades:
+a) Ninguna de las antenas se encuentra defectuosa.
+b) Tres o más antenas se encuentran defectuosas.
+61. Un estudio relacionado con las filas de las cajas registradoras en Safeway Supermarket, en el área
+de South Strand, reveló que entre las 4 y 7 de la tarde de los fines de semana hay un promedio de
+cuatro clientes en la fila de espera. ¿Cuál es la probabilidad de que al visitar Safeway en este horario encuentre lo siguiente:
+a) ningún cliente en la fila?
+b) cuatro clientes en la fila de espera?
+c) cuatro o menos clientes en la fila?
+d ) cuatro o más clientes en espera?
+62. Un estudio interno llevado a cabo por el departamento de Servicios Tecnológicos de Lahey Electronics reveló que los empleados de la compañía reciben un promedio de dos correos electrónicos por hora. Suponga que la recepción de estos correos obedece aproximadamente a una distribución de Poisson.
+a) ¿Cuál es la probabilidad de que Linda Lahey, presidenta de la compañía, haya recibido exactamente 1 correo entre las 4 y 5 de la tarde del día de ayer?
+b) ¿Cuál es la probabilidad de que haya recibido 5 o más correos durante ese horario?
+c) ¿Cuál es la probabilidad de que no haya recibido correos en ese horario?
+63. Los informes recientes relacionados con el crimen indican que cada minuto ocurren 3.1 robos de
+vehículos motorizados en Estados Unidos. Suponga que la distribución de los robos por minuto
+se puede aproximar por medio de una distribución de probabilidad de Poisson.
+a) Calcule la probabilidad de que ocurran exactamente cuatro robos en un minuto.
+b) ¿Cuál es la probabilidad de que no haya robos en un minuto?
+c) ¿Cuál es la probabilidad de que por lo menos haya un robo en un minuto?
+64. New Process, Inc., proveedor grande de venta por correo de ropa para dama, anuncia sus entregas de pedidos el mismo día. Desde hace poco, el movimiento de los pedidos no corresponde a
+los planes y se presentan muchas quejas. Bud Owens, director de servicio al cliente, rediseñó por
+completo el sistema de manejo de pedidos. El objetivo consiste en tener menos de cinco pedidos
+sin entregar al concluir 95% de los días hábiles. Las revisiones frecuentes de pedidos no entregados al final del día revelan que la distribución de pedidos sin entregar se rige por una distribución
+de Poisson con una media de dos pedidos.
+a) ¿Alcanzó New Process, Inc., sus objetivos? Presente evidencias.
+b) Trace un histograma que represente la distribución de probabilidad de Poisson de pedidos sin
+entregar.
+65. La National Aeronautics and Space Administration (NASA) ha sufrido dos desastres. El Challenger
+estalló en el océano Atlántico en 1986 y el Columbia estalló al este de Texas en 2003. Ha habido
+un total de 113 misiones espaciales. Suponga que los errores se siguen presentando con la misma
+razón y considere las siguientes 23 misiones. ¿Cuál es la probabilidad de que se presenten exactamente dos fallas? ¿Cuál es la probabilidad de que no se presenten fallas?
+66. De acuerdo con la “teoría de enero”, si el mercado accionario sube durante ese mes, seguirá
+haciéndolo el resto del año. Si no sube, no lo hará el resto del año. De acuerdo con un artículo de
+The Wall Street Journal, esta teoría se mantuvo vigente 29 de los últimos 34 años. Suponga que
+la teoría es falsa; es decir, la probabilidad de que éste suba o baje es de 0.50. ¿Cuál es la probabilidad de que esto suceda por casualidad? (Es posible que requiera un paquete de software,
+como Excel o Minitab.)
+67. Durante la segunda ronda del torneo abierto de golf de 1989 en Estados Unidos, cuatro jugadores
+registraron un hoyo en uno al jugar el sexto hoyo. Se calcula que la posibilidad de que un jugador
+profesional de golf registre un hoyo en uno es de 3 708 a 1; por lo tanto, la probabilidad es de
+1/3 709. Ese día participaron 155 jugadores de golf en la segunda ronda. Calcule la probabilidad
+de que cuatro jugadores de golf registren un hoyo en uno al jugar el sexto hoyo.
+68. Suponga que el National Hurricane Center pronostica que los huracanes azotarán la zona afectada con un 0.95 de probabilidad. Responda las siguientes preguntas.
+a) ¿De qué distribución de probabilidad se trata en este caso?
+b) ¿Cuál es la probabilidad de que 10 huracanes toquen tierra en la zona afectada?
+c) ¿Cuál es la probabilidad de que por lo menos 10 huracanes toquen tierra fuera de la zona afectada?

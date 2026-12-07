@@ -1,0 +1,18 @@
+Planifi cación del proyecto 125
+7. Matriz de fl exibilidad
+VARIABLE
+FLEXIBLE
+RÍGIDO
+Alcance
+X
+Se deben mejorar todos los procesos considerados
+Tiempo
+X
+Se desea terminar en seis meses, con una tolerancia de un mes
+Costo
+X
+No pasar de 200 mil pesos
+Calidad
+X
+Se usan normas de calidad sólo como referencia
+Proyecto. Mejora de procesos de producción

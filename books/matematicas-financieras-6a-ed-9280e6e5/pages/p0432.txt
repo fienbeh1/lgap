@@ -1,0 +1,122 @@
+donde n es el número total de pagos semestrales por recibir y x es el valor del último
+pago.
+Al sustituir los datos en la ecuación (9.6), se tiene:
+n
+−
+⎡
+⎤
+(1
+0.05)
+0.095
+⎞
++
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+n
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+1 780 000
+60 027.32
+=
+0.05
+0.095
+⎞
+−
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Entonces,
+(1 780 000) 0.05
+0.095
+60 027.2
+(1.05) (1.0475)
+n
+n
+−
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+−
+−
+Por lo tanto,
+=
+−
+−
+0.07413306
+(1.05) (1.0475)
+n
+n
+n
+⎠
+⎟⎟
+1.07413306
+1.05
+1.0475
+⎛
+⎞
+⎝
+⎜⎜
+=
+Al aplicar logaritmos a ambos lados de la igualdad anterior, se tiene:
+⎠
+⎟⎟
+n
+log 1.07413306
+log
+1.05
+1.0475
+⎞
+⎛
+⎝
+⎜⎜
+=
+Por lo tanto,
+n
+log 1.07413306
+=
+⎛
+=
+pagos semestrales
+log
+1.05
+1.0475
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+Para calcular el valor del último pago se utiliza la ecuación (4.4):
+=
+=
+=
+−
+x
+a
+60 027.32(1.05)
+$247080.59
+30 1
+■
+Ejercicios 9.3
+Anualidades variables
+1. Un comerciante renta una bodega por 5 años. El contrato de arrendamiento estipula que durante el primer año se pagará una renta semestral anticipada de $96 000; el segundo año la renta semestral anticipada será de
+$110 400; el tercer año será de $123 000 cada semestre anticipado, y en el
+cuarto y quinto años será de $133 800 semestrales. Si el costo promedio
+del dinero es del 2% mensual capitalizable cada semestre, encuentre el
+valor presente de la renta de la bodega.
+2. Al final de cada bimestre, una persona depositará una cantidad diferente
+de dinero en una cuenta de ahorro que paga el 10.95% anual capitalizable
+cada mes. ¿Qué cantidad habrá en la cuenta al cabo de un año sabiendo
+Otras anualidades

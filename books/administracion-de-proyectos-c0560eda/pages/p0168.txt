@@ -1,0 +1,63 @@
+144 Administración de proyectos
+Actividad C
+Tiene una sola sucesora que es la actividad D, por lo que LF = 4 (el LS de la actividad D).
+En términos de fecha, esto signifi ca que si el LS (Inicio más tardío) de la actividad D es el
+04/02, entonces la LF (Terminación más tardía) de la actividad C debe ser el día laborable
+anterior y la LF = 03/02.
+LS = LF – Dur = 4 – 2 = 2.
+En términos de fecha LS = 02/02/09.
+Actividad B
+Tiene una sola sucesora, que es la actividad C, por lo que LF = 2 (el LS de la actividad C).
+En términos de fecha, esto signifi ca que si el LS (Inicio más tardío) de la actividad C es el
+02/02, entonces la LF (Terminación más tardía) de la actividad B debe ser el día laborable
+anterior y LF = 30/01.
+LS = LF – Dur = 2 – 2 = 0.
+En términos de fecha, LS = 29/01/09.
+Actividad A
+Tiene una sola sucesora, que es la actividad E, por lo que LF = 5 (el LS de la actividad E).
+En términos de fecha, esto signifi ca que si el LS (Inicio más tardío) de la actividad E es el
+05/02, entonces la LF (Terminación más tardía) de la actividad A debe ser el día anterior
+y LF = 04/02.
+LS = LF – Dur = 4 – 3 = 1.
+En términos de fecha, LS = 02/02/09.
+Inicio
+Tiene dos sucesoras: las actividades A y B, por lo que LF es el mínimo de los LS de dichas
+sucesoras (1 y 0, respectivamente); o sea, LF = 0. En términos de fecha esto signifi ca que
+si el LS (Inicio más tardío) de la actividad B es el 29/01, entonces la LF (Terminación más
+tardía) del inicio, por tener duración cero, debe ser el mismo día, o sea, LF = 29/01.
+LS = LF – Dur = 0 – 0 = 0.
+En términos de fecha, LS = 29/01/09.
+ES:05/02/09 EF:06/02/09
+ES:06/02/09 EF:06/02/09
+Actividad A
+ES:29/01/09 EF:29/01/09
+ES:29/01/09 EF:02/02/09
+Inicio
+Dur. 0 días
+Dur. 3 días
+Actividad E
+Dur. 2 días
+cierre
+Dur. 0 días
+LS:02/02/09 LF:04/02/09
+LS:05/02/09 LF:06/02/09
+LS:06/02/09 LF:06/02/09
+LS:29/01/09 LF:29/01/09
+ES:29/01/09 EF:30/01/09
+ES:02/02/09 EF:03/02/09
+ES:04/02/09 EF:04/02/09
+Actividad D
+Actividad B
+Actividad C
+Dur. 1 días
+Dur. 2 días
+Dur. 2 días
+LS:29/01/09 LF:30/01/09
+LS:02/02/09 LF:03/02/09
+LS:04/02/09 LF:04/02/09
+Figura 4.15 Diagrama de red con LS y LF calculados
+Paso 4. Calcular las holguras. La holgura de una actividad es el tiempo que ésta tiene
+disponible para que demore su terminación sin que se retrase el proyecto.
+La holgura puede ser obtenida indistintamente por las siguientes fórmulas:
+H = LF – EF
+H = LS – ES

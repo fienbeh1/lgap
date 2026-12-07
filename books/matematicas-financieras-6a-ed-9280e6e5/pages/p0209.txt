@@ -1,0 +1,62 @@
+operando, entonces, el interés compuesto. Asimismo, existen inversiones que
+pagan, directamente, una tasa de interés compuesto.
+Por lo anterior, si un ahorrador gana interés compuesto por su inversión, ¿no es
+lógico que el banco también cobre interés compuesto en los créditos que otorga?
+Para
+saber
+más
+P
+s
+m
+2. Cuando un deudor no paga los intereses vencidos, entonces ya tiene una deuda
+nueva. Simplemente debió haber pagado y no lo hizo, por lo que deberá pagar el
+costo financiero de los recursos que se requieren para apoyar su nueva deuda.
+Para saber más
+sobre el tema del
+anatocismo, visite las
+siguientes páginas de
+Internet:
+r http://www.juridicas.
+unam.mx/publica/
+librev/rev/jurid/
+cont/28/cnt/cnt17.pdf
+r http://www.azc.uam.
+Uso de la calculadora financiera HP 17bII
+Para resolver problemas de interés compuesto mediante la calculadora hp, haga lo
+siguiente:
+1. Situado en el menú principal (MAIN), se presiona la tecla que se encuentra debajo del elemento FIN. El menú FIN (Finanzas) contiene los siguientes elementos:
+mx/publicaciones/
+alegatos/pdfs/37/4108.pdf
+r http://www.gerencie.
+com/capitalizacion-deintereses-anatocismoo-interes-compuesto.
+html
+VDT: Valor del dinero en el tiempo.
+CNVI: Conversión de tasas de interés.
+F. CAJ: Flujos de efectivo.
+BONO: Bonos.
+DEPRC: Depreciación.
+2. Presione la tecla que se encuentra debajo del elemento VDT. El menú que se
+muestra se utiliza para llevar a cabo cálculos de interés compuesto y de anualidades. El menú se divide en dos partes: primario y secundario. El menú primario
+contiene 6 elementos, que son:
+N: Almacena o calcula el número total de períodos de capitalización (o de
+pagos en una anualidad).
+%IA: Almacena o calcula la tasa de interés anual, en porcentaje.
+V.A.: Almacena o calcula el capital o valor presente.
+PAGO: Almacena o calcula el valor del pago periódico (anualidad).
+V.F.: Almacena o calcula el monto compuesto o valor futuro.
+OTRO: Pasa al menú secundario.
+El menú secundario consta de los siguientes elementos:
+P AÑ: Almacena la frecuencia de capitalización, es decir, el número de períodos de capitalización por año.
+INIC: Fija el modo inicial, utilizado en las anualidades anticipadas.
+FIN: Fija el modo final, utilizado en las anualidades vencidas.
+AMRT: Presenta el menú para la amortización de deudas a interés compuesto.
+.
+Para volver al menú primario se oprime la tecla
+Al utilizar el menú VDT es necesario que las cantidades monetarias sean ingresadas con el signo adecuado,  (más) o  (menos), de acuerdo con la siguiente
+convención de signos: dinero recibido, se ingresa o se presenta en pantalla como
+un valor positivo; mientras que el dinero pagado se ingresa o se presenta en
+pantalla como un valor negativo.
+Si las cantidades no se ingresan de manera adecuada atendiendo a su signo, la
+calculadora podría mostrar el mensaje: “NO HAY SOLUCIÓN”.
+Matemáticas financieras
+Matemáticas financieras

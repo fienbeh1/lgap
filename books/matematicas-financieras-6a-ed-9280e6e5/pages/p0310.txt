@@ -1,0 +1,103 @@
+Como el resultado obtenido es menor al del lado izquierdo de la igualdad, esto significa que la tasa de interés es más baja. Si se supone ahora una tasa del 1% mensual,
+entonces:
+?
+=
+−
++
+⎡
+⎤
+35.28553426
+(1
+0.01)
+0.01
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+z
+35.28553426
+37.97395949
+Ahora, el resultado obtenido es superior a 35.28553426. Por lo tanto, la tasa de interés se encuentra entre 1% y 2% mensual. Probemos con 1.5% mensual,
+?
+=
+−
++
+⎡
+⎤
+35.28553426
+(1
+0.015)
+0.015
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+z
+35.28553426
+34.04255365
+El resultado obtenido volvió a ser menor que 35.28553426, pero ahora la diferencia
+entre ambos valores es pequeña; por lo tanto, la tasa de interés se encuentra entre 1% y
+1.5% mensual. Llevando a cabo ensayos adicionales entre estos dos valores o utilizando
+el método de interpolación lineal, se llega a una tasa de interés del 1.333% mensual como
+una buena aproximación a la tasa de interés buscada, como se muestra enseguida:
+?
+=
+−
++
+⎡
+⎤
+35.28553426
+(1
+0.01333)
+0.01333
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+z
+35.28553426
+35.28801626
+Se puede concluir que la tasa de interés cobrada por la agencia automotriz es del
+1.333% mensual, que corresponde a una tasa anual del 16% capitalizable cada mes.
+Si se utiliza una calculadora graficadora, una calculadora financiera, una computadora con software financiero o una hoja de cálculo como Excel, el valor que se obtiene
+para i es 1.33332434498% mensual.
+Interpolación es un método
+matemático para estimar
+un valor que se encuentra
+entre dos valores conocidos.
+Vea la página de Internet
+http://luda.azc.uam.mx/
+curso2/tema2/interpol.html
+de la Universidad Autónoma
+Metropolitana.
+El interés total cobrado por el crédito es:
+=
+−
+=
+I
+(7538.50)(48)
+266 000
+$95 848
+■
+Ejemplo 7.16
+Un préstamo de $50 000 se debe pagar mediante 11 pagos mensuales iguales vencidos
+más un pago único de $20 000 realizado un mes después del último pago mensual.
+Calcule el pago mensual si la tasa de interés es del 30% capitalizable cada mes.
+Solución
+El diagrama de flujo de efectivo es:
+A
+A
+A
+A
+A
+20 000
+…
+12 meses
+50 000
+El problema se resuelve planteando una ecuación de valor. Si se toma como fecha
+focal el momento actual, entonces:
+donde A es el valor del pago mensual.
+Anualidades vencidas, anticipadas y diferidas

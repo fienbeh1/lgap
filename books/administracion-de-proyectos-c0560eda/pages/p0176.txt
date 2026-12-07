@@ -1,0 +1,35 @@
+152 Administración de proyectos
+4.2.7 Referencias a temas avanzados
+Técnicas de estimación de esfuerzo y duración. Técnicas de diagramación de la red del
+proyecto. Cálculo del camino crítico.
+Guía de los fundamentos de la dirección de proyectos, PMI, cap. 6.
+Project Planning, Scheduling and Control, J. P. Lewis, Irwin, ed. rev.
+Project Management Handbook of Checklists, Mark J. Hiltz y P. Enge, MarkCheck Publishing, Ontario, Canadá.
+The PMI Compendium of Project Management Practices, PMI, 2003.
+4.2.8 Referencias a páginas Web
+Software Engineering Project Management, Richard H. Thayer, IEEE Computer Society.
+Listas de verifi cación en el área de proyectos: http://www.markcheck.com/products.html
+4.2.9 Desarrollo de su proyecto
+En este momento de la planifi cación, el profesor instará a sus alumnos a crear el Cronograma de su proyecto. Éste deberá ser consistente con la EDT desarrollada previamente, y
+de preferencia ya construido el Diagrama de red de manera detallada. Las estimaciones de
+tiempo se calcularán de forma concienzuda y en equipo, consultando a los involucrados
+en el proyecto.
+De preferencia, podrá elaborarse el cronograma utilizando un software propio, lo que
+permitirá a los alumnos trabajar de forma efi ciente.
+4.2.10 Autoevaluación del aprendizaje
+El alumno podrá darse cuenta de sus aprendizajes mediante las siguientes consideraciones en relación con su proyecto del curso.
+Mínimo (6). El alumno produce el Cronograma del proyecto, fi gura que presenta las
+siguientes particularidades:
+Es un diagrama de barras que representa las actividades contra el tiempo y es coherente con la EDT trabajada previamente.
+Medio (8). El alumno entrega el Cronograma del proyecto, diagrama que presenta las
+siguientes características:
+Es un diagrama de barras que representa las actividades contra el tiempo e incluye los
+hitos del proyecto. Es consistente con la EDT trabajada previamente. El alumno sabe explicar con claridad cómo estimó el esfuerzo y la duración de las actividades.
+Máximo (10). El alumno presenta el Cronograma del proyecto, el cual debió trabajarse
+en equipo. El gráfi co tiene las siguientes peculiaridades:
+Es un diagrama de barras que representa las actividades contra el tiempo e incluye los
+hitos del proyecto. Es consistente con la EDT trabajada previamente. El alumno evidencia
+que para realizarlo desarrolló primero el Diagrama de red correspondiente. Sabe explicar
+con claridad cómo estimó el esfuerzo y la duración de las actividades. Los miembros del
+equipo participaron en las estimaciones del trabajo que les correspondieron. El cliente o
+destinatario y el patrocinador verifi caron previamente el gráfi co.

@@ -1,0 +1,52 @@
+18.2 Prueba de los signos
+Las hipótesis nula y alternativa son:
+H1
+H0
+: Mediana  $123
+: Mediana 
+ $123
+Ésta es una prueba de dos colas debido a que la hipótesis alternativa no indica una dirección.
+Es decir, no interesa si la mediana es menor o mayor que $123, sólo que es diferente a $123.
+El estadístico de prueba cumple con las suposiciones binomiales. Es decir:
+1.
+Una observación es mayor o es menor que la mediana propuesta, por lo que sólo hay dos
+resultados posibles.
+2.
+La probabilidad de un éxito permanece constante en 0.50. Es decir,   0.50.
+3.
+Los matrimonios seleccionados como parte de la muestra representan intentos independientes.
+4.
+El número de éxitos se cuenta en un número fijo de intentos. En este caso, se consideran
+100 matrimonios y se cuenta el número de los que gastan más de $123 a la semana.
+El tamaño útil de la muestra es 100, y  es 0.50, por lo que n  100(0.50)  50 y n(1 
+)  100(1  0.50)  50, que son mayores que 5, por lo que se utiliza la distribución normal
+para aproximar la binomial. Es decir, en realidad se emplea la distribución normal estándar
+como el estadístico de prueba. El nivel de significancia es 0.10; por lo tanto, /2  0.10/2 
+0.05 del área se encuentra en cada cola de una distribución normal. Del apéndice B.1, que
+muestra las áreas debajo de una curva normal, los valores críticos son 1.65 y 1.65. La regla
+de decisión es rechazar H0 si z es menor que 1.65 o mayor que 1.65.
+Utilice la fórmula (18-2) para calcular z, debido a que 60 es mayor que n/2 o (100/2  50).
+.501n
+ (60  .5)  .50(100)
+.501100
+ 1.90
+z  (X  .50)  .50n
+Se rechaza la hipótesis nula debido a que el valor calculado de 1.90 es mayor que el valor
+crítico de 1.65. La evidencia de la muestra indica que la cantidad mediana gastada por semana en abarrotes por parejas jóvenes no es $123. El valor p es 0.0574, determinado mediante
+2(0.5000  0.4713). El valor p es menor que el nivel de significancia de 0.10 para esta prueba.
+Autoevaluación 18-3
+Tras recibir los resultados del departamento de investigación del consumidor respecto de la cantidad semanal gastada en abarrotes por parejas jóvenes, el director ejecutivo de Superior Groceries
+se pregunta si las parejas de adultos mayores muestran la misma conducta. En este caso, el director quiere que el departamento de investigación del consumidor investigue si la cantidad mediana
+semanal que gastan por semana los adultos mayores es mayor que $123. Una muestra de 64 parejas de adultos mayores reveló que 42% gasta más de $123 por semana en abarrotes. Utilice un
+nivel de significancia de 0.05.
+Ejercicios
+9.
+De acuerdo con el U.S. Department of Labor, en Estados Unidos el salario mediano de un quiropráctico es de $81 500 al año. Un grupo de graduados recientes considera que esta cantidad es
+muy baja. En una muestra de 205 quiroprácticos recién graduados, 170 iniciaron con un salario de
+más de $81 500, y cinco ganaban un salario de exactamente $81 500.
+a) Formule las hipótesis nula y alternativa.
+b) Formule la regla de decisión. Utilice un nivel de significancia de .05.
+c) Realice los cálculos necesarios e interprete los resultados.
+10. Central Airlines afirma que la mediana del precio de un boleto de ida y vuelta de Chicago a Jackson
+Hole, Wyoming, es de $503. La Association of Travel Agents duda de esta afirmación y sostiene
+que la mediana del precio es menor que $503. Una muestra aleatoria de 400 boletos de ida y vuel-

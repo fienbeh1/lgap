@@ -1,0 +1,88 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+Navega por internet en donde encontrarás ligas a sitios interesantes para que analices diferentes formatos de
+presentación del estado de resultados de compañías públicas y la forma en que utilizan la información contenida
+en dicho estado fi nanciero.
+Procedimiento de cierre contable
+Como se expuso en capítulos anteriores, el ciclo contable se realiza en cuatro procesos básicos:
+• Registro de transacciones.
+• Ajustes.
+• Estados fi nancieros.
+• Cierre.
+Estos procesos se aplican de forma indistinta a empresas de servicios y comercializadoras, sin
+embargo, existen algunas diferencias en el proceso de cierre, las cuales se explican en los párrafos
+siguientes.
+Luego de que se han elaborado los estados fi nancieros, debe realizarse el cierre contable de las
+cuentas de ingresos, gastos y dividendos, partiendo de la balanza de comprobación ajustada; sin embargo, dado que para las empresas comercializadoras existen dos métodos de registro de inventarios:
+periódico y perpetuo, difi ere un poco la forma de elaborar el cierre de las cuentas. Para comprender
+mejor se presenta la siguiente balanza de comprobación ajustada:
+Vidrioclaro, S.A.
+Balanza de comprobación ajustada
+Al 31 de enero de 2014
+Inventario periódico
+Inventario perpetuo
+Cuenta
+Debe
+Haber
+Debe
+Haber
+Bancos
+$35 000
+$35 000
+Clientes
+38 600
+38 600
+Materiales de ofi cina
+12 650
+12 650
+Inventario
+95 300
+102 000
+Seguro pagado por adelantado
+18 250
+18 250
+Terreno
+650 000
+650 000
+Edifi cio
+250 000
+250 000
+Depreciación acumulada del edifi cio
+$23 270
+$23 270
+Mobiliario y equipo
+76 400
+76 400
+Depreciación acumulada mobiliario y equipo
+16 400
+16 400
+Equipo de transporte
+82 900
+82 900
+Depreciación acumulada equipo transporte
+21 200
+21 200
+Proveedores
+28 750
+28 750
+Acreedores diversos
+29 680
+29 680
+ISR por pagar
+12 500
+12 500
+Intereses por pagar
+12 000
+12 000
+Documentos por pagar a largo plazo
+250 000
+250 000
+Capital social
+634 340
+634 340
+Utilidades retenidas
+167 830
+167 830
+Dividendos
+100 000
+100 000
+(continúa)

@@ -1,0 +1,30 @@
+11.4 Comparación de medias poblacionales con desviaciones estándares desconocidas
+Ejemplo
+El personal en un laboratorio de pruebas del consumidor evalúa la absorción de toallas de
+papel. Se desea comparar un conjunto de toallas de una marca con un grupo similar de toallas de otra marca. De cada una de ellas se sumerge una pieza del papel en un tubo con un
+fluido, se deja que el papel escurra en una charola durante dos minutos y después se evalúa
+la cantidad de líquido que el papel absorbió de la charola. Una muestra aleatoria de 9 toallas
+de papel de la primera marca absorbió las cantidades siguientes de líquido en milímetros.
+Una muestra aleatoria independiente de 12 toallas de la otra marca absorbió las cantidades
+siguientes de líquido en milímetros.
+Utilice el nivel de significancia de 0.10 y pruebe si existe una diferencia entre las cantidades
+medias de líquido que absorbieron los dos tipos de toallas.
+Solución
+Para iniciar se supone que las cantidades de líquido absorbido siguen la distribución de probabilidad normal de las toallas de la segunda marca como de las de la primera. No se conocen las desviaciones estándares de las poblaciones, por lo que se empleará la distribución t
+como estadístico de prueba. No parece razonable la suposición de desviaciones estándares de
+las poblaciones iguales. La cantidad de absorción en la primera marca varía de 1 ml a 12 ml.
+En el caso de la segunda, la cantidad de absorción varía de 6 ml a 12 ml. Es decir, existe más
+variación en la cantidad de absorción de la primera marca que de la segunda. Se observa la
+diferencia en la variación en la gráfica de puntos siguiente que se obtuvo con Minitab. Los
+comandos del software para crear una gráfica de puntos en Minitab se dan en la página 135.
+Tienda
+Nombre
+Gráfica de puntos de (Tienda) (Nombre)
+Datos
+Por lo tanto, se decide emplear la distribución t y suponer que las desviaciones estándares de
+las poblaciones no son iguales.
+En el procedimiento de prueba de hipótesis de cinco pasos, el primero es formular las
+hipótesis nula y alternativa. La hipótesis nula es que no hay diferencia en la cantidad media de
+líquido que absorben ambos tipos de toallas. La hipótesis alternativa es que sí hay una diferencia.
+H0: 1  2
+H1: 1  2

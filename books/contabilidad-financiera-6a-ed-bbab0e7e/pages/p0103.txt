@@ -1,0 +1,100 @@
+Capítulo 3 Registro contable
+(continuación)
+Servi-Mant, S.A.
+Nombre: gasto por sueldos y salarios
+Cuenta núm. 5030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+14 D-3
+$55 000
+$55 000
+Saldo antes de ajustes.
+55 000
+Servi-Mant, S.A.
+Nombre: gasto por servicios públicos
+Cuenta núm. 5030-7
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+14 D-3
+$2 900
+$2 900
+Saldo antes de ajustes.
+2 900
+Servi-Mant, S.A.
+Nombre: gasto por mantenimiento
+Cuenta núm. 5030-13
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 22, 2014
+11 D-2
+$1 300
+$1 300
+Saldo antes de ajustes.
+1 300
+Servi-Mant, S.A.
+Nombre: ISR
+Cuenta núm. 5050-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+16 D-2
+$10 500
+$10 500
+Saldo antes de ajustes.
+10 500
+Balanza de comprobación antes de ajustes
+A partir del mayor general se elabora la balanza de comprobación , en la que se vacían los saldos de
+cada una de las cuentas del mayor general y se clasifi can de acuerdo con el rubro al que pertenezcan.
+Siguiendo con el ejemplo anterior se elaborará una balanza de comprobación antes de ajustes para
+Servi-Mant, S.A.
+Servi-Mant, S.A.
+Balanza de comprobación antes de ajustes
+Al 31 de mayo de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$74 800
+1030-1
+Clientes
+100 000
+1040-1
+Materiales de ofi cina
+5 000
+1040-2
+Productos químicos
+63 000
+1060-1
+Renta pagada por anticipado
+50 000
+1070-4
+Equipo de transporte
+270 000
+1070-8
+Mobiliario y equipo de ofi cina
+120 000
+2010-1
+Proveedores
+$68 000
+2010-3
+Acreedores diversos
+162 000
+2030-1
+ISR por pagar
+10 500
+(continúa)

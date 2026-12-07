@@ -1,0 +1,39 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+variable conocida se le llama variable independiente y la que se trata de estimar como desconocida se denomina variable dependiente.
+Existen dos métodos de análisis de estimación de la correlación: de regresión lineal y de
+regresión curvilínea o no lineal. En este capítulo se estudiará la primera, que se clasifica como
+regresión lineal simple.
+Regresión lineal simple
+Se presenta cuando una variable independiente ejerce influencia sobre otra variable dependiente
+en forma directa; este caso se presenta con gran frecuencia en el área de economía. Por ejemplo,
+la ecuación y 5 50x 1 2500 representa los ingresos mensuales de un vendedor de electrodomésticos de una cadena de tiendas del norte del país (y), en donde 2500 representa su salario base (en
+pesos), y la pendiente de la ecuación lineal tiene un valor de 50 y representa el incremento que
+tendrá su salario por cada electrodoméstico (x) que venda.
+En el ejemplo se presenta una relación lineal entre el salario y el número de electrodomésticos
+vendidos, donde el salario del vendedor (y) aumenta al incrementarse el número de electrodomésticos vendidos(x); en otras palabras, su salario será mayor si logra vender más electrodomésticos.
+Objetivos del método de regresión lineal simple
+Determinar la relación de la variable dependiente con la variable independiente.
+Ajustar la serie de puntos a la forma de la línea del mejor ajuste o de regresión.
+A partir de los datos conocidos de una variable, predecir los valores desconocidos de la otra
+variable.
+Matemáticamente, el modelo de regresión lineal simple se expresa como:
+Yi 5 b0 1 b1Xi 1 ei
+(9.1)
+donde:
+b1 5 pendiente de la línea (para la población), cambio esperado en Y por unidad de cambio en
+X, o cantidad media que cambia Y (positiva o negativa) por una unidad de cambio en X.
+b0 5 intersección en Y de la línea y el valor promedio de Y cuando X 5 0.
+ei 5 error aleatorio en Y para cada observación de i que ocurra, o distancia Yi por debajo o
+por arriba de la línea.
+Regresión lineal múltiple
+Este modelo se presenta cuando dos o más variables independientes influyen sobre una variable
+dependiente. A fin de ejemplificar lo anterior se tiene que una empresa vinícola relaciona sus ventas (Y) en función del número de pedidos de los diferentes vinos que produce: vino blanco (x),
+vino rosado (w) y vino tinto (z). Esto puede expresarse mediante la función Y 5 f(x, w, z).
+Estimación mediante la línea recta de regresión
+La línea recta que se utiliza para identificar la tendencia de una serie de datos muestrales es la
+recta de tendencia o recta de mejor ajuste; sin embargo, es importante mencionar que no es necesario que la línea de tendencia tenga que pasar sobre algún punto en particular del diagrama de
+dispersión.
+Para determinar la línea de tendencia, primero se analizan visualmente los puntos graficados,
+después la línea que mejor se ajuste a los puntos cuando en la gráfica estos definen una línea recta
+perfecta; sin embargo, en caso contrario resultaría arbitrario y deficiente trazar la línea a simple
+vista, porque cada analista trazará líneas rectas de acuerdo con su consideración.

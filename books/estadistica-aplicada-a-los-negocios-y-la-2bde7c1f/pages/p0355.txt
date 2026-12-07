@@ -1,0 +1,84 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+das. Es posible aplicar diversos métodos de muestreo, como el muestreo aleatorio simple, sistemático,
+estratificado y por conglomerados.
+Sin que importe el método de muestreo elegido, pocas veces un estadístico de la muestra es igual
+al parámetro poblacional correspondiente. Por ejemplo, la media de una muestra casi nunca es exactamente la misma que la media de la población. La diferencia entre este estadístico muestral y el parámetro poblacional es el error de muestreo.
+En el capítulo 8 se demostró que, al seleccionar todas las muestras posibles de determinado tamaño de una población y calcular la media de estas muestras, el resultado será exactamente igual a la
+media poblacional; también, que la dispersión en la distribución de las medias muestrales es igual a la
+desviación estándar de la población dividida entre la raíz cuadrada del tamaño de la muestra. Este
+resultado recibe el nombre de error estándar de la media. Existe menos dispersión en la distribución de
+las medias muestrales que en las poblacionales. Además, conforme se incrementa el número de observaciones en cada muestra, se reduce la dispersión en la distribución del muestreo.
+El teorema central del límite es el fundamento de la inferencia estadística. Establece que si la
+población de la que se seleccionan las muestras sigue la distribución de probabilidad normal, la distribución de las medias muestrales también seguirá la distribución normal. Si la población no es normal, se aproximará a la distribución de probabilidad normal conforme se incremente el tamaño de la
+muestra.
+En el capítulo 9 se explican los estimadores puntuales y los estimadores por intervalo. Un estimador puntual es un solo valor que se utiliza para calcular un parámetro de la población. Un estimador por
+intervalo es un conjunto de valores en el que se espera que se presente el parámetro de la población.
+Por ejemplo, con base en una muestra, se calcula que el ingreso anual medio de los pintores profesionales de casas de Atlanta, Georgia (la población), es de $45 300. Dicho estimador recibe el nombre de
+estimador puntual. Si establece que la media de la población probablemente se encuentre en el intervalo de $45 200 a $45 400, dicho estimador se denomina estimador por intervalo. Los dos puntos extremos ($45 200 y $ $45 400) son los límites de confianza de la media poblacional. Se describió el
+procedimiento para establecer un intervalo de confianza para medias grandes y pequeñas, así como
+para proporciones muestrales. En este capítulo también se expuso un método para determinar el tamaño necesario de una muestra con base en la dispersión en la población, el nivel de confianza deseado
+y la precisión deseada del estimador o margen de error.
+Glosario
+Distribución muestral de medias de la muestra
+Distribución
+de probabilidad que consta de todas las posibles medias de
+muestras de tamaño determinado seleccionadas de la población.
+Error de muestreo
+Diferencia entre un estadístico muestral y el
+correspondiente parámetro poblacional. Por ejemplo: el ingreso
+medio muestral es de $22 100; la media poblacional es de
+$22 000. El error de muestreo es: $22 100  $ 22 000  $100.
+Este error es atribuible al muestreo, es decir, al azar.
+Estimador de intervalo
+Intervalo donde probablemente se
+localiza un parámetro de población, basado en información de la
+muestra. Ejemplo: de acuerdo con los datos de la muestra, la
+media de la población está en el intervalo entre 1.9 y 2.0 libras.
+Estimador puntual
+Valor único calculado a partir de una muestra para calcular un parámetro poblacional. Por ejemplo: si la
+media de la muestra es de 1 020 psi, éste constituye el mejor
+estimador de la fuerza de tensión media de la población.
+Factor de corrección de una población finita (FCP)
+Cuando
+se lleva a cabo un muestreo sin reemplazo a partir de una población finita, se utiliza un término de corrección para reducir el error
+estándar de la media, de acuerdo con el tamaño relativo de la
+muestra respecto del tamaño de la población. El factor de
+corrección se aplica cuando la muestra constituye más de 5% de
+una población finita.
+Muestra probabilística
+Muestra de elementos o individuos
+elegidos de manera que cada miembro de la población cuente
+con la misma posibilidad de que se le incluya en la muestra.
+Muestreo aleatorio estratificado
+Una población primero se
+divide en subgrupos denominados estratos. Luego se elige una
+muestra de cada estrato. Si, por ejemplo, la población de interés
+consta de todos los estudiantes universitarios, el diseño de la
+muestra puede indicar que formen parte de la muestra 62 estudiantes de primer año, 51 de segundo, 40 de tercero y 39 del último grado.
+Muestreo aleatorio simple
+Esquema de muestreo en el que
+cada miembro de la población posee la misma posibilidad de
+que se le seleccione como parte de la muestra.
+Muestreo aleatorio sistemático
+Si la población se ordena de
+cierta forma, ya sea alfabética, por estatura o en un archivero, se
+selecciona un punto de partida aleatorio; después, cada k-ésimo
+elemento se convierte en miembro de la muestra. Si el diseño de
+una muestra requiere que se entreviste a cada novena familia en
+Main Street comenzando con el 932 de la calle Main, la muestra
+constaría de familias de los números 932, 941, 950 de Main,
+etcétera.
+Muestreo por conglomerados
+Método común para reducir el
+costo del muestreo si la población se encuentra dispersa en un
+área geográfica amplia. El área se divide en pequeñas unidades
+(condados, distritos, manzanas, etc.), denominadas unidades
+primarias. Después se eligen unas cuantas unidades primarias y
+se selecciona una muestra aleatoria de cada una.
+Sesgo
+Posible consecuencia de negar a determinados miembros de la población la oportunidad de ser seleccionados para la
+muestra. Como resultado, la muestra puede no ser representativa de la población.
+Teorema central del límite
+Si el tamaño de la muestra es lo
+bastante grande, la distribución muestral de medias se aproximará a la distribución normal con prescindencia de la forma de la
+población.

@@ -1,0 +1,49 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+Una muestra de 200 observaciones de la primera población indicó que X1 es 170; otra, de 150
+observaciones de la segunda población, reveló que X2 es 110. Utilice el nivel de significancia 0.05
+para probar la hipótesis.
+a) Formule la regla de decisión.
+b) Calcule la proporción conjunta.
+c) Estime el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+Nota: Para resolver los ejercicios siguientes utilice el procedimiento de prueba de hipótesis de cinco
+pasos.
+9.
+La familia Damon posee un viñedo grande en el oeste de Nueva York a orillas de lago Erie. Los
+viñedos deben fumigarse al inicio de la temporada de cultivo para protegerlos contra diversos
+insectos y enfermedades. Dos nuevos insecticidas acaban de salir al mercado: Pernod 5 y Action.
+Para probar su eficacia, se seleccionaron tres hileras y se fumigaron con Pernod 5, y otras tres se
+fumigaron con Action. Cuando las uvas maduraron, se revisaron 400 vides tratadas con Pernod 5
+para saber si no estaban infectadas. De igual forma, se revisó una muestra de 400 vides fumigadas con Action. Los resultados son:
+Número de
+vides revisadas
+Número de
+Insecticida
+(tamaño de la muestra)
+vides infectadas
+Pernod 5
+Action
+Con un nivel de significancia de 0.05, ¿se puede concluir que existe una diferencia entre la proporción de vides infectadas empleando Pernod 5 en comparación con las fumigadas con Action?
+10. GfK Custom Research North America realizó encuestas idénticas en un intervalo de cinco años.
+Una pregunta para las mujeres fue: “¿La mayoría de los hombres son amables, gentiles y considerados?” La primera encuesta reveló que, de las 3 000 mujeres encuestadas, 2 010 dijeron que
+sí. La última encuesta reveló que 1 530 de las 3 000 mujeres a las cuales se les formuló la pregunta pensaban que los hombres eran amables, gentiles y considerados. Con un nivel de significancia de 0.05, ¿se puede concluir que las mujeres consideran que los hombres son menos amables,
+gentiles y considerados en la última encuesta en comparación con la primera?
+11. A una muestra nacional de republicanos y demócratas influyentes se les preguntó, como parte de
+una encuesta muy amplia, si estaban en favor de relajar las normas ambientales para que se pudiera quemar carbón con alto contenido de azufre en las plantas eléctricas. Los resultados fueron:
+Republicanos
+Demócratas
+Número en la muestra
+1 000
+Número en favor
+Con un nivel de significancia 0.02, ¿puede concluir que hay una proporción mayor de demócratas
+en favor de relajar las normas? Determine el valor p.
+12. El departamento de investigación de la oficina matriz de la New Hampshire Insurance realiza investigaciones continuas sobre las causas de accidentes automovilísticos, las características de los
+conductores, etc. Una muestra aleatoria de 400 pólizas de personas solteras reveló que 120 habían protagonizado al menos un accidente en el periodo anterior de tres años. De forma similar,
+una muestra de 600 pólizas de personas casadas reveló que 150 habían estado involucradas en
+al menos un accidente. Con un nivel de significancia de 0.05, ¿hay una diferencia significativa entre
+las proporciones de personas solteras y casadas involucradas en un accidente durante un periodo de tres años? Determine el valor p.
+11.4 Comparación de medias poblacionales
+con desviaciones estándares desconocidas
+En las dos secciones anteriores se describieron las condiciones en que la distribución normal
+estándar, es decir, z, se empleó como el estadístico de prueba. En un caso se trabajó con una
+variable (cálculo de la media) y en el segundo con un atributo (cálculo de una proporción). En

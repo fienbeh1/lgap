@@ -1,0 +1,26 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+d) A continuación se muestran el cálculo de las probabilidades del comportamiento de los salarios mínimos (figura 4.10) y la gráfica de distribución de probabilidades (figura 4.11).
+F
+Figura 4.10
+0.2000
+0.1600
+0.1200
+Probabilidad
+0.0800
+0.0400
+0.0000
+Número exacto de salarios mínimos
+F
+Figura 4.11 Gráfica de distribución de probabilidades de Poisson para los salarios
+mínimos por mes.
+Media y varianza de una distribución de probabilidad de Poisson
+Con base en la definición de la distribución de probabilidades de Poisson se establece que la media
+o valor esperado es igual que l (lambda).
+E(x) 5 l
+(4.8)
+La varianza para esta distribución de probabilidad también es igual que l.
+s2 5 l
+(4.9)
+Y la desviación estándar para esta distribución de probabilidad es igual que:
+s5
+l

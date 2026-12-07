@@ -1,0 +1,22 @@
+Planifi cación del proyecto 191
+Recursos
+Describa cómo se manejarán cada uno de los siguientes aspectos de la administración de la calidad.
+Aseguramiento de calidad (durante la ejecución del proyecto)
+Control de calidad (durante el seguimiento y control)
+Mejoramiento de la calidad
+4.4.7 Referencias a temas avanzados
+Guía de los fundamentos de la dirección de proyectos, PMI, cap. 8.
+Project Management Handbook of Checklists, Mark J. Hiltz y P. Enge, MarkCheck Publishing, Ontario, Canadá.
+The PMI Compendium of Project Management Practices, PMI, 2003.
+Software Engineering Project Management (SEPM), Richard H. Thayer, IEEE, Computer Society, 2a. ed.
+PMI, A Guide to the Project Management Body of Knowledge (PMBOK), PMI Standards Committee, Newtown Square, PA, EUA, 2004.
+IEEE Std 830-1998, IEEE Guide to Software Requirements Specifi cations.
+IEEE Std 730-1998, Standard for Software Quality Assurance Plans.
+ISO 9004-2 1991, Service Standard Guidelines.
+ISO/IEC 9126-1, Software Engineering-Product Quality.
+ISO 10006:2003, Quality Management Systems-Guidelines for Quality Management in
+Projects.
+Software Engineering Project Management, Richard H. Thayer, IEEE, Computer Society.
+4.4.8 Referencias a páginas Web
+Listas de verifi cación en el área de proyectos: http://www.markcheck.com/products.html
+Estándares para la industria: http://www.iso.org

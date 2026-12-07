@@ -1,0 +1,80 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+3.1 Introducción
+OA1 Explicar el concepto de
+tendencia central.
+En el capítulo 2 iniciamos el estudio de la estadística descriptiva. Para transformar un cúmulo
+de datos en bruto en algo con significado, organizamos los datos cuantitativos en una distribución de frecuencias y después representamos los resultados en una gráfica de barras. De
+manera similar organizamos los datos cuantitativos en una distribución de frecuencias y los
+presentamos gráficamente en un histograma. Aprendimos otras técnicas para graficar, como
+las gráficas de pastel para representar datos cualitativos, y polígonos de frecuencias para
+representar datos cuantitativos.
+En este capítulo se presentan dos formas numéricas de describir datos cuantitativos: las
+medidas de ubicación y las medidas de dispersión. A las medidas de ubicación a menudo
+se les llama promedios. El propósito de una medida de ubicación consiste en señalar el centro de un conjunto de valores. Usted está familiarizado
+con el concepto de promedio, medida de ubicación que
+muestra el valor central de los datos. Los promedios
+aparecen a diario en televisión, en el periódico y otras
+publicaciones. He aquí algunos ejemplos:
+Estadística en acción
+¿Se ha topado alguna vez
+con un estadounidense
+promedio? Pues bien, se
+llama Robert (nivel nominal de la medición); tiene
+31 años (nivel de razón);
+mide 1.77 metros (otro
+nivel de razón de la
+medición); pesa 78 kilogramos; calza del 9
+; su
+cintura mide 85 cm de
+diámetro y viste trajes
+talla 40. Además, el hombre promedio come 1.8
+kg de papas fritas; mira
+2 567 horas el televisor y
+se come 11.77 kg de plátanos al año, además de
+que duerme 7.7 horas
+cada noche.
+• La casa promedio en Estados Unidos cambia de
+dueño cada 11.8 años.
+• Un estadounidense recibe un promedio de 568 piezas de correspondencia cada año.
+• El hogar estadounidense promedio tiene más televisores que personas. Hay 2.73 televisores y 2.55
+personas en el hogar típico.
+• La pareja estadounidense promedio gasta 20 398
+dólares en su boda, mientras que su presupuesto es
+50% menor. Esta cifra no incluye el costo de la luna
+de miel ni del anillo de compromiso.
+• El precio promedio de un boleto de teatro en Estados Unidos es de 7.50 dólares, según la Asociación
+Nacional de Propietarios de Teatros.
+½
+Si sólo toma en cuenta las medidas de ubicación de un conjunto de datos o si compara
+varios conjuntos de datos utilizando valores centrales, llegará a una conclusión incorrecta.
+Además de las medidas de ubicación, debe tomar en consideración la dispersión —denominada con frecuencia variación o propagación— de los datos. Por ejemplo, suponga que el
+ingreso anual promedio de los ejecutivos de compañías relacionadas con internet es de
+$80 000, igual que el ingreso promedio de ejecutivos de compañías farmacéuticas. Si sólo
+atiende a los ingresos promedio, podría concluir, equivocadamente, que las dos distribuciones
+de salarios son idénticas o casi idénticas. Un vistazo a los rangos salariales indica que esta
+conclusión no es correcta. Los salarios de los ejecutivos de las empresas de internet oscilan
+entre $70 000 y $90 000; en cambio, los salarios de los ejecutivos de marketing de la industria farmacéutica van de $40 000 a $120 000. Por consiguiente, aunque los salarios promedios
+son los mismos en las dos industrias, hay más propagación o dispersión en los que perciben
+los ejecutivos de la industria farmacéutica. Para describir la dispersión considere el rango, la
+desviación media, la varianza y la desviación estándar.
+La estadounidense promedio mide 1.64 metros
+de estatura y pesa 64 kg,
+mientras que la modelo
+estadounidense promedio
+mide 1.65 metros y pesa
+53 kg. Un día cualquiera,
+casi la mitad de las mujeres en Estados Unidos
+está a dieta. Idolatrada en
+la década de los cincuenta, Marilyn Monroe se
+consideraría con sobrepeso según los estándares de
+hoy. Usaba vestidos de las
+tallas 14 a la 18, y era
+una mujer saludable y
+atractiva.
+En principio se explican las medidas de ubicación. No existe una única medida de dispersión; de hecho, existen varias. Consideraremos cinco: la media aritmética, la media ponderada, la mediana, la moda y la media geométrica. La media aritmética es la medida de ubicación
+que más se utiliza y que se publica con mayor frecuencia, por lo cual se le considerará como
+parámetro para una población y como estadístico para las muestras.
+3.2 La media poblacional
+Muchos estudios incluyen todos los valores que hay en una población. Por ejemplo, la tienda
+de menudeo Reynolds Road, de Carpets by Otto, tiene 12 empleados. El monto promedio de
+comisiones que ganaron el mes pasado fue de $1 345. Éste es el valor poblacional, puesto

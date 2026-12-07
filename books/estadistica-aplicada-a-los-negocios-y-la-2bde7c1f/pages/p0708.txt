@@ -1,0 +1,61 @@
+18.2 Prueba de los signos
+El símbolo  es la proporción de la población con una característica particular. Si no se rechaza la hipótesis nula, se indica que el programa de capacitación
+no produjo ningún cambio en el nivel de competencia o que la competencia en
+realidad disminuyó. Si se rechaza la hipótesis nula, se indica que la competencia
+de los gerentes aumentó como resultado del programa de capacitación.
+El estadístico de prueba sigue la distribución de probabilidad binomial. Es
+apropiado debido a que la prueba de los signos cumple con todas las suposiciones binomiales, que son las siguientes:
+Estadística en acción
+1.
+Sólo hay dos resultados: “éxito” o “fracaso”. Un gerente o aumentó sus
+conocimientos (éxito) o no.
+2.
+Por cada intento, se supone que la probabilidad de éxito es 0.50. Así, la probabilidad de un éxito es la misma en todos los intentos (en este caso, los
+gerentes).
+3.
+El número total de intentos es fijo (15 en este experimento).
+4.
+Cada intento es independiente. Eso significa, por ejemplo, que el desempeño de Arthur Seiple en el curso de tres meses no se relaciona con el desempeño de Sandy Gumpp.
+Paso 2: Seleccione un nivel de significancia. Elija un nivel de 0.10.
+Paso 3: Decida sobre el estadístico de prueba. Es el número de signos más que resulten del experimento.
+Paso 4: Formule una regla de decisión. En el curso de capacitación se inscribieron 15
+Una investigación reciente aplicada a estudiantes
+universitarios de la
+University of Michigan
+reveló que los alumnos
+con los peores registros
+de asistencia suelen obtener las calificaciones más
+bajas. ¿Le sorprende? Los
+estudiantes que se ausentan menos de 10% del
+tiempo suelen obtener
+una calificación de 9 o
+mejor. El mismo estudio
+determinó que los estudiantes que se sientan al
+frente de la clase obtienen calificaciones mayores que quienes se
+sientan en la parte posterior.
+gerentes, pero el nivel de conocimientos de Andy Love no mostró aumento ni
+reducción. (Consulte la tabla 18-1.) Por lo tanto, se eliminó del estudio debido a
+que no se pudo incluir en ningún grupo, entonces n  14. A partir de la tabla de
+distribución de probabilidad binomial del apéndice B.9, para una n de 14 y una
+probabilidad de 0.50, se presenta la distribución de probabilidad binomial en la
+tabla 18-2. El número de éxitos aparece en la columna 1, las probabilidades de
+éxito en la columna 2, y las probabilidades acumuladas en la 3. Para llegar a las
+probabilidades acumuladas, sume las probabilidades de éxito de la columna 2
+desde la parte inferior. Con fines de ilustración, para obtener la probabilidad acumulada de 11 o más éxitos, sume 0.000  0.001  0.006  0.022  0.029.
+Ésta es una prueba de una cola debido a que la hipótesis alternativa proporciona una dirección. La desigualdad () apunta hacia la derecha. Por lo tanto, la
+región de rechazo está en la cola superior o derecha. Si el signo de desigualdad
+apuntara hacia la cola izquierda (), la región de rechazo estaría en la cola inferior o izquierda. Si ése fuera el caso, sumaría las probabilidades de la columna 2
+hacia abajo para obtener las probabilidades acumuladas en la columna 3.
+Recuerde que se seleccionó el nivel de significancia de 0.10. Para llegar a la
+regla de decisión para este problema, se recurre a las probabilidades acumuladas en la tabla 18-2, columna 3. Se lee de abajo hacia arriba hasta llegar a la probabilidad acumulada más cercana, pero sin exceder el nivel de significancia
+(0.10). Esa probabilidad acumulada es 0.090. El número de éxitos (signos más)
+que corresponde a 0.090 en la columna 1 es 10. Por lo tanto, la regla de decisión
+es: si el número de signos más en la muestra es 10 o mayor, se rechaza la hipótesis nula y se acepta la hipótesis alternativa.
+Para repasar: se suman las probabilidades de abajo hacia arriba porque la
+dirección de la desigualdad () es hacia la derecha, lo que indica que la región
+de rechazo está en la cola superior. Si el número de signos más en la muestra es
+10 o mayor, se rechaza la hipótesis nula; de lo contrario, no se rechaza H0. La
+representación de la región de rechazo aparece en la gráfica 18-1.
+¿Qué procedimiento se sigue en el caso de una prueba de dos colas? Se combinan (suman) las probabilidades de éxito en las dos colas hasta estar lo más
+cerca posible del nivel de significancia deseado (	) sin sobrepasarlo. En este
+ejemplo, es 0.10. La probabilidad de 3 o menos éxitos es 0.029, determinada

@@ -1,0 +1,60 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Se desea calcular la probabilidad de que 4 de los 5 miembros del comité sean sindicalizados. Al sustituir estos valores en la fórmula (6-6), se obtiene:
+P(4)
+(40C4)(50
+40C5
+4)
+(91 390)(10)
+2 118 760
+.431
+50C5
+Por consiguiente, la probabilidad de elegir al azar a 5 trabajadores de ensamblado de los 50
+trabajadores y encontrar que 4 de 5 son sindicalizados es de 0.431.
+La tabla 6-4 muestra las probabilidades hipergeométricas de encontrar 0, 1, 2, 3, 4 y 5
+empleados sindicalizados en el comité.
+TABLA 6-4 Probabilidades hipergeométricas (n  5, N  50 y S  40) del número de empleados
+sindicalizados en el comité
+Miembros de un sindicato
+Probabilidad
+.000
+.004
+.044
+.210
+.431
+.311
+1.000
+Con el fin de comparar las dos distribuciones de probabilidad, la tabla 6-5 muestra las probabilidades hipergeométricas y binomiales del ejemplo de Play Time Toys, Inc. Como 40 de los
+50 empleados del departamento de ensamblado están sindicalizados, establecemos que  
+0.80 para la distribución binomial. Las probabilidades binomiales de la tabla 6-5 provienen de
+la distribución binomial con n  5 y   0.80.
+TABLA 6-5 Probabilidades hipergeométrica y binomial del departamento de ensamble
+de PlayTime Toys, Inc.
+Número de miembros
+Probabilidad
+Probabilidad binomial
+sindicalizados en el comité
+hipergeométrica, P(x)
+(n  5 y   0.80)
+.000
+.000
+.004
+.006
+.044
+.051
+.210
+.205
+.431
+.410
+.311
+.328
+1.000
+1.000
+Cuando no es posible satisfacer alguno de los requisitos binomiales de una probabilidad
+constante de éxito, se debe recurrir a la distribución de probabilidad hipergeométrica. No obstante, según lo indica la tabla 6-5, es posible, en ciertas condiciones, emplear los resultados
+de la distribución binomial para calcular la distribución hipergeométrica. Esto conduce a la
+siguiente regla empírica:
+Si los elementos seleccionados no se regresan a la población, se puede aplicar la distribución binomial para calcular la distribución hipergeométrica cuando n < 0.05N. Es
+decir, basta la distribución binomial si el tamaño de la muestra es menor que 5% de la
+población.
+En Excel es posible generar una distribución hipergeométrica. Observe la captura de pantalla a la izquierda. En la sección Comandos de Software en la página 219 al final del capítulo
+se incluyen los pasos pertinentes.

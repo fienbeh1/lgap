@@ -1,0 +1,71 @@
+Capítulo 7 Efectivo e inversiones temporales
+• Cálculo de la parte proporcional de la inversión temporal en instrumentos gubernamentales Y que
+se venderán:
+$9.8280 Costo unitario inicial
+× 50 800 títulos Número de títulos gubernamentales Y a vender
+$499 262.40
+Inversión inicial
+• Cálculo del efectivo recibido por la venta de 50 800 títulos Y:
+$9.8540 Precio del instrumento Y
+× 50 800 títulos Número de títulos gubernamentales Y a vender
+$500 583.20
+– 0.4% Comisión
+$498 580.87
+Asiento de diario de la venta de los instrumentos Y:
+Fecha
+Detalle
+Debe
+Haber
+Junio 15, 2014
+Bancos
+$498 580.87
+Otros gastos
+681.53
+Inversiones temporales
+$499 262.40
+Para registrar la venta de 50 800 títulos gubernamentales y la pérdida correspondiente.
+Normalmente, la adquisición de instrumentos gubernamentales no genera una pérdida en el momento de su venta. Un caso excepcional sería la necesidad de vender dichos instrumentos unos días
+después de la inversión, de manera que no se recuperara el costo de su adquisición, en cuyo caso el gasto
+se debería reconocer en la cuenta de otros gastos.
+Normas de información fi nanciera
+aplicables a inversiones temporales
+Al igual que el efectivo, la partida de inversiones temporales también se reconoce en las Normas Internacionales de Información Financiera (NIIF) y en la normatividad de los países que todavía mantienen
+la propia. A continuación se presenta el siguiente cuadro:
+Normas Internacionales
+de Información Financiera
+Normas Mexicanas
+de Información Financiera
+Normas
+NIC 32 Instrumentos fi nancieros : presentación e
+información a revelar.
+Boletín C-1 Efectivo y sus equivalentes.
+Concepto
+Las inversiones corrientes, también conocidas
+como equivalentes al efectivo, son inversiones
+a corto plazo de gran liquidez fácilmente convertibles en importes determinados de efectivo,
+estando sujetas a un riesgo no signifi cativo de
+cambios en su valor.
+Las inversiones temporales (también denominadas inversiones disponibles a la vista) están
+representadas por valores negociables o por
+cualquier otro instrumento de inversión, convertibles en efectivo en el corto plazo y tienen por
+objeto obtener un rendimiento hasta el momento en que estos instrumentos sean utilizados por
+la entidad.
+Reglas
+aplicables
+I. Las inversiones clasifi cadas como activos
+I. Las inversiones en valores negociables se
+corrientes deben llevarse en el balance
+general a su valor razonable (valor de
+mercado).
+valuarán a su valor razonable (valor de
+mercado).
+II. Los equivalentes al efectivo se tienen para
+II. Por ser un activo a corto plazo, deberá
+clasifi carse dentro de los activos circulantes
+en el balance general, después del renglón
+de efectivo.
+cumplir los compromisos de pago a corto
+plazo y son aquellos que fácilmente se
+convierten al efectivo y están sujetos a un
+riesgo insignifi cante de cambio de valor.
+(continúa)

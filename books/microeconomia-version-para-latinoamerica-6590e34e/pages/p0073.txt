@@ -1,0 +1,92 @@
+◆Uso eficiente de los recursos
+Hemos visto que en cada punto ubicado sobre la FPP se
+logra una producción eficiente. Pero, ¿cuál punto es el
+mejor? La respuesta es el punto en el que los bienes y
+servicios que se producen proporcionan el mayor
+beneficio posible. Cuando los bienes y servicios se
+producen al menor costo posible y en las cantidades que
+proporcionan el mayor beneficio posible, hemos logrado
+la eficiencia en la asignación.
+Las preguntas que planteamos en el capítulo 1 al
+revisar los cinco grandes temas son interrogantes acerca
+de la eficiencia en la asignación. Para responder estas
+preguntas, hay que encontrar una manera de medir y
+comparar costos y beneficios.
+La FPP y el costo marginal
+El costo marginal de un bien es el costo de oportunidad
+de producir una unidad más del mismo. Calculamos
+el costo marginal a partir de la pendiente de la FPP.
+A medida que aumenta la cantidad de pizzas producidas,
+la pendiente de la FPP se vuelve más inclinada y el costo
+marginal de una pizza aumenta. La figura 2.2 ilustra el
+cálculo del costo marginal de una pizza.
+Empecemos por calcular el costo de oportunidad de
+la pizza en bloques de un millón de pizzas. El primer
+millón de pizzas cuesta un millón de latas de refresco
+de cola, el segundo millón de pizzas cuesta 2 millones de
+latas de refresco de cola, el tercer millón de pizzas cuesta
+3 millones de latas de refresco de cola, etcétera. Las
+barras de la gráfica (a) ilustran estos cálculos.
+Las barras de la gráfica (b) muestran el costo de una
+pizza promedio en cada uno de los bloques de un
+millón de pizzas. Nos enfocaremos en el tercer millón
+de pizzas, es decir, el paso de C a D en la gráfica (a). En
+este intervalo, puesto que el millón de pizzas cuesta 3
+millones de latas de refresco de cola, una de estas pizzas
+cuesta en promedio 3 latas de refresco de cola, que
+corresponde a la altura de la barra de la gráfica (b).
+A continuación, calculemos el costo de oportunidad de cada pizza adicional, es decir, el costo marginal
+de una pizza. El costo marginal de una pizza aumenta
+a medida que la cantidad de pizzas producidas se
+incrementa. El costo marginal en el punto C es
+menor que en el punto D. En el intervalo de C a D,
+el costo marginal de una pizza es en promedio de
+3 latas de refresco de cola, pero equivale exactamente
+a 3 latas de refresco de cola sólo en la mitad del
+intervalo entre C y D.
+El punto rojo de la gráfica (b) indica que, cuando
+se producen 2.5 millones de pizzas, el costo marginal
+de una pizza es de 3 latas de refresco de cola. Cada
+punto negro de la gráfica (b) se interpreta de la misma
+manera. La curva roja con la leyenda CM que pasa a
+través de estos puntos es la curva de costo marginal.
+Muestra el costo marginal de una pizza, en cada
+cantidad de pizzas, a medida que nos movemos a lo
+largo de la FPP.
+Uso eficiente de los recursos
+FIGURA 2.2
+La FPP y el costo marginal
+Refrescos de cola (millones de latas)
+Un costo de
+oportunidad
+creciente de
+una pizza ...
+A
+B
+C
+D
+E
+F
+2.5
+Pizzas (millones)
+(a) La FPP y el costo de oportunidad
+Costo marginal (latas de refresco de cola por pizza)
+CM
+... significa un costo
+marginal creciente
+de una pizza
+2.5
+Pizzas (millones)
+(b) Costo marginal
+El costo marginal se calcula a partir de la pendiente
+de la FPP. Conforme la cantidad de pizzas producidas
+aumenta, la FPP se vuelve más inclinada y el costo
+marginal de una pizza se incrementa. Las barras de la
+gráfica (a) muestran el costo de oportunidad de la pizza
+en bloques de un millón de pizzas. Las barras de la
+gráfica (b) muestran el costo de una pizza promedio en
+cada uno de los bloques de un millón. La curva roja,
+CM, muestra el costo marginal de una pizza en cada
+punto a lo largo de la FPP. Esta curva pasa a través del
+centro de cada barra de la gráfica (b).
+animación

@@ -1,0 +1,78 @@
+Solución
+Se despeja a1 de la ecuación (4.5):
+=
+−
+−
+a
+S
+r
+r
+(1
+)
+n
+n
+Sustituyendo los datos, se obtiene
+=
+−
+−
+=
+−
+=
+a
+(1 968.75)(1
+0.5)
+(0.5)
+984.375
+0.015625
+1 000
+■
+Ejemplo 4.16
+Antonio acaba de ser contratado con un salario anual de $172 200. Si la empresa le
+prometió aumentos anuales del 8% durante 5 años, calcule cuál será el salario de
+Antonio al final de los aumentos.
+Solución
+El sueldo en el año uno es de $172 200.
+El sueldo en el año dos será un 8% más alto, esto es:
+172 200  (0.08) (172 200)  172 200 (1.08)  185 976
+En el año tres se tendrá un sueldo que es el 8% más alto que el del año pasado, esto es:
+185 976  (0.08) (185 976)  185 976 (1.08)  200 854.08
+Como se puede observar, los sueldos forman una sucesión geométrica cuya razón
+común es 1.08; por lo tanto, en el año seis Antonio tendrá un sueldo de
+a
+(172 200)(1.08
+)
+(172 200)(1.06 )
+253 018.29
+6-1
+■
+La ecuación (4.5) es utilizada para obtener la suma de los primeros n términos de
+una sucesión geométrica. Sin embargo, existen problemas cuya solución viene dada
+por una suma con un número infinito de términos que forman una sucesión geométrica. En este caso, surge la pregunta: ¿Es posible sumar un número infinito de términos? La respuesta es: no. Entonces, ¿qué significa una suma con un número infinito
+de términos? Una suma infinita de términos, si existe, es un valor al cual se acerca o
+tiende la suma a medida que el número de términos que se están sumando se hace
+cada vez más y más grande; es decir, la suma infinita es el límite de la sucesión de
+sumas parciales cuando n tiende a infinito. Así, en el ejemplo 4.17 se demostrará que
+la suma infinita
+
+
+
+
+
+
+
+…
+tiende como resultado al número 2. En la siguiente sucesión de sumas parciales se observa que, a medida que los términos de la sucesión geométrica 1, 1
+2 , 1
+4 , 1
+8 , 1
+16 , 1
+32 , 1
+64 , …
+se suman uno a uno, la suma parece que se aproxima al 2:
+S
+=
++
+=
+S
+1.5
+Matemáticas financieras

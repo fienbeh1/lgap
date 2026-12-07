@@ -1,0 +1,63 @@
+242 Administración de proyectos
+4.8.5 Herramientas de software
+TIPO DE
+PRODUCTO/REFERENCIA
+LICENCIA
+KPlan
+www.koffi ce.org/kplato
+TaskJuggler
+No incluye administración de
+adquisiciones.
+www.taskjuggler.org
+De
+escritorio
+GANTT Project
+www.ganttproject.biz
+Código abierto
+Open Workbench
+Ofrece defi nición de recursos de tipo
+equipamiento, materiales y otros; permite
+asignar recursos a tareas.
+www.openworkbench.org
+dotProject
+Los elementos a adquirir se deben agregar
+como los demás recursos del proyecto.
+www.dotproject.net
+Project.net
+Los elementos a adquirir se deben agregar
+como los demás recursos del proyecto;
+permite nivelación de recursos materiales.
+Web
+www.project.net
+ProjectPier
+Los elementos a adquirir se deben agregar
+como los demás recursos del proyecto.
+www.projectpier.org
+Primavera Contract Manager
+Administra contratos, compromisos y cambios para el control del proyecto; permite
+registrar y hacer seguimiento de las adquisiciones y de los elementos que componen
+la adquisición (materiales, equipo, mano
+de obra); permite crear y hacer seguimiento de licitaciones.
+www.primavera.com
+De
+escritorio
+Microsoft Project
+Los elementos a adquirir se deben agregar
+como los demás recursos del proyecto;
+permite nivelación de recursos materiales
+y diseñar gráfi cos de uso de recursos y de
+asignación, así como reportes de recursos.
+Comercial
+www.offi ce.microsoft.com
+Omniplan
+Permite defi nir recursos materiales, de
+equipamiento y grupos, así como estimados
+de costos.
+www.omnigroup.com/applications
+Web
+@task
+No cuenta con un proceso completo de
+administración de adquisiciones; puede
+manejar defi nición de recursos humanos y
+materiales, y relacionarlos con tareas.
+www.attask.com

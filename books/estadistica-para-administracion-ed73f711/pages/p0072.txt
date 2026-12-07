@@ -1,0 +1,58 @@
+Capítulo 1 Estadística descriptiva Parte 1
+apilan. En el ejemplo, en los procesos de votación del Pleno de la Corte, los ministros emitieron
+230 votos particulares, concurrentes, minoritarios o adhesiones en la resolución de los asuntos
+revisados. De esos 230 votos, 130 fueron formulados por los ministros el día de la discusión y resolución, es decir, constituyen votos particulares, concurrentes o minoritarios. Los 100 votos restantes corresponden a las adhesiones, que los ministros hicieron al conocer el voto particular,
+concurrente o minoritario de sus pares. El ministro con el mayor número de votos de este tipo
+cuenta con 51, de los cuales 20 son particulares, concurrentes o minoritarios, y 31 se tratan de
+adhesiones a los votos de sus colegas. El segundo ministro con más votos de esta índole tiene 49;
+de estos formulados (particulares, concurrentes o minoritarios) cuatro son adhesiones. Por otro
+lado, dos ministros de la Suprema Corte cuentan con tres votos cada uno con dos formulados y
+una adhesión, respectivamente.
+Gráfica de sectores
+Este tipo de gráfica recibe también el nombre de gráfica circular o gráfica de pastel y se utiliza para
+mostrar la relación que hay entre los componentes de un todo, es decir, la proporción. Cada uno
+de los sectores del círculo representa una parte de un agregado o de un total.
+En la construcción de estos gráficos, el analista deberá contar con la proporción o el porcentaje de cada una de las partes del todo y multiplicarla por 360° o 3.6°, respectivamente; por ejemplo, ¿a cuánto equivale en grados una proporción de 0.55 en la gráfica circular? La respuesta es:
+0.55 3 360 5 198°. Si se considera un dato de 25%, entonces este equivale a 90°.
+Como ejemplo en la construcción de un gráfico de sectores se utilizarán los datos del cuadro
+estadístico 1.41, el cual contiene información de la exportación de automóviles por plantas armadoras establecidas en la República Mexicana, de los años 2000, 2005 y el primer semestre de 2006
+(hasta junio).
+C
+Cuadro 1.41 Producción mexicana de automóviles para exportación (unidades)
+Compañía
+20061
+Daimler-Chrysler
+371 516
+340 265
+174 566
+Ford
+234 751
+107 083
+159 445
+General Motors
+325 422
+333 225
+199 638
+Honda
+7 277
+14 587
+8 545
+Nissan
+153 978
+155 190
+91 295
+Volskwagen
+340 054
+242 496
+148 225
+Total
+1 432 998
+1 192 846
+781 714
+Nota: 1 Acumulado a junio de 2006. México obtuvo la máxima producción a nivel mundial en este semestre.
+Fuente: Asociación Mexicana de la industria automotriz, publicado en la revista Ejecutivos de finanzas el poder de los negocios, núm.
+45, 2006, p. 42.
+El gráfico de sectores 20 (figura 1.38) muestra la participación de cada planta armadora en las
+exportaciones de automóviles para el periodo enero-diciembre de 2005.
+También pueden elaborarse gráficos similares con los datos del año 2000 y del primer semestre
+de 2006.

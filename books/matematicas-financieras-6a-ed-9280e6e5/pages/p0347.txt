@@ -1,0 +1,16 @@
+Al cerrar el paréntesis y presionar la tecla ENTER, el resultado se muestra en la
+celda seleccionada. Vea la figura 7.16.
+Figura 7.16
+■
+Ejemplo 2
+¿En cuánto tiempo se acumulan $35 000 mediante depósitos quincenales anticipados de $1859 si se invierten en una cuenta de ahorros que paga 11.3% capitalizable
+cada quincena?
+Solución
+Se utiliza la función NPER. Vea la figura 7.17.
+Figura 7.17
+■
+Al hacer clic en Aceptar, el resultado se copia en la celda activa, A1. Figura 7.18.
+Figura 7.18
+■
+El monto deseado se tiene después de 18 quincenas.
+Matemáticas financieras

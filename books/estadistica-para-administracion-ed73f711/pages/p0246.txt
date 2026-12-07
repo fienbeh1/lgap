@@ -1,0 +1,30 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Como puede observarse, no hay una distribución de probabilidad única, pues la que está en las
+gráficas anteriores es producto de los datos del ejemplo 7, por lo que otros problemas que puedan
+modelarse mediante esta distribución tendrán sus propias curvas normales; es decir, la distribución de probabilidad normal está formada por una familia de estas curvas. Cada problema que
+pueda modelarse mediante esta distribución de probabilidad tendrá su propia curva normal,
+como se muestra en las figuras 5.7 y 5.8.
+Planta de Guadalajara
+Planta de Cuernavaca
+Planta de Puebla
+F
+Figura 5.7
+Media 5 90.77
+Media 5 62.4
+Media 5 22.69
+F
+Figura 5.8 Familia de curvas normales con diferente media.
+Distribución normal
+La expresión matemática que representa una función de densidad de probabilidad de una normal
+se denota por el símbolo f (X) en la forma siguiente:
+2m
+s
+(
+)
+0.5[(
+)/
+]2
+f X
+e
+X
+ps

@@ -1,0 +1,106 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+82. El Derby de Kentucky se celebra el primer sábado de mayo en Churchill Downs, en Louisville,
+Kentucky. La pista mide una milla y cuarto. La tabla muestra los ganadores desde 1990, su margen de victoria, el tiempo ganador y la ganancia sobre una apuesta de 2 dólares.
+Margen de ganancia
+Tiempo ganador
+Ganancia sobre
+Año
+Ganador
+(longitudes)
+(minutos)
+apuesta de 2 dls.
+Unbridled
+3.5
+2.03333
+10.80
+Strike the Gold
+1.75
+2.05000
+4.80
+Lil E. Tee
+2.05000
+16.80
+Sea Hero
+2.5
+2.04000
+12.90
+Go For Gin
+2.06000
+9.10
+Thunder Gulch
+2.25
+2.02000
+24.50
+Grindstone
+nariz
+2.01667
+5.90
+Silver Charm
+cabeza
+2.04000
+4.00
+Real Quiet
+0.5
+2.03667
+8.40
+Charismatic
+cuello
+2.05333
+31.30
+Fusaichi Pegasus
+1.5
+2.02000
+2.30
+Monarchos
+4.75
+1.99950
+10.50
+War Emblem
+2.01883
+20.50
+Funny Cide
+1.75
+2.01983
+12.80
+Smarty Jones
+2.75
+2.06767
+4.10
+Giacomo
+0.5
+2.04583
+50.30
+Barbaro
+6.5
+2.02267
+6.10
+Street Sense
+2.25
+2.03617
+4.90
+Big Brown
+4.75
+2.03033
+6.80
+Mine That Bird
+6.75
+2.04433
+103.20
+Super Saver
+2.50
+2.07417
+18.00
+a) Determine la media y la mediana de las variables de tiempo ganador y ganancia sobre apuesta de 2 dólares.
+b) Determine el rango y la desviación estándar de las variables de tiempo ganador y ganancia.
+c) Refiérase a la variable de tiempo ganador. ¿Cuál es el nivel de medición? ¿Qué medida de ubicación sería la más adecuada?
+83. El gerente de la tienda Wal-Mart de la localidad estudia la cantidad de artículos que compran los
+consumidores en el horario de la tarde. A continuación aparece la cantidad de artículos de una
+muestra de 30 consumidores.
+a) Calcule la media y la mediana de la cantidad de artículos.
+b) Estime el rango y la desviación estándar de la cantidad de artículos.
+c) Organice la cantidad de artículos en una distribución de frecuencias. Quizá desee repasar las
+instrucciones del capítulo 2 para establecer el intervalo de clase y el número de clases.
+d) Calcule la media y la desviación estándar de los datos organizados en una distribución de frecuencias. Compare estos valores con los que calculó en el inciso a). ¿Por qué son diferentes?
+84. La siguiente distribución de frecuencias contiene los costos de electricidad de una muestra de 50
+departamentos de dos recámaras en Albuquerque, Nuevo México, durante el mes de mayo del año
+pasado.

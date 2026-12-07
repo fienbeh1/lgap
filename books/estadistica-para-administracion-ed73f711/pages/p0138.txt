@@ -1,0 +1,37 @@
+Capítulo 2 Estadística descriptiva Parte 2
+se capturan en el área o rango de celdas indicadas. El rango se forma de las celdas B8 a la C17.
+Puesto que las funciones estadísticas ya se definieron en la hoja a partir de la celda B8, Excel calcula inmediatamente los estadísticos solicitados para dichos datos.
+F
+Figura 2.26
+La tarea final para el investigador o estudiante, será interpretar las medidas calculadas, para
+lo cual deberá realizar un análisis descriptivo de la variable o variables en estudio.
+En el cuadro 2.25 se resume el contenido por celda del modelo de la figura 2.26, y las funciones
+con respecto a la hoja electrónica de Excel.
+C
+Cuadro 2.25
+Celda
+Función
+F8
+5 PROMEDIO(B8:C17)
+F9
+5 MEDIANA(B8:C17)
+F10
+5 MODA(B8:C17)
+F11
+5 CUARTIL(B8:C17,1)
+F12
+5 PERCENTIL(B8:C17,0.35)
+F16
+5 MAX(B8:C17)–MIN(B8:C17)
+F17
+5 DESVPROM(B8:C17)
+F18
+5 VAR(B8:C17)
+F19
+5 DESVEST(B8:C17)
+F20
+5 (F19/F8)*100
+F22
+5 COEFICIENTE.ASIMETRIA(B8:C17)
+F23
+5 CURTOSIS(B8:C17)

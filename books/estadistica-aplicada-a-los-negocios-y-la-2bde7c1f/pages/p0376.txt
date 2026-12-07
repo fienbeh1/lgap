@@ -1,0 +1,59 @@
+10.8 Prueba de la media poblacional: desviación estándar de la población desconocida
+H0: μ ≥ $60
+H1: μ < $60
+Región
+de rechazo
+gl = 26 − 1 = 25
+α = .01
+Escala de t
+–2.485
+–1.818
+Valor calculado
+Valor
+crítico
+de t
+GRÁFICA 10-6 Región de rechazo, distribución t, nivel de significancia 0.01
+En el ejemplo anterior, la media y la desviación estándar se calcularon con Minitab. El siguiente ejemplo muestra los detalles cuando se calculan la media y la desviación estándar a partir
+de los datos de la muestra.
+Ejemplo
+La longitud media de una pequeña barra de contrapeso es de 43 milímetros. Al supervisor
+de producción le preocupa que hayan cambiado los ajustes de la máquina de producción de
+barras. Solicita una investigación al departamento de ingeniería, que selecciona una muestra
+aleatoria de 12 barras y las mide. Los resultados aparecen en seguida, expresados en milímetros.
+¿Es razonable concluir que cambió la longitud media de las barras? Utilice el nivel de significancia 0.02.
+Solución
+Primero formule la hipótesis nula y la hipótesis alternativa.
+H1:   43
+H0:   43
+La hipótesis alternativa no señala una dirección, así que se trata de una prueba de dos colas.
+Hay 11 grados de libertad, que se calculan por medio de n 1  12 1  11. El valor t es de
+2.718, que se determina con el apéndice B.2 en el caso de una prueba de dos colas con un
+nivel de significancia de 0.02 y 11 grados de libertad. La regla de decisión es: se rechaza la
+hipótesis nula si el valor calculado de t se localiza a la izquierda de 2.718 o a la derecha de
+2.718. Esta información se resume en la gráfica 10-7.
+OA6 Llevar a cabo una
+prueba de hipótesis de una
+media poblacional.
+H0: μ = 43
+H1: μ ≠ 43
+gl = 11
+H0 no se
+Región de
+Región de
+rechazo
+rechazo
+rechaza
+α
+_
+= .01
+α
+_
+2 = .01
+2.718
+Valor
+crítico
+–2.718
+Escala de t
+Valor
+crítico
+GRÁFICA 10-7 Regiones de rechazo, prueba de dos colas, distribución t de Student,   0.02

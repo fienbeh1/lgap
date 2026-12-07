@@ -1,0 +1,77 @@
+Distribución de probabilidad binomial
+P(Xi ) 5 probabilidad de ocurrencia del i-ésimo resultado de la variable aleatoria discreta X.
+Como ya se indicó en los primeros capítulos de este libro, la varianza es un estadístico que
+mide la dispersión en unidades al cuadrado, por lo que para obtener una dispersión en las mismas
+unidades en que se mide la media o valor esperado de la variable aleatoria discreta se debe obtener
+la raíz cuadrada de ella, con lo que se calcula la desviación estándar de la variable aleatoria discreta.
+Matemáticamente, la desviación estándar (s) de una variable aleatoria discreta se define como
+n
+s 5
+5∑[
+]
+(
+)
+(
+) para toda
+1, 2, 3,...,
+X
+E X
+P X
+i
+n
+i
+i
+i
+donde:
+Xi 5 i-ésimo valor numérico de la variable aleatoria discreta X.
+E(X) 5 media o valor esperado de la variable aleatoria discreta X.
+P(Xi ) 5 probabilidad de ocurrencia del i-ésimo resultado de la variable aleatoria discreta X.
+Por ejemplo, si se retoma el ejemplo de la franquicia de helados de la ciudad de Puebla, México, referente a las ventas de su helado de mandarina, se obtendría una varianza y una desviación
+estándar de esta variable aleatoria discreta en la siguiente forma (cuadro 4.11):
+C
+Cuadro 4.11
+Número de helados
+Número de días en
+que se observó esta
+Probabilidad de que
+la variable aleatoria
+X i P (X i )
+[Xi - E(X)]2 P(Xi )
+de mandarina por
+día Xi
+venta
+X se presente
+0.120
+3.60
+0.726192
+0.160
+4.96
+0.341056
+0.240
+7.68
+0.050784
+0.220
+7.26
+0.064152
+0.140
+4.76
+0.332024
+0.120
+4.20
+0.774192
+Total
+1.00
+32.50
+2.2884
+La varianza es s2 5 2.2884 helados2, la desviación estándar s 5 1.5 helados y el promedio E(X)
+5 32.46.
+Es decir, el administrador de esta franquicia esperaría vender un promedio de 32.5 helados de
+mandarina por día, con una variación aproximada de este promedio de 1.5 helados; esto es, entre
+31 y 34 helados de este sabor por día.
+Distribución de probabilidad binomial
+Es una distribución de probabilidad de una gran cantidad de variables aleatorias discretas cuyos
+resultados experimentales son generados mediante un proceso conocido como de Bernoulli. Su
+nombre se establece en honor del matemático suizo Jacob Bernoulli (1654-1705).
+Esta distribución de probabilidad se ocupa de experimentos en donde su resultado solo puede
+tomar un solo valor de dos posibles, por lo que estos resultados son mutuamente excluyentes. Por
+ejemplo, considere usted la siguiente pregunta en una entrevista: ¿Trabajó usted la semana pasada? Sus posibles respuestas son: sí, o bien, no. Dos posibles resultados es una binomial y, por

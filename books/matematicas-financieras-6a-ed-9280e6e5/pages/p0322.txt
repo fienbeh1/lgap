@@ -1,0 +1,16 @@
+Figura 7.1
+Al hacer clic en Aceptar, el resultado redondeado se copia en la celda activa, A1.
+Vea la figura 7.2.
+Figura 7.2
+Otra manera de resolver el problema es la siguiente: en la celda donde se desea
+que se muestre el resultado se escribe VA y se abre un paréntesis. Al abrir el paréntesis aparecen los argumentos (o variables) de la función escogida, es decir, las
+variables para calcular un valor presente, como se muestra en la figura 7.3.
+Figura 7.3
+Los datos se introducen dentro del paréntesis separándolos mediante comas, de
+la siguiente manera: (39%/12,13,410.82,,0). Vea la figura 7.4.
+Figura 7.4
+Al cerrar el paréntesis y presionar la tecla ENTER, el resultado se muestra en la
+celda seleccionada. Vea la figura 7.5.
+Figura 7.5
+■
+Anualidades vencidas, anticipadas y diferidas

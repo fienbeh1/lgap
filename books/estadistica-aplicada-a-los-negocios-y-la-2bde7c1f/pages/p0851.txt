@@ -1,0 +1,170 @@
+33.
+a)
+4.2939, 6.3721
+b)
+2.9854, 7.6806
+35.
+La correlación entre las dos variables es 0.298. Elevando al
+cuadrado X, la correlación aumenta a 0.998.
+37.
+Rechace H0 si t > 1.714.
+d)
+La edad mediana es 32.08 años, calculado por 31.4 
+0.272(2.5).
+e)
+El valor p (0.190) de la variable población es mayor que,
+digamos, 0.05. No se puede rechazar una prueba de
+significancia de dicho coeficiente. En otras palabras, es posible
+que el coeficiente de la población sea cero.
+f)
+Rechace H0 si t no está entre 2.306 y
+2.306,
+t  .94225  2
+11  (.94)2  13.213
+H0:   0; H1:  7 0.
+t  0.452210  2
+11  (0.452)2  1.433
+H1: p  0
+H0:   0
+t  .47212  2
+Rechace H0. Hay una correlación positiva entre pasajeros y el peso
+del equipaje.
+39.
+Rechace H0 si t > 2.764.
+11  (.47)2  1.684
+gl  8
+No rechace H0.
+H0:   0; H1:  7 0.
+Puede no haber relación entre la edad y la población.
+49.
+a)
+b)
+7.9689 (2.160)(1.114) B1  1
+15  (7  7.1333)2
+a  11.2358
+b  0.4667,
+Yˆ  11.2358  0.4667(7.0)  7.9689
+No rechace H0. No hay una correlación positiva entre el tamaño del
+motor y el desempeño. El valor p es mayor que 0.05, pero menor
+que 0.10.
+41. a)
+El número total de automóviles vendidos disminuye conforme
+disminuye el porcentaje de acciones del mercado. La relación
+es inversa tal que cuando una aumenta, la otra disminuye.
+c)
+73.7333
+ [5.4835, 10.4543]
+ 7.9689 2.4854
+d)
+r2  0.499. Casi 50% de la variación en la cantidad de la
+licitación se explica por el número de los licitadores.
+51. a)
+r 
+305.19
+(12  1)(3.849)(8.185)  0.881
+b)
+El valor r indica una relación inversa muy fuerte entre las
+variables.
+c)
+t  0.881212  2
+H1:  6 0
+H0:   0
+11  (0.881)2  5.89
+Rechace H0 si t < 2.764
+Días
+Rechace H0. Hay una correlación negativa.
+d)
+77.6%, calculado por (0.8881)2, de la variación en la
+participación del mercado está representado por la variación en
+los autos vendidos.
+43.
+a)
+r  589
+b)
+r2  (0.589)2  0.3469
+c)
+Rechace H0 si t > 1.860.
+t  0.589210  2
+11  (.589)2
+ 2.062
+Distancia
+H0:   0; H1:  7 0.
+Parece haber una relación entre las dos variables. Conforme
+aumenta la distancia, también lo hace el tiempo de embarque.
+b)
+r  0.692.
+t  0.692220  2
+11  (0.692)2  4.067
+Se rechaza H0. Hay una asociación positiva entre el tamaño de
+la familia y la cantidad que gasta en alimentos.
+45.
+a)
+H0:   0; H1:  7 0.
+Rechace H0 si t > 1.734.
+Horas
+Se rechaza H0. Hay una asociación positiva entre la distancia de
+embarque y el tiempo de envío.
+c)
+r2  0.479. Casi la mitad de la variación en el tiempo de envío
+se explica por la distancia de embarque.
+d)
+Sy.x  1.987
+53.
+a)
+b  2.41
+a  26.8
+La ecuación de regresión es: Precio  26.8  2.41 
+ Dividendo.
+Por cada dólar adicional de dividendo, el precio aumenta $2.41.
+Meses
+Hay una relación inversa entre las variables. Conforme
+aumentan los meses de posesión, el número de horas de
+ejercicio disminuye.
+b)
+r  8.827
+c)
+Rechace H0 si t < 2.896.
+H1:  7 0
+H0:   0
+r  1.658  0.811
+r 2
+5 057.6
+7 682.7
+0.658
+t  0.827210  2
+Por lo tanto, 65.8% de la variación
+b)
+11  (0.827)2  4.16
+t  0.811230  2
+del precio se explica por el dividendo.
+c)
+H0:   0; H1:  6 0.
+11  (0.811)2  7.34
+A un nivel de significancia de 5%, rechace H0 cuando t > 1.701.
+Rechace H0. Hay una asociación negativa entre los meses en
+posesión y las horas ejercitadas.
+47.
+a)
+La edad mediana y la población están directamente
+relacionadas.
+Por lo tanto, se rechaza H0. La correlación de la población es
+positiva.
+55.
+a)
+b)
+sy # x
+229 778 406
+5 456.96
+r 
+11.93418
+(10  1)(2.207)(1.330)  0.452
+b)
+r 2
+13 548 662 082
+14 531 349 474
+0.932
+c)
+c)
+La pendiente de 0.272 indica que por cada incremento de un
+millón en la población, la edad mediana aumenta 0.272 años en
+promedio.

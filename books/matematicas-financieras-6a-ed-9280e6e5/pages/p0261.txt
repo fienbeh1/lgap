@@ -1,0 +1,60 @@
+r $5385 para pagar dentro de 4 meses,
+r $7240 para pagar dentro de 8 meses y
+r $10 315 para pagar dentro de 11 meses.
+La tasa de interés es del 2.5% mensual capitalizable continuamente.
+Solución
+10 315
+11 meses
+x
+Si la fecha focal se localiza en el final del mes 11, entonces se tiene la siguiente
+ecuación de valor:
+donde x es el valor del pago único.
++
++
+=
+e
+e
+xe
+5 385
+7 240
+10 315
+(0.025)(7)
+(0.025)(3)
+(0.025)(5)
+x
+24 533.74213
+1.133148453
+x
+$21 650.95
+■
+Ejemplo 6.40
+¿Qué tasa de interés nominal es necesaria para que un capital se duplique en 3 años,
+suponiendo que los intereses se capitalizan de manera continua?
+Solución
+Si x es el capital para invertir, entonces al cabo de tres años se tendrá un monto de 2x,
+donde
+x
+xe
+i
+Esto es,
+e
+i
+Recuerde que ln e  1.
+i
+e
+i
+ln 2
+(3 )ln
+Por lo tanto,
+i
+ln 2
+0.23104906 por año
+23.1049% anual
+■
+Una tasa nominal capitalizada continuamente tiene su correspondiente tasa efectiva. La tasa efectiva anual, r, se define como la tasa de interés capitalizable una vez
+al año que produce el mismo monto compuesto en un año que la tasa nominal i capitalizada continuamente.
+Si se invierte P a una tasa nominal i capitalizada continuamente, el monto al final
+de un año será,
+F
+P ei
+Matemáticas financieras

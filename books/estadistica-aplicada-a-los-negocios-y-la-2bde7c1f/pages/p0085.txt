@@ -1,0 +1,49 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+3.3 Media de una muestra
+Como se explicó en el capítulo 1, con frecuencia se selecciona una muestra de
+la población para estimar una característica específica de la población. Por
+ejemplo, el departamento de aseguramiento de la calidad de Smucker’s necesita cerciorarse de que la cantidad de mermelada de fresa en un recipiente
+cuya etiqueta indica que contiene 12 onzas, realmente contenga dicha cantidad. Sería muy costoso y lento revisar el peso de cada recipiente. Por lo tanto,
+se selecciona una muestra de 20 recipientes, se determina la media de ella, y
+se utiliza ese valor para calcular la cantidad de mermelada que hay en cada
+recipiente.
+En el caso de los datos en bruto, de los datos no agrupados, la media es
+la suma de los valores de la muestra, divididos entre el número total de valores
+de la muestra. La media de una muestra se determina de la siguiente manera:
+Suma de todos los valores de la muestra
+Media de la muestra 
+Media de datos no agrupados
+de una muestra.
+Número de valores de la muestra
+(3-2)
+X  X
+n
+donde:
+X
+es la media de la muestra; se lee: X barra.
+n
+es el número de valores de la muestra.
+X
+representa cualquier valor particular.
+∑
+es la letra mayúscula griega sigma e indica la operación de suma.
+∑X es la suma de X valores de la muestra.
+La media de una muestra o cualquier otra medición basada en una muestra de datos recibe el nombre de estadístico. Si el peso promedio de una muestra de 10 contenedores de mermelada de fresa Smucker’s es de 41 onzas, se trata de un ejemplo de estadístico.
+ESTADÍSTICO Característica de una muestra.
+Ejemplo
+SunCom estudia la cantidad de minutos que consumen sus clientes que cuentan con un plan
+tarifario de cierto teléfono celular. Una muestra aleatoria de 12 clientes arroja la siguiente cantidad de minutos empleados el mes pasado.
+¿Cuál es el valor de la media aritmética de los minutos consumidos?
+Solución
+De acuerdo con la fórmula (3-2), la media muestral es:
+Suma de todos los valores en la muestra
+Media muestral
+Número de valores en la muestra
+# # #
+1 170
+97.5
+X
+X
+n
+El valor de la media aritmética de los minutos consumidos el mes pasado por los usuarios de
+teléfonos celulares de la muestra es de 97.5 minutos.

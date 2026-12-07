@@ -1,0 +1,55 @@
+Compras y cuentas afi nes
+compra mercancía, la cuenta de inventario aumenta; cuando se vende, disminuye y se registra el costo
+de la mercancía vendida. Así, en todo momento se conoce la cantidad y el valor de las mercancías en
+existencia y el costo total de las ventas del periodo.
+Cuando se aplica el sistema perpetuo no se utilizan las cuentas compras, fl etes sobre compras,
+devoluciones y bonifi caciones sobre compras o descuentos sobre compras. Cualquier operación que
+represente cargos o créditos a estas cuentas debe registrarse en la cuenta inventario de mercancías .
+Siempre que se compren mercancías y se incurra en gastos por fl etes, se hace un cargo a la cuenta
+inventario de mercancías por las compras y los gastos de fl etes, en tanto que se acreditan las cuentas
+proveedores o bancos , según corresponda.
+Con este sistema no hay necesidad de efectuar un conteo físico de las existencias de mercancía al
+terminar el periodo, a pesar de que se acostumbre a realizarlo para comprobar la exactitud de la cuenta de inventario. Una ventaja adicional de este sistema de registro es que facilita la preparación de la
+sección del costo de cada venta al fi nalizar el periodo, es decir, la cuenta costo de ventas debe cerrarse
+contra pérdidas y ganancias.
+Sistema de inventario periódico
+Cuando se aplica el sistema de inventario periódico no se mantiene un saldo actualizado de las mercancías en existencia. Siempre que se compran mercancías para revenderse, se hace un cargo a la cuenta compras ; por su parte, las cuentas devoluciones y bonifi caciones sobre compras , descuentos sobre
+compras y fl etes sobre compras se utilizan para devoluciones, descuentos recibidos por pronto pago y
+cargos de fl etes en que se incurre al transportar mercancías. Por lo tanto, es necesario hacer un conteo
+físico para determinar las existencias de mercancías al fi nalizar el periodo. En el sistema periódico no se
+registra el costo de la mercancía vendida cada vez que se efectúa una venta, por lo tanto, debe calcularse
+al fi nal del periodo.
+Fórmula para calcular el costo de las mercancías vendida
+Inventario inicial
+$150 000
++ Compras
+$320 500
++ Fletes sobre compras
+16 000
+336 500
+– Devoluciones y bonifi caciones sobre compras
+(21 800)
+– Descuento sobre compras
+(17 300)
+(39 100)
+= Costo de las mercancías disponibles
+447 400
+– Inventario fi nal
+(180 500)
+= Costo de ventas
+$266 900
+Al fi nalizar el periodo se debe cerrar el inventario inicial , compras , así como las cuentas relacionadas con compras, contra la cuenta pérdidas y ganancias . También deben cerrarse las cuentas de ventas ,
+devoluciones y bonifi caciones sobre compras y cargar a la cuenta de inventario de mercancía (inventario
+fi nal). Es necesario contar las mercancías en existencia y preparar un asiento de diario para dar de alta
+el monto actualizado de la mercancía.
+De acuerdo con el método de valuación y el sistema de registro de la empresa, se deben seguir los
+pasos cuidadosamente en cada tipo de registro. De esta manera, si la empresa utiliza UEPS y el sistema
+perpetuo, el contador debe asegurarse de que cada vez que se registra una baja en el inventario sea por
+el valor de las últimas compras.
+A continuación se presenta un cuadro comparativo de las diferencias en los registros contables de
+ambos sistemas de registro. Éste es el mismo que se incluye en el capítulo 14, el cual se transcribe sólo
+para facilitar este repaso; para un estudio más detallado, se sugiere consultar dicho capítulo.
+Compras y cuentas afi nes
+Compras
+El 10 de enero de 2014, la empresa Vidrioclaro, S. A., compra mercancía con un valor de $70 000 a
+Kristal, S. A., a crédito y condiciones 2/10, n/30. El asiento de las compras será:

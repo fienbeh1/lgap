@@ -1,0 +1,61 @@
+Medidas de tendencia central y de posición
+Después se calcula la ubicación (o posición) de la mediana, en donde el total de datos de la
+serie es impar (n 5 11):
+(11
+1)
+U
+U
+U
+U
+i
+Se encuentra la posición seis (U6) en el conjunto ordenado. En este caso, el valor que está ubicado en la posición seis y el dato en esta posición tiene el valor es siete, por tanto la mediana (Me)
+será:
+Me 5 7
+El valor 7 divide al conjunto exactamente en la mitad; es decir, 50% de los datos tiene un valor
+menor que 7 y el otro 50%, mayor que este.
+b) Si el conjunto de datos ordenados contiene un número par de elementos, la expresión que
+permite ubicar el dato en el conjunto y conocer el valor de la mediana es:
+n
+n
+⎛
+⎝
+⎞
+⎠
+⎛
+⎝
+⎞
+⎠
+(2.11)
+Posición 2
+Posición 2
+M
+e
+Considere el conjunto de datos del cuadro 2.7:
+EJEMPLO 13
+C
+Cuadro 2.7 Conjunto de datos no ordenados
+Posición (Ui )
+Dato (Xi)
+Se ordena el conjunto en forma ascendente (cuadro 2.8).
+C
+Cuadro 2.8 Conjunto de datos ordenados
+Posición (Ui )
+Dato (Xi)
+Me
+Se determinan los valores de la: Posición Un/2 y Posición U(n12)/2
+U
+U
+n
+n
+M
+e
+U
+U
+U
+U
+M
+e
+Se sustituyen los valores de la posición cinco y seis en la ecuación ( 2.11):
+Dato de la posición 5
+Dato de la posición 6
+Me

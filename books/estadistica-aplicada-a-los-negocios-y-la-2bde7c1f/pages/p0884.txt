@@ -1,0 +1,177 @@
+CAPÍTULO 7
+• Media de una distribución uniforme
+  a  b
+(7-1)
+• Desviación estándar de una distribución uniforme
+  (b  a)2
+(7-2)
+• Distribución de probabilidad uniforme
+P(x) 
+b  a
+(7-3)
+Si a x b
+y 0 en cualquier lugar
+• Distribución de probabilidad normal
+P(x) 
+e B(X)2
+(7-4)
+22 R
+2
+• Valor normal estándar
+z  X  
+(7-5)
+
+• Distribución exponencial
+P(x)  lelx
+(7-6)
+• Encontrando una probabilidad usando la distribución
+exponencial
+P ( Tiempo de llegada 6 x )
+e
+l
+x
+(7-7)
+CAPÍTULO 8
+• Error estándar de la media
+ X  
+(8-1)
+/ 1n
+n
+• Valor z,  y  conocidas
+z  X  
+(8-2)
+1n
+CAPÍTULO 9
+• Intervalo de confianza de , con  conocida
+X 
+ z 
+(9-1)
+• Intervalo de confianza de , con  desconocida
+X
+_
+t s
+(9-2)
+n
+• Proporción de la muestra
+p  X
+(9-3)
+n
+• Intervalo de confianza de una proporción
+p(1  p)
+p 
+ z
+(9-4)
+n
+• Tamaño de la muestra para estimar la media de la población
+n  a z
+E b
+(9-5)
+• Tamaño de la muestra de una proporción
+(9-6)
+n  (1  )a z
+E b
+CAPÍTULO 10
+• Prueba de una media, con  conocida
+_
+ 
+z  X
+(10-1)
+/n
+s/ 1n
+• Prueba de una media, con  desconocida
+t  X  
+(10-2)
+• Prueba de una hipótesis, con una proporción
+z 
+p  
+
+(10-3)
+(1  )
+n
+• Error de tipo II
+_
+c  1
+z  X
+(10-4)
+/n
+CAPÍTULO 11
+• Varianza de la distribución de las diferencias en medias
+1x2  2
+n1
+ 2
+(11-1)
+x
+n2
+A
+• Prueba de dos medias muestrales, con  conocida
+z 
+X1  X2
+(11-2)
+21
+n1  22
+n2
+• Proporción conjunta
+pc  X1  X2
+(11-4)
+n1  n2
+• Prueba de proporciones de dos muestras
+z 
+p1  p2
+pc(1  pc)
+(11-3)
+ pc(1  pc)
+n1
+n2
+• Varianza conjunta
+p  (n1  1) s2
+1  (n2  1) s2
+n1  n2  2
+s2
+(11-5)
+• Prueba de las medias de dos muestras,  desconocida pero
+igual
+t 
+X
+_
+1  X
+_
+s2
+(11-6)
+n1
+ 1
+p
+n2
+• Prueba de las medias de dos muestras, s desconocida y
+desigual
+A
+t 
+X1  X2
+(11-7)
+s2
+ s2
+n1
+n2
+• Grados de libertad de una prueba de varianza desigual
+gl
+[(s2
+1/n1)
+(s2
+2/n2)]2
+(11-8)
+(s2
+n1
+(s2
+1/n1)2
+2/n2)2
+n2
+• Prueba de t pareada
+t 
+d
+_
+(11-9)
+sd n
+CAPÍTULO 12
+• Prueba para comparar dos varianzas
+(12-1)
+F  s2
+s2

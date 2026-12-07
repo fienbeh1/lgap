@@ -1,0 +1,66 @@
+Depreciación de activos fi jos
+a) Método del doble saldo decreciente
+Un nombre más largo y más descriptivo del método doble del saldo decreciente sería el de doble saldo
+decreciente o dos veces la tasa de la línea recta . De acuerdo con este método no se deduce el valor de
+desecho o recuperación del costo del activo para obtener la cantidad a depreciar. En el primer año, el
+costo total de activo se multiplica por un porcentaje equivalente al doble porcentaje de la depreciación
+anual por el método de la línea recta. En el segundo año, lo mismo que en los subsiguientes, el porcentaje se aplica al valor en libros del activo. El valor en libros signifi ca el costo del activo menos la
+depreciación acumulada.
+Suponga que se adquirió un vehículo de transporte con un costo de $230 000, que su vida útil se
+estima en cinco años y su valor de rescate en $20 000. La depreciación anual se calcula de la siguiente
+manera:
+100% = 20%
+5 años de vida útil = 40% anual
+×
+40% × valor en libros (costo – depreciación acumulada) = depreciación anual
+A continuación se muestra el gasto anual por depreciación durante los cinco años de vida útil del
+vehículo, mediante el método del doble saldo decreciente.
+Valor en libros
+(importe a depreciar)
+Gasto por
+depreciación anual
+Depreciación
+Año
+Tasa
+acumulada
+40%
+$230 000
+(92 000)
+$92 000
+$92 000
+40%
+138 000
+(55 200)
+55 200
+147 200
+40%
+82 800
+(33 120)
+33 120
+180 320
+40%
+49 680
+(19 872)
+19 872
+200 192
+40%
+29 808
+(9 808)
+9 808
+210 000
+Observe que en el último año, 40% de $29 808 es igual a $11 923.20 en lugar de los $9 808 que
+se presentan en el cuadro. Es necesario mantener el valor de rescate de $20 000 debido a que no puede
+depreciarse el activo por debajo de su valor de recuperación. Por lo tanto, debe ajustarse la depreciación
+del último año de vida útil del activo, de tal manera que el importe total de la depreciación acumulada
+sea $210 000 (230 000 – 20 000). Con el ajuste del último año, la depreciación acumulada llegará a
+$210 000; es decir, la parte del costo que debe depreciarse a lo largo del periodo de cinco años.
+b) Método de la suma de años dígitos
+Este método asigna el gasto por depreciación con base en fracciones del costo calculadas a partir de
+la vida útil del activo. Cada fracción usa la suma de los años como denominador y el número de años
+de vida útil restante como numerador. Este irá descendiendo conforme pasen los años de vida útil del
+activo. A diferencia del método de doble saldo decreciente, en este solo se considera la base a depreciar
+para el cálculo del gasto por depreciación.
+Retomando el ejemplo utilizado para el método del doble saldo decreciente, el cálculo del gasto por
+depreciación de cada uno de los años se muestra en seguida:
+Cálculo del denominador = 5 + 4 + 3 + 2 + 1 = 15
+Base para el cálculo de la depreciación = 230 000 – 20 000 = $210 000

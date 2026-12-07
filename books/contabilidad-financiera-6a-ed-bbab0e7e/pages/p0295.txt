@@ -1,0 +1,69 @@
+Capítulo 8 Cuentas y documentos por cobrar
+3. Método de cancelación directa
+Algunas compañías con muchos clientes tal vez prefi eran esperar hasta confi rmar que no pueden cobrar
+la cuenta específi ca de uno antes de hacer cualquier ajuste respecto de las pérdidas por cuentas incobrables; cuando es evidente que una cuenta es incobrable, utilizan el método de cancelación directa , por lo
+que se hace un cargo a la cuenta de gastos por cuentas incobrables y se abona a clientes por el importe
+adeudado.
+Ejemplo 3
+Durante el periodo se reconocieron cuentas incobrables por un total de $15 000:
+Fecha
+Detalle
+Debe
+Haber
+Gasto por cuentas incobrables
+$15 000
+Clientes
+$15 000
+De acuerdo con este método, las pérdidas en cuentas incobrables se deben registrar como un gasto
+en el periodo en que se canceló la cuenta y no cuando se realizó la venta. Ello puede ocasionar que los
+activos del balance general aparezcan con un valor mayor al real y que la utilidad resulte sobre el estado
+de resultados, si no se ha tenido la precaución de ajustar, de acuerdo con las pérdidas estimadas que se
+espera se producirán por cuentas incobrables.
+Cancelación de cuentas de clientes
+Cuando la cuenta de un cliente se convierte en incobrable debe eliminarse de los registros contables.
+Para registrar la cancelación se hace un cargo a la estimación de cuentas incobrables y se abona a clientes, siempre y cuando se haya realizado previamente la estimación.
+Para ejemplifi carlo, y con base en el ejemplo anterior, suponga que el 3 de mayo la empresa Mármoles Italianos, S.A., recibió la noticia de que Pisos Modernos, S.A., se había declarado en quiebra. En
+el libro mayor de la empresa Mármoles Italianos aparece la empresa Pisos Modernos con un saldo de
+$8 500. El asiento de diario para registrar la cancelación, si previamente se había efectuado la estimación, sería:
+Fecha
+Detalle
+Debe
+Haber
+Mayo 03, 2014
+Estimación por cuentas incobrables
+$8 500
+Clientes/Pisos Modernos, S.A.
+$8 500
+Cancelación de la cuenta Pisos Modernos, S.A., por incobrable.
+En el mayor auxiliar de clientes la cuenta aparece así:
+Datos generales: Pisos Modernos
+Cliente núm. 1964
+Calzada Madero 9867
+col. Centro
+Villahermosa, Tabasco
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 01, 2014
+Saldo
+$8 500
+Cancelación
+$8 500
+Saldo fi nal
+En el mayor general la transacción se registra:
+Nombre: clientes
+Cuenta núm. 1030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 01, 2014
+Saldo
+$63 000
+4 D-1
+$8 500
+Saldo fi nal
+54 500

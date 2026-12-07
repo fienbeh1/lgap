@@ -1,0 +1,12 @@
+Figura 7.8
+Al hacer clic en Aceptar, el resultado se muestra en la celda D2. Es negativo porque se trata de un desembolso. Vea la figura 7.9.
+Figura 7.9
+■
+Ejemplo 4
+El señor Jiménez solicitó un préstamo personal a Banca Progreso por $85 000. El
+crédito se pagará en 36 abonos quincenales de $2782.79. Calcule la tasa de interés
+nominal anual que paga el señor Jiménez por el crédito.
+Solución
+Para calcular la tasa de interés se selecciona la función TASA. Vea la figura 7.10.
+Figura 7.10
+Anualidades vencidas, anticipadas y diferidas

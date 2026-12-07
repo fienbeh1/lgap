@@ -1,0 +1,28 @@
+Ejemplo 1
+¿Qué cantidad se obtendrá al cabo de 4 años si se depositan $3000 al inicio de cada
+bimestre en una cuenta de ahorro que paga el 8.66% capitalizable cada bimestre?
+Solución
+3 000
+8.66
+Se oprime la tecla
+para obtener el resultado: $86 548.79.
+Ejemplo 2
+Un automóvil nuevo cuyo precio de contado es de $180 000 será arrendado por 3 años,
+con la opción de comprarlo en $20 000 al final del período de arrendamiento. Si la
+empresa de arrendamiento desea obtener un rendimiento anual del 26% capitalizable cada mes, ¿de cuánto deben ser los pagos mensuales que se darán al inicio de
+cada mes?
+Solución
+180 000
+20 000
+Se oprime la tecla
+para obtener el resultado: $6733.93.
+Tema especial
+El costo de retrasar el ahorro en un plan de retiro
+La mayoría de las personas estarán de acuerdo en la necesidad de tener recursos económicos suficientes al momento de la jubilación, a fin de vivir lo más cómodamente
+posible los años que restan. Para alcanzar este objetivo es necesario el ahorro constante durante 30 o 40 años; sin embargo, la mayoría de los jóvenes ven el momento
+del retiro muy distante, razón por la cual posponen el ahorro en un plan de retiro y, en
+ocasiones, cuando piensan en empezar a ahorrar, ya es demasiado tarde.
+Para tener una idea del costo que tiene posponer el ahorro para el retiro, suponga
+que usted tiene en este momento 25 años de edad y establece un fondo de retiro en
+el cual piensa depositar $500 mensuales a partir de la apertura del fondo. Si el fondo
+Matemáticas financieras

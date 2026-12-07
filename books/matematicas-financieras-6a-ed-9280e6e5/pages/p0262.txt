@@ -1,0 +1,61 @@
+Por otro lado, si r es la tasa de interés anual capitalizable una vez al año, el monto
+que produce en un año un capital P será,
+Como,
+Entonces,
+Esto es,
+Por lo tanto,
+=
++
+F
+P
+r
+(1
+)
+F
+F
+=
++
+P e
+P
+r
+(1
+)
+i
+=
++
+e
+r
+i
+r  e i1
+(6.10)
+Ejemplo 6.41
+Calcule la tasa efectiva correspondiente al 21% con capitalización continua.
+Solución
+=
+−
+=
+−
+=
+r
+e
+1.23367806
+0.23367806
+0.21
+r
+23.3678% anual
+■
+Uso de la calculadora financiera HP 17bII
+Para convertir una tasa de interés nominal a tasa de interés efectiva con capitalización continua, o viceversa, se sigue el siguiente procedimiento: comenzando desde
+el menú MAIN, presione FIN, después CNVI y luego CONT. Aparecen las siguientes
+variables:
+% NOM: Almacena o calcula la tasa de interés anual nominal capitalizable en
+forma continua.
+% EFE: Almacena o calcula la tasa de interés anual efectiva.
+Ejemplo 1
+Calcule la tasa de interés anual efectiva correspondiente a la tasa nominal del 20%
+capitalizable continuamente.
+Solución
+La secuencia de tecleo es la siguiente:
+Resultado: 22.140275816% anual
+■
+Interés compuesto e inflación

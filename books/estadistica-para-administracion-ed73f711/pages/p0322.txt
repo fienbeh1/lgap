@@ -1,0 +1,55 @@
+Capítulo 7 Estadística inferencial
+F
+Figura 7.21
+Se sustituyen los valores encontrados en la ecuación (7.12).
+⎦⎥
+X
+X
+Z
+S
+S
+⎡
+⎤
+(
+)
+(
+)
+(4.4
+3.17)
+(1.645)
+1.87
+2.41
+⎡
+⎤
+⎣
+⎢
+⎢
+⎦
+⎥
+⎥
+⎣⎢
+n
+n
+(1.23)
+(1.645)(0.4223)
+1.23
+1.695
+0.535 d 1.23 S 1.925
+0.535 # P # 1.925
+El número de horas que los niños de tercer año de primaria ven televisión oscila entre los 0.535 a
+1.925, lo que indica un intervalo muy grande; es decir, la verdadera diferencia de promedios podría estar por debajo de 0.535, o por arriba de 1.925 horas. Por tanto, si el encargado de primarias
+de la zona quiere obtener una conclusión acerca de la diferencia de las dos muestras, no podrá
+establecerlo con estos dos grupos, por lo que requerirá incrementar los tamaños de las muestras.
+Estimación del parámetro de una población binomial
+Cabe recordar que una distribución de probabilidad binomial se ocupa de experimentos en los que
+su resultado solo puede tomar un solo valor de dos posibles, por lo que dichos resultados son
+mutuamente excluyentes.
+Los resultados de este tipo de experimentos reciben por lo regular los nombres de éxito (p) y
+fracaso (q). Sin embargo, como ya se indicó en el capítulo 4, un éxito no significa necesariamente
+un resultado deseable.
+El mejor estimador del parámetro poblacional (p) en los problemas que presentan este tipo de
+distribución es aquel que puede establecer el analista o investigador con su propio criterio; es decir, un estimador de este parámetro poblacional puede calcularse con:
+p
+x
+n
+

@@ -1,0 +1,35 @@
+inventario perpetuo pueden incluir también los costos de las diferentes materias primas. En tal
+caso, frecuentemente se les denomina inventarios contables. Los inventarios contables
+constituyen un libro mayor auxiliar, ya que los costos totales de cada materia prima individual
+son iguales al saldo que aparece en la cuenta de control de materias primas del libro mayor
+general.
+Los registros de inventario perpetuo constituyen un importante medio de control. Proporcionan
+al departamento de compras la información necesaria que le permite colocar los pedidos en tal
+forma que pueden minimizar la inversión de inventario, y a la vez, evitar la pérdida de los
+descuentos potenciales por cantidad y también evitar el embotellamiento de la producción por
+falta de material. También contienen la información necesaria para planear y programar la
+producción. Cuando existe un sistema de inventario perpetuo, el control físico de las materias
+primas seleccionadas debe hacerse durante todo el año sobre una base rotativa. Si se relevasen
+discrepancias notables entre el control físico y los registros de inventario perpetuo, deberán
+revisarse los registros en busca de posibles errores o tratar de encontrar alguna otra explicación,
+por ejemplo, robo.
+Asientos en el Diario Para Materia Prima
+Los asientos que deben hacerse en el diario para registrar el movimiento de materias primas,
+se ilustra en el siguiente ejemplo:
+En la compañía ABCO se han producido los siguientes movimientos:
+1)
+Saldo inicial de la cuenta materias primas $4.400,0000 Compuesta por:
+Articulo1
+5.000 unidades a $200
+Articulo 2
+8.000 unidades a $150
+Articulo 3
+4.000 unidades a $ 550
+2)
+compras:
+Articulo 1
+12.000 unidades a $ 200
+Articulo 3
+6.000 unidades a $ 550
+3)
+entregas a la fábrica:

@@ -1,0 +1,42 @@
+140 Administración de proyectos
+Existen varios caminos en la red que llevan del inicio al fi n de su cobertura. El camino
+crítico es la vía en la cual ninguna de sus actividades presenta holgura de tiempo entre
+el fi nal de una y el inicio de la siguiente. Por ello debe tenerse especial cuidado en monitorearlo durante la ejecución, ya que un atraso en una actividad lleva necesariamente al
+atraso del proyecto en su conjunto.
+Los diagramas de red o diagramas de precedencia se emplean para representar dependencias de secuencia de las actividades de un proyecto y para facilitar su administración. Los métodos PERT (Program Evaluation and Review Technique) y CPM (Critical Path
+Method) usan diagramas de red, por lo que también son conocidos como diagramas PERT
+o diagramas CPM.
+Los diagramas de red permiten planifi car y controlar proyectos complejos —facilitando
+especialmente el análisis del tiempo requerido para completar cada actividad—, e identifi car el tiempo mínimo necesario para completar el proyecto total.
+¿Cómo diseñar la red?
+La red se puede elaborar colocando las actividades en los nodos o en los arcos. En este
+texto, cada nodo de la red representará una actividad y colocaremos en ella la siguiente
+información:
+Nombre de la actividad
+Dur. Tiempo o duración esperada
+ES. Inicio más temprano
+EF. Terminación más temprana
+LS. Inicio más tardío
+LF. Terminación más tardía
+H.
+Holgura
+Para explicar cómo se construye la red, supondremos que se trata de un proyecto planifi -
+cado a principios de enero de 2009 que se iniciaría el 29 del mismo mes y año. Se supone
+que los sábados y domingos no se trabaja y que el proyecto inicia en la mañana, por lo que
+si una actividad dura un día, se inicia y acaba el mismo día. Las actividades del ejemplo
+se muestran a continuación:
+(DÍAS)
+Inicio
+—
+Actividad A
+Inicio
+Actividad B
+Inicio
+Actividad C
+Actividad B
+Actividad D
+Actividad C
+Actividad E
+Actividad A y D
+Fin
+Tabla 4.5 Actividades con predecesoras y duración

@@ -1,0 +1,82 @@
+15%
+12.85714286
+1.16666667% por período de 28 días
+En 2 años de inversión, se tendrán (2) (12.85714286)  25.71428572 períodos de
+capitalización.
+Al sustituir los datos en la ecuación 6.2, se tiene:
+=
++
+F
+50 000(1
+0.0116666667)25.71428572
+F
+$67 375.84
+Entonces,
+=
+−
+=
+I
+67 375.84
+50 000
+$17 375.84
+■
+El uso de la fórmula del interés compuesto no se limita al dinero invertido o pedido en
+préstamo. La ecuación (6.2) se puede utilizar en cualquier problema en el que exista
+una variable que se comporte de manera compuesta, es decir, que crezca de manera
+semejante al interés compuesto, como se muestra en el siguiente ejemplo.
+Ejemplo 6.5
+Si el costo de la energía eléctrica aumentara a un ritmo de 1.2% mensual durante los
+próximos 12 meses, ¿de cuánto será el aumento total en el año, expresado en porcentaje?
+Solución
+Como no se conoce el precio actual de la energía eléctrica, sea x el precio actual del
+kilowatt-hora. Entonces, el costo al cabo de un año será de:
+F
+x
+x
+(1
+0.012)
+$1.153895
+=
++
+=
+Por la ecuación (2.1) se tiene que:
+Para un repaso sobre
+porcentajes, véase el
+capítulo 2, “Porcentaje
+y sus aplicaciones”.
+=
+−
+=
+−
+cp
+x
+x
+1.153895
+1.153895
+cp
+0.153895
+15.3895% de aumento en el año
+Usted puede verificar que el incremento total en el año no se obtiene multiplicando 1.2% por 12, como posiblemente podría haberse pensado. ¿Puede usted explicar
+por qué?
+■
+Ejemplo 6.6
+Se invirtieron $600 000 en un banco por 5 años. Cuando se realizó el depósito, el banco
+estaba pagando el 14% capitalizable cada trimestre. Tres años y medio después, la tasa
+cambió al 12.2% capitalizable cada mes. Calcule el monto al finalizar los cinco años.
+Solución
+Se calcula el monto F1 que se obtiene en los primeros 3.5 años (14 trimestres), cuando
+la tasa de interés es del 14% anual con capitalización trimestral:
+=
++
+⎛
+F
+600 000 1
+0.14
+$971 216.71
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+Interés compuesto e inflación

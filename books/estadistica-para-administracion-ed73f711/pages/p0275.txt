@@ -1,0 +1,57 @@
+Distribución muestral de la media aritmética (x)
+Datos
+P 5 0.20
+n 5 400
+Incógnita
+P (0.20 # p # 0.25/P 5 0.20) 5 ?
+Solución
+El multiplicador de población se considera con valor de uno, porque se desconoce el tamaño de la
+población.
+(1
+)
+0.2(0.8)
+0.02
+P
+P
+n
+p
+s 5
+Factor de corrección de continuidad:
+n
+0.00125
+Z 5
+(0.20
+0.00125)
+0.2
+0.02
+0.19875
+0.2
+0.02
+0.06
+Z 5
+(0.25
+0.00125)
+0.2
+0.02
+0.25125
+0.2
+0.02
+2.56
+El área bajo la curva desde Z 5 0.06 hasta Z 5 2.56 es 0.5187 o 51.87%
+P (0.20 # p # 0.25/P 5 0.20) 5 0.4948 1 0.0239 5 0.5187
+La probabilidad de obtener una proporción muestral entre 0.20 y 0.25 inclusive es de 0.5187. Esto
+significa que si la proporción de éxitos en la población es de 0.20, entonces se espera que el 51.87%
+de las muestras de tamaño 400, tengan proporciones muestrales entre 0.20 y 0.25.
+Elección del tamaño de la muestra
+Al elegir el tamaño de la muestra, la mejor opción implica un equilibrio entre el costo del muestreo y la precisión que se requiera.
+Las muestras grandes brindan más precisión, pero son más costosas y su análisis demanda
+más tiempo. Con frecuencia el presupuesto determina el tamaño, y con esto se olvida que este
+debe ser lo suficientemente grande para obtener un nivel de exactitud.
+La heterogeneidad o variabilidad de los elementos de la población es otro factor que influye en
+el tamaño. Se recomienda que a mayor heterogeneidad, mayor sea la muestra; sin embargo, esto
+último está supeditado al presupuesto de que se disponga.
+Selección del tamaño de la muestra para la estimación de medias
+Durante el muestreo siempre surge la pregunta: ¿cuántos elementos, casos u observaciones deberán formar la muestra? Para responder a esto, el analista deberá establecer con exactitud el objetivo de su investigación. Primero se analizará cómo estimar una media poblacional.
+El número de observaciones necesarias para estimar una media poblacional (m), que tengan un
+límite para el error de estimación (E), se puede obtener al establecer dos desviaciones estándar del
+estimador, igual al límite propuesto como error de estimación. Desde el punto de vista matemático, el tamaño de una muestra para estos casos se puede encontrar al despejar n en la ecuación siguiente:

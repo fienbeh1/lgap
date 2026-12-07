@@ -1,0 +1,40 @@
+𝑃𝑃𝑥𝑥0 = 4
+(04)será:
+D𝑥𝑥 = a + c R0 + d P𝑦𝑦0 – b P𝑥𝑥0
+Resolver y calcular:
+a) La cantidad demandada del bien X
+Reemplazando
+los
+datos
+se
+b) La
+nueva
+cantidad
+demandada
+obtiene:
+cuando el precio aumenta en 50%,
+D𝑥𝑥 = 30 + 0,20 (20) + 0,30 (2) _ 0,80 P𝑥𝑥
+gráficas.
+Solución:
+D𝑥𝑥= 30 + 4 + 0,60 - 0,80 P𝑥𝑥
+Desarrollando se tiene:
+Si la curva de Éngel tiene
+D𝑥𝑥= 34,6 - 0,80 P𝑥𝑥 …………>
+pendiente positiva, entonces el bien (X)
+es superior por lo tanto el signo que
+Primera ecuación de demanda.
+pertenece al parámetro (c) es positivo.
+Lo podemos graficar razonando
+Si
+la curva cruzada de la
+de la siguiente manera:
+demanda es positiva, entonces los
+Si P𝑥𝑥 = 0, entonces, D𝑥𝑥 = 34,6
+bienes (X y Y) son sustitutos, por
+lo tanto el signo que pertenece al
+(intercepto en la abscisa), se entiende
+parámetro (d) es positivo.
+también como la cantidad máxima del
+bien X que los compradores estarían
+Luego, la ecuación explícita
+dispuestos a adquirir cuando el precio

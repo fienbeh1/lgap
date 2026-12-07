@@ -1,0 +1,42 @@
+NMX-CC-9001-IMNC-2015
+ISO 9001:2015
+b) los requisitos no establecidos por el cliente, pero necesarios para el uso especificado o previsto, cuando sea
+conocido;
+c) los requisitos especificados por la organización;
+d) los requisitos legales y reglamentarios aplicables a los productos y servicios;
+e) las diferencias existentes entre los requisitos del contrato o pedido y los expresados previamente.
+La organización debe asegurarse de que se resuelven las diferencias existentes entre los requisitos del contrato
+o pedido y los expresados previamente.
+La organización debe confirmar los requisitos del cliente antes de la aceptación, cuando el cliente no proporcione
+una declaración documentada de sus requisitos.
+NOTA
+En algunas ocasiones, como las ventas por internet, es irrealizable llevar a cabo una revisión formal para cada
+pedido. En su lugar la revisión puede cubrir la información del producto pertinente, como catálogos.
+8.2.3.2
+La organización debe conservar la información documentada, cuando sea aplicable:
+a) sobre los resultados de la revisión;
+b) sobre cualquier requisito nuevo para los productos y servicios.
+8.2.4
+Cambios en los requisitos para los productos y servicios
+La organización debe asegurarse de que, cuando se cambien los requisitos para los productos y servicios, la
+información documentada pertinente sea modificada, y de que las personas pertinentes sean conscientes de los
+requisitos modificados.
+8.3 Diseño y desarrollo de los productos y servicios
+8.3.1
+Generalidades
+La organización debe establecer, implementar y mantener un proceso de diseño y desarrollo que sea adecuado
+para asegurarse de la posterior provisión de productos y servicios.
+8.3.2
+Planificación del diseño y desarrollo
+Al determinar las etapas y controles para el diseño y desarrollo, la organización debe considerar:
+a) la naturaleza, duración y complejidad de las actividades de diseño y desarrollo;
+b) las etapas del proceso requeridas, incluyendo las revisiones del diseño y desarrollo aplicables;
+c) las actividades requeridas de verificación y validación del diseño y desarrollo;
+d) las responsabilidades y autoridades involucradas en el proceso de diseño y desarrollo;
+e) las necesidades de recursos internos y externos para el diseño y desarrollo de los productos y servicios;
+f)
+la necesidad de controlar las interfaces entre las personas que participan activamente en el proceso de
+diseño y desarrollo;
+g) la necesidad de la participación activa de los clientes y usuarios en el proceso de diseño y desarrollo;
+h) los requisitos para la posterior provisión de productos y servicios;
+Derechos reservados © IMNC 2015

@@ -1,0 +1,86 @@
+Índice
+A
+Acciones, 754
+Ajustes del costo de vida, 595
+Alternativas de decisión. Véase Acciones
+Análisis de correlación, 463
+Análisis de la varianza, 411
+de dos vías, 430-435
+de dos vías con interacción, 435-437
+suposiciones en el, 416
+Análisis de regresión, 462, 476-483
+coeficiente de determinación, 487
+coeficiente de determinación ajustado,
+ecuación de regresión, 476
+ecuación de regresión lineal, 478
+evaluación de una ecuación de
+regresión, 486-487
+intersección con el eje Y, 478
+pendiente de la recta de regresión,
+principio de los mínimos cuadrados,
+recta de regresión, 479
+significancia de la pendiente,
+483-486
+Análisis de regresión múltiple, 513-537
+autocorrelación, 537
+coeficiente de determinación múltiple,
+521, 522
+con interacción, 540
+del mejor subconjunto, 544
+diagramas de puntos, 532
+ecuación de regresión múltiple, 513
+evaluación de coeficientes de
+regresión, 526-530
+evaluación de una ecuación de
+regresión múltiple, 519
+factor de inflación de la varianza, 535
+gráficas de residuos, 532-533
+homoscedasticidad, 534
+interacción, 540
+método de selección hacia adelante,
+método de eliminación hacia atrás,
+prueba global, 524-526
+regresión del mejor subconjunto,
+529-530, 544
+regresión por pasos, 529, 542-544
+repaso, 546-551
+suposición de linealidad, 532
+tabla ANOVA, 519
+Análisis de sensibilidad, 762-763
+ANOVA. Véase Análisis de la varianza
+Aplicación de las computadoras, 14-16
+Atributo. Véase Variable cualitativa
+Árbol
+de decisión, 764-765
+diagramas de, 164-167
+Arrepentimiento
+estrategias de, 760
+Véase también Pérdida de oportunidad
+Atributos, diagramas de 737-742
+Autocorrelación, 537
+B
+Barras, gráficas de, 24-25
+Bayes, teorema de, 167-171
+Bimodal, distribución, 120, 260
+Binomial, probabilidad, 195-204
+Bloqueo, variables de, 431
+Bolsa de Valores de Nueva York, 589
+Bondad de ajuste, prueba de, 649-671
+C
+Caja, diagrama de, 116-119, 138
+Calidad
+control estadístico de la, 721
+función del control de, 722
+14 puntos de Deming, 722
+Clase, 138
+Coeficiente de sesgo, 119-123, 138
+de Pearson, 120
+Coeficiente de correlación, 465-472, 488
+prueba t del, 473
+Coeficiente de determinación, 487, 489
+ajustado, 522
+múltiple, 521, 522
+Control estadístico de la calidad, 721
+Control estadístico del proceso, 721
+Correlación(es)
+coeficiente de, 465-472, 488

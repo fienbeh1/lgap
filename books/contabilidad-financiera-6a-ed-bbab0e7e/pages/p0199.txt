@@ -1,0 +1,65 @@
+Capítulo 5 Estados fi nancieros y cierre
+(continuación)
+Cuenta
+Debe
+Haber
+2060-2
+Documentos bancarios por pagar L.P.
+25 000
+3010-1
+Capital social
+300 000
+3030-2
+Dividendos
+12 000
+4010-2
+Ingreso por servicios
+198 500
+5010-1
+Gasto por sueldos y salarios
+85 500
+5010-4
+Gasto por publicidad
+13 000
+5010-7
+Gasto por reparación equipo de cómputo
+2 000
+5020-7
+Gasto por servicios públicos
+2 200
+5020-9
+Otros gastos
+6 800
+5050-1
+Impuesto sobre la renta
+15 000
+Totales
+$662 500
+$662 500
+Módulo 2: ajustes
+Información adicional
+• Se deberá reconocer el gasto por seguro devengado en octubre, los intereses generados por el préstamo bancario y los ingresos devengados del mes.
+• Se realizó un inventario del almacén de accesorios de ofi cina y se calculó que tenía un valor de
+$7 250.
+• El equipo de transporte tendrá una vida útil de cinco años con un valor de rescate de $25 000.
+• Se espera que el mobiliario de ofi cina tenga una vida útil de 10 años, sin valor de rescate.
+• El equipo de cómputo tiene una vida útil de cuatro años y se estimó un valor de rescate de $11 500.
+Análisis de la información
+Ajuste 1
+Gastos: aumenta la cuenta de Gasto por seguro para reconocer la utilización de un mes del seguro,
+se debe registrar un cargo de $5 000 ($30 000/6 meses).
+Activo: disminuye la cuenta de Seguro pagado por anticipado para reconocer el mes en el que se
+utiliza. Registrar un abono de $5 000.
+Ajuste 2
+Gastos: aumenta la cuenta de Resultado integral de fi nanciamiento para reconocer los intereses generados por el préstamo bancario. Se deberá registrar un cargo de $156.25 [($25 000 * 0.15 * (15/360)].
+Pasivo: aumenta la cuenta de Intereses por pagar para reconocer los intereses devengados y se registra un abono de $156.25.
+Ajuste 3
+Gastos: aumenta la cuenta de Gasto por accesorios de ofi cina para reconocer los accesorios que se
+utilizaron durante octubre. Se carga la cuenta por $1 450 ($8 700 – $7 250).
+Activo: disminuye la cuenta Accesorios de ofi cina por la utilización de estos durante el mes. Se hace
+un abono de $1 450.
+Ajuste 4
+Gastos: aumenta la cuenta de Gasto por depreciación de equipo de transporte mediante un cargo de
+$916.66 [($80 000 – $25 000)/(5 * 12)].
+Activo: disminuye la cuenta de Equipo de transporte para reconocer el desgaste que se tuvo en el
+mes, se registra un abono de $916.66.

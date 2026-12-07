@@ -1,0 +1,35 @@
+Ejercicios 11.4
+Use el método del porcentaje fijo en cada uno los siguientes ejercicios.
+1. El costo de una máquina es de $100 000 y se estima que su vida útil será
+de 5 años. Elabore la tabla de depreciación considerando una tasa de depreciación del 20% anual.
+2. Resuelva el ejercicio anterior suponiendo que la tasa de depreciación es
+del 30% anual.
+3. Un automóvil que se va a utilizar como taxi tuvo un costo de $180 000. El
+carro tiene una vida útil de 4 años, al cabo de los cuales se puede vender
+en $25 000. Calcule:
+a) la depreciación total,
+b) la tasa de depreciación que debe aplicarse sobre el valor en libros y
+c) elabore la tabla de depreciación.
+4. Claudia acaba de comprar una computadora a un precio de $15 000, con
+una vida estimada de 5 años y un valor de salvamento estimado en el 10%
+del precio de compra. Calcule la tasa fija de depreciación anual y elabore
+la tabla de depreciación.
+5. Se compró mobiliario de oficina a un costo de $58 400. Se le estima una
+vida útil de 8 años y un valor de desecho igual a cero. Calcule la tasa anual
+de depreciación y el valor en libros al término de 4 años.
+6. Una compañía fabricante de productos químicos compró un reactor en
+$395 000. El reactor tiene una vida útil estimada de 12 años y un valor de
+salvamento del 10% de su costo. Determine:
+a) la tasa de depreciación anual,
+b) el valor en libros al final del décimo año y
+c) la depreciación acumulada al final del décimo año.
+7. Se compró una máquina cuyo costo fue de $138 000 y se le calcula un valor de desecho de $20 700. Si la máquina se deprecia en un 21.11% anual,
+¿cuál es su vida útil?
+8. Un taller automotriz compró un gato hidráulico en $350 000. Se calcula
+que el valor de salvamento será de $21 000 al final de una vida de 15 años.
+¿En cuánto tiempo el valor en libros será la mitad de su precio original?
+11.5 Método del fondo de amortización
+La depreciación anual recuperada por una empresa debe ser, en teoría, depositada en
+un fondo de reserva cuyo objetivo es lograr el reemplazo del activo. Ninguno de los
+métodos de depreciación estudiados hasta este momento toma en cuenta los intereses ganados por los depósitos efectuados al fondo de reserva.
+Matemáticas financieras

@@ -1,0 +1,72 @@
+Determinación del costo de los activos fi jos
+… es el costo de adquisición o de construcción que incluye el de las instalaciones y equipo de carácter permanente. También se consideran dentro del costo conceptos como: permiso de construcción, honorarios de arquitectos e ingenieros, costo de planeación e ingeniería, gastos legales, gastos de supervisión y administración,
+etcétera, incurridos para llevar a cabo la construcción.
+Por su parte, los terrenos deben valuarse al costo erogado con objeto de adquirir su posesión ;
+consecuentemente, incluyen el precio de adquisición del terreno, honorarios y gastos notariales, indemnizaciones o privilegios pagados sobre la propiedad a terceros, comisiones a agentes, impuestos de
+traslado de dominio, honorarios de abogados y gastos de localización; además se incluyen los siguientes costos: demoliciones, limpia y desmonte, drenaje de calles, cooperaciones y costos sobre obras de
+urbanización, reconstrucción en otra parte de propiedades de terceras personas que vivían en el terreno.
+Ejemplo 2
+El 1 de septiembre de 2014 se compró un terreno y un edifi cio a un precio total de $2 750 000, de los
+cuales $1 750 000 corresponden al terreno. Se pagaron $750 000 en efectivo y además se consiguió un
+préstamo con una garantía hipotecaria a 10 años sobre el edifi cio. Durante julio se reconstruyó el edifi cio con un costo total de $750 000. El trabajo se terminó el 30 de septiembre y se pagó de contado al
+contratista. Los asientos de diario para registrar estas transacciones se muestran a continuación:
+Fecha
+Detalle
+Debe
+Haber
+Septiembre 1, 2014
+Edifi cio
+$1 000 000
+Terreno
+1 750 000
+Bancos
+$750 000
+Documentos por pagar
+2 000 000
+Compra de terreno y edifi cio con un pago en efectivo de $750 000 y el resto con préstamo hipotecario a 10
+años.
+Fecha
+Detalle
+Debe
+Haber
+Septiembre 30, 2014
+Edifi cio
+$750 000
+Bancos
+$750 000
+Pago a contratista por concepto de remodelación de edifi cio.
+Las cuentas de mayor quedan de la siguiente manera:
+Nombre: edifi cio
+Cuenta núm. 1070-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Septiembre 1, 2014
+1 D-1
+$1 000 000
+2 D-1
+750 000
+Septiembre 30, 2014
+Saldo fi nal
+$1 750 000
+Nombre: terreno
+Cuenta núm. 1070-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Septiembre 1, 2014
+1 D-1
+$1 750 000
+Septiembre 30, 2014
+Saldo fi nal
+$1 750 000
+Ejemplo 3
+En seguida se analiza un caso similar. El 1 de noviembre de 2014 se compró un terreno y un edifi cio
+por un costo total de $1 000 000 pagado en efectivo. El edifi cio estaba en mal estado y además no era
+apropiado para el negocio; sin embargo, era necesario comprarlo para adquirir el terreno. El edifi cio se
+derribó por un costo de $100 000 y los escombros se desecharon.
+A continuación se muestran los registros contables de las operaciones que se necesitan para registrar la compra y el costo de la demolición:

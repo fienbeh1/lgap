@@ -1,0 +1,35 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+Estime también el valor p con el apéndice B.2. Localice la fila con 9 grados de libertad y
+utilice la columna de prueba de dos colas. Encuentre el valor t, sin considerar el signo, el cual
+está más cercano al valor calculado de 0.662. Es 1.383, que corresponde a un nivel de significancia de 0.20. Así, aunque se hubiera utilizado el nivel de significancia de 20%, no habría
+rechazado la hipótesis nula de medias iguales. El valor p es mayor que 0.20.
+Excel tiene un procedimiento denominado “Prueba t: dos muestras si las varianzas son
+iguales” para realizar los cálculos de las fórmulas (11-5) y (11-6), así como para determinar las
+medias y varianzas de las muestras. Los datos se ingresan en las dos primeras columnas de
+la hoja de cálculo de Excel y se identifican como “Welles” y “Atkins”. A continuación se presenta la captura de pantalla. El valor de t, denominado “t Stat”, es 0.662, y el valor p de dos
+colas es 0.525. Como sería de esperar, el valor p es mayor que el nivel de significancia de 0.10.
+La conclusión es no rechazar la hipótesis nula.
+Autoevaluación 11-3
+El gerente de producción de Bellevue Steel, fabricante de sillas de ruedas, desea comparar el
+número de sillas de ruedas defectuosas producidas en el turno matutino con el del turno vespertino. Una muestra de la producción de 6 turnos matutinos y 8 vespertinos reveló el número de defectos siguiente.
+Matutino
+Vespertino
+Con un nivel de significancia de 0.05, ¿hay alguna diferencia entre el número medio de defectos por
+turno?
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la regla de decisión?
+c)
+¿Cuál es el valor del estadístico de prueba?
+d)
+¿Cuál es su decisión respecto de la hipótesis nula?
+e)
+¿Cuál es el valor p?
+f)
+Interprete el resultado.
+g)
+¿Cuáles son las suposiciones necesarias de esta prueba?
+Ejercicios
+En los ejercicios 13 y 14: a) formule la regla de decisión, b) calcule la estimación conjunta de la varianza de la población, c) calcule el estadístico de prueba, d) tome una decisión respecto de la hipótesis
+nula y e) calcule el valor p.

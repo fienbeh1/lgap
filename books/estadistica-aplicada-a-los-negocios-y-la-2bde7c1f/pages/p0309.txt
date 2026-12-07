@@ -1,0 +1,43 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+1.
+La forma de la distribución muestral de las medias es diferente a la de la población. En la
+gráfica 8-3, la distribución de empleados tiene un sesgo positivo. No obstante, conforme
+selecciona muestras aleatorias de la población, cambia la forma de la distribución muestral de las medias. A medida que incrementa el tamaño de la muestra, la distribución
+muestral de las medias se aproxima a la distribución de probabilidad normal. Este hecho
+se ilustra con el teorema central del límite.
+2.
+Hay menos dispersión en la distribución muestral de las medias que en la distribución de
+la población. En la población, los periodos de servicio variaron de 0 a 19 años. Cuando
+seleccionó muestras de tamaño 5, las medias de las muestras variaron de 1.6 a 8.6 años,
+y cuando seleccionó muestras de 20, las medias variaron de 3.05 a 7.10 años.
+Frecuencia
+2.5
+3.5
+4.5
+5.5
+6.5
+7.5
+Tiempo medio de servicio
+GRÁFICA 8-5 Histograma del tiempo medio de servicio de 25 muestras de 20 empleados
+También puede comparar la media de las medias de la muestra con la media de la población. La media de las 25 muestras de los 20 empleados de la tabla 8-6 es de 4.676 años.
+X  3.95  3.25  # # #  4.30  5.05
+ 4.676
+Emplee el símbolo
+para identificar la media de la distribución muestral de las medias. El
+subíndice recuerda que la distribución se refiere a la media muestral. Se lee mu subíndice X
+barra. Observe que la media de las medias muestrales, 4.676 años, se encuentra muy próxima
+a la media de la población de 4.80.
+X
+¿Qué concluye de este ejemplo? El teorema central del límite indica que, sin que importe
+la forma de la distribución de la población, la distribución muestral de la media se aproximará
+a la distribución de probabilidad normal. Cuanto mayor sea el número de observaciones en
+cada muestra, más evidente será la convergencia. El ejemplo de Spence Sprockets, Inc.,
+demuestra el mecanismo del teorema central del límite. Comenzó con una población con
+sesgo positivo (gráfica 8-3). Después seleccionó 25 muestras aleatorias de 5 observaciones;
+calculó la media de cada muestra y, por último, organizó las 25 medias de muestra en una gráfica (gráfica 8-4). Observó un cambio en la forma de la distribución muestral de las medias respecto de la de la población. El desplazamiento va de una distribución con sesgo positivo a una
+que tiene la forma de la distribución de probabilidad normal.
+Para aclarar más los efectos del teorema central del límite, incremente el número de
+observaciones en cada muestra de 5 a 20. Seleccione 25 muestras de 20 observaciones cada
+una y calcule la media de cada una de ellas. Por último, organice estas medias muestrales
+en una gráfica (gráfica 8-5). La forma del histograma de la gráfica 8-5 se desplaza claramente
+hacia la distribución de probabilidad normal.

@@ -1,0 +1,32 @@
+17.4 Limitaciones de ji cuadrada
+17.4 Limitaciones de ji cuadrada
+Si en una celda existe una frecuencia esperada pequeña inusual, ji cuadrada (si se aplica)
+puede generar una conclusión errónea. Esto sucede debido a que fe aparece en el denominador y, al dividirlo entre un número muy pequeño, hace el cociente muy grande. En general, dos
+pautas aceptadas respecto de las frecuencias de celdas pequeñas son:
+Sea cuidadoso al aplicar 2
+en algunos problemas.
+1.
+Si sólo hay dos celdas, la frecuencia esperada en cada una deberá ser al menos 5. El
+cálculo de ji cuadrada sería permisible en el siguiente problema para determinar el mínimo de fe de 6.
+fe
+fo
+Persona
+Alfabetizada
+Analfabeta
+2.
+En caso de más de dos celdas, no se deberá utilizar ji cuadrada si más de 20% de las celdas fe tiene frecuencias esperadas menores que 5. De acuerdo con esta pauta, lo adecuado es utilizar la prueba de bondad de ajuste en los siguientes datos. Tres de las siete
+celdas, o 43%, tienen frecuencias esperadas (fe) menores que 5.
+fe
+fo
+Nivel de administración
+Capataz
+Supervisor
+Gerente
+Gerencia de nivel medio
+Asistente del vicepresidente
+Vicepresidente
+Vicepresidente ejecutivo
+Total
+Para demostrar la razón de la pauta de 20%, realice la prueba de bondad de ajuste de los
+datos anteriores en los niveles de administración. La captura de pantalla de MegaStat es la
+siguiente.

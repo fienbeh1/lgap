@@ -1,0 +1,61 @@
+Apéndice B 475
+Figura B–4
+• Colabore y comuníquese.
+• Sea flexible.
+• Los objetivos deben dirigir los presupuestos; los presupuestos no deben determinar los
+objetivos.
+Cómo mejorar la
+presupuestación
+• Coordine la presupuestación a través de la organización.
+• Utilice software de presupuestación-planeación cuando sea adecuado.
+• Recuerde que los presupuestos son herramientas.
+• Recuerde que las utilidades resultan de una administración inteligente, y no sólo porque
+usted las presupuestó.
+puestación? La figura B-4 proporciona algunas sugerencias. Organizaciones como Texas
+Instruments, IKEA, Hendrick Motorsports, Volvo y Svenska Handelsbanken incorporaron
+varias de estas sugerencias cuando renovaron sus procesos de presupuestación.
+Calendarización
+Jackie es gerente de una tienda Chico’s en San Francisco. Cada semana determina las
+horas de trabajo de los empleados y el área de trabajo en que laborará cada empleado. Si
+usted observó a cualquier otro grupo de supervisores o gerentes de departamento durante
+algunos días, seguramente los vio haciendo algo parecido a lo que Jackie hace, es decir,
+asignar recursos, detallar las actividades que se deben realizar, el orden en que deben
+hacerse, quién hará qué, y cuándo deben terminarse. Estos gerentes hacen una calendarización. En esta sección revisaremos algunas herramientas de calendarización, incluidas las
+gráficas de Gantt, gráficas de carga y análisis de redes de PERT.
+Gráficas de Gantt. A principios del siglo XX Henry Gantt, un asociado de Frederick Taylor,
+el experto en administración científica, desarrolló la gráfica de Gantt. La idea detrás de
+una gráfica de Gantt es sencilla: de suyo, es una gráfica de barras con el tiempo en el eje
+horizontal y las actividades a programar sobre el eje vertical. Las barras muestran los resultados, tanto planeados como reales, dentro de un periodo dado. Una gráfica de Gantt
+muestra visualmente cuándo se supone que se deben llevar a cabo las tareas y compara
+eso con el progreso real de cada uno. Es una herramienta sencilla pero importante que
+permite a los gerentes detallar con facilidad lo que aún se debe llevar a cabo para completar una tarea o un proyecto, y para evaluar si una actividad se encuentra adelantada, en
+tiempo, o retrasada, de acuerdo con el calendario.
+En la figura B-5 aparece una gráfica de Gantt simplificada para el desarrollo y producción de libros de un gerente de una compañía editorial. El tiempo se expresa en meses a lo
+largo de la gráfica. Las actividades más importantes están listadas en el lado izquierdo. La
+Actividad
+Mes
+Figura B–5
+Copiar y editar el manuscrito
+Una gráfica de Gantt
+Diseñar páginas de muestra
+Diseño del material gráfico
+Impresión de las primeras páginas
+Impresión de las últimas páginas
+Diseño de la portada
+Progreso real
+Fecha de reporte
+Objetivos
+recursos
+Activos de la organización (financieros, físicos, humanos
+e intangibles, y estructurales-culturales).
+calendarización
+Detalle de actividades que se deben realizar, el orden
+en que deben hacerse, quién hará qué y cuándo deben
+terminarse.
+gráfica de Gantt
+Gráfica de calendario, desarrollada por Henry Gantt, que
+muestra los resultados tanto reales como planeados
+dentro de un periodo dado.
+presupuesto
+Plan numérico para asignar recursos a actividades
+específicas.

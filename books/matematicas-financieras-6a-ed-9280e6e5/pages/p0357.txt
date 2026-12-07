@@ -1,0 +1,29 @@
+Uso de Excel
+La resolución de problemas de anualidades diferidas utilizando Excel normalmente
+se lleva a cabo en dos partes. Por ejemplo, para calcular el valor presente, conocido
+el valor de la anualidad, se calcula primero el valor presente al comienzo del plazo
+de la anualidad y, posteriormente, con ese resultado se calcula el valor presente al
+momento inicial.
+Ejemplo 1
+El propietario de una panadería compra una batidora profesional con un pago inicial
+de $2000 y 6 mensualidades sucesivas de $1401.63 cada una, pagando la primera
+mensualidad 3 meses después de la compra. Si la tasa de interés es del 32.12% capitalizable cada mes, calcule el precio de contado de la batidora.
+Solución
+El diagrama de tiempo es:
+1401.63
+1401.63
+1401.63
+1401.63
+1401.63
+1401.63
+P1
+meses
+meses
+P
+Se utiliza la función VA para obtener el valor presente de la anualidad en el
+mes 2, simbolizado como P1, que corresponde al inicio del plazo de la anualidad.
+Véase el diagrama de tiempo y la figura 7.19.
+Figura 7.19
+Al hacer clic en Aceptar, el resultado se muestra en la celda A1. Vea la figura 7.20.
+Figura 7.20
+Matemáticas financieras

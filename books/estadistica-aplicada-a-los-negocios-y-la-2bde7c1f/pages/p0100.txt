@@ -1,0 +1,27 @@
+3.12 Medidas de dispersión
+Empleados
+Años
+GRÁFICA 3-5 Histograma de los años laborados para Hammond Iron Works, Inc.
+Baton Rouge
+_
+Una medida de dispersión
+sirve para evaluar la confiabilidad de dos o más medidas
+de ubicación.
+X
+Tucson
+48 49 50 51 52
+_
+53 54 55 56 57 58 59 60
+X
+Producción diaria
+GRÁFICA 3-6 Producción por hora de monitores de computadora en las plantas de Baton
+Rouge y Tucson
+3.12 Medidas de dispersión
+Consideraremos diversas medidas de dispersión. El rango se sustenta en los valores máximo
+y mínimo del conjunto de datos, es decir, sólo se consideran dos valores. La desviación media,
+la varianza y la desviación estándar se basan en desviaciones de la media aritmética.
+OA7 Explicar y aplicar
+medidas de dispersión.
+Rango
+La medida más simple de dispersión es el rango. Representa la diferencia entre los valores
+máximo y mínimo de un conjunto de datos. En forma de ecuación:

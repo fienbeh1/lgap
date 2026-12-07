@@ -1,0 +1,24 @@
+192 Administración de proyectos
+4.4.9 Desarrollo de su proyecto
+El profesor dará la consigna a los alumnos para que realicen el plan de calidad de su
+proyecto. Deberán empezar por identifi car los estándares relevantes para el esfuerzo que
+están planifi cando. Luego redactarán la política, objetivos y el programa de calidad. Éste
+permitirá hacer realidad, en el contexto del proyecto, el estándar o los estándares seleccionados, o un subconjunto de ellos. Convendrá que los alumnos costeen las actividades
+de calidad para verifi car la relación costo-benefi cio en términos monetarios.
+Para identifi car los estándares aplicables, se sugiere que los alumnos realicen búsquedas tecnológicas en Internet en las páginas Web propuestas en el texto o en otras de su
+elección.
+4.4.10 Autoevaluación del aprendizaje
+El alumno podrá darse cuenta de sus aprendizajes mediante las siguientes consideraciones en relación con su proyecto del curso.
+Mínimo (6). El alumno produjo el Plan de calidad del proyecto, documento que presenta
+las siguientes particularidades:
+Lista los estándares de la industria relevantes para el caso. Incluye un programa de actividades para hacerlos realidad en el proyecto.
+Medio (8). El alumno entrega el Plan de calidad del proyecto, documento que presenta
+las siguientes características:
+Incluye políticas y objetivos de calidad; identifi ca los estándares relevantes para el proyecto; considera un programa de actividades de aseguramiento y control de la calidad que
+incluye responsables, tiempos, tipos de actividades, métricas, técnicas y herramientas a
+usar. El plan es consistente con el Enunciado del alcance, la EDT y el cronograma.
+Máximo (10). El alumno presenta el Plan de calidad del proyecto debidamente trabajado
+en equipo con las siguientes peculiaridades:
+Incluye una redacción clara y concisa de las políticas y los objetivos de calidad; identifi ca
+los estándares relevantes para el proyecto y considera un programa de actividades de aseguramiento y control de la calidad que lista responsables, tiempos, tipos de actividades,
+métricas, técnicas y herramientas a usar. El plan es consistente con el Enunciado del alcance, la EDT y el cronograma. El alumno realizó además el costeo de las actividades y un ejercicio de costo/benefi cio. El cliente y el patrocinador participaron en su verifi cación previa.

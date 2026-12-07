@@ -1,0 +1,42 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Diagrama de líneas c
+La gráfica de líneas c traza el número de defectos o fallas por unidad. Se basa en la distribución de Poisson, que estudió en el capítulo 6. El número de maletas maltratadas en un vuelo
+por Southwest Airlines se puede supervisar mediante una gráfica de barras c. La “unidad” en
+consideración es el vuelo. En la mayoría de los vuelos no hay maletas maltratadas. En otros
+puede haber una, y en algunos más, dos, etc. El Internal Revenue Service puede contar y elaborar un diagrama de control del número de errores aritméticos en las declaraciones de
+impuestos. La mayoría de las declaraciones de impuestos no tendrán ningún error, algunas
+tendrán un solo error, otras tendrán dos, etc. Designe
+como el número medio de defectos
+por unidad. Por lo tanto,
+es el número medio de maletas maltratadas por Southwest Airlines por vuelo o el número medio de errores aritméticos por declaración de impuestos.
+Recuerde, del capítulo 6, que la desviación estándar de una distribución de Poisson es la raíz
+cuadrada de la media. Por lo tanto, es posible determinar los límites de 3 sigma o 99.74% en
+un diagrama de barras c mediante:
+c
+c
+(19-9)
+LCI, LCS
+c
+32c
+Ejemplo
+El editor del Oak Harbor Daily Telegraph está preocupado por el número de palabras mal escritas en el periódico. No publican en sábado y domingo. En un esfuerzo por controlar el problema y fomentar la buena ortografía, utilizó un diagrama de control. El número de palabras mal
+escritas que determinó en la edición final del periódico de los últimos 10 días es: 5, 6, 3, 0, 4,
+5, 1, 2, 7 y 4. Determine los límites de control apropiados e interprete el diagrama. ¿Hubo algunos días durante el periodo en que el número de palabras mal escritas estuvo fuera de control?
+Solución
+Durante el periodo de 10 días hubo un total de 37 palabras mal escritas. El número medio de
+palabras mal escritas por edición es 3.7, y sigue la distribución de probabilidad de Poisson. La
+desviación estándar es la raíz cuadrada de la media.
+10  3.7 s  2c  23.7  1.924
+n  5  6  . . .  4
+c  ©X
+ 37
+Para encontrar el límite de control superior utilice la fórmula (19-9). El límite de control inferior
+es cero.
+LCI
+c
+32c
+3.7
+323.7
+3.7
+5.77
+9.47

@@ -1,0 +1,98 @@
+Cálculo del saldo promedio diario por compras
+y disposiciones del mes anterior
+Si el usuario de la tarjeta realizó compras y/o disposiciones de efectivo utilizando
+su crédito durante el mes anterior, se debe calcular el saldo promedio diario para
+calcular los intereses correspondientes, para lo cual se utiliza el estado de cuenta
+del mes anterior (figura 5.2).
+1BSB
+TBCFS
+más
+T
+m
+r &OMBQÃHJOBEF
+El estado de cuenta del mes anterior muestra que se realizaron cuatro compras:
+una, registrada el 8 de enero del 2015, por $630; otra, registrada el 16 de enero del
+2015, por $460; una tercera, registrada el 21 de enero del 2015, por $1123, y la última,
+registrada el 2 de febrero del 2015, por $348. El ciclo de corte va del 6 de enero del
+2015 al 5 de febrero del 2015. El saldo promedio diario por compras y disposiciones
+del mes anterior es:
+SPD
+(630)(8)
+(1090)(5)
+(2213)(12)
+(2561)(4)
+$1525.48
+=
++
++
++
+=
+El interés por pagar por compras y disposiciones del mes anterior es:
+⎠
+⎟⎟
+=
+I
+(1 525.48)
+0.4548
+(28)
+$53.96
+⎞
+⎛
+⎝
+⎜⎜
+=
+Por lo tanto, el interés total devengado en el ciclo de corte del 6 de febrero al 5 de
+marzo del 2015 es de $155.93 + $53.96 = $209.89.
+■
+Como se habrá observado, los intereses devengados por el uso del crédito causan
+iva. Para calcular el iva de los intereses, éstos se dividen en interés gravado (aquel
+al que sí se cobra el impuesto) e interés exento (aquel al que no se le cobra el impuesto). En el ejercicio no se tomó en cuenta esto a fin de no complicar la solución
+del problema, ya que es necesario conocer la tasa de inflación del mes correspondiente. El lector interesado en este tema puede consultar el artículo 18-A de la
+ley del iva.
+Internet de la
+Comisión Nacional
+para la Protección
+y Defensa de los
+Usuarios de Servicios Financieros
+(Condusef), www.
+condusef.gob.mx,
+se puede encontrar
+información adicional sobre la tarjeta
+de crédito así como
+una “calculadora de
+tarjetas de crédito”,
+instrumento que
+ayudará a quienes
+tienen una tarjeta
+de crédito a planear
+los pagos y liquidar
+los adeudos.
+r -BTSFHMBTQBSBMB
+Ejercicios
+1. ¿Es posible utilizar una tarjeta de crédito bancaria para realizar compras sin pagar
+emisión y operación
+de tarjetas de crédito
+pueden ser consul -
+tadas en la página
+http://www.
+banxico.org.mx/
+disposiciones/
+circulares/
+%7b49DD3CF81B9E-4531-C45B531599FFDD03%7d.
+pdf
+por el uso del crédito?
+2. Explique la diferencia entre una tarjeta de crédito y una tarjeta de débito.
+3. Lea el contrato de una tarjeta de crédito y responda las siguientes preguntas:
+a) ¿Cuál es la tasa de referencia utilizada por el banco?
+b) ¿Cómo se forma la tasa de interés aplicable?
+El lector puede encontrar los contratos para tarjeta de crédito en las páginas de
+Internet de los bancos.
+4. La tasa de interés anual que cobra el banco emisor de cierta tarjeta de crédito
+es del 32.7% anual. Obtenga el interés que deberá pagar un tarjetahabiente que
+tuvo un saldo promedio diario total de $10 423.85 en un periodo de 31 días.
+5. Un tarjetahabiente pagó $623.81 de intereses el mes pasado. Si la tasa de interés
+fue del 1.94% mensual, ¿cuál fue el saldo promedio diario total?
+6. Utilizando los estados de cuenta mostrados en las figuras 5.3 y 5.4, calcule el
+interés por pagar para el ciclo de corte del 11 de mayo al 10 de junio del 2015 y
+verifique el resultado en el estado de cuenta.
+Interés simple y descuento simple

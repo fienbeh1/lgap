@@ -1,0 +1,199 @@
+10.3412
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 12)
+PARTE 1
+d) 0.3412, calculado por 129.7275380.1667. 34% de la variación
+en la variable dependiente se explica por la variable
+independiente.
+e) 0.5842, calculado por
+H0: p  0
+H1: p  0
+Utilizando un nivel de significancia de 0.01, rechace
+H0 si t  2.467.
+1.
+hipótesis nula
+2.
+nivel de significancia
+3.
+cinco
+4.
+desviación estándar
+5.
+normalidad
+6.
+estadístico de prueba
+7.
+repartido uniformemente entre las dos colas
+8.
+va de infinito negativo a infinito positivo
+9.
+independiente
+10.
+tres y 20
+t  0.5842230  2
+21  (0.5842)2  3.81
+Rechace H0. Hay una correlación negativa entre las variables.
+2.
+a) 30
+b) 4
+c) 0.5974, calculado por 227.0928380.1667
+d) H0: 1  2  3  4  0
+H1 : No todas las  son 0.
+Rechace H0 si F  4.18 (usando un nivel de significancia de
+1%).
+Como el valor calculado de F es 9.27, rechace H0.
+No todos los coeficientes de regresión son 0.
+e) Rechace H0 si t  2.787 o t  2.787 (con un nivel de
+12/ 118  2.12
+PART 2
+1.
+H0:   90
+H1:   90
+Si t  2.567, rechace H0.
+t  96  90
+No rechace la nula. El tiempo medio en el parque podría ser de 90
+minutos.
+significancia de 1%). Quite inicialmente la variable 2 y vuelva a
+calcular. Quizás quite también las variables 1 o 4.
+2.
+H0: 1  2
+H1: 1  2
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 16)
+PARTE 1
+gl  14  12  2  24
+Si t   2.064 o t  2.064, entonces rechace H0.
+1.
+denominador
+2.
+índice
+3.
+cantidad
+4.
+periodo base
+5.
+1982-1984
+6.
+tendencia
+7.
+movimiento promedio
+8.
+autocorrelación
+9.
+residuo
+10.
+igual
+(14
+1)(30)2
+(12
+1)(40)2
+1 220.83
+sp
+t
+40.0
+13.7455
+2.910
+12≤
+A1 220.83 ¢ 1
+Rechace la hipótesis nula. Hay diferencia entre las medias de las
+millas recorridas.
+3.
+a) tres, porque hay 2 gl entre los grupos.
+b) 21, calculado por los grados totales de libertad más 1.
+c) Si el nivel de significancia es 0.05, el valor crítico es 3.55.
+d) H0: 1  2  3
+H1: las medias de tratamiento no son
+iguales.
+e) A un nivel de significancia de 5%, se rechaza la hipótesis nula.
+f)
+A un nivel de significancia de 5%, podemos concluir que las
+medias de tratamiento difieren.
+PARTE 2
+1.
+a) 111.54, calculado por (145 000130 000) 
+ 100 para 2006
+92.31, calculado por (120 000130 000) 
+ 100 para 2007
+130.77, calculado por (170 000130 000) 
+ 100 para 2008
+146.15, calculado por (190 000130 000) 
+ 100 para 2009
+b) 87.27, calculado por (120 000137 500) 
+ 100 para 2007
+126.64, calculado por (170 000137 500) 
+ 100 para 2008
+138.18, calculado por (190 000137 500) 
+ 100 para 2009
+2.
+a) 108.91, calculado por (1 1001 010) 
+b) 111.18, calculado por (4 5254 070) 
+c) 110.20, calculado por (5 4004 900) 
+d) 110.69, calculado por la raíz cuadrada de (111.18) 
+ (110.20)
+3.
+Para enero del quinto año, el pronóstico estacional ajustado es
+70.0875, calculado por 1.05 
+ [5.50  1.25(49)].
+Para febrero del quinto año, el pronóstico estacional ajustado es
+66.844, calculado por 0.983 
+ [5.50  1.25(50)].
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 14)
+PARTE 1
+1.
+vertical
+2.
+intervalo
+3.
+cero
+4.
+0.77
+5.
+nunca
+6.
+7.
+disminución de 0.5
+8.
+0.9
+9.
+cero
+10.
+ilimitado
+11.
+lineal
+12.
+residual
+13.
+dos
+14.
+matriz de correlación
+15.
+distribución normal
+TEST DE PRÁCTICA (DESPUÉS DEL CAPÍTULO 18)
+PARTE 1
+1.
+nominal
+2.
+al menos 30 observaciones
+3.
+dos
+4.
+5.
+número de categorías
+6.
+dependiente
+7.
+binomial
+8.
+comparando dos o más muestras independientes
+9.
+nunca
+10.
+poblaciones normales, desviaciones estándar iguales
+PARTE 2
+1.
+a) 30
+b) La ecuación de regresión es
+ 90.619X  0.9401. Si X es
+cero, la línea cruza el eje vertical en 0.9401. A medida que la
+variable independiente aumenta en una unidad, la variable
+dependiente aumenta en 90.619 unidades.
+c) 905.2499
+Yˆ

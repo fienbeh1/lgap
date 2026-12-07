@@ -1,0 +1,86 @@
+Sección A: Casos de negocios: Nacionales y globales
+C96
+la primera computadora personal verdadera. La MITS
+Altair utilizaba un microprocesador 8080 de Intel, que
+tenía un precio de $360. El primer programa que se
+ofrecía en venta con Altair era una versión del lenguaje
+de programación BASIC, editado por Bill Gates y Paul
+Allen, y diseñado para ejecutarse en el 8080. Los dos
+se habían mudado a Albuquerque para estar cerca de
+MITS y establecieron su empresa, Microsoft. Altair se
+vendía principalmente a los aicionados que querían editar el código de cómputo en casa (para lo cual, el Basic
+de Microsoft resultó muy útil).
+Microsoft. Desarrollado por Seattle Computer y llamado
+Q-DOS (iniciales de los términos ingleses quick y dirty
+operating system; sistema operativo rápido y sucio),
+fue adquirido por Microsoft por $50 000 cuando Bill
+Gates se enteró de que IBM estaba buscando un sistema
+operativo. Gates rebautizó el producto, y de inmediato
+mejoró y licenció el MS-DOS a IBM. En lo que fue una
+jugada maestra que tendría enormes repercusiones para
+el futuro de las partes implicadas, Gates, al darse cuenta
+de que los directivos de IBM estaban desesperados por
+un sistema operativo para lograr que su PC llegara al
+mercado a tiempo, negoció una licencia no exclusiva
+con IBM. Los ejecutivos de Intel, quienes se habían
+dado cuenta de que IBM desarrollaba una computadora personal, estaban profundamente decepcionados
+con la elección de MS-DOS y Microsoft. Después de
+visitar Microsoft, un ejecutivo de Intel comentó: ”Estas
+personas son ineptas. No son originales, en realidad no
+entienden lo que hacen, sus ambiciones son muy limitadas y no queda claro que aún así hayan tenido éxito.”4
+Por su parte, Microsoft había producido una versión de
+MS-DOS que podía ejecutarse en el microprocesador de
+Intel. A partir de ahí, les gustara o no, Microsoft e Intel
+estarían unidos en el trabajo.
+En poco tiempo surgieron varias empresas que
+fabricaban computadoras personales. La más exitosa
+de ellas fue Apple Computer, que introdujo su revolucionaria Apple II en 1977. Para esta época, varias otras
+empresas ya estaban fabricando microprocesadores,
+como Motorola, cuyo procesador Apple se usó en la
+Apple II. La Apple II fue un gran éxito comercial debido
+principalmente a su fácil uso. Además, editó uno de los
+primeros programas más exitosos, una hoja de cálculo
+llamada VisiCalc, para ejecutarse en la Apple II.
+El éxito comercial de la Apple II alentó a la empresa
+computacional más grande del mundo, IBM, a tomar en
+serio a la naciente industria de las computadoras personales. IBM comenzó a desarrollar su computadora
+personal en 1979 como un proyecto altamente secreto.
+Para acelerar la llegada del producto al mercado, IBM
+tomó una decisión estratégica monumental. Decidió utilizar “componentes listos para usar” para construir la
+PC en lugar de desarrollarlo todo ella misma, lo cual
+había sido su norma. En un principio, la empresa planeó
+utilizar un microprocesador de Motorola y un sistema
+operativo llamado CP/M de una empresa llamada Digital Research. Sin embargo, Motorola estaba retrasada en
+el desarrollo de su producto, y el trabajo con el CEO de
+Digital Research, Gary Kildall, era muy difícil. Después
+de buscar alternativas, IBM contactó a Intel y le ofreció
+comprar su último microprocesador, el 8088, que era
+una derivación del chip 8086 de Intel. Sin embargo, IBM
+no le dijo a Intel en qué iba a utilizar ese microprocesador (en un principio IBM dijo a Intel que iba a utilizarlo
+para una impresora). Como parte del trato, IBM insistió
+en fuentes alternativas del 8088. A regañadientes, Intel
+permitió que AMD y otras empresas produjeran el 8088
+bajo un contrato de licenciamiento. En 1982 se irmó un
+acuerdo de licenciamiento cruzado con AMD, el cual le
+daba a esta empresa el derecho a producir el chip 8088 y
+que vendría a atormentar a Intel durante años.
+Lanzada en 1981, la IBM PC fue un éxito instantáneo. Para impulsar las ventas, IBM ofrecía varias aplicaciones que se vendían por separado, incluida una versión
+de VisiCalc, un procesador de textos llamado EasyWriter
+y una famosa serie de programas de negocios de Peachtree
+Software. Durante los dos años siguientes, IBM vendería más de 500 000 PC, con lo que desbancaría a Apple
+como líder del mercado. IBM tenía lo que a Apple le
+faltaba: la capacidad de venderle a las corporaciones
+estadounidenses.
+A medida que las ventas de la IBM PC aumentaban,
+ocurrieron dos cosas. Primero, los desarrolladores independientes de software comenzaron a editar programas
+que se podían ejecutar en la IBM PC. Entre éstos había
+dos aplicaciones que fueron el motor de las adopciones
+de la IBM PC: programas de procesamiento de textos (WordPerfect) y una hoja de cálculo (Lotus 1-2-3).
+Segundo, el éxito de IBM dio lugar al nacimiento a fabricantes de clones que hacían PC “compatibles con IBM”
+que también utilizaban un microprocesador Intel y el sistema operativo MS-DOS de Microsoft. El primero y más
+exitoso de los fabricantes de clones fue Compaq, que
+en 1983 lanzó su primera computadora personal, una
+PC “portátil” de 28 libras. En su primer año, Compaq
+registró $111 millones en ventas, algo histórico en aquella época para el primer año de ventas de una empresa.
+Para el sistema operativo en su primera PC, IBM
+decidió utilizar el MS-DOS, el sistema operativo de

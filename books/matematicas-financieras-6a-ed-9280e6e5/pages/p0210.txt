@@ -1,0 +1,85 @@
+Ejemplo 1
+Una persona invierte $12 000. Calcule el valor futuro o monto al cabo de 2 años y
+3 meses si la inversión le reditúa un 10% capitalizable cada mes.
+Para
+saber
+más
+P
+s
+m
+Solución
+(segunda función de la tecla
+1. Se borran todas las variables del menú
+oprimiendo la tecla
+).
+2. Se ingresa la frecuencia de capitalización, que en este caso es de 12, ya que los
+, en
+el menú secundario.
+intereses se capitalizan cada mes. Para esto se teclea el 12 y se oprime
+3. Se presiona
+para volver al menú primario.
+4. Se ingresan los datos numéricos dados:
+12 000
+En las siguientes
+páginas encontrará
+más información
+sobre la calculadora
+financiera HP 17bII:
+r http://www.hp.com/
+latam/ec/calculadoras/
+mod_aprendizaje/
+profesionales/17bII.
+html
+r http://h10025.www1.
+Observe como una de las cantidades se ingresa con signo negativo, de acuerdo
+con la convención de signos.
+5. Se presiona la tecla
+para obtener el resultado: $15 013.87.
+■
+Ejemplo 2
+¿Qué tasa de interés anual será necesaria para acumular $24 000 en un año y medio
+sobre una inversión de $15 000 si la capitalización de los intereses es quincenal?
+hp.com/ewfrf/wc/
+document?docname
+bsia5199&tmp_task
+useCategory&cc
+mx&dlces&jumpid
+oc_r1002_mxes_s-001_
+r0001&lces&product
+6898247
+En la página http://
+www.moneychimp.
+com/calculator/
+compound_interest_
+calculator.htm se
+tiene una calculadora
+financiera para
+resolver problemas de
+interés compuesto.
+Solución
+1. Se borran las variables del menú
+oprimiendo la tecla
+.
+2. Como la capitalización de intereses es quincenal, entonces la frecuencia de caPara aprender a
+usar la calculadora
+financiera de Texas
+Instruments BA II Plus,
+visite la siguiente
+página: http://
+www.studyfinance.
+com/lessons/
+timevaluegrid/
+pitalización es 24. Por lo tanto, se teclea 24
+.
+3. Se ingresan los datos:
+15000
+24000
+4. Se oprime la tecla
+para obtener el resultado: 31.539% anual.
+■
+Ejercicios 6.1
+1. Calcule la tasa de interés por período de capitalización y el número de
+períodos de capitalización para un capital invertido a interés compuesto
+durante,
+a) 3 años con tasa de interés del 12% anual capitalizable cada mes.
+Interés compuesto e inflación

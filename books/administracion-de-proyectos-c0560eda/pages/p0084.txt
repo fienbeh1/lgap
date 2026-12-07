@@ -1,0 +1,31 @@
+60 Administración de proyectos
+2.5 Metodología de un proyecto
+En el capítulo anterior defi nimos la metodología como “Un sistema de prácticas, técnicas, procedimientos y normas utilizado por quienes trabajan en una disciplina”. En este
+inciso proponemos, para especifi car la metodología de un proyecto concreto o para defi nir una metodología de trabajo estándar destinada a una organización, sumar el o los
+métodos a usar y el ciclo de vida seleccionado, como se aprecia en la fi gura 2.9. O sea
+que planteamos en realidad, de manera simplifi cada, secuenciar las fases propias del
+método de acuerdo con el orden establecido en el ciclo de vida para obtener la estrategia
+metodológica a seguir en el proyecto.
++
+= Metodología
+Método
+Ciclo
+de vida
+Figura 2.9 Metodología
+Defi nir la metodología del proyecto es un paso importante para su planifi cación, ya
+que tener claro qué vamos a producir y cómo lo vamos a hacer es básico para sacar adelante el esfuerzo a realizar. Es conveniente además ver la metodología como una forma
+estratégica de trabajo, porque no sólo es importante trabajar mucho durante el desarrollo de un proyecto, sino trabajar bien. Y esto consiste en conocer los aspectos clave, dependiendo del contexto en que se da el proyecto, para sacarles el mejor provecho y tener
+mayores probabilidades de llevarlo a buen término.
+Como ya lo discutimos previamente, es conveniente además trabajar de manera estandarizada por las múltiples ventajas que esto ofrece. Por ello, además del método a utilizar
+y el ciclo de vida elegido, es importante escoger una serie de estándares, de proceso y de
+producto, y utilizarlos en el desarrollo del proyecto.
+Respecto de la elección de una metodología de trabajo en el área de aplicación de
+procesos de software, recomendamos remitirse al documento “Especifi cación de procesos
+para el diseño de ciclos de vida para el desarrollo de software”, de José Carlos Peña Gómez
+(ver fi cha de referencia). Hay que advertir que, como en este caso, ciertos autores identifi can ciclo de vida con metodología; o dicho de otra manera, la metodología defi nida
+toma su nombre del ciclo de vida elegido.
+2.6 Metodologías ágiles
+Existe, principalmente en el área de desarrollo de software, toda una familia de las llamadas metodologías ágiles. En lo que corresponde a la administración de proyectos, nosotros
+entendemos que básicamente se trata de combinar el método de desarrollo de nuevos
+productos y el ciclo de vida incremental o evolutivo, y sistematizarlo a lo largo del proyecto.
+[Highsmith 04] nos da elementos para comparar la administración de proyectos propuesta por el PMI con la metodología ágil, como se muestra a continuación en la tabla 2.13.

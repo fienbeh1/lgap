@@ -1,0 +1,118 @@
+16.9 Datos desestacionalizados
+Trimestre
+Año
+I
+II
+III
+IV
+Determine el índice estacional habitual de cada uno de los cuatro trimestres.
+10. Appliance Center vende diversos aparatos domésticos y equipo electrónico. En los últimos cuatro
+trimestres reportó las siguientes ventas trimestrales (en millones de dólares).
+Trimestre
+Año
+I
+II
+III
+IV
+5.3
+4.1
+6.8
+6.7
+4.8
+3.8
+5.6
+6.8
+4.3
+3.8
+5.7
+6.0
+5.6
+4.6
+6.4
+5.9
+Determine un índice estacional habitual de cada uno de los cuatro trimestres.
+16.9 Datos desestacionalizados
+Por ejemplo, un conjunto de índices habituales es muy útil para ajustar las series de ventas de
+fluctuaciones estacionales. La serie de ventas resultantes se denominan ventas desestacionalizadas o estacionalmente ajustadas. La razón para desestacionalizar la serie de ventas
+es eliminar las fluctuaciones estacionales de modo que sea posible estudiar la tendencia y el
+ciclo. Para ilustrar el procedimiento, los totales de las ventas trimestrales de Toys International
+de la tabla 16-6 aparecen en la columna 1 de la tabla 16-9.
+OA7 Desestacionalizar
+datos mediante un índice
+estacional.
+TABLA 16-9 Ventas reales y desestacionalizadas de Toys International
+(1)
+(2)
+(3)
+Índice
+Ventas
+Año
+Trimestre
+Ventas
+estacional
+desestacionalizadas
+Invierno
+6.7
+0.765
+8.76
+Primavera
+4.6
+0.575
+8.00
+Verano
+10.0
+1.141
+8.76
+Otoño
+12.7
+1.519
+8.36
+Invierno
+6.5
+0.765
+8.50
+Primavera
+4.6
+0.575
+8.00
+Verano
+9.8
+1.141
+8.59
+Otoño
+13.6
+1.519
+8.95
+Invierno
+6.9
+0.765
+9.02
+Primavera
+5.0
+0.575
+8.70
+Verano
+10.4
+1.141
+9.11
+Otoño
+14.1
+1.519
+9.28
+Invierno
+7.0
+0.765
+9.15
+Primavera
+5.5
+0.575
+9.57
+Verano
+10.8
+1.141
+9.47
+Otoño
+15.0
+1.519
+9.87
+(continúa)

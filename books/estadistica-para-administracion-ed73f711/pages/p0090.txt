@@ -1,0 +1,37 @@
+Capítulo 2 Estadística descriptiva Parte 2
+afirmativa, ya que pueden utilizarse números individuales que permiten describir ciertas características de dicho conjunto. En estadística, estos reciben el nombre de estadísticos descriptivos cuya
+definición es la siguiente:
+Los estadísticos descriptivos constituyen el resumen de la característica que se estudia, lo que
+permite tomar una decisión más rápida y satisfactoria sin tener que consultar nuevamente
+todas las observaciones.
+De acuerdo con sus características, los estadísticos se pueden clasificar en:
+1. Medidas de tendencia central y de posición.
+2. Medidas de variabilidad.
+3. Medida de forma o sesgo.
+4. Medida de curtosis.
+La posición es la característica más importante en la descripción de una serie de datos. La
+mayoría de la serie de datos tiende a reunirse alrededor de un determinado punto (medio o típico),
+o bien a ubicarse (posición o localización) de manera específica dentro de una serie de datos; por
+lo anterior, estas medidas reciben el nombre de tendencia central.
+Las medidas de variabilidad se refieren al esparcimiento o grado de dispersión que tienen los
+datos con respecto a una medida de posición, o a sus datos extremos. Una dispersión pequeña
+indica un grado alto de uniformidad y una grande, muy poca uniformidad.
+La medida de sesgo o asimetría tiene por objeto mostrar si la distribución de frecuencias de un
+conjunto de datos es simétrica o asimétrica con respecto a una medida de posición.
+Por último, la medida de curtosis permite cuantificar el tamaño del pico o afilamiento que
+presenta una distribución de frecuencias, y es más simple realizar su interpretación en forma gráfica.
+A continuación se analizarán cada una de estas medidas.
+Medidas de tendencia central y de posición
+La característica más importante de una serie de datos obtenidos de la población para una muestra es la posición. Todas las series de datos tienden a reunirse o condensarse en un solo valor
+central (llamado promedio), en el cual se distribuyen todos los datos muestrales.
+Para comprender el significado del valor medio o central, es necesario recordar que una serie
+se forma por términos cuyos valores pueden ser iguales o diferentes, pero siempre hay uno con
+valor mínimo y otro con valor máximo; entonces, todo valor comprendido entre el valor mínimo
+del término y el máximo se conoce como valor medio.
+Al preguntar la edad a un grupo de personas que se encuentra en la parada de la ruta 3 del PumaBus, en Ciudad Universitaria, se obtuvo la serie siguiente:
+EJEMPLO 1
+17, 18, 18, 18, 18, 19, 19, 19, 19, 19, 20, 20, 21, 21, 22, 23, 25, 26 años
+Como puede apreciarse, el valor mínimo de la serie es 17 y el máximo 26; por tanto, los valores
+comprendidos entre estas cifras son los valores medios de la serie. Se puede afirmar que el promedio aritmético de una serie de términos es un valor medio. El promedio aritmético para esta serie
+es de 20 años, porque al dar a cada valor de la serie el valor del promedio aritmético de 20, la suma
+es igual que la de los términos de la serie.

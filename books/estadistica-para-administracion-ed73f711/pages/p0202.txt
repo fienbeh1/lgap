@@ -1,0 +1,70 @@
+Capítulo 3 Probabilidad
+El suceso A asociado con el espacio muestral representa el informe favorable del estudio de
+mercado.
+P(B1) 5 0.75
+P(B2) 5 0.25
+A
+P(A/B1)
+P(A/B2)
+F
+Figura 3.8
+La probabilidad de seleccionar un no break que trabaje de acuerdo con las especificaciones,
+dado que se vendió por la tienda sur o norte.
+C
+Cuadro 3.30
+Trabaje de acuerdo con las especificaciones;
+Probabilidad
+vendido por la tienda
+condicional
+Sur
+P (A/B1) 5 0.80
+Norte
+P (A/B2) 5 0.60
+La probabilidad de seleccionar un no break que trabaje de acuerdo con las especificaciones,
+dado que se vendió por la tienda sur, se calcula utilizando el teorema de Bayes.
+( /
+)
+(0.80)(0.75)
+(0.80)(0.75)
+(0.25)(0.60)
+P A B 5
+( /
+)
+0.60
+0.60
+0.15
+0.60
+0.75
+P A B 5
+P(A/B1) 5 0.80
+Una oficina de la Secretaría del Trabajo, en el Departamento de Capacitación tiene cuatro secretarias (Sofía, Marina, Karina y Tomasa), que elaboran los expedientes de las diferentes empresas
+que han enviado a capacitar a sus trabajadores. Cada una de ellas controla respectivamente 25, 55,
+13 y 7% de los archivos del departamento. Con base en la experiencia del año pasado se sabe que
+las probabilidades de que estas secretarias traspapelen los expedientes son de: 0.05, 0.10, 0.10 y
+0.05 respectivamente. Calcular la probabilidad de que se culpe a Sofía de haber traspapelado un
+expediente.
+EJEMPLO 15
+La probabilidad se calcula utilizando el teorema de Bayes:
+P S A
+T
+(
+/ )
+(0.25)(0.05)
+(0.25)(0.05)
+(0.55)(0.10)
+(0.13)(0.10)
+(0.07)(0.05)
+(
+/ )
+0.0125
+0.0125
+0.055
+0.013
+0.0035
+0.0125
+0.084
+P S A
+T
+P(ST/A) 5 0.15
+Cinco por ciento de los expedientes traspapelados los trabaja la secretaria número uno. Del total
+de los expedientes traslapados, 15% son su responsabilidad.

@@ -1,0 +1,58 @@
+CAPÍTULO 12 Análisis de la varianza
+3.
+Se dan las siguientes hipótesis.
+H0: 2
+1  2
+H1: 2
+1  2
+En una muestra aleatoria de ocho observaciones de la primera población resultó una desviación
+estándar de 10. En una muestra aleatoria de seis observaciones de la segunda población resultó
+una desviación estándar de 7. A un nivel de significancia de 0.02, ¿hay alguna diferencia entre las
+variaciones de las dos poblaciones?
+4.
+Se dan las siguientes hipótesis.
+H0: 2
+1  2
+1 7 2
+H1: 2
+En una muestra aleatoria de cinco observaciones de la primera población resultó una desviación
+estándar de 12. Una muestra aleatoria de siete observaciones de la segunda población reveló una
+desviación estándar de 7. A un nivel de significancia de 0.01, ¿varía más la primera población?
+5.
+Arbitron Media Research, Inc., realiza un estudio sobre los hábitos de escuchar iPod de hombres
+y mujeres. Una parte del estudio incluyó el tiempo medio de escucha. Se descubrió que el tiempo
+medio de escucha de los hombres era de 35 minutos por día. La desviación estándar de la muestra de los 10 hombres estudiados fue de 10 minutos por día. El tiempo medio de escucha de las
+12 mujeres estudiadas también fue de 35 minutos, pero la desviación estándar muestral fue de 12
+minutos. A un nivel de significancia de 0.10, ¿puede concluir que hay una diferencia entre las variaciones de los tiempos de escucha de los hombres y las mujeres?
+6.
+Un corredor de bolsa de Critical Securities reportó que la tasa de rendimiento media de una muestra de 10 acciones de la industria petrolera era de 12.6%, con una desviación estándar de 3.9%.
+La tasa de rendimiento media de una muestra de 8 acciones de compañías de servicios fue de
+10.9%, con una desviación estándar de 3.5%. A un nivel de significancia de 0.05, ¿puede concluir
+que varían más las acciones de la industria petrolera?
+12.4 Suposiciones en el análisis
+de la varianza (ANOVA)
+Otro uso de la distribución F es el análisis de la técnica de la varianza (ANOVA), en la cual se
+comparan tres o más medias poblacionales para determinar si pueden ser iguales. Para
+emplear ANOVA, se supone lo siguiente:
+1.
+Las poblaciones siguen la distribución normal.
+2.
+Las poblaciones tienen desviaciones estándares iguales
+3.
+Las poblaciones son independientes.
+().
+Cuando se cumplen estas condiciones, F se emplea como la distribución del estadístico de
+prueba.
+¿Por qué es necesario estudiar ANOVA? ¿Por qué no sólo se emplea la prueba de las diferencias entre medias poblacionales, como se analizó en el capítulo anterior? Se puede comparar dos medias poblacionales a la vez. La razón más importante es la acumulación indeseable
+del error tipo I. Para ampliar la explicación, suponga cuatro métodos distintos (A, B, C y D) para
+capacitar personal para ser bomberos. La asignación de cada uno de los 40 prospectos del
+grupo de este año es aleatoria en cada uno de los cuatro métodos. Al final del programa de
+capacitación, a los cuatro grupos se les administra una prueba común para medir la comprensión de las técnicas contra incendios. La pregunta es: ¿existe una diferencia entre las calificaciones medias del examen de los cuatro grupos? La respuesta a esta pregunta permitirá
+comparar los cuatro métodos de capacitación.
+Si emplea la distribución t para comparar las cuatro medias poblacionales, tendría que
+efectuar seis pruebas t distintas. Es decir, necesitaría comparar las calificaciones medias de
+los cuatro métodos como sigue: A contra B, A contra C, A contra D, B contra C, B contra D y
+C contra D. Si el nivel de significancia es de 0.05, la probabilidad de una decisión estadística
+correcta es de 0.95, calculada de 1 – 0.05. Como se realizaron seis pruebas separadas (indeEl uso de la distribución t
+conduce a la acumulación del
+error tipo I.

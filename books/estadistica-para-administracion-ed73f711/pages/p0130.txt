@@ -1,0 +1,62 @@
+Capítulo 2 Estadística descriptiva Parte 2
+El teorema expresa que por lo menos 1 2 (1/k2) valores estarán dentro de 6k desviaciones
+estándar de la media, sin importar la forma de la distribución. El teorema especifica que al menos
+75% de todos los valores está dentro de 62s de la media, porque si k 5 2, entonces 1 2 (1/22) 5
+3/4 5 75. Por otro lado, la regla empírica indica que si los datos están normalmente distribuidos,
+95% de todos los valores estará dentro de m 6 2s. Asimismo, el porcentaje que está dentro de tres
+desviaciones estándar desde la media es de por lo menos 89% de todos los valores que se encuentran dentro de 63s; si k 5 3, entonces 1 2 (1/32) 5 8/9 5 0.89. En el caso de la regla empírica es
+de 99.73%.
+Al utilizar una fórmula para el cálculo de las proporciones, el valor de k puede tomar valores
+mayores que uno (k . 1) (cuadro 2.21).
+C
+Cuadro 2.22 Cálculo de k del teorema de Chebyshev
+Número de desviaciones estándar, k
+Proporción mínima de observaciones dentro del límite m 6 k s
+1 2 (1/12) 5
+0.0
+1 2 (1/22) 5
+3/4 5 0.75
+1 2 (1/32) 5
+8/9 5 0.89
+1 2 (1/42) 5
+15/16 5 0.94
+1 2 (1/52) 5
+24/25 5 0.96
+Se toma una muestra de 28 garibaldis de la primera horneada del día para saber si la báscula automática pesa correctamente la masa. El peso promedio de un garibaldi es de 100 gramos, con una
+desviación estándar aceptada de 4 gramos. Se desconoce la distribución de la población, pero se
+sospecha que no tiene forma de campana. Como la distribución no es simétrica, entonces se debe
+utilizar la regla de Chebyshev, ya que la regla empírica sólo se usa cuando la distribución tiene forma
+de campana.
+EJEMPLO 42
+C
+Cuadro 2.23 Variación en porcentaje de los valores con respecto a la media
+Número de desviaciones
+Chebyshev para toda
+distribución m 6 k s
+Intervalo
+Regla empírica para la distribución
+estándar k
+en forma de campana
+Al menos 0.0%
+m 6 1s
+Aproximadamente 68%
+Al menos 75%
+m 6 2s
+Aproximadamente 95%
+Al menos 88.89%
+m 6 3s
+Aproximadamente 99.7%
+La asistencia promedio al estadio Olímpico de Ciudad Universitaria a un juego de los pumas es
+de 35 000 personas, con desviación estándar de 4 200. Para dar solución a las dos preguntas del
+problema utilice el teorema de Chebyshev.
+EJEMPLO 43
+a) Encontrar el intervalo cuándo hay una asistencia del 80%.
+b) Se estima una asistencia a los juegos de los pumas como local de 25 000 a 46 000 aficionados,
+el intervalo a qué porcentaje corresponde de asistencia.
+c) 1
+0.80
+k
+despejando k se tiene:
+0.2
+k 5
+entonces: k 5 2.236 L 2.24

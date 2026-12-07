@@ -1,0 +1,108 @@
+Al sustituir n  50, a1  5 y a50  348 en la ecuación (4.2) se tiene
+S
+(
+)
+=
++
+=
+■
+Una fórmula alternativa para calcular la suma de los n primeros términos de una
+sucesión aritmética es:
+S
+n
+a
+n
+d
+2 2
+(
+1)
+n
+[
+]
+=
++
+−
+(4.3)
+La solución del ejemplo 4.8 utilizando la ecuación (4.3) sería:
+S
+2 2(5)
+(50
+1)(7)
+n
+[
+]
+=
++
+−
+=
+Ejemplo 4.9
+Encuentre la suma de todos los números pares del 100 al 800, inclusive.
+Solución
+El problema consiste en hallar la suma de los términos de la sucesión aritmética 100,
+102, 104, 106, …, 800. La sucesión tiene una diferencia común igual a 2.
+El número de términos que forman la sucesión es
+=
+−
++
+=
+−
++
+=
+n
+a
+a
+d
+n
+Por lo tanto,
+S
+157 950
+(
+)
+=
++
+=
+■
+Ejemplo 4.10
+El último término de una sucesión aritmética, que consta de once términos, es 0. Si la
+suma de los 11 términos es 11 000, obtenga el primer término y la diferencia común.
+Solución
+Se despeja a1 de la fórmula (4.2).
+S
+n a
+a
+(
+)
+=
++
+n
+n
+S
+n
+a
+a
+n
+=
++
+n
+a
+S
+n
+a
+n
+=
+−
+n
+Al sustituir los valores numéricos, se tiene
+a
+S
+n
+a
+(2)(11 000)
+n
+n
+1 =
+−
+=
+−
+=
+Sucesiones y series

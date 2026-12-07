@@ -1,0 +1,47 @@
+N11
+Trabajar desde Internet, de manera que no sea necesaria la presencia
+física en la empresa
+N12
+Colaboración en los procesos de varios actores en lo relativo a: control de
+versiones y de estatus, administración de fechas y mensajería.
+Planifi cación del proyecto 131
+x
+x
+x
+x
+Matriz para registrar los productos de cada etapa asociados con los requisitos. En cada celda se anotarán los nombres
+y la fecha de aprobación.
+Análisis situaSelección de
+cional
+software
+Implantación
+Evaluación
+F01
+…
+…
+…
+…
+…
+(ESCRIBIR LA FECHA EN LA QUE ALCANZÓ EL ESTATUS.)
+Aprobado (línea base)
+Analizado
+Implantado
+Evaluado y cerrado
+F01
+F02
+…
+1. Justifi cación del proyecto
+El proyecto responde a la necesidad de automatizar los procesos de negocio de la empresa una vez mejorados durante
+un esfuerzo previo. Deberá obtenerse un sistema de software que provea a los empleados y directivos la información
+necesaria para realizar su trabajo efi cientemente.
+2. Metodología del proyecto
+Los métodos a aplicar en este proyecto son el de consultoría —que incluye las etapas de diagnóstico, planifi cación de
+medidas a tomar, su aplicación y la terminación del proyecto—, y el método de implantación de software de aplicación,
+ambos entrelazados.
+El ciclo de vida que consideramos adecuado para este caso es de tipo incremental, ya que la dirección ha fi jado
+como prioritario automatizar ciertos procesos, como son las ventas, la facturación y la cobranza; además, la implantación debe seguir una secuencia lógica de trabajo privilegiando los almacenes, que son el gozne que articula lo demás.
+Los consultores tienen los conocimientos y la experiencia en este tipo de proyectos, pero no se cuenta con los recursos
+necesarios para trabajar todos los procesos simultáneamente. Los consultores contratados tienen la ventaja de que ya
+se realizó un trabajo previo, y obviamente, tendrán acceso a la documentación de los esfuerzos de mejora efectuados
+con anterioridad. Se estima cierto riesgo en el proyecto debido, entre otros, a las posibles manifestaciones de resistencia al cambio de algunos empleados reticentes.
+Por otro lado, aunque se prevé adquirir un paquete de software comercial, se considera desde ahora que posiblemente sea necesario hacerle algunas adecuaciones y cierto desarrollo complementario.

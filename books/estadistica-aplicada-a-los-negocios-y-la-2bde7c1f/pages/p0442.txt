@@ -1,0 +1,40 @@
+12.4 Suposiciones en el análisis de la varianza (ANOVA)
+pendientes), la probabilidad de que no se tome una decisión incorrecta debido al error de
+muestreo en cualquiera de las seis pruebas independientes es:
+P(todas correctas)  (0.95)(0.95)(0.95)(0.95)(0.95)(0.95)  0.735
+Para encontrar la probabilidad de que al menos tenga un error debido al muestreo, reste este
+resultado a 1. Por lo tanto, la probabilidad de al menos una decisión incorrecta debida al
+muestreo es de 1 – 0.735  0.265. En resumen, si realiza seis pruebas independientes con la
+distribución t, la posibilidad de rechazar una hipótesis nula verdadera debido al error de muestreo se incrementa de 0.05 a un nivel insatisfactorio de 0.265. Es obvio que necesita un mejor
+método que realizar seis pruebas t. ANOVA le permite comparar las medias de tratamiento de
+forma simultánea y evitar la acumulación del error de tipo I.
+ANOVA se desarrolló para aplicaciones en agricultura, y aún se emplean muchos de los
+términos relacionados con ese contexto. En particular, con el término tratamiento se identifican las diferentes poblaciones que se examinan. Por ejemplo, el tratamiento se refiere a cómo
+se trató una extensión de terreno con un tipo particular de fertilizante. La siguiente ilustración
+aclarará el término tratamiento y mostrará la aplicación de ANOVA.
+OA3 Describir el enfoque
+ANOVA para probar
+diferencias entre medias
+muestrales.
+Ejemplo
+Joyce Kuhlman es gerente de un centro financiero regional y desea comparar la productividad,
+medida por el número de clientes atendidos, de tres empleados. Selecciona cuatro días en
+forma aleatoria y registra el número de clientes que atendió cada empleado. Los resultados
+son:
+Wolfe
+White
+Korosa
+Solución
+¿Hay alguna diferencia en el número medio de clientes atendidos? En la gráfica 12-1 se ilustra
+cómo pueden aparecer las poblaciones si hubiera una diferencia en las medias del tratamiento. Observe que las poblaciones siguen la distribución normal y la variación en cada población
+es la misma. Sin embargo, las medias no son iguales.
+Wolfe
+Empleado
+Korosa
+White
+μ1
+μ2
+μ3
+Clientes
+atendidos
+GRÁFICA 12-1 Caso en el que las medias del tratamiento son diferentes

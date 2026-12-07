@@ -1,0 +1,47 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Comandos de software
+1. Los comandos en MegaStat para elaborar la prueba de bondad de ajuste de ji cuadrada de la página 652 son:
+a)
+Escriba la información de la tabla 17-2 en una hoja de
+cálculo, como se muestra.
+b)
+Seleccione MegaStat, Chi-Square/Crosstabs y Goodness of Fit Test, y oprima Enter.
+c)
+En el cuadro de diálogo seleccione B2:B5 como los
+Observed values, C2:C5 como los Expected values y
+escriba 0 como el Number of parameters estimated
+from the data. Haga clic en OK.
+2. Los comandos en MegaStat para elaborar las pruebas de
+bondad de ajuste de ji cuadrada de las páginas 657 y 658
+son los mismos excepto por el número de artículos en las
+columnas de frecuencia observada y esperada. Sólo se
+muestra un cuadro de diálogo.
+a)
+Escriba la información sobre los niveles de administración de la página 658.
+b)
+Seleccione MegaStat, Chi-Square/Crosstabs y Goodness of Fit Test, y oprima Enter.
+c)
+En el cuadro de diálogo seleccione B2:B7 como los
+Observed values, C2:C7 como los Expected values y
+escriba 0 como el Number of parameters estimated
+from the data. Haga clic en OK.
+3. Los comandos de Minitab para la prueba de normalidad de
+la página 663 son:
+a)
+Ingrese los datos del Applewood Auto Group.
+b)
+Seleccione Stat, Basic Statistics y Normality Test.
+c)
+Seleccione la variable Profit, seleccione None para Percentile Lines, y seleccione Anderson-Darling como
+the Test for Normality.
+4. Los comandos en Minitab para el análisis de ji cuadrada de
+la página 670 son:
+a)
+Escriba los nombres de las variables en la primera
+columna y los datos en las siguientes dos columnas.
+b)
+Seleccione Stat, Table y luego haga clic en Chi-Square
+Test, y oprima Enter.
+c)
+En el cuadro de diálogo seleccione las columnas
+Outstanding a Unsatisfactory y haga clic en OK.

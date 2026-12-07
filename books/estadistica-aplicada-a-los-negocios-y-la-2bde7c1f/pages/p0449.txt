@@ -1,0 +1,11 @@
+CAPÍTULO 12 Análisis de la varianza
+Existen algunas diferencias sutiles entre la captura de pantalla y los cálculos anteriores. Estas
+diferencias se deben al redondeo.
+Observe que en Excel se emplea el término “Between Groups” (Entre grupos) para “Tratamientos”, y “Within Groups” (Dentro de grupos) para “Error”. Sin embargo, tienen el mismo
+significado. El valor p es 0.0007. Ésta es la probabilidad de determinar un valor del estadístico de prueba de esta magnitud o mayor cuando la hipótesis nula es verdadera. En otras palabras, es la probabilidad de calcular un valor F mayor que 8.99 con 3 grados de libertad en el
+numerador y 18 grados de libertad en el denominador. Por lo tanto, cuando se rechaza la hipótesis nula en este caso hay una posibilidad muy remota de cometer un error tipo I.
+En seguida se presenta la captura de pantalla de Minitab del ejemplo de las calificaciones
+de los pasajeros de aerolíneas, similar a la captura de pantalla de Excel. La salida también está
+en la forma de una tabla ANOVA. Además, Minitab proporciona información sobre las diferencias entre medias. Esto se analiza en la siguiente sección.
+En el sistema Minitab se emplea el término “Factor” en lugar de tratamiento, con el mismo
+significado.

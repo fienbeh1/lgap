@@ -1,0 +1,39 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Comandos de software
+1. Los comandos en Minitab para la captura de pantalla que
+muestra el coeficiente de correlación de la página 474 son:
+a)
+Escriba el nombre del representante de ventas en C1, el
+número de llamadas en C2 y el de las ventas en C3.
+b)
+Seleccione Stat, Basic Statistics y Correlation.
+c)
+Seleccione Calls y Units Sold como las variables, haga
+clic en Display p-values, y luego haga clic en OK.
+2. Los comandos para la captura de pantalla de Excel de la
+página 487 son:
+a)
+Escriba los nombres de las variables en la fila 1 de las
+columnas A, B y C. Escriba los datos en las filas 2 a 11
+en las mismas columnas.
+b)
+Seleccione Data en la barra de herramientas. En el
+extremo derecho, seleccione Data analysis, Regression y haga clic en OK.
+c)
+Para la hoja de cálculo tiene Calls en la columna B y
+Sales en la columna C. El Input Y-Range es C1:C11, y
+el Input X-Range, B1:B11. Haga clic en Labels, seleccione E1 como Output Range, y haga clic en OK.
+3. Los comandos en Minitab para los intervalos de confianza y
+de predicción de la página 494 son:
+a)
+Seleccione Stat, Regresión y Fitted line plot.
+b)
+En el siguiente cuadro de diálogo la Response (Y) es
+Sales, y el Predictor (X) es Calls. Seleccione Linear
+para el tipo de modelo de regresión y luego haga clic en
+Options.
+c)
+En el cuadro de diálogo Options haga clic en Display
+confidence and prediction bands, utilice 95.0 para el
+nivel de confianza y en el cuadro Title escriba el encabezado apropiado; luego haga clic en OK y en OK otra
+vez.

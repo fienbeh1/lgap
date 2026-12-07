@@ -1,0 +1,47 @@
+18.4 Prueba de Wilcoxon de la suma de rangos de muestras independientes
+18.4 Prueba de Wilcoxon de la suma
+de rangos de muestras independientes
+Un procedimiento diseñado para determinar si dos muestras independientes provienen de
+poblaciones equivalentes es la prueba de Wilcoxon de la suma de rangos. Esta prueba es
+una alternativa a la prueba t de dos muestras descrita en la página 383, capítulo 11. Recuerde
+que la prueba t requiere que las dos poblaciones sigan la distribución normal y tengan varianzas poblacionales iguales. La prueba de Wilcoxon de la suma de rangos no requiere estas condiciones.
+OA4 Realizar e interpretar
+la prueba de la suma de los
+rangos de Wilcoxon de
+muestras independientes.
+Esta prueba se basa en la suma de los rangos. Los datos se clasifican como si las observaciones fueran parte de una sola muestra. Si la hipótesis nula es verdadera, los rangos tendrán una distribución casi uniforme entre las dos muestras, y la suma de los rangos de las dos
+muestras será casi igual. Es decir, los rangos bajo, medio y alto deberán dividirse en forma
+equitativa entre las dos muestras. Si la hipótesis alternativa es verdadera, una de las muestras
+tendrá mayor cantidad de rangos bajos y, por lo tanto, una suma de rangos menor. La otra
+muestra tendrá mayor cantidad de rangos altos, por lo que la suma de rangos será mayor. Si
+cada una de las muestras contiene al menos ocho observaciones, se utiliza la distribución normal estándar como estadístico de prueba. La fórmula es:
+Prueba basada en la suma de
+rangos.
+W  n1(n1  n2  1)
+(18-4)
+z 
+A
+n1n2(n1  n2  1)
+donde:
+es el número de observaciones de la primera muestra.
+es el número de observaciones de la segunda muestra.
+W es la suma de los rangos de la primera población.
+n2
+n1
+Ejemplo
+Dan Thompson, presidente de CEO Airlines, hace poco observó un aumento del número de
+personas que no llegan a tomar los vuelos que salen de Atlanta. Su interés principal es determinar si hay más personas que no se presentan a tomar los vuelos que salen de Atlanta en
+comparación con vuelos que salen de Chicago. Una muestra de nueve vuelos de Atlanta y
+ocho de Chicago aparece en la tabla 18-4. Con un nivel de significancia de 0.05, ¿es posible
+concluir que hay más personas que no se presentan a tomar los vuelos que salen de Atlanta?
+TABLA 18-4 Número de personas que no se presentan a los vuelos programados
+Atlanta
+Chicago
+Atlanta
+Chicago
+Solución
+Si las poblaciones de personas que no se presentan a tomar los vuelos siguen la distribución
+normal de probabilidad y tienen varianzas iguales, es adecuada la prueba t de dos muestras
+que estudió en la sección 11.4 del capítulo 11. En este caso, Thompson considera que estas
+dos condiciones no se pueden cumplir. Por lo tanto, la prueba adecuada es la no paramétrica
+de Wilcoxon de la suma de rangos.

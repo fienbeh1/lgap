@@ -1,0 +1,52 @@
+Medidas de tendencia central y de posición
+1/5 de 16.0, 1/5 de 17.5, 1/5 de 20.00, 1/5 de 26.00 y 1/5 de 30.50
+Entonces la media aritmética puede calcularse así:
+X 5 1/5(16.0) 1 1/5(17.0) 1 1/5(20.00) 1 1/5(26.00) 1 1/5(30.50) 5 $110.00
+La media ponderada, a diferencia de la media aritmética, permite asignar un ponderador o
+peso específico distinto de cada dato, según su importancia en el cálculo global; así, esta medida
+puede expresarse matemáticamente de la siguiente manera:
+e
+e
+∑
+(
+)
+w x
+i
+i
+i
+(2.8)
+X
+w
+∑
+w
+i
+i
+donde:
+X w 5 media ponderada.
+wi 5 peso asignado a cada elemento “i” en la media ponderada i 5 1, 2, 3, ... e.
+xi 5 cada uno de los elementos a ponderar, i 5 1, 2, 3, ... e.
+Un buen ejemplo del uso de una media ponderada es el cálculo de la calificación final, que los
+profesores realizan a los alumnos en cada módulo, en la UAM-X.1
+En la Universidad Autónoma Metropolitana, Unidad Xochimilco, el sistema de estudio es modular. El módulo está compuesto de un seminario de teoría y uno o varios talleres de apoyo. Suponga que un estudiante de administración del quinto módulo obtuvo las siguientes calificaciones en
+el trimestre: 9 en el seminario, 8 en matemáticas y 7 en el taller de contabilidad. La media aritmética de estas calificaciones da como resultado 8.
+EJEMPLO 9
+En este caso, como el módulo consta de tres partes, entonces se ponderan con base en el siguiente criterio: 75% el seminario, 20% los contenidos de matemáticas y 5%, el taller de contabilidad (cuadro 2.3). La escala de calificaciones es: “MB” (9210), “B” (8 2 8.9), “S” (7 2 7.9) y
+“NA”. Con esto último se puede determinar que el alumno obtuvo una calificación de 8.7, la cual
+equivale a “B”.
+C
+Cuadro 2.3
+Seminario
+Matemáticas
+Contabilidad
+Datos
+Ponderaciones
+(75)(9)
+(20)(8)
+(5)(7)
+8.7
+X w
+La mayor dificultad para aplicar este estadístico es determinar, el valor que deben tener los
+ponderadores para cada elemento.
+La hoja electrónica de cálculo facilita de manera considerable el cálculo de medias ponderadas, ya que permite probar diversos ponderadores en un mismo problema (figura 2.10).
+1 Tomado con modificaciones de A. Pierdant y J. Rodríguez (2011), Elementos básicos de estadística para ciencias sociales,
+UAM-X, pp. 116 y 117.

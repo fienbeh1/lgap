@@ -1,0 +1,43 @@
+Distribuciones continuas de probabilidad
+donde:
+e 5 2.71828
+m 5 3.14159
+m 5 media de la población
+s 5 desviación estándar de la población
+X 5 cualquier valor de la variable aleatoria continua (2` , X , 1 `)
+De la expresión matemática anterior puede observarse que la probabilidad de la variable aleatoria X depende solo de dos parámetros: la media de la población (m) y la desviación estándar de
+la población (s). Esto último significa que cada que se especifica una combinación de media poblacional y desviación estándar poblacional se obtiene una distribución de probabilidad normal y,
+por tanto, una curva normal diferente (figuras 5.7 y 5.8).
+Los cálculos de la función de densidad de probabilidad de una distribución normal serían muy
+complicados por la infinidad de combinaciones de m y s, lo que implicaría construir gran cantidad
+de tablas de probabilidad. Para evitar toda esta labor se construye una sola tabla de probabilidades
+denominada distribución normal estándar. Esta tiene como objetivo convertir cualquier variable
+aleatoria normal X a una variable aleatoria normal estándar Z mediante una fórmula de transformación.
+Distribución de probabilidad normal estándar Z
+Como ya se indicó, cada curva normal tiene su propia m y s; por tanto, el número de distribuciones normales es ilimitado. Para evitar el cálculo de cada distribución se utiliza una sola curva
+normal, llamada curva normal estándar, cuya variable aleatoria Z siempre tiene una m 5 0 y una
+desviación estándar s 5 1.
+Para convertir el valor de cualquier variable aleatoria X a la curva normal estándar Z se utiliza
+la fórmula de transformación siguiente:
+2m
+s
+Z
+X
+Al sustituir esta expresión en la función de densidad de probabilidad de una normal se obtiene la
+función de densidad de probabilidad de una normal estándar Z:
+(
+)
+0.5
+f Z
+e
+Z
+p
+En esta forma, cualquier conjunto de datos que muestre un comportamiento normal siempre
+puede convertirse a su forma estandarizada y después determinar cualquier probabilidad deseada
+a partir de una tabla de distribución normal estándar, o bien de una tabla de distribución normal
+estándar acumulada.
+Construcción de una tabla de distribución de probabilidad normal
+estándar Z en Excel
+Para construir una tabla de distribución normal estándar Z en Excel es necesario utilizar en la
+hoja electrónica la siguiente función:
+5DISTR.NORM.ESTAND(valor Z)

@@ -1,0 +1,87 @@
+Capítulo 4 Ajustes
+Gastos: aumenta la cuenta de gasto por depreciación de equipo de transporte en un monto total de
+$5 000 ($180 000 – 0/36 meses). Asimismo, aumenta la cuenta de gasto por depreciación de mobiliario de ofi cina, por un valor de $6 250 [($150 000 – 0)/24 meses].
+Activo: este movimiento de aumento en el activo se hará con un abono, debido a que las cuentas de
+depreciación acumulada de equipo de transporte y depreciación acumulada de mobiliario de ofi cina
+son complementarias de cuentas de activo y se utilizan para no alterar el valor con el que se registró
+inicialmente la adquisición; por ello debe registrarse un abono a estas cuentas.
+Registro en el diario general
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 30, 2014
+Gasto por depreciación de
+equipo de transporte
+5030-10
+$5 000
+Depreciación acumulada de
+equipo de transporte
+1070-5
+$5 000
+Registro de la depreciación del equipo durante junio.
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 30, 2014
+Gasto por depreciación de
+mobiliario de ofi cina
+5030-12
+$6 250
+Depreciación acumulada de
+mobiliario de ofi cina
+1070-9
+$6 250
+Registro de la depreciación del mobiliario durante junio.
+Clasifi cación en el mayor general
+Offi ce Clean, S.A.
+Nombre: depreciación acumulada de equipo de transporte
+Cuenta núm. 1070-5
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Junio 30, 2014
+5 D-3
+$5 000
+$5 000
+Saldo ajustado
+5 000
+Offi ce Clean, S.A.
+Nombre: depreciación acumulada de mobiliario de ofi cina
+Cuenta núm. 1070-9
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Junio 30, 2014
+5 D-3
+$6 250
+$6 250
+Saldo ajustado
+6 250
+Offi ce Clean, S.A.
+Nombre: gasto por depreciación de equipo de transporte
+Cuenta núm. 5030-10
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Junio 30, 2014
+4 D-3
+$5 000
+$5 000
+Saldo ajustado
+5 000

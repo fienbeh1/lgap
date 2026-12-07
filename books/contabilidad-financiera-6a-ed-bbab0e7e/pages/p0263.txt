@@ -1,0 +1,50 @@
+Capítulo 7 Efectivo e inversiones temporales
+La suma del total de adiciones en la sección del estado en que se concilia el saldo en libros se presenta como un cargo a la cuenta bancos. La suma total de deducciones en la sección del estado en que
+se concilia el saldo en libros se acreditará a esta cuenta.
+Ejemplo de una conciliación bancaria
+La conciliación bancaria no es un estado fi nanciero básico sino un reporte que se
+presenta en forma mensual y se guarda en los archivos permanentes de la compañía. El
+encabezado debe mostrar el nombre de la compañía, el nombre del estado (estado de
+conciliación bancaria) y la fecha de la conciliación, en la que se usan signos de pesos.
+Conciliación bancaria
+Reporte que se presenta en forma
+mensual y se guarda en los archivos
+permanentes de la compañía.
+Para elaborar un ejemplo de conciliación bancaria, se supone que la siguiente información de Compañía Ferretera Central, S. A., se refi ere al mes terminado el 31 de octubre de 2014.
+De acuerdo con los registros del libro mayor, el saldo en bancos es de $65 540 y se recibe el estado de
+cuenta del banco con un saldo de $82 010. Después de analizar el estado recibido del banco y el saldo
+en los registros de la compañía, el contador determinó que los siguientes factores son las causas de las
+diferencias entre el saldo del banco y el de los libros:
+1. La compañía hizo un depósito de $25 000 el 30 de octubre, el cual no se incluyó en el estado de
+cuenta del banco.
+2. En el estado del banco había una deducción por un cheque de $15 000 extendido por La Moderna,
+S. A. El contador de Compañía Ferretera Central, S. A., avisó del error al banco para que se corrigiera la cuenta.
+3. En el estado del banco no aparecían tres cheques extendidos por Compañía Ferretera Central, S. A.,
+registrados en los libros de la compañía. Estos cheques eran el 429 por $3 900, el 479 por $3 550
+y el 497 por $8 050.
+4. También se recibió una nota de crédito junto con el estado de cuenta del banco por la cantidad de
+$85 000, correspondiente a un documento cobrado por el banco a un cliente de La Moderna, S. A.,
+más $1 750 de intereses.
+5. El contador descubrió un error en los registros de la empresa. El cheque número 480 por $4 725
+extendido a la compañía Modern Offi ce, S. A., para pagar equipo de ofi cina comprado el 14 de
+octubre, se registró como $4 257. El banco descontó el monto correcto de la transacción.
+6. Junto con el estado del banco se recibieron dos notas de cargo. Una era de $2 300 por gastos de
+servicios bancarios y la otra de $1 050 correspondiente a los honorarios por cobro del documento
+a nuestro nombre.
+7. Junto con el estado devolvieron un cheque SF por $42 898. El cheque se había recibido de un cliente, J. Sánchez, para pagar su cuenta y fue depositado en la cuenta de cheques de la empresa. Con el
+estado se recibió una nota de cargo del banco, informando que se habían descontado $18 700 de la
+cuenta de la compañía debido a que el cheque carecía de fondos.
+En la página electrónica del libro podrás dar seguimiento al ejemplo de conciliación bancaria.
+Observa que los puntos 1 y 2 son adicionales, mientras que el punto 3 es una deducción del saldo de
+efectivo, como se muestra en el estado del banco. Los puntos 4 y 5 son adiciones y los puntos 6 y 7 son
+deducciones al saldo, como muestran los libros de la compañía. En seguida se presenta la conciliación
+bancaria que elaboró Compañía Ferretera Central, S. A., el 31 de octubre de 2014.
+Compañía Ferretera Central, S. A.
+Conciliación bancaria
+Al 31 de octubre de 2014
+Saldo según bancos (estado de cuenta)
+$82 010
+Más:
+Depósitos en tránsito
+$25 000
+(continúa)

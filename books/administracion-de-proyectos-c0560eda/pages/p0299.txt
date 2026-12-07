@@ -1,0 +1,93 @@
+Ejecución y control del proyecto 275
+HORA
+MEDICIÓN
+HORA
+MEDICIÓN
+08:00
+2.8
+15:00
+4.31
+08:30
+3.02
+15:30
+4.42
+09:00
+3.5
+16:00
+4.55
+09:30
+4.03
+16:30
+4.63
+10:00
+4.33
+17:00
+4.64
+10:30
+4.52
+17:30
+4.63
+11:00
+4.55
+18:00
+4.66
+11:30
+4.58
+12:00
+4.53
+12:30
+4.48
+13:00
+4.3
+En los formularios se registran las siguientes incidencias:
+HORA
+INCIDENCIAS/FRECUENCIA
+HORA
+INCIDENCIAS/FRECUENCIA
+08:00
+La inauguración se retrasó 10 min./11
+15:00
+Había stands vacíos/2
+Había expositores comiendo y no me
+atendieron/1
+08:30
+Había stands vacíos/ 5
+15:30
+Algunos productos no son novedosos/2
+Algunos productos no son novedosos/2
+Estaban terminando de montar el stand/4
+09:00
+Estaban terminando de montar el stand y
+no pude ver algunos productos/2
+16:00
+Algunos productos no son novedosos/3
+09:30
+Algunos productos no son novedosos/5
+16:30
+Algunos productos no son novedosos/2
+Los stands son chicos/1
+10:00
+Algunos productos no son novedosos/4
+17:00
+No hay dónde tirar basura/1
+10:30
+Algunos productos no son novedosos/4
+17:30
+Estaban desmontando y no me atendieron/1
+Los expositores no fueron amables/2
+11:00
+Algunos productos no son novedosos/3
+18:00
+Estaban desmontando y no me atendieron/3
+11:30
+Algunos productos no son novedosos/1
+12:00
+Algunos productos no son novedosos/2
+12:30
+Algunos productos no son novedosos/3
+13:00
+Se fue la electricidad por unos minutos/20
+a) Elabore un diagrama de control de desempeño donde:
+El eje de las x se divida en 30 minutos (frecuencia a la cual se debe tomar
+la medición).
+•

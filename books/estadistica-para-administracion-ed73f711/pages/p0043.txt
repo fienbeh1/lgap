@@ -1,0 +1,65 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+En el cuadro 1.26, se observa que en el año 1974 había 4.5 alumnos por profesor, mientras que
+en 1994 esta relación es de 12.2 alumnos por profesor, la cual prácticamente ha permanecido casi
+constante sin cambios significativos a partir de 1994.
+Los índices no ponderados también se llaman simples, y representan el caso más elemental de
+índice. Este describe básicamente el cambio porcentual en un artículo a lo largo de un periodo o
+intervalo de tiempo. El artículo puede ser una televisión, una computadora, o la cantidad de personas empleadas en una empresa. El índice puede implicar precio, cantidad o valor de los artículos. La definición del índice no ponderado es el valor porcentual que describe un concepto en un
+periodo dado en comparación con un periodo base.
+Si se considera el precio y el volumen medio para un vendedor de camionetas nuevas con respecto
+a un tipo de modelo específico de la camioneta 4 3 4 básica de fábrica, se tienen (los datos que se
+muestran en el cuadro 1.27).
+EJEMPLO 11
+C
+Cuadro 1.27 Datos de volumen y precio de venta de camionetas
+Año
+Precio promedio
+Número de camionetas
+vendidas
+Ingresos ($)
+de venta ($)
+300 000
+18 000 000
+330 000
+20 790 000
+390 000
+23 400 000
+450 000
+29 700 000
+450 000
+32 400 000
+480 000
+36 000 000
+495 000
+32 670 000
+Fuente: Datos hipotéticos.
+Los índices simples para el precio, la cantidad y el valor relativos se calculan mediante las expresiones siguientes:
+Precio relativo
+p
+p
+n
+(1.6)
+o
+q
+q
+n
+o
+Cantidad relativa
+(1.7)
+p q
+p q
+n
+n
+o
+o
+Valor relativo
+(1.8)
+En donde:
+po 5 precio de un artículo en el año base.
+qo 5 cantidad de un artículo en el año base.
+pn 5 precio de un artículo en un determinado año.
+qn 5 cantidad de un artículo en determinado año.
+Si se considera el año 2000 como año base, esto significa que deberá tomarse en cuenta el precio de $ 300 000.00 como equivalente al 100%, y los precios de otros años se deberán medir en relación con ese precio.

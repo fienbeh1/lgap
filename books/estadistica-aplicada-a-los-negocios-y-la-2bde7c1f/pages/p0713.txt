@@ -1,0 +1,49 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Ejercicios
+5.
+Una muestra de 45 hombres con sobrepeso participó en un programa de ejercicio. Al término del
+programa, el peso de 32 de ellos se redujo. Con un nivel de significancia de 0.05, ¿es posible concluir que el programa es eficaz?
+a) Formule las hipótesis nula y alternativa.
+b) Formule la regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+6.
+Una muestra de 60 estudiantes universitarios participó en un programa de capacitación especial
+para mejorar su administración del tiempo. Un mes después de terminar el curso se contactó a los
+estudiantes y se les preguntó si las habilidades adquiridas en el programa fueron eficaces. Un total
+de 42 respondieron que sí. Con un nivel de significancia de 0.05, ¿es posible concluir que el programa es eficaz?
+a) Formule las hipótesis nula y alternativa.
+b) Formule su regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+7.
+Pierre’s Restaurant anunció que la noche del jueves el menú consistirá en platillos gourmet poco
+comunes, como calamar, conejo, caracoles de Escocia y hojas de diente de león. Como parte de
+un estudio más extenso, a una muestra de 81 comensales frecuentes se le preguntó si prefieren el
+menú normal o el menú gourmet. De ellos, 43 prefirieron el menú gourmet. Con un nivel de significancia de 0.02, ¿es posible concluir que los comensales prefieren el menú gourmet?
+8.
+Los trabajadores de Costal Computers ensamblan sólo una o dos piezas de subensamblado y los
+insertan en un chasis. Los ejecutivos de la compañía consideran que los empleados estarían más
+orgullosos de su trabajo si ensamblaran todos los componentes y probaran la computadora completa. Se seleccionó una muestra de 25 empleados para experimentar con esta idea. Después de
+un programa de capacitación, a cada uno de los empleados se le preguntó su preferencia. A 20
+les gustó ensamblar la unidad completa. A un nivel de significancia de 0.05, ¿es posible concluir
+que los empleados prefieren ensamblar toda la unidad? Explique los pasos que siguió para llegar
+a su decisión.
+Prueba de hipótesis acerca de una mediana
+La mayoría de las pruebas de hipótesis que se realizaron hasta este punto comprendieron la
+media de la población o una proporción. La prueba de los signos es una de las pocas pruebas con que se demuestra el valor de una mediana. Recuerde, de la sección 3.6 del capítulo
+3, que la mediana es el valor sobre el cual están la mitad de las observaciones y debajo del
+cual encontramos la otra mitad. Para los honorarios por hora de $7, $9, $11 y $18, la mediana es $10. La mitad de los honorarios están arriba de $10 por hora, y la otra mitad, debajo de
+$10 por hora.
+Para realizar una prueba de hipótesis, a un valor por arriba de la mediana se le da un signo
+más, y a un valor debajo de la mediana, un signo menos. Si un valor es el mismo que la mediana, en el análisis posterior se lo elimina.
+Ejemplo
+Un estudio realizado hace varios años por el departamento de investigación del consumidor de
+Superior Groceries determinó que la cantidad mediana semanal gastada en abarrotes por
+matrimonios jóvenes era de $123. El director ejecutivo quiere repetir el estudio para determinar
+si dicha cantidad cambió. La información de la nueva muestra del departamento reveló que, en
+una muestra aleatoria de 102 matrimonios jóvenes, 60 gastaron más de $123 la semana pasada en abarrotes, 40 gastaron menos y 2 gastaron exactamente $123. Con un nivel de significancia de 0.10, ¿es razonable concluir que la nueva mediana no es igual a $123?
+Solución
+Si la mediana de la población es $123, se espera que casi la mitad de los matrimonios muestreados haya gastado más de $123 la última semana, y que casi toda la otra mitad haya gastado menos de $123. Después de eliminar a las dos parejas que gastaron exactamente $123,
+se debe esperar que 50 estén arriba de la mediana y 50 por debajo de ella. ¿Es posible atribuir
+esta diferencia a la casualidad, o es la mediana algún valor distinto a $123? La prueba estadística de la mediana ayudará a responder esta pregunta.

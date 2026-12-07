@@ -1,0 +1,88 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Ejercicios del capítulo
+37. Una aerolínea comercial seleccionó una muestra aleatoria de 25 vuelos y determinó que la correlación entre el número de pasajeros y el peso total, en libras, del equipaje almacenado en el compartimento para ello es 0.94. Con el nivel de significancia de 0.05, ¿se puede concluir que hay una
+asociación positiva entre ambas variables?
+38. Un sociólogo afirma que el éxito de los estudiantes en la universidad (medido por su promedio) se
+relaciona con el ingreso familiar. En una muestra de 20 estudiantes, el coeficiente de correlación
+es 0.40. Con el nivel de significancia de 0.01, ¿se puede concluir que hay una correlación positiva
+entre las variables?
+39. Un estudio que realizó la Agencia de Protección Ambiental en 12 automóviles reveló una correlación de 0.47 entre el tamaño del motor y sus emisiones. Con un nivel de significancia de 0.01, ¿se
+puede concluir que hay una asociación positiva entre estas variables? ¿Cuál es el valor p?
+Interprete los resultados.
+40. Un hotel de los suburbios obtiene su ingreso bruto de la renta de sus instalaciones y de su restaurante. Los propietarios tienen interés en conocer la relación entre el número de habitaciones ocupadas por noche y el ingreso por día en el restaurante. En la siguiente tabla se presenta una
+muestra de 25 días (de lunes a jueves) del año pasado que indica el ingreso del restaurante y el
+número de habitaciones ocupadas.
+Habitaciones
+Habitaciones
+Día
+Ingreso
+ocupadas
+Día
+Ingreso
+ocupadas
+$1 452
+$1 425
+1 361
+1 445
+1 426
+1 439
+1 470
+1 348
+1 456
+1 450
+1 430
+1 431
+1 354
+1 446
+1 442
+1 485
+1 394
+1 405
+1 459
+1 461
+1 399
+1 490
+1 458
+1 426
+1 537
+Utilice un paquete de software estadístico para responder las siguientes preguntas.
+a) ¿Parece que aumenta el ingreso por desayunos a medida que aumenta el número de habitaciones ocupadas? Trace un diagrama de dispersión para apoyar su conclusión.
+b) Determine el coeficiente de correlación entre las dos variables. Interprete el valor.
+c) ¿Es razonable concluir que hay una relación positiva entre ingreso y habitaciones ocupadas?
+Utilice el nivel de significancia 0.10.
+d) ¿Qué porcentaje de la variación de los ingresos del restaurante se contabilizan por el número
+de habitaciones ocupadas?
+41. En la siguiente tabla se muestra el número de automóviles (en millones) vendidos en Estados
+Unidos durante varios años y el porcentaje de ellos que fabricó la compañía General Motors.
+Automóviles vendidos Porcentaje de
+Automóviles vendidos Porcentaje de
+Año
+(millones)
+General Motors
+Año
+(millones)
+General Motors
+6.0
+50.2
+11.5
+44.0
+7.8
+50.4
+15.4
+40.1
+7.3
+44.0
+13.5
+36.0
+10.3
+49.9
+15.5
+31.7
+10.1
+39.5
+17.4
+28.6
+10.8
+43.1
+16.9
+26.9

@@ -1,0 +1,28 @@
+Capítulo 1 Estadística descriptiva Parte 1
+puntos se unen por segmentos de recta. Para que el polígono quede cerrado debe considerarse un
+intervalo ficticio al inicio y otro al final con frecuencias cero.
+En la gráfica de la figura 1.20 se muestra el polígono de frecuencias de las calificaciones de 27
+estudiantes del examen propedéutico para la maestría en Administración (cuadro 1.34).
+Gráfica 7
+Calificaciones de 27 estudiantes del examen propedéutico para la maestría en Administración
+Estudiantes
+Calificaciones promedio
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.20 Polígono de frecuencias.
+En el polígono anterior, puede observarse que ocho estudiantes obtuvieron una calificación
+promedio de 6.95 puntos, que cuatro obtuvieron 6.15 puntos, así como otros cuatro obtuvieron
+8.55 puntos en promedio.
+Los polígonos de frecuencia también pueden construirse utilizando las frecuencias relativas de
+una distribución de frecuencias. Estos gráficos se denominan polígonos de frecuencias relativas
+(figura 1.21).
+Gráfica 8
+Calificaciones de 27 estudiantes del examen propedéutico para la maestría en Administración
+Frecuencia relativa
+Calificaciones promedio
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.21 Polígono de frecuencias relativas.
+Si se expresan en porcentajes, entonces se denomina polígono de porcentaje o polígono porcentual como se muestra en la figura 1.22.

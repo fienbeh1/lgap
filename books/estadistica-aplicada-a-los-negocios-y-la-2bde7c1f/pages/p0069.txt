@@ -1,0 +1,38 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+Para determinar el monto de la ganancia que se obtuvo en 75% de los autos vendidos,
+trace una línea horizontal en la marca de 75%, ubicada en el eje vertical de la derecha, hasta
+el polígono; en seguida baje al eje X y lea el monto de ganancias. El valor sobre el eje X es de
+aproximadamente $2 300, así que se estima que 75% de los vehículos rindieron una ganancia
+menor a $2 230 para Applewood Group.
+Para determinar la ganancia que obtuvo en 60 vehículos, localice el valor de 60 en el eje
+vertical de la derecha. Luego, trace una línea horizontal a partir del valor de 60 al polígono y
+después baje al eje X y lea el monto. Éste es de aproximadamente $1 590, así que se estima
+que 60 vehículos se vendieron con una ganancia menor a $1 590. También es posible hacer
+aproximaciones del porcentaje de vehículos vendidos en menos de cierta cantidad. Por ejemplo, suponga que desea calcular el porcentaje de vehículos que se vendieron con una ganancia menor a $1 600. Para comenzar, localice el valor de $1 600 en el eje X, desplácese por la
+vertical hasta el polígono y en seguida por la horizontal hasta el eje vertical de la derecha. El
+valor es de aproximadamente 56%, así que se concluye que 56% de los vehículos se vendieron con una ganancia menor a $1 600.
+Autoevaluación 2-6
+En la siguiente tabla se organizó una muestra de salarios por hora de 15 empleados de Home
+Depot, ubicada en Brunswick, Georgia:
+Salarios por hora
+Número de empleados
+$ 8 a $10
+10 a 12
+12 a 14
+14 a 16
+a)
+¿Qué nombre recibe la tabla?
+b)
+Elabore una distribución de frecuencias acumulativas y represente la distribución en un polígono de frecuencias acumulativas.
+c)
+De acuerdo con el polígono de frecuencias acumulativas, ¿cuántos empleados ganan $11.00 o
+menos la hora? ¿La mitad de los empleados ganan más? ¿Cuatro empleados ganan cuánto
+menos o más?
+Ejercicios
+19. La siguiente gráfica muestra los salarios por hora que percibe una muestra de soldadores en la
+zona de Atlanta, Georgia.
+Frecuencia
+Porcentaje
+Salario por hora
+a) ¿A cuántos soldadores se estudió?
+b) ¿Cuál es el intervalo de clase?

@@ -1,0 +1,40 @@
+ingreso total es máximo cuando la demanda es unitaria (ep
+Tabla 2.6 Ingres marginal de una empresa monopólica
+=1), y el ingreso total decrece cuando la demanda es
+inelástica (ep <1).
+El ingreso medio, se refiere a
+los ingresos promedios que la empresa
+monopólica obtiener por las unidades
+vendidas del producto. De otro lado, el
+ingreso medio siempre coincide con el
+precio de venta del producto, dado
+que, fijada la producción todos los
+bienes se venden al mismo precio.
+I
+X∗Px
+X =
+X = Px
+IMe =
+La tabla 2.6 muestra los ingresos marginales y los
+El
+ingreso
+marginal
+se
+costos marginales para una empresa monopólica; así
+interpreta como, en qué cantidad se
+como la variación de la utilidad. Se observa que a
+incrementa el ingreso total cuando se
+medida que aumenta la demanda por efectos de la
+produce
+y
+se
+vende
+una
+unidad
+disminución de los precios, la variación de la utilidad
+adicional del producto (X), su ecuación
+decrece hasta convertirse en cero. Esto ocurre, cuando
+matemática es:
+∆I
+∆X
+IMg =

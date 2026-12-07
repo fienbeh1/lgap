@@ -1,0 +1,52 @@
+Fórmula en notación estándar
+Fórmula en Excel en la celda E4
+=
+−
+VE
+F
+D
+=A4–D4
+En la figura 5.11 se muestran los resultados.
+■
+'JHVSB
+Ejemplo 2
+Calcule el valor de vencimiento de un pagaré, si dos meses antes de su vencimiento
+se descontó en un banco, con una tasa de descuento del 28%, y se recibió por él la
+cantidad de $9295. Asimismo, calcule la tasa de rendimiento.
+Solución
+En la celda A4 se introduce el valor efectivo, en la celda B4 la tasa de descuento y en
+la C4 el tiempo.
+En la celda D4 se inserta la fórmula para calcular el valor de vencimiento o monto
+del pagaré:
+Fórmula en notación estándar
+Fórmula en Excel en la celda D4
+=
+−
+F
+VE
+dt
+=A4/(1-B4/12*C4)
+En la celda E4 se introduce la fórmula para obtener la tasa de rendimiento:
+Fórmula en notación estándar
+Fórmula en Excel en la celda E4
+=
+−
+r
+F
+VE
+VE t
+(
+)( )
+=(D4-A4)/(A4*C4)*12
+En la figura 5.12 se muestran los resultados.
+■
+'JHVSB
+Ejercicios
+1.
+Usted tiene dos pagarés por cobrar: uno por $43 250 que vence en un mes y otro
+por $62 084 que vence dentro de 72 días. Si usted vende los documentos hoy en
+un banco que aplica una tasa de descuento del 23.75%, ¿qué cantidad de dinero
+recibe?
+2. El dueño de una panadería solicita un préstamo por $120 000 a un banco, a
+75 días de plazo y una tasa de descuento del 27% anual.
+Interés simple y descuento simple

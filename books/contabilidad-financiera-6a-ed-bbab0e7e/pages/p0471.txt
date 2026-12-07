@@ -1,0 +1,57 @@
+Capítulo 14 Estado de fl ujos de efectivo
+Es importante mencionar que la cuenta bancos no se considera en el análisis de variaciones porque
+su variación se explica mediante la elaboración del estado de fl ujos de efectivo.
+Paso 4: Clasifi car los incrementos y las disminuciones del fl ujo de efectivo.
+Las diferentes entradas y salidas de efectivo que fueron cuantifi cadas en el punto anterior se deberán agrupar en las siguientes tres categorías:
+• Flujos netos de efectivo de actividades de operación.
+• Flujos netos de efectivo de actividades de inversión.
+• Flujos netos de efectivo de actividades de fi nanciamiento.
+La clasifi cación anterior puede observarse en la fi gura 14.6.
+Paso 5: Integrar con dicha información el estado de fl ujos de efectivo que se muestra en la fi gura 14.7.
+Para ampliar el ejemplo se elabora el estado de fl ujos de efectivo del periodo 2015, utilizando el
+estado de resultados (fi gura 14.8) y el balance general (fi gura 14.9) de la Compañía Saturnix, S. A.,
+durante 2015.
+Durante el periodo que termina el 31 de diciembre de 2015 se vendió equipo con un valor en libros
+de $80 000 (costo $88 000 – depreciación acumulada $8 000) en $90 000. Aplicando los pasos mencionados en el ejemplo del periodo anterior, el estado de fl ujos de efectivo queda como se muestra en la
+fi gura 14.10.
+Compañía Saturnix, S. A.
+Estado de fl ujos de efectivo
+Del 1 de enero al 31 de diciembre del 2014
+Operación
+Utilidad antes de impuestos
+$(32 925)
+Partidas relacionadas con actividades de inversión:
+$17 500
+Gasto por depreciación edifi cio
+50 000
+Gasto por depreciación equipo
+Partidas relacionadas con actividades de fi nanciamiento:
+(1 000)
+Ingresos fi nancieros
+37 170
+Gastos fi nancieros
+3 595
+Suma
+Aumento de clientes
+Disminución de inventarios
+(42 950)
+Aumento de proveedores
+20 075
+Préstamo a acreedores diversos
+31 820
+Flujos netos de efectivo de actividades de operación
+(45 470)
+Financiamiento
+Préstamos bancarios
+50 000
+47 405
+Ingresos fi nancieros
+1 000
+Gastos fi nancieros
+(3 595)
+Flujos netos de efectivo de actividades de fi nanciamiento
+(40 000)
+Inversión
+Adquisición de terreno
+(40 000)
+(continúa)

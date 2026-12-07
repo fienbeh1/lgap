@@ -1,0 +1,48 @@
+11.3 Prueba de proporciones de dos muestras
+La fórmula (11-3) es la misma que la (11-2) con las proporciones muestrales respectivas en
+lugar de las medias muestrales, y con pc(1 – pc) en lugar de las dos varianzas. Además:
+n1 es el número de observaciones en la primera muestra.
+n2 es el número de observaciones en la segunda muestra.
+p1 es la proporción en la primera muestra que posee la característica.
+p2 es la proporción en la segunda muestra que posee la característica.
+pc es la proporción conjunta que posee la característica en las muestras combinadas. Se
+denomina estimación conjunta de la proporción poblacional y se calcula a partir de la
+fórmula siguiente.
+(11-4)
+X1  X2
+pc 
+n1  n2
+Donde:
+X1 es el número que posee la característica en la primera muestra.
+X2 es el número que posee la característica en la segunda muestra.
+En el ejemplo siguiente se ilustra la prueba de proporciones de dos muestras.
+Ejemplo
+La compañía de perfumes Manelli desarrolló una
+fragancia nueva que planea comercializar con el
+nombre de Heavenly. Varios estudios de mercado
+indican que Heavenly tiene buen potencial de
+mercado. El departamento de ventas de Manelli
+tiene interés en saber si hay alguna diferencia
+entre las proporciones de mujeres jóvenes y
+mayores que comprarían el perfume si saliera al
+mercado. Hay dos poblaciones independientes,
+una de mujeres jóvenes y la otra de mujeres
+mayores. A cada una de las mujeres muestreadas
+se le pedirá que huela el perfume e indique si le
+gusta lo suficiente para comprar un frasco.
+Solución
+Utilizará el procedimiento usual de prueba de hipótesis de cinco pasos.
+Paso 1: Formule H0 y H1. En este caso, la hipótesis nula es: “No hay diferencia en la proporción de mujeres jóvenes y mayores que prefieren Heavenly.” Designe a 1
+como la proporción de mujeres jóvenes que comprarían Heavenly y 2 como la
+proporción de mujeres mayores que lo comprarían. La hipótesis alternativa es que
+las dos proporciones no son iguales.
+H1: 1  2
+H0: 1  2
+Paso 2: Seleccione el nivel de significancia. En este ejemplo se elige un nivel de significancia de 0.05.
+Paso 3: Determine el estadístico de prueba. El estadístico de prueba sigue la distribución normal estándar. El valor del estadístico de prueba se calcula a partir de la
+fórmula (11-3).
+Paso 4: Formule la regla de decisión. Recuerde que la hipótesis alternativa del paso 1
+no indica una dirección, de modo que ésta es una prueba de dos colas. Para
+determinar el valor crítico, divida el nivel de significancia a la mitad y coloque esta
+cantidad en cada cola de la distribución z. Después, reste esta cantidad al área
+total a la derecha de cero, es decir, 0.5000  0.0250  0.4750. Por último, bus-

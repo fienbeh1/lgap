@@ -1,0 +1,192 @@
+s  B
+s  B
+x  270
+19.
+a)
+La media es 30.8, calculada mediante 154/5. La mediana es
+31.0, y la desviación estándar es 3.96, calculada mediante
+30  9.0
+d)
+30  1  3.552
+62.8
+ 3.96
+La media y la desviación estándar de los datos agrupados son
+estimadores de la media de las desviaciones estándares de los
+valores reales.
+87.
+a)
+1. El salario medio del equipo es $88 510 000, y la mediana es
+$80 350 000.
+Como la distribución está sesgada, el valor mediano de
+$80 350,000 es más típico.
+El rango es $164 700 000, calculado por 201 500 000 
+36 800 000. La desviación estándar es $33 900 000.
+Alrededor de 95% de los salarios del equipo está entre
+$20 710,000 y $156 310 000, calculado por $88 510 000
+más o menos 2($33 900 000).
+3(30.8  31.0)
+3.96
+b)
+0.15, calculado mediante
+c)
+a (X  X )
+s
+b
+a (X  X )
+s
+b
+Salario
+1.313131
+2.264250504
+1.212121
+1.780894343
+0.555556
+0.171467764
+0.707071
+0.353499282
+0.050505
+0.000128826
+3 240 000
+512 930
+0.301453469
+A
+b)
+9.65% por año, calculado por
+CAPÍTULO 4
+0.125, calculado mediante [5(4 
+ 3)] 
+ 0.301
+21.
+a)
+La media es de 21.93, calculada por medio de 328.9/15. La
+mediana es de 15.8, y la desviación estándar de 21.18,
+calculada por medio de
+1.
+En un histograma las observaciones se encuentran agrupadas, así
+que pierden su identidad individual. Con un diagrama de puntos se
+conserva la identidad de cada observación.
+3.
+a)
+Diagrama de puntos.
+b)
+c)
+1, 7
+d)
+2 y 3
+5.
+a)
+De 620 a 629
+b)
+c)
+621, 623, 623, 627, 629
+7.
+a)
+b)
+Uno
+c)
+38 106
+d)
+60, 61, 63, 63, 65, 65, 69
+e)
+Sin valor
+f)
+g)
+h)
+i)
+9.
+6 283
+21.18
+s
+B
+b)
+0.868, calculado mediante [3(21.93  15.8)]
+c)
+2.444, calculado por [15(14 
+ 13)] 
+ 29.658
+23.
+Diagrama de dispersión de Y en función de X
+Tallo
+Hojas
+0024789
+12366
+Y
+Se estudiaron un total de 16 llamadas. El número de llamadas varió
+de 5 a 52. Siete de los 16 suscriptores hicieron entre 30 y 39
+llamadas.
+11.
+Mediana  53, calculada mediante (11  1)1 2  6o. valor a partir
+del más bajo.
+Q1  49, calculado mediante (11  1)1 2  3er. valor a partir del
+más bajo.
+Q3 55, calculado mediante (11  1)1 2  9o. valor a partir del más
+bajo.
+13.
+a)
+Q1  33.25, Q3  50.25
+b)
+D2  27.8, D8  52.6
+c)
+P67  47
+15.
+a)
+b)
+Q1 175, Q3 930
+c)
+930  175  755
+d)
+Menos de 0, o más de 2 060.
+e)
+No hay extremos.
+f)
+La distribución tiene un sesgo positivo.
+17.
+X
+Existe una relación positiva entre las variables.
+25.
+a)
+Las dos variables están en escala nominal.
+b)
+Tabla de contingencias.
+c)
+Es dos veces más probable que los hombres ordenen un
+postre. Según la tabla, 32% de los hombres pidieron postre y
+sólo 15% de las mujeres lo hicieron.
+27.
+a)
+Diagrama de puntos.
+b)
+c)
+29.
+Tallo y hojas
+N  23
+00000
+(6)
+666666
+222222
+31.
+a) L50  (20  1) 50
++-------------------------+
++
++
++
++
++
+---------
+-----------------------
++-------------------------+
+-----+---------+---------+---------+---------+---------+---
+14.0
+21.0
+28.0
+35.0
+42.0
+49.0
+La distribución tiene un sesgo ligeramente positivo. Observe que la
+línea punteada sobre 35 es más larga que la que se encuentra
+debajo de 18.
+100  10.50
+Mediana
+83.7
+85.6
+84.65

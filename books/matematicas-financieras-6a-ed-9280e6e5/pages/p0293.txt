@@ -1,0 +1,49 @@
+7.1 Introducción
+Una anualidad se define como una sucesión de pagos generalmente iguales realizados a intervalos iguales de tiempo. El término anualidad parece implicar que los pagos
+se efectúan cada año; sin embargo, esto no es necesariamente así, ya que estos pueden
+ser semestrales, mensuales, quincenales, etcétera.
+Son ejemplos de anualidades:
+r el cobro quincenal del sueldo,
+r el pago mensual de un crédito hipotecario,
+r los abonos mensuales para pagar una computadora comprada a crédito,
+r el pago anual de la prima del seguro de vida,
+r los dividendos semestrales sobre acciones,
+r los depósitos bimestrales efectuados a un fondo de jubilación.
+El concepto de anualidad es de gran importancia en matemática financiera, ya que
+es muy frecuente que las transacciones comerciales impliquen una serie de pagos
+hechos en intervalos de tiempo iguales, en vez de un pago único realizado al final del
+plazo.
+La palabra anualidad puede ser sustituida por renta, pago periódico, abono, cuota
+o cualquier otro sinónimo.
+A las anualidades también
+se les conoce como series
+uniformes cuando los pagos
+son todos iguales.
+El tiempo transcurrido entre dos pagos sucesivos se llama período de pago o período de renta. El período de pago puede ser anual, semestral, mensual, etcétera.
+Al tiempo que transcurre entre el inicio del primer período de pago y el final del
+último período de pago se le llama plazo de la anualidad.
+Ejemplo 7.1
+Una persona compra un televisor pagando 13 mensualidades de $1145 cada una.
+Identifique la anualidad, el período de pago y el plazo de la anualidad.
+Solución
+La anualidad (abono, mensualidad, etc.) es de $1145. El período de pago es un mes y el
+plazo de la anualidad es de 13 meses.
+■
+Existen cuatro formas de clasificar las anualidades, las cuales se mencionan a
+continuación.
+1.
+Utilizando el tiempo como criterio de clasificación, las anualidades pueden ser:
+Ciertas
+Contingentes
+Una anualidad contingente es aquella en la cual la fecha del primer pago,
+la fecha del último pago, o ambas, dependen de algún suceso que se sabe
+que ocurrirá, pero no se sabe cuándo.
+Por ejemplo, el contrato de un seguro de vida establece que la suma
+asegurada se entregue al beneficiario
+Una anualidad cierta es aquella en la
+cual los pagos comienzan y terminan
+en fechas perfectamente definidas.
+Por ejemplo, al comprar un televisor a crédito en una tienda departamental se establecen de antemano las
+fechas de iniciación y terminación del
+crédito.
+Matemáticas financieras

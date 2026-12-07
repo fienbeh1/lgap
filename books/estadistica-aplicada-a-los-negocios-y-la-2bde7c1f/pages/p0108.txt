@@ -1,0 +1,48 @@
+3.12 Medidas de dispersión
+X  Xn.
+Varianza muestral
+La fórmula para determinar la media poblacional es   XN.
+Sencillamente, cambie los símbolos de la media de la muestra; es decir,
+Desafortunadamente, la conversión de una varianza poblacional en una varianza muestral no
+es tan directa. Requiere un cambio en el denominador. En lugar de sustituir n (el número de
+la muestra) por N (el número de la población), el denominador es n  1. Así, la fórmula de la
+varianza muestral es:
+(3-10)
+s2  ( X  X )2
+n  1
+donde:
+s2 es la varianza muestral.
+X es el valor de cada observación de la muestra.
+X
+es la media de la muestra.
+n es el número de observaciones realizadas.
+¿Por qué se hizo este cambio en el denominador? Aunque el empleo de n se entiende en virtud de que se utiliza
+para calcular , esto tiende a subestimar la varianza poblacional, 2.
+La inclusión de (n  1) en el denominador proporciona la corrección adecuada para esta tendencia. Como la aplicación fundamental de estadísticos muestrales como s2 es calcular parámetros de población como 2, se prefiere (n  1) en lugar de n para definir la varianza muestral. También se emplea esta convención al calcular la desviación estándar de una muestra.
+X
+Ejemplo
+Los salarios por hora de una muestra de empleados de medio tiempo de Home Depot son: $12,
+$20, $16, $18 y $19. ¿Cuál es la varianza de la muestra?
+Solución
+La varianza muestral se calcula con la fórmula (3-10).
+X  X
+n  $85
+ $17
+Salario por hora
+(X )
+(X 
+)2
+X
+X  X
+$12
+$5
+1
+$85
+s2  (X  X)2
+n  1
+
+5  1
+ 10 en dólares al cuadrado
+Desviación estándar de la muestra
+La desviación estándar de la muestra se utiliza
+para estimar la desviación estándar de la población. Como se hizo notar, la desviación estándar de la población es la raíz cuadrada de la varianza de la población. Asimismo, la desviación

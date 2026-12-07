@@ -1,0 +1,37 @@
+Una vez hecho lo anterior, en pantalla se muestra el mensaje “F.CAJA(0)?“, el
+cual significa que hay que introducir el valor del flujo de efectivo inicial, correspondiente al momento actual, el cual, en este caso, no existe. Por lo tanto, se introduce
+0 y se presiona
+. Después aparece el mensaje “F.CAJA(1)?”, se introduce 500
+y se presiona
+. La pantalla muestra ahora el mensaje “NO. DE VECES(1)1”, y
+significa que hay que decirle a la calculadora cuántas veces consecutivas ocurre el
+flujo de efectivo 500. Como éste aparece 4 veces, se presiona 4
+, y así sucesivamente hasta terminar de introducir todos los flujos de efectivo:
+,
+ya que el número de veces ha sido fijado automáticamente en 1.
+Si un flujo de efectivo sólo apareciera una vez, simplemente se presiona
+para mostrar el menú
+Cálculos. Una vez dentro del menú, se introduce la tasa de interés mensual y se
+presiona
+Una vez introducidos los datos, se presiona
+y
+:
+8.6
+(Valor futuro neto) para obtener el resultado:
+$6152.83.
+■
+Por último, se oprime la tecla
+Para calcular un valor presente, se sigue el procedimiento anterior, pero al final se
+presiona la tecla
+(Valor actual neto), en lugar de
+, para obtener el resultado.
+Ejemplo 2
+Calcule el valor presente de la serie de flujos de efectivo mostrados en el siguiente
+diagrama de tiempo. Considere que la tasa de interés es del 3% bimestral capitalizable cada bimestre.
+P
+bimestres
+Solución
+para obtener el resultado: $14 594.04
+■
+Otras anualidades
+Otras anualidades

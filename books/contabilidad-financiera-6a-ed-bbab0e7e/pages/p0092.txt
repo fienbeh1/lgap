@@ -1,0 +1,52 @@
+Impuestos en operaciones de compra y venta
+Bancos
+$116 000
+Ventas
+$100 000
+IVA por pagar
+16 000
+Por el contrario, si la empresa realiza alguna compra o requiere de algún servicio que se paga en
+efectivo, entonces se empleará la cuenta de IVA por acreditar, porque tiene la posibilidad de recuperarlo
+o compensarlo posteriormente contra el IVA por pagar. A continuación se muestra el registro contable
+de una compra de inventario por $50 000 en la que se paga 16% adicional de IVA:
+Inventario
+$50 000
+IVA por acreditar
+8 000
+Bancos
+$58 000
+El total de la cantidad acumulada en la cuenta de IVA por pagar se compensará luego con el total de
+la cantidad acumulada en la cuenta de IVA por acreditar, es decir, el IVA cobrado por la venta efectuada
+o el servicio prestado a los clientes es compensado con el IVA pagado por las adquisiciones efectuadas
+a los proveedores o prestadores de algún servicio. Cuando se liquide o pague el IVA al fi sco, debe realizarse un asiento similar al siguiente ejemplo:
+IVA por pagar
+$16 000
+IVA por acreditar
+$8 000
+Bancos
+8 000
+Suponiendo que solo se efectuaron las dos transacciones anteriores.
+Desglose del impuesto al valor agregado
+Algunas transacciones se presentan con el IVA incluido en el monto total de la operación. En estos casos
+es importante calcular el valor de la transacción neta de IVA; es decir, se debe calcular la parte correspondiente al monto de la transacción sin considerar el IVA. Luego, la diferencia entre esta cantidad y la
+inicial será el monto correspondiente al IVA. Por ejemplo, si se paga la renta de un local comercial por
+un total de $116 000, incluyendo IVA, el procedimiento para calcular la parte correspondiente al gasto
+y al IVA es el siguiente:
+116 000/1.16 = 100 000
+Es el IVA desglosado
+116 000 – 100 000 = 16 000
+El asiento para registrar la transacción después de haber desglosado el IVA es:
+Gasto por renta
+$100 000
+IVA por acreditar
+16 000
+Bancos
+$116 000
+Impuesto sobre ventas
+El impuesto sobre ventas es otro tipo de impuesto al consumo, y su tasa puede fi jarse tan baja como 2%
+o en niveles de más de 10%, según el país que lo utilice. Cuando se hace una operación de venta, se le
+agrega el porcentaje de impuesto sobre venta correspondiente al país o localidad de que se trate.
+Ejemplo
+Suponga que una compañía vende $100 000 de mercancía de contado y dicha transacción, de acuerdo
+con las disposiciones fi scales del país de referencia, está sujeta a una tasa de 4%, entonces su registro
+contable sería:

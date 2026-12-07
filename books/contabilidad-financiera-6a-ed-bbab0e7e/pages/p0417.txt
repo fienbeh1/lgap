@@ -1,0 +1,57 @@
+Capítulo 12 Pasivos
+Amortización de la prima o descuento en la emisión
+de obligaciones: método de línea recta
+En la amortización de la prima , cuando se emiten obligaciones por el método de línea recta, la cuenta
+prima en emisión de obligaciones se disminuye mediante un cargo, mientras que la cuenta gasto por
+intereses en obligaciones se disminuye con un abono.
+• Asiento contable para la amortización de la prima
+• Prima en emisión de obligaciones
+• Gasto por intereses
+Cuando se amortiza el descuento en la emisión de obligaciones , se aumenta la cuenta gasto por
+intereses en obligaciones mediante un cargo y la cuenta descuento en emisión de obligaciones se disminuye mediante un abono.
+• Gasto por intereses
+• Descuento en la emisión de obligaciones
+Las obligaciones emitidas al valor nominal no necesitan ajuste alguno en el gasto por interés porque
+no existen primas ni descuentos en la transacción.
+Por ejemplo, para ilustrar esta situación, el 30 de junio de 2014, la compañía Textil del Norte, S. A.,
+emitió 1 000 000 de obligaciones, con cupón de 20%, un valor nominal de $10 por título y vencimiento
+a cinco años; los intereses se pagan el 30 de junio y el 31 de diciembre de cada año; su fecha de vencimiento es el 30 de junio de 2019.
+La compañía Textil del Norte colocó las obligaciones a su valor nominal cobrando el dinero en
+efectivo. El asiento para registrar la transacción de venta es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Junio 30
+Bancos
+$10 000 000
+Obligaciones por pagar
+$10 000 000
+Registro de la emisión de obligaciones a valor par con plazo de cinco años y cupón de 20% pagadero
+semestralmente.
+La sección del pasivo de la compañía Textil del Norte al 31 de diciembre de 2014 quedaría de la
+siguiente manera:
+Presentación en el balance general
+Pasivo a corto plazo
+$4 650 000
+Pasivo a largo plazo
+Obligaciones por pagar
+10 000 000
+Total de pasivo
+$14 650 000
+El 31 de diciembre, la compañía Textil del Norte, S. A., realizó su primer pago semestral de intereses sobre la emisión de obligaciones. El cálculo de los intereses se muestra a continuación:
+Valor nominal × tasa de interés = interés a pagar
+$10 000 000 × (20%/2 semestres) = $1 000 000
+El asiento de diario que se haría semestralmente, durante los cinco años del plazo de las obligaciones, sería el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31
+Gasto por intereses de obligaciones
+$1 000 000
+Bancos
+$1 000 000
+Pago del cupón semestral a 20% de las obligaciones.
+Si la utilidad neta de operaciones normales de la compañía Textil del Norte fue de $3 800 000, la
+sección de gastos fi nancieros sería:

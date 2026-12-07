@@ -1,0 +1,73 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+53. Consulte los datos de los autobuses del Distrito Escolar Buena. Seleccione la variable que se refiere al número de millas que recorrieron el mes pasado, y organice estos datos en una distribución
+de frecuencias.
+a) ¿Cuál es la cantidad típica de millas recorridas? ¿Cuál es el rango?
+b) Comente la forma de la distribución. ¿Existen valores atípicos en términos de millas conducidas?
+c) Diseñe una distribución de frecuencias acumulativas. ¿Cuarenta por ciento de los autobuses
+fueron conducidos durante menos de cuántas millas? ¿Cuántos autobuses fueron conducidos
+menos de 850 millas?
+d) Consulte las variables con respecto al tipo de autobús y al número de asientos en cada uno.
+Elabore una gráfica de pastel de cada variable y comente sus hallazgos.
+Comandos de software
+mer intervalo, seleccione Histogram y en seguida haga
+clic en OK.
+3. Los comandos Excel del histograma de la página 38 son
+los siguientes:
+a) En la celda A1 indique que la columna de datos se refie1. Los comandos de Excel para construir la gráfica de pastel
+de la página 26 son los siguientes:
+a) Active la celda A1 y escriba las palabras Uso de ventas.
+En las celdas A2 a A5 escriba Precios, Educación,
+Bonos y Gastos.
+b) Active la celda B1 y escriba Cantidad (millones de dólare a la ganancia y B1 a la frecuencia. En las celdas A2
+a A9, inserte los puntos medios de las ganancias. En B2
+a B9 registre las frecuencias de clase. Cuando termine
+de ingresar los datos en la celda B9, oprima Enter.
+b) Con el ratón seleccione las celdas B2 a B9.
+c) De las pestañas, seleccione Insert. De las gráficas,
+res) e introduzca los datos en las celdas B2 a B5.
+Cuando termine de ingresar los datos en B5, oprima
+Enter.
+c) De la barra superior de pestañas, seleccione Insert. De
+la gráfica de herramientas, seleccione Pie. Seleccione
+el tipo de gráfica en la esquina superior izquierda 2-D.
+Aparecerá una gráfica en blanco.
+seleccione Column, después la columna 2-D y elija el
+primer tipo de gráfica. Aparecerá un área de gráfica.
+d) Cuando el área de gráfica está activa, aparece una pestaña Chart Tools en la parte superior de la pantalla.
+Seleccione la pestaña Design, y después Data. En
+Horizontal (Category) Axis Labels, haga clic en Edit,
+seleccione las celdas A3 a A9 con el mouse y haga un
+doble clic en OK. El eje horizontal debe mostrar los
+puntos medios de la clase.
+e) Con Chart Tools desplegada arriba, seleccione la pestaña Design. Seleccione Chart Layout. Seleccione el
+trazo base:
+d) En la barra superior de Excel aparecerá una pestaña de
+Herramientas de la barra. Seleccione la opción Diseño. Elija Seleccionar Datos de la barra de herramientas. Aparecerá una ventana. De Rango de datos de la
+gráfica, seleccione con el mouse todas las celdas de
+A1 a B5. Oprima OK.
+e) Haga clic en la gráfica de pastel. Oprima el botón derecho del mouse para que aparezca el menú de opciones.
+Seleccione Agregar etiquetas de datos, y desmarque
+todas las casillas marcadas en la caja de diálogo.
+Luego, seleccione Categoría, Porcentaje y Líneas
+principales. Haga clic en Cerrar.
+f ) Haga doble clic en el nombre de la gráfica y renómbref ) Con Chart Tools desplegada arriba, seleccione la pestaña Layout. Haga doble clic en Chart Title e ingrese el
+nombre adecuado. Después, en la misma pestaña
+Layout, seleccione Axis Titles. Usando Primary Vertical Axis Title, asigne el nombre Frecuencia al eje vertical y borre las palabras vertical axis. Mediante Primary
+Horizontal Axis Title, nómbrelo Profit
+(dólares).
+Seleccione Legend y en seguida None.
+g) Haga doble clic en una de las columnas de la gráfica.
+la Gastos de la lotería de Ohio.
+2. Los comandos de MegaStat para distribuir frecuencias de
+la página 34 son:
+a) Abra Excel y del disco incluido seleccione Data Sets y
+Seleccione Layout de las pestañas de arriba. Haga clic
+sobre las palabras Format Selection en la izquierda de
+la barra de herramientas. Aparecerá una caja de diálogo. En Series Option, cambie el Gap Width a 0% y desplace la flecha completamente hacia la izquierda, haga
+clic en Close en la parte inferior de la caja de diálogo.
+seleccione el formato de Excel; diríjase al capítulo 2 y
+seleccione Datos Applewood. Haga clic en MegaStat,
+Frequency Distribution y seleccione Quantitative.
+b) En la caja de diálogo introduzca el rango de A1:A181,
+seleccione Equal width intervals, utilice 400 como
+amplitud del intervalo, 2000 como límite inferior del pri-

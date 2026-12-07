@@ -1,0 +1,97 @@
+Capítulo 2 Estadística descriptiva Parte 2
+donde:
+(di)2 5 (xi 2 X )2 desviaciones al cuadrado de cada dato xi con respecto a la media aritmética
+de la muestra.
+n 5 número total de datos en la muestra.
+n
+∑(
+)
+propiedad de los mínimos cuadrados de la media.
+x
+X
+i
+i
+En este caso se utiliza n 2 1 debido a las propiedades de los grados de libertad, es decir si se
+conoce x se pierde un grado de libertad, por lo que solo se necesita conocer n 2 1 de los n términos
+para determinar la observación restante con una resta.2
+Cuando se quiere calcular la varianza considerando todos los datos de una población, entonces la relación a utilizar es:
+N
+∑
+∑
+μ
+(
+)
+( )
+N
+x
+d
+i
+i
+i
+i
+(2.25)
+s 5
+N
+N
+donde:
+(di)2 5 (xi 2 m)2 5 desviaciones al cuadrado de cada dato xi con respecto a la media de la población (m).
+N 5 número total de datos de la población.
+La ecuación (2.24) permite calcular la varianza de un conjunto de datos que forma parte de
+una muestra, mientras que la ecuación (2.25) calcula la varianza de los datos de toda una población.
+Si la muestra o la población que se analiza se agrupa en una tabla de distribución de frecuencias, entonces la varianza muestral se calcula con la ecuación (2.26), y la varianza poblacional con
+la ecuación (2.27).
+k
+k
+∑
+∑
+(
+)
+( )
+( )( )
+f
+x
+X
+f
+d
+i
+i
+i
+i
+i
+i
+(2.26)
+s
+n
+n
+k
+k
+∑
+∑
+(
+)
+( )
+( )( )
+2m
+f
+x
+f
+d
+i
+i
+i
+i
+i
+i
+(2.27)
+s 5
+N
+N
+donde:
+xi 5 la marca de clase del intervalo i.
+ƒi 5 frecuencia absoluta del intervalo i.
+X 5 media aritmética de la muestra.
+m 5 es la media aritmética de la población.
+n 5 número total de datos en la muestra.
+N 5 número total de datos en la población.
+k 5 número total de clases o intervalos.
+2 Tomado con modificaciones de M. L. Berenson y D. M. Levin, Estadística para administración y economía, Chile, McGrawHill, 1999, p. 81.

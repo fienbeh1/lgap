@@ -1,0 +1,33 @@
+184 Administración de proyectos
+sidera estos costos vs. el benefi cio que permite obtener el proyecto, principalmente disminuir el reproceso mejorando la efi ciencia en el trabajo, y determinar si la relación es
+favorable.
+1. Identifi cación de estándares y normas relevantes del proyecto
+2. Determinación de métricas de calidad del proyecto
+3. Defi nición del programa de aseguramiento y control de la calidad
+Tabla 4.16 Pasos para planifi car la calidad
+Los estudios comparativos permiten equiparar el proyecto con las buenas prácticas de
+otros proyectos realizados en la industria y elegir cuáles nos serán útiles para el plan en
+curso, así como determinar qué rendimientos son aceptables para nuestro esfuerzo
+en ciernes.
+Durante el proceso de planifi cación de la calidad conviene tener un marco estadístico para relacionar y analizar el comportamiento de diversos factores presentes en el
+proyecto, con el fi n de tener una visión de conjunto de la problemática que se enfrenta.
+Este marco lo proporciona el diseño de experimentos, un método estadístico que permite
+relacionar los factores referidos y ciertas variables específi cas que encontramos en el desarrollo de un producto o proceso determinado.
+Por otro lado, el análisis comparativo del costo de la calidad con el costo de la calidad
+defi ciente nos permite confrontar los gastos asociados con las actividades, tanto preventivas como correctivas, efectuadas para el logro de los requisitos del proyecto, contra los
+costos asociados con posibles inconformidades.
+Las actividades que incluye el plan de calidad son las de aseguramiento y control. El
+aseguramiento de la calidad es la aplicación de actividades –durante la fase de ejecución–
+orientadas a garantizar que el proyecto emplee correctamente los procesos necesarios
+para cumplir con los requisitos estipulados. El control de la calidad, por otra parte, que
+se lleva a cabo durante la fase de seguimiento y control, implica revisar los resultados o
+productos concretos del proyecto para verifi car si cumplen los estándares o normas pertinentes previamente establecidos.
+Una métrica, nos dice la Guía del PMBOK, “es una defi nición operativa que describe, en
+términos muy específi cos, lo que algo es y cómo lo mide el proceso de control de calidad”.
+Necesitamos métricas o indicadores de medición del desempeño garantes de valores reales que nos den un sustento para saber cómo vamos en el proyecto y qué estamos logrando. Las hay relativas a tiempos y costos, así como de calidad asociadas principalmente
+con la medición de las inconformidades, defectos o fallas en la calidad del producto o
+del proceso en cuestión.
+De esta manera, una vez identifi cados los estándares y normas aplicables al proyecto, y a qué técnicas de la calidad se sujetará, se deberán especifi car las métricas
+asociadas y las tareas propias del aseguramiento y control de la calidad del proyecto.
+Con esto podemos redactar ya el programa de actividades de aseguramiento y control
+de la calidad.

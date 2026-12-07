@@ -1,0 +1,85 @@
+C423
+Caso 30 IBM en 2009
+plataformas incluyen a Yahoo! y a otras compañías de
+software; compañías inancieras y en otras industrias
+tradicionales también las están examinando. En 2009,
+Google demostró por primera vez de forma pública el
+diseño de sus centros de información de cómputo de red,
+los cuales cuentan con tecnología de punta y son muy
+aptos desde el punto de vista del enfriamiento. Desde
+luego, existe una competencia en frente.
+dos por decenas o incluso cientos de miles de servidores
+vinculados en estantes, los que a su vez se encontraban
+conectados para proporcionar inmensas cantidades de
+poder de almacenamiento y procesamiento.
+La característica única del modelo de computación
+en nube, sin embargo, era que los centros de información de nube requerían estantes de servidores ya conigurados con la combinación de HS&S adecuada para
+satisfacer las necesidades de cada empresa. Estos centros
+de información no eran productos estándar comerciales,
+como las mainframe de IBM. Incluso más importante, el
+creciente número de empresas que competían por ofrecer
+estos estantes de servidores integrados había desarrollado
+un nuevo modelo de negocio en el que estos estantes se
+alojaban en plataformas portátiles de almacenamiento
+hospedadas en contenedores de embarque similares a los
+utilizados para entregar productos en todo el mundo en
+barcos y camiones. Estas plataformas de almacenamiento
+después se integraban en el centro de datos físico de una
+empresa utilizando hardware y software de red. Este
+negocio crecía con rapidez; se esperaba que en el futuro
+representara varios miles de millones de dólares.
+Por último, en abril de 2009, IBM anunció que fortalecería su alianza estratégica con el fabricante de equipos
+de red Brocade Communication. IBM vendió su negocio de equipos de red a Cisco Systems a principios de la
+primera década de este siglo, sin embargo, innovaciones
+como sus tráilers de centros de información de computación en nube, así como la creciente necesidad de
+conectar de forma transparente los diferentes tipos de
+hardware de TI utilizados por sus clientes con internet,
+en especial aquellos con centros de información remotos,
+implicaba que IBM debía contar con acceso a productos
+avanzados de redes para obtener un ajuste perfecto con
+su software. En el futuro, IBM modiicará el nombre de
+los productos de enrutamiento de internet y conmutadores de Ethernet fabricados por Brocade como productos
+de IBM y los venderá como parte de su paquete completo de HS&S de TI a sus clientes globales. Un motivo
+adicional para esta asociación es que la rivalidad con
+Cisco se incrementó en 2009, una vez que esta empresa
+anunció que ingresaría al mercado de centros de información de servidores y que planeaba un nuevo y “revolucionario” tipo de servidor de estante autónomo que
+contendrían una enorme capacidad de almacenamiento
+de base de datos y poder de procesamiento vinculados
+con su hardware y software de comunicación de red. Un
+servidor autónomo de este tipo eliminaría la necesidad
+de contar con costosos servicios y consultoría de TI, le
+ofrecería a las empresas una alternativa de bajo costo
+y, con el tiempo, las empresas podrían tan sólo ordenar tantos estantes de servidores Cisco como requirieran
+para operar o extender su negocio. Todo parece indicar
+que Cisco también ofrecerá una solución de plataforma
+autónoma portátil.
+Ya que su iniciativa de negocio bajo demanda no
+había funcionado, IBM se encontraba ansiosa por ingresar a este mercado. En 2008 adquirió al fabricante de
+plataformas de cómputo en la nube Platform Systems,
+quien también era un fabricante importante de estantes de servidores, para ofrecer nuevos centros de información portátiles. IBM denominó a su nuevo producto
+iDataPlex; se trata de un centro de información autónomo alojado en contenedores de embarque de distinto
+tamaño que puede contener de 1 000 a 10 000 servidores
+impulsados por chips Intel o AMD. Una de sus plataformas ofrece a los clientes la opción de colocar 1 500
+servidores en semirremolques de 12 metros listos para
+conectarse desde estacionamientos.
+El desarrollo de plataformas de hardware que deben
+adaptarse a las necesidades de empresas en lo individual
+es una estrategia nueva para IBM, sin embargo, su arsenal de servicios de TI y expertos de software le proporcionan la capacidad necesaria para lograrlo. IBM airma
+que su nueva plataforma contenedora de computación
+en nube cuesta tan sólo la mitad de los costos inmobiliarios, de construcción y coniguración, involucrados en
+un centro de información físico similar. Además, en comparación con los sistemas de plataforma ofrecidos por
+los competidores como Dell, HP y Rackable Systems,
+IBM airma que sus trailers cuentan con mecanismos
+innovadores de enfriamiento por agua, de modo que los
+servidores no calientan los centros de información, con
+lo cual se elimina la necesidad de contar con aire acondicionado. Como resultado, IBM asevera que sus sistemas consumen 40% menos energía que los servidores
+estándar y pueden contener más del doble de equipos
+en el mismo espacio. Las empresas que han probado sus
+Desempeño reciente de IBM
+Para 2006, el desempeño de IBM iniciaba una recuperación como resultado de las iniciativas estratégicas de
+Palmisano, en especial su decisión de dividir el antiguo
+grupo de servicios globales. La reducción de su fuerza de
+trabajo en servicios había reducido de forma importante
+su estructura de costos y las ventas de sus nuevos equipos mainframe crecieron 25%. Los ingresos por software
+aumentaron 5%, ayudados por el incremento en las ventas de su popular software WebSphere, el cual mejora el
+desempeño de las aplicaciones de negocios y comercio

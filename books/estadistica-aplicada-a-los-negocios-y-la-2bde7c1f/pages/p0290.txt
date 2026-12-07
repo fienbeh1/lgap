@@ -1,0 +1,45 @@
+Métodos de muestreo
+y teorema central
+del límite
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Explicar la razón por
+qué, con frecuencia, una
+muestra es la única forma
+viable para conocer algo sobre
+una población.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+OA2 Describir métodos para
+seleccionar una muestra.
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA3 Definir un error de
+muestreo.
+OA4 Definir y construir una
+distribución muestral de la
+media de la muestra.
+OA5 Comprender y explicar
+el teorema central del límite.
+OA6 Definir el error estándar
+de la media.
+OA7 Aplicar el teorema
+central del límite para calcular
+probabilidades de seleccionar
+posibles medias muestrales de
+una población específica.
+El informe anual de Nike indica que el estadounidense promedio
+compra 6.5 pares de zapatos deportivos al año. Suponga que la
+desviación estándar de la población es de 2.1 y que se analizará una
+muestra de 81 clientes el siguiente año. ¿Cuál es el error estándar de
+la media en este experimento? (Vea el objetivo 5 y el ejercicio 45.)

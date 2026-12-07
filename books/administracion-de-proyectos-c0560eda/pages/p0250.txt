@@ -1,0 +1,38 @@
+226 Administración de proyectos
+RIESGO
+(VALOR NUMÉRICO)
+(VALOR NUMÉRICO)
+Tabla 4.27 Matriz de cuantifi cación de riesgos
+Cuantifi cación
+De juzgarse necesario, podemos cuantifi car los riesgos utilizando técnicas como las siguientes: análisis de sensibilidad, nos permite revisar de forma independiente cada elemento
+incierto que nos afecta; análisis del valor monetario esperado, nos ayuda a relacionar la
+probabilidad de ocurrencia con el impacto esperado para determinar en qué medida,
+monetariamente hablando, nos impactará cada tropiezo; análisis mediante árbol de decisiones, técnica que nos permite abrir alternativas de acción en árbol y otorgarles un valor que
+puede ser monetario. De este modo obtenemos un documento (véase tabla 4.28) con el
+registro de los riesgos y un valor en números asociado con ellos.
+EVENTO
+ACCIONES
+ACCIONES
+RIESGO
+Tabla 4.28 Matriz de la respuesta a riesgos
+Planifi cación de la respuesta
+A los riesgos identifi cados y analizados podemos darles diversas respuestas: evitarlos, cambiando la ruta de acción que nos llevaría al tropiezo; transferirlos, pasándolos a un tercero
+mediante el pago de una prima por ejemplo, o mitigarlos, reduciendo la probabilidad de
+ocurrencia o el monto del impacto mediante acciones preventivas y correctivas. De esta
+manera desarrollaremos un documento que puede tomar la forma de una matriz, donde
+tendremos los riesgos, las acciones de respuesta que hayamos elegido, y a un responsable
+de su monitoreo por cada uno de ellos. Asimismo, conviene incluir qué evento —al cual
+llamamos disparador— nos avisará de la próxima ocurrencia del riesgo en cuestión; por
+ejemplo, un confl icto entre dos integrantes del equipo que nos pone sobre aviso de la
+posible renuncia de uno de ellos. Estos elementos constituyen el Plan de la respuesta a los
+riesgos del proyecto (ver tabla 4.28).
+Enunciado del alcance
+Planificación de
+EDT
+Plan de respuesta
+a los riesgos
+la respuesta a
+los riesgos
+Cronograma
+Presupuesto
+Figura 4.27 Documentos del proceso de planifi cación de respuesta a los riesgos

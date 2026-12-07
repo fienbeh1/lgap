@@ -1,0 +1,46 @@
+NMX-CC-9001-IMNC-2015
+ISO 9001:2015
+b) la disponibilidad y el uso de los recursos de seguimiento y medición adecuados;
+c) la implementación de actividades de seguimiento y medición en las etapas apropiadas para verificar que se
+cumplen los criterios para el control de los procesos o sus salidas, y los criterios de aceptación para los
+productos y servicios;
+d) el uso de la infraestructura y el entorno adecuados para la operación de los procesos;
+e) la designación de personas competentes, incluyendo cualquier calificación requerida;
+f)
+la validación y revalidación periódica de la capacidad para alcanzar los resultados planificados de los
+procesos de producción y de prestación del servicio, cuando las salidas resultantes no puedan verificarse
+mediante actividades de seguimiento o medición posteriores;
+g) la implementación de acciones para prevenir los errores humanos;
+h) la implementación de actividades de liberación, entrega y posteriores a la entrega.
+8.5.2
+Identificación y trazabilidad
+La organización debe utilizar los medios apropiados para identificar las salidas, cuando sea necesario, para
+asegurar la conformidad de los productos y servicios.
+La organización debe identificar el estado de las salidas con respecto a los requisitos de seguimiento y medición
+a través de la producción y prestación del servicio.
+La organización debe controlar la identificación única de las salidas cuando la trazabilidad sea un requisito, y
+debe conservar la información documentada necesaria para permitir la trazabilidad.
+8.5.3
+Propiedad perteneciente a los clientes o proveedores externos
+La organización debe cuidar la propiedad perteneciente a los clientes o a proveedores externos mientras esté
+bajo el control de la organización o esté siendo utilizado por la misma.
+La organización debe identificar, verificar, proteger y salvaguardar la propiedad de los clientes o de los
+proveedores externos suministrada para su utilización o incorporación dentro de los productos y servicios.
+Cuando la propiedad de un cliente o de un proveedor externo se pierda, deteriore o de algún otro modo se
+considere inadecuada para su uso, la organización debe informar de esto al cliente o proveedor externo y
+conservar la información documentada sobre lo ocurrido.
+NOTA
+La propiedad de un cliente o de un proveedor externo puede incluir materiales, componentes, herramientas y
+equipos, instalaciones, propiedad intelectual y datos personales.
+8.5.4
+Preservación
+La organización debe preservar las salidas durante la producción y prestación del servicio, en la medida
+necesaria para asegurarse de la conformidad con los requisitos.
+NOTA
+La preservación puede incluir la identificación, la manipulación, el control de la contaminación, el embalaje, el
+almacenamiento, la transmisión de la información o el transporte, y la protección.
+8.5.5
+Actividades posteriores a la entrega
+La organización debe cumplir los requisitos para las actividades posteriores a la entrega asociadas con los
+productos y servicios.
+Derechos reservados © IMNC 2015

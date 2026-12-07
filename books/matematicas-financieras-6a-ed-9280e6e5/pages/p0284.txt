@@ -1,0 +1,34 @@
+46. Se invierten $1 000 000 a una tasa nominal del 8% capitalizable cada mes,
+durante 7 años. Si la tasa promedio de inflación es del 4% anual, obtenga
+a) el valor futuro de la inversión en pesos corrientes,
+b) el valor real de la inversión y
+c) la tasa real anual efectiva.
+47. Felipe depositó en el banco $630 000 hace dos años. Durante el primer año
+la inversión ganó una tasa efectiva anual del 9.20% y, en el segundo año,
+el 8.75% efectiva anual, mientras que la tasa de inflación fue del 6.14% en
+el primer año y del 5.4% en el segundo. Calcule la cantidad de dinero, en
+términos nominales (pesos corrientes) y en términos reales (pesos constantes), que Felipe tiene hoy.
+48. El señor Zárate desea guardar cierta cantidad de dinero hoy para la educación universitaria de su hija. Planea invertir el dinero en una inversión
+bancaria de modo que, en el momento en que su hija cumpla 18 años, el
+monto posea un valor adquisitivo de $500 000 de hoy. La tasa de inflación
+estimada es del 5% cada año. Si el banco paga el 8.5% capitalizable cada
+mes, ¿qué cantidad única deberá depositar en la cuenta hoy si la niña
+cumple hoy 5 años de edad?
+49. Un pagaré bancario a un mes de plazo ofrece una tasa anual del 8.75%. Si
+la inflación esperada para el próximo mes es del 0.65%, ¿cuál es el rendimiento anual real del pagaré, expresado en forma nominal y efectiva?
+50. Una empresa planea realizar una renovación de sus líneas de producción
+dentro de 4 años, la cual tendrá un costo de $13 600 000 de ese entonces.
+¿Cuál es el valor presente de esa cantidad si la tasa de interés real es del
+5.2% anual y la tasa de inflación esperada es del 4.1% anual?
+Uso de Excel
+El uso de Excel para resolver problemas en donde intervenga la inflación no debe
+presentar dificultades, ya que éstos se resuelven de modo muy semejante a como se
+resuelven los problemas de interés compuesto: simplemente haciendo las adecuaciones necesarias, como por ejemplo, la tasa de interés se sustituye por la tasa de
+inflación, etcétera.
+Ejemplo 1
+Las tasas de inflación mensual en los primeros cuatro meses del año, en cierto país,
+son: 2.7, 2.4, 3.1 y 2.8%. Calcule la inflación acumulada para el primer cuatrimestre
+del año.
+Solución
+El problema se resuelve mediante el uso de la función VF.PLAN, de manera semejante al ejemplo 5 del tema “Uso de Excel”, al final de la sección 6.1. Véase la figura 6.24.
+Interés compuesto e inflación

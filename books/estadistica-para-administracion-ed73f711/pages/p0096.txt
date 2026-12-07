@@ -1,0 +1,55 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Núm.
+Dato
+(xi – X )
+(xi – X )2
+110 2 120 5 210
+120 2 120 5 0
+120 2 120 5 0
+130 2 120 5 10
+150 2 120 5 30
+Total
+(xi – x ) 5 0.0
+1 600
+2. La suma de las desviaciones al cuadrado de cada valor con respecto a la media da como resultado un valor mínimo:
+n
+∑
+(
+)
+Valor mínimo
+X
+X
+i
+i
+n
+∑
+(
+)
+1 X
+X
+i
+i
+3. Se puede utilizar una multiplicación para estimar una cantidad total, en una población.
+Total 5 NX
+donde:
+N 5 tamaño de la población.
+X 5 media aritmética de la muestra.
+Por ejemplo, si una fábrica textil cuenta con 250 trabajadores y el pago promedio por hora es
+de $12.00, ¿cuál será el costo total por hora pagada por la fábrica?
+Costo total 5 (250)(12) 5 $3,000.00 hora
+Para un día, (ocho horas de trabajo), el costo total es de $24 000.00, y para una semana (de
+cinco días) es de $120 000.00.
+4. Se basa en observar y analizar cada dato de la muestra. Si un valor extremo es demasiado pequeño da como resultado un valor con una disminución considerable en la media; por el contrario,
+si el valor extremo es demasiado grande, la media se incrementa de manera considerable.
+Como se observa en el cuadro 2.2, la media es de 120 pesos. En la serie de datos, 100, 110,
+110, 120, 120, 130, 150, se tiene un valor en el extremo inferior de 100 y otro en el extremo
+superior de 150 pesos, siendo los valores intermedios dos de 110, dos de 120 y uno de 130.
+Si en la serie, el valor en el extremo inferior fuera de 72 en lugar de 100, la media tendría
+un valor de 116; asimismo, si el valor extremo superior fuera de 248 en lugar de 150, la media
+tendría un valor de 134.
+Cálculo de la media aritmética en Excel
+Con la hoja electrónica de cálculo Excel se puede encontrar el valor de la media aritmética del
+conjunto de datos del ejemplo 2.
+Seleccionar la celda donde se desee que aparezca el valor de la media.
+De la barra de fórmulas, seleccionar el icono de insertar función fx.
+En la ventana de insertar función, hacer clic en Seleccionar una categoría, Estadísticas; después, en Seleccionar una función, Promedio (figura 2.5); y por último, Aceptar.

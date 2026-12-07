@@ -1,0 +1,77 @@
+6.5 Interés compuesto a capitalización continua
+Usted habrá notado que si la tasa de interés nominal permanece constante, pero la
+capitalización es más frecuente, el monto compuesto también crece. Por lo tanto, surge
+la pregunta: ¿qué sucede con el monto compuesto al final de un cierto tiempo cuando la frecuencia con la que el interés se capitaliza crece sin límite; es decir, cuando el
+número de períodos de capitalización tiende a infinito? Pudiera tenerse la impresión
+de que el monto también tenderá a infinito; sin embargo, esto no es así. En la siguiente
+tabla se ve que el monto no tiende a infinito cuando el número de capitalizaciones aumenta, sino que se acerca paulatinamente a un valor determinado; esto es, a un límite.
+Monto compuesto para un capital de $1000 al 30% anual
+Frecuencia
+de capitalización
+Períodos por año
+Monto compuesto
+en un año de inversión
+Anual
+1300.00000000
+Semestral
+1322.50000000
+Trimestral
+1335.46914063
+Mensual
+1344.88882425
+Quincenal
+1347.35105041
+Semanal
+1348.69563549
+Diaria
+1349.69248800
+Por hora
+8 760
+1349.85187355
+Por minuto
+525 600
+1349.85869201
+Por segundo
+31 536 000
+1349.85880565
+Puede demostrarse que existe un punto más allá del cual el monto compuesto no
+aumentará ya, sin importar la frecuencia con que se capitalice el interés. Este valor recibe el nombre de monto compuesto a capitalización continua. Capitalización continua
+significa que el interés se capitaliza a cada instante. Este valor límite, para el ejemplo
+mostrado en la tabla, es $1349.85880758
+Considere ahora el caso general: Sea i la tasa de interés anual capitalizable m veces
+en un año. Si P es el capital inicial, entonces el monto compuesto al final de t años
+será:
+mt
+⎞
+=
++
+⎛
+⎠
+⎟⎟
+F
+P
+i
+m
+⎝
+⎜⎜
+(1)
+m es la tasa de interés por período de capitalización y mt es el número total de
+donde i
+períodos de capitalización en t años.
+Sea
+v
+m
+i ; por lo tanto, m  vi. La expresión (1) puede ser escribirse como
+⎠
+⎟⎟
+F
+P
+v
+vit
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Interés compuesto e inflación

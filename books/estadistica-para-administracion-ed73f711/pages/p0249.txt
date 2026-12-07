@@ -1,0 +1,35 @@
+Distribuciones continuas de probabilidad
+Solución
+m 5 158 unidades.
+s 5 4 unidades.
+x 5 163 unidades.
+a)	Sea menor que 163 unidades. Es conveniente dibujar la gráfica para tener una idea clara de lo
+que se quiere calcular.
+11.25
+x
+z
+F
+Figura 5.10
+Se estandariza el valor de la variable aleatoria
+1.25
+Z
+.
+El valor de Z se utiliza con dos dígitos después del punto decimal, para luego usar las tablas; para
+Z 5 1.25 la probabilidad es de 0.3944.
+P(Z , 1.25) 5 P(x , 163) 5 0.5 1 0.3944 5 0.8944
+Esta distribución de probabilidad puede calcularse en la hoja electrónica de Excel con la función:
+5DISTR.NORM(x, m,s,acum)
+donde:
+m 5 media de la población.
+s 5 desviación estándar de la población.
+X 5 cualquier valor de la variable aleatoria continua (2` , X , 1 `).
+1 5 valor acumulado de probabilidad de la distribución normal.
+5DISTR.NORM(163,158,4,1)5 0.89435023
+b)	Sea mayor que 164 unidades.
+11.5
+x
+z
+F
+Figura 5.11
+1.5
+Z

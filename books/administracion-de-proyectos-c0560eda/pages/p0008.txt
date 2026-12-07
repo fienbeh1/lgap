@@ -1,0 +1,38 @@
+vi Contenido
+2.2.5 Implantación de software de aplicación [Shelly et al. 06]
+2.2.6 Formulación y evaluación de proyectos [Arreola y Zambrano 07]
+2.3 Estándares
+2.4 Ciclos de vida de los proyectos [PMID8a], [Thayer 97], [Peña 01]
+2.5 Metodología de un proyecto
+2.6 Metodologías ágiles
+2.7 Ejercicios sugeridos
+2.8 Referencias a temas avanzados
+2.9 Referencias a páginas Web
+2.10 Desarrollo de su proyecto
+2.11 Autoevaluación del aprendizaje
+Caso uno. Mejora de procesos administrativos
+Caso dos. Mejora de procesos industriales
+Caso tres. Selección e implantación de software
+3 INICIACIÓN DEL PROYECTO
+3.1 Propósito del proceso de iniciación
+3.2 Roles principales en el proceso
+3.3 Proceso de iniciación
+3.4 Documentos del proceso
+3.4.1 Enunciado del trabajo
+3.4.2 Acta del proyecto
+3.5 Herramientas de software
+3.6 Ejercicios sugeridos
+3.7 Referencias a temas avanzados
+3.8 Referencias a páginas Web
+3.9 Desarrollo de su proyecto
+3.10 Autoevaluación del aprendizaje
+Caso uno. Mejora de procesos administrativos
+Caso dos. Mejora de procesos industriales
+Caso tres. Selección e implantación de software
+4 PLANIFICACIÓN DEL PROYECTO
+4.1 Administración del alcance
+4.1.1 Propósito de los procesos de recolección de requisitos,
+defi nición del alcance y creación de la EDT
+4.1.2 Roles principales en los procesos
+4.1.3 Procesos de recolección de requisitos, defi nición
+del alcance y creación de la EDT

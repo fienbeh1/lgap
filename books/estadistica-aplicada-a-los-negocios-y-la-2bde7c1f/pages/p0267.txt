@@ -1,0 +1,70 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+30. El fabricante de una impresora láser informa que la cantidad media de páginas que imprime un
+cartucho antes de que deba ser reemplazado es de 12 200. La distribución de páginas impresas
+por cartucho se aproxima a la distribución de probabilidad normal, y la desviación estándar es de
+820 páginas. El fabricante desea proporcionar lineamientos a los posibles clientes sobre el tiempo que deben esperar que les dure un cartucho. ¿Cuántas páginas debe indicar el fabricante por
+cartucho si desea tener 99% de certeza en todo momento?
+7.5 Aproximación de la distribución
+normal a la binomial
+En el capítulo 6 se describe la distribución de probabilidad binomial, que es una distribución
+discreta. La tabla de probabilidades binomiales del apéndice B.9 corre en sucesión de una n
+de 1 a una n de 15. Si un problema implicaba una muestra de 60, generar una distribución
+binomial de una cantidad tan grande habría consumido demasiado tiempo. Un enfoque más
+eficiente consiste en aplicar la aproximación de la distribución normal a la binomial.
+Parece razonable emplear la distribución normal (una distribución continua) en sustitución
+de la distribución binomial (una distribución discreta) en el caso de valores grandes de n, pues,
+conforme n se incrementa, una distribución binomial se aproxima cada vez más a una distribución normal. La gráfica 7-7 describe el cambio de forma de una distribución binomial con
+  0.50, de una n de 1, a una n de 3, a una n de 20. Observe cómo el caso en el que n  20
+aproxima la forma de la distribución normal. En otras palabras, compare el caso en el que n 
+20 con la curva normal de la gráfica 7-3 de la página 228.
+OA7 Aproximar la
+distribución binomial
+mediante la distribución
+normal.
+n = 1
+n = 3
+n = 20
+.50
+.40
+.40
+.20
+.30
+.15
+.30
+P(x)
+.20
+.10
+.20
+.10
+.05
+.10
+x
+x
+x
+0 1
+0 1
+Número de veces
+Número de veces que se
+Número de veces
+que se presenta
+presenta el evento
+que se presenta
+el evento
+el evento
+GRÁFICA 7-7 Distribución binomial de una n de 1, 3 y 20, donde   0.50
+¿Cuándo utilizar la aproximación normal? La distribución de probabilidad normal constituye una buena aproximación de la distribución de probabilidad binomial cuando n y n(1 – )
+son 5 por lo menos. Sin embargo, antes de aplicar la aproximación normal, debe estar seguro de que la distribución de interés es en verdad una distribución binomial. De acuerdo con el
+capítulo 6, se deben satisfacer cuatro criterios:
+Cuándo utilizar la aproximación normal.
+1.
+Sólo existen dos resultados mutuamente excluyentes en un experimento: éxito o fracaso.
+2.
+La distribución resulta del conteo del número de éxitos en una cantidad fija de pruebas.
+3.
+La probabilidad de un éxito, , es la misma de una prueba a otra.
+4.
+Cada prueba es independiente.
+Factor de corrección de continuidad
+Para mostrar la aplicación de la aproximación de la distribución normal a la binomial, así como
+la necesidad de un factor de corrección, suponga que la administración de Santoni Pizza
+Restaurant se da cuenta de que 70% de sus nuevos clientes regresa a comer. ¿Cuál es la pro-

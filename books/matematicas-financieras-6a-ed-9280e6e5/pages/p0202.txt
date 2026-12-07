@@ -1,0 +1,78 @@
+El valor presente o valor actual de una cantidad de dinero a interés compuesto
+tiene un significado exactamente igual al del interés simple. Esto es, el valor presente
+de un monto compuesto F que vence en fecha futura es la cantidad de dinero que,
+invertida hoy a una tasa de interés dada, producirá el monto F después de un cierto
+número de períodos de capitalización.
+Ya se mencionó, en el capítulo 5, que el concepto de valor presente es uno de los
+más útiles en la matemática financiera, ya que permite obtener el valor que tiene en el
+momento actual o en cualquier fecha conveniente, anterior a la fecha de vencimiento,
+una cantidad de dinero que ha de vencer en el futuro.
+Para calcular el valor presente de un monto compuesto conocido se despeja P de
+la ecuación (6.2).
+Cuando se calcula un valor presente, a la tasa de interés utilizada se le llama a menudo tasa de descuento, y no debe confundirse con el descuento simple o bancario
+estudiado en el capítulo 5.
+Ejemplo 6.8
+¿Cuál es el valor presente de $120 000 que se pagarán dentro de 2 años si la tasa de
+interés es del 30% y los intereses se capitalizan cada bimestre?
+Solución
+La tasa de interés es del 30% anual, es decir, 30
+6 % bimestral. Sabiendo que en dos años
+Al despejar P de la ecuación (6.2) y sustituir los valores numéricos, se obtiene:
+hay 12 bimestres, entonces el número total de capitalizaciones será 12.
+=
+=
++
+=
+−
+120 000 1
+0.30
+n
+VP
+P
+F
+120 000
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+i
+(1
+)
+0.30
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+P
+$66 820.49
+Por las leyes de los exponentes, la fórmula P 
+F
+(1  i )n
+también se puede expresar
+como P  F (1  i )–n.
+Al invertir $66 820.49 en este momento, al cabo de 2 años se tendrán $120 000,
+siempre y cuando la tasa de interés sea del 30% con capitalización bimestral. En otras
+palabras, $66 820.49 y $120 000 son cantidades equivalentes a la tasa 30% con capitalización de intereses cada bimestre, durante 12 períodos de capitalización.
+■
+Ejemplo 6.9
+Luis recibió una herencia de un millón de pesos y quiere invertir una parte de este
+dinero en un fondo de jubilación. Piensa jubilarse dentro de 27 años y para entonces
+desea tener $20 000 000 en el fondo. ¿Qué parte de la herencia deberá invertir ahora si el dinero estará ganando una tasa de interés compuesto cada mes del 12.45%
+anual?
+Solución
+Se desea obtener el valor presente de $20 000 000, donde:
+12.45% anual
+12.45
+% mensual
+i
+n
+(27)(12)
+324 meses
+Interés compuesto e inflación

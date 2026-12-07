@@ -1,0 +1,45 @@
+15.10 Cambio de base
+Autoevaluación 15-7
+a)
+A partir del ejemplo anterior, verifique que el índice de precios DJIA de 2004, con 1995 como
+periodo base, sea 215.4.
+b)
+Se desea comparar los cambios en la producción industrial y en los precios que pagaron los
+fabricantes por materias primas desde 1982. Desafortunadamente, el índice de la producción
+industrial, que mide los cambios en la producción, y el Índice de Precios del Productor, que mide
+los cambios de precios de las materias primas, tienen periodos base distintos. El índice de producción tiene como periodo base 2002, y el Índice de Precios al Productor, 1982. Cambie la base
+a 2002 y haga comparables ambas series. Interprete sus resultados.
+Índice de
+Índice de
+Producción
+Precios al
+Industrial
+Productor
+Año
+(2002  100)
+(1982  100)
+103.8
+159.1
+107.2
+182.3
+109.7
+185.0
+111.3
+206.9
+108.8
+251.0
+Ejercicios
+13. En abril de 2008, el salario medio de una supervisora de enfermeras con licenciatura fue $89 673.
+El Índice de Precios al Consumidor de abril de 2009 fue 213.240 (1982-1984  100). El salario
+medio anual de una enfermera en el periodo base de 1982-1984 fue $19 800. ¿Cuál fue el ingreso
+real de la enfermera en abril de 2009? ¿Cuánto aumentó el salario medio?
+14. La Trade Union Association of Orlando, Florida, mantiene índices sobre los salarios por hora de
+diversos oficios. Desafortunadamente, no todos los índices tienen el mismo periodo base. A continuación se presenta la información sobre plomeros y electricistas. Cambie los periodos base a
+2000 y compare los aumentos de los salarios por hora de 2000 a 2009.
+Año
+Plomeros (1995  100)
+Electricistas (1998  100)
+133.8
+126.0
+159.4
+158.7

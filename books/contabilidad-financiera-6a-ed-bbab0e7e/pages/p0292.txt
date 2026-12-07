@@ -1,0 +1,36 @@
+Métodos para calcular las cuentas incobrables
+Figura 8.6 Sección correspondiente a cuentas por cobrar de FEMSA, S.A., en la que se muestra el importe de las
+cuentas por cobrar y la estimación por incobrables durante 2011 y 2012.
+Fuente: Informe anual 2011 y 2012 de FEMSA. La información mostrada es exclusivamente para fi nes académicos ilustrativos y
+no pretende juzgar o evaluar la situación fi nanciera de la empresa.
+Ajustes por cuentas incobrables
+En general es difícil determinar cuáles serán los clientes que no pagarán sus cuentas; por tanto, si se
+desea que el importe que aparezca en el balance general sea el correcto, es necesario estimar las cuentas
+que con el tiempo serán incobrables.
+Cuando se registra el asiento de ajuste para reconocer las pérdidas por cuentas incobrables del periodo, se estima un monto de cuentas incobrables. Este asiento de ajuste consiste en un cargo a gasto por
+cuentas incobrables y un abono a una cuenta complementaria de activo llamada estimación por cuentas
+incobrables . La estimación no se acredita en forma directa a clientes, debido a que este importe no es
+más que una estimación de las cuentas de clientes que pueden resultar incobrables y no se refi ere a cliente alguno en particular, pues es una contracuenta de la cuenta clientes que, al ser disminuida, presentará
+un saldo neto real de lo que se espera cobrar.
+Por ejemplo, suponiendo que se quiere crear una provisión o estimación de cuentas incobrables por
+$30 000, el registro de la operación sería el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Gasto por cuentas incobrables
+$30 000
+Estimación por cuentas incobrables
+$30 000
+Provisión por cuentas dudosas para el periodo.
+En general, la cuenta estimación por cuentas incobrables tiene saldo acreedor.
+Métodos para calcular las cuentas incobrables
+Existen dos métodos básicos para estimar las pérdidas por cuentas incobrables y un tercer método de
+cancelación directa. Los gastos por la estimación de cuentas incobrables propuesta en los métodos 1 y
+2 no se aceptan para propósitos fi scales.
+1. Método del porcentaje de las ventas
+El método del porcentaje de las ventas, o del estado de resultados , estima las pérdidas por cuentas incobrables utilizando un porcentaje de las ventas netas a crédito para llegar a una cantidad razonable. Para
+determinar la tasa estimada es necesario examinar y analizar el porcentaje de pérdidas experimentadas
+sobre el total de las ventas netas a crédito de periodos anteriores.
+Después se aplica el porcentaje estimado al total de las ventas a crédito del periodo, menos el
+importe de las devoluciones y bonifi caciones sobre ventas. No debe restarse o sumarse cualquier saldo

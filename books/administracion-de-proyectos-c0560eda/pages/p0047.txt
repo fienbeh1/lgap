@@ -1,0 +1,52 @@
+Métodos de trabajo 23
+C. Generación del concepto
+Es un servicio de renta de un sistema de software que facilita la administración de gimnasios
+y programas de entrenamiento de sus socios. Está pensado para que cualquier administrador,
+recepcionista o instructor de gimnasio pueda utilizar el sistema administrativo y para que cualquier persona con conocimientos mínimos de computación a nivel usuario pueda consultar su
+expediente de entrenamiento en Internet.
+Mercado meta
+En la primera fase del negocio se considerarán los gimnasios privados de la zona metropolitana
+de Jalisco (algo más de 110 registrados por el Instituto Nacional de Estadística y Geografía),
+tanto chicos (de uno a tres empleados) como medianos (hasta 15 empleados). Se incluyen
+aquellos gimnasios que ya cuentan con un sistema de información administrativo y no están
+satisfechos con él, y los que aún no cuentan con uno.
+Variables de competitividad
+Las variables que más aprecia el mercado meta del sistema de información son:
+Administración de socios: membresías, pagos, asistencia, expediente físico y rutinas de entrenamiento.
+Administración de banco de dietas y rutinas de ejercicios.
+Reservación de salones a instructores.
+Administración del equipo del gimnasio: adquisiciones, mantenimiento y bajas.
+Acceso a los clientes desde Internet a su expediente físico con registro de avance y rutinas
+ejecutadas.
+Sistema de información confi able que permita a los clientes tomar decisiones de negocio
+acertadas.
+•
+•
+•
+•
+•
+•
+Tecnologías usadas
+Las tecnologías de proceso, producto y operaciones que permitieron mejorar los valores de las
+variables de competitividad anteriormente listadas son:
+Método de desarrollo de software orientado a objetos.
+Plataforma operativa: Windows®.
+Base de datos MySQL®.
+Método de administración de proyectos del PMI.
+Estándares de la IEEE para la especifi cación de requisitos de sistemas y de software.
+Marco de procesos CMMI, nivel 2.
+•
+•
+•
+•
+•
+•
+Productos y servicios en competencia
+Existen numerosos productos de software para administración de gimnasios: Adonis, SuperGym
+Professional, Quota Gym, Gym Master, Control Gym, etc. Sin embargo, no hay distribuidores de
+ellos en la zona metropolitana de Jalisco que brinden los productos y servicios complementarios mencionados más adelante, mismos que constituyen la principal ventaja competitiva.
+Productos y servicios complementarios
+Soporte de un especialista en línea sin costo.
+Actualización de versiones a precios preferenciales.
+•
+•

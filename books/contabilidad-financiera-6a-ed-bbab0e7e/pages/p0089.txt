@@ -1,0 +1,90 @@
+Capítulo 3 Registro contable
+Concepto de mayor general
+El mayor general es un libro o medio electrónico en el que se efectúa un registro
+individual, o separado, de los aumentos o las disminuciones de cuentas específi cas en
+el sistema contable. Es decir, existe una hoja de mayor para cada una de las cuentas
+que maneje una compañía. Por tanto, si en el sistema existen 100 cuentas individuales,
+cada una será conocida como cuenta de mayor , mientras que el total de las 100 cuentas será el mayor general. Esto quiere decir que el número de cuentas que haya será
+equivalente al número de cuentas de mayor general.
+Existen varias formas para registrar la información que debe acumular cada una
+de las cuentas de mayor. La cuenta T es una manera muy rápida de informar cuando
+se trabaja en la solución de un problema. Esta forma no se utiliza para llevar registros
+contables convencionales, ya que representa sólo un método didáctico.
+La mayor parte de las empresas emplea una forma que tiene secciones para toda la información
+esencial, en una disposición muy similar a la de la cuenta T. Entre las diversas formas de registrar en el
+mayor, la más común es la que se empleará en todos los problemas que se plantean en este libro. Tiene
+una columna para cargos, otra para abonos y una adicional para el saldo. Con esta forma, cada vez que
+se asiente una operación y se haga su pase a las cuentas de mayor correspondientes puede obtenerse el
+saldo con facilidad.
+Mayor general
+Libro o medio electrónico en el que se
+efectúa un registro individual o separado de los aumentos o las disminuciones
+de cuentas específi cas en el sistema
+contable.
+Cuenta de mayor
+Cada una de las cuentas que conforman
+el mayor general.
+Pases al mayor general
+Una vez que se registran las transacciones en el diario general, el siguiente paso es realizar el traspaso o
+copia de la información del diario a las cuentas individuales del mayor. A este proceso
+se le denomina pases al mayor.
+En general, los pases al mayor se hacen todos los días o, incluso, en tiempo real
+(si es a través de un sistema computarizado) con el objetivo de mantener actualizado
+el mayor. Esta es una operación muy importante que exige la mayor exactitud si se
+desea contar con buenos registros y presentar a la administración datos fi nancieros
+adecuados. En seguida se detalla el procedimiento de pase al mayor y se ilustra el ejemplo anterior en
+la fi gura 3.4.
+Pases al mayor
+Proceso de traspasar o copiar la información del diario general a las cuentas
+individuales del mayor.
+Offi ce Clean, S.A.
+Diario general
+Hoja 1
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 10, 2014
+Equipo de transporte
+1070-4
+$180 000
+Bancos
+1010-3
+$180 000
+Compra de camioneta pick-up para renovación de equipo de reparto, se emitió cheque número 2610 de BBVABancomer
+e)
+a)
+Offi ce Clean, S.A.
+Nombre: Equipo de transporte
+Cuenta número 1070-4
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo inicial
+$0
+Junio 10, 2014
+1 D-1
+$180 000
+180 000
+c)
+f )
+b)
+Offi ce Clean, S.A.
+Nombre: Bancos
+Cuenta número 1010-3
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo inicial
+$350 000
+Junio 10, 2014
+1 D-1
+$180 000
+170 000
+Figura 3.4 Pases al mayor general.
+d)

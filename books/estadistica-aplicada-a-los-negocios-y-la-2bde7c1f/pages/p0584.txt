@@ -1,0 +1,91 @@
+Ejercicios del capítulo
+20. Mike Wilde es el presidente del sindicato de maestros del Otsego School District. A fin de prepararse para negociaciones próximas, le gustaría investigar la estructura de los salarios de los maestros del distrito. Wilde considera que hay tres factores que influyen en el salario de un maestro: sus
+años de experiencia, la calificación de su eficiencia como docente por parte del director y si cuenta con un posgrado. Una muestra de 20 maestros generó los siguientes datos.
+Salario (miles
+Años de
+Calificación
+de dólares),
+experiencia,
+del director,
+Posgrado,*
+Y
+X1
+X2
+X3
+31.1
+33.6
+29.3
+o
+o
+o
+o
+30.7
+32.8
+42.8
+*1 sí, 0  no.
+a) Formule una matriz de correlación. ¿Qué variable independiente tiene la correlación más fuerte con la variable dependiente? ¿Habrá problemas respecto de la multicolinealidad?
+b) Determine la ecuación de regresión. ¿Qué salario estimaría para un maestro con cinco años de
+experiencia, una calificación del director de 60 y sin posgrado?
+c) Realice una prueba global de la hipótesis para determinar si alguno de los coeficientes de
+regresión difiere de cero. Utilice el nivel de significancia 0.05.
+d) Realice la prueba de hipótesis de los coeficientes de regresión individuales. ¿Consideraría eliminar alguna de las variables independientes? Utilice el nivel de significancia 0.05.
+e) Si su conclusión en el inciso d) fue eliminar una o más variables independientes, realice de nuevo el análisis sin estas variables.
+f) Determine los residuos de la ecuación del inciso e). Utilice un diagrama de tallo y hojas o bien
+un histograma para verificar que la distribución de los residuos sea aproximadamente normal.
+g) Trace los residuos calculados en el inciso f) en un diagrama de dispersión con las varianzas
+residuales en el eje Y y los valores
+en el eje X. ¿La gráfica revela alguna violación de las suposiciones de regresión?
+21. Un análisis de consumidor recabó los siguientes datos sobre los tamaños de pantalla de los televisores más populares vendidos recientemente en una gran tienda minorista:
+Yˆ
+Fabricante
+Pantalla
+Precio
+Sharp
+$1 473.00
+Samsung
+2 300.00
+Samsung
+1 790.00
+Sony
+1 250.00
+Sharp
+1 546.50
+Samsung
+1 922.50
+Samsung
+1 372.00
+Sharp
+1 149.50
+Sharp
+2 000.00
+Sony
+1 444.50
+Sony
+2 615.00
+Samsung
+747.50
+Fabricante
+Pantalla
+Precio
+Sharp
+$1 314.50
+Sharp
+853.50
+Sharp
+2 778.00
+Samsung
+1 749.50
+Sharp
+1 035.00
+Samsung
+2 950.00
+Sony
+1 908.50
+Sony
+3 103.00
+Sony
+2 606.00
+Sony
+2 861.00
+Sony
+3 434.00

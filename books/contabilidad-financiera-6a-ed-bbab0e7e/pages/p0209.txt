@@ -1,0 +1,142 @@
+Capítulo 5 Estados fi nancieros y cierre
+Compunet, S.A.
+5010-9 Gasto por depreciación equipo transporte
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+4 A-3
+$916.66
+$916.66
+Saldo ajustado
+916.66
+31 octubre
+2 C-4
+$916.66
+0.00
+Saldo al cierre
+0.00
+Compunet, S.A.
+5020-7 Gastos por servicios públicos
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+23 octubre
+17 D-2
+$2 200
+$2 200
+Saldo ajustado
+2 200
+31 octubre
+2 C-4
+$2 200
+Saldo al cierre
+Compunet, S.A.
+5020-8 Gastos por depreciación mobiliario de ofi cina
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+5 A-3
+$175
+$175
+Saldo ajustado
+31 octubre
+2 C-4
+$175
+Saldo al cierre
+Compunet, S.A.
+5010-8 Gastos por depreciación equipo de cómputo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+6 A-3
+$625
+$625
+Saldo ajustado
+31 octubre
+2 C-4
+$625
+Compunet, S.A.
+5020-9 Otros gastos
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+14 octubre
+9 D-2
+$6 800
+$6 800
+Saldo ajustado
+6 800
+31 octubre
+2 C-4
+$6 800
+Saldo al cierre
+Compunet, S.A.
+5030-1 Resultado integral de fi nanciamiento
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+2 A-3
+$156.25
+$156.25
+Saldo ajustado
+156.25
+31 octubre
+2 C-4
+$156.25
+0.00
+Saldo al cierre
+0.00
+Compunet, S.A.
+5050-1 Impuesto sobre la renta
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+23 D-2
+$15 000
+$15 000
+Saldo ajustado
+15 000
+31 octubre
+2 C-4
+$15 000
+Saldo al cierre
+Compunet, S.A.
+5060-1 Pérdidas y ganancias
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+1 A-4
+$225 250
+$225 250.00
+31 octubre
+2 A-4
+$132 822.91
+92 427.09
+31 octubre
+3 C-2
+92 427.09
+0.00
+Saldo al cierre
+0.00

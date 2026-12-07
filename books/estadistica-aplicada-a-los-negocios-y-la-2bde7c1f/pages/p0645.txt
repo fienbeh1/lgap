@@ -1,0 +1,73 @@
+CAPÍTULO 16 Series de tiempo y proyección
+La ecuación de regresión es
+ 2.053805  0.153357t, que es la forma logarítmica.
+Ahora se tiene una ecuación de la tendencia en términos del porcentaje de cambio. Es decir,
+el valor 0.153357 es el porcentaje de cambio de
+por cada aumento unitario de t. Este valor
+es similar a la media geométrica descrita en la sección 3.10 del capítulo 3.
+Yˆ
+Yˆ
+El logaritmo de b es 0.153357, y su antilogaritmo, o inverso, 1.423498. Si a este valor se
+le resta 1, como se hizo en el capítulo 3, el valor 0.423498 indica la tasa anual de incremento
+de la media geométrica de 1996 a 2010. La conclusión es que las importaciones aumentaron
+a una tasa de 42.35% al año durante el periodo.
+También se utiliza la ecuación de la tendencia logarítmica para hacer estimaciones de
+valores futuros. Suponga que desea estimar las importaciones de 2014. El primer paso es
+determinar el código de 2009, que es 19. Para explicar esto, el año 2010 tiene un código de
+15 y el año 2014 es cuatro años más tarde; en consecuencia, 15  4  19. El logaritmo de las
+importaciones de 2014 es:
+Yˆ  2.053805  0.153357t  2.053805  0.153357(19)  4.967588
+Para encontrar las importaciones estimadas de 2014, necesita el antilogaritmo de 4.967588,
+que es 92 809. Éste es la estimación del número de importaciones de 2014. Recuerde que los
+datos se dieron en miles de dólares, por lo que la estimación es $92 809 000.
+Autoevaluación 16-3
+Las ventas de Tomlin Manufacturing desde 2006 son:
+Ventas (en millones
+Año
+de dólares)
+2.13
+18.10
+39.80
+81.40
+112.00
+a)
+Determine la ecuación de la tendencia logarítmica de los datos de ventas.
+b)
+¿Cuál fue el porcentaje de incremento anual de las ventas de 2006 a 2010?
+c)
+¿Cuáles son las ventas proyectadas para 2011?
+Ejercicios
+7.
+Sally’s Software, Inc., es proveedor de software de computadora en el área de Sarasota. La compañía tiene un crecimiento rápido. Las ventas de los últimos cinco años aparecen a la izquierda.
+Ventas (en millones
+Año
+de dólares)
+1.1
+1.5
+2.0
+2.4
+3.1
+Importaciones
+Importaciones
+de carbón negro
+de carbón negro
+Año
+(miles de toneladas)
+Año
+(miles de toneladas)
+a) Determine la ecuación de la tendencia logarítmica.
+b) En promedio, ¿en qué porcentaje aumentaron las ventas durante el periodo?
+c) Estime las ventas de 2010.
+8.
+Al parecer, las importaciones de carbón negro aumentaron casi 10% al año.
+92.0
+135.0
+101.0
+149.0
+112.0
+163.0
+124.0
+180.0
+a) Determine la ecuación de la tendencia logarítmica.
+b) En promedio, ¿en qué porcentaje aumentaron las importaciones durante el periodo?
+c) Estime las importaciones durante 2010.

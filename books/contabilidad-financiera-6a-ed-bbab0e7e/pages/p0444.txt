@@ -1,0 +1,67 @@
+Utilidades retenidas
+Ejemplo
+El 1 de octubre de 2014, la asamblea de accionistas de la compañía Repassa, S. A., declara un dividendo
+de $2 sobre cada acción común, que se pagará el 1 de enero de 2015 a los accionistas registrados. En la
+fecha de la declaración existen 500 000 acciones emitidas y pagadas. Esta declaración se registra de
+la siguiente forma:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 1, 2014
+Dividendos declarados
+$1 000 000
+Dividendos por pagar
+$1 000 000
+Para registrar el pasivo del dividendo de $2 por acción para 500 000 acciones.
+Fecha de pago:
+Fecha
+Detalle
+Debe
+Haber
+Enero 1, 2015
+Dividendos por pagar
+$1 000 000
+Bancos
+$1 000 000
+Para registrar el pago de dividendos a los accionistas registrados.
+Dividendos en acciones
+Cuando los accionistas decidan utilizar parte de las utilidades retenidas para aumentar el importe del
+capital social mediante la distribución de un dividendo en acciones, este debe quedar refl ejado como
+una disminución en las cuentas de utilidades retenidas y un incremento en la cuenta de capital suscrito
+y pagado . Si se retoma el ejemplo anterior y los dividendos declarados se pagan en efectivo, los asientos
+para registrar la transacción son:
+Fecha de declaración:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 1, 2014
+Utilidades retenidas
+$1 000 000
+Dividendos por distribuir en acciones
+$1 000 000
+Para registrar la obligación contraída de distribuir acciones como pago de dividendos.
+Fecha de la distribución:
+Fecha
+Detalle
+Debe
+Haber
+Enero 1, 2015
+Dividendos por distribuir en acciones
+$1 000 000
+Capital social común
+$1 000 000
+Para registrar el pago de dividendos en acciones.
+Acciones en tesorería
+Las acciones en tesorería se refi eren a las que compra eventualmente una compañía
+de sus propias emisiones. Existen diferentes razones para que una compañía quiera
+comprar sus propias acciones: retenerlas para incrementar su valor de mercado, proveer de efectivo a sus accionistas, etcétera.
+Acciones en tesorería
+Son aquellas que compra una compañía
+de sus propias emisiones.
+Cuando una compañía compra sus propias acciones se efectúa el siguiente registro contable:
+Acciones en tesorería
+xxx
+Bancos
+xxx

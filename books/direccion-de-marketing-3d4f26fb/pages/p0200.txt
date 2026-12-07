@@ -1,0 +1,51 @@
+PARTE 3 | CONEXIÓN CON LOS CLIENTES
+TABLA 6.3 Creencias de un consumidor sobre la marca de computadoras portátiles
+Computadora portátil
+Atributo
+Capacidad de memoria Capacidad para gráficos Tamaño y peso
+Precio
+A
+B
+C
+D
+Nota: cada atributo se califica en una escala de 0 a 10, donde 10 representa el nivel más alto para ese atributo. Sin embargo, el precio se indicó
+de manera inversa, de manera que 10 representa el precio más bajo ya que los consumidores prefieren un precio bajo a un precio alto.
+en realidad, su conjunto de elección consta de marcas con un atractivo variable. Si Linda desea la mejor capacidad de
+memoria, debería comprar C; si quiere la mejor capacidad gráfica, debería comprar A, etcétera.
+Si se conociera el peso que Linda asigna a cada uno de los cuatro atributos, se podría predecir con mayor confiabilidad
+su elección de computadora. Supongamos que asigna el 40 por ciento de importancia a la capacidad de memoria de la
+computadora, 30 por ciento a la capacidad gráfica, 20 por ciento al tamaño y al peso y 10 por ciento al precio. Para determinar
+el valor percibido de cada computadora de acuerdo con el modelo de valor esperado, se multiplicaría el peso que Linda asigna
+a cada atributo por la calificación que le otorga según sus creencias. Este cálculo conduce a los siguientes valores percibidos:
+Computadora portátil A  0.4(8)  0.3(9)  0.2(6)  0.1(9)  8
+Computadora portátil B  0.4(7)  0.3(7)  0.2(7)  0.1(7)  7
+Computadora portátil C  0.4(10)  0.3(4)  0.2(3)  0.1(2)  6
+Computadora portátil D  0.4(5)  0.3(3)  0.2(8)  0.1(5)  5
+Una formulación del modelo de valor esperado pronostica que Linda elegirá la computadora A, la cual (con una
+puntuación de 8) tiene el mayor valor percibido.61
+Supongamos que la mayoría de los compradores de computadoras portátiles determinan sus preferencias de la
+misma manera. Sabiéndolo, el especialista en marketing de la computadora B, por ejemplo, podría aplicar las siguientes
+estrategias para estimular un mayor interés por su marca:
+t
+Rediseñar la computadora. Esta técnica se conoce como reposicionamiento real.
+t
+Modificar las creencias sobre la marca. El intento de modificar las creencias sobre la marca se conoce como reposicionamiento psicológico.
+t
+Modificar las creencias sobre las marcas de los competidores. Esta estrategia, conocida como desposicionamiento
+competitivo, tiene sentido cuando los compradores creen erróneamente que la marca de un competidor tiene mayor calidad de la que en realidad posee.
+t
+Modificar la importancia de las ponderaciones. El especialista en marketing podría intentar persuadir a los compradores de que den mayor importancia a los atributos en los que sobresale su marca.
+t
+Resaltar los atributos omitidos. El especialista en marketing podría llamar la atención de los compradores hacia
+los atributos que han sido relegados, como el diseño o la velocidad.
+t
+Modificar los ideales del comprador. El especialista en marketing podría tratar de persuadir a los compradores de
+que modifiquen los niveles ideales para uno o más atributos.62
+En la etapa de evaluación, el consumidor establece preferencias entre las marcas que constituyen el conjunto de elección y también podría formular la intención de comprar la marca preferida. Al ejecutar una intención de compra, el
+consumidor podría tomar hasta cinco subdecisiones: marca (marca A), distribuidor (distribuidor 2), cantidad (una
+computadora), momento (fin de semana) y forma de pago (tarjeta de crédito).
+MODELOS NO COMPENSATORIOS DE DECISIÓN DEL CONSUMIDOR El modelo de valor esperado
+es un modelo compensatorio, ya que los factores positivos que se perciben acerca del producto pueden ayudar a compensar los factores negativos percibidos. Sin embargo, los consumidores muchas veces toman “atajos mentales” —un
+proceso denominado heurística— o utilizan reglas generales en el proceso de decisión.
+Con los modelos no compensatorios de elección del consumidor, las consideraciones positivas y negativas de los
+atributos no necesariamente se compensan. Evaluar atributos aislados facilita al consumidor la toma de decisiones, pero

@@ -1,0 +1,41 @@
+13.7 Evaluación de la capacidad predictora de una ecuación de regresión
+ble independiente) y (2) el error, o variación inexplicable. Estas categorías se identifican en la
+primera columna de la siguiente tabla ANOVA. La columna con el encabezado “gl” se refiere a
+los grados de libertad asociados a cada categoría. El número total de grados de libertad es
+n  1. El número de grados de libertad de la regresión es 1, pues sólo hay una variable independiente. El número de grados de libertad asociados con el término de error es n – 2. El término “SS” ubicado en medio de la tabla ANOVA se refiere a la suma de los cuadrados. Note
+que el total de los grados de libertad es igual a la suma de los grados de libertad de la regresión y del residual (error), mientras que la suma total de los cuadrados es igual a la suma de
+los cuadrados de la suma de la regresión y el residuo (error). Esto se aplica a cualquier tabla
+ANOVA.
+La suma de cuadrados ANOVA se calcula como sigue:
+(Yˆ  Y )2
+Suma de regresión de los cuadrados  SSR 
+ 1 065.789
+(Y  Y )2
+(Y  Yˆ )2
+Suma del residual o error de los cuadrados  SSE 
+ 784.211
+Suma total de los cuadrados  SS total 
+ 1 850.00
+Recuerde que el coeficiente de determinación se define como el porcentaje de la variación total (SS Total) explicado por la ecuación de regresión (SSR). El valor R-cuadrado (r2)
+puede ser validado mediante la tabla ANOVA.
+(13-8)
+r 2
+SSR
+SS total
+SSE
+SS total
+Utilizando la tabla ANOVA, el coeficiente de determinación es 1065.789/1850.00  0.576. Por
+lo tanto, a mayor variación de la variable dependiente (SS Total) explicada por la variable independiente (SSR), más alto será el coeficiente de determinación.
+El coeficiente de determinación puede expresarse también en términos de la variación del
+residuo o error:
+r 2
+SSE
+SS total
+784.211
+1 850.00
+0.424
+0.576
+En este caso, el coeficiente de determinación y la suma del residuo o error de los cuadrados
+están inversamente relacionados. Mientras más alta sea la variación inexplicable o error como
+porcentaje de la variación total, menor será el coeficiente de determinación. En este caso,
+42.4% de la variación total de la variable dependiente es una variación residual o error.

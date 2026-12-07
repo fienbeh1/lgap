@@ -1,0 +1,48 @@
+Contenido
+XIII
+Coeficiente de variación ..
+Cálculo del coeficiente de variabilidad en Excel ..
+Medidas de forma
+Sesgo (asimetría).
+Cálculo del coeficiente de sesgo para datos no agrupados en Excel..
+Medida de curtosis (afilamiento)..
+Cálculo del coeficiente de curtosis para datos no agrupados en Excel.
+Uso de las funciones estadísticas en Excel
+El subprograma estadística descriptiva de Excel...
+Problemas
+Respuestas..
+Capítulo 3
+3 Probabilidad
+Introducción..
+Experimentos, reglas de conteo y asignación de probabilidades
+Experimentos..
+Suceso o evento (A)..
+Técnicas de conteo ..
+Técnica de conteo para experimento de etapas múltiples .
+Permutaciones.
+Combinaciones.
+Asignación de probabilidades.
+Probabilidad como frecuencia relativa .
+Definición.
+Propiedades de f(A).
+Método subjetivo ...
+Matriz de probabilidad
+Símbolos lógicos que se utilizan en probabilidad
+Eventos y sus probabilidades..
+Probabilidad de un suceso.
+Definición.
+Teoremas ..
+Probabilidad del suceso complemento
+Regla de la suma .
+Sucesos mutuamente excluyentes
+Sucesos mutuamente no excluyentes..
+Probabilidad conjunta
+Leyes de la probabilidad.
+Probabilidad clásica...
+Propiedades de la probabilidad clásica ...
+Probabilidad axiomática ..
+Propiedades de la probabilidad axiomática.
+Ley de la multiplicación.
+Probabilidad incondicional
+Probabilidad condicional..
+Propiedades de la probabilidad condicional

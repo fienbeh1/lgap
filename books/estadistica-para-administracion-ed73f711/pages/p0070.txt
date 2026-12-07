@@ -1,0 +1,22 @@
+Capítulo 1 Estadística descriptiva Parte 1
+5. Se debe indicar si queremos que el gráfico se agregue como un objeto en la misma hoja electrónica o en una hoja nueva. En este momento, oprimimos “Finalizar”.
+Un ejemplo de un gráfico de columnas se muestra en la figura 1.34.
+Gráfica 16
+Instituciones de educación superior en México, 2003
+Número
+Fuente: Elaborada por el Centro de Investigaciones Interdisciplinarias en Ciencias y Humanidades, UNAM (2003), con datos de
+ANUIES.
+F
+Figura 1.34
+Gráfica de barra o columna simple
+Este gráfico suele utilizarse cuando se comparan gráficamente las distribuciones de conceptos
+iguales en una sola barra o columna. También permite comparar las proporciones que guardan
+cada una de las partes con respecto al todo, y se puede construir usando valores absolutos, proporciones, o porcentajes.
+Con los datos del cuadro estadístico 1.18, el gráfico de barra simple con porcentajes se muestra
+en la figura 1.35, y en la figura 1.36 con valores absolutos.
+Gráfica 17
+Instituciones de educación superior en México, 2003
+Fuente: Elaborada por el Centro de Investigaciones Interdisciplinarias en Ciencias y Humanidades, UNAM (2003), con datos de
+ANUIES.
+F
+Figura 1.35

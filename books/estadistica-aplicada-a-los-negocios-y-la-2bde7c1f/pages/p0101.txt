@@ -1,0 +1,39 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+RANGO
+Rango  Valor máximo  valor mínimo
+(3-6)
+El rango se emplea mucho en aplicaciones de control de procesos estadísticos (CPE), debido
+a que resulta fácil de calcular y entender.
+Ejemplo
+Consulte la gráfica 3-6. Determine el rango del número de monitores de computadora que se
+producen por hora en las plantas de Baton Rouge y Tucson. Interprete los dos rangos.
+Solución
+El rango de la producción por hora de monitores de computadora en la planta de Baton Rouge
+es de 4, el cual se determina por la diferencia entre la producción máxima por hora de 52 y la
+mínima de 48. El rango de la producción por hora en la planta de Tucson es de 20 monitores,
+que se obtiene con el cálculo 60  40. Por lo tanto: 1) existe menos dispersión en la producción por hora en la planta de Baton Rouge que en la de Tucson, porque el rango de 4 monitores es menor que el rango de 20 monitores; 2) la producción se acumula más alrededor de la
+media de 50 en la planta de Baton Rouge que en la planta de Tucson (ya que un rango de 4 es
+menor que un rango de 20). Por ello, la producción media en la planta de Baton Rouge (50
+monitores) resulta una medida de ubicación más representativa que la media de 50 monitores
+en la planta de Tucson.
+Desviación media
+Un problema que presenta el rango estriba en que parte de dos valores, el más alto y el más
+bajo, es decir, no los toma en cuenta a todos. La desviación media sí lo hace; mide la cantidad media respecto de la cual los valores de una población o muestra varían. Expresado en
+forma de definición:
+DESVIACIÓN MEDIA Media aritmética de los valores absolutos de las desviaciones con respecto a la media aritmética.
+En el caso de una muestra, la desviación media, designada DM, se calcula mediante la
+fórmula:
+(3-7)
+DM
+@X
+X @
+n
+en donde:
+X es el valor de cada observación.
+X
+es la media aritmética de los valores.
+n es el número de observaciones en la muestra.
+@ @
+indica el valor absoluto.
+¿Por qué ignorar los signos de las desviaciones de la media? De no hacerlo, las desviaciones
+positivas y negativas se compensarían con exactitud unas a otras y la desviación media siempre sería cero. Dicha medida (cero) resultaría un estadístico sin utilidad.

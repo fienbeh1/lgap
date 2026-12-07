@@ -1,0 +1,44 @@
+Caso demostrativo: registro de transacciones
+Transacción 12
+• Activo: en esta transacción se recibió efectivo, el cual se depositó en la cuenta de cheques, por lo
+que aumenta la cuenta de bancos con un cargo de $40 000.
+• Pasivo: la cuenta de anticipo de clientes debe aumentarse porque se le debe el servicio a Gaseoductos, S.A.; representa un pasivo que debe abonarse por los $40 000.
+Bancos
+$40 000
+Anticipo de clientes
+$40 000
+Transacción 13
+• Activo: disminuye la cuenta de bancos por el pago de servicios y se registra un abono de $2 900
+($2 000 + $900).
+• Gasto: aumenta la cuenta de gasto por servicios públicos con un cargo de $2 900.
+Gasto por servicios públicos
+$2 900
+Bancos
+$2 900
+Transacción 14
+• Gasto: aumenta la cuenta de gasto por sueldos y salarios con un cargo de $55 000.
+• Activo: disminuye la cuenta de bancos por el pago de sueldos y salarios del personal que labora en
+Servi-Mant, S.A.; se registra un abono de $55 000.
+Gasto por sueldos y salarios
+$55 000
+Bancos
+$55 000
+Transacción 15
+• Capital: al declarar y pagar dividendos se presenta una disminución en el capital contable, ya que
+dicha repartición se hace mediante las utilidades. Debe hacerse un abono a la cuenta de dividendos
+pagados por $8 000.
+• Activo: disminuye la cuenta de bancos, mediante un abono de $8 000 por el pago realizado.
+Dividendos pagados
+$8 000
+Bancos
+$8 000
+Transacción 16
+• Pasivo: la cuenta de ISR por pagar aumenta con un abono de $10 500.
+• Gastos: aumenta el gasto por ISR porque debe reconocerse aunque no haya sido pagado, según lo
+establece el principio de base acumulada o devengada . Debe hacerse un abono de $10 500.
+Gasto por ISR
+$10 500
+ISR por pagar
+$10 500
+Registro en el diario general
+Una vez que se analizaron las transacciones y se hizo un asiento contable preliminar, se procede a registrarlas en el diario general de Servi-Mant, S.A.

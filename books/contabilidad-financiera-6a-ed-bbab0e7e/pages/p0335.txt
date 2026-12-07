@@ -1,0 +1,45 @@
+Capítulo 9 Inventarios
+La razón de la rotación del inventario se calcula dividiendo el costo de lo vendido entre el inventario
+de mercancías. Esta razón indica el número de veces que el inventario es vendido en su totalidad y ha
+sido repuesto nuevamente. La fórmula para calcular la rotación del inventario es:
+Rotación del inventario = Costo de ventas
+Inventarios
+Para el cálculo de esta razón se recomienda usar el inventario promedio del periodo contable , debido a que el inventario fi nal podría no ser representativo de las existencias normales de mercancías;
+sin embargo, este dato no siempre está disponible. Otra forma de calcular la rotación del inventario es
+utilizando las ventas en vez del costo de ventas , aunque el resultado de esta razón sería más grande que
+el real, ya que las ventas se expresan al precio de venta de las mercancías y el inventario a su costo de
+adquisición.
+Los días de inventario se calculan a partir de la rotación de inventarios y representan los días que
+tarda el inventario en renovarse completamente. Su cálculo se realiza de la siguiente manera:
+Días de inventarios =
+Rotación de inventarios
+O también:
+×
+Días de inventarios =
+Inventarios
+Costo de ventas
+Efecto de la infl ación sobre el inventario
+La infl ación, conocida como incremento del nivel general de precios de un país determinado, afecta
+principalmente a las partidas no monetarias, entre las que se encuentra la de inventarios.
+En el caso de las partidas no monetarias, al subir los precios también se incrementa el valor de aquéllas. Por ejemplo, al tener actualmente un inventario de $2 000, ¿sería correcto valuarlo en los meses
+siguientes al precio de hoy, cuando su valor se ha incrementado 10%?
+Al ser el inventario una partida no monetaria cuyo valor es afectado por los incrementos de precios,
+mejor denominado infl ación , en algunos países se recomienda y en otros se exige que este efecto se
+refl eje en los estados fi nancieros para presentar información veraz y útil a fi n de tomar decisiones.
+Actualización de inventarios
+Cuando el incremento generalizado en precios llamado infl ación es relevante (se considera relevante cuando es mayor a 20% acumulado), las normas de información fi nanciera, por lo general, establecen que la partida de inventarios debe ser actualizada por
+infl ación. Para cumplir con tal disposición se puede optar por alguno de los siguientes métodos:
+Inflación
+Incremento generalizado en los precios.
+• Índice general de precios (IGP). Es el indicador ofi cial para medir la infl ación en cada país y se
+obtiene a partir del incremento de precios que sufren los artículos que forman la canasta básica,
+es decir, aquellos que consume la mayoría de la población. Para fi nes de actualización del inventario,
+se debe calcular el factor de actualización:
+IGP a la fecha de elaboración de los estados fi nancieros
+IGP a la fecha de adquisición del inventario
+Ejemplo
+El 31 de diciembre de 2014, Harinera La Providencia tiene un inventario de 200 costales con un costo
+histórico unitario de $150, lo cual hace un total de $30 000. El total de las unidades se adquirieron el 4
+de octubre de 2014. El IGP publicado para octubre y diciembre fue de 102.904 y 101.636, respectivamente. El factor de actualización es:
+102.904
+101.636 = 1.0125

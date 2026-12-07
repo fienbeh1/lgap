@@ -1,0 +1,76 @@
+Capítulo 2 Estadística descriptiva Parte 2
+21. La empresa textil Blusas y Suéteres, S.A. tiene cinco zonas de distribución. Los agentes de ventas visitaron a
+seis clientes en la zona “A”; en la “B”, tres; en la “C”,
+cuatro; en la “D”, cinco; y en la “E”, siete.
+Núm.
+Pago ($)
+Número de frascos
+100 – 500
+501 – 900
+a) Encuentre el número medio de clientes visitados por
+901 – 1 300
+cada representante de zona.
+∑xi
+i
+22. En una empacadora de duraznos, la máquina automática
+que llena los frascos está presentando fallas. El ingeniero
+de control de calidad ordenó la verificación del peso de
+las latas, de lo cual se obtuvo lo siguiente:
+1 301 – 1 700
+b) Compruebe que
+2 m 5
+(
+)
+1 701 – 2 100
+2 101 – 2 500
+2 501 – 2 900
+24.
+Núm.
+Peso (g)
+Número de frascos
+Estadístico
+Caso 1
+Caso 2
+Caso 3
+Caso 4
+130 – 140
+Media
+245.4
+242.7
+238.0
+243.0
+141 – 150
+Mediana
+249.2
+240.0
+240.0
+243.0
+151 – 160
+Moda
+249.9
+239.2
+241.4
+243.0
+161 – 170
+Desviación
+estándar
+4.5
+3.8
+3.1
+0.3
+171 – 180
+181 – 190
+a) ¿Cuál caso tiene sesgo positivo?
+191 – 200
+b) ¿Cuál tiene más variación?
+c) ¿Cuál tiene una distribución en forma de campana?
+201 – 210
+d) Con base en la regla empírica, (95% de los casos del
+caso dos), encuentre los valores del intervalo.
+a) Encuentre el peso promedio del contenido de los frase) ¿Cuál de los casos tiene sesgo negativo?
+cos de duraznos.
+f ) Determine el coeficiente de variación del caso uno.
+b) Calcule el peso mediano del contenido de los frascos.
+25. De las edades de los alumnos del grupo SB-55B del Tronco Divisional de Ciencias Sociales y Humanidades UAMXochimilco.
+23. Con base en la siguiente tabla, calcule la media aritmética y la mediana de los pagos mensuales realizados a las
+tarjetas de crédito del Banco Astoria.

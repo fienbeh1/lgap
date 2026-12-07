@@ -1,0 +1,57 @@
+Ejemplo 1.23
+Si
+= −
+x
+log
+0.60206 , encuentre el valor de x.
+Solución
+Si
+= −
+x
+log
+0.60206 , entonces por (1.1) se tiene que:
+=
+−
+x
+0.60206
+x
+0.25
+■
+Sistema de logaritmos naturales
+Este sistema, llamado también sistema de logaritmos neperianos (en honor de John
+Napier), emplea como base un número irracional representado por la letra e, cuyo
+valor aproximado a 12 cifras decimales es 2.718281828459… En cálculo se explica por
+qué se eligió como base este número en apariencia tan extraño. La letra e se eligió en
+honor del matemático suizo Leonhard Euler (17071783).
+La notación loge N se lee “logaritmo del número N en la base e”, o bien, “logaritmo
+natural (o logaritmo neperiano) de N”. Se acostumbra escribir ln N en lugar de loge N,
+es decir:
+N
+N
+log
+ln
+e
+Para obtener el logaritmo natural de un número se utilizan tablas, regla de cálculo
+o calculadora. Para encontrar el logaritmo natural de un número N con la calculadora se emplea una de las siguientes secuencias de tecleo, dependiendo del modelo de
+calculadora que se tenga:
+N o bien N
+Ejemplo 1.24
+Encuentre el logaritmo natural de 26.
+Solución
+3.258096538
+■
+Para resolver el problema inverso, es decir, para encontrar el valor de un número N
+conocido su logaritmo natural, se utiliza la tecla
+, la cual se encuentra usualmente
+como función secundaria de la tecla
+.
+Ejemplo 1.25
+Encuentre el valor del número N cuyo logaritmo natural es 4.605170186.
+Solución
+Se tiene que
+ln N
+4.605170186; por lo tanto, de acuerdo con la definición de logaritmo:
+N
+e 4.605170186
+N
+Preliminares

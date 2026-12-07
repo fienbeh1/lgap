@@ -1,0 +1,60 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+Esta información se resume en la siguiente gráfica.
+68%
+95%
+Prácticamente toda
+Escala de X
+μ – 3σ
+μ – 2σ
+μ – 1σ
+μ + 3σ
+μ + 2σ
+μ + 1σ
+μ
+se convierte en
+Escala de z
+La transformación de medidas en desviaciones normales estándares modifica la escala.
+Las conversiones también se muestran en la gráfica. Por ejemplo,   1 se convierte en un
+valor z de 1.00. Asimismo,   2 se transforma en un valor z de 2.00. Note que el centro
+de la distribución z es cero, lo cual indica que no hay desviación de la media, .
+Como parte de su programa de control de calidad, la compañía Autolite Battery realiza pruebas acerca de la vida útil de las baterías. La vida media de una batería de celda alcalina D es
+de 19 horas. La vida útil de la batería se rige por una distribución normal con una desviación
+estándar de 1.2 horas. Responda las siguientes preguntas:
+Ejemplo
+1.
+¿Entre qué par de valores se localiza 68% de las baterías?
+2.
+¿Entre qué par de valores se localiza 95% de las baterías?
+3.
+¿Entre qué par de valores se localiza prácticamente la totalidad de las baterías?
+Solución
+Aplique los resultados de la regla empírica para responder estas preguntas.
+1.
+Alrededor de 68% de las baterías tiene una vida útil de entre 17.8 y 20.2 horas, lo cual se
+determina con el cálculo 19.0 1(1.2) horas.
+2.
+Cerca de 95% de las baterías tiene una vida útil de entre 16.6 y 21.4 horas, lo cual se
+determina mediante 19.0 2(1.2) horas.
+3.
+De hecho, todas las baterías tienen una vida útil de entre 15.4 y 22.6 horas, lo cual se
+determina por medio de 19.0 3(1.2) horas.
+Esta información se resume en la siguiente gráfica.
+68%
+95%
+Prácticamente todas
+Escala
+en horas
+μ
+μ – 3σ
+μ – 2σ
+μ – 1σ
+μ + 3σ
+μ + 2σ
+μ + 1σ
+15.4
+16.6
+17.8
+20.2
+21.4
+22.6
+19.0

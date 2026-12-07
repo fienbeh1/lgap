@@ -1,0 +1,104 @@
+La suma anterior es una serie aritmética; por lo tanto, también se puede obtener
+mediante la ecuación (4.2):
+=
++
+=
+S
+(7)(1
+7)
+Los numeradores de la fracción F, para los años primero, segundo, tercero, cuarto,
+quinto, sexto y séptimo, serán 7, 6, 5, 4, 3, 2 y 1, respectivamente.
+La depreciación anual se obtiene mediante la ecuación (11.5). Por ejemplo, la depreciación para el primer año será:
+D
+1 130 000
+$282 500
+(
+)
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟=
+La depreciación para el segundo año es:
+D
+1 130 000
+$242 142.86
+(
+)
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟=
+Y así sucesivamente.
+La tabla de depreciación se prepara de la misma forma que en el método de línea
+recta.
+Fin de año
+Fracción
+Depreciación
+Depreciación
+acumulada ($)
+Valor en
+libros ($)
+anual ($)
+1 280 000.00
+7/28
+282 500.00
+282 500.00
+997 500.00
+6/28
+242 142.86
+524 642.86
+755 357.14
+5/28
+201 785.71
+726 428.57
+553 571.43
+4/28
+161 428.57
+887 857.14
+392 142.86
+3/28
+121 071.43
+1 008 928.57
+271 071.43
+2/28
+80 714.29
+1 089 642.86
+190 357.14
+1/28
+40 357.14
+1 130 000.00
+150 000.00
+■
+Ejemplo 11.10
+Una maquinaria que costó 184 000 dólares, a la que se le estima una duración de 10 años
+y un valor de desecho de cero, se va a depreciar por el método de la suma de dígitos.
+Obtenga la depreciación acumulada y el valor en libros al cabo de 7 años.
+Solución
+=
+−
+=
+DT
+184 000
+184 000 dólares
+Suma de los dígitos de los años = 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10 = 55
+Depreciación acumulada = 184 000
++
++
++
++
++
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+Depreciación acumulada = 163 927.27 dólares
+Matemáticas financieras

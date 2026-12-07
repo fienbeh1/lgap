@@ -1,0 +1,234 @@
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+179.84
+12.62
+14.25
+0.000
+Advertising
+1.677
+1.052
+1.59
+0.125
+Accounts
+3.3694
+0.1432
+23.52
+0.000
+Competitors
+21.2165
+0.7773
+27.30
+0.000
+El valor p de Sharp es relativamente grande. No puede
+rechazarse una prueba de su coeficiente. Eso significa que
+puede no tener una ventaja real sobre Samsung. Por otra parte,
+el valor p del coeficiente de Sony es bastante pequeño. Eso
+indica que no ocurrió por azar, y que existe cierta ventaja real de
+Sony sobre Samsung.
+f)
+Un histograma de los residuos indica que siguen una
+distribución normal.
+g) La variación residual puede estar aumentando para valores
+Ahora la publicidad no es importante. Esto también conduciría a
+dejar fuera la variable publicidad y reportar que la ecuación de
+regresión pulida es:
+Ventas  187  3.41 Cuentas  21.2 Competidores
+ajustados más grandes.
+23.
+a)
+Predictor
+Coef SE Coef
+T
+P
+Constant
+186.69
+12.26
+15.23
+0.000
+Accounts
+3.4081
+0.1458
+23.37
+0.000
+Competitors
+21.1930
+0.8028
+26.40
+0.000
+Publicidad
+Cuentas
+Diagrama de dispersión de Ventas contra Publicidad, Cuentas, Competidores, Potencial
+Histograma de los residuos
+f)
+(la respuesta es Ventas)
+Ventas
+Competidores
+Potencial
+Frecuencia
+Las ventas parecen disminuir con el número de competidores y
+aumentan con el número de cuentas y el potencial.
+b) Correlaciones de Pearson
+Residuo
+Sales
+Advertising
+Accounts Competitors
+Advertising
+0.159
+Accounts
+0.783
+0.173
+Competitors
+0.833
+0.038
+0.324
+Potential
+0.407
+0.071
+0.468
+0.202
+El histograma parece ser normal. No hay problemas indicados
+en esta gráfica.
+g)
+El factor de inflación de la varianza de las dos variables es 1.1.
+Son menores que 10. No hay problemas ya que este valor
+indica que las variables independientes no están fuertemente
+correlacionadas entre si.
+25.
+La imagen de la captura de pantalla es la siguiente:
+El número de cuentas y el potencial de mercado están
+moderadamente correlacionados.
+c) La ecuación de regresión es:
+Ventas  178  1.81 Publicidad  3.32 Cuentas  21.2
+Competidores  0.325 Potencial
+Predictor
+Coef
+StDev
+t-ratio
+p
+Constant
+651.9
+345.3
+1.89
+0.071
+Service
+13.422
+5.125
+2.62
+0.015
+Age
+6.710
+6.349
+1.06
+0.301
+Gender
+205.65
+90.27
+2.28
+0.032
+Job
+33.45
+89.55
+0.37
+0.712
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+178.32
+12.96
+13.76
+0.000
+Advertising
+1.807
+1.081
+1.67
+0.109
+Accounts
+3.3178
+0.1629
+20.37
+0.000
+Competitors
+21.1850
+0.7879
+26.89
+0.000
+Potential
+0.3245
+0.4678
+0.69
+0.495
+Analysis of Variance
+SOURCE
+DF
+SS
+MS
+F
+p
+Regression
+4 1066830 266708 4.77 0.005
+Error
+25 1398651
+55946
+Total
+29 2465481
+S  9.60441
+R-Sq  98.9%
+R-Sq(adj)  98.7%
+Analysis of Variance
+Yˆ
+Source
+DF
+SS
+MS
+F
+P
+Regression
+176777
+44194
+479.10
+0.000
+Residual Error
+Total
+178714
+a)
+ 651.9  13.422X1  6.710X2  205.65X3  33.45X4
+b)
+R2  .433, que es un poco bajo para este tipo de estudio.
+c)
+H0: 1  2  3  4  0; H1: no todas las 
+ son iguales a
+cero.
+Rechace H0 si F > 2.76
+El valor F calculado es muy grande. Por lo tanto, puede
+rechazar la hipótesis nula que todos los coeficientes de
+regresión son cero. Concluya que algunas de las variables
+independientes son eficaces en explicar las ventas.
+d)
+El potencial de mercado y la publicidad tienen valores p
+grandes (0.495 y 0.109, respectivamente). Probablemente deba
+omitirlas.
+e)
+Si omite el potencial, la ecuación de regresión es:
+Ventas  180  1.68 Publicidad  3.37 Cuentas  21.2
+Competidores
+F
+1 066 830 4
+1 398 651 25
+4.77
+Se rechaza H0. No todas las 
+ son iguales a cero.
+d)
+Usando un nivel de significancia de 0.05, rechace la hipótesis
+de que el coeficiente de regresión es 0 si t < 2.060 o t > 2.060.
+Servicio y género deben permanecer en el análisis; edad y
+empleo pueden ser eliminados.
+e)
+A continuación se presenta la imagen de la captura de pantalla
+usando las variables independientes servicio y género.

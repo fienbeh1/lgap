@@ -1,0 +1,47 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+Facilidad de navegación de la página web de SkiLodges.com
+Mala
+5%
+Buena
+15%
+Sobresaliente
+51%
+Excelente
+29%
+Autoevaluación 2-1
+Las respuestas se localizan al final del capítulo.
+DeCenzo Specialty Food and Beverage Company sirve una bebida de cola con un sabor adicional,
+Cola-Plus, muy popular entre sus clientes. La compañía se encuentra interesada en la preferencia
+de los consumidores por Cola-Plus en comparación con Coca-Cola, Pepsi y una bebida de limalimón. Se pidió a 100 consumidores seleccionados de forma aleatoria que degustaran una prueba y
+eligieran la bebida que más les gustaba. Los resultados aparecen en la siguiente tabla:
+Bebida
+Número
+Cola-Plus
+Coca-Cola
+Pepsi
+Lima-limón
+Total
+a)
+¿Son los datos de naturaleza cuantitativa o cualitativa? ¿Por qué razón?
+b)
+¿Qué nombre recibe la tabla? ¿Qué muestra la tabla?
+c)
+Diseñe una gráfica de barras para describir la información.
+d)
+Construya una gráfica de pastel utilizando las frecuencias relativas.
+Ejercicios
+Las respuestas a los ejercicios impares se encuentran al final del libro.
+1.
+Una gráfica de pastel muestra la porción relativa de mercado de los productos de cola. La
+“rebanada” de Pepsi-Cola tiene un ángulo central de 90 grados. ¿Cuál es su porción del mercado?
+2.
+En un estudio de mercado se pidió a 100 consumidores que seleccionaran el mejor reproductor musical digital entre iPod, iRiver y Magic Star MP3. Con la finalidad de resumir las respuestas de los consumidores en una tabla de frecuencias, ¿cuántas clases debería tener ésta?
+3.
+Se preguntó a un total de 1 000 residentes de Minnesota qué estación del año preferían. Los
+resultados fueron que a 100 les gustaba más el invierno; a 300, la primavera; a 400, el verano
+y a 200, el otoño. Si se resumieran los datos en una tabla de frecuencias, ¿cuántas clases serían
+necesarias? ¿Cuáles serían las frecuencias relativas de cada clase?
+4.
+Se preguntó a dos mil viajeros de negocios frecuentes de Midwestern qué ciudad de la región
+central de Estados Unidos preferían: Indianápolis, San Luis, Chicago o Milwaukee. A 100 les
+gustaba más Indianápolis; a 450, San Luis; a 1 300, Chicago, y el resto prefería Milwakee. Elabore una tabla de frecuencias y una tabla de frecuencias relativas para resumir esta información.

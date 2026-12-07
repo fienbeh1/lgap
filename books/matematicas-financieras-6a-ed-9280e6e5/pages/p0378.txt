@@ -1,0 +1,75 @@
+El pago mensual o abono (columna 4) realizado al final del primer mes es de $3304.42,
+de los cuales se utilizan $510 para el pago del interés vencido, y el resto, $3304.42 
+$510  $2794.42, se utiliza como pago al capital (amortización). Al final del primer mes
+se tiene un saldo insoluto de $18 000  $2794.42  $15 205.58.
+Al término del segundo mes, el interés vencido es:
+⎠
+⎟⎟
+=
+I
+(15 205.58)
+0.34
+(1)
+$430.82
+⎞
+⎛
+⎝
+⎜⎜
+=
+Del abono mensual hecho al final del segundo mes se destinan $430.82 para pagar
+el interés vencido, y el resto, $3304.42  $430.82  $2873.60, como pago al capital. Al
+final del segundo mes el saldo insoluto es de $15 205.58  $2873.60  $12 331.98, y así
+sucesivamente.
+El lector puede verificar que:
+r la parte de cada abono mensual que se usa para pagar intereses sobre la deuda
+es decreciente, y el resto del abono, que se aplica a la deuda misma, es creciente;
+r las cantidades que amortizan la deuda van creciendo en sucesión geométrica;
+r en todas las filas se verifica que:
+Pago mensual  Amortización  Interés
+r cada una de las cantidades mostradas en la columna 5 (saldo inso luto) representa el valor presente de los pagos o abonos mensuales que faltan por realizar. Por
+ejemplo, la cantidad de $9376.97, mostrada en la columna 5, es el saldo insoluto al
+final del tercer mes y, por lo tanto, es el valor presente de los 3 pagos que faltan por
+efectuarse, como se muestra a continuación:
+−
+0.34
+⎤
+⎡
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+$9376.95
+P
+3304.42
+=
+=
+0.34
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎦
+⎣
+La pequeña diferencia que se observa en el resultado con respecto al mostrado en
+la tabla se debe al redondeo de las cantidades.
+■
+Ejemplo 8.10
+Fernando compra una casa con valor de $1 800 000. Paga un enganche de $200 000 y
+obtiene un crédito hipotecario a una tasa de interés del 9.8% anual capitalizable cada
+mes y 20 años de plazo para saldar el resto.
+a) Calcule el valor del pago o cuota mensual.
+b) Calcule la cantidad total que se paga por la casa.
+c) Calcule el interés total cobrado.
+d) Elabore la tabla de amortización para los primeros 8 meses.
+Solución
+a) El saldo para pagar en 20 años es de $1 800 000  $200 000  $1 600 000 y el
+valor del pago mensual será:
+Amortización y fondos de amortización

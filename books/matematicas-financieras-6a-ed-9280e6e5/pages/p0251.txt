@@ -1,0 +1,108 @@
+Para
+saber
+más
+P
+s
+m
+Para saber más
+sobre el tema de
+las ecuaciones de
+valor, vea los videos
+mostrados en las
+siguientes páginas de
+Internet:
+r https://www.
+youtube.com/watch?
+v2yji5sjx-lU
+r https://www.
+youtube.com/watch?
+vgzHf4N_iyZk
+r https://www.
+youtube.com/watch?
+vIuTlgQI2vTA
+r https://www.
+Deuda original
+95 000
+146 000
+311 000
+1 2
+n
+4 5 años
+552 000
+Deuda propuesta
+n es el momento en el cual deberá pagarse la cantidad de 552 000 dólares.
+La ecuación de valor que se forma es:
+95 000
+146 000
+311 000
+552 000
++
++
+=
+n
+0.077
+0.077
+0.077
+0.077
+⎞
++
+⎛
+⎞
++
+⎛
+⎞
++
+⎛
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+411 221.033
+552 000
+(1.0385)n
+Por lo tanto,
+(1.0385)
+552 000
+411 221.033
+1.34234379
+n
+Aplicando logaritmos,
+n log 1.0385
+log 1.34234379
+Por lo tanto,
+n
+7.793481semestres
+46.760888meses
+3.8967405 años
+El pago único que liquida las tres deudas deberá hacerse a los 3 años, 10 meses,
+23 días a partir del día de hoy.
+■
+youtube.com/watch?
+vQbZP1MwrjUk
+Ejercicios 6.4
+1. Bruno debe las siguientes cantidades al señor García:
+r BQBHBSEFOUSPEFNFTFT
+r BQBHBSEFOUSPEFNFTFTZ
+r BQBHBSEFOUSPEFNFTFT
+El día de hoy Bruno recibió el fondo de ahorro de la empresa donde trabaja
+y desea liquidar su adeudo, de manera anticipada, con el señor García.
+¿Qué cantidad tendrá que pagar el día de hoy en sustitución del adeudo
+original si la tasa de interés se fija en 30% capitalizable cada mes?
+2. Arturo debe a Ciro $18 100 que debe pagar dentro de 3 meses, $22 400
+para pagar dentro de 5 meses y $31 200 a pagar dentro de 8 meses.
+Matemáticas financieras

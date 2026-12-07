@@ -1,0 +1,51 @@
+CAPÍTULO 16 Series de tiempo y proyección
+fianza o un intervalo de proyección, donde se use el error estándar de estimación múltiple,
+quizá no produzca los resultados correctos.
+La autocorrelación, reportada como r, es la fuerza de la asociación entre residuos sucesivos. La r tiene el mismo significado que el coeficiente de correlación. Es decir, los valores cercanos a 1.00 o 1.00 indican una asociación fuerte, y los valores cercanos a 0, que no hay
+asociación. En lugar de realizar de manera directa una prueba de hipótesis en r, se emplea el
+estadístico de Durbin-Watson.
+El estadístico de Durbin-Watson, identificado con la letra d, se calcula primero al determinar los residuos por cada observación. Es decir, et  (Yt 
+t). Luego, se calcula d mediante
+la siguiente relación.
+Yˆ
+n
+(et  et1)2
+a
+(16-4)
+d 
+t2
+n
+(et)2
+a
+t1
+Para determinar el numerador de la fórmula (16-4), “retarde” cada uno de los residuos un
+periodo y luego eleve al cuadrado la diferencia entre residuos consecutivos. Esta maniobra, a
+la que también se le puede llamar determinación de las diferencias, toma en cuenta la suma
+de las observaciones de 2, en lugar de 1, hasta n. En el denominador se elevan al cuadrado
+los residuos y se suman todas las observaciones n.
+El valor del estadístico de Durbin-Watson, que varía de 0 a 4, es 2.00 cuando no hay autocorrelación entre los residuos. Cuando el valor de d se acerca a 0, indica una autocorrelación
+positiva. Los valores mayores que 2 indican una autocorrelación negativa. En la práctica, la
+autocorrelación casi no se presenta. Para que esto ocurra, los residuos sucesivos tenderían a
+ser grandes, pero con signos opuestos.
+Para realizar una prueba de autocorrelación, las hipótesis nula y alternativa son:
+H0: Sin correlación residual (  0)
+H1: Correlación residual positiva ( 0)
+Recuerde, del capítulo anterior, que r se refiere a la correlación muestral, y que  es el coeficiente de correlación entre la población. Los valores críticos de d aparecen en el apéndice
+B.10. Para determinar el valor crítico, necesita  (el nivel de significancia), n (el tamaño muestral) y k (el número de variables independientes). La regla de decisión de la prueba de DurbinWatson difiere de lo acostumbrado. Como es común, hay un rango de valores donde la
+hipótesis nula se rechaza y otro donde no se rechaza. Sin embargo, también hay un rango
+donde la prueba no es concluyente. Es decir, en el rango no concluyente, la hipótesis nula no
+se rechaza ni se acepta. Para expresarlo de manera más formal:
+• Los valores menores que dl obligan a rechazar la hipótesis nula.
+• Los valores mayores que du indican que la hipótesis nula no se debe rechazar.
+• Los valores de d entre dl y du producen resultados no concluyentes.
+El subíndice l se refiere al límite inferior de d, y el subíndice u, al límite superior.
+¿Cómo interpretar las diversas decisiones de la prueba de correlación residual? Si no se
+rechaza la hipótesis nula, se concluye que no hay autocorrelación. Los residuos no están
+correlacionados, no hay autocorrelación y se cumple con la suposición de regresión. No habrá
+problemas con el valor estimado del error estándar de estimación. Si la hipótesis nula se
+rechaza, se concluye que hay autocorrelación.
+El remedio común de la autocorrelación es incluir otra variable de predicción que capture
+el orden de tiempo. Por ejemplo, puede utilizar la raíz cuadrada de Y en lugar de Y. Esta transformación generará un cambio en la distribución de los residuos. Si el resultado aparece en el
+rango no concluyente, será necesario recurrir a pruebas más elaboradas, o, de manera conservadora, considerar el rechazo de la hipótesis nula.
+Un ejemplo ilustrará los detalles de la prueba de Durbin-Watson y cómo se interpretan los
+resultados.

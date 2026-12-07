@@ -1,0 +1,45 @@
+Capítulo 3 Registro contable
+Bancos
+$104 000
+Ventas
+$100 000
+Impuestos sobre ventas por pagar
+4 000
+En el caso del comprador, el impuesto pagado sería parte del valor del bien o servicio adquirido,
+por lo que se registraría el monto total.
+Inventario de mercancía
+$104 000
+Bancos
+$104 000
+Entiéndase que por la diversidad de impuestos al consumo aplicables a las operaciones de compra y
+venta en diferentes países, y la complejidad que implica su aplicación (operaciones de contado o crédito,
+a todos o a algunos bienes o servicios, diferentes tasas de aplicación, etc.), en los ejemplos ilustrativos
+del libro, así como en la mayoría de los ejercicios y problemas, se manejarán las operaciones de compra
+y venta de bienes y servicios sin impuestos al consumo.
+Ciclo contable
+El registro de las operaciones o transacciones que realiza una organización
+económica se realiza con la intención de integrar una base de datos que permita su utilización posterior para generar información útil en el proceso de toma
+de decisiones de los diferentes usuarios externos. Por lo regular, las actividades necesarias para elaborar estados fi nancieros a partir de las transacciones
+que realiza una organización económica se agrupan en el ciclo contable , que
+incluye cuatro procesos o módulos principales:
+1. Registro de transacciones .
+2. Ajustes .
+3. Estados fi nancieros .
+4. Cierre .
+Procesos del ciclo
+contable.
+¿Quieres saber más acerca del IVA en México?, ¿cómo opera?, ¿cuáles son las disposiciones legales principales
+aplicables a este impuesto?, ¿qué productos o servicios están exentos de IVA?, ¿qué porcentaje representa este
+impuesto del ingreso total del gobierno federal? Visita la página web del Servicio de Administración Tributaria
+(SAT) o de este libro, y podrás conocer estos y otros aspectos igualmente importantes del impuesto al valor
+agregado.
+Con excepción de los estados fi nancieros, a su vez deben realizarse cuatro pasos o actividades básicas para generar la información relativa a cada uno de esos procesos:
+1. Análisis de la información .
+2. Registro en el diario general .
+3. Clasifi cación en el mayor general .
+4. Elaboración de la balanza de comprobación correspondiente.
+En las siguientes páginas se detalla la aplicación del primer módulo: el registro de las transacciones.
+Caso demostrativo: registro de transacciones
+En esta sección se aplicará lo que se ha explicado detalladamente en las secciones anteriores. Para ello,
+se presenta una serie de transacciones efectuadas durante mayo del 2014 por la empresa Servi-Mant,
+S.A. Es necesario poner especial atención a este ejemplo, pues también será utilizado en capítulos subsecuentes.

@@ -1,0 +1,91 @@
+Figura 6–10
+Matriz de resultados
+inevitables
+Capítulo Seis Los gerentes como tomadores de decisiones 131
+(en millones de dólares)
+Estrategia de marketing de Visa
+AC1
+AC2
+AC3
+E1
+E2
+E3
+de cada categoría al rendimiento máximo posible para cada evento dado; en este caso, por
+cada acción de competencia. Para la gerente de Visa, el rendimiento más alto, cuando
+MasterCard realiza las acciones AC1, AC2 o AC3, es $24 millones, $21 millones o $28
+millones, respectivamente (el número más alto de cada columna). Al restar los réditos de
+la figura 6-9 de estas cifras, se producen los resultados que aparecen en la figura 6-10.
+Los resultados inevitables máximos son E1 = $17 millones, E2= $15 millones, E3 =
+$13 millones y E4 = $7 millones. La opción minimax minimiza el resultado inevitable
+máximo, por lo que la gerente de Visa elegiría E4. Al elegir esta opción ella nunca tendrá
+un resultado inevitable de más de $7 millones por rendimientos no obtenidos. Este resultado contrasta, por ejemplo, con el inevitable de $15 millones si ella hubiera elegido E2 y
+MasterCard hubiera tomado la acción AC1.
+Aunque cuando es posible los gerentes intentan cuantificar una decisión por medio
+de rendimientos y matrices de resultados inevitables, con frecuencia la incertidumbre los
+obliga a confiar más en la intuición, creatividad, corazonadas y “presentimientos”.
+Mundo Virtual
+Cómo dirigir en un Mundo Virtual
+Cómo tomar mejores decisiones con la IT
+sentido a toda esta información, para que puedan tomar
+mejores decisiones.
+BudNet es “la joya de la corona del Rey de las cervezas”.
+¿Qué es esto? Es el sistema de información más poderoso
+y sofisticado de Anheuser-Busch (A-B). Cada noche
+la información se recolecta de los servidores de los
+distribuidores A-B. Cada mañana los gerentes pueden
+ver qué marcas se están vendiendo en cuáles paquetes,
+cuáles están utilizando qué material de promoción
+y cuáles tienen descuentos. De acuerdo con “docenas
+de analistas, veteranos de la industria de la cerveza y
+ejecutivos distribuidores… Anheuser ha creado una ciencia
+extremadamente precisa de la búsqueda de lo que los
+amantes de cerveza están comprando, así como cuándo,
+dónde y por qué”. Toda esta información permite a los
+gerentes de A-B ajustar continuamente la producción y
+refinar las campañas de marketing.
+Otra forma en que la IT puede ayudar a los gerentes
+a tomar mejores decisiones es mediante herramientas
+de software que les ayuden a analizar información. Los
+consultores estiman que aproximadamente 75 por ciento
+de los gerentes dependen de herramientas personales de
+productividad, como hojas de cálculo, las cuales pueden
+utilizarse para reunir y reportar información que les ayude
+a tomar decisiones en su propia área de responsabilidad.
+Sin embargo, cuando cada uno de sus gerentes está
+utilizando sus propias herramientas de recolección de datos,
+no hay vinculación o colaboración con ellos. Entonces,
+en el nivel más amplio de la organización, existe el más
+sofisticado software de administración de desempeño de
+negocios (BPM), también algunas veces llamado software
+de administración de desempeño corporativo, para ayudar
+en la toma de decisiones. En un inicio se creyó que el BPM,
+el cual proporciona indicadores clave de rendimiento para
+ayudar a las empresas a dar seguimiento a la eficiencia de
+proyectos y empleados, era “la bala de plata que tenía el
+potencial de ayudar a los directores de empresas a controlar
+el desempeño de su organización en un mundo cada vez
+más volátil”. Aunque el software BPM no ha respondido a tan
+majestuosas expectativas, conforme mejore se convertirá en
+una herramienta que los gerentes utilicen para ayudarse a
+tomar mejores decisiones.
+La mayoría de las compañías se están “ahogando
+en información” y no saben cómo aprovecharla.19
+Sin embargo, como muestra este ejemplo, uno de los
+principales usos de la IT puede ser ayudar a los gerentes, y
+a otros empleados, a tomar mejores decisiones mediante
+la clasificación de toneladas de datos, búsqueda de
+tendencias, patrones y otros comportamientos. Como
+vimos en nuestra explicación de racionalidad limitada,
+la capacidad de una persona de procesar una enorme
+cantidad de información sería demasiado limitada.
+Entonces los gerentes utilizan la IT para ayudar a darle
+software de administración de desempeño de
+negocios (BPM)
+Software de TI que proporciona indicadores clave de
+desempeño para ayudar a los gerentes a dar seguimiento a
+la eficiencia de proyectos y empleados. También se le conoce
+como software de administración de desempeño corporativo.
+incertidumbre
+Situación en la que un tomador de decisiones no tiene
+certidumbre ni estimaciones probabilísticas razonables
+a la mano.

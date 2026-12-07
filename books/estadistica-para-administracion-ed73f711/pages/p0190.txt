@@ -1,0 +1,49 @@
+Capítulo 3 Probabilidad
+4!
+4×3×2×1
+Regla de conteo P
+=12
+2!
+2×1
+En el suceso A, que la última letra sea una “F".
+P(A) =
+nA
+A = {GDDF, DGDF, DDGF}
+nA = 3
+=
+N
+El suceso B: dos letras “D” juntas.
+B = {GDDF, GFDD, DDGF, DDFG, FDDG, FGDD}
+NB = 6
+P(B) =
+nB
+N
+Intersección de los sucesos A y B.
+nB∩B
+A ∩ B = {GDDF, DDGF}
+nA∩B= 2
+P(A∩ B)
+N
+nA
+P(A) =
+N
+Probabilidad condicional:
+P[B/A] =
+=0.67
+●
+Regla especial de la multiplicación
+Si dos eventos son independientes, (A y B), la probabilidad de que ocurra A y B (A ∩ B) se encuentra al multiplicar la probabilidad de A y B, y se expresa como:
+P(A y B) = P(A) × P(B)
+En esta regla, al combinar probabilidades se supone que el segundo resultado no depende del
+primero.
+Para tres eventos independientes, (A, B y C), la regla especial de multiplicación para calcular
+probabilidades de ocurrencia de tres sucesos se expresa como:
+P(A, B y C) = P(A) × P(B) × P(C)
+Ley general de la multiplicación de probabilidades
+El teorema de multiplicación de probabilidades se basa en calcular la probabilidad de ocurrencia simultánea de dos o más sucesos. Para los sucesos A y B esta probabilidad se simboliza por
+P(A y B) o P(A∩ B).
+A partir de la expresión de probabilidad condicional se despeja la probabilidad conjunta:
+P[A∩B]
+P[B/A] =
+Si P(A) > 0
+P(A)

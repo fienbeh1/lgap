@@ -1,0 +1,27 @@
+Inferencia estadística con una muestra pequeña
+Se multiplica el nivel de significancia por 2 [cabe recordar que la tabla se elaboró para dos extremos (dos colas)], (a 5 0.10), y se busca en el renglón correspondiente a 20 grados de libertad, con
+lo cual se obtiene el valor buscado t(0.05.20) (figura 7.14).
+F
+Figura 7.14
+Una prueba de aptitudes para trabajadores de una maquiladora en ciudad Juárez tiene un nivel de
+significación de 0.10 y se toma una muestra de 20 trabajadores para aplicar la prueba, encontrar
+el valor crítico de t para los siguientes casos:
+EJEMPLO 6
+a) Una prueba de una sola cola en el área superior de la distribución.
+b) Una prueba de una sola cola en el área inferior de la distribución.
+c) Una prueba de dos sola colas.
+Datos
+Nivel de significación 5 0.10
+Grados de libertad gl 5 20 2 1 5 19
+Solución
+a) Valor crítico de t t(19.0.10) 5 1.328 DISTR.t.INV(2*(0.10),19) 5 1.328
+b) Valor crítico de t t(19.0.10) 5 21.328
+c) Valor crítico de t t(19.0.10/2) 5 t(19.0.05) 5 1.729 5DISTR.t.INV(0.05,19)51.729
+Sea X la prueba de aptitudes para 20 trabajadores seleccionados al azar de una maquiladora en
+ciudad Obregón. Sí se considera que X se distribuyen normalmente y los valores críticos de t son
+1.833, 1.771 y 2.132 para a 5 0.05 ¿Qué tan grande debe de ser el tamaño de la muestra para una
+prueba de una sola cola?
+EJEMPLO 7
+Datos
+Nivel de significación (a) 5 0.05
+Valor crítico de t 5 1.833

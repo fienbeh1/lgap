@@ -1,0 +1,29 @@
+inventario final para el preces por lo tanto, consiste de productos X que cuando estén completos
+serán ' total de 2 000 unidades. Como estas unidades no se han terminado, se hace una
+inspección (generalmente en cooperación con ingenieros) para estimar en promedio, el grado
+de terminación de la producción en proceso. En el ejemplo de la compañía La Luna, se estima
+que todo el trabajo en proceso H i proceso 3, está, como promedio, a la mitad de su terminación.
+En el anexo 8-2 aparecen las cuentas de costos antes de trazar el movimiento de costos a través
+de las mismas.
+Inventarios
+Iniciales y
+Finales
+Parcialmente
+Terminados
+Tomando como ejemplo el proceso 1 de la compañía La Luna supongamos que en uno de los
+últimos meses la cuenta del proceso aparecía tal como se muestra en el anexo 8-5.
+Supongamos que hay un inventario inicial de 10 000 unidades en el proceso 1, a medio
+terminar, y un inventario final de 5 000 unidades terminadas en 80%. Se recordará que los
+materiales se agregan al comienzo del procesamiento, mientras que la mano de obra y los costos
+indirectos ingresan de manera continua durante todo el procesamiento. El problema de costo
+es el de asignar los $4 980 000 al producto terminado y al inventario final, tomando como base
+la aplicación del método PEPS.
+Como los materiales se agregan al comienzo del procesamiento, tanto el inventario final como
+los productos terminados (así como el inventario inicial) están completos en lo que respeta a
+materiales. Por lo tanto, el costo de materiales de $720 000 se distribuye entre 20 000 unidades
+de producción (25 000 + 5 000 - 10 000), o en un costo unitario de 36 pesos para los materiales
+utilizados durante este periodo.
+Como los costos de conversión se asignan de manera continua a través del procesamiento y los
+inventarios iniciales y finales están sólo parcialmente procesados, las unidades equivalentes de
+producción deben utilizarse para costear el inventario final y los productos terminados y
+transferidos.

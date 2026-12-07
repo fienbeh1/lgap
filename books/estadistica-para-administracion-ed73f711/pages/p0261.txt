@@ -1,0 +1,39 @@
+Muestras probabilísticas
+Núm.
+Dato
+Probabilidad
+1/30
+1/29
+1/28
+1/27
+1/26
+Muestreo sistemático
+Para utilizar la técnica del muestreo sistemático es necesario que la población sea finita, formada
+por N elementos, de los cuales se obtendrán n, mismos que integrarán la muestra. A cada elemento se le identifica con un código; luego, se ordenan todos en forma ascendente o descendente;
+después, se calcula el k-ésimo elemento de la población de la siguiente manera:
+k
+N
+n
+en donde k representa el intervalo de selección de cada elemento. Si el valor de k no es un número
+entero, entonces se toma al entero más próximo a N/n. Después debe elegirse un elemento entre 1
+y k en forma aleatoria, al cual se representa como p (que es el elemento base o inicial). A partir de
+él se inicia el muestreo sistemático.
+Una vez que se conoce p (el primer elemento seleccionado), se procede a elegir los demás con
+un intervalo k, del siguiente modo:
+p, p 1 k, p 12k, p 1 3k… hasta completar el tamaño especificado de la muestra (n).
+Este procedimiento permite cubrir a toda la población (figura 6.5).
+Calcular
+k
+N
+n
+k es un número
+k no es un número entero.
+entero
+Seleccione el entero más
+próximo a N/n
+Los elementos de la muestra son:
+p, p 1 k, p 1 2k, p 1 3k,…
+F
+Figura 6.5 Diagrama de selección de una muestra sistemática.
+El muestreo sistemático es fácil de realizar, pues solo hay que seleccionar en forma aleatoria en
+dónde se inicia, y después hay que avanzar a intervalos constantes.

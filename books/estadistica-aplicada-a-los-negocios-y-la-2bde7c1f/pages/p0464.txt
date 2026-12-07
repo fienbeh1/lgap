@@ -1,0 +1,85 @@
+12.8 ANOVA de dos vías con interacción
+La captura de pantalla resultante de Excel muestra un resumen de la estadística descriptiva
+de cada conductor y una tabla ANOVA.
+Ruta
+Conductor
+El valor p de interacciones de 0.036 (resaltado en color amarillo) es menor que nuestro nivel
+de significancia de 0.05. Por lo tanto, la decisión es rechazar la hipótesis nula de no interacción, y concluir que la combinación de ruta y conductor tiene un efecto significativo en la variable de respuesta, que es el tiempo de recorrido.
+Los efectos de la interacción proporcionan información acerca de los efectos combinados
+de las variables. Si está presente la interacción, se deberá efectuar una prueba ANOVA de una
+vía para probar diferencias entre las medias del factor por cada nivel del otro factor. Este análisis requiere tiempo y esfuerzo, pero los resultados son muy interesantes.
+El análisis continúa con una ANOVA de una vía por cada conductor para probar la hipótesis: H0: Los tiempos de recorrido de las rutas son iguales. Los resultados son los siguientes.
+Deans: H0: Los tiempos de recorrido de las rutas son iguales.
+Snaverly: H0: Los tiempos de recorrido de las rutas son iguales.
+Fuente
+DF
+SS
+MS
+F
+P
+Deans RTE 3
+51.00 17.00 2.43 0.140
+Error
+56.00
+7.00
+Total
+11 107.00
+Fuente
+DF
+SS
+MS
+F
+P
+SN RTE
+102.00
+34.00
+7.16
+0.012
+Error
+38.00
+4.75
+Total
+140.00
+Ormson: H0: Los tiempos de recorrido de las rutas son iguales.
+Zollaco: H0: Los tiempos de recorrido de las rutas son iguales.
+Fuente
+DF
+SS
+MS
+F
+P
+Ormson RTE
+3 51.00 17.00 3.78 0.059
+Error
+8 36.00
+4.50
+Total
+11 87.00
+Fuente DF
+SS
+MS
+F
+P
+Z-RTE
+86.25 28.75 8.85 0.006
+Error
+26.00
+3.25
+Total
+11 112.25
+Filbeck: H0: Los tiempos de recorrido de las rutas son iguales.
+Fuente
+DF
+SS
+MS
+F
+P
+Filbeck RTE
+3 38.25 12.75 6.38 0.016
+Error
+8 16.00
+2.00
+Total
+11 54.25
+Recuerde los resultados de ANOVA de dos vías sin interacción de la página 433. En ese análisis, los resultados mostraron en forma clara que el factor “ruta” tenía un efecto significativo
+en el tiempo de recorrido. Sin embargo, ahora que se incluye el efecto interacción, los resultados muestran que, por lo general, la conclusión no es verdadera. Al revisar los anteriores

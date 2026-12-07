@@ -1,0 +1,27 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+y si para el problema se tiene:
+Sb 5 253.80 y b 5 1 573
+se sustituyen estos valores en la ecuación (9.28) para obtener los límites del intervalo de confianza.
+El límite superior es:
+b 1 (tn 2 2)(Sb ) 5 1 573 1 (2.4469)(253.8) 5 1 573 1 621.02 5 2 194.02
+y el límite inferior:
+b 2 (tn 2 2)(Sb ) 5 1 573 2 (2.4469)(253.8) 5 1 573 2 621.02 5 951.98
+Entonces se estima que, con un nivel de confianza de 95%, la pendiente de la población está dentro
+del intervalo 951.98 # b1 # 2 194.02.
+Si los valores son mayores de cero, como en el problema de estudio, entonces se concluye que
+existe una relación lineal significativa entre la antigüedad de las patrullas y el gasto por mantenimiento.
+En caso de que el intervalo incluyera el cero, se concluye que no existe una relación significativa entre las variables de estudio.
+Si los valores fueran menores que cero, entonces se tendría el caso de una relación inversa.
+Esta estimación del intervalo de confianza también puede obtenerse con los paquetes Excel y
+SPSS. En Excel el Resumen de resultados se muestra en la sección de los coeficientes (figura 9.40):
+b1 (Años (X)), columna Inferior, donde 95% del valor es igual a 951.9676.
+Columna Superior, donde 95% del valor es 2194.0323.
+En SPSS debe solicitarse su cálculo mediante el menú de estadísticas de la regresión lineal, con el
+siguiente procedimiento:
+Definir las variables dependiente (Y) e independiente (X) para solicitar el cálculo del modelo
+lineal y el Método: Introducir (figura 9.41).
+Oprimir en esta ventana el botón Estadísticos… (figura 9.42a), que lleva a la ventana de estadísticas de la regresión lineal (Regresión lineal: Estadísticos).
+F Figura 9.41 Menú de estadísticas de la regresión
+en SPSS.
+En esta ventana debe seleccionarse la opción Intervalos de confianza, el intervalo deseado (Nivel (%): 95) y oprimir el botón Continuar, lo que lleva de regreso a la ventana anterior (figura
+9.42b).

@@ -1,0 +1,141 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+3. Se enlista a continuación el ingreso per cápita de los 50 estados y el Distrito de Columbia.
+Estado
+Cantidad
+Alabama
+$30 894
+Alaska
+38 138
+Arizona
+31 936
+Arkansas
+28 473
+California
+39 626
+Colorado
+39 491
+Connecticut
+50 762
+Delaware
+39 131
+DC
+57 746
+Florida
+36 720
+Georgia
+32 095
+Hawaii
+37 023
+Idaho
+29 920
+Illinois
+38 409
+Indiana
+32 288
+Iowa
+33 038
+Kansas
+34 799
+Kentucky
+29 729
+Louisiana
+31 821
+Maine
+32 095
+Maryland
+43 788
+Massachusetts
+46 299
+Michigan
+33 788
+Minnesota
+38 859
+Mississippi
+27 028
+Missouri
+32 789
+Estado
+Cantidad
+Montana
+$30 790
+Nebraska
+34 440
+Nevada
+38 994
+New Hampshire
+39 753
+New Jersey
+46 763
+New Mexico
+29 929
+New York
+44 027
+North Carolina
+32 247
+North Dakota
+32 763
+Ohio
+33 320
+Oklahoma
+32 391
+Oregon
+33 299
+Pennsylvania
+36 825
+Rhode Island
+37 523
+South Carolina
+29 767
+South Dakota
+32 030
+Tennessee
+32 172
+Texas
+35 166
+Utah
+29 406
+Vermont
+34 871
+Virginia
+39 540
+Washington
+38 212
+West Virginia
+28 206
+Wisconsin
+34 405
+Wyoming
+40 655
+Utilice un paquete de software estadístico como Excel o Minitab para ayudarse a contestar las
+siguientes preguntas.
+a) Determine la media, la mediana y la desviación estándar.
+b) Determine el primer y tercer cuartiles.
+c) Desarrolle un diagrama de puntos. ¿Hay datos atípicos? ¿Las cantidades siguen una distribución simétrica o están sesgadas? Sustente su respuesta.
+d ) Organice la distribución de fondos en una distribución de frecuencia.
+e) Redacte un breve resumen de los resultados que obtuvo en los incisos a) a d).
+4. Una muestra de 12 casas que se vendieron la semana pasada en St. Paul, Minnesota, reveló la
+siguiente información. Trace un diagrama de dispersión. ¿Es posible concluir que, conforme las
+dimensiones (expresadas en miles de pies cuadrados) de la casa aumentan, el precio de venta (en
+miles de dólares) también se incrementa?
+Dimensiones de
+Dimensiones de
+la casa (miles de
+Precio de venta
+la casa (miles de
+Precio de venta
+pies cuadrados)
+(miles de dólares)
+pies cuadrados)
+(miles de dólares)
+1.4
+1.3
+1.3
+0.8
+1.2
+1.2
+1.1
+0.9
+1.4
+1.1
+1.0
+1.1

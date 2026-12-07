@@ -1,0 +1,55 @@
+Capítulo 7 Estadística inferencial
+Valor crítico de t 5 1.771
+Valor crítico de t 5 2.132
+Grados de libertad gl 5 n 2 1, despejando n se tiene: n 5 gl 1 1
+Solución
+a) Valor crítico de t t(?,0.05) 5 1.833 n 5 9 1 1 5 10
+b) Valor crítico de t t(?,0.05) 5 1.771 n 5 13 1 1 5 14
+c) Valor crítico de t t(?,0.05) 5 2.132 n 5 4 1 1 5 5
+Inferencia para la media de una población con muestras pequeñas
+Cuando se quiere estimar la media aritmética (m) en una población que presenta un comportamiento normal o casi normal y se conoce la desviación estándar de la población (s), debe aplicarse la ecuación (7.2) para obtener el intervalo de confianza deseado, aunque el tamaño de la muestra sea pequeño (n , 30).
+X
+Z
+n
+s
+⎡
+⎣⎢
+⎤
+⎦⎥
+(7.2)
+Pero en aquellos casos donde la muestra es pequeña (n , 30) y la desviación estándar de la población se desconoce, entonces debe utilizarse la distribución de probabilidad t para el cálculo del
+intervalo en la forma siguiente:
+X
+t
+S
+n
+gl
+a
+⎡
+⎣⎢
+⎤
+⎦⎥
+( ,
+)
+donde:
+X 5 media aritmética de la muestra (media muestral).
+t(a,gl) 5 valor crítico de la distribución t (estandarizado) con:
+a 5 nivel de significancia (área en la cola derecha de la distribución).
+gl 5 n – 1 grados de libertad.
+S 5 desviación estándar de la muestra.
+n 5 número de elementos en la muestra.
+Se piensa que los contribuyentes que asisten a la Oficina de la Tesorería en Coyoacán para pagar
+sus contribuciones esperan en una fila única más de siete minutos, por lo que se tiene un proyecto
+de abrir una nueva caja cuyo costo promedio anual de operación representaría $80 000.00 para el
+erario público. El administrador de esta oficina decide analizar la situación, y para ello toma una
+muestra de 14 personas. Analiza una sola persona por día. Su análisis consiste en tomar el tiempo
+que espera el quinto contribuyente que llega a la fila en pasar a alguna de las dos cajas actuales.
+Los tiempos de espera de estas personas en minutos (cronómetro en mano) fueron:
+EJEMPLO 8
+4.7 5.8 2.0 6.1 5.8 4.7 5.7 9.4 5.1 4.2 5.9 8.7 2.7 4.8
+El administrador quiere estimar un intervalo de confianza de 95% para la media del tiempo de
+espera del contribuyente, lo que le permitirá determinar si se debe o no realizar la inversión en una
+tercera caja.
+Solución
+Se calcula la media muestral y la desviación estándar de la muestra.
+x 5 5.4; S = 1.956; n 5 14; gl 5 13 y (1 2 ~) 5 95%

@@ -1,0 +1,98 @@
+Índice
+de los rangos con signo de Wilcoxon,
+690-695, 717
+de los signos, 681-690, 717
+de medias de dos muestras
+desconocidas, 383
+de proporciones de dos muestras,
+378-382
+de significancia de la r de Pearson,
+706-708
+de una cola, 340-341, 345
+de una proporción poblacional, 356359
+del análisis de la varianza por rangos
+de Kruskal-Wallis, 698-704, 717
+no paramétricas o sin distribución,
+procedimiento de, 335-340, 379
+valor p, 345-348
+Prueba global, 524-526
+Prueba de bondad de ajuste
+distribución ji cuadrada, 652-655, 716
+en una distribución de población
+normal, 659-662
+estadístico de prueba ji cuadrada,
+650, 716
+frecuencia esperada, 669
+frecuencias esperadas iguales, 649652
+frecuencias esperadas desiguales,
+655-656
+limitaciones de ji cuadrada, 657-659
+prueba de normalidad AndersonDarling, 663-666
+tablas de contingencia, 667-671, 716
+Prueba t apareada, 392
+Punto medio, 33-34, 138
+R
+Rango, 75-76, 82, 138
+intercuartil, 117, 138
+Razón de la medición, 12-13
+Razones para
+el muestreo, 266-267
+estudiar estadística, 2-4
+Recta de regresión, 479
+Regla
+de decisión, 338-339
+empírica, 86-87
+especial de la adición, 259
+especial de la multiplicación, 259
+general de la adición, 259
+general de la multiplicación, 259
+normal. Véase Regla empírica
+Regresión, análisis de, 462, 476-483
+coeficiente de determinación, 487
+coeficiente de determinación ajustado,
+ecuación de regresión, 476
+ecuación de regresión lineal, 478
+evaluación de una ecuación de
+regresión, 486-487
+intersección con el eje Y, 478
+pendiente de la recta de regresión,
+principio de los mínimos cuadrados,
+recta de regresión, 479
+significancia de la pendiente, 483-486
+Regresión múltiple, análisis de, 513-537
+autocorrelación, 537
+coeficiente de determinación múltiple,
+521, 522
+con interacción, 540
+del mejor subconjunto, 544
+diagramas de puntos, 532
+ecuación de regresión múltiple, 513
+evaluación de coeficientes de
+regresión, 526-530
+evaluación de una ecuación de
+regresión múltiple, 519
+factor de inflación de la varianza, 535
+gráficas de residuos, 532-533
+homoscedasticidad, 534
+interacción, 540
+método de selección hacia adelante,
+método de eliminación hacia atrás,
+prueba global, 524-526
+regresión del mejor subconjunto,
+529-530, 544
+por pasos, 542-544
+repaso, 546-551
+suposición de linealidad, 532
+tabla ANOVA, 519
+Regresión lineal, 490
+suposiciones de la, 490-491
+Riesgo del consumidor y del productor,
+S
+Serie de tiempo
+autocorrelación, 631, 646
+componentes, 605-608
+correlación en serie. Véase
+Autocorrelación
+datos desestacionalizados, 627-631
+ecuación de tendencia lineal, 615
+ecuación de tendencia logarítmica,

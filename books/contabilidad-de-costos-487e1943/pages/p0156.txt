@@ -1,0 +1,30 @@
+absorbente. En primer lugar existe un beneficio futuro de la incurrencia de los costos variables,
+ya que estos costos no necesitan incurrirse en periodos posteriores; en segundo lugar, en el caso
+de los costos fijos no existe un beneficio futuro, ya que deberán incurrirse durante periodos
+futuros sin modificar el nivel de operaciones.
+Expresado de otra manera, si el costo futuro total de una empresa puede disminuir debido a la
+presencia de un costo dado, ese costo es relevante para el futuro y por lo tanto es un activo; si
+no es posible que disminuya, ese costo es irrelevante y es un costo expirado.
+Por lo tanto, los costos variables son relevantes con relación a periodos futuros, pero los costos
+fijos no.
+En un segundo artículo publicado por Horngreen and Sorter en 1962 decidieron incluir el
+concepto de costo de oportunidad dentro del marco de "Cost Obviation" indicando que las
+pérdidas de ingresos futuros son costos que deben ser evitados, fundando de esta manera una
+teoría de "costeo relevante", en la cual únicamente los costos que pueden evitarse, costos
+futuros o pérdidas de ingresos son relevantes, y deben, por lo tanto ser cargados al inventario.
+Según esta teoría, los costos de producción fijos pueden ser relevantes bajo ciertas condiciones:
+-
+Cuando la demanda futura puede exceder la capacidad de producción
+-
+Cuando ventas futuras pueden perderse por obsolescencia de inventarios, y
+-
+Cuando se espera que los costos variables se incrementen en el futuro.
+Un problema práctico bajo este sistema de costeo es la dificultad a la que se enfrenta el contador
+para determinar si un nivel de inventario dado actualmente necesario para satisfacer
+necesidades futuras o si es excesivo. Creemos importante señalar que si los inventarios fueran
+vistos como necesarios en los niveles actuales con el fin de evitar perder ventas futuras, el
+efecto del costeo relevante es equivalente al del costeo absorbente ya que, tanto los fijos como
+variables son Relevantes.
+Por lo expuesto en el párrafo anterior, podemos concluir que puede ser más difícil de aplicar el
+costeo relevante que el absorbente o directo.
+Existen diferencias y similitudes entre los tres tipos de costeo, específicamente:

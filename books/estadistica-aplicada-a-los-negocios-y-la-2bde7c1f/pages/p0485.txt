@@ -1,0 +1,66 @@
+CAPÍTULO 12 Análisis de la varianza
+3. Cuando se realiza una prueba de hipótesis con respecto a la proporción de una población, el valor n
+ debe ser cuando
+menos
+.
+3.
+4. Cuando se realiza una prueba de hipótesis con respecto a una sola media poblacional, se utiliza la distribución z como prueba
+estadística sólo cuando no se conoce
+.
+4.
+5. En una prueba de hipótesis de dos muestras de medias, donde las desviaciones estándares de la población son desconocidas,
+¿qué debemos asumir con respecto a la forma de las poblaciones?
+5.
+6. Un valor calculado a partir de información muestral que se utiliza para determinar si debemos rechazar la hipótesis nula se conoce como
+.
+6.
+7. En una prueba de dos colas, la región de rechazo está
+. (Toda en la cola superior, toda en la cola inferior, distribuida
+uniformemente entre ambas colas, o ninguna de las anteriores: elija una respuesta.)
+7.
+8. ¿Cuál de las siguientes no es una característica de la distribución F? (Continua, con sesgo positivo, rango de q a q, familia
+de distribuciones.)
+8.
+9. Para realizar una ANOVA de una vía, los tratamientos deben ser
+. (Independientes, mutuamente excluyentes, continuos.)
+9.
+10. En una ANOVA de dos vías hay cuatro tratamientos y seis observaciones en cada tratamiento. ¿Cuáles son los grados de libertad de la distribución F?
+10.
+Parte 2: Problemas
+En el caso de los problemas 1 y 2, establezca las hipótesis nula y alternativa y la regla de decisión, tome una decisión con respecto
+a la hipótesis nula, e interprete el resultado.
+1. El administrador del Fort Fisher State Park, de Carolina del Norte, piensa que el típico visitante de verano pasa en el parque más
+de 90 minutos. Una muestra de 18 visitantes durante los meses de junio, julio y agosto de 2008 reveló que el tiempo medio que
+los visitantes permanecían en el parque era de 96 minutos, con una desviación estándar de 12 minutos. A un nivel de significancia de 0.01, ¿es razonable concluir que el tiempo medio de permanencia en el parque es mayor a 90 minutos?
+2. ¿Existe alguna diferencia entre las millas promedio recorridas por semana de cada una de las dos compañías de taxis que operan en el área de Grand Strand? El periódico local Sun News investigó y obtuvo la siguiente información muestral. A un nivel de
+significancia de 0.05, ¿es razonable concluir que hay una diferencia entre las millas promedio recorridas? Asuma que las varianzas de población son iguales.
+Horse and Buggy
+Variable
+Yellow Cab
+Cab Company
+Millas promedio
+Desviación estándar
+Tamaño de la muestra
+3. A continuación se reportan los resultados de una ANOVA de una vía. Utilice un nivel de significancia de 0.05.
+ANOVA
+Fuente de variación
+SS
+gl
+MS
+F
+Entre grupos
+6.892202
+3.446101
+4.960047
+Dentro de los grupos
+12.50589
+0.694772
+Total
+19.3981
+Responda las siguientes preguntas.
+a) ¿Cuántos tratamientos hay en el estudio?
+b) ¿Cuál es el tamaño total de la muestra?
+c) ¿Cuál es el valor crítico de F?
+d) Escriba la hipótesis nula y la hipótesis alternativa.
+e) ¿Cuál es su decisión con respecto a la hipótesis nula?
+f) ¿Podemos concluir que las medias de tratamiento son diferentes?

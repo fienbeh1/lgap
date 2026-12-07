@@ -1,0 +1,34 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Inicie en la celda superior izquierda:
+2  (27  24)2
+ (35  30)2
+ (33  36)2
+ (25  30)2
+ (13  16)2
+ (15  20)2
+ (27  24)2
+ (25  20)2
+ 0.375  0.833  0.250  0.833  0.563  1.250  0.375  1.250
+ 5.729
+Como el valor calculado de ji cuadrada (5.729) aparece en la región a la izquierda de
+11.345, no se rechaza la hipótesis nula con un nivel de significancia de 0.01. Conclusión: no
+hay evidencia de una relación entre la adaptación a la vida civil y el lugar de residencia del individuo al salir de prisión. Para el programa de recomendaciones de la Federal Correction
+Agency, la adaptación a la vida civil no se relaciona con el lugar donde viva el exprisionero.
+La siguiente es una captura de pantalla del sistema Minitab.
+Observe que el valor de ji cuadrada es el mismo que el que se calculó antes. Además, el
+valor p reportado es 0.126. Por lo tanto, la probabilidad de encontrar un valor del estadístico
+de prueba igual o mayor es 0.126 cuando la hipótesis nula es verdadera. El valor p también da
+por resultado la misma decisión: no se rechaza la hipótesis nula.
+Autoevaluación 17-4
+Un científico social tomó una muestra de 140 personas y las clasificó de acuerdo con su nivel de
+ingresos, y si jugaron o no en la lotería estatal el mes pasado. La información de la muestra aparece
+a continuación. ¿Es posible concluir que jugar a la lotería se relaciona con el nivel de ingresos?
+Utilice el nivel de significancia 0.05.
+Ingreso
+Bajo
+Medio
+Alto
+Total
+Jugaron
+No jugaron
+Total

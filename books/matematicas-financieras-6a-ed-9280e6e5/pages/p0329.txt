@@ -1,0 +1,268 @@
+6 meses
+F
+Tomando como fecha focal el final del mes 6, se tiene la siguiente ecuación de valor:
+donde F representa el monto de la anualidad.
+=
++
++
++
++
++
+F
+3000(1.02)
+3000(1.02)
+3000(1.02)
+3000(1.02)
+3000(1.02)
+3000(1.02)
+Factorizando,
+(
+)
+=
++
++
++
++
++
+F
+3000 1.02
+1.02
+1.02
+1.02
+1.02
+1.02
+Por lo tanto,
+F
+$19 302.85
+El valor presente de la anualidad se puede obtener calculando el valor presente del
+monto; esto es,
+P
+19 302.85
+1.02
+$17 140.38
+El valor presente de una anualidad anticipada tiene las mismas interpretaciones
+que el valor presente de una anualidad vencida.
+La deducción de la fórmula para obtener el monto o valor futuro de una anualidad anticipada se lleva a cabo generalizado el ejemplo anterior, como se muestra a
+continuación.
+Sea A el pago hecho al principio de cada uno de n períodos e i la tasa de interés por
+período, expresada en forma decimal.
+A
+A
+A
+A
+A
+A
+n – 2
+n – 1
+n
+…
+F
+El primer pago se realiza al inicio del primer período, por lo que ganará intereses
+por n períodos; el segundo pago ganará intereses por (n 1) períodos, etc. El último
+pago genera intereses por un período. Si la fecha focal se escoge al final del período n,
+entonces el monto o valor futuro de la anualidad anticipada viene dado por
+=
++
++
++
++
++
++
++
++
++
++
++
++
+−
+−
+F
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+Es decir,
+=
++
++
++
++
++
++
++
++
++
++
++
++
+−
+−
+F
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+Factorizando,
+F
+A
+i
+i
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+=
++
++
++
++
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥
+−
+−
+La expresión que se encuentra entre corchetes es una sucesión geométrica, donde
+a
+i
+(1
+)
+=
++
+r
+i
+(1
+)
+=
++
+Utilizando la ecuación (4.5) para la suma de n términos de una sucesión geométrica, se obtiene:
++
+−
++
+⎡⎣⎢
+⎤⎦⎥
+−
++
+=
+−
++
+⎡⎣⎢
+⎤⎦⎥
++
++
+−
+⎡⎣⎢
+⎤⎦⎥
++
+n
+n
+n
+n
+=
+−
+−
+=
+(1
+) 1
+(1
+)
+i
+i
+(1
+)
+(1
+)
+i
+i
+(1
+)
+1 (1
+)
+i
+i
+S
+a
+r
+r
+i
+(1
+)
+−
+−
+=
+n
+(1
+)
+i
+i
+Matemáticas financieras

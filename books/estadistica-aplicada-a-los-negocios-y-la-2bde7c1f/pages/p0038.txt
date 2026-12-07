@@ -1,0 +1,66 @@
+1.6 Niveles de medición
+TABLA 1-2 Combinaciones de ingresos de padre e hijo
+Nombre
+Padre
+Hijo
+Lahey
+$80 000
+$ 40 000
+Nale
+90 000
+30 000
+Rho
+60 000
+120 000
+Steele
+75 000
+130 000
+Observe que Lahey, padre, gana el doble de lo que gana su hijo. En la familia de Rho, el
+hijo percibe el doble de ingresos que su padre.
+En resumen, las propiedades de los datos de nivel de intervalo son las siguientes:
+1.
+Las clasificaciones de datos se ordenan de acuerdo con la cantidad de características que
+poseen.
+2.
+Diferencias iguales en la característica representan diferencias iguales en los números
+asignados a las clasificaciones.
+3.
+El punto cero representa la ausencia de características y la razón entre dos números es
+significativa.
+La gráfica 1-3 resume las principales características de los diversos niveles de medición.
+Niveles de medición
+Razón
+Nominal
+Ordinal
+Intervalo
+Punto 0 significativo
+y razón entre valores
+Los datos sólo
+Los datos se ordenan
+Diferencia significativa
+se clasifican
+entre valores
+• Números de camiseta
+de los jugadores de
+fútbol
+• Marca de automóvil
+• Su número de lista
+en clase
+• Posición de los
+equipos dentro de
+los diez grandes
+• Temperatura
+• Talla
+• Número de pacientes
+atendidos
+• Número de llamadas
+de ventas realizadas
+• Distancia a clase
+GRÁFICA 1-3 Resumen de las características de los niveles de medición
+Autoevaluación 1-2
+¿Cuál es el nivel de medición que reflejan los siguientes datos?
+a)
+La edad de cada persona en una muestra de 50 adultos que escuchan una de las 1 230 estaciones de radio que transmiten entrevistas en Estados Unidos es:
+b)
+En una encuesta de 200 propietarios de automóviles de lujo, 100 eran de California, 50 de Nueva
+York, 30 de Illinois y 20 de Ohio.

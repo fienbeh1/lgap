@@ -1,0 +1,133 @@
+Solución
+Se despeja n de la ecuación (6.2).
+=
++
+F
+P
+i
+(1
+)n
+=
++
+F
+P
+i
+(1
+)n
+Para
+saber
+más
+P
+s
+m
+Para ampliar sus conocimientos del interés
+compuesto, visite:
+r http://www.profesor
+Aplicando logaritmos decimales a ambos lados de la ecuación anterior y utilizando
+las leyes de los logaritmos, se tiene
+enlinea.com.mx/
+matematica/Interes_
+compuesto.html
+r http://www.
+disfrutalas
+matematicas.com/
+dinero/interescompuesto.html
+r http://www.study
+(
+)
+=
++
+F
+P
+n
+i
+log
+log 1
+Por lo tanto,
+F
+P
+⎛
+⎞
+log
+⎝⎜
+⎠⎟
+n
+log(1
+)
+=
+i
++
+Sea P el capital invertido y 0.30P el interés compuesto ganado. Por lo tanto, el
+monto es
+=
++
+=
++
+=
+F
+P
+I
+P
+P
+P
+0.30
+1.30
+Al sustituir los valores en la fórmula, se tiene
+P
+P
+log
+1.30
+⎛
+⎞
+⎝⎜
+⎠⎟
+log 1.30
+n
+=
+=
+log 1
+0.175548
+log 1 + 0.175548
+⎞
+⎛
+⎞
++
+⎛
+⎝⎜
+⎠⎟
+⎝⎜
+⎠⎟
+finance.com/lessons/
+timevalue/, página en
+inglés
+En las siguientes
+páginas se muestran
+dos videos sobre el
+interés compuesto:
+r https://es.khan
+academy.org/
+economics-financedomain/core-finance/
+interest-tutorial/
+compound-interesttutorial/v/introductionto-compound-interest
+r http://www.
+n  36 quincenas  18 meses
+■
+teachmefinance.com/
+timevalueof
+money.html, página
+en inglés.
+Tema especial
+El anatocismo
+En 1998 se cuestionó en México la legalidad del anatocismo en los créditos (del griego aná, reiterar y tokinós, dar en interés), palabra usada en Derecho para indicar la
+capitalización de los intereses, es decir, la generación de intereses sobre intereses,
+dando lugar a una gran controversia que llegó hasta la Suprema Corte de Justicia de
+la Nación (scjn).
+En octubre del mismo año, la scjn falló a favor del anatocismo; es decir, el Pleno de
+la Suprema Corte legitimó el cobro de intereses sobre intereses en las deudas bancarias.
+Pero ¿es justa la capitalización de los intereses en los créditos? Para muchas personas y grupos diversos la resolución de la scjn será legal, pero no parece justa. Por
+otro lado, existen muchos que están a favor de la resolución de la Corte. Los que
+están a favor del anatocismo presentan, entre otras, las siguientes razones:
+1. Si una persona abre una cuenta de ahorro o de inversión en un banco, el cual
+paga los intereses cada mes y el ahorrador los retira, le quedará siempre el mismo capital y sobre él le seguirán pagando los intereses. Aquí opera el interés
+simple. Pero si los intereses no son retirados, automáticamente se reinvierten,
+Interés compuesto e inflación

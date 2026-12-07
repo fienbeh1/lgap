@@ -1,0 +1,178 @@
+9.3 Intervalos de confianza de una media poblacional
+z
+0.00
+0.01
+0.02
+0.03
+0.04
+0.05
+0.06
+0.07
+0.08
+0.09
+o
+o
+o
+o
+o
+o
+o
+o
+o
+o
+1.5
+0.4332
+0.4345
+0.4357
+0.4370
+0.4382
+0.4394
+0.4406
+0.4418
+0.4429
+0.4441
+1.6
+0.4452
+0.4463
+0.4474
+0.4484
+0.4495
+0.4505
+0.4515
+0.4525
+0.4535
+0.4545
+1.7
+0.4554
+0.4564
+0.4573
+0.4582
+0.4591
+0.4599
+0.4608
+0.4616
+0.4625
+0.4633
+1.8
+0.4641
+0.4649
+0.4656
+0.4664
+0.4671
+0.4678
+0.4686
+0.4693
+0.4699
+0.4706
+1.9
+0.4713
+0.4719
+0.4726
+0.4732
+0.4738
+0.4744
+0.4750
+0.4756
+0.4761
+0.4767
+o
+2.0
+0.4772
+0.4778
+0.4783
+0.4788
+0.4793
+0.4798
+0.4803
+0.4808
+0.4812
+0.4817
+2.1
+0.4821
+0.4826
+0.4830
+0.4834
+0.4838
+0.4842
+0.4846
+0.4850
+0.4854
+0.4857
+2.2
+0.4861
+0.4864
+0.4868
+0.4871
+0.4875
+0.4878
+0.4881
+0.4884
+0.4887
+0.4890
+2.3
+0.4893
+0.4896
+0.4898
+0.4901
+0.4904
+0.4906
+0.4909
+0.4911
+0.4913
+0.4916
+2.4
+0.4918
+0.4920
+0.4922
+0.4925
+0.4927
+0.4929
+0.4931
+0.4932
+0.4934
+0.4936
+¿Cómo determinar el intervalo de confianza de 95%? La amplitud del intervalo se determina por medio del nivel de confianza y de la magnitud del error estándar de la media. Ya se
+ha descrito la forma de encontrar el valor z de un nivel de confianza particular. Recuerde que,
+según el capítulo anterior [vea la fórmula (8-1), p. 285], el error estándar de la media indica la
+variación de la distribución de las medias muestrales. Se trata, en realidad, de la desviación
+estándar de la distribución muestral de medias. La fórmula se repite en seguida:
+OA3 Construir el intervalo
+de confianza de la media
+poblacional cuando se
+conoce la desviación
+estándar de la población.
+x 
+
+1n
+donde:
+es el símbolo del error estándar de la media; se utiliza la letra griega porque se trata de
+un valor poblacional, y el subíndice
+recuerda que se refiere a la distribución de las
+medias muestrales.
+ es la desviación estándar poblacional.
+x
+x
+n es el número de observaciones en la muestra.
+La magnitud del error estándar se ve afectada por dos valores. El primero es la desviación
+estándar de la población. Mientras mayor sea la desviación estándar de la población, , mayor
+será
+. Si la población es homogénea, de modo que genere una desviación estándar
+poblacional pequeña, el error estándar también será pequeño. Sin embargo, la cantidad de
+observaciones de la muestra también afecta al error estándar. Una muestra grande generará
+un error estándar pequeño en la estimación, lo que indicará que hay menos variabilidad en las
+medias muestrales.
+/1n
+Para explicar estos conceptos, considere el siguiente ejemplo. Del Monte
+Foods, Inc., distribuye duraznos en trozo en latas de 4 onzas. Para asegurarse
+de que cada lata contenga por lo menos la cantidad que se requiere, Del Monte
+establece que el proceso de llenado debe verter 4.01 onzas de duraznos y
+almíbar en cada lata. Así, 4.01 es la media poblacional. Por supuesto, no toda
+lata contendrá exactamente 4.01 onzas de duraznos y almíbar. Algunas latas
+contendrán más y otras menos. Suponga que la desviación estándar del proceso es de 0.04 onzas. También suponga que el proceso se rige por la distribución de probabilidad normal. Ahora se selecciona una muestra aleatoria de
+64 latas y se determina la media de la muestra. Ésta es de 4.015 onzas de
+duraznos y almíbar. El intervalo de confianza de 95% de la media poblacional
+de esta muestra particular es:
+4.015  1.96(.04164)  4.015  .0098
+El nivel de confianza de 95% se encuentra entre 4.0052 y 4.0248. Por supuesto, en este
+caso, la media de población de 4.01 onzas se encuentra en este intervalo. Pero no siempre
+será así. En teoría, si selecciona 100 muestras de 64 latas de la población, se calcula la media

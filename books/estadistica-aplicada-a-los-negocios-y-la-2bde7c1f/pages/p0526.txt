@@ -1,0 +1,59 @@
+Ejercicios del capítulo
+Utilice un paquete de software estadístico para responder las siguientes preguntas.
+a) ¿El número de automóviles vendidos se relaciona de forma directa o indirecta con el porcentaje del mercado de la General Motors? Trace un diagrama de dispersión para apoyar su conclusión.
+b) Determine el coeficiente de correlación entre las dos variables. Interprete el valor.
+c) ¿Es razonable concluir que hay una asociación negativa entre ambas variables? Utilice el nivel
+de significancia 0.01.
+d) ¿Cuánta variación del mercado de la General Motors se contabiliza debido a la variación del
+número de automóviles vendidos?
+42. En una muestra de 32 ciudades grandes de Estados Unidos, la correlación entre el número medio
+de pies cuadrados por empleado de oficina y la renta mensual media en el distrito comercial del
+centro es 0.363. Con un nivel de significancia de 0.05, ¿se puede concluir que hay una asociación negativa entre las dos variables poblacionales?
+43. ¿Cuál es la relación entre la cantidad gastada por semana en diversión y el tamaño de la familia?
+¿Gastan más en diversión las familias grandes? Una muestra de 10 familias del área de Chicago
+reveló las siguientes cifras por tamaño de familia y cantidad gastada en diversión por semana.
+Tamaño
+Cantidad gastada
+Tamaño
+Cantidad gastada
+familiar
+en diversión
+familiar
+en diversión
+$ 99
+$111
+a) Calcule el coeficiente de correlación.
+b) Establezca el coeficiente de determinación.
+c) ¿Existe una asociación positiva entre la cantidad gastada en diversión y el tamaño de la familia? Utilice el nivel de significancia 0.05.
+44. Se selecciona una muestra de 12 casas que se vendieron la semana pasada en St. Paul,
+Minnesota. ¿Se puede concluir que, conforme aumenta el tamaño de la casa (reportado en la
+siguiente tabla en miles de pies cuadrados), también aumenta el precio de venta (reportado en
+miles de dólares)?
+Tamaño de la
+Tamaño de la
+casa (miles de
+Precio de venta
+casa (miles de
+Precio de venta
+pies cuadrados)
+(miles de dólares)
+pies cuadrados)
+(miles de dólares)
+1.4
+1.3
+1.3
+0.8
+1.2
+1.2
+1.1
+0.9
+1.4
+1.1
+1.0
+1.1
+a) Calcule el coeficiente de correlación.
+b) Establezca el coeficiente de determinación.
+c) ¿Existe una asociación positiva entre el tamaño de la casa y su precio de venta? Utilice el nivel
+de significancia 0.05.
+45. El fabricante de equipo para ejercicio Cardio Glide desea estudiar la relación entre el número de
+meses desde la compra de un aparato y el tiempo que se utilizó el aparato la semana pasada.

@@ -1,0 +1,52 @@
+El subprograma estadística descriptiva de Excel
+El subprograma estadística descriptiva de Excel
+En Excel, el subprograma que permite calcular estadísticos descriptivos sin necesidad de utilizar
+las funciones estadísticas recibe el nombre de estadística Descriptiva. Con dicho programa es
+posible calcular los estadísticos siguientes:
+C
+Cuadro 2.26
+Estadístico
+Descripción
+Media aritmética
+La suma de datos dividida entre el número de datos que forman el conjunto
+(promedio).
+Error estándar
+El error estándar de la media del conjunto de datos.
+Mediana
+El dato que divide al conjunto de datos ordenados, en forma ascendente
+(o descendente), en dos partes iguales.
+Moda
+El dato que se repite más en el conjunto (dato de mayor frecuencia).
+Desviación estándar
+La raíz cuadrada positiva de la varianza.
+Varianza
+La suma de las desviaciones (cada dato menos la media aritmética) elevadas
+al cuadrado, divididas entre el número de datos menos uno.
+Curtosis
+El nivel de pico o afilamiento de la distribución de los datos en comparación
+con la distribución normal.
+Asimetría
+El grado de asimetría de la distribución de los datos alrededor de su media aritmética.
+Rango o amplitud
+El dato más grande en el conjunto de datos, menos el dato más pequeño en el mismo
+conjunto.
+Mínimo
+El dato de menor valor en el conjunto de datos.
+Máximo
+El dato de mayor valor en el conjunto de datos.
+Suma
+La suma de los valores de los datos del conjunto.
+Cuenta
+El número de datos que forma el conjunto.
+Cuando se desee calcular los estadísticos descriptivos de un conjunto de datos con este subprograma es necesario realizar el siguiente procedimiento:
+Capturar en la hoja de Excel, en fila o columna, todos los datos que se desea analizar mediante la estadística descriptiva. En el siguiente ejemplo se utiliza el subprograma de estadística
+descriptiva para las variables de edad, estatura y gasto diario de 27 alumnos de la universidad
+(figura 2.27).
+Seleccione del menú de pestaña datos después la opción Análisis de datos (figura 2.27).
+De las diferentes opciones del submenú Análisis de datos seleccionar: Estadística descriptiva.
+Con el cursor ubicado en Rango de entrada, seleccionar el conjunto de datos a analizar. En el
+ejemplo (figura 2.28), el rango comprende de la celda C5 a E32. Observe que en el primer renglón se incluyen las etiquetas de las variables, por lo que deberá seleccionar la opción: Rótulos
+en la primera fila.
+En la opción Rango de salida, se debe ubicar el cursor en la celda a partir de la cual se quiera
+obtener los resultados. Para este caso se ubica en la celda G4 (figura 2.28).
+Seleccionar la casilla denominada Resumen de estadísticas (figura 2.28).

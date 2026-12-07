@@ -1,0 +1,97 @@
+Si la cantidad demandada cambia en un porcentaje
+infinitamente grande como respuesta a un cambio mínimo en el precio, la elasticidad precio de la demanda es
+infinita y se dice que el bien tiene una demanda perfectamente elástica. La gráfica (c) de la figura 4.3 muestra una
+demanda perfectamente elástica. Un ejemplo de bienes
+cuya elasticidad de demanda es muy alta (casi infinita)
+son las bebidas embotelladas de dos máquinas expendedoras colocadas una al lado de la otra. Si las dos máquinas
+ofrecen las mismas marcas de bebidas embotelladas al
+mismo precio, unas personas comprarán en una de las
+máquinas y otras en la máquina vecina. Pero si el precio
+de una de las máquinas es mayor que el de la otra,
+aun cuando sea por una cantidad pequeña, prácticamente nadie comprará bebidas en la máquina más cara.
+Las bebidas embotelladas de ambas máquinas son
+sustitutos perfectos. La demanda de un bien que tiene
+un sustituto perfecto es perfectamente elástica.
+Entre los casos ilustrados en las gráficas (b) y (c) de
+la figura 4.3 está el caso general en que el cambio porcentual en la cantidad demandada excede al cambio
+porcentual en el precio. En este caso, la elasticidad
+precio de la demanda es mayor que 1 y se dice que
+el bien tiene una demanda elástica. Los automóviles
+y el mobiliario son ejemplos de bienes con demanda
+elástica.
+Elasticidad a lo largo de una curva de
+demanda en forma de línea recta
+La elasticidad no es lo mismo que la pendiente, aunque
+están relacionadas. Para comprender de qué manera se
+relacionan, analicemos la elasticidad a lo largo de una
+curva de demanda en forma de línea recta, es decir,
+una curva de demanda cuya pendiente es constante.
+La figura 4.4 ilustra el cálculo de la elasticidad a
+lo largo de una curva de demanda en forma de línea
+recta. Primero, suponga que el precio baja de 25 a
+15 dólares por pizza. La cantidad demandada aumenta
+de cero a 20 pizzas por hora. El precio promedio es de
+20 dólares por pizza y la cantidad promedio es de
+10 pizzas. Por tanto:
+¢Q>Qprom
+Elasticidad precio de la demanda =
+¢P>Pprom
+20>10
+=
+10>20
+= 4.
+Es decir, la elasticidad precio de la demanda a un precio
+promedio de 20 dólares por pizza es igual a 4.
+Ahora, suponga que el precio baja de 15 a 10 dólares
+por pizza. La cantidad demandada aumenta de 20 a
+30 pizzas por hora. El precio promedio es ahora de
+12.50 dólares por pizza y la cantidad promedio es
+de 25 pizzas por hora. Así:
+Elasticidad precio de la demanda
+10>25
+Elasticidad precio de la demanda =
+5>12.50
+= 1.
+Es decir, la elasticidad precio de la demanda a un precio
+promedio de 12.50 dólares por pizza es igual a 1.
+Por último, suponga que el precio baja de 10 a cero
+dólares. La cantidad demandada sube de 30 a 50 pizzas
+por hora. El precio promedio es ahora de 5 dólares y
+la cantidad promedio es de 40 pizzas por hora.
+De este modo:
+20>40
+Elasticidad precio de la demanda =
+10>5
+= 1>4.
+Es decir, la elasticidad precio de la demanda a un precio
+promedio de 5 dólares por pizza es igual a 1/4.
+Se observa cómo cambia la elasticidad a lo largo
+de una curva de demanda en línea recta. En el punto
+medio de la curva, la demanda tiene una elasticidad
+unitaria. Por arriba del punto medio la demanda es
+elástica. Por debajo de éste, la demanda es inelástica.
+FIGURA 4.4
+Elasticidad a lo largo de
+una curva de demanda
+en línea recta
+Precio (dólares por pizza)
+25.00
+Elasticidad = 4
+20.00
+Elástica
+15.00
+Elasticidad = 1
+12.50
+Inelástica
+10.00
+/
+Elasticidad =
+5.00
+Cantidad (pizzas por hora)
+En una curva de demanda en línea recta, la elasticidad
+disminuye a medida que el precio baja y la cantidad
+demandada aumenta. La demanda tiene elasticidad
+unitaria (es igual a 1) en el punto medio de la curva de
+demanda. Por arriba de este punto, la demanda es
+elástica; por debajo, la demanda es inelástica.
+animación

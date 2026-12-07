@@ -1,0 +1,33 @@
+230 Administración de proyectos
+b) ¿Qué otros riesgos no identificados hasta ahora considera que corre el proyecto?
+c) Estime la probabilidad de que los riesgos identificados ocurran y clasifíquelos
+según los siguientes rangos. Anote su estimación en la tabla de valoración de
+los riesgos.
+RANGO
+Bajo
+0.0-0.3
+Medio
+0.3-0.7
+Alto
+0.7-1.0
+d) Estime el nivel de consecuencia empleando los siguientes rangos. Anote su estimación en la tabla de valoración de los riesgos.
+RANGO
+Bajo
+0-3
+Medio
+3-7
+Alto
+7-9
+Muy alto
+9-10
+FORMATO: PARI-C1-VR
+HOJA: PAGINA X DE Y
+NOMBRE DEL PROYECTO:
+Categoría
+del riesgo
+Riesgo
+Probabilidad
+de ocurrencia
+Consecuencia
+Descripción
+del impacto

@@ -1,0 +1,80 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Estimación del intervalo de confianza para la media
+de Y con el error estándar exacto
+El error estándar de la estimación Se es, como su nombre lo indica, solo una estimación, y no debe
+confundirse con la desviación estándar de la población. En estadística se puede conocer el error
+estándar exacto (Sp) para establecer los intervalos de estimación mediante la siguiente expresión:
+(
+)
+X
+X
+i
+S
+n
+n
+(9.23)
+p
+(
+)
+∑
+X
+X
+i
+i
+La amplitud del intervalo de confianza depende del nivel de confianza seleccionado, pero también de la variación mayor (incrementada) alrededor de la recta de predicción, medida por la estimación del error estándar que da origen a un intervalo de confianza más amplio; sin embargo, no
+se debe olvidar que la amplitud del intervalo varía con los diferentes valores de X.
+Al realizar una predicción de Y para los valores de X cercanos a la media, el intervalo es más
+angosto que cuando los valores de X están más alejados de la media.
+Si se retoma el ejemplo referido podrán calcularse los límites inferior y superior del intervalo
+de confianza para el gasto de reparación en el año 2016 para las patrullas con seis años de antigüedad, considerando el error estándar exacto (Sp).
+(
+)
+(6
+4)
+(2)
+X
+X
+0.125
+.333
+0.458
+0.677
+S
+n
+i
+p
+n
+∑
+(
+)
+X
+X
+i
+i
+n
+∑
+(
+ˆ)
+y
+y
+4637932.5
+772988.6
+$879.20
+i
+Se
+n
+El límite superior del intervalo de confianza o de predicción al 90% sería de:
+y 1 (t)(Se)(SP) 5 10 891.25 1 (1.943)(879.20)(0.677) 5 $12 047.87
+El límite inferior del intervalo de confianza o de predicción al 90% sería de:
+y 2 (t)(Se)(SP) 5 10 891.25 2 (1.943)(879.20)(0.677) 5 $9 734.63
+Ahora se tiene la seguridad de que 90% del valor real de los gastos anuales de mantenimiento en
+una patrulla con seis años de antigüedad se encontrará entre $9 734.63 y $12 047.87; sin embargo,
+es importante recordar que esta es la estimación del intervalo de confianza para la media de Y,
+calculado con el error estándar exacto.
+Inferencia de parámetros de la población
+Al estudiar el análisis de regresión y de correlación para relacionar dos variables X y Y con base
+en los datos de una muestra, los datos solo representan una parte de la población.
+Cuando se tiene la línea de regresión lineal de la muestra como una estimación de la línea de
+regresión de la población, debe tenerse presente que no se conoce la línea de regresión poblacional
+(Yi 5 b0 1 b1Xi).
+En el problema de las patrullas de Los Cabos, Baja California Sur, se tiene la antigüedad de las
+patrullas y el gasto por mantenimiento, el cual se divide en dos grupos o partes del gasto:

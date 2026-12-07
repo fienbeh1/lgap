@@ -1,0 +1,77 @@
+Capítulo 1 Estadística descriptiva Parte 1
+El volumen de ventas se medirá al considerar las 60 unidades vendidas en el año 2000 como 100%,
+y los ingresos se medirán al utilizar $ 18 000 000.00 como 100%. Los números índices (relativos)
+para el precio, la cantidad y el valor con respecto a las camionetas 2006 son:
+Precio relativo
+495000
+300000
+1.65
+p
+p
+q
+q
+Cantidad relativa
+1.1
+(
+)
+(
+)
+Valor relativo
+495000
+300000
+32670000
+18000000
+181.5
+(
+)
+(
+)
+p
+q
+p
+q
+Estas cifras se interpretan de la manera siguiente: los precios de las camionetas aumentaron
+65% entre 2000 y 2006; la cantidad vendida aumentó 10% y el ingreso se incrementó 81.5%.
+Índice de desarrollo humano en México
+Primero se obtienen los índices parciales de cada funcionamiento o capacidad:
+Índice Salud
+Índice Ingreso
+Índice parcial
+valor actual
+valor mínimo
+valor máximo
+valor mínimo
+x
+x
+x
+x
+El cálculo del índice del Producto Interno bruto (PIB) per cápita (y) la fórmula se aplica con
+logaritmos:
+Índice
+log
+log( )mín
+log ( )máx
+log( )mín
+y
+y
+y
+x
+y
+y
+Educación
+El índice de educación se compone de dos índices, el de alfabetización de adultos, cuya ponderación es de dos tercios, y el índice de matriculación escolar, el cual se pondera con un tercio. Cada
+uno de estos índices se calcula mediante la fórmula del índice parcial.
+Índice educación
+2 (Índice alfabetización adultos)
+(índice de ingresos)
+Índice de desarrollo humano en México
+IDH
+2 (índice Salud)
+(índice Educación)
+(índice Ingresos)
+El cálculo de IDH es el promedio de tres índices salud, educación e ingresos.14
+Incrementos
+En estadística, es muy común analizar el comportamiento que tienen los fenómenos a través del
+tiempo a partir de la conducta de las variables asociadas con ellos, lo que permite determinar los
+cambios en estos; es decir, determinar si crecen, decrecen o permanecen estables, y al mismo tiempo poder precisar la magnitud del incremento o decremento.
+14 Revista Hunab Ku, Economía & Negocios (2012), Núm. 2, Universidad del Caribe, Cancún, Quintana Roo, México, p. 57.

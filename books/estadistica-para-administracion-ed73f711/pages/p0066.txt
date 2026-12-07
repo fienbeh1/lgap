@@ -1,0 +1,27 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Gráfica 10
+Calificaciones de 27 estudiantes del examen propedéutico para la maestría en Administración
+Estudiantes
+Calificaciones promedio
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.27 Ojiva.
+Gráfica 11
+Calificaciones de 27 estudiantes del examen propedéutico para la maestría en Administración
+%
+Calificaciones
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.28 Ojiva porcentual.
+Construcción de ojivas en Excel
+Para la construcción de la ojiva en Excel se utilizan las frecuencias acumuladas o las frecuencias relativas acumuladas, según sea la ojiva deseada. Posteriormente, deben llevarse a cabo los pasos siguientes:
+1. Se construye el cuadro de distribución de frecuencias, el cual debe tener la frecuencia acumulada o la frecuencia acumulada relativa, o bien, la frecuencia acumulada relativa expresada en
+porcentaje de acuerdo con la ojiva que se quiera construir.
+Al cuadro de distribución de frecuencias se le debe agregar un intervalo de clase antes de la
+primera clase con frecuencia cero. Esto último se hace con la finalidad de tener un gráfico que
+comience en el eje de las abscisas.
+2. Se selecciona el rango con la información de la gráfica (conjunto de celdas que forman la columna fi o fR), en la barra de menú de comandos seleccionar la pestaña de Insertar, después
+presionar el botón líneas y aparece una ventana de gráficos. En este caso se selecciona línea 2D
+y la opción subtipo líneas (es la primera alternativa).

@@ -1,0 +1,101 @@
+CAPÍTULO 15 Oligopolio
+Un juego de “gallina”
+El equilibrio de Nash para el dilema del prisionero se
+denomina equilibrio de estrategia dominante, un equilibrio en el que la mejor estrategia de cada jugador consiste en engañar (confesar) sin importar la estrategia del
+otro jugador. No todos los juegos tienen este equilibrio
+y uno que no lo tiene es un juego llamado “gallina”.
+En una versión gráfica e inquietante de este juego,
+dos automóviles corren uno hacia el otro. El primer
+conductor en desviarse y evitar el choque es un “gallina”.
+Las recompensas son una enorme pérdida para ambos
+si ninguno es “gallina”, ninguna pérdida para el que es
+gallina y una ganancia para el que se mantiene firme.
+Si el jugador 1 es gallina, la mejor estrategia del jugador 2 es mantenerse firme, y si el jugador 1 se mantiene
+firme, la mejor estrategia del jugador 2 es ser gallina.
+En una versión económica de este juego, suponga
+que el proceso de I y D gracias al cual se crea una nueva
+tecnología para fabricar pañales desechables genera información que no puede mantenerse en secreto ni patentarse, de modo que ambas empresas se benefician de
+la I y D de cualquiera de las dos. En este caso, la gallina
+es la empresa que sí realiza I y D.
+La tabla 15.4 ilustra una matriz de recompensas de
+un juego de gallinas de I y D entre Kimberly-Clark y
+Procter & Gamble. Cada empresa tiene dos estrategias:
+realizar I y D (y ser “gallina”) o no realizarla (y mantenerse firme).
+Si ninguna de las empresas es “gallina” no hay I y D,
+y cada empresa obtiene una utilidad adicional nula. Si
+cada empresa realiza I y D (ambas son “gallinas”), cada
+una obtiene 5 millones de dólares (las utilidades procedentes de la nueva tecnología menos el costo de la investigación). Si una de las empresas realiza I y D, las recompensas son de 1 millón de dólares para la gallina y de
+10 millones de dólares para la que se mantiene firme.
+Al enfrentarse con la matriz de recompensas de la
+tabla 15.4, las dos empresas calculan sus mejores estrategias. A Kimberly-Clark le va mejor al hacer I y D si
+Procter & Gamble no la realiza. A Procter & Gamble le
+va mejor al hacer I y D si Kimberly-Clark no la realiza.
+Hay dos resultados de equilibrio: una empresa realiza
+la I y D, pero no podemos predecir cuál de ellas será.
+Usted puede ver que no es un equilibrio de Nash,
+ya que si ninguna empresa realiza la I y D a una de ellas
+le iría mejor si se decidiera a hacerla. También puede ver
+que no es un equilibrio de Nash si ambas empresas realizan la I y D, porque entonces a una le iría mejor al
+no realizarla.
+Las empresas podrían lanzar una moneda al aire o usar
+algún otro mecanismo al azar para tomar una decisión
+en este juego. En algunas circunstancias, una estrategia
+de este tipo (denominada estrategia mixta) es realmente
+mejor para ambas empresas que elegir cualquiera de las
+estrategias que hemos considerado.
+TABLA 15.4
+Un juego de gallinas de I y D
+Estrategias de Procter & Gamble
+Con I y D
+Sin I y D
+5 millones
+de dólares
+10 millones
+de dólares
+Con I y D
+5 millones
+de dólares
+1 millones
+de dólares
+Estrategias
+de KimberlyClark
+1 millones
+de dólares
+0 millones
+de dólares
+Sin I y D
+10 millones
+de dólares
+0 millones
+de dólares
+Si ambas empresas realizan I y D, sus recompensas son las
+que se muestran en el cuadro superior izquierdo. Si
+ninguna empresa realiza I y D, sus recompensas son las
+que se presentan en el cuadro inferior derecho. Cuando
+una empresa realiza I y D y la otra no, sus recompensas
+son las de los cuadros superior derecho e inferior
+izquierdo. El triángulo rojo muestra las recompensas de
+Procter & Gamble y el azul presenta las de Kimberly-Clark.
+El equilibrio para este juego de gallinas de la I y D es que
+una sola empresa realice I y D. No es posible decir cuál de
+las empresas la realizará y cuál no.
+Preguntas de repaso ◆
+1 ¿Cuáles son las características que todos los juegos
+tienen en común?
+2 Describa el juego del dilema de los prisioneros
+y explique por qué el equilibrio de Nash ofrece
+un mal resultado para ambos jugadores.
+3 ¿Por qué un convenio de colusión para restringir
+la producción y aumentar el precio crea un juego
+como el dilema de los prisioneros?
+4 ¿Qué genera un incentivo para que las empresas
+en un convenio de colusión hagan trampa y
+aumenten la producción?
+5 ¿Cuál es la estrategia de equilibrio para cada empresa en un dilema de duopolistas y por qué las
+empresas no logran tener éxito al coludirse para
+aumentar el precio y las utilidades?
+6 Describa dos estructuras de recompensas para
+un juego de I y D y compare el dilema de los
+prisioneros con el juego de gallinas
+Trabaje en el plan de estudio 15.3 y
+obtenga retroalimentación al instante.

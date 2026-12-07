@@ -1,0 +1,133 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+Casa
+Schadek
+Bowyer
+Diferencia, d
+(d 
+)
+(d 
+)2
+d
+d
+2.4
+5.76
+2.4
+5.76
+0.6
+0.36
+5
+9.6
+92.16
+1.6
+2.56
+0.6
+0.36
+174.40
+sd  C
+n  1
+ C
+d  ©d
+n  46
+10  4.60
+©(d  d)2
+174.4
+10  1  4.402
+Con la fórmula (11-9), el valor del estadístico de prueba es 3.305, determinado por
+t 
+d
+sd1n 
+4.6
+4.402110 
+4.6
+1.3920  3.305
+Como el valor calculado de t se encuentra en la región de rechazo, se rechaza la hipótesis nula.
+La distribución de las diferencias de la población no tiene una media de 0. Se concluye que hay
+una diferencia entre los avalúos medios de las casas. La diferencia mayor de $12 000 es en la
+casa 3. Quizás éste sería un buen lugar para iniciar una revisión más detallada.
+Para determinar el valor p, consulte el apéndice B.2 y la sección de una prueba de dos
+colas. Busque en la fila con 9 grados de libertad y encuentre los valores de t que se aproximen
+al valor calculado. Para un nivel de significancia de 0.01, el valor de t es 3.250. El valor calculado es mayor, pero menor que el valor de 4.781 que corresponde al nivel de significancia de
+0.001. De aquí, el valor p es menor que 0.01. Esta información se resalta en la tabla 11-2.
+TABLA 11-2 Parte de la distribución t del apéndice B.2
+Intervalos de confianza
+80%
+90%
+95%
+98%
+99%
+99.9%
+Nivel de significancia de una prueba de una cola
+gl
+0.10
+0.05
+0.025
+0.01
+0.005
+0.0005
+Nivel de significancia de una prueba de dos colas
+0.20
+0.10
+0.05
+0.02
+0.01
+0.001
+3.078
+6.314
+12.706
+31.821
+63.657
+636.619
+1.886
+2.920
+4.303
+6.965
+9.925
+31.599
+1.638
+2.353
+3.182
+4.541
+5.841
+12.924
+1.533
+2.132
+2.776
+3.747
+4.604
+8.610
+1.476
+2.015
+2.571
+3.365
+4.032
+6.869
+1.440
+1.943
+2.447
+3.143
+3.707
+5.959
+1.415
+1.895
+2.365
+2.998
+3.499
+5.408
+1.397
+1.860
+2.306
+2.896
+3.355
+5.041
+1.383
+1.833
+2.262
+2.821
+3.250
+4.781
+1.372
+1.812
+2.228
+2.764
+3.169
+4.587

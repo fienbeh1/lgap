@@ -1,0 +1,106 @@
+130 Administración de proyectos
+P06
+Los resultados intermedios y fi nales se entregarán en medios electrónicos y en papel, fi rmados por ambas partes, una vez aprobados.
+Cliente y proveedor
+Alta
+P07
+Toda la información del proyecto es estrictamente confi dencial sin
+límite de tiempo y sólo el cliente tienen autoridad para comunicar su
+contenido.
+Cliente
+Alta
+Cliente
+Alta
+P08
+Los retrasos mayores a dos semanas respecto del cronograma
+causarán penalización a la fi rma consultora si los mismos no tienen
+como causa problemas o incumplimientos del cliente (lo especifi ca
+el contrato).
+…
+…
+…
+…
+Matriz de rastreo de objetivos de negocio vs. requisitos de productos/servicios. Este proyecto no está orientado al
+objetivo B01.
+ID
+B04
+B05.1
+B05.2
+B05.3
+F01
+Ventas
+X
+x
+x
+F02
+Cuentas por cobrar
+x
+x
+x
+F03
+Compras
+X
+X
+X
+F04
+Cuentas por pagar
+X
+X
+X
+F05
+Inventarios
+X
+X
+X
+F06
+Producción
+X
+X
+X
+F07
+Bancos
+X
+x
+x
+N01
+Interfaz con un sistema de recursos humanos
+X
+X
+X
+N02
+Que corra en el hardware existente, salvo que se requiera ampliación de
+memoria RAM o de disco duro
+X
+N03
+Que el software corra en servidores Windows
+X
+N04
+Que el software corra en servidores de bases de datos abiertos
+X
+N05
+Interfaz con un sistema de información que toma datos de MS Excel®
+para elaborar los reportes fi nancieros
+x
+N06
+Que a los usuarios no le tome más de una semana (medio tiempo)
+aprender a operar el software
+x
+x
+N07
+Que el cliente pueda realizar modifi caciones para adaptarse a cualquier
+cambio
+x
+x
+N08
+Que las bases de datos se puedan poblar inicialmente mediante conversión automática, sin captura
+x
+N09
+Que el actual administrador de sistemas pueda encargarse de la operación y mantenimiento. Se le deberá entrenar y hacer entrega de los
+respectivos manuales.
+X
+X
+X
+N10
+El sistema deberá permitir la autentifi cación y el control de accesos restringidos a operaciones por tipos de usuarios
+X
+X

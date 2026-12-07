@@ -1,0 +1,67 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Comandos de software
+2. Los comandos de Minitab para el resumen descriptivo de la
+página 84 son los siguientes:
+1. Los comandos de Excel de estadística descriptiva de la
+página 69 son los siguientes:
+a)
+Recupere el archivo de datos de Applewood del sitio web
+del libro: www.mhhe.com/lind15e.
+b)
+De la barra de menú, seleccione Data y, en seguida,
+Data Analysis. Seleccione Descriptive Statistics y haga
+clic en OK.
+c)
+En Input Range, escriba C1:C181, indique que los datos
+se agrupan por columna y que las etiquetas se encuentran en la primera fila. Haga clic en Output Range, indique que la salida debe incluirse en G1 (o en cualquier
+lugar que desee), haga clic en Summary statistics y
+luego en OK.
+d)
+Después de que obtenga los resultados, verifique dos
+veces la cuenta en la salida para cerciorarse de que contiene la cantidad correcta de elementos.
+a)
+Recupere los datos de Applewood del sitio web del libro:
+www.mhhe.com/lind15e.
+b)
+Seleccione Stat, Basic Statistics y, en seguida, Display
+Descriptive Statistics. En el cuadro de diálogo seleccione Profit como variable y haga clic en OK.
+Capítulo 3
+Respuestas a las autoevaluaciones
+3-2
+a) $237, calculado de la siguiente manera:
+X  ©X
+3-1
+1. a)
+(95 
+ $400)  (126 
+ $200)  (79 
+ $100)
+n
+95  126  79
+ $237.00
+X
+$267 100
+$66 775
+b)
+b) La ganancia por traje es de $12, que se determina
+mediante la operación $237  costo de $200 
+$25 de comisión. La ganancia total que generaron
+los 300 trajes es de $3 600, la cual se calcula multiplicando 300 
+ $12.
+3-3
+1. a) $878
+b) 3, 3
+2. a) 7, que se calcula mediante la operación
+(6  8)/2  7
+b) 3, 3
+c) 0
+c) Estadístico, pues se trata de un valor muestral.
+d) $66 775. La media de la muestra constituye nuestra mejor aproximación de la media poblacional.
+  ©X
+2. a)
+N
+  498
+ 83
+b)
+c) Parámetro, porque se calculó empleando todos los
+valores de la población.

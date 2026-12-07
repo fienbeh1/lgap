@@ -1,0 +1,104 @@
+Capítulo 8 Pruebas de hipótesis
+para un ascenso. El subsecretario reúne un comité especial para evaluar la capacidad de ascenso. Este comité
+hace entrevistas a fondo con 150 empleados y estima
+que, a su juicio, solo 70% de la muestra está calificado
+para tal ascenso. El subsecretario desea probar, con un
+nivel de significancia de 0.05, la hipótesis de que 80%
+de los empleados es apto para el ascenso.
+El profesor del curso tiene la hipótesis de que la calificación media de las mujeres es más alta que la de los hombres, y para ello utiliza un nivel de significancia de 0.01.
+20. Una secretaría de Estado quiere probar si la sensibilidad
+del empleado con los ciudadanos después de tomar un
+nuevo programa de capacitación es significativamente
+mayor que la adquirida con el programa anterior. Los resultados de ambos programas son los siguientes:
+13. Solucione el problema 1 con el estadístico p.
+14. Solucione el problema 8 con el estadístico p.
+Desviación
+Sensibilidad
+15. Solucione el problema 10 con el estadístico p.
+estándar
+Número de
+media
+después del
+programa (%)
+Programa
+muestreado
+de la
+sensibilidad
+empleados
+observados
+16. Transportes del Norte tiene dos rutas de entrega de mercancías de Chiapas a Monterrey. La ruta que va por la
+ciudad de Querétaro emplea, según una muestra de 100
+camiones, 17.1 horas con una desviación estándar de
+5.2 horas, mientras que la ruta por Guadalajara muestreada con 75 camiones emplea en promedio 19.3 horas
+y una desviación estándar de 4.4 horas. Pruebe la hipótesis de que la ruta de Querétaro requiere menos horas de
+transportación, con un nivel de significancia de 0.05.
+(%)
+Nuevo
+programa
+Programa
+anterior
+El nivel de significancia con que se quiere probar la hipótesis acerca de la sensibilidad es de 0.05.
+17. Una universidad prueba un programa de posgrado en dos
+de sus campus. El director del programa considera que a
+pesar de las diferencias con que se trata el posgrado en
+cada campus, no hay oposiciones entre ellos y los egresados obtienen la misma preparación académica. El campus 1 aplica una prueba de competencia a 45 de sus
+egresados; el promedio fue de 81 puntos, con una desviación estándar de 13.5 puntos. El campus 2 aplica la
+misma prueba a 40 egresados; el promedio fue de 83
+puntos y una desviación estándar de 9.5. Si se quiere
+probar la hipótesis del director del programa a un nivel de
+significancia de 0.01, ¿tendrá este la razón?
+21. La compañía de perfumes Avon quiere lanzar en el mercado mexicano un nuevo perfume para mujeres jóvenes y
+adultas. Se realiza una prueba de fragancia en 100 mujeres jóvenes y 28 de ellas respondió que esta les agradaba. Se realizó la misma prueba con 200 mujeres adultas,
+y 85 de ellas respondieron que la fragancia les gustaba.
+La compañía quiere probar a un nivel de 0.05 que la
+proporción de mujeres jóvenes y adultas es la misma en
+cuanto al gusto por esta fragancia. ¿La compañía está en
+lo correcto?
+22. Una compañía que vende aluminio prueba dos máquinas
+de corte. La máquina Acme especifica en su catálogo
+menos errores en el corte que una máquina de marca
+Mexcort. Se prueban ambas cortadoras de aluminio. Una
+muestra de 200 piezas cortadas con la máquina Acme
+produjo 28 piezas defectuosas, mientras que la máquina
+Mexcort produjo solo 18 piezas defectuosas en una muestra de 100 cortes. En un nivel de significancia de 0.10,
+¿la proporción de cortes con error es menor con la máquina Acme?
+18. En una cafetería de comida rápida, una máquina automática vende café en tazas de papel reciclado. Una muestra
+de 15 tazas da una media de 153 ml con una varianza de
+35 ml. El encargado observa que las tazas no se llenan
+correctamente y realiza un ajuste a la máquina. Después
+toma una muestra de 10 tazas, cuyo promedio fue de
+171 ml y una varianza de 39 ml. ¿Se puede suponer con
+este ajuste, con un nivel de significancia de 0.05, que la
+máquina entrega más café a los clientes?
+19. Las calificaciones de un examen de Estadística en una
+universidad pública mixta fueron las siguientes:
+23. El encargado de adquisiciones de una tienda de trajes y
+camisas desea probar si las camisas de importación de
+manga 33 en realidad satisfacen esa especificación en
+promedio. Se toma una muestra aleatoria 100 camisas
+del último pedido, el encargado de adquisiciones fija
+a 5 0.05. Los estadísticos de la muestra X 5 34 son
+pulgadas, con desviación estándar de 2 pulgadas. Es
+cierta la sospecha del encargado de adquisiciones.
+Hombres
+Mujeres
+7.2
+8.0
+6.9
+6.8
+9.7
+9.0
+6.7
+7.7
+24. El gerente de una fundidora de cajas de transmisión automática para camiones desea comprobar el peso de estas, las mismas no deben pesar más 105 kg. Él decide
+tomar una muestra aleatoria de 20 cajas de la fundición
+del día anterior, encontrando los siguientes estadísticos:
+el peso promedio es de 107 kg, con una desviación estándar de 0.1 kg. El gerente decide realizar una prueba
+de hipótesis para saber si el peso de las cajas es el ade8.4
+8.2
+7.7
+7.9
+7.9
+7.7
+8.0
+7.7

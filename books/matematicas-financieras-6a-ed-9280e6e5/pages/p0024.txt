@@ -1,0 +1,103 @@
+10.
+
+4(5.3)(11)
+11.
++
+−
+923 521
+537 824
+12.
+
+
+(21)(45)(73)
+(18)(14)
+3.6
+(0.006)(2.5)
+13.
+−
++
+(43)(15)(7)
+(34)(12)(5)
+(13)2
+(13 114)(4610)
+(2100)(4.6)
+14.
+
+9.52
+
+15.
++
+−
+−
+(132)
+(150)
+(200)(13)
+(1050)
+(11.6)(14)
+0.7
+1.5
+1.10
+16.
+{
+}
+(
+)
+−
+−
+−
+⎡⎣⎢
+⎤⎦⎥
+26 75
+3 10
+2 13
+5.5
+17.
+{
+}
+(
+)
++
++
+−
++
+⎡⎣⎢
+⎤⎦⎥
+34 42
+30 51.6
+2.34 64
+81.3
+1.2 Notación científica
+Para
+saber
+más
+P
+s
+m
+Si desea practicar
+más, visite la
+página http://www.
+genmagic.net/mates4/
+jerarquia_opera_c.swf,
+donde podrá resolver
+ejercicios de manera
+interactiva.
+En ocasiones es necesario trabajar con números muy grandes o muy pequeños. Por
+ejemplo, considere el siguiente problema:
+(31)(17)(96)7
+El resultado de la operación anterior es un número muy grande:
+39 601 282 096 300 032.
+Si el cálculo se realiza manualmente, se tiene una operación demasiado laboriosa
+y tardada. El trabajo se simplifica si el cálculo se realiza con una calculadora; sin embargo, como el resultado, por su longitud no puede mostrarse completo en la pantalla,
+la calculadora lo presentará en notación científica:
+3.960128209  1016
+La notación científica consiste en escribir un número cualquiera en la forma:
+a  10n
+en donde a es un número mayor o igual a 1 y menor que 10 y n es un entero positivo
+o negativo.
+De lo anterior se desprende que la notación científica consiste en expresar un número cualquiera como el producto de dos números, uno de los cuales es una potencia
+entera de 10.
+Transformación de notación ordinaria a notación científica
+Considere las siguientes igualdades:
+325  (32.5) (10)  (3.25) (10) (10)  3.25  102
+1 436  (143.6) (10)  (14.36) (10) (10)  (1.436) (10) (10) (10)  1.436  103
+Preliminares

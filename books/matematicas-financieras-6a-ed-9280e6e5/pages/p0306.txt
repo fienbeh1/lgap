@@ -1,0 +1,101 @@
+Ejemplo 7.12
+Se desea obtener un monto de $20 000 mediante depósitos de $1655 cada uno, realizados al final de cada bimestre. Calcule cuántos depósitos se deben hacer si se ganan
+intereses del 15% capitalizable cada bimestre.
+Solución
+En el ejemplo anterior se despejó n de la fórmula del monto; por lo tanto,
+(20 000)
+0.15
+⎛
+⎞
+⎡
+⎤
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+⎝⎜
+⎠⎟
+⎤
++
+⎡
+F i
+log
+⎦
+⎥⎥
+⎣
+⎢⎢
+log
++
+log1.302114804
+A
+⎣
+⎦
+n
++
+=
+log1.025
+=
+=
+log(1
+)
+i
+log 1
+0.15
+⎞
++
+⎛
+⎝⎜
+⎠⎟
+n
+10.69104025 bimestres
+Desde el punto de vista teórico deberán transcurrir 10.69104025 bimestres, pero
+en la realidad este resultado no es aplicable, debido a que las capitalizaciones y los
+depósitos se realizan al final de cada bimestre, no en fracciones de bimestre. Cuando
+el número de pagos no es un número entero, se pueden llevar a cabo diferentes formas
+de ajuste.
+A continuación se verán dos alternativas.
+1ª alternativa
+Se redondea a un entero el resultado obtenido y posteriormente se ajusta la anualidad
+a dicho valor. Esto es:
+F  20 000
+i  2.5% bimestral
+n  11 bimestres (valor redondeado)
+Por lo tanto,
+(20 000)
+0.15
+⎛
+⎞
+⎝⎜
+⎠⎟
+A
+F i
+i
+(1
+)
+$1602.12
+n
+=
++
+−
+=
+=
+0.15
+⎞
++
+⎛
+⎠⎟
+−
+⎝⎜
+Se deben realizar 11 depósitos bimestrales de $1602.12 cada uno para acumular
+$20 000.
+En este caso, el redondeo se
+llevó “hacia arriba”; también
+se pudo llevar “hacia abajo”,
+esto es, 10 bimestres. Usted
+puede verificar que si n se
+hubiera tomado como 10
+bimestres, entonces
+A = $1785.18
+2ª alternativa
+Se realiza un depósito final menor un bimestre después del último depósito normal.
+En este caso, se realizan 10 depósitos bimestrales de $1655 cada uno y al final del bimestre número 11 se efectúa un depósito complementario. Para calcular el valor del
+depósito complementario se plantea una ecuación de valor:
+Anualidades vencidas, anticipadas y diferidas

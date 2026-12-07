@@ -1,0 +1,21 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+R
+Respuestas
+1. a) directa; b) inversa.
+2. a) curvilínea directa; b) curvilínea directa.
+3. En la relación lineal, la variable dependiente se incrementa en forma constante por cada incremento igual en la variable independiente. En la relación curvilínea, la variable dependiente
+no cambia con una tasa constante respecto a incrementos iguales de la variable independiente.
+4. Proceso que determina la relación entre la variable dependiente y más de una variable independiente.
+5. Fórmula que describe una relación entre la variable dependiente y una independiente.
+6. b1 5 representa la pendiente de la línea (para la población) y es el cambio esperado en Y por
+unidad de cambio en X; también se interpreta como la cantidad media que cambia Y (positiva o negativa) por una unidad de cambio en X. b0 5 intersección en Y de la línea, y representa el valor promedio de Y cuando X 5 0. ei 5 error aleatorio en Y para cada observación de
+i que ocurra; también representa la distancia Yi por debajo o por arriba de la línea.
+7.
+Y
+X
+8. Curvilínea
+9. Con base en el diagrama de dispersión, es una relación lineal.
+Y
+X
+10. a) Y 5 15.028 2 1.247x
+b) 5.052

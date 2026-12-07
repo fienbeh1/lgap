@@ -1,0 +1,46 @@
+XIV
+Contenido
+Regla especial de la multiplicación...
+Ley general de la multiplicación de probabilidades ....
+Ley especial de la multiplicación...
+Probabilidad total..
+Teorema de Bayes..
+Problemas
+Respuestas..
+Capítulo 4
+Variable aleatoria y distribuciones discretas de probabilidad.... 199
+Introducción..
+Variable aleatoria .
+Distribución de probabilidades de una variable aleatoria discreta ....
+Valor esperado en la toma de decisiones ...
+Varianza y desviación estándar de una variable aleatoria discreta..
+Distribución de probabilidad binomial..
+Cálculo de probabilidades en una distribución binomial..
+Media y desviación estándar de una distribución binomial..
+Distribución de probabilidad hipergeométrica ..
+Media y varianza de la distribución de probabilidad hipergeométrica ....
+Distribución de probabilidad de Poisson .
+Media y varianza de una distribución de probabilidad de Poisson ..
+Distribuciones discretas de probabilidad en Excel..
+Problemas
+Respuestas..
+Capítulo 5
+Distribuciones continuas de probabilidad.
+Introducción..
+Distribuciones continuas de probabilidad .
+Distribución de probabilidad uniforme..
+Varianza y desviación estándar en una distribución
+de probabilidad uniforme..
+Distribución de probabilidad exponencial.
+Media y varianza en una distribución de probabilidad exponencial.
+Distribución de probabilidad normal.
+Características de una distribución de probabilidad normal ...
+Distribución normal ...
+Distribución de probabilidad normal estándar Z..
+Construcción de una tabla de distribución de probabilidad normal
+estándar Z en Excel
+Problemas
+Respuestas..
+Capítulo 6 Muestreo y distribuciones muestrales.
+Introducción...
+Muestreo y tipos de muestreo...

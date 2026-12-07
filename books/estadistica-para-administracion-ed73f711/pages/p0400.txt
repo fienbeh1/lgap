@@ -1,0 +1,132 @@
+Capítulo 9  Análisis de correlación y regresión lineal simple
+Como se sabe, en el numerador se encuentra la variación de valores de Yi alrededor de la recta
+de regresión; en este caso la diferencia entre Yi y Y   i es igual a 1, por lo que en el numerador se
+tiene 40 como resultado de la sumatoria.
+Al sustituir valores en la ecuación se obtiene cero como resultado del coeficiente de determinación (r2 5 0), que a su vez es el resultado que se obtendrá si la línea de regresión es horizontal.
+n
+(
+)
+ˆ
+∑
+Y
+Y
+i
+i
+i
+5 2
+5 2 5
+r
+5 2
+n
+(
+)
+∑
+Y
+Y
+i
+i
+En esta posición la recta es un pésimo estimador, ya que su pendiente es cero, lo cual permite
+afirmar que cuando el coeficiente de determinación es igual a cero no hay correlación entre las
+variables.
+Primera alternativa
+•
+r2 mide el porcentaje de variación de la variable y que se puede explicar con el modelo de regresión.
+•
+Sus valores van de 0 a 1.
+Segunda alternativa
+•
+r2 mide el porcentaje de variación de la variable y que se puede explicar con el modelo de regresión. Sus valores van de 0 a 1.
+•
+Si se relacionan ventas de un artículo con comerciales por radio, si r2 00.925, se interpreta que
+el 92.5% de las ventas, este es un buen modelo.
+Método abreviado para calcular el coeficiente de determinación
+de la muestra
+Con la ecuación (9.17) se obtiene el método abreviado que permite calcular el coeficiente de determinación entre dos variables:
+n
+n
+∑
+∑
+a
+Y
+b
+XY
+nY
+i
+i
+i
+i
+i
+n
+(9.17)
+r
+∑
+Y
+nY
+i
+i
+La figura 9.26 muestra el cálculo del coeficiente de determinación empleando la ecuación 9.17
+para el problema de la antigüedad de las patrullas y los gastos anuales de reparación.
+Núm.
+Años (X )
+Gastos (Y )
+XY
+X 2
+Y 2
+Total
+10 569
+8 500
+9 760
+7 458
+9 206
+6 967
+5 449
+4 053
+61 962
+63 414
+42 500
+48 800
+29 832
+36 824
+20 901
+16 347
+8 106
+266 724
+111 703 761
+72 250 000
+95 257 600
+55 621 764
+84 750 436
+48 539 089
+29 691 601
+16 426 809
+514 241 060
+n 5 8
+y 5 7745.25
+y 2 5 59988897.6
+x 5 4
+b 5 1573
+a 5 1453.25
+n
+n
+n
+∑
+∑
+a
+Y
+b
+XY
+nY
+i
+i
+i
+i
+i
+0.86490103
+r
+r
+∑
+Y
+nY
+i
+i
+F   Figura 9.26  Cálculo del coeficiente de determinación de muestra.

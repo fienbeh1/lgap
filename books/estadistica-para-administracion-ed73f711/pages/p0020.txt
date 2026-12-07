@@ -1,0 +1,39 @@
+Capítulo 1 Estadística descriptiva Parte 1
+ro de facturas expedidas en el mes por una cafetería, el número de clientes potenciales en las
+ventas por internet, el número de puestos en una empresa, el número de habitantes en edad de
+votar en el Oro, Estado de México, el número de rutas del metrobús (transporte colectivo) en
+la Ciudad de México, etcétera.
+Variables continuas. Son aquellas que pueden tomar cualquier valor numérico, es decir, un
+valor entero o fraccionario en un intervalo previamente especificado; por lo regular, el resultado se obtiene de medir. Por ejemplo, la variable volumen (en litros), la variable temperatura
+(grados centígrados), la variable tiempo en una investigación podría medirse en intervalos de
+horas, o en horas y minutos, o bien, en horas, minutos y segundos, según sea el requerimiento
+de la misma. La variable distancia en una investigación podría medirse en intervalos de kilómetros, o en metros y centímetros, o bien, en centímetros y milímetros de acuerdo con los requerimientos.
+Variables cualitativas o no métricas. Miden y especifican las cualidades en los individuos, lugares o cosas a partir de su descripción con palabras. Por ejemplo, la variable idioma (español,
+inglés, francés, portugués, etcétera) la variable calidad de un servicio (muy bueno, bueno, regular, malo, muy malo), la variable estatus social (alto, medio, bajo); la variable género (hombre,
+mujer); la variable religión (católico, cristiano, protestante, etc.), la variable color de ojos (azul,
+negros, cafés, verdes, grises) entre otros. A su vez, las variables cualitativas se subclasifican en
+nominales y ordinales.
+Variables nominales. Son variables no métricas, las cuales se usan para describir una característica que no puede cuantificarse numéricamente (no emplean instrumento de medición); por
+ejemplo, para identificar el género de las personas en un grupo indígena, el nombre de una
+persona, su religión, profesión, idioma, registro federal de causantes (RFC), clave única de
+registro de población (CURP), estudios y perfil profesional; características demográficas, la
+matrícula o cuenta de un estudiante, el símbolo numérico de la camiseta de los jugadores de un
+equipo, las placas de un automóvil, etcétera. A estas variables, en ocasiones, se les asignan
+símbolos de los alfabetos, numéricos, alfanumérico (numerales) de acuerdo con una regla específica. Estos números solo se emplean para diferenciar a los distintos objetos o categorías.
+Así, la variable género se clasifica mediante dos categorías: 1, para las mujeres; y 2, para los
+hombres. De esta manera, en una investigación todos los individuos 1 serán mujeres y los 2
+serán hombres. Con respecto a la variable calidad de un servicio, si este se clasifica en cinco
+categorías, obtendríamos: 1 para muy bueno, 2 para bueno, 3 para regular, 4 para malo y 5
+para muy malo; el RFC de una persona ROCA0910997P5, el número de cuenta (4150860902),
+una placa de un automóvil (YK-13-47). Esta forma de numeración en las variables nominales
+no permite realizar ninguna operación aritmética o algebraica; reiteramos, solo sirve para
+identificar o nombrar.
+Variables ordinales. Son variables no métricas que permiten describir la característica de un
+individuo, lugar u objeto, a partir de realizar una diferencia, en diversas categorías establecidas en orden de supremacía o de acuerdo con un criterio jerárquico. La diferencia que se establece entre las diferentes categorías ordinales no tiene un significado cuantitativo, solo indican
+que una situación es mejor que otra, pero nunca cuantifican (la valuación es subjetiva). Por
+ejemplo, nivel de estudios de una persona primaria, secundaria, bachillerato, licenciatura,
+maestría, doctorado; la evaluación docente en una universidad por los alumnos puede medirse como: malo, regular, bueno, muy bueno, excelente; la evaluación que un viajero puede realizar acerca del servicio en un aeropuerto; si el servicio fue: malo, regular, bueno y muy bueno.
+La evaluación realizada por el alumno o el cliente es subjetiva porque la variable mide diversas
+categorías que han sido establecidas de acuerdo con un criterio, pero entre ellas no puede establecerse una cuantificación numérica.
+En el momento operacional de una variable nominal, ordinal, de intervalos o de razón, en su
+representación gráfica puede utilizarse como una variable discreta o continua, y en el momento de su análisis puede ser dependiente o independiente.

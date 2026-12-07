@@ -1,0 +1,47 @@
+Ejercicios del capítulo
+22. El editor de una revista deportiva piensa ofrecer a los nuevos suscriptores uno de tres regalos: una
+sudadera, una taza o un par de aretes, todos ellos con el logotipo de su equipo favorito. En una
+muestra de 500 suscriptores nuevos, el número seleccionado de regalos aparece en la siguiente
+tabla. Con un nivel de significancia de 0.05, ¿existe una preferencia por los regalos o es posible
+concluir que esta preferencia es igual?
+Regalo
+Frecuencia
+Sudadera
+Taza
+Aretes
+23. En un mercado hay tres estaciones de televisión comerciales, cada una con su propio noticiero de
+6:00 a 6:30 p.m. De acuerdo con el reporte de un periódico local matutino, una muestra aleatoria
+de 150 televidentes reveló que anoche 53 vieron las noticias en WNAE (canal 5), 64 en WRRN
+(canal 11) y 33 en WSPD (canal 13). Con un nivel de significancia de 0.05, ¿hay una diferencia entre
+las proporciones de televidentes que ven los tres canales?
+24. Hay cuatro entradas en el Government Center Building, en el centro de Filadelfia. Al supervisor de
+mantenimiento del edificio le gustaría saber si las entradas se utilizan por igual. Para investigar
+esto, observó a 400 personas que entraron al edificio. El número de personas por cada entrada
+aparece en la siguiente tabla. Con un nivel de significancia de 0.01, ¿hay una diferencia entre el
+empleo de las cuatro entradas?
+Entrada
+Frecuencia
+Main Street
+Broad Street
+Cherry Street
+Walnut Street
+Total
+25. El propietario de un negocio de ventas por catálogo quiere comparar sus ventas con la distribución geográfica de la población. De acuerdo con el United States Bureau of the Census, 21% de
+la población vive en el noreste, 24% en el medio oeste, 35% en el sur y 20% en el oeste. El desglose de una muestra de 400 pedidos seleccionados de manera aleatoria de los envíos del mes
+pasado aparece en la siguiente tabla. Con un nivel de significancia de 0.01, ¿la población refleja la
+distribución de los pedidos?
+Región
+Frecuencia
+Noreste
+Medio oeste
+Sur
+Oeste
+Total
+26. Banner Mattress and Furniture quiere estudiar el número de solicitudes de crédito que recibió por
+día durante los últimos 300 días. La información aparece a continuación.
+Número de
+solicitudes
+Frecuencia
+de crédito
+(número de días)
+5 o más

@@ -1,0 +1,38 @@
+Métodos de trabajo 49
+3. Estudio económico Para efectuar el llamado por estos autores estudio económico,
+necesitamos estimar volumen de producción, precio de venta, costos variables y
+costos fijos, lo que nos permitirá conocer los ingresos y egresos del proyecto a desarrollar.
+Luego podemos calcular el capital de trabajo necesario por medio del método
+del déficit acumulado máximo, considerado el más preciso entre otros disponibles. Si el proyecto no contempla el estudio del capital necesario para financiar los
+desfases de caja durante su operación, probablemente fracase. Este método está
+basado en la estimación del máximo déficit que se produce en el tiempo entre los
+egresos y los ingresos previstos, debido por ejemplo a estacionalidades. Por otro
+lado, podemos obtener la proyección del flujo de efectivo por medio de las condiciones de financiamiento y las tablas de amortizaciones.
+Los estados financieros están constituidos por los activos y pasivos, el capital,
+los estados de resultados y las razones financieras. Finalmente, las proyecciones
+financieras nos permiten saber cómo se comportarán los ingresos y egresos, el financiamiento y las amortizaciones.
+De manera similar a los estudios previos, a estas alturas podemos ya percibir si
+con los datos aquí trabajados es sensato continuar con el proyecto desde el punto
+de vista económico, más aun si los estudios previos nos indicaban ya una precaria
+factibilidad del esfuerzo desde los puntos de vista de mercado y técnico.
+Tema
+Subtemas
+4. Estudio fi nanciero
+4.1. Determinación de la TREMA
+4.2. Valor presente neto
+4.3. Tasa interna de retorno
+4.4. Punto de equilibrio
+4.5. Periodo de recuperación
+Tabla 2.10 Estudio fi nanciero
+4. Estudio financiero. A partir de los datos obtenidos en el estudio técnico se puede
+realizar el análisis financiero del proyecto. Este estudio, según nos proponen los
+autores, incluye determinar diversos indicadores que nos permitirán evaluar el proyecto, como son la tasa de rentabilidad esperada mínima aceptable (TREMA), la cual
+nos dice si la inversión que nos ocupa es más interesante que una tasa de interés
+seleccionada y que la inflación; el valor presente neto (VPN), que nos ayuda a comparar flujos de efectivo a futuro y determinar cuál es el que proporciona el mejor
+retorno a nuestra inversión; la tasa interna de retorno (TIR), que es una medida del
+rendimiento de un flujo de efectivo por periodo; el punto de equilibrio económico
+(PEE), que nos indica en qué momento los ingresos del proyecto serán iguales a sus
+costos; el periodo de recuperación de la inversión (PRI), cuya finalidad es establecer
+en qué tiempo se recuperará el monto invertido en el proyecto.
+El estudio financiero suele ser determinante. Si los números no dan los valores
+deseados, el proyecto no camina.

@@ -1,0 +1,40 @@
+Planifi cación del proyecto 95
+4.1.2 Roles principales en los procesos
+ROL
+Administrador del proyecto
+Realizar los estudios necesarios y redactar la documentación de los requisitos, el
+Enunciado del alcance y la EDT en diálogo con el equipo que realizará el trabajo
+y con el cliente. Consultar la opinión del patrocinador.
+Equipo de trabajo
+Participar con el administrador del proyecto aportando ideas. Recolectar requisitos, analizarlos y documentarlos.
+Cliente o destinatario
+Proveer información y dar el visto bueno a los documentos producidos.
+Patrocinador
+Mantenerse atento al desarrollo de la planifi cación del proyecto, y dar el visto
+bueno a los documentos generados.
+Tabla 4.1 Roles y responsabilidades en los procesos de planifi cación del alcance
+4.1.3 Procesos de recolección de requisitos, defi nición del alcance
+y creación de la EDT
+En el anexo del libro el lector podrá encontrar el procedimiento de planifi cación de un
+proyecto. Se le aconseja consultar la parte correspondiente al alcance.
+En el contexto de la planifi cación del proyecto, la administración del alcance consta
+de los procesos de recolección de requisitos, defi nición del alcance y creación de la EDT.
+Durante estos procesos se abre un espacio de refl exión sobre el tamaño del proyecto. Se
+entiende por tamaño el trabajo necesario para sacar adelante el proyecto y obtener los
+productos establecidos con anterioridad, por lo que en gran medida esta fase de la planifi cación trata sobre la forma en que se trabajará el proyecto y la defi nición de la estrategia
+metodológica que deberá ofrecer las mayores probabilidades de éxito.
+Adicionalmente, durante la defi nición del alcance se puede realizar una estimación
+preliminar sobre el equipo de trabajo necesario y su organización, así como sobre los
+tiempos, costos y riesgos del esfuerzo por emprender, de tal manera que obtendríamos ya
+en esta fase temprana de la planifi cación un embrión de plan del proyecto.
+Una vez defi nida la metodología a seguir, se trabaja la EDT, lo cual nos permite desglosar a detalle las tareas a realizar durante el proyecto para entenderlas mejor y darles un
+adecuado seguimiento durante la fase de ejecución.
+4.1.3.1 Recolección de requisitos
+Los requisitos (también conocidos como requerimientos) de un proyecto deben ser defi nidos y documentados. Éstos nos permiten especifi car las necesidades y expectativas de los
+involucrados que deben ser cumplidas. Es importante incluir tanto los requisitos de los productos a desarrollar como los del proyecto mismo. Los primeros se refi eren, por ejemplo,
+a las capacidades y características de los entregables: funciones, aspecto físico, desempeño, facilidad de uso, etc. Los segundos remiten a requisitos del negocio, restricciones de
+cronograma de entregas, requisitos de administración del proyecto, etcétera.
+Para desarrollar los requisitos, primero se analiza la información contenida en el Acta
+del proyecto y se identifi ca quiénes son los involucrados. Luego se le solicitan los requisitos a los involucrados: clientes, usuarios, etc. En algunos casos también se deben revisar
+los mejores productos similares a los que se desarrollarán durante el proyecto (benchmark)
+o utilizar un modelo de referencia. Las técnicas más empleadas para obtener requisitos

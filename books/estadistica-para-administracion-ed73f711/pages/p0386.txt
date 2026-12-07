@@ -1,0 +1,44 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+donde:
+b 5 pendiente de la línea de estimación de mejor ajuste.
+x 5 valores de la variable independiente.
+y 5 valores de la variable dependiente.
+x 5 media de los valores de la variable independiente.
+y 5 media de los valores de la variable dependiente.
+n 5 número de parejas (x, y).
+Si ya se conoce el valor de la pendiente (b), el siguiente paso es calcular el valor de la ordenada al
+origen (a):
+a 5 y 2 bx
+(9.6)
+donde:
+a 5 ordenada al origen en Y.
+b 5 pendiente de la línea recta.
+x 5 media de los valores de la variable independiente.
+y 5 media de los valores de la variable dependiente.
+Al conocer el valor de la pendiente y la ordenada al origen, se puede obtener la ecuación de la
+línea del mejor ajuste.
+Ejemplo de regresión con el método de mínimos cuadrados
+El cabildo de Los Cabos está por discutir y, en su caso, aprobar un nuevo presupuesto para contribuir al combate de la delincuencia, así como disminuir la contaminación derivada del desarrollo
+turístico e inmobiliario, por lo que trata de determinar la relación que existe entre la antigüedad
+de las patrullas y los gastos (en pesos anuales) para su reparación, con la finalidad de distribuir el
+gasto de manera equitativa. Las estadísticas indican que es posible construir un modelo de regresión que permita predecir el gasto de reparación en función de la antigüedad de las patrullas del
+municipio.
+Con la información proporcionada en el cuadro 9.11 pueden realizarse los pasos siguientes
+para intentar construir un modelo.
+a) Construir un diagrama de dispersión para verificar si existe una relación lineal entre estas variables.
+b) Si existe la relación, encontrar la ecuación de la línea del mejor ajuste.
+c) Calcular el gasto que se espera para el año 2016 para las patrullas con seis años de antigüedad,
+con base en la información presentada.
+C
+Cuadro 9.11 Gastos anuales (2015) del gobierno de Los Cabos,
+Baja California Sur, en reparación de patrullas
+Antigüedad de las patrullas (años)
+Gastos de reparación en pesos (2015)
+10 569
+8 500
+9 760
+7 458
+9 206
+6 967
+5 449
+4 053

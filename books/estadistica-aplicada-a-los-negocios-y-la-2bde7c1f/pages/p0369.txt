@@ -1,0 +1,55 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+¿Se demostró que el ritmo de montaje aún es de 200 a la semana? No. Lo que se hizo,
+desde un punto de vista técnico, fue no desaprobar la hipótesis nula. No refutar la hipótesis de
+que la media poblacional es de 200 no es lo mismo que probar que necesariamente es verdadera. Como se sugiere en la introducción del capítulo, la conclusión es análoga a la del sistema jurídico estadounidense. Para explicarlo, suponga que se acusa a una persona de un
+crimen, pero un jurado la absuelve. Si la persona es absuelta, se concluye que no había suficiente evidencia para probar su culpabilidad. El juicio no probó que el individuo era necesariamente inocente, sino que no había suficiente evidencia para probar su culpabilidad. Eso
+evidencia las pruebas de hipótesis estadísticas cuando no se rechaza la hipótesis nula. La
+interpretación correcta consiste en que no se probó la falsedad de la hipótesis nula.
+En este caso se eligió el nivel de significancia de 0.01 antes de establecer la regla de decisión y tomar una muestra de la población. Ésta es la estrategia adecuada. El investigador debe
+establecer el nivel de significancia, pero debe determinarlo antes de reunir la evidencia de la
+muestra y no realizar cambios con base en la evidencia de ella.
+¿Cómo se confronta el procedimiento de prueba de hipótesis, recién descrito, con el procedimiento de los intervalos de confianza que se estudió en el capítulo anterior? Al realizar la
+prueba de hipótesis en la producción de escritorios, se cambiaron las unidades de escritorios
+semanales a un valor z. Después se comparó el valor calculado del estadístico de la prueba
+(1.55) con el de los valores críticos (	2.58 y 2.58). Como el valor calculado se localizó en la
+región de no rechazo de la hipótesis nula, se concluyó que la media poblacional podía ser de
+200. Por otro lado, para aplicar el enfoque del intervalo de confianza, se debía construir un
+intervalo de confianza con la fórmula (9-1) (p. 302). El intervalo iría de 197.66 a 209.34, el cual
+se calcula de la siguiente manera:
+Observe que el valor poblacional
+propuesto, 200, se encuentra en este intervalo. De ahí que la media poblacional podría ser,
+razonablemente, 200.
+Comparación de intervalos de
+confianza y pruebas de hipótesis.
+203.5  2.58(16150).
+En general, H0 se rechaza si el intervalo de confianza no incluye el valor hipotético. Si el
+intervalo de confianza incluye el valor hipotético, no se rechaza H0. Así, la región de no rechazo en una prueba de hipótesis equivale al valor poblacional propuesto en el intervalo de confianza. La diferencia fundamental entre un intervalo de confianza y la región de no rechazo en
+una prueba de hipótesis depende de que el intervalo se centre en torno al estadístico de la
+muestra, como , al intervalo de confianza o alrededor de 0, como en la prueba de hipótesis.
+X
+Heinz, un fabricante de catsup, utiliza una máquina para vaciar 16 onzas de su salsa en botellas. A
+partir de su experiencia de varios años con la
+máquina despachadora, la empresa sabe que la
+cantidad del producto en cada botella tiene una
+distribución normal con una media de 16 onzas y
+una desviación estándar de 0.15 onzas. Una
+muestra de 50 botellas llenadas durante la hora
+pasada reveló que la cantidad media por botella
+era de 16.017 onzas. ¿Sugiere la evidencia que la
+cantidad media despachada es diferente de 16
+onzas? Utilice un nivel de significancia de 0.05.
+a)
+Establezca la hipótesis nula y la hipótesis alternativa.
+b)
+¿Cuál es la probabilidad de cometer un error tipo I?
+c)
+Proporcione la fórmula del estadístico de la prueba.
+d)
+Enuncie la regla de decisión.
+e)
+Determine el valor del estadístico de la prueba.
+f )
+¿Cuál es su decisión respecto de la hipótesis nula?
+g)
+Interprete, en un enunciado, el resultado de la prueba estadística.
+Autoevaluación 10-1

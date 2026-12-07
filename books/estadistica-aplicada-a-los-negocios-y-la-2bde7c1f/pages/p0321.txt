@@ -1,0 +1,86 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Capítulo 8
+Respuestas a las autoevaluaciones
+8-1
+a) Los estudiantes seleccionados son Price, Detley y
+8-4
+Las respuestas varían. A continuación aparece una solución.
+Molter.
+b) Las respuestas varían.
+c) Saltarlo y desplazarse al siguiente número aleatorio.
+8-2
+Los estudiantes seleccionados son Berry, Francis, Kopp,
+Poteau y Swetye.
+8-3
+a) 10, que se calcula de la siguiente manera:
+Número de muestra
+5C2 
+5!
+2!(5  2)!
+b)
+Total
+37 10
+7.4
+5.8
+7.0
+5.8
+6.6
+8.6
+7.4
+4.8
+3.4
+X
+Media
+Servicio
+muestral
+Snow, Tolson
+20, 22
+Snow, Kraft
+20, 26
+Snow, Irwin
+20, 24
+Snow, Jones
+20, 28
+Tolson, Kraft
+22, 26
+Tolson, Irwin
+22, 24
+Tolson, Jones
+22, 28
+Kraft, Irwin
+26, 24
+Kraft, Jones
+26, 28
+Irwin, Jones
+24, 28
+La media de las 10 medias muestrales es 5.88.
+Frecuencia
+Media, años
+0.4116
+ 1.20
+z  31.08  31.20
+c)
+8-5
+Media
+Número
+Probabilidad
+.10
+.10
+.20
+.20
+.20
+.10
+.10
+La probabilidad de que z sea mayor que 1.20 es 0.5000
+ 0.3849  0.8849. Existe más de 88% de probabilidad
+de que la operación de llenado produzca botellas con al
+menos 31.08 onzas.
+1.00
+d ) Idénticos: la media de población, , es 24, y la media
+X
+de las medias de la muestra,
+, también es 24.
+e) Medias muestrales con rango de 21 a 27. Valores de
+la población de 20 a 28.
+f ) No normal.
+g) Sí.

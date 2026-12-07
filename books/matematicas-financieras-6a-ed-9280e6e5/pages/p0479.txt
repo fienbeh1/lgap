@@ -1,0 +1,137 @@
+Si aumentamos el valor a 13%, se tiene:
+−
+⎤
+⎡
+0.13
+−
++
+⎛
+⎞
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎝⎜
+⎠⎟
+?
+−
+483.80
+500 1
+0.13
+12.50
+=
++
+⎛
+⎞
+⎠⎟
++
+⎝⎜
+0.13
+⎞
+⎛
+⎠⎟
+⎝⎜
+⎦
+⎣
+z
+483.80
+479.852788
+Por los resultados obtenidos se ve que la tasa de rendimiento se encuentra entre 12
+y 13%. Supongamos ahora el valor 12.5%.
+−
+⎤
+⎡
+0.125
+−
++
+⎛
+⎞
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎝⎜
+⎠⎟
+?
+−
+483.80
+500 1
+0.125
+12.50
+=
++
+⎛
+⎞
+⎠⎟
++
+⎝⎜
+0.125
+⎞
+⎛
+⎝⎜
+⎠⎟
+⎦
+⎣
+z
+483.80
+483.141189
+La diferencia entre los dos valores es muy pequeña; por lo tanto, la tasa de rendimiento está muy cerca del 12.5% anual. Tomando como valor el 12.4%, se tiene:
+−
+⎡
+⎤
+0.124
+−
++
+⎛
+⎞
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎝⎜
+⎠⎟
+?
+−
+483.80
+500 1
+0.124
+12.50
+=
++
+⎛
+⎞
+⎠⎟
++
+⎝⎜
+0.124
+⎞
+⎛
+⎝⎜
+⎠⎟
+⎣
+⎦
+483.80
+483.80
+Entonces, la tasa de rendimiento es del 12.4% anual capitalizable cada trimestre. ■
+Es posible calcular una tasa de rendimiento aproximada utilizando la siguiente fórmula, la cual se proporciona sin demostración:
++
+r
+I n
+F
+PM
+2 ( )( )
+(10.2)
+[
+]
+(
+)
+=
++
+−
+n F
+PM
+Donde:
+r r es la tasa de rendimiento por período de capitalización,
+r I es el interés del cupón,
+r n es el número de períodos de interés,
+r F es el valor de redención y
+r PM es el precio de mercado o valor de compra del bono.
+La fórmula anterior es bastante utilizada en la práctica, ya que permite obtener
+una tasa de rendimiento muy cercana a la verdadera tasa de rendimiento.
+Ejemplo 10.17
+Utilice la fórmula (10.2) para calcular la tasa de rendimiento del ejemplo 10.16.
+Matemáticas financieras

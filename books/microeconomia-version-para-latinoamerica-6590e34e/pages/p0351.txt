@@ -1,0 +1,89 @@
+◆ Regulación de monopolios
+El monopolio natural plantea un dilema. Al generar economías de escala produce al costo más bajo posible. No
+obstante, debido a su poder de mercado, tiene un incentivo para aumentar el precio por encima del precio competitivo y producir muy poco; así, opera en el interés
+propio del monopolista y no en el interés social.
+La regulación (las reglas que una institución gubernamental administra para influir en los precios, las
+cantidades, la entrada y otros aspectos de la actividad
+económica de una empresa o industria) es una posible
+solución a este dilema.
+Con el propósito de implementar la regulación, el
+gobierno establece instituciones que vigilan y hacen
+cumplir las reglas. Por ejemplo, la Comisión de Transporte Terrestre de Estados Unidos regula los precios de
+ferrocarriles interestatales, algunas líneas de camiones
+y autobuses, acueductos y oleoductos. Alrededor de la
+década de 1970, casi una cuarta parte de la producción
+de Estados Unidos era generada por industrias reguladas
+(mucho más que los monopolios naturales); a partir de
+entonces comenzó un proceso de desregulación.
+La desregulación es el proceso que consiste en eliminar
+la regulación de los precios, las cantidades, la entrada y
+otros aspectos de la actividad económica de una empresa o industria. Durante los últimos 30 años, en Estados
+Unidos, se ha llevado a cabo la desregulación del transporte aéreo, el servicio telefónico, el transporte interestatal en camiones, la banca y los servicios financieros.
+La televisión por cable se desreguló en 1984, se volvió
+a regular en 1992 y se desreguló de nuevo en 1996.
+La regulación es una posible solución al dilema que
+plantea el monopolio natural, aunque no es una solución
+segura. Hay dos teorías acerca de cómo funciona realmente la regulación: la teoría del interés social y la teoría
+de la captura.
+La teoría del interés social afirma que el proceso político y regulador busca incesantemente la ineficiencia,
+por lo que introduce una regulación que elimine la
+pérdida irrecuperable y asigne los recursos de manera
+eficiente.
+La teoría de la captura expresa que la regulación sirve
+al interés propio del productor, quien captura al organismo regulador, y así maximiza su económica. La regulación que beneficia al productor, pero que genera una
+pérdida irrecuperable, se adopta porque la ganancia
+del productor es grande y visible, en tanto que la de
+cada consumidor individual es pequeña e invisible.
+Ningún consumidor individual tiene un incentivo
+para oponerse a la regulación, pero el productor tiene
+un enorme incentivo para cabildear a favor de ella.
+A continuación, examinaremos la regulación eficiente que sirve al interés social y veremos por qué no es
+una tarea sencilla diseñar e implementar esa regulación.
+Regulación de monopolios
+Regulación eficiente de un monopolio
+natural
+Una empresa de televisión por cable es un monopolio natural, es decir, puede proveer un bien o servicio al mercado completo a un costo más bajo que dos o más empresas
+en competencia. Cox Communications, con sede en
+Atlanta, proporciona televisión por cable a familias
+en 20 estados. La empresa ha invertido fuertemente en
+receptores de satélite, cables y equipo de control y, por
+lo tanto, tiene grandes costos fijos. Estos costos fijos forman parte del costo total promedio de la empresa. Su
+costo total promedio disminuye a medida que aumenta
+el número de familias a las que da servicio porque el costo fijo se distribuye entre un mayor número de familias.
+Sin regulación, Cox produce la cantidad que maximiza
+las utilidades. Como ocurre con todos los monopolios
+de precio único, la cantidad que maximiza las utilidades
+es menor que la cantidad eficiente y esta subproducción
+da como resultado una pérdida irrecuperable.
+¿Cómo puede Cox ser regulada para producir la cantidad eficiente de servicio de televisión por cable? La
+respuesta es: ser regulada de tal manera que establezca
+su precio igual al costo marginal, lo que se conoce como
+la regla de fijación de precios según el costo marginal. La
+cantidad demandada a un precio igual al costo marginal
+es la cantidad eficiente, es decir, la cantidad a la que el
+beneficio marginal es igual al costo marginal.
+La figura 13.11 ilustra la regla de fijación de precios
+según el costo marginal. La curva de demanda de televisión por cable es D. La curva de costo marginal de Cox
+es CMg. La curva de costo marginal es (o se asume que es)
+horizontal a 10 dólares por familia por mes; es decir, el
+costo de suministrar a cada familia adicional un mes de
+programación de cable es de 10 dólares. El resultado
+eficiente ocurre cuando el precio se regula a 10 dólares
+por familia por mes, sirviendo a 10 millones de familias.
+Sin embargo, hay un problema: a la producción eficiente, el costo total promedio excede el costo marginal,
+así que una empresa que utiliza la regla de fijación de
+precios según el costo marginal incurre en una pérdida
+económica. Una empresa de televisión por cable a la que
+se le exige utilizar esta regla no podrá permanecer en el
+negocio por mucho tiempo. ¿Cómo puede una compañía
+cubrir sus costos y, al mismo tiempo, obedecer una regla
+de fijación de precios según el costo marginal?
+Hay dos maneras posibles de lograr que la empresa
+cubra sus costos: discriminación de precios y un precio
+en dos partes (denominado tarifa de dos partes).
+Por ejemplo, las empresas de telefonía local cobran a
+los consumidores una tarifa mensual por estar conectados
+al sistema telefónico y luego cobran un precio igual al
+costo marginal (cero) por cada llamada local. Una empresa de televisión por cable puede cobrar una tarifa de
+conexión única que cubra su costo fijo y luego cobrar
+una tarifa mensual igual al costo marginal.

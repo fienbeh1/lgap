@@ -1,0 +1,44 @@
+200 Administración de proyectos
+Criterios de terminación
+•
+El cliente o destinatario, los integrantes del equipo de trabajo y el patrocinador del proyecto están enterados
+y de acuerdo con sus contenidos.
+Se tiene un documento en forma de
+matriz con todos los integrantes del
+equipo de trabajo, internos y externos,
+y cada uno de ellos tiene asociado al
+menos un rol claramente especifi cado.
+•
+4.5.4.2 Organigrama del proyecto
+Es un diagrama de tipo jerárquico que permite establecer las relaciones de autoridad entre los integrantes de una organización, un área dentro de ella o un equipo de trabajo.
+Errores y omisiones cometidos frecuentemente
+•
+A un miembro del equipo con una
+alta responsabilidad se le da un nivel
+de autoridad bajo.
+A un integrante se le asignan dos
+jefes, o un miembro del equipo que
+tiene dos responsabilidades diferentes
+aparece sólo una vez.
+•
+Criterios de terminación
+•
+El cliente o destinatario y el patrocinador del proyecto están de acuerdo
+con él.
+Se cuenta con un documento gráfi co
+completo que especifi ca claramente,
+sin ambigüedad, quiénes son los
+miembros del equipo de trabajo y
+sus relaciones de autoridad.
+•
+4.5.4.3 Plan de administración de los recursos humanos
+Este documento permite especifi car cuándo y cómo se incorporarán los integrantes del
+equipo de trabajo del proyecto. Como ya se dijo anteriormente, está constituido por los
+siguientes elementos:
+1. Las políticas de administración de los recursos humanos.
+2. Los objetivos del plan para el proyecto.
+3. Los integrantes del equipo de trabajo, aclarando si son internos o externos, y las
+fechas de entrada y salida del proyecto.
+4. Cómo serán su contrato, jornada de trabajo y nivel salarial.
+5. Las acciones de entrenamiento que serán necesarias para que desarrolle sus tareas
+convenientemente.

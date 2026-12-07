@@ -1,0 +1,44 @@
+a) encuentre una fórmula recursiva que permita calcular Sn y
+Las fórmulas recursivas se
+vieron en el capítulo 4, “Sucesiones y series”.
+b) utilizando la fórmula obtenida, calcule el saldo después de que Alan
+realiza el quinto pago o abono.
+4.
+Julio posee un minisúper ubicado en la colonia donde vive, y el 17 de marzo le compró a Distribuidora de Vinos y Licores, S.A. varias cajas de tequila.
+Julio, ante la falta de liquidez, solicitó crédito a la distribuidora y firmó un
+pagaré con fecha de vencimiento el 6 de mayo.
+Llegado el 6 de mayo, Julio no pudo pagar y entró en moratoria. El 16 de
+mayo, por fin, liquidó su adeudo pagando un total de $76 580.67, cantidad
+que incluye intereses normales y moratorios. Si la tasa de interés fue del
+24% anual y la tasa de interés moratorio se pactó a la tasa normal más 12
+puntos porcentuales, encuentre el valor de las cajas de tequila adquiridas
+por Julio.
+5. Usted tiene $1 000 000 en este momento y desea invertirlos en una sociedad de inversión a un plazo de 91 días, la cual le paga una tasa de interés
+promedio del 7.5% anual. También ha pensado en invertir su dinero en
+dólares, ya que piensa que sería una mejor inversión. Si la inversión la
+realiza en dólares, el dinero lo enviará a Estados Unidos y será invertido
+en bonos de la Tesorería a 91 días de plazo y una tasa de interés del 4.75%
+anual.
+¿Cuál opción escogería usted suponiendo que hoy realiza la inversión
+y que hoy el dólar se cotiza en $15.43 a la compra y en $15.93 a la venta, y
+tiene un cambio promedio de medio centavo diario?
+6. Con respecto al ejercicio anterior, ¿cuál debería ser el cambio promedio
+diario del dólar para que convenga invertir en Estados Unidos, en vez de
+invertir en México?
+7. Es usual que las empresas fabricantes y los mayoristas concedan a sus
+clientes un plazo que va de 30 a 90 días para pagar los productos comprados. Si el cliente paga antes del plazo establecido, el proveedor otorga
+un descuento por pronto pago, el cual se establece, por lo general, como un
+porcentaje de la cantidad comprada.
+Las condiciones que se deben cumplir para efectuar el descuento van
+impresas en la factura y, por lo general, se especifican de la siguiente
+forma: 8/10, neto 45. Estas condiciones indican que se otorgará el 8% de
+descuento del costo de la mercancía si la factura se paga dentro de los
+10 días siguientes a la fecha de la factura. Si se paga después del décimo
+día, no se otorga descuento y el pago vence a los 45 días de la fecha de
+la factura.
+El señor Godínez fabrica utensilios de aluminio para la cocina. El día de
+hoy recibió un embarque de aluminio con un valor de $185 000. Las condiciones de pago establecidas en la factura son: 5/10, neto 30.
+Como el señor Godínez desea aprovechar el descuento por pronto
+pago, pero en este momento no tiene dinero, por lo que piensa pedir un
+préstamo en su banco. Determine si le conviene pedir el préstamo sabiendo que la tasa de interés que le cargará el banco es del 35% anual.
+Interés simple y descuento simple

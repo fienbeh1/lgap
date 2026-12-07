@@ -1,0 +1,94 @@
+Para
+saber
+más
+P
+s
+m
+Utilizando la ecuación (10.2), se tiene que:
+⎠
+⎟⎟+
+−
+⎡
+⎤
+2 (19.50) 154
+288.38
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+r
+=
+(300
+288.38)
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+r
+7.218278849% semestral
+14.44% anual
+Si se desea tener una respuesta más precisa, es necesario realizar cálculos de
+prueba y error utilizando tasas supuestas, comenzando con la tasa de rendimiento
+aproximada del 14.44% anual. Para este caso, el problema de encontrar una tasa de
+rendimiento más precisa es más complicado que el proceso de cálculo utilizado en el
+ejemplo 10.16.
+■
+Para ampliar el
+estudio de los bonos,
+visite las siguientes
+páginas de Internet:
+r www.youtube.com/
+watch?
+v=mfPJGVVICOM
+r www.youtube.com/
+watch?
+v=TWsKvDIaDv8
+r http://www.
+gestiopolis.
+com/bonoscomo-fuentefinanciacion/
+r http://www.
+Ejercicios 10.4
+1.
+Un bono de $1000 paga intereses del 10% anual mediante cupones semestrales y se redime a la par. Cuatro años antes de su vencimiento al bono se
+cotiza en $905.5235. ¿Cuál será la tasa de rendimiento?
+monografias.com/
+trabajos13/bonos/
+bonos.shtml
+2.
+Resuelva el ejercicio anterior utilizando la ecuación (10.2).
+3.
+Resuelva el ejercicio número uno si el bono se redime a 110.
+4.
+El señor Ramírez pagó 800 dólares por un bono de 1000 dólares que se
+redime a 105, con vencimiento a 9 años e intereses pagaderos cada cuatrimestre a la tasa del 6.3% anual. ¿Qué tasa de rendimiento recibe el señor
+Ramírez por su inversión?
+5.
+Utilizando la ecuación (10.2), obtenga la tasa de rendimiento aproximada
+de un bono con valor nominal de $500, redimible a la par en un plazo de
+6 años, que se ofrece en el mercado de valores al 94.5% de su valor nominal. Los intereses son del 13% anual en cupones bimestrales.
+6.
+El 15 de marzo del 2016, las obligaciones de cierta empresa se cotizaron a
+103, siendo su valor nominal de $500 y tendrán redención a la par el 15 de
+marzo del 2021. Calcule la tasa de rendimiento si se cobran intereses
+de $3.75 mediante cupones mensuales.
+7.
+Si usted adquiere un bono de $1000, que paga un interés del 12% anual
+cada trimestre, en $1020 y lo vende tres años más tarde en $950,
+a) ¿cuál fue el rendimiento anual sobre la inversión? y
+b) ¿cuál fue el rendimiento anual efectivo?
+8.
+Un corredor de bolsa vendió a un inversionista un paquete de bonos corporativos con valor nominal de $1000 cada uno. La empresa emisora prometió
+pagar $40 de interés cada 6 meses y redimir el bono al cabo de 10 años a la
+par. Al cabo de un año, el inversionista vendió el bono en $950. ¿Qué tasa de
+rendimiento recibió el comprador original sobre su inversión?
+9.
+Un bono del gobierno federal, con valor nominal de $250 y redención
+a 113, se vende el 8 de febrero del 2015 en $221.37. ¿Cuál es la tasa de
+Matemáticas financieras

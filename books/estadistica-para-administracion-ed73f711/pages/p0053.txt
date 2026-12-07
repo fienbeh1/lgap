@@ -1,0 +1,70 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+2. Determinar el ancho de los intervalos.
+Dato mayor 5 399
+Dato menor 5 100
+ti 5
+59.8
+El tamaño del intervalo se redondea al inmediato superior, que es de 60 unidades ($).
+3. Se construye el primer intervalo y los intervalos de clase sucesivos (intervalos falsos).
+C
+Cuadro 1.35
+Intervalo
+Datos
+Límite inferior
+Límite superior
+De 100 a 159
+100, 150, 159
+De 160 a 219
+170, 200, 210, 210
+De 220 a 279
+240, 250, 250, 250, 260,
+De 280 a 339
+290, 300, 300, 310
+De 340 a 399
+360, 370, 399
+4. Se construyen los intervalos de clase reales (o exactos), al restar y sumar 0.5 unidades, respectivamente, a cada límite de los intervalos ficticios; después, clasificamos los datos en los intervalos reales, y creamos el cuadro de distribución de frecuencias (cuadro 1.36).
+C
+Cuadro 1.36
+clase
+mi
+fi
+fR
+fi (%)
+Fi
+Fi /n
+Fi (%)
+Clase
+Intervalos de
+99.5 – 159.5
+129.5
+3/20
+3/20
+159.5 – 219.5
+189.5
+4/20
+7/20
+219.5 – 279.5
+249.5
+6/20
+13/20
+279.5 – 339.5
+309.5
+4/20
+17/20
+339.5 – 399.5
+369.5
+3/20
+20/20
+Total
+20/20
+Si se utilizan los porcentajes de la columna 6, puede observarse que solo 15% de los trabajadores recibió un ingreso extra muy bajo; 20% obtuvo un salario bajo, y 30% uno regular; sin embargo, 35% de los trabajadores alcanzó un ingreso extra alto.
+Por otro lado, 65% de los trabajadores (13) recibió un ingreso extra de hasta $ 279.50 (véase
+columnas 7 y 9).
+Distribución de frecuencias para variables cuantitativas discretas
+En la construcción de un cuadro de distribución de frecuencias con variables discretas se siguen
+los pasos establecidos para una variable continua con la ventaja de que en este tipo de cuadros no
+se construye la columna de intervalos de clase, ni la de marcas de clase (o punto medio); lo cual
+permite simplificar su construcción.

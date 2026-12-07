@@ -1,0 +1,6 @@
+Ejemplo: flujo y cuentas de materias primas
+Inventarios Perpetuos y Contables
+En una empresa manufacturera, los registros generalmente se llevan en el almacén o en algún
+otro sitio. En estos registros se indica por cada tipo de materia prima las cantidades disponibles
+al comienzo del periodo, las entradas, las salidas y los saldos que quedan al final del periodo.
+Estos registros se denominan inventarios perpetuos. Además de las cantidades, los registros de

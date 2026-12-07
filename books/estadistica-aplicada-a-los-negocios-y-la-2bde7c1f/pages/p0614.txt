@@ -1,0 +1,17 @@
+15.8 Índices para propósitos especiales
+Índice de Precios al Productor
+Lo publica la U.S. Bureau of Labor Statistics; antes se denominaba Índice de Precios al
+Mayoreo, que data de 1890. Refleja los precios de más de 3 400 productos. Los datos de precios se recopilan de los vendedores de los productos, y por lo general se refieren a la primera transacción de gran volumen de cada producto. Es un índice tipo Laspeyres. Para consultar
+esta información, visite www.bls.gov, luego en Inflation and Consumer Spending, Producer
+Price Indexes, Get Detailed PPI Statistics, después, en Most Requested Statistics, seleccione Commodity Data, y por último, Finished Goods. Quizá desee incluir periodos diferentes. La siguiente es una captura de pantalla reciente.
+Promedio Industrial Dow Jones (DJIA)
+Es un índice de precios accionarios, pero tal vez sería mejor llamarlo “indicador” en
+lugar de índice. Se supone que es el precio medio de 30 acciones industriales específicas. Sin embargo, al sumar los 30 precios accionarios y dividir entre 30 no se obtiene su valor. Esto se debe a las divisiones accionarias, a las fusiones y a la adición y
+eliminación de acciones. Cuando ocurre algún cambio, se hacen ajustes en el denominador empleado con el promedio. En la actualidad, el DJIA es más un indicador psicológico que una representación del movimiento general de precios en la Bolsa de
+Valores de Nueva York. La falta de representatividad de las acciones en el DJIA es una
+de las razones para el desarrollo del Índice de la Bolsa de Valores de Nueva York.
+Este índice se desarrolló como un precio promedio de todas las acciones que se cotizan en la bolsa de valores de esa ciudad. Puede encontrar más información sobre el
+DJIA en el sitio web www.dowjones.com: seleccione The Company, luego Dow
+Jones, y por último, en Enterprise Media Group, Dow Jones Indexes. Puede encontrar su valor actual así como las 30 acciones que ahora son parte de su cálculo. En la
+siguiente gráfica se resume el DJIA de un día. Se puede localizar en el sitio web de
+Merrill Lynch: www.ml.com.

@@ -1,0 +1,75 @@
+Casos
+5. Consulte el siguiente diagrama:
+*
+*
+a) ¿Cuál es el nombre de la gráfica?
+b) ¿Cuál es la mediana y los valores del primer y tercer cuartiles?
+c) ¿Es la distribución positivamente sesgada? Indique cómo lo sabe.
+d ) ¿Hay datos atípicos? Si es el caso, estime los valores.
+e) ¿Puede determinar el número de observaciones en el estudio?
+Casos
+A.
+Century Nacional Bank
+El siguiente caso aparecerá en las subsecuentes secciones de
+repaso. Suponga que usted trabaja en el Departamento de Planeación del Century National Bank y le reporta a la señora Lamberg. Usted necesita hacer un análisis de datos y preparar un
+breve informe escrito. Recuerde que el señor Selig es el presidente del banco, de modo que usted querrá asegurarse de que
+su informe sea completo y exacto. El apéndice A.6 contiene una
+copia de los datos.
+las cuatro sucursales. ¿Existe alguna diferencia entre las
+sucursales? Explique en su informe la diferencia entre la media
+y la mediana.
+3. Determine el rango y la desviación estándar de los saldos de
+las cuentas de cheques. ¿Qué muestran el primer y tercer
+cuartiles? Determine el coeficiente de sesgo e indique lo que
+muestra. Como el señor Selig no maneja estadísticas diariamente, incluya una breve descripción e interpretación de la
+desviación estándar y de otras medidas.
+Century National Bank cuenta con oficinas en diversas ciudades de la región central y el sureste de Estados Unidos. Al
+señor Dan Selig, presidente y director ejecutivo, le gustaría conocer las características de sus clientes con cuentas de cheques.
+¿Cuál es el saldo de un cliente típico?
+B.
+Wildcat Plumbing Supply, Inc.: ¿hay diferencias
+de género?
+Wildcat Plumbing Supply ha dado servicios de plomería en el sur
+de Arizona por más de 40 años. La compañía, que fue fundada
+por el señor Terrence St. Julian y hoy la dirige su hijo Cory, ha crecido de un puñado de empleados a más de 500. Cory está interesado en los diferentes puestos en la compañía en los que trabajan hombres y mujeres que llevan a cabo las mismas tareas,
+pero con diferente salario. Para investigar, recoge la información
+que sigue. Suponga que usted es un estudiante que lleva a cabo
+prácticas en el departamento de contabilidad y que se le ha encomendado la tarea de redactar un informe que resuma la situación.
+¿Cuántos servicios bancarios más utilizan los clientes con
+cuentas de cheques? ¿Utilizan los clientes el servicio de cajero
+automático y, de ser así, cuán a menudo? ¿Qué hay de las tarjetas de débito? ¿Quién las utiliza y con cuánta frecuencia?
+Para comprender mejor a los clientes, el señor Selig pidió a
+la señora Wendy Lamberg, directora de planeación, que seleccionara una muestra de clientes y preparara un informe. Para
+comenzar, ella ha nombrado un equipo de entre su personal.
+Usted es el jefe del equipo y el responsable de elaborar el informe. Elige una muestra aleatoria de 60 clientes. Además del saldo
+de cada cuenta al final del mes pasado, usted determina lo
+siguiente: 1) el número de transacciones en cajeros automáticos
+del mes pasado; 2) el número de servicios bancarios distintos
+(cuenta de ahorro, certificados de depósito, etc.) que utiliza el
+cliente; 3) si el cliente posee una tarjeta de débito (éste es un servicio bancario relativamente nuevo respecto del cual los cargos
+se hacen directamente a la cuenta del cliente); 4) si se paga o no
+interés en la cuenta de cheques. La muestra incluye clientes de
+las sucursales en Cincinnati, Ohio; Atlanta, Georgia; Louisville,
+Kentucky, y Erie, Pennsylvania.
+1. Diseñe una gráfica o tabla que represente los saldos de las
+cuentas de cheques. ¿Cuál es el saldo de un cliente típico?
+¿Hay clientes con más de $2 000 en sus cuentas? ¿Le parece
+que existe una diferencia en la distribución de las cuentas
+entre las cuatro sucursales? ¿En torno a qué valor tienden a
+acumularse los saldos?
+2. Determine la media y la mediana de los saldos de las cuentas
+de cheques. Compare la media y la mediana de los saldos de
+Salario anual
+(miles de dólares)
+Mujeres
+Hombres
+Menos de 30
+30 a 40
+40 a 50
+50 a 60
+60 a 70
+70 a 80
+80 o más
+Para arrancar el proyecto, el señor Cory St. Julian organizó
+una junta con su personal, a la cual usted fue invitado. En esta
+junta se sugirió que usted calculara diversas medidas de ubicación, que trazara diagramas, como una distribución de frecuencias acumulativas y que determinara los cuartiles tanto de hom-

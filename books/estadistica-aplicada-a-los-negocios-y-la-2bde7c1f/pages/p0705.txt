@@ -1,0 +1,45 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Definir una prueba no
+paramétrica y saber cuándo se
+ha aplicado una.
+OA2 Realizar la prueba de los
+signos de muestras
+dependientes con las
+distribuciones binomial y
+normal estándar como
+estadísticos de prueba.
+OA3 Realizar una prueba de
+hipótesis de muestras
+dependientes mediante la
+prueba de los rangos con
+signo de Wilcoxon.
+OA4 Realizar e interpretar la
+prueba de la suma de los
+rangos de Wilcoxon de
+muestras independientes.
+OA5 Realizar e interpretar la
+prueba de Kruskal-Wallis de
+varias muestras
+independientes.
+OA6 Calcular e interpretar el
+coeficiente de correlación de
+los rangos de Spearman.
+OA7 Realizar una prueba de
+hipótesis para determinar si la
+correlación entre los rangos de
+la población es diferente de
+cero.
+Métodos no
+paramétricos:
+análisis de datos ordenados
+Los obreros de Coastal Computer Inc., ensamblan uno o dos montajes
+parciales y los insertan en un chasis. Los ejecutivos de CC piensan
+que los empleados estarían más orgullosos de su trabajo si
+ensamblaran todos los componentes y probaran la computadora
+terminada. Se seleccionó una muestra de 25 empleados para probar la
+idea. A 20 les gustó ensamblar toda la unidad y probarla. A un nivel de
+significancia de .05, ¿es posible concluir que los empleados prefirieron
+ensamblar toda la unidad y probarla? (Vea ejercicio 8, objetivo 2.)

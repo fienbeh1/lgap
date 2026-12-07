@@ -1,0 +1,19 @@
+Ejemplo 2
+Un trabajador deposita $500 en un fondo de ahorro al final de cada quincena. Si el
+fondo paga una tasa de interés del 8.25% capitalizable cada quincena, ¿cuánto habrá
+ahorrado al cabo de dos años?
+Solución
+Para calcular el monto se selecciona la función VF. En esta ocasión, los datos se introdujeron en celdas etiquetadas y el resultado será mostrado en la celda D2, que es
+la celda activa. Vea la figura 7.6.
+Figura 7.6
+El resultado se puede ver en la parte inferior de los cuadros de datos: $26 045.01.
+Al hacer clic en Aceptar, el resultado se copia en la celda D2. Vea la figura 7.7.
+Figura 7.7
+■
+Ejemplo 3
+Un estudiante universitario adquiere hoy a crédito y sin enganche una computadora
+portátil. La computadora cuesta $21 650 en efectivo y a crédito se paga en 18 mensualidades vencidas. Si la tasa de interés es del 32% capitalizable cada mes, calcule
+el valor del pago mensual.
+Solución
+Para calcular el abono mensual se selecciona la función PAGO. Vea la figura 7.8.
+Matemáticas financieras

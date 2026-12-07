@@ -1,0 +1,19 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+En los datos de las comisiones de Smith Barney, la mediana de las 15 observaciones originales es $2 038. Por ello, el nuevo grupo de valores son las ocho observaciones ordenadas
+entre $1 460 y $2 038. La mediana está a medio camino entre $1 721 y $1 758, o $1 739, como
+reportó Excel.
+Cuartil 1
+Cuartil 3
+De manera que la diferencia esencial entre los dos métodos es:
+• En el sistema Minitab, la mediana no se incluye en el subgrupo de datos.
+• En el sistema Excel, la mediana se incluye en el subgrupo de datos.
+En este ejemplo se consideraba un número impar de observaciones. ¿Qué pasa con el
+método de Excel si hay un número par de observaciones? En vez de utilizar la fórmula (4-1)
+para encontrar la ubicación, utiliza 0.25n + 0.75 para descubrir la posición del primer cuartil y
+0.75 n + 0.25 para hallar la posición del tercer cuartil.
+¿Es importante la diferencia? No, en realidad suele ser sólo una molestia. Por lo general,
+los estadísticos prefieren el primer método aquí expuesto. Cuando la muestra es grande, la
+diferencia entre los resultados de ambos métodos es pequeña. Por ejemplo, recuerde los
+datos de Applewood Auto Group, que reportan la información sobre las ganancias por las ventas de 180 vehículos. A continuación se presentan los resultados de Minitab y de Excel. ¡No
+hay mucha diferencia, sólo $7.00 en 180 vehículos! El reporte de cualquiera de estos valores
+haría muy poca diferencia en la interpretación.

@@ -1,0 +1,56 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Podemos calcular el coeficiente de determinación a partir de la información de la tabla ANOVA.
+Observe la columna de la suma de los cuadrados, etiquetada con SS en la captura de pantalla de Excel, y utilice la suma de los cuadrados de la regresión, SSR, y divídala entre la suma
+total de los cuadrados, SS total.
+(14-3)
+R2 
+SSR
+SS total
+Usando los residuos y la suma total de los cuadrados de la tabla ANOVA, se puede emplear la fórmula (14-3) para calcular el coeficiente de determinación múltiple.
+R2
+SSR
+SS total
+171 220
+212 916
+.804
+¿Cómo se interpreta este valor? Las variables independientes (temperatura externa, cantidad
+de aislamiento y antigüedad del calentador) explican, o contabilizan, 80.4% de la variación del
+costo de calefacción. En otras palabras, 19.6% de la variación se debe a otras fuentes, como
+el error aleatorio o variables no incluidas en el análisis. Mediante la tabla ANOVA, 19.6%
+corresponde a la suma de los errores al cuadrado dividida entre la suma total de los cuadrados. Si SSR  SSE  SS total, la relación siguiente es válida.
+R2
+SSR
+SS total
+SSE
+SS total
+41 695
+212 916
+.196
+Coeficiente ajustado de determinación
+El número de variables independientes de una ecuación de regresión múltiple aumenta el coeficiente de determinación. Cada nueva variable independiente hace que las predicciones sean
+más precisas, lo que a su vez reduce el SSE y aumenta el SSR. De aquí, R2 aumenta sólo debido al número total de variables independientes y no porque la variable independiente agregada sea un buen factor de predicción de la variable dependiente. De hecho, si el número de
+variables, k, y el tamaño de la muestra, n, son iguales, el coeficiente de determinación es 1.0.
+En la práctica, esta situación es poco frecuente y también sería éticamente cuestionable. Para
+equilibrar el efecto del número de variables independientes en el coeficiente de determinación
+múltiple, los paquetes de software estadísticos emplean un coeficiente de determinación ajustado múltiple.
+(14-4)
+R2
+SSE
+n  (k  1)
+adj  1 
+SS total
+n  1
+Las sumas totales de los cuadrados y del error se dividen entre sus grados de libertad. Observe en especial que los grados de libertad para la suma de los errores al cuadrado incluyen k,
+el número de variables independientes. En el ejemplo del costo de calefacción, el coeficiente
+de determinación ajustado es:
+41 695
+(3
+1)
+212 916
+2 606
+11 206.0
+.23
+.77
+R2
+adj
+Si se compara R2 (0.80) con R2 ajustada (0.77), la diferencia en este caso es pequeña.

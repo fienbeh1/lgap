@@ -1,0 +1,55 @@
+68 Administración de proyectos
+Presentación de los casos de estudio
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos administrativos
+El proyecto trata sobre la integración de los procesos administrativos de Plásticos decorativos, empresa industrial que
+produce globos para fi estas. Los tres procesos considerados son los siguientes:
+1. Compras-recepción-inventario de materia prima-cuentas por pagar.
+2. Ventas-entrega-cuentas por cobrar.
+3. Contabilidad y bancos.
+La empresa ha contratado un despacho de consultores para que realice el trabajo en colaboración con su personal.
+Factores
+Ciclo de vida
+Recursos
+Conocimientos
+Experiencia
+Tiempo
+Riesgo
+Cascada
+Sí
+Sí
+Sí
+Sí
+No
+Incremental
+No
+Sí
+Sí
+No
+Sí
+Evolutivo
+Sí
+No
+No
+Sí
+Sí
+Espiral
+Sí
+Sí
+Sí
+Sí
+Sí
+Los métodos a aplicar en este proyecto son el de consultoría, que incluye las etapas siguientes, una vez realizados
+los contactos iniciales con el cliente: diagnóstico, planifi cación de medidas, aplicación y terminación, y el método de
+mejora de procesos.
+El ciclo de vida que consideramos adecuado es de tipo espiral, ya que aun cuando se cuenta con los recursos
+necesarios para trabajar todos los procesos simultáneamente, y con los conocimientos, experiencia y tiempo necesarios para efectuar las tareas, el proyecto presenta, además de los riesgos inherentes a un proyecto de consultoría, la
+particularidad —en el momento previo a la realización del diagnóstico— de que no podemos planifi car a detalle las
+etapas posteriores sino hasta haber terminado el estudio formal de la situación actual y, por ende, hasta conocer con
+precisión cuál es el estado de los procesos y de la empresa en general.
+Las etapas previstas son las siguientes: análisis situacional o diagnóstico; mejora de procesos administrativos (que
+incluye el desarrollo de un sistema de indicadores); la implantación de los procesos mejorados, y una evaluación fi nal
+del logro de los resultados esperados.
+Ya que la forma de trabajo es de tipo espiral, habrá entonces una planifi cación inicial del proyecto en la que se podrá detallar solamente la realización del diagnóstico, y luego, cada vez que empiece una de las etapas siguientes, se
+realizará una planifi cación más detallada de la misma, considerando preferentemente la organización, la comunicación
+y los riesgos del proyecto en cada una de ellas.

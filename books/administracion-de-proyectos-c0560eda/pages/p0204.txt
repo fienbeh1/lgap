@@ -1,0 +1,32 @@
+180 Administración de proyectos
+El MS Project nos provee diversos reportes sobre costeo del proyecto, entre los cuales encontramos el presupuesto que
+a continuación se muestran de manera simplifi cada.
+COSTO
+Proyecto de selección e implantación de software
+$1 918 200.00
+Administración del proyecto
+$128 000.00
+Iniciación
+$4 000.00
+Planifi cación gruesa
+$40 000.00
+Seguimiento y control
+$80 000.00
+Cierre del proyecto
+$4 000.00
+Reporte de análisis situacional
+$38 000.00
+Reporte de implantación del software
+$1 680 000.00
+Implantación de procesos administrativos (A)
+$188 000.00
+Implantación de procesos de ventas (V)
+$404 000.00
+Implantación de procesos de compras (C)
+$260 000.00
+Implantación de procesos de producción (P)
+$476 000.00
+Implantación de procesos directivos (D)
+$188 000.00
+Reporte de evaluación
+$20 000.00

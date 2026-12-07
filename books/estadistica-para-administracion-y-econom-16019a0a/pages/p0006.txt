@@ -1,0 +1,53 @@
+XVI
+Capítulo 17
+NEGOCIOS.
+17.1 La necesidad de pronósticos en los negocios: Introducción
+al análisis de series de tiempo ..
+17.2
+Factores componentes del modelo multiplicativo clásico de las
+series de tiempo
+17.3
+Análisis de la serie de tiempo: Datos anuales .
+17.4
+Otros métodos para análisis de tendencias anuales
+17.5
+Análisis de series de tiempo: Datos mensuales
+17.6
+Análisis de series de tiempo: Un repaso somero
+A.1 Introducción .
+A.2
+Desarrollo del escenario
+A.3
+Base de datos de la población
+DE SUMA
+B.1
+Reglas para operaciones aritméticas
+B.2
+Reglas para álgebra: Exponentes y raíces cuadradas ..
+B.3
+Notación de suma . .
+E.1
+Tabla de número aleatorios .
+E.2
+Distribución normal estandarizada
+E.3
+Valores críticos de t
+E.4
+Valores críticos de X²
+E.5
+Valores críticos de F
+E.6
+Tabla de probabilidades de Poisson .
+E.7
+Tabla de probabilidades binomiales .
+E.8
+Valores U críticos, superiores e inferiores, para la prueba
+de corridas de aleatoriedad..
+E.9
+Valores V críticos e inferiores, de la prueba de Cox-Stuart
+de signos no ponderados para tendencia ..
+E.10 Valores W críticos, superiores e inferiores, de la prueba
+de Wilcoxon de rangos con signo de una muestra ....
+E.11 Valores T1 críticos de la prueba de Wilcoxon de suma de rangos . . .
+E.12 Tabla de cuadros y raíces cuadradas
+RESPUESTAS A PROBLEMAS IMPARES (*)

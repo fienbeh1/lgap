@@ -1,0 +1,84 @@
+Capítulo 10 Inmuebles, planta y equipo
+Base de
+depreciación
+Vida útil
+restante
+Fracción a
+Gasto por
+depreciación
+Valor en
+Año
+depreciar
+libros
+$210 000
+5 / 15
+$70 000
+$160 000
+210 000
+4 / 15
+56 000
+104 000
+210 000
+3 / 15
+42 000
+62 000
+210 000
+2 / 15
+28 000
+34 000
+210 000
+1 / 15
+14 000
+20 000
+15 / 15
+$210 000
+Registro contable de la depreciación
+Existen dos situaciones en que debe registrarse la depreciación:
+1. Al fi nal del periodo contable, ya sea mensual o anual.
+2. En el momento de la venta o cuando se da de baja el activo.
+En ambos casos, las cuentas que se utilizan para registrar la depreciación son un cargo a gastos
+por depreciación y un abono a depreciación acumulada del activo . Por ejemplo, el asiento para registrar
+la depreciación de la máquina al fi nalizar el año, utilizando el método de línea recta y suponiendo que la
+máquina se adquirió desde inicios del año, es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2014
+Gastos por depreciación de máquina
+$100 000
+Depreciación acumulada de máquina
+$100 000
+Para registrar la depreciación del periodo que termina el 31 de diciembre de 2014.
+Puede establecerse una cuenta de depreciación para cada activo fi jo, para cada grupo de activos
+fi jos o una cuenta que incluya todos los activos fi jos. Las empresas pequeñas con pocos activos fi jos
+pueden utilizar solo una cuenta de gastos de depreciación para todos; sin embargo, las compañías con
+una mayor variedad de activos fi jos pueden tener cuentas de depreciación por separado, como una para
+edifi cios, una para maquinaria y otra para los equipos.
+La cuenta depreciación acumulada es una cuenta compensatoria o complementaria y reduce o
+disminuye la cuenta activos fi jos . No se cierra al terminar el periodo contable, por el contrario, continúa
+aumentando hasta que el activo se haya depreciado por completo, vendido o dado de baja.
+Presentación en el balance general
+La cuenta depreciación acumulada se presenta en la sección activos fi jos del balance general, según se
+muestra en seguida:
+Materiales del Sur, S. A.
+Balance general al 31 de diciembre de 2014
+Activos
+Total de activos circulantes
+$680 000
+Activos fi jos
+Terreno
+$1 000 000
+Edifi cio
+$1 500 000
+Menos: depreciación
+acumulada edifi cio
+(30 000)
+1 470 000
+Maquinaria
+850 000
+Menos: depreciación
+acumulada maquinaria
+(12 700)
+837 300
+(continúa)

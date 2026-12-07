@@ -1,0 +1,44 @@
+de cada año. Usted invierte en este bono el 22 de agosto del 2015. Si la fecha de vencimiento es el 7 de abril del 2018 y la tasa de rendimiento es del
+7.5% anual capitalizable cada semestre, calcule el precio limpio y el precio
+sucio del bono utilizando el método exponencial.
+7. Las obligaciones emitidas por la empresa Italian Pizza tienen un valor nominal de 1000 dólares, pagan intereses mensuales del 8.5% anual y vencen a la par el 15 de enero del 2019. El interés es pagadero los días 15
+de cada mes. Calcule el precio neto de una obligación el 23 de mayo del
+2016, utilizando una tasa de rendimiento del 10.0417% anual capitali zable
+bimestralmente.
+8. A 21 meses antes de su redención, se vende un bono con valor nominal
+de $300 y vencimiento a la par. ¿Cuál es su precio de mercado y su precio
+neto si se paga un interés del 12% pagadero cada cuatrimestre y se pretende un rendimiento del 16% capitalizable cuatrimestralmente?
+9. El 11 de abril del 2016 se compra un paquete de bonos de la compañía
+Diana Software, S.A., con valor nominal de $800 cada una y que se redimen
+a 95 el 13 de agosto del 2019. Los intereses son del 15% anual y se pagan
+los días 13 de los meses de febrero y agosto de cada año. Obtenga el precio
+de mercado y el precio neto de un bono si se desea un rendimiento del
+18% capitalizable cada semestre.
+10. Un inversionista posee bonos corporativos de una compañía europea, los
+cuales le dan un interés semestral de 4.50 dólares por cada bono. Treinta
+y tres meses antes del vencimiento, el inversionista vende los bonos en
+95.4028 dólares cada uno. Si la tasa de rendimiento del comprador es del
+12% anual capitalizable cada 6 meses, encuentre el valor nominal de los
+bonos. Los bonos se redimen a la par.
+11. Verónica compra 870 bonos con valor nominal de 1000 dólares y que se
+redimen en 1060 dólares. Ella vende las obligaciones 29 meses antes de
+su vencimiento en 996.63 dólares cada una, con una tasa de rendimiento
+del 12% anual capitalizable cada bimestre. Si los intereses se cobran cada
+bimestre, calcule
+a) la tasa de interés del cupón,
+b) la cantidad de dinero que recibe al vender las obligaciones y
+c) la cantidad de dinero que recibía Verónica cada bimestre por concepto
+de intereses.
+12. Fernando desea invertir en bonos y se le presentan las siguientes dos
+alternativas:
+1) Compra de bonos ajustados a la inflación. El valor nominal de este tipo
+de bonos, que es de $1000 inicialmente, se ajusta cada año de acuerdo
+con el porcentaje de inflación ocurrido en el año, aunque el pago de
+intereses no sufre el ajuste. La tasa de interés del cupón es del 7.4%
+anual pagadera cada semestre y el ajuste por inflación es del 5% anual.
+2) Compra de bonos no ajustables a la inflación. Su valor nominal es de
+$1000, vencimiento a la par y tasa de interés nominal del 9.6% pagadera cada semestre.
+Si ambos tipos de bonos vencen en 6 años y se considera una tasa de
+rendimiento del 12% capitalizable semestralmente, con base en el valor
+presente diga cuál tipo de bono le conviene a Fernando.
+Matemáticas financieras

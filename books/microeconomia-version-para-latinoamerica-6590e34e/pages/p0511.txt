@@ -1,0 +1,88 @@
+ñales confiables. Por ello es razonable que los compradores
+crean en la señal.
+Así, un auto con garantía es un auto en buenas condiciones; un auto sin garantía es un auto defectuoso. Las
+garantías resuelven el problema de los autos defectuosos
+y permiten al mercado de autos usados funcionar con
+dos precios: uno para autos defectuosos y otro para
+autos en buenas condiciones.
+La figura 20.7 ilustra este resultado. En la gráfica (a),
+la demanda y la oferta de autos en buenas condiciones
+determinan el precio de estos autos. En la gráfica (b), la
+demanda y la oferta de autos defectuosos determinan el
+precio de estos autos. Ambos mercados son eficientes.
+Equilibrio conjunto y equilibrio separado Hemos
+visto dos resultados en el mercado de autos usados. Sin
+garantías, sólo hay un mensaje visible para el comprador:
+todos los autos se ven iguales, por lo que hay un solo
+precio independientemente de si el auto está en buenas
+condiciones o es un auto defectuoso. Denominamos
+equilibrio conjunto al equilibrio que ocurre en un mercado
+donde sólo hay un mensaje disponible y una persona
+desinformada no puede determinar la calidad.
+Sin embargo, en un mercado de autos usados con garantías, hay dos mensajes. Los autos que están en buenas
+condiciones tienen garantías y los autos defectuosos no.
+Así que hay dos precios para los dos tipos de autos. Denominamos equilibrio separado al equilibrio en un mercado
+donde las señales proporcionan toda la información a
+una persona que anteriormente estaba desinformada.
+El mercado de préstamos
+Cuando usted compra un tanque de gasolina y utiliza
+su tarjeta de crédito, está adquiriendo un préstamo del
+banco que emitió su tarjeta. Usted demanda y su banco
+ofrece un préstamo. ¿Ha observado cuál es la tasa de interés del saldo pendiente de pago de una tarjeta de crédito? En 2007, la tasa de interés varió entre 7 y 36 por
+ciento anual. ¿Por qué estas tasas de interés son tan altas
+y por qué varían tanto?
+La respuesta es que cuando los bancos otorgan préstamos se enfrentan al riesgo de que el préstamo no sea
+reembolsado. El riesgo de que un prestatario, conocido
+también como deudor, no reembolse un préstamo se denomina riesgo de crédito o riesgo de incumplimiento. Para
+el endeudamiento con tarjeta de crédito, el riesgo de
+crédito es alto y varía entre prestatarios. Los prestatarios
+con mayor riesgo pagan la tasa de interés más alta.
+Las tasas de interés y el precio del riesgo de crédito se
+determinan en el mercado de préstamos. Cuanto más baja
+sea la tasa de interés, mayor será la cantidad demandada de
+préstamos y, para determinado nivel de riesgo de crédito,
+cuanto más alta sea la tasa de interés, mayor será la cantidad
+ofrecida de préstamos. La demanda y la oferta determinan
+la tasa de interés y el precio del riesgo de crédito.
+Información privada
+Si los prestamistas no pudieran cobrar diferentes
+tasas de interés para reflejar los diferentes grados del
+riesgo de crédito, habría un equilibrio conjunto y un
+mercado de préstamos ineficiente.
+Equilibrio conjunto ineficiente Para ver por qué un
+equilibrio conjunto sería ineficiente, imagine que los
+bancos no pueden identificar el riesgo de crédito individual de sus prestatarios: no tienen forma de saber qué
+tan probable es que determinado préstamo les sea reembolsado. En una situación como ésta, cada prestatario
+paga la misma tasa de interés y el mercado está en un
+equilibrio conjunto.
+Si todos los prestatarios pagaran la misma tasa de
+interés, el mercado de préstamos tendría el mismo problema que el mercado de autos usados. Los clientes de
+bajo riesgo pedirían menos préstamos que los que solicitarían si les ofrecieran la tasa de interés baja adecuada
+para su riesgo de crédito bajo. Los clientes de alto
+riesgo pedirían más préstamos que los que solicitarían
+si se enfrentaran a la tasa de interés alta adecuada para
+su riesgo de crédito alto. En este caso, los bancos tendrían un problema de selección adversa, ya que demasiados prestatarios son de alto riesgo y muy pocos de
+bajo riesgo.
+Señales y screening en el mercado de préstamos
+Los prestamistas no saben cuál es la probabilidad de se
+les reembolse determinado préstamo, pero el prestatario
+sí. Los prestatarios de bajo riesgo tienen un incentivo
+para señalar su riesgo proporcionando a los prestamistas
+información relevante. Las señales podrían incluir información sobre la antigüedad en el empleo o en el domicilio actual, el ser propietarios de una casa, el estado
+civil, la edad y los registros de las empresas.
+Los prestatarios de alto riesgo podrían ser identificados simplemente como aquellos que no proporcionaron
+señales de bajo riesgo. Estos prestatarios tienen un incentivo para engañar a los prestamistas; y los prestamistas tienen un incentivo para inducir a los prestatarios
+de alto riesgo a que revelen su nivel de riesgo. Inducir
+a una parte informada a revelar información privada
+se conoce como screening.
+Al no prestar a otorgar préstamos a personas que se
+niegan a revelar información relevante, los bancos pueden evaluar y al mismo tiempo recibir señales que los
+ayudan a dividir a sus prestatarios en varias categorías
+de riesgo. Si los prestamistas tienen éxito, el mercado de
+préstamos logra un equilibrio separado con una tasa
+de interés alta para los prestatarios de alto riesgo y una
+tasa de interés baja para los prestatarios de bajo riesgo.
+Las señales y el screening que se usan en el mercado de
+préstamos funcionan como las garantías en el mercado
+de autos usados y evitan la pérdida irrecuperable de un
+equilibrio conjunto.

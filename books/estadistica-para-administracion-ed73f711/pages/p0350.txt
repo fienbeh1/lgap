@@ -1,0 +1,66 @@
+Capítulo 8 Pruebas de hipótesis
+Zona de
+rechazo
+0.95
+Zona de
+aceptación
+0.025
+0.025
+21.96
+1.96 2.096
+Zona de rechazo
+F
+Figura 8.11
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de no
+aceptación, el encargado de capacitación deberá rechazar la hipótesis nula; es decir, la
+capacitación proporcionada por estos proveedores es distinta.
+El Departamento de Recursos Humanos de la Secretaría de Economía recibe una queja de su
+sindicato, la cual consiste en que el salario medio de los empleados de la Ciudad de México es
+mayor que el de los empleados de Guadalajara. La Secretaría asegura al sindicato que no hay diferencia en los salarios y que la queja es falsa.
+EJEMPLO 13
+El sindicato realiza una investigación, cuyos resultados se muestran en el cuadro 8.6.
+C
+Cuadro 8.6
+Ciudad
+Salarios medios
+Desviación estándar
+Tamaño
+de la muestra
+por día
+de la muestra
+Guadalajara
+$89.50
+$4.00
+Ciudad de México
+$91.20
+$7.00
+Los analistas del sindicato quieren realizar una prueba de hipótesis para analizar la diferencia de
+salarios entre las dos ciudades, con un nivel de significancia de 0.05. ¿Deberá la Secretaría revisar
+los salarios medios de sus empleados en estas dos ciudades?
+Solución
+Paso 1: H0 : m1 # m2, no hay diferencia en los salarios medios de los empleados en estas dos
+ciudades (m1 2 m2 5 0).
+H1 : m1 . m2, los salarios medios en la Ciudad de México. son mayores que los de la
+ciudad de Guadalajara.
+Prueba de hipótesis para la diferencia entre dos medias de un extremo, unilateral o de una cola.
+Paso 2: a 5 0.05, para la muestra 1: X 1 5 91.20, S1 5 7.00 y n1 5 175; para la muestra 2:
+X 2 5 89.50, S2 5 4.00 y n2 5 200
+Paso 3: El valor estadístico de prueba es
+2 m 2 m
+(
+)
+(
+)
+(91.20
+89.50)
+(0)
+Z
+X
+X
+2.833
+(7.00)
+(4.00)
+S
+S
+n
+n

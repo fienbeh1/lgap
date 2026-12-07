@@ -1,0 +1,35 @@
+Planifi cación del proyecto 111
+4.1.7 Referencias a temas avanzados
+Guía de los fundamentos de la dirección de proyectos, PMI, cap. 5.
+How to build a WBS, PMI, 1998.
+Project Management Handbook of Checklists, Mark J. Hiltz y P. Enge, Markcheck Publishing,
+Ontario, Canadá
+The PMI compendium of project management practices, PMI, 2003.
+Software engineering project management (SEPM), Richard H. Thayer, IEEE, Computer Society,
+2a. ed., 1997.
+4.1.8 Referencias a páginas Web
+Listas de verifi cación en el área de proyectos:
+http://www.markcheck.com/products.html
+Asimismo, se recomienda consultar principalmente para ver software de apoyo:
+http://project-management-software-review.toptenreviews.com
+http://en.wikipedia.org/wiki/Project_management_software
+http://www.paper-review.com/tools/rms/read.php
+4.1.9 Desarrollo de su proyecto
+El docente del curso invitará a sus alumnos a trabajar el alcance del proyecto generando
+la documentación de requisitos, matrices de rastreo pertinentes y enunciado del alcance
+correspondiente, así como a crear la estructura de desglose del trabajo (EDT) del proyecto
+que están desarrollando.
+Debe crear conciencia en ellos de que esta fase de la planifi cación es determinante
+para el buen desenvolvimiento del trabajo. Los alumnos podrán guiarse en esta tarea por
+medio del texto, los casos prácticos mostrados más adelante y la rúbrica de evaluación
+de su desempeño.
+Para realizar este trabajo deberán consultar a los otros involucrados en el proyecto y
+trabajar en diálogo con el profesor.
+Es recomendable, por otro lado, que los participantes dispongan de un software adecuado para efectuar estas tareas, ya que esto les permitirá trabajar de una forma más ágil
+y posteriormente reutilizar sus productos en otros proyectos.
+4.1.10 Autoevaluación del aprendizaje
+El alumno podrá darse cuenta de sus aprendizajes mediante las siguientes consideraciones en relación con su proyecto del curso.
+Documentación de requisitos
+Mínimo (6). El alumno proporciona la Documentación de requisitos. Ésta incluye como
+mínimo los requisitos de clientes y usuarios, los cuales aparecen al menos en una lista
+clasifi cada y con identifi cadores.

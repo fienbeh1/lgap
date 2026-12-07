@@ -1,0 +1,93 @@
+Test de práctica
+de la variación de la variable dependiente? Estime el costo
+de entrega de un equipo cuya preparación tarda 10 minutos,
+30 minutos su entrega, y debe recorrer una distancia de 14
+millas.
+2.
+Haga una prueba para determinar que al menos un coeficiente de regresión neto difiere de cero. Asimismo, pruebe si
+algunas variables se pueden omitir del análisis. Si algunas
+variables se pueden omitir, efectúe de nuevo la ecuación de
+regresión hasta que sólo se incluyan variables significativas.
+Interprete en un reporte breve la ecuación de regresión final.
+3.
+Escriba un breve reporte en el cual interprete la ecuación de
+regresión final.
+Test de práctica
+Parte 1: Objetivo
+1. En un diagrama de dispersión, ¿en qué eje se registra siempre la variable dependiente?
+1.
+2. ¿Qué nivel de medición se requiere para calcular el coeficiente de correlación?
+2.
+3. Si no existe correlación entre dos variables, ¿cuál es el valor del coeficiente de correlación?
+3.
+4. ¿Cuál de los siguientes valores indica la correlación más fuerte entre dos variables (0.65, 0.77, 0, .12)?
+4.
+5. ¿Bajo qué condiciones asumirá el coeficiente de determinación un valor mayor a 1?
+5.
+Dada la siguiente ecuación de regresión
+y si el coeficiente de determinación es 0.81, conteste las preguntas 7, 8 y 9.
+Yˆ  7  .5X,
+6. ¿En qué punto cruza la ecuación de regresión el eje Y?
+6.
+7. ¿Un aumento de una unidad en la variable independiente resultará en qué cantidad de incremento o disminución de la variable
+independiente?
+7.
+8. ¿Cuál es el coeficiente de correlación? (Cuidado con el signo.)
+8.
+9. Si todos los puntos de un diagrama de dispersión estuvieran en la recta de regresión, ¿cuál sería el valor del error estándar de
+estimación?
+9.
+10. En una ecuación de regresión múltiple, ¿cuál es el máximo número permitido de variables independientes (2, 10, 30, ilimitado)?
+10.
+11. En un análisis de regresión múltiple, ¿ qué tipo de relación supuesta existe entre la variable independiente y el grupo de variables independientes (lineal, múltiple, curva, ninguna de las anteriores)?
+11.
+12. La diferencia entre Y y
+se denomina
+.
+12.
+13. ¿Cuántos resultados diferentes son posibles para una variable ficticia en particular, como el género?
+13.
+14. ¿Cuál es el nombre dado a una tabla que muestra todos los posibles coeficientes de relación entre la variable dependiente y
+todas las variables independientes, y entre todas éstas?
+14.
+15. Si existe una relación lineal entre la variable dependiente y el grupo de variables independientes, ¿qué tipo de gráfica de residuos mostrará el tipo de distribución?
+15.
+Yˆ
+Parte 2: Problemas
+1. Dada la siguiente captura de pantalla:
+Análisis de regresión
+Tabla ANOVA
+Fuente
+SS
+gl
+MS
+F
+valor p
+Regresión
+129.7275
+129.7275
+14.50
+.0007
+Residuo
+250.4391
+8.9443
+Total
+380.1667
+Salida de regresión
+Variables
+Coeficientes
+Error estándar
+t (gl  28)
+Intersección
+90.6190
+1.5322
+59.141
+Pendiente
+0.9401
+0.2468
+3.808
+a) ¿De qué tamaño es la muestra?
+b) Escriba la ecuación de regresión. Interprete los valores de la pendiente y de la intersección.
+c) Si el valor de la variable independiente es 10, ¿cuál es el valor de la variable dependiente?
+d) Calcule el coeficiente de determinación. Interprete su valor.
+e) Calcule el coeficiente de relación. Realice una prueba de hipótesis para determinar si existe una asociación negativa significativa entre las variables.

@@ -1,0 +1,77 @@
+Sección A: Casos de negocios: Nacionales y globales
+C116
+aún por la familia fundadora, Yamauchi, la empresa
+comenzó a diversiicar su negocio e incursionó en el de
+los videojuegos a inales de la década de los setenta. El
+primer paso fue licenciar a Magnavox la tecnología de
+los videojuegos. En 1977, Nintendo introdujo un sistema de videojuegos para el hogar en Japón con base
+en esta tecnología que ejecutaba una variación del Pong.
+En 1978, la empresa comenzó a vender videojuegos operados por monedas. Tuvo su primer éxito con Donkey
+Kong, diseñado por Sigeru Miyamoto.
+controladores del mapa de memoria (MMC) que tomaban el control de parte del trabajo de procesamiento de
+gráicas de los chips de la consola, por lo que permitían
+al sistema ejecutar juegos más complejos. Con la adición
+de los chips MMC, el potencial para juegos más complejos y soisticados se había logrado. Con el tiempo, los
+ingenieros de Nintendo desarrollaron chips MMC más
+poderosos, lo que posibilitó al sistema de ocho bits hacer
+cosas que en un principio parecían imposibles. Los ingenieros también idearon una forma de incluir un sistema
+de reserva de batería en los cartuchos, lo que permitía
+a algunos juegos almacenar la información de manera
+independiente, para mantener un registro de dónde se
+había quedado un jugador en el juego o de sus puntajes.
+El Famicom
+A principios de la década de los ochenta, el jefe de la
+empresa, Hiroshi Yamauchi, decidió que Nintendo tenía
+que desarrollar su consola de videojuegos. Presionó a los
+ingenieros de la empresa para desarrollar una máquina
+que combinara capacidades superiores de procesamiento
+de gráicas y bajo costo. Yamauchi quería que la máquina
+se pudiera vender en $75, menos de la mitad del precio
+de las máquinas de la competencia de aquella época.
+Bautizó a la máquina Family Computer o Famicom. La
+máquina que sus ingenieros diseñaron estaba basada en
+el control, la consola y un formato de cartucho insertable que Fairchild había inventado. Contenía dos chips
+hechos a la medida: una unidad de procesamiento central
+de ocho bits y una unidad de procesamiento de gráicas.
+Ambos chips se habían reducido para ejecutar sólo funciones esenciales. En ese tiempo había un procesador
+de 16 bits, pero para mantener los costos al mínimo,
+Yamauchi rehusó emplearlo.
+Los juegos
+Yamauchi reconoció que el gran hardware no se vendería por sí solo. La llave para entrar al mercado, pensó,
+eran los juegos grandiosos. Yamauchi había instruido a
+los ingenieros, mientras desarrollaban el hardware, para
+que se aseguraran de que “fuera apreciado por los ingenieros de software”. Nintendo decidió que se convertiría en un paraíso para los diseñadores de juegos. “Un
+hombre ordinario”, decía Yamauchi, “no puede desarrollar buenos juegos, sin importar cuánto lo intente. Unas
+cuantas personas en este mundo pueden desarrollar los
+juegos que todos quieren. Esas personas son las que queremos en Nintendo”.10
+Yamauchi tenía una ventaja en la persona de Sigeru
+Miyamoto. Este último se había unido a Nintendo
+a la edad de 24 años. Graduado del Colegio Kanazawa Munici de Artes Industriales, Yamauchi lo contrató como un favor a su padre y viejo amigo, a pesar
+de no tener idea de qué hacer con un artista. Durante
+tres años, Miyamoto trabajó como tal para Nintendo.
+Después, en 1980, Yamauchi llamó a Miyamoto a su
+oicina. Nintendo había comenzado a vender videojuegos para máquinas de monedas, pero uno de sus juegos,
+Radarscope, era un desastre. ¿Podría Miyamoto inventar uno nuevo? Miyamoto estaba encantado. Siempre
+había querido pasar su tiempo dibujando caricaturas, y
+en su época de estudiante, constantemente jugaba videojuegos. Miyamoto pensaba que éstos podrían utilizarse
+para dar vida a las caricaturas.11
+Nintendo se acercó a Ricoh, el gigante de la electrónica que tenía capacidad de sobra para la fabricación de
+semiconductores. Los empleados que contactaron con
+Ricoh dijeron que los chips tenían que costar menos
+de 2 000 yenes. Ricoh pensó que ese precio era absurdo.
+Como respuesta, Yamauchi garantizó a Ricoh la compra
+de tres millones de chips en menos de dos años. Dado
+que las empresas líderes en Japón estaban vendiendo, a
+lo más, 30 000 videojuegos al año en esa época, muchos
+dentro de Nintendo pensaron que este compromiso era
+exorbitante, pero Ricoh decidió arriesgarse.9
+Otra característica de la máquina era su memoria:
+2 000 bits de memoria de acceso aleatorio (RAM), en
+comparación con los 256 bits de RAM en la máquina
+Atari. El resultado fue una máquina con capacidades
+superiores de procesamiento de gráicas y una acción
+más rápida que podía ejecutar juegos mucho más complejos que los juegos de Atari. Los ingenieros de Nintendo también integraron un conjunto nuevo de chips a
+los cartuchos de juego. Además de los chips que contenían el programa del juego, Nintendo desarrolló chips
+El juego que Miyamoto desarrolló fue toda una revelación. En la época en la que la mayoría de los videojuegos de máquinas de monedas carecían de personajes o
+profundidad, Miyamoto creó uno en torno a una historia que tenía ambas cosas. La mayoría de los juegos trataba de batallas con invasores espaciales o de héroes que
+lanzaban láseres a los extraterrestres; el juego de Miya-

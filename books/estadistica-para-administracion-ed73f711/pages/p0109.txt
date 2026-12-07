@@ -1,0 +1,44 @@
+Medidas de tendencia central y de posición
+En este ejemplo lo más importante es determinar la característica predominante del conjunto,
+es decir, la moda, ya que no tiene sentido encontrar el valor de la media o la mediana del género
+de los marinos, estado civil, etcétera.
+Definición
+La moda (Mo) es la característica que más se repite dentro de un conjunto de datos.
+La moda, a diferencia de la media y mediana, puede no existir en el conjunto de datos o no
+puede ser única (unimodal). Para entender esto, observe los ejemplos siguientes:
+C
+Cuadro 2.10
+Datos
+Moda (Mo)
+a) Unimodal 1,2,3,4,4,5,5,5,6,6,7,8,9
+Mo 5 5
+b) Bimodal 1,2,3,3,4,4,4,5,5,5,6,6,7,8,9
+Mo 5 4 y Mo 5 5
+c) Sin moda 1,2,3,4,5,6,7,8,9
+Mo 5 0
+En este último ejemplo, se expresa matemáticamente la ausencia de moda en la serie de datos
+como: Mo 5 0; esto es, la moda no es cero, sino ausencia de moda. En el caso de que haya más de
+dos datos que tengan la misma frecuencia se considera que no hay moda.
+Cálculo de la moda para datos agrupados
+Los datos agrupados se clasifican en agrupados por frecuencia y en intervalos de clase y frecuencia. Para calcular la moda a partir de un cuadro de distribución de frecuencias se llevan a cabo los
+siguientes pasos.
+Cálculo de la moda de un cuadro de datos agrupados en frecuencias
+1. Ordenar los datos en forma ascendentes o en forma descendente.
+2. Localizar la clase modal; esta se identifica fácilmente porque es la que presenta mayor frecuencia absoluta. También se puede presentar el caso en que haya dos o más clases modales, o bien,
+que no haya ninguna (todas las clases tienen la misma frecuencia).
+3. Una vez que se ubica la clase modal, se procede a tomar el dato que presenta la frecuencia, así
+se obtiene el valor de la moda.
+En una tienda de ropa para hombres se vendieron 28 pantalones de diferente color; para realizar
+el siguiente pedido, al dueño de la tienda le interesa saber cuál color tuvo mayor demanda.
+EJEMPLO 21
+C
+Cuadro 2.11
+Color
+Azul
+Gris
+Marrón
+Verde
+Pantalones
+El color con mayor demanda es el marrón; por tanto el valor de la moda es diez.
+Encontrar el valor de la moda del cuadro 2.12 de distribución de frecuencias.
+EJEMPLO 22

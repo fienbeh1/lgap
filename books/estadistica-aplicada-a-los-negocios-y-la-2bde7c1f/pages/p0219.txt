@@ -1,0 +1,55 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+3.
+Calcule la media y la varianza de la siguiente distribución de probabilidad.
+x
+P(x)
+.1
+.3
+.2
+.4
+4.
+¿Cuáles de las siguientes variables aleatorias son discretas y cuáles continuas?
+a) El número de cuentas nuevas conseguidas por un vendedor en un año.
+b) El tiempo que transcurre entre la llegada de cada cliente en un cajero automático.
+c) El número de clientes en la estética Big Nick.
+d) La cantidad de combustible que contiene el tanque de gasolina de su automóvil.
+e) La cantidad de miembros del jurado pertenecientes a una minoría.
+f) La temperatura ambiente el día de hoy.
+5.
+La información que sigue representa el número de llamadas diarias al servicio de emergencia por
+el servicio voluntario de ambulancias de Walterboro, Carolina del Sur, durante los últimos 50 días.
+En otras palabras, hubo 22 días en los que se realizaron 2 llamadas de emergencia, y 9 días en los
+que se realizaron 3 llamadas de emergencia.
+Número de llamadas
+Frecuencia
+Total
+a) Convierta esta información sobre el número de llamadas en una distribución de probabilidad.
+b) ¿Es un ejemplo de distribución de probabilidad discreta o continua?
+c) ¿Cuál es la media de la cantidad de llamadas de emergencia al día?
+d ) ¿Cuál es la desviación estándar de la cantidad de llamadas diarias?
+6.
+El director de admisiones de Kinzua University en Nueva Escocia estimó la distribución de admisiones de estudiantes para el segundo semestre con base en la experiencia de años pasados.
+¿Cuál es el número de admisiones esperado para el segundo semestre? Calcule la varianza y la
+desviación estándar del número de admisiones.
+Admisiones
+Probabilidad
+1 000
+.6
+1 200
+.3
+1 500
+.1
+7.
+Belk Department Store tiene una venta especial este fin de semana. Los clientes que registren cargos por compras de más de $50 en su tarjeta de crédito de Belk recibirán una tarjeta especial de
+la lotería de la empresa. El cliente raspará la tarjeta, la cual indica la cantidad que se descontará
+del total de compras. A continuación aparecen la suma del premio y el porcentaje de tiempo que
+se deducirá del total de las compras.
+Suma de premios
+Probabilidad
+$ 10
+.50
+.40
+.08
+.02
+a) ¿Cuál es la cantidad media deducida de la compra total?
+b) ¿Cuál es la desviación estándar de la cantidad deducida del total de las compras?

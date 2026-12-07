@@ -1,0 +1,17 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+y
+Puntuación de eficiencia
+Años de servicio
+x
+F Figura 9.4 Curvilínea directa.
+e) Curvilínea inversa.
+Al estudiar los datos de la variable (X ) y la variable (Y ) en el cuadro 9.5, y graficar los
+puntos (x, y), se observa que esta sigue el patrón de comportamiento de una línea curvilínea
+inversa; compruebe esto trazando esta línea sobre los puntos de la gráfica.
+C
+Cuadro 9.5 Datos de la variable (X ) y la variable (Y )
+X
+Y
+y
+x
+F Figura 9.5 Curvilínea inversa.

@@ -1,0 +1,90 @@
+=
++
++
++ …+
++
++
+S
+La suma anterior también se puede escribir de la siguiente forma:
+=
++
++
++ …+
++
++
+S
+Sumando las igualdades anteriores:
+=
++
++
++
++
++
++ …
++
++
++
++
++
+S
+(1
+100)
+(2
+99)
+(3
+98)
+(98
+3)
+(99
+2)
+(100
+1)
+=
++
++
++ …+
++
++
+S
+Por lo tanto,
+S
+(100)(101)
+Es decir,
+S
+(100)(101)
+Las investigaciones de Gauss abarcaron todas las áreas de la matemática. En su
+tesis doctoral, escrita a los 22 años, demostró el teorema fundamental del álgebra,
+escribió un tratado sobre la teoría de los números, ideó el método de mínimos cuadrados, hizo aportaciones notables en el campo de las curvas y desarrolló un método
+general de resolución de ecuaciones binomias. Además, realizó importantes contribuciones a los campos de la astronomía y la física y fue director del observatorio de
+Göttingen. Su obra principal fue Disquisitione Arithmeticae, publicada en 1801. Gauss
+murió, mientras dormía, el 23 de febrero de 1855.
+Ejercicios
+1. Utilice el método empleado por Gauss para obtener las siguientes sumas:
+a) 1  2  3  …  1000
+b) 2  4  6  8  …  500
+c) 1  2  3  ….  n
+Ejercicios 4.2
+1.
+Diga si las siguientes sucesiones son aritméticas, suponiendo que el
+patrón continúa. En caso afirmativo, obtenga la diferencia común.
+a)
+}
+2,10,18,26,
+b)
+}
+3,6,12,24,
+c)
+}
+42,37,32,27,
+d)
+}
+16,18.5,21,23.5,
+e)
+}
+50,58,53,61,
+f)
+}
+2, 5
+3 , 4
+3 ,1,
+Sucesiones y series

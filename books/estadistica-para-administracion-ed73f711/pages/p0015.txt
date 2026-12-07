@@ -1,0 +1,37 @@
+¿Qué es la estadística?
+b) Población infinita. Esta se forma por un número de elementos que no pueden listarse o enumerarse en su totalidad, ya que no se conoce nunca el último elemento que forma la población.
+El número de puestos ambulantes en el estado de Jalisco.
+EJEMPLOS
+El número de profesores de la República Mexicana.
+Los trabajadores de la industria de la construcción.
+El número de discos de música pirata que se han vendido en la República Mexicana del año
+2000 al 2016.
+Parámetro. Es la medida que cuantifica una característica que ha sido estudiada para una
+población. Este valor se considera verdadero, ya que su origen parte del estudio de cada uno de
+los datos que constituyen a la población. Por lo general, los parámetros se denotan con letras
+griegas; por ejemplo, la media de la población (m), la varianza de la población (s2), la desviación
+estándar de la población (s).
+En ocasiones un investigador de mercado, quiere conocer el valor de un parámetro; por lo
+general, esto no es posible debido al tiempo, al dinero necesario y al personal necesario para realizarlo y al que procesará los datos, para realizar un censo. Entonces el investigador debe tomar
+una muestra al azar de la población y calcular un estadístico de la muestra, lo que le permitirá
+inferir por estimación el valor del parámetro.
+Censo. Se conoce así al estudio de todos y cada uno de los elementos de una población; este
+consiste en aplicar una encuesta a todos los elementos que integran una población; en otras palabras, es un estudio exhaustivo de esa población. Por ejemplo, los censos de población que se realizan cada 10 años en México.
+El censo es una buena opción cuando:
+La población es pequeña.
+Se requiere una exactitud total.
+El tamaño de la muestra es tan grande que se acerca al tamaño de la población.
+En la práctica, en ciertas ocasiones no es posible realizar un censo cuando:
+La población es infinita.
+Se requiere tener información rápidamente.
+Hay escasez de recursos económicos o presupuestales, humanos y límites de tiempo.
+Encuesta. Es un instrumento organizado para conocer o encontrar hechos, es decir, proporciona datos que son necesarios para la investigación.
+Una encuesta no debe:
+Ser larga, a fin de que el entrevistado no pierda interés.
+Estar redactado confusamente.
+Omitir preguntas importantes.
+Tener preguntas inductivas o tendenciosas.
+Incluir dos variables en una preguntas ¿el profesor necesita cursos de capacitación en pedagogía y docencia).
+Utilizar tecnicismos, sin haberse definido con anterioridad.
+Utilizar palabras con diferente significado (por ejemplo: banco para sentarse o banco como
+institución financiera).

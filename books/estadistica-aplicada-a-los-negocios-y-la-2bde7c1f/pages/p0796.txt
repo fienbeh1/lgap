@@ -1,0 +1,34 @@
+Apéndices
+APÉNDICE A: CONJUNTOS DE DATOS
+A.1
+Conjunto de datos 1: Ventas inmobiliarias de Goodyear, Arizona
+A.2
+Conjunto de datos 2: Ligas Mayores de Béisbol, temporada 2009
+A.3
+Conjunto de datos 3: Autobuses del Distrito Escolar Buena
+A.4
+Conjunto de datos 4: Applewood Auto Group
+A.5
+Conjunto de datos bancarios: caso del Century National Bank
+APÉNDICE B: TABLAS
+B.1
+Áreas bajo la curva normal
+B.2
+Distribución t de Student
+B.3
+Valores críticos de ji cuadrada
+B.4
+Valores críticos de la distribución F
+B.5
+Distribución de Poisson
+B.6
+Tabla de números aleatorios
+B.7
+Valores T de Wilcoxon
+B.8
+Factores de las tablas de control
+B.9
+Distribución de probabilidad binominal
+B.10 Valores críticos del estadístico d de Durbin-Watson
+APÉNDICE C:
+Respuestas a los ejercicios impares y ejercicios de repaso

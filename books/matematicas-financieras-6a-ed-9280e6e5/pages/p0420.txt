@@ -1,0 +1,156 @@
+El interés ganado es:
+[
+]
+=
+−
+=
+−
++
++
+I
+F
+P
+19 586.05
+(1000)(3)
+(2000)(3)
+(2500)(4)
+I
+$586.05
+■
+Ejemplo 9.10
+Rafael, un pescador, compró a crédito un motor fuera de borda de 15 caballos de fuerza para su lancha. El pago se hará mediante 4 abonos trimestrales vencidos, de la
+siguiente forma: $9134.80 dentro de 3 meses, $7307.84 dentro de 6 meses, $5480.88
+dentro de 9 meses y $2283.70 dentro de un año. Si la tasa de interés cobrada es del
+21% anual capitalizable cada mes, obtenga el precio de contado del motor y elabore la
+tabla de amortización.
+Solución
+El diagrama de tiempo es el siguiente:
+9134.80
+7307.84
+5480.88
+P
+donde P es el precio de contado del motor.
+Solución 1
+2283.70
+12 meses
+Para obtener el precio de contado de los pagos se plantea la siguiente ecuación de
+valor, estableciendo la fecha focal en el momento actual:
+−
+−
+P
+9134.80 1
+0.21
+7307.84 1
+0.21
+=
++
+⎛
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+−
+5480.88 1
+0.21
+2283.70 1
+0.21
+⎠
+⎟⎟
++
++
+⎛
+⎞
++
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+P
+$21 800
+Solución 2
+Se calcula la tasa de interés equivalente que sea capitalizable cada trimestre:
+⎠
+⎟⎟
+−
+⎡
+⎤
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+=
+i
+0.21
+1 4
+21.36964%
+eq
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎣
+⎦
+Se establece la siguiente ecuación de valor:
+−
+−
+P
+9134.80 1
+0.2136964
+7307.84 1
+0.2136964
+=
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+−
+5480.88 1
+0.2136964
+2283.70 1
+0.2136964
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
++
++
+⎛
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
+P
+$21 800
+Otras anualidades

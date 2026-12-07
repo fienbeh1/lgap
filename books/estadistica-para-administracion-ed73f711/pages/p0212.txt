@@ -1,0 +1,51 @@
+Capítulo 4  Variable aleatoria y distribuciones discretas de probabilidad
+Las estaturas de estos empleados, producto también de una medición, están entre 1.54 m y 1.75
+m, y como puede observarse, toman cualquier valor; es decir, se trata de una variable aleatoria
+continua.
+Distribución de probabilidades
+de una variable aleatoria discreta
+Una distribución de probabilidades de una variable aleatoria discreta es el conjunto de todos los
+posibles resultados numéricos de un experimento a los que se puede asignar un valor de ocurrencia o probabilidad. Este conjunto de resultados son mutuamente excluyentes y pueden expresarse
+mediante una fórmula, una gráfica o por medio de un cuadro estadístico.
+Matemáticamente hablando, la distribución de probabilidades de una variable aleatoria discreta X es una función PX (x) que da un valor de probabilidad a cada valor x que forma la variable
+aleatoria X.
+Esta distribución de probabilidades de una variable aleatoria discreta X tiene las siguientes
+propiedades:
+La probabilidad Px (x) de cada valor que presenta la variable X debe tomar un valor numérico
+en el intervalo 0 # PX (x) # 1
+n
+La suma de las probabilidades para todos los valores (xi) de X es igual a 1; es decir,
+(
+)
+para toda i 5 1, 2, 3, ..., n
+5∑P
+x
+X
+i
+i
+Como cada valor de X es un suceso mutuamente excluyente, sus probabilidades son aditivas,
+es decir,
+P(X 5 x1 x X 5 x2) 5 Px (x1) 1 Px (x2)
+Si se retoma el ejemplo de la oficina de la Tesorería de la Ciudad de México, a cada valor de la
+variable aleatoria se le puede asignar un valor numérico de ocurrencia (probabilidad) en la siguiente forma:
+Por ejemplo, la probabilidad de que se presenten 121 contribuyentes es
+(
+121)
+0.05
+P X
+Con el mismo procedimiento se calcula la distribución de probabilidad de los valores numéricos que toma la variable aleatoria discreta (cuadro 4.5).
+C
+Cuadro 4.5
+Número de contribuyentes
+X
+Días observados
+en este nivel
+Probabilidad de que la variable
+aleatoria X se presente
+0.0250
+0.0500
+0.0875
+0.1125
+0.1375
+0.1750
+0.1375

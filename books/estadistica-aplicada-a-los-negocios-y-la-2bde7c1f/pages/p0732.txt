@@ -1,0 +1,58 @@
+18.6 Correlación por orden de rango
+La regla de decisión es rechazar H0 si el valor calculado de t es mayor que 1.812 (del apéndice B.2, con un nivel de significancia de 0.05, prueba de una cola y 10 grados de libertad, determinado mediante n  2  12  2  10).
+t  rsA
+n  2
+1  r s
+2  .785A
+12  2
+1  .7852  4.007
+El valor calculado de t es 4.007:
+Se rechaza H0 debido a que el valor t calculado de 4.007 es mayor que 1.812. Se acepta H1.
+Hay evidencia de una correlación positiva entre los rangos del reclutador en el campus y los
+rangos asignados durante la capacitación.
+Autoevaluación 18-7
+Una muestra de personas que solicitan empleo en una fábrica de Davis Enterprises reveló las
+siguientes calificaciones sobre una prueba de percepción ocular (X) y una prueba de aptitudes para
+la mecánica (Y):
+Percepción
+Aptitud para
+Percepción
+Aptitud para
+Sujeto
+ocular
+la mecánica
+Sujeto
+ocular
+la mecánica
+a)
+Calcule el coeficiente de correlación por rangos.
+b)
+Con un nivel de significancia de 0.05, ¿es posible concluir que la correlación entre la población
+es diferente de 0?
+Ejercicios
+25. ¿A los esposos y las esposas les gustan los mismos programas de televisión? En un estudio
+reciente de Nielsen Media Research se pidió a matrimonios jóvenes calificar programas de mejor
+a peor. Una calificación de 1 indica el programa más agradable, y una calificación de 14, el menos
+agradable. Los resultados de una pareja casada son:
+Programa
+Calificación de los hombres
+Calificación de las mujeres
+60 Minutes
+CSI, New York
+Bones
+SportsCenter
+Late Show with David Letterman
+NBC Nightly News
+Law and Order: Los Angeles
+Miami Medical
+Survivor
+Office
+American Idol
+Grey’s Anatomy
+House
+Criminal Minds
+a) Elabore un diagrama de dispersión. Coloque las calificaciones de los hombres en el eje horizontal y las de las mujeres en el eje vertical.
+b) Calcule el coeficiente de correlación por rangos entre las calificaciones de los hombres y las
+mujeres.
+c) A un nivel de significancia de 0.05, ¿es posible concluir que hay una asociación positiva entre
+las dos calificaciones?

@@ -1,0 +1,59 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+confianza” hasta el nivel de confianza que se requiere. En este caso, desea el nivel de confianza de 95%, así que vaya a la columna con el encabezamiento “95%”. La columna del margen
+izquierdo se identifica como “gl”. Estas palabras se refieren al número de grados de libertad,
+esto es, el número de observaciones incluidas en la muestra menos el número de muestras, el
+cual se escribe n  1. En este caso es de 10  1  9. ¿Por qué se decidió que había 9 grados de libertad? Cuando se utilizan estadísticas de la muestra, es necesario determinar el
+número de valores que se encuentran libres para variar.
+Para ilustrarlo, suponga que la media de cuatro números es de 5. Los cuatro números son
+7, 4, 1 y 8. Las desviaciones respecto de la media de estos números deben sumar 0. Las desviaciones de 2, 1, 4 y 3 suman 0. Si se conocen las desviaciones de 2, 1 y 4, el
+valor de 3 se fija (se restringe) con el fin de satisfacer la condición de que la suma de las desviaciones debe totalizar 0. Por consiguiente, 1 grado de libertad se pierde en un problema de
+muestreo que implique la desviación estándar de la muestra, pues se conoce un número (la
+media aritmética). En el caso de un nivel de confianza de 95% y 9 grados de libertad, seleccione la fila con 9 grados de libertad. El valor de t es 2.262.
+Para determinar el intervalo de confianza se sustituyen los valores en la fórmula (9-2):
+1n  0.32  2.262 0.09
+110  0.32  .064
+X  t s
+Los puntos extremos del intervalo de confianza son 0.256 y 0.384. ¿Cómo interpretar este
+resultado? Si repitiéramos este estudio 200 veces, calculando el intervalo de confianza de 95%
+con cada media de la muestra y la desviación estándar, 190 intervalos incluirían la media poblacional. Diez intervalos no la incluirían. Éste es el efecto del error muestral. Otra interpretación
+es concluir que la media poblacional se encuentra en este intervalo. El fabricante puede estar
+seguro (95% seguro) de que la profundidad media de las cuerdas oscila entre 0.256 y 0.384
+pulgadas. Como el valor de 0.30 se encuentra en este intervalo, es posible que la media de la
+población sea de 0.30 pulgadas.
+He aquí otro ejemplo para explicar el uso de los intervalos de confianza. Suponga que un
+artículo publicado en el periódico local indica que el tiempo medio para vender una residencia
+de la zona es de 60 días. Usted selecciona una muestra aleatoria de 20 residencias que se
+vendieron en el último año y encuentra que el tiempo medio de venta es de 65 días. De acuerdo con los datos de la muestra, crea un intervalo de confianza de 95% de la media de la población. Usted descubre que los puntos extremos son 62 y 68 días. ¿Cómo interpreta este
+resultado? Puede confiar de manera razonable en que la media poblacional se encuentre dentro de este intervalo. El valor propuesto para la media poblacional, es decir, 60 días, no se
+incluye en el intervalo. No es probable que la media poblacional sea de 60 días. La evidencia
+indica que la afirmación del periódico local puede no ser correcta. En otras palabras, parece
+poco razonable obtener la muestra que usted tomó de una población que tenía un tiempo de
+venta medio de 60 días.
+El siguiente ejemplo mostrará detalles adicionales para determinar e interpretar el intervalo de confianza. Se usó Minitab para realizar los cálculos.
+Ejemplo
+El gerente de Inlet Square Mall, cerca de Ft. Myers, Florida, desea estimar la cantidad media
+que gastan los clientes que visitan el centro comercial. Una muestra de 20 clientes revela las
+siguientes cantidades.
+$48.16
+$42.22
+$46.82
+$51.45
+$23.78
+$41.86
+$54.86
+37.92
+52.64
+48.59
+50.82
+46.94
+61.83
+61.69
+49.17
+61.46
+51.35
+52.68
+58.84
+43.88
+¿Cuál es la mejor estimación de la media poblacional? Determine un intervalo de confianza de
+95%. Interprete el resultado. ¿Concluiría de forma razonable que la media poblacional es
+de $50? ¿Y de $60?

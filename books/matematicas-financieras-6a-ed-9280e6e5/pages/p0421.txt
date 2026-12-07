@@ -1,0 +1,88 @@
+Utilizando la tasa de interés capitalizable trimestralmente, se elabora la tabla de
+amortización.
+Trimestre
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+21 800.00
+7970.15
+1164.65
+9134.80
+13 829.85
+6568.99
+738.85
+7307.84
+7260.86
+5092.98
+387.90
+5480.88
+2167.88
+2167.88
+115.82
+2283.70
+0.00
+Total
+21 800.00
+2407.22
+24 207.22
+■
+Ejemplo 9.11
+Susana abrió una cuenta de ahorro mediante un depósito de $3400. Dos meses después depositó $2800, y dos meses más tarde hizo un depósito por $3600. Pasados dos
+meses del último depósito, Susana retiró su dinero recibiendo $10 262.51 en total. Si
+la capitalización de los intereses es mensual, obtenga la tasa de interés que le pagó el
+banco.
+Solución
+10 262.51
+meses
+Si se toma como fecha focal la flecha de retiro del dinero, se puede formular la siguiente
+ecuación de valor:
+=
++
+⎛
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎞
+i
+i
+i
+10 262.51
+3400 1
+2800 1
+3600 1
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
+La ecuación de valor anterior se puede resolver mediante métodos analíticos o por
+prueba y error; sin embargo, resulta más sencillo resolverla mediante una calculadora
+graficadora o una calculadora financiera.
+donde i es la tasa anual de interés.
+El valor de i que satisface a la ecuación de valor es:
+i
+0.14
+14% anual capitalizable cada mes
+■
+Muchas de las anualidades variables utilizadas en la práctica son del tipo creciente
+o decreciente, y los aumentos o disminuciones se llevan a cabo de forma constante.
+Una serie de gradiente es una sucesión de pagos hechos a intervalos iguales de
+tiempo y que aumentan o disminuyen de manera uniforme de acuerdo con una regla
+establecida. La cantidad constante de aumento o disminución recibe el nombre de
+gradiente, y la cantidad usada como inicio de la serie recibe el nombre de cantidad
+base, o simplemente base.
+Se consideran dos clases de gradientes: el gradiente aritmético, o lineal, y el gradiente geométrico, o exponencial.
+Matemáticas financieras

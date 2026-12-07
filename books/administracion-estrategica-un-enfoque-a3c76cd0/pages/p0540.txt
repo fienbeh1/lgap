@@ -1,0 +1,83 @@
+Sección A: Casos de negocios: Nacionales y globales
+C60
+Para inales de 1980, Apple había vendido más de
+100 000 Apple II, con lo que la empresa se convirtió en
+el líder de la incipiente industria de las computadoras
+personales. La empresa había ejecutado con éxito su
+oferta pública inicial (OPI), estaba generando más de
+$200 millones en ventas anuales y era rentable. Con
+las buenas ventas de la serie Apple II, en especial en el
+mercado educativo, Apple lanzó su siguiente producto,
+la Apple III, en el otoño de 1980. Fue un fracaso. La
+computadora estaba repleta de fallas y sufría constantes descomposturas. Se habían apresurado demasiado
+por lanzar al mercado la Apple III. Por tanto, Apple
+reintrodujo una Apple III rediseñada en 1981, pero
+continuó siendo superada por las ventas de la Apple
+II. De hecho, la empresa continuó produciendo las versiones sucesivas de la familia Apple II, cada una con
+mejoras a la versión anterior, hasta 1993. En total,
+se vendieron más de dos millones de computadoras
+Apple II. La serie se convirtió en el estándar de las
+aulas de clase estadounidenses, donde se les valoraba
+por su uso intuitivo y fácil. Además, Apple II fue el
+pilar de la empresa hasta inales de la década de los
+ochenta, cuando una versión mejorada de la Macintosh comenzó a venderse en gran medida.
+sería el garaje de Steve Jobs, quien sugirió que llamaran
+a la empresa Apple y a su primera máquina Apple I. Vendieron alrededor de 20 computadoras a $666 cada una.
+Fijaron este precio como una especie de broma.
+Apple I tenía varias limitaciones: entre las más evidentes es que no tenía caja metálica, teclado o toma de
+corriente. También requería de varias horas de ensamblaje laborioso a mano. A inales de 1976, Woz estaba
+trabajando en un reemplazo de Apple I, la Apple II.4 En
+octubre de 1976, con la Apple II en desarrollo, Jobs y
+Woz conocieron a Mike Markkula. Con sólo 34 años,
+Markkula ya era un millonario retirado, que hizo su
+pequeña fortuna en Fairchild e Intel. Markkula no tenía
+planes para regresar pronto al negocio, pero una visita al
+garaje de Jobs lo cambió todo. Se comprometió a invertir
+$92 000 por una tercera parte de la empresa y prometió
+que su máxima inversión sería de $250 000. Impactados,
+Jobs y Woz aceptaron que se les uniera como socio. Fue
+una decisión crucial. La combinación de las habilidades
+técnicas de Woz, la visión y el entusiasmo empresarial de
+Jobs y el conocimiento de los negocios y los contactos
+de Markkula fue muy poderosa. Markkula dijo a Jobs
+y Woz que ninguno de ellos tenía la experiencia para
+manejar una empresa y los persuadió para contratar a
+un presidente, Michael Scott, que había trabajado para
+Markkula en Fairchild.
+La PC de IBM y sus repercusiones
+Apple II se lanzó en 1977 a un precio de $1 200. La
+primera versión fue una computadora integrada con un
+microprocesador Motorola e incluía un teclado, una
+toma de corriente, un monitor y el software de programación BASIC. Fue Steve Jobs quien impulsó a Woz a
+diseñar una máquina integrada: quería algo fácil de usar,
+no sólo un juguete para los geeks. Jobs también insistió
+en que la Apple II se viera bien. Tenía una cubierta atractiva sin tornillos y tuercas visibles. Esto la diferenció de
+la mayoría de las computadoras personales de la época
+que se veían como si las hubieran ensamblado aicionados en sus hogares (algo común en ese tiempo).
+El éxito de Apple estimuló a la empresa de computadoras más grande del mundo, IBM, a acelerar su ingreso
+al mercado de las computadoras personales. IBM tenía
+un negocio gigantesco y muy rentable de computadoras mainframe, pero hasta el momento no había podido
+desarrollar una computadora personal, a pesar de dos
+intentos. Para llegar con rapidez al mercado con su tercer
+proyecto de PC, IBM rompió con su práctica arraigada
+de usar su tecnología patentada para desarrollar una PC.
+En lugar de ello, adoptó una “arquitectura abierta”, para
+lo cual compraba a otros fabricantes los componentes
+que necesitaba para su PC. Estos componentes incluían
+un procesador de 16 bits de Intel y un sistema operativo
+MS-DOS, que una pequeña empresa del estado de Washington, Microsoft, le había licenciado.
+En 1978, Apple comenzó a vender la versión de la
+Apple II que incorporaba algo nuevo: una unidad de
+disco, la cual resultó ser una innovación crucial, pues
+permitió a terceros, es decir, a los desarrolladores editar software para la Apple II que pudiera cargarse por
+medio de los discos lexibles. Pronto comenzaron a aparecer programas, entre ellos el EasyWriter, un procesador de textos, y VisiCalc, una hoja de cálculo. VisiCalc
+tuvo un éxito inmediato y creó un nuevo conjunto de
+clientes, personas de negocios que podían usarlo para
+su planeación inanciera y contabilidad. Como VisiCalc
+sólo estaba disponible para Apple II, ayudó a impulsar
+la demanda de la máquina.
+Microsoft había estado en la industria desde su origen y había editado una versión del lenguaje de programación BASIC para el Atari de MITS en 1977, la primera
+PC nunca antes producida. El deseo de IBM por licenciar su BASIC la llevó a Redmond para hablar con el
+presidente de la empresa, Bill Gates. Gates, que aún era
+un joven de veintitantos, persuadió a IBM de adoptar un
+procesador de 16 bits (en un principio, IBM había considerado un procesador menos poderoso de 16 bits). Su

@@ -1,0 +1,81 @@
+e) Sucesión geométrica con r = 2.7
+f) Sucesión no geométrica
+2. a) 4, 12,36, 108, 324: r = 3
+b) 2.65, 7.0225, 18.609625, 49.31550625,
+130.6860916; r = 2.65
+c) 4, 1.6, 0.64, 0.256, 0.1024; r = 0.4
+3. a)12,24,48,96,192,384
+b) -4, 12, -36, 108, -324, 972
+c) −25, − 5, − 1,
+4. 0.4710128697
+5. 1.980704063 × 1028
+6. an = (−10)(2)n−1; a₁ = −5120
+7. an = 6(−2)n−1; a13 = 24 576
+8. an = (1.3)ⁿ; a₂s = 705.6410015
+9. a) 33 554 430
+b) 147 620
+c) 12.27406625
+d) 2.848082252
+10. a12 = m−12n14
+11. a) 14 términos
+b) 12 términos
+12.3
+13. 15.875
+14.3
+15. 135
+16. a) a1 =
+; r = 2
+b) a = 2a−1
+(2) n−1
+an =
+d) 256; 10 230
+1-2
+17. a) a₁ = 340;r =
+b)
+an-1
+an
+=
+n-1
+c) an = 340
+二2
+d) 0.1660156625; 679.8339844
+504 Matemáticas financieras
+18. a) a₁ = 5;r = −2
+b) a = −2an−1
+c) a = 5(−2)n−1
+d) 320; 215
+19. $26.82
+20. 37 262 461 habitantes
+21. $16 640 102.50
+22. $3 289 880.45
+23. $1.144561273 × 1028; $1.71684191 × 1028
+24. a) 74.18 millones de dólares
+b) 142.47 millones de dólares
+25. 4.2% anual
+26. 25.42 años
+27. a) Sn = 0.9 Sn−1, Con S = 85 000. $76 500;
+$68 850; $61 965; $55 768.50; $50 191.65;
+$45 172.49; $40 655.24; $36 589.71.
+b) Sn = 85 000 (0.9)n-1; $36 589.71
+c) 20 meses
+28. 224 318 sarapes
+29. 16 horas 14 minutos
+30. $482 662.67;$69 571
+31. $182 480.06
+32. a) 0.5; b) Suma infinita; c) 66.6666667
+33. a) 1.333333; b) 67,666.666667; c) 15
+34. a) 395.14 mg; b) 500 mg
+35. 0.750 litros
+Capítulo 5
+Ejercicios 5.1
+3. Dinero proviene del latín denarius, nombre de una
+moneda de plata utilizada por los romanos.
+4. El Banco de México tiene la facultad exclusiva
+de proveer de billetes y monedas a la economía
+nacional.
+5. El bitcoin es una moneda virtual creada en 2009
+por un hacker anónimo, conocido como Satoshi
+Nakamoto.
+Ejercicios 5.2
+1. El interés es la cantidad a pagar por el uso del dinero tomado en préstamo. La tasa de interés es el
+costo del dinero.

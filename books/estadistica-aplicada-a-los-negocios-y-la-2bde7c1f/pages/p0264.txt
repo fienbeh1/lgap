@@ -1,0 +1,52 @@
+7.4 Distribución de probabilidad normal estándar
+Ejercicios
+17. Una distribución normal tiene una media de 50 y una desviación estándar de 4.
+a) Calcule la probabilidad de un valor localizado entre 44.0 y 55.0.
+b) Calcule la probabilidad de un valor mayor que 55.0.
+c) Calcule la probabilidad de un valor localizado entre 52.0 y 55.0.
+18. Una población normal tiene una media de 80.0 y una desviación estándar de 14.0.
+a) Calcule la probabilidad de un valor localizado entre 75.0 y 90.0.
+b) Calcule la probabilidad de un valor de 75.0 o menor.
+c) Calcule la probabilidad de un valor localizado entre 55.0 y 70.0.
+19. De acuerdo con el Internal Revenue Service (IRS) el reembolso medio de impuestos en 2007 fue
+de $2 708. Suponga que la desviación estándar es de $650 y que las sumas devueltas tienen una
+distribución normal.
+a) ¿Qué porcentajes de reembolsos son superiores a $3 000?
+b) ¿Qué porcentajes de reembolsos son superiores a $3 000 e inferiores a $3 500?
+c) ¿Qué porcentajes de reembolsos son superiores a $2 500 e inferiores a $3 500?
+20. El número de espectadores de American Idol tiene una media de 29 millones, con una desviación
+estándar de 5 millones. Asuma que esta distribución sigue una distribución normal. ¿Cuál es la
+probabilidad de que el programa de la próxima semana:
+a) tenga entre 30 y 34 millones de espectadores?
+b) tenga cuando menos 23 millones de espectadores?
+c) sobrepase los 40 millones de espectadores?
+21. WNAE, estación de AM dedicada a la transmisión de noticias, encuentra que la distribución del
+tiempo que los radioescuchas sintonizan la estación tiene una distribución normal. La media de la
+distribución es de 15.0 minutos, y la desviación estándar, de 3.5. ¿Cuál es la probabilidad de que
+un radioescucha sintonice la estación:
+a) más de 20 minutos?
+b) 20 minutos o menos?
+c) entre 10 y 12 minutos?
+22. Entre las ciudades de Estados Unidos con una población de más de 250 000 habitantes, la media
+del tiempo de viaje de ida al trabajo es de 24.3 minutos. El tiempo de viaje más largo pertenece a
+la ciudad de Nueva York, donde el tiempo medio es de 38.3 minutos. Suponga que la distribución
+de los tiempos de viaje en la ciudad de Nueva York tiene una distribución de probabilidad normal
+y la desviación estándar es de 7.5 minutos.
+a) ¿Qué porcentaje de viajes en la ciudad de Nueva York consumen menos de 30 minutos?
+b) ¿Qué porcentaje de viajes consumen entre 30 y 35 minutos?
+c) ¿Qué porcentaje de viajes consumen entre 30 y 40 minutos?
+En los ejemplos anteriores se requiere determinar el porcentaje de observaciones que se
+localiza entre dos observaciones, o el porcentaje de observaciones por encima o por debajo de
+una observación X. Otra aplicación de la distribución normal se relaciona con el cálculo del valor
+de la observación X, cuando se tiene el porcentaje por encima o por debajo de la observación.
+Ejemplo
+Solución
+Layton Tire and Rubber Company pretende establecer una
+garantía de millaje mínimo para su nuevo neumático MX100.
+Algunas pruebas revelan que el millaje medio es de 67 900
+con una desviación estándar de 2 050, y que la distribución
+de millas tiene una distribución de probabilidad normal.
+Layton desea determinar el millaje mínimo garantizado de
+manera que no haya que sustituir más de 4% de los neumáticos. ¿Qué millaje mínimo debe garantizar Layton?
+El siguiente diagrama muestra las facetas del caso, en el
+que X representa el millaje mínimo garantizado.

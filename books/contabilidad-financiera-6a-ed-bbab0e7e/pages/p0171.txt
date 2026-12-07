@@ -1,0 +1,102 @@
+Capítulo 5 Estados fi nancieros y cierre
+Clasifi cación en el mayor general
+Una vez que se analiza la información y se registran los asientos contables referentes al cierre, el paso
+siguiente es registrar los efectos que tienen estos asientos sobre las cuentas del mayor general:
+Servi-Mant, S.A.
+Nombre: ingreso por servicios
+Cuenta núm. 4010-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 20, 2014
+10 D-2
+$160 000
+$160 000
+Saldo antes de ajustes
+160 000
+Mayo 31, 2014
+1 D-4
+4 000
+164 000
+Saldo ajustado
+164 000
+Mayo 31, 2014
+1 C-6
+$164 000
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por publicidad
+Cuenta núm. 5020-4
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 3, 2014
+4 D-1
+$20 000
+$20 000
+Saldo ajustado
+20 000
+Mayo 31, 2014
+2 C-6
+$20 000
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por productos químicos
+Cuenta núm. 5020-5
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+5 D-5
+$10 000
+$10 000
+Saldo ajustado
+10 000
+Mayo 31, 2014
+2 C-6
+$10 000
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por depreciación de equipo
+de transporte
+Cuenta núm. 5020-13
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+6 D-5
+$3 750
+$3 750
+Saldo ajustado
+3 750
+Mayo 31, 2014
+2 C-6
+$3 750
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por sueldos y salarios
+Cuenta núm. 5030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+14 D-3
+$55 000
+$55 000
+Saldo ajustado
+55 000
+Mayo 31, 2014
+2 C-6
+$55 000
+Saldo al cierre
+(continúa)

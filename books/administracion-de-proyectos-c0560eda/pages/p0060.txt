@@ -1,0 +1,45 @@
+36 Administración de proyectos
+Los hallazgos principales fueron:
+Fortalezas
+F I. Uso de la tabla de eventos para determinar interacciones entre los usuarios y el sistema de
+software, así como las entradas y salidas del mismo.
+F II. Buena calidad en la aplicación del modelo estructurado de análisis y sus técnicas (DFD’s,
+diccionario de datos, miniespecifi caciones).
+F III. Buena calidad en el análisis de datos y empleo del modelo entidad-relación.
+F IV. Desarrollo de prototipos de la interfaz de usuario y sus refi namientos sucesivos.
+F V. Adecuada infraestructura técnica, tanto de hardware como de software.
+Debilidades
+D I.
+Insufi ciente planifi cación de la búsqueda y recolección de información.
+D II. Limitado uso de técnicas de recolección (sólo entrevistas y observaciones).
+D III. Especifi cación constituida por los modelos de funciones, datos y comportamiento, así
+como por pocos requisitos no funcionales.
+D IV. Alta tasa de cambios en requisitos.
+D V.
+Cambios descontrolados debido a la carencia de un buen sistema de gestión de los
+mismos.
+D VI. Infraestructura organizacional inadecuada. No se asignan responsabilidades para control
+de cambios ni para mejoras de procesos.
+D VII. Control de versiones no confi able.
+D VIII. Prioridades de los requisitos no explícitas, o sea, no aparecen en la especifi cación.
+D IX. Procesos de requisitos no documentados.
+D. Diseño
+Para el diseño se partió de:
+I. Objetivos de negocio de la empresa.
+II. Modelo del proceso actual.
+III. Reporte de hallazgos.
+IV. Recomendaciones.
+V. Comentarios documentados en la junta de presentación de resultados.
+VI. Modelos, normas y estándares asociados con el proceso objeto de mejora, fundamentalmente CMMI, ISO 9000, ISO 15504 e ISO 12207.
+Se acordaron seis estrategias de mejora:
+I. Estrategia de carácter ofensivo para aprovechar y preservar fortalezas.
+II. Estrategia de carácter defensivo para neutralizar o eliminar debilidades.
+III. Estrategia de desarrollo de la infraestructura organizacional.
+IV. Estrategia para el desarrollo de la infraestructura técnica.
+V. Estrategia para promoción y difusión del pensamiento de procesos entre el personal de la
+empresa.
+VI. Estrategia para desarrollar la infraestructura de los procesos de la organización.
+De las estrategias anteriores se derivaron planes de acciones de corto, mediano y largo plazos, lo
+que constituyó un portafolio de proyectos de mejora.
+Una de las tareas de corto plazo más importantes incluidas en esta fase fue el diseño del nuevo
+proceso de defi nición de requisitos de la organización. Dicho proceso se dividió en los subprocesos

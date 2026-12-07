@@ -1,0 +1,186 @@
+(2.1128)  5.040
+H0:   40 H1:  7 40
+H0:
+ˇ   10 H1:
+ˇ  6 10
+2.8150
+ 2.53
+11.
+31.
+Rechace H0 si t  1.703.
+Rechace H0 si z  1.65.
+t  42  40
+z  9.0  10.0
+Rechace H0 y llegue a la conclusión de que la cantidad media de
+llamadas es superior a 40 por semana.
+13.
+Rechace H0. La pérdida media de peso es menor a 10 libras. Valor
+p  0.5000  0.4943  0.0057
+33.
+H0:   7.0 H1:  6 7.0
+0.9150  1.57
+H0:
+40 000 H1:
+7 40 000
+
+
+Suponiendo 5% de nivel de significancia, rechace H0 si t  1.677.
+Rechace H0 si t  1.833.
+t  6.8  7.0
+t
+50 000
+40 000
+10 000 110
+3.16
+No se rechaza H0. Los estudiantes de West Virginia no duermen
+menos de 6 horas. El valor p se encuentra entre 0.05 y 0.10.
+35.
+Rechace H0 y llegue a la conclusión de que el ingreso medio en
+Wilmington es mayor a $40 000.
+15.
+a) Rechace H0 si t  3.747.
+H0:   3.13 H1:  6 3.13
+1.20125
+ 1.13
+t 
+17  20
+(3.53615)  1.90
+Rechace H0 si t  1.711
+3.536
+b)
+X
+17 y s
+B
+t  2.86  3.13
+Rechace H0 y concluya que el número medio de residentes no
+necesariamente es menor a 3.13.
+37.
+c) No rechace H0. No es posible llegar a la conclusión de que la
+H0:   14 H1:  7 14
+media de la población es menor a 20.
+d) Entre 0.05 y 0.10, cerca de 0.065.
+17.
+1.544110
+ 3.400
+Rechace H0 si t  2.821.
+0.216110  2.93
+H0:   1.4 H1:  7 1.4
+ 15.66
+s  1.544
+X
+Rechace H0 si t  2.821.
+t  15.66  14.00
+t  1.6  1.4
+Rechace H0. La tasa promedio es superior a 14%.
+39.
+Suponga una población normal.
+Rechace H0 y concluya que la droga ha aumentado la orina. El valor
+p está entre 0.01 y 0.005. Hay una ligera probabilidad (entre 1 en
+100 y una en 200) de que este aumento pueda haber sido casual.
+19.
+H0:   3.1 H1:   3.1
+Rechace H0 si t  2.201 o t  2.201.
+s  B
+59.5112  1.89
+H0:   50 H1:  7 50
+X  41.1
+12  3.425
+Rechace H0 si t  1.796.
+.6077112  1.853
+t  82.5  50
+4.0625
+12  1  .6077
+Rechace H0 y concluya que el número medio de mensajes de texto
+es mayor a 50. El valor p es menor a 0.05. Hay una ligera probabilidad (menos de 1 en 20), que esto pueda haber sido casual.
+21.
+a)
+H0 se rechaza si z  1.65.
+b)
+1.09, determinado mediante
+t  3.425  3.1
+z  (0.75  0.70)1(0.70 
+ 0.30)100
+No rechace H0. No se puede mostrar una diferencia entre los
+ciudadanos de la tercera edad y el promedio nacional. El valor p se
+encuentra cerca de 0.09.
+41.
+Suponga una población normal.
+z  (.5667  .52)1(0.52 
+ 0.48)300
+H0:   6.5 H1:  6 6.5
+c)
+H0 no se rechaza.
+23.
+a)
+b)
+H0 se rechaza si z  2.33.
+c)
+1.62, determinado por
+d)
+H0 no se rechaza. No puede concluir que la proporción de
+hombres que manejan en Ohio Tumpike es mayor a 0.52.
+25.
+a)
+b)
+H0 se rechaza si z  1.28.
+c)
+2.67, que se determina por medio de
+3.1575112  1.463
+Rechace H0 si t  2.718.
+H0:   0.52 H1:  7 0.52
+X  5.1667 s  3.1575
+t  5.1667  6.5
+z  (0.82  0.90)1(0.90 
+ 0.10)100
+No rechace H0. El valor p es mayor que 0.05.
+43.
+H0:   0.90 H1:  6 0.90
+H0:   0 H1:   0
+0.3120118  3.158
+Rechace H0 si t  2.110 o t  2.110.
+X  0.2322 s  0.3120
+d)
+Se rechaza H0. Menos de 90% de los clientes recibieron sus
+órdenes en menos de 10 minutos.
+27.
+1.05, que se determina por
+Entonces 0.5000  0.3531  0.1469, que es la probabilidad de
+cometer un error tipo II.
+29.
+t  0.2322  0
+z
+(9 992
+9 880) (400 1100)
+.
+Rechace H0. La media gana o pierde pero no es igual a 0. El valor p
+es menor que 0.01, aunque mayor que 0.001.
+45.
+Suponga una población normal.
+H0:   100 H1:  7 100
+
+
+H0:
+$45 000 H1:
+$45 000
+Rechace H0 si t  1.761.
+Rechace H0 si z  1.65 o z  1.65.
+X
+1 641
+109.4
+z
+45 500
+45 000
+$3 000 1120
+1.83
+1 389.6
+9.9628
+Rechace H0. Puede concluir que el salario medio no es de $45 000.
+Valor p de 0.0672, determinado mediante 2(0.5000  0.4664).
+s
+B
+t
+109.4
+9.9628 115
+3.654
+Rechace H0. El número medio con el escáner es mayor a 100. El
+valor de p es de 0.001.

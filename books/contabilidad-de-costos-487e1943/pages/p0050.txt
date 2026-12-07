@@ -1,0 +1,38 @@
+1.
+Métodos de estimación directa. Se aplican ciertos casos específicos, concretos y
+generalmente no son adaptables a partidas ordinarias. Dentro de este grupo tenemos los
+siguientes métodos:
+a)
+Basados en estudio de tiempos y movimientos.
+Se aplican cuando no se tiene un buen registro de costos históricos, o cuando se trata de una
+situación nueva en la organización. Ante dicha circunstancia, mediante observaciones de
+ingeniería industrial, se detecta el comportamiento de las nuevas partidas que se presentan.
+b)
+Basados en el análisis de la administración de los datos históricos.
+En este caso el analista determina el comportamiento de los costos en funciones de:
+b.l El análisis de los costos históricos.
+b.2
+La interpretación de las políticas administrativas con respecto a dicha partida.
+b.3
+La experiencia profesional subjetiva.
+c)
+Aplicación de estos métodos.
+Los anteriores métodos son aplicables en los siguientes casos:
+c.l Cuando existe alguna partida que por su naturaleza no puede estar sujeta a análisis
+estadístico.
+c.2
+Cuando se crean nuevos departamentos que dan origen a costos.
+c.3
+Cuando se adquiere nuevo equipo o maquinaria que origine un costo.
+c.4
+Cuando se producen cambios en los métodos.
+2.
+Método punto alto-punto bajo. Se basa en la estimación de la parte fija y la variable
+en dos diferentes niveles de actividad; estas partes son calculadas mediante una interpolación
+aritmética entre los dos diferentes niveles, por lo cual asumen un comportamiento lineal.
+Este método emplea un cálculo sencillo, ya que no requiere información histórica, como el
+método de mínimos cuadrados.
+Su metodología de aplicación consiste en:
+a)
+Seleccionar la actividad que servirá como denominador, la que puede ser horas
+máquina, horas mano de obra, etcétera, según se considere apropiado.

@@ -1,0 +1,81 @@
+PARTE 5 | CREACIÓN DE VALOR
+PASO 3: ESTIMACIÓN DE LOS COSTOS
+La demanda establece un techo al precio que la empresa puede cobrar por su producto y los costos
+marcan el límite inferior. La empresa desea cobrar un precio que cubra los costos en que incurre
+para producir, distribuir y vender el producto, incluyendo un rendimiento justo por su esfuerzo y su
+riesgo. No obstante, cuando las compañías fijan los precios de los productos para cubrir sus costos
+totales, el resultado neto no siempre es la obtención de rentabilidad.
+(a) Comportamiento de los
+costos en una planta de
+tamaño fijo
+SRAC
+TIPOS DE COSTOS Y NIVELES DE PRODUCCIÓN Los costos de producción pueden
+tomar dos formas, fijos y variables. Los costos fijos, también llamados indirectos, son aquellos que
+no varían de acuerdo con el nivel de producción o los ingresos por ventas. Independientemente de
+sus resultados, cada mes la empresa debe pagar alquiler, calefacción, intereses, salarios, etcétera.
+Los costos variables son aquellos que varían directamente con el nivel de producción. Por ejemplo, cada tableta producida por Samsung incurre en costos como plástico, vidrio, microprocesadores
+y otras partes electrónicas, además del envase. Estos costos tienden a ser constantes para cada unidad que se produce, pero se les llama variables porque su total varía de acuerdo con el número de
+unidades producidas.
+Cantidad producida por día
+(b) Comportamiento de los
+costos en plantas de
+diferentes tamaños
+Los costos totales son la suma de los costos fijos y los variables para un nivel determinado de
+producción. El costo promedio es el costo unitario para un nivel determinado de producción,
+se calcula dividiendo los costos totales entre la producción. La dirección deseará cobrar un precio
+que cubra por lo menos los costos totales de producción en un nivel determinado de producción.
+SRAC
+Para fijar un precio de manera inteligente, la dirección debe saber cómo varían sus costos a distintos
+niveles de producción. Por ejemplo, veamos el caso de una empresa como Samsung, que construyó una
+planta de tamaño fijo para producir mil tabletas al día. El costo por unidad es alto si se producen pocas
+unidades al día; sin embargo, a medida que la producción se aproxima a mil unidades diarias, el costo
+promedio disminuye porque los costos fijos se distribuyen entre más unidades. Ahora bien, el
+costo promedio a corto plazo aumenta cuando se rebasan las mil unidades porque la planta se vuelve
+ineficiente: los trabajadores se ven forzados a esperar su turno de operación, el personal se estorba entre sí y las máquinas fallan con mayor frecuencia [vea la figura 16.2(a)].
+Costo por unidad
+Costo por unidad
+LRAC
+2000 3000
+Cantidad producida por día
+Si Samsung cree que puede vender dos mil unidades diarias, debería considerar construir una
+planta de mayor tamaño. La planta utilizará maquinaria y esquemas de trabajo más eficientes y el
+costo unitario de producir dos mil tabletas por día será menor que el de producir mil. Esta situación
+se hace evidente en la curva de costos promedio de largo plazo (LRAC, por sus siglas en inglés) de
+la figura 16.2(b). De hecho, una planta con capacidad para producir tres mil unidades sería todavía
+más eficiente, de acuerdo con la figura 16.2(b), pero una que produjera diariamente cuatro mil
+tabletas sería menos eficiente debido a posibles deseconomías de escala: habría demasiados trabajadores que manejar y el papeleo frenaría las cosas. La figura 16.2(b) indica que el tamaño de planta óptimo sería aquel
+capaz de producir tres mil unidades al día si la demanda es lo suficientemente elevada como para soportar ese nivel de
+producción.
+| Fig. 16.2 |
+Costo unitario a diferentes niveles de producción por periodo
+Existen otros costos además de los que se relacionan con la fabricación. Para calcular la rentabilidad real de la venta
+a diferentes tipos de detallistas o clientes, el fabricante necesita usar la contabilidad de costos basados en actividades
+(CBA) en vez de una contabilidad de costos normal, como se describió en el capítulo 5.
+PRODUCCIÓN ACUMULADA Supongamos que Samsung tiene una planta que produce tres mil tabletas
+al día. A medida que la empresa va acumulando experiencia en la producción de tabletas, sus métodos mejoran.
+Los trabajadores desarrollan mejor su labor, los materiales fluyen con mayor suavidad y los costos de adquisición
+disminuyen. Como se observa en la figura 16.3, el resultado es que el costo promedio se reduce de acuerdo con la
+| Fig. 16.3 |
+El costo unitario
+como una función
+de la producción
+acumulada: curva
+de experiencia
+$100
+Costo por unidad
+$80
+$60
+$40
+$20
+Precio
+actual
+B
+A
+Curva de
+experiencia
+Samsung
+100000
+200000
+400000
+800000
+Producción acumulada

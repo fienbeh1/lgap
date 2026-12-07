@@ -1,0 +1,77 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Para comenzar, Ed anota el tiempo de servicio de cada uno de los 40 empleados en papeles y los coloca en una gorra de béisbol. Después los revuelve y selecciona al azar cinco de
+ellos. Los tiempos de servicio de estos cinco empleados son: 1, 9, 0, 19 y 14 años. Por lo tanto,
+el tiempo medio de servicio de estos cinco empleados muestreados es de 8.60 años. ¿Cómo
+se compara este resultado con la media de la población? En este momento, Ed no conoce la
+media de la población, aunque el número de empleados de la población es de sólo 40, así que
+decide calcular la media del tiempo de servicio de todos sus empleados. Ésta es de 4.8 años,
+que se determina al sumar los tiempos de servicio de todos los empleados y dividir el total
+entre 40.
+  11  4  18  # # #  2  3
+ 4.80
+La diferencia entre la media de la muestra ( ) y la media de la población () recibe el nombre de error de muestreo. En otras palabras, la diferencia de 3.80 años entre la media poblacional de 4.80 y la media muestral de 8.60 es el error de muestreo. Éste se debe al azar. Por
+consiguiente, si Ed selecciona a estos cinco empleados para formar el comité, el tiempo medio
+de servicio de éstos sería mayor que el de la media de la población.
+X
+¿Qué sucedería si Ed colocara de nuevo los papeles en la gorra y tomara otra muestra?
+¿Esperaría que la media de esta segunda muestra fuera exactamente la misma que la anterior?
+Suponga que selecciona otra muestra de cinco empleados y encuentra que los tiempos de servicio de esta muestra son de 7, 4, 4, 1 y 3. La media muestral es de 3.80 años. El resultado de
+seleccionar 25 muestras de cinco empleados cada una se muestra en la tabla 8-5 y en la gráfica 8-4. En realidad hay 658 008 muestras posibles de tamaño 5 que se pueden tomar de la
+población de 40 empleados, las cuales se determinan con la fórmula de las combinaciones
+(5-10) con 40 objetos tomados de 5 en 5. Observe la diferencia de forma de las distribuciones
+TABLA 8-5 Veinticinco muestras aleatorias de cinco empleados
+Muestra de
+Media
+identificación
+Datos de la muestra
+muestral
+A
+8.6
+B
+3.8
+C
+7.6
+D
+7.0
+E
+7.0
+F
+1.6
+G
+1.8
+H
+5.6
+I
+4.4
+J
+3.0
+K
+2.8
+L
+4.6
+M
+1.6
+N
+4.0
+O
+2.2
+P
+6.2
+Q
+7.2
+R
+3.6
+S
+5.6
+T
+3.0
+U
+2.8
+V
+1.8
+W
+5.6
+X
+2.6
+Y
+1.8

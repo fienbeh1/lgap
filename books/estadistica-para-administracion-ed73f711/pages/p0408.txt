@@ -1,0 +1,82 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+C
+Cuadro 9.17 Cálculo del numerador de la ecuación (9.21)
+Gastos ( y )
+Y 5 1453.25 1 1573x
+Error
+S(y 2Y
+)2
+10 569
+5 1453.25 1 1573 (6)
+2322.25
+103845.1
+8 500
+5 1453.25 1 1573 (5)
+2818.25
+669533.1
+9 760
+5 1453.25 1 1573 (5)
+441.75
+195143.1
+7 458
+5 1453.25 1 1573 (4)
+2287.25
+82512.6
+9 206
+5 1453.25 1 1573 (4)
+1460.75
+2133791.0
+6 967
+5 1453.25 1 1573 (3)
+794.75
+631627.6
+5 449
+5 1453.25 1 1573 (3)
+2723.25
+523090.6
+4 053
+5 1453.25 1 1573 (2)
+2546.25
+298389.1
+Total
+0.00
+4637932
+Se sustituye la suma de la columna 4 del cuadro 9.17 en la ecuación (9.21):
+n
+∑(
+)ˆ
+y
+y
+4637932
+Se
+i
+n
+772988.6
+$879.20
+Se
+El error estándar de estimación es de $879.20.
+Este mismo valor se puede encontrar al emplear la ecuación del error estándar de la estimación por el método corto.
+n
+n
+n
+∑
+∑
+∑
+Y
+a
+Y
+b
+XY
+i
+i
+i
+i
+i
+i
+Se
+i
+n
+También este estadístico se obtiene en los cuadros resumen de los paquetes Excel y SPSS.
+En Excel este valor se obtiene de la sección denominada Estadísticas de la regresión, bajo el
+nombre de Error típico (figura 9.36), cuyo valor en este problema es 879.1976.
+F Figura 9.36

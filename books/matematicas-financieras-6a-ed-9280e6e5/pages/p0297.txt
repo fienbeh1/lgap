@@ -1,0 +1,154 @@
+Aplicando la ecuación (4.5) para la suma de n términos de una sucesión geométrica, se tiene,
+−
++
+⎡⎣⎢
+⎤⎦⎥
+−
++
+=
+−
++
+−
+=
++
+−
+n
+n
+n
+n
+=
+−
+−
+=
+1 1
+(1
+)
+i
+S
+a
+r
+r
+i
+(1
+)
+(1
+)
+(1
+)
+i
+i
+i
+n
+(1
+)
+i
+Como,
+n
+i
+i
+i
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
++
+−
+=
++
++
++
++
++
++
++
++
++
++
++
++
++
+−
+−
+−
+i
+n
+n
+n
+…
+Entonces,
+=
++
+−
+⎡
+⎤
+i
+(1
+)
+n
+⎥⎥⎥
+F
+A
+i
+⎢⎢⎢
+(7.1)
+⎣
+⎦
+La ecuación (7.1) es la fórmula general para obtener el monto o valor futuro de una
+anualidad vencida.
+Ejemplo 7.2
+Resuelva el ejemplo dado al principio de esta sección usando la ecuación (7.1).
+Solución
+A  5000 pesos mensuales
+i  1.5% mensual  0.015 por mes
+n  6 meses
+=
++
+−
+⎡
+⎤
+⎦
+⎥⎥
+F
+(1
+0.015)
+0.015
+1.093443264
+0.015
+=
+−
+⎡
+⎤
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎢⎢
+⎣
+⎦
+F  %31 147.75
+■
+Ejemplo 7.3
+El papá de un niño de 8 años empieza a ahorrar para que su hijo pueda estudiar una
+carrera universitaria. Planea depositar $3500 en una cuenta de ahorro al final de cada
+mes durante los próximos 10 años. Si la tasa de interés es del 8.4% anual,
+r ¿cuál será el monto de la cuenta al cabo de 10 años?
+r ¿de cuánto serán los intereses?
+Solución
+a) Debido a que en este capítulo se manejan únicamente problemas de anualidades simples, no es requisito fundamental mencionar el período de capitalización; se sobrentiende que éste coincide con el período de la anualidad o período
+de renta. Por lo tanto, en este problema el período de capitalización es mensual.
+A  $3500
+i  8.4% anual  0.7% mensual
+Matemáticas financieras

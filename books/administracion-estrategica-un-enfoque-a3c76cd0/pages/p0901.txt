@@ -1,0 +1,86 @@
+C421
+Caso 30 IBM en 2009
+En 2009, IBM también anunció un nuevo acuerdo
+con Amazon Web Services (AWS), una subsidiaria de
+Amazon.com, para entregar software de IBM a clientes y desarrolladores vía computación en nube. El nuevo
+modelo de “pagar lo que se utiliza” ofrece a los clientes
+acceso a instancias de desarrollo y producción de IBM
+DB2, Informix Dynamic Server, WebSphere Portal, Lotus
+Web Content Management, WebSphere sMash y del
+software del sistema operativo Linux SUSE de Novell en
+el entorno de Computación de Nube Elástica de Amazon (Amazon EC2), ofreciendo un portafolio integral de
+productos disponibles en AWS.
+cado de software de inteligencia de negocios, por $4 900
+millones. La adquisición de IBM siguió a la adquisición
+de SAP de Business Objects y la absorción de Hyperion
+por parte de Oracle en 2007, los otros dos líderes del
+mercado de software de inteligencia de negocios. El software de inteligencia de negocios es capaz de distinguir
+entre enormes cantidades de información y utiliza procedimientos avanzados de solución de problemas para
+identiicar y descubrir sucesos relevantes como cambios
+en los hábitos de un grupo de clientes o los factores
+“ocultos” que reducen la eiciencia de las funciones de
+cadena de valor o procesos de negocio de una empresa.
+El software de Cognos es utilizado por varios minoristas, como Home Depot, Amazon.com, Distribuidores de
+Ropa American Eagle y 7-Eleven. Avances recientes en
+TI han incrementado el poder del software de inteligencia de negocios, y ahora permite identiicar cambios en
+progreso y pronosticar eventos futuros probables, área
+en la que IBM no contaba con experiencia. De modo
+que, para evitar que sus competidores obtuvieran una
+posible ventaja competitiva futura, IBM decidió realizar
+esta adquisición, del mismo modo que había tomado la
+importante decisión de adquirir Lotus Notes una década
+antes. IBM podrá incorporar el software de Cognos en
+todos sus paquetes de servicio/software y de esta forma
+robustecer su ventaja competitiva.
+En mayo de 2009, IBM anunció que había adquirido Exeros, un fabricante de software de identiicación
+de información y que integraría la tecnología de Exeros
+en su unidad analítica o de inteligencia de negocios. El
+software de Exeros incluye a Discover X-Proiler, una
+aplicación de categorización de la información; Discover
+Uniied Schema Builder, que permite a los usuarios realizar prototipos con la combinación de diversa información; y Discovery Transformation Analizer, que analiza
+reglas de negocios e identiica anomalías.
+El grupo de Sistemas y Tecnología
+En su división de hardware, Palmisano continuó con su
+estrategia de concentrarse en productos de altos márgenes de utilidad que complementaran directamente sus
+ofertas de software y servicios. Como se observó antes,
+IBM había vendido su negocio de computadoras personales a Lenovo por $1 250 millones y el de unidades de
+disco a Hitachi por $2 000 millones. En 2007, IBM decidió desprenderse de su negocio de impresoras, el cual
+sufría una intensa competencia de HP y Xerox, al venderlo a Ricoh por $725 millones.
+En octubre de 2008, IBM reveló nuevos productos Express Advantage dirigidos a empresas medianas
+y pequeñas, como paquetes de HS&S adaptados de
+manera especíica a las necesidades de este sector de clientes. Por ejemplo, sus nuevos paquetes ayudaban a los
+clientes de empresas pequeñas y medianas a mejorar su
+eiciencia operativa, incrementar la respuesta ante los
+clientes y reducir riesgos de forma continua. En 2008,
+en un acuerdo valuado en $800 millones durante ocho
+años, Amgen, la empresa de biotecnología contrató a
+IBM para que le proporcionara un paquete de HS&S
+que le facilitaría redes de computadoras, software, sistemas de mensajería, soporte de escritorio de ayuda y
+otros servicios.
+Palmisano instruyó al grupo de sistemas y tecnología enfocar sus recursos en el desarrollo de nuevos tipos
+de mainframe y servidores atractivos para un mayor
+número de grupos de clientes y expandieran las ventas
+globales. IBM aún recibía cerca de 25% de sus $100 000
+millones de ingresos anuales de las ventas, software, servicios y inanciamiento relacionado con sus mainframe
+y servidores.
+En 2009, IBM anunció una nueva iniciativa de TI
+denominada “mundo virtual” para facilitar al personal
+distribuido en todo el mundo, la interacción y colaboración sin incurrir en el tiempo y gastos que suponen
+las reuniones presenciales. Los mundos virtuales son
+sitios web interactivos e incluyentes basados en el uso
+de gráicas tridimensionales. IBM utilizó a clientes seleccionados para probar su tecnología virtual “Sametime
+3D”, la cual permite a las personas de la empresa y entre
+empresas intercambiar mensajes instantáneos, conversar
+de forma verbal, compartir presentaciones en tiempo
+real e ideas en privado y contar con espacios virtuales
+de reunión que existen de manera permanente en tiempo
+real, de modo que las personas puedan reunirse de forma
+regular, periódica o espontánea.
+Las mainframe, la columna vertebral del sistema de
+TI de una empresa grande, manejan las enormes cantidades de información generadas, por ejemplo, cada vez
+que alguien retira dinero de un cajero automático, utiliza una tarjeta de crédito o adquiere un producto de un
+minorista grande. Desde 2005, IBM ha seguido la estrategia de actualizar de manera constante el desempeño
+de sus mainframe para ofrecer a sus clientes una mejor
+prospección de valor, es decir, para brindarles cada vez
+mayor poder y lexibilidad por cada dólar que invierten.
+Y, a principios de 2006, comenzó a ofrecer a sus clientes la opción de adquirir mainframe más pequeñas y de

@@ -1,0 +1,193 @@
+a)
+Rechace H0 si z > 1.65
+b)
+H0: µ1 = µ2
+H1:μ1≠µ2
+b)
+0.64, determinado por pc =
+70 + 90
+Rechace H0 si t > 2.179 o t < −2.179.
+100 + 150
+50 - 46
+c)
+1.61, determinado por
+c)
+t =
+= 0.8852
+0.70- 0.60
+√15
+Z =
+[0.6/(×.)] + 006/(00 × 0.050
+d) No rechace la hipótesis nula.
+d) No rechace H0
+697 225
+2 387 025
+9. a) H0: π₁1 = π2
+H1:π1≠ π2
+21. a) g| =
+十
+= 26.7 →26gl
+b) Rechace H0 si z < −1.96 o bien z > 1.96
+697 225
+2387 025
+24 + 40
+c)
+pc =
+400 + 400
+= 0.08
+b)
+H0: μRusia ≤ μChina
+16 - 1
+十
+H1: μRusia> μChina
+18-1
+d)
+-2.09, determinado por
+Rechace H0 si t > 1.706
+Z =
+[00/(00×0.0)] +[00/(00 ×0.0)0
+0.06-0.10
+c) t =
+2387 025
+12 840 - 11 045
+697 225
+= 4.276
++
+e) Rechace H0. La proporción infestada no es la misma en los dos
+d)
+Rechace la hipótesis nula. El costo medio de adopción en Rusia
+campos.
+11. H0: πd ≤ πr
+址<PI:TH
+es mayor que el costo medio de adopción en China.
+Rechace H0 si z > 2.05
+23. a)
+Rechace H0 si t > 2.353
+168 + 200
+b)
+d =
+= 3.00
+Sd =
+= 0.816
+Pρc =
+= 0.2044
+800 + 1 000
+3.00
+c) t =
+= 7.35
+0.21-0.20
+0.816/√4
+Z =
+(0.2044)(0.7956)
+(0.2044)(0.7956)
+= 0.52
+d) Rechace H0. Hay más partes defectuosas producidas en el
+十
+turno matutino.
+e) El valor p es menor que 0.005, pero mayor que 0.0005.
+No rechace H0. No hay diferencia entre las proporciones de
+25.
+H0: μd ≤ 0
+H{1: μd > 0
+demócratas y republicanos que favorecen los estándares. Valor
+d = 25.917
+p = 0.3015.
+Sd = 40.791
+13. a) Rechace H0 si t >2.120 o t < −2.120 g/ = 10 + 8 − 2 = 16
+Rechace H0 si t > 1.796
+(10 − 1)(4)2 + (8 − 1)(5)2
+b)
+s2
+=
+= 19.9375
+25.917
+10 + 8 - 2
+t =
+= 2.20
+23-26
+40.791/√12
+c) t =
+= -1.416
+Rechace H0. El plan de incentivos resultó en un aumento del
+19.9375
++
+ingreso diario. El valor p es aproximadamente 0.025.
+d) No rechace H0
+27. H0: μM = μw
+H1:μm≠μw
+e) El valor p es mayor que 0.10 y menor que 0.20.
+Rechace H0 si g/ = 35 + 40 −2, t < −2.645 o bien t > 2.645
+15. H0:µ₁ = µ2
+H1:μ1≠µ2
+gl = 12 + 13 − 2 = 23
+(35 − 1)(4.48)2 + (40 − 1)(3.86)2
+= 17.3079
+Rechace H0 si t no está entre -2.807 y 2.807.
+35 + 40 - 2
+s2
+(12 − 1)(8 242)2 + (13 − 1)(10 369)2
+12 + 13 - 2
+= 88 584 000
+t =
+17.3079
+24.51- 22.69
++
+= 1.890
+7 240 - 9 188
+t =
+= -0.517
+No rechace Ho. No hay diferencia entre los números de veces que
+88 584 000
+十
+los hombres y las mujeres compran comida para llevar en un mes.
+El valor p se encuentra entre 0.05 y 0.10.
+No rechace H0. No hay diferencia entre los salarios medios.
+29.
+H0: µ₁ = µ2 H1:µ₁ ≠µ2
+17.
+H₀: µs ≤ µa
+H1:µs> µa
+Rechace H0 si z < −1.96 o z > 1.96
+gl = 6 + 7 − 2 = 11
+4.77- 5.02
+Rechace H0 si t > 1.363
+Z =
+-1.04
+(1.05)2
+(1.23)2
+=
+(6 − 1)(12.2)2 + (7 − 1)(15.8)²
+= 203.82
++
+6 + 7 - 2
+142.5 - 130.3
+No rechace H0. No hay una diferencia entre los números medios de
+t =
+= 1.536
+Ilamadas. El valor p = 2(0.5000 – 0.3508) = 0.2984.
+203.82
++
+31. H0: µB ≤ µA H1: µB> µA
+Rechace H0 si t > 1.668
+Rechace H0. Los gastos medios diarios del personal de ventas son
+$61 000 - $57 000
+$4 000.00
+mayores. El valor p se encuentra entre 0.05 y 0.10.
+t =
+($7 100)2
+($9 200)2
+=
+$1 948.42
+= 2.05
++
+十
+416.84
+19. a) g/ =
+Rechace H0. El ingreso medio del plan B es mayor. El valor p =
+0.1984 + 31.9602
+0.5000 – 0.4798 = 0. 0202. El sesgo no importa debido a los
+tamaños de las muestras.
+十
+15 - 1
+12-1
+= 12.96 →12gl

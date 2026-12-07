@@ -1,0 +1,82 @@
+Contenido
+xxiii
+Ejercicios
+16.9 Datos desestacionalizados
+Uso de datos desestacionalizados
+para proyección
+Ejercicios
+16.10 El estadístico de Durbin-Watson
+Ejercicios
+Resumen del capítulo
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Repaso de los capítulos 15 y 16
+Glosario
+Problemas
+Test de práctica
+Capítulo
+17 Métodos no paramétricos:
+pruebas de bondad de ajuste
+17.1 Introducción
+17.2 Prueba de bondad de ajuste:
+frecuencias esperadas iguales
+Ejercicios
+17.3 Prueba de bondad de ajuste:
+frecuencias esperadas desiguales
+17.4 Limitaciones de ji cuadrada
+Ejercicios
+17.5 Prueba de hipótesis de que la distribución
+de datos proviene de una población normal
+17.6 Enfoques gráficos y estadísticos para confirmar
+la normalidad
+Ejercicios
+17.7 Análisis de tablas de contingencia
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+18 Métodos no paramétricos:
+análisis de datos ordenados
+18.1 Introducción
+18.2 Prueba de los signos
+Ejercicios
+Uso de la aproximación normal a la binomial
+Ejercicios
+Prueba de hipótesis acerca de una mediana
+Ejercicios
+18.3 Prueba de rangos con signo de Wilcoxon
+para muestras dependientes
+Ejercicios
+18.4 Prueba de Wilcoxon de la suma de rangos
+de muestras independientes
+Ejercicios
+18.5 Prueba de Kruskal-Wallis: análisis
+de la varianza por rangos
+Ejercicios
+18.6 Correlación por orden de rango
+Prueba de significancia de rs
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Repaso de los capítulos 17 y 18
+Glosario
+Problemas
+Casos
+Test de práctica
+Capítulo
+19 Control estadístico del proceso
+y administración de calidad
+19.1 Introducción
+19.2 Breve historia del control de calidad
+Six Sigma
+19.3 Causas de variación

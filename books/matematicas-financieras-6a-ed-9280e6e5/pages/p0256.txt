@@ -1,0 +1,57 @@
+31. Se tienen los siguientes vencimientos:
+r BNFTFTZEFJOUFSÊTTJNQMFZ
+r BNFTFTBMDBQJUBMJ[BCMFDVBUSJNFTUSBMNFOUF
+Calcule el tiempo equivalente utilizando una tasa de interés del 30% compuesto cada quincena.
+32. Marisol debe pagar $73 000 dentro de 9 meses y $104 300 dentro de 14 meses.
+¿Cuál es el tiempo equivalente si la tasa de interés es del 1.25% mensual
+capitalizable cada mes?
+33. La tienda departamental La Francesa ofrece una sala por $8700, precio de
+contado. Puede comprarse a crédito mediante 3 pagos iguales de $3014.45
+cada uno; el primer pago sería el día de la compra y los otros dos a 1 y
+2 meses. ¿Cuál es la tasa de interés anual, sabiendo que los intereses se
+capitalizan mensualmente?
+34. El día de hoy, el gerente de la cafetería de una universidad compró dos
+hornos iguales para hacer pizzas. Los hornos los compró a crédito, sin enganche, debiendo pagar $10 000 al término de 2 meses y $18 672.67 al final
+de 4 meses. ¿Cuál es la tasa de interés anual capitalizable cada quincena,
+sabiendo que el precio de contado de un horno es de $12 860?
+35. Andrés compra a crédito una computadora portátil, cuyo precio de contado es de $18 700. El televisor se pagará mediante 3 abonos mensuales
+consecutivos de $6828.37 cada uno, empezando al final del tercer mes.
+Calcule la tasa de interés capitalizable cada mes que cobra la tienda
+departamental.
+36. Ricardo compró a crédito un televisor con pantalla de 78 pulgadas tipo oled
+(diodos orgánicos emisores de luz), cuyo precio de contado es de $184 000.
+Se acordó que Ricardo pagaría la pantalla mediante dos pagos: uno por
+$95 376.50 dentro de 10 meses, y el segundo por $143 064.74 dentro de
+18 meses. Calcule la tasa de interés anual capitalizable cada mes que tuvo
+que pagar Ricardo por el financiamiento.
+Ejercicios especiales
+Para una aproximación del tiempo equivalente, se puede utilizar la siguiente
+regla, la cual se enunciará sin demostración: el tiempo equivalente es aproximadamente igual a la suma de los productos obtenidos al multiplicar el valor de vencimiento de
+las obligaciones por sus respectivos plazos y dividiendo este resultado por la suma de los
+valores de vencimiento de las obligaciones. Esto es, si F1, F2, F3, …, Fk son los valores de
+vencimiento de las obligaciones, y n1, n2, n3, …, nk, los plazos correspondientes,
+entonces el tiempo equivalente, n, se puede aproximar mediante la ecuación:
++
++
++ … +
+n
+F n
+F n
+F n
+F n
+=
++
++
++ … +
+k
+k
+(6.8)
+F
+F
+F
+F
+k
+1. Utilice la ecuación (6.8) para calcular el tiempo equivalente de dos pagos
+por $12 500 cada uno que se liquidarán al cabo de 6 y 12 meses, siendo la
+tasa de interés del 18% anual capitalizable cada mes.
+Interés compuesto e inflación

@@ -1,0 +1,37 @@
+12.2 La distribución F
+12.1 Introducción
+En este capítulo se continúa el análisis de las pruebas de hipótesis. Recuerde que en los capítulos 10 y 11 estudió la teoría general de las pruebas de hipótesis. Se analizó el caso en que
+se seleccionó una muestra de una población. Se utilizó la distribución z (la distribución normal
+estándar) o la distribución t para determinar si era razonable concluir que la media poblacional era igual a un valor específico. Se probó si dos medias poblacionales eran iguales. También
+se realizaron pruebas de una y dos muestras de las proporciones de las poblaciones, con la
+distribución normal estándar como la distribución del estadístico de prueba. En este capítulo
+se amplía la idea de pruebas de hipótesis. Se describe una prueba para varianzas y, después,
+una prueba que compara de forma simultánea varias medias para determinar si provienen de
+poblaciones iguales.
+12.2 La distribución F
+La distribución de probabilidad que se emplea en este capítulo es la distribución F, la cual
+debe su nombre a sir Ronald Fisher, uno de los pioneros de la estadística actual. Esta distribución de probabilidad sirve como la distribución del estadístico de prueba en varias situaciones. Con ella se pone a prueba si dos muestras provienen de poblaciones que tienen varianzas
+iguales, y también se aplica cuando se desea comparar varias medias poblacionales en forma
+simultánea. La comparación simultánea de varias medias poblacionales se denomina análisis
+de la varianza (ANOVA). En las dos situaciones, las poblaciones deben seguir una distribución normal, y los datos deben ser al menos de escala de intervalos.
+¿Cuáles son las características de la distribución F?
+1.
+Existe una familia de distribuciones F. Cada miembro de la familia se determina mediante dos parámetros: los grados de libertad del numerador y los grados de libertad del
+denominador. La forma de la distribución se ilustra en la siguiente gráfica. Hay una distribución F de la combinación de 29 grados de libertad del numerador (gl) y los 28 grados
+de libertad del denominador. Existe otra distribución F de los 19 grados en el numerador
+y los 6 grados de libertad del denominador. La distribución final que se muestra tiene 6
+grados de libertad en el numerador y 6 grados de libertad en el denominador. Los grados
+de libertad se describen más adelante en este capítulo. Observe que la forma de las curvas cambia cuando varían los grados de libertad.
+OA1 Enumerar las
+características de la
+distribución F y localizar
+valores en una tabla F.
+gl  (29, 28)
+Frecuencia relativa
+gl  (19, 6)
+gl  (6, 6)
+F
+2.
+La distribución F es continua. Esto significa que se supone un número infinito de valores entre cero y el infinito positivo.
+3.
+La distribución F no puede ser negativa. El menor valor que F puede tomar es 0.

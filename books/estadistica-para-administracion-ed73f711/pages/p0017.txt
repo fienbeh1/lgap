@@ -1,0 +1,39 @@
+Por qué se estudia estadística
+En dónde se utiliza la estadística
+En la actualidad la estadística, tiene infinidad de aplicaciones; por ejemplo, los diferentes gobiernos en el mundo la utilizan para generar las bases de datos de los nacimientos y de las defunciones.
+También, en economía (por medio del índice de precios al consumidor, y del índice de producción
+industrial), así como en el aspecto financiero (las tasas de interés o las fluctuaciones en la bolsa de
+valores). Obviamente pueden también conocerse las tendencias demográficas, o las operaciones
+futuras de cualquier empresa.
+En economía, la estadística se emplea como una herramienta de predicción y de toma de decisiones en la investigación de mercados, de recursos financieros a largo y corto plazos, en recursos
+humanos, etcétera.
+La estadística se ha usado en las ciencias exactas para obtener datos y probar hipótesis mediante la utilización de un método científico; por ejemplo, en ingeniería, física, control de calidad,
+comunicaciones, estudio de los semiconductores, etcétera.
+En biología y medicina, se ha aplicado la estadística para determinar los posibles efectos secundarios o la efectividad de las medicinas; en genética, para determinar las características genéticas de los seres vivos; en agricultura, para determinar los efectos de los insecticidas y fertilizantes
+en los campos; y en medicina preventiva, para controlar enfermedades contagiosas.
+La gran aceptación que ha tenido la estadística en las diversas ciencias y disciplinas, por utilizar gran cantidad de información que permite deducir comportamientos o características en una
+población, la ha llevado a ser un curso obligatorio en la mayoría de las escuelas y universidades,
+ya que conlleva al uso de calculadoras, y computadoras, tablillas y celulares, las cuales constituyen
+en la actualidad una herramienta fundamental en el proceso de la toma de decisiones.
+Abusos de la estadística
+La aplicación de la estadística demanda cuidar la obtención, la cuantificación y la presentación
+de los datos para no hacer mal uso de ellos, ya que esto puede causar que las personas malinterpreten la información y que, en consecuencia, el trabajo pierde validez.
+Cuando los datos obtenidos son numéricamente insuficientes dan lugar a conclusiones equivocadas; por ejemplo, en una encuesta que se realizó con respecto a un nuevo programa de televisión se informó que la mayor parte de las personas entrevistadas coincidía que la conductora tenía
+problemas sexuales o le interesaba mucho el tema. Un estudio más a fondo indicó que solo se
+habían transmitido ocho programas relacionados con sexo y temas afines en forma consecutiva,
+de un total de trescientos programas grabados con temas diferentes al sexo.
+Es conveniente saber primero el número total de casos que intervienen en el estudio para evitar
+una interpretación equivocada.
+En ocasiones, las conclusiones se basan en datos obtenidos de una muestra que no es representativa de la población; esto se puede deber a que el método que se utilizó para obtener los datos
+no sea el adecuado y deje de responder a una proporción adecuada entre muestra y población.
+En la presentación de gráficas de diversos estudios estadísticos es muy frecuente que la construcción de estas sea inadecuada, lo que lleva a una interpretación equivocada. El principal error
+que se comete es cuando no se utilizan las escalas adecuadas para presentarlas, pues se obtienen
+gráficas muy anchas o demasiado altas. Otro error común es omitir el punto de origen de los ejes
+cartesianos, el cero, y comenzar con otro valor diferente.
+Los conceptos antes expresados solo muestran algunos casos en los cuales la estadística se
+utiliza a conveniencia del investigador, pues se obtienen resultados equivocados; es decir, se ha
+abusado de ella. Para evitar dichos abusos el investigador deberá aplicar tanto, sus principios éticos como, las técnicas estadísticas adecuadas, aspectos que se muestran en los diversos capítulos
+de este libro.
+Por qué se estudia estadística
+Las definiciones anteriores proporcionan una idea general de lo que realiza la estadística como
+rama de las matemáticas aplicadas. Este conjunto de técnicas que tienen aplicación en las más

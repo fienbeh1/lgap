@@ -1,0 +1,60 @@
+9.4 Intervalo de confianza de una proporción
+Ejemplo
+El sindicato que representa a Bottle Blowers of America (BBA) considera la propuesta de fusión
+con Teamsters Union. De acuerdo con el reglamento del sindicato de BBA, por lo menos tres
+cuartas partes de los miembros del sindicato deben aprobar cualquier fusión. Una muestra
+aleatoria de 2 000 miembros actuales de BBA revela que 1 600 planean votar por la propuesta. ¿Qué es el estimador de la proporción poblacional? Determine el intervalo de confianza de
+95% de la proporción poblacional. Fundamente su decisión en esta información de la muestra: ¿puede concluir que la proporción necesaria de miembros del BBA favorece la fusión?
+¿Por qué?
+Solución
+Primero calcule la proporción de la muestra de acuerdo con la fórmula (9-3). Ésta es de 0.80,
+que se calcula de la siguiente manera:
+p
+X
+n
+1 600
+2 000
+.80
+Por consiguiente, se calcula que 80% de la población favorece la propuesta de fusión. Determine el intervalo de confianza de 95% con ayuda de la fórmula (9-4). El valor z correspondiente al nivel de confianza de 95% es de 1.96.
+p(1
+p)
+n
+.80
+1.96 C
+.80(1
+.80)
+2 000
+.80
+.018
+p
+z C
+Los puntos extremos del intervalo de confianza son 0.782 y 0.818. El punto extremo más bajo
+es mayor que 0.75. Así, es probable que se apruebe la propuesta de fusión, pues el estimador
+del intervalo incluye valores superiores a 75% de los miembros del sindicato.
+Un repaso de la interpretación del intervalo de confianza: si la encuesta fue aplicada 100 veces
+con 100 muestras distintas, los intervalos de confianza construidos a partir de 95 de las muestras contendrán la verdadera proporción de la población. Además, la interpretación de un
+intervalo de confianza resulta de mucha utilidad en la toma de decisiones, y desempeña
+un papel muy importante en especial la noche de las elecciones. Por ejemplo, Cliff Obermeyer
+se postula para representar ante el Congreso al 6o. distrito de Nueva Jersey. Suponga que se
+entrevista a los electores que acaban de votar y 275 indican que votaron por Obermeyer.
+Considere que 500 electores es una muestra aleatoria de quienes votan en el 6o. distrito. Esto
+significa que 55% de los electores de la muestra votó por Obermeyer. De acuerdo con la
+fórmula (9-3):
+n  275
+p  X
+500  .55
+Ahora, para estar seguros de la elección, Obermeyer debe ganar más de 50% de los votos
+de la población de electores. En este momento se conoce un estimador puntual, que es de
+0.55, de la población de electores que votarán por él. Ahora bien, no se conoce el porcentaje
+de la población que votará por el candidato. En estas circunstancias, la pregunta es: ¿es posible tomar una muestra de 500 electores de una población en la que 50% o menos de los electores apoye a Obermeyer para encontrar que 55% de la muestra lo apoya? En otras palabras,
+¿el error de muestreo, que es p    .55  .50  .05, se debe al azar, o la población de electores que apoya a Obermeyer es superior a 0.50? Si se establece el intervalo de confianza de
+la proporción de la muestra y halla que 0.50 no se encuentra en el intervalo, concluirá que la
+proporción de electores que apoya a Obermeyer es mayor que 0.50. ¿Qué significa esto? Bien,
+significa que puede resultar electo. ¿Qué pasa si 0.50 pertenece al intervalo? Entonces concluirá que es posible que 50% o menos de los electores apoyen su candidatura y no es posible concluir que será electo a partir de de la información de la muestra. En este caso, si se
+utiliza el nivel de significancia de 95% y la fórmula (9-4), se tiene que:
+p  z C
+n
+ .55  1.96 C
+p(1  p)
+.55(1  .55)
+ .55  .044

@@ -1,0 +1,49 @@
+Estimación e intervalos
+de confianza
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Definir un estimador
+puntual.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+OA2 Definir nivel de
+confianza.
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA3 Construir el intervalo de
+confianza de la media
+poblacional cuando se conoce
+la desviación estándar de la
+población.
+OA4 Construir el intervalo de
+confianza de una media
+poblacional cuando no se
+conoce la desviación estándar
+de la población.
+OA5 Construir el intervalo de
+confianza de una proporción
+de la población.
+OA6 Calcular el tamaño de la
+muestra necesario para
+estimar una proporción de la
+población o una media
+poblacional.
+La American Restaurant Association recopiló información sobre las
+veces que los matrimonios comen fuera de casa cada semana. Una
+encuesta de 60 parejas demostró que la cantidad media de comidas
+fuera de casa era de 2.76 por semana, con una desviación estándar
+de 0.75. Defina un intervalo de confianza de 97% para la media de la
+población. (Vea el objetivo 4 y el ejercicio 36).
+OA7 Ajustar el intervalo de
+confianza de poblaciones
+finitas.

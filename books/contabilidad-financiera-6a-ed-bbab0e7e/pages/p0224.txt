@@ -1,0 +1,60 @@
+Ventas y cuentas afi nes
+Descuentos sobre ventas
+Los descuentos sobre ventas ya se mencionaron en la sección “Descuentos sobre compras”, solo que
+ahora se abordan desde el punto de vista de quien vende la mercancía. La cuenta descuentos sobre ventas es compensatoria de ingresos y debe presentarse en el estado de resultados como una deducción de
+la cuenta ventas.
+Ejemplo 6
+El 21 de enero, Constructores del Norte, S.A., paga su adeudo con Vidrioclaro y aprovecha el descuento
+por pronto pago.
+Análisis de la información
+Activo: aumenta la cuenta bancos por la entrada de efectivo a la cuenta de Vidrioclaro, S.A.
+Ingresos: las ventas disminuyen a través de la cuenta descuento sobre ventas debido a que el cliente
+aprovechó esta opción de pago.
+Activo: disminuye la cuenta clientes debido a que se efectuó el pago de esta transacción.
+Registro en el diario general
+El cálculo del descuento se muestra a continuación:
+Saldo inicial de clientes
+$50 000
+Menos: devolución de mercancía realizada el 12 de enero
+10 000
+Saldo de la cuenta de clientes
+40 000
+Menos: 2% por pronto pago (40 000 × 0.02)
+Importe a cobrar
+$39 200
+El asiento de diario se muestra a continuación:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 20, 2014
+Enero 20, 2014
+Bancos
+$39 200
+Bancos
+$39 200
+Descuento
+sobre ventas
+Descuento
+sobre ventas
+Clientes
+$40 000
+Clientes
+$40 000
+Para registrar el descuento por pronto pago sobre la venta realizada el 10 de enero.
+Descuentos comerciales
+Al hecho de que una empresa ofrezca a sus clientes una reducción sobre los precios de
+lista de la mercancía se le conoce como descuento comercial . Los fabricantes o distribuidores ofrecen descuentos comerciales para aumentar las compras de los clientes, y
+el monto del descuento varía por lo general según la cantidad de mercancía comprada.
+Es normal que los pedidos grandes reciban un descuento mayor que los pequeños. El
+abono a ventas se hace por el precio de lista menos el descuento comercial, ya que los
+descuentos comerciales no se registran en los libros del comprador ni en los del vendedor. Es preciso
+aclarar que en el descuento comercial no hay diferencias entre los dos sistemas de inventario.
+Descuento comercial
+Es cuando una empresa ofrece a sus
+clientes una reducción sobre los precios
+de lista de la mercancía.
+Ejemplo 7
+Vidrioclaro, S.A., que tiene un precio de lista de sus vitrales de ventana de $10 000 por unidad, ofrece
+un descuento de 10% en compras iguales o mayores a 10 vitrales y 5% adicional en compras mayores a

@@ -1,0 +1,36 @@
+CAPÍTULO 12 Análisis de la varianza
+Suponga que las poblaciones son iguales. Es decir, que no hay una diferencia entre las
+medias (tratamiento). Esta igualdad, que se muestra en la gráfica 12-2, indica que las medias
+poblacionales son iguales. Observe de nuevo que las poblaciones siguen la distribución normal, y que la variación en cada una de las poblaciones es la misma.
+Wolfe
+Empleado
+Korosa
+White
+μ1
+μ2
+μ3
+
+
+Clientes
+atendidos
+GRÁFICA 12-2 Caso en el que las medias del tratamiento son iguales
+12.5 La prueba ANOVA
+¿Cómo funciona la prueba ANOVA? Recuerde que se desea determinar si varias medias
+muestrales provienen de una sola población o de poblaciones con medias diferentes. En realidad, estas medias muestrales se comparan mediante sus varianzas. Para explicar esto,
+recuerde que en la página 416 se enumeraron las suposiciones que requiere ANOVA. Una de
+estas suposiciones fue que las desviaciones estándares de las diversas poblaciones normales
+tenían que ser las mismas. Se aprovecha este requisito en la prueba ANOVA. La estrategia es
+estimar la varianza de la población (desviación estándar al cuadrado) de dos formas para después determinar la razón de dichas estimaciones. Si esta razón es aproximadamente 1, entonces por lógica las dos estimaciones son iguales, y se concluye que las medias poblacionales
+no son iguales. La distribución F sirve como un árbitro para indicar en qué instancia la razón
+de las varianzas muestrales es mucho mayor que 1 para haber ocurrido por casualidad.
+OA5 Realizar una prueba de
+hipótesis entre tres o más
+medias de tratamiento y
+describir los resultados.
+Consulte el ejemplo del centro financiero en la sección anterior. El gerente desea determinar si hay una diferencia entre los números medios de clientes atendidos. Para iniciar, determine la media global de las 12 observaciones. Ésta es de 58, calculada de (55  54  …  48)
+/12. Después, en cada una de las 12 observaciones encuentre la diferencia entre el valor particular y la media global. Cada una de estas diferencias se eleva al cuadrado y estos cuadrados se suman. Este término se denomina variación total.
+VARIACIÓN TOTAL Suma de las diferencias entre cada observación y la media global elevadas al cuadrado.
+En nuestro ejemplo, la variación total es de 1 082, determinada por (55 – 58)2  (54 – 58)2
+ …  (48 – 58)2.
+Luego se divide esta variación total en dos componentes: la que se debe a los tratamientos y la que es aleatoria. Para encontrar estas dos componentes, se determina la media de
+cada tratamiento. La primera fuente de variación se debe a los tratamientos.

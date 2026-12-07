@@ -1,0 +1,185 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+El apéndice B.9 es limitado; ofrece probabilidades para valores de n de 1 a 15, y para valores de  de 0.05, 0.10, …, 0.90 y 0.95. Un programa de software puede generar las probabilidades de un número específico de éxitos, dados n y . La captura de pantalla Excel que aparece a continuación muestra la probabilidad cuando n  40 y   0.09. Observe que el número de éxitos se detiene en 15, pues las probabilidades de 16 a 40 se aproximan mucho a 0.
+Las instrucciones se detallan en la sección Comandos de Software en la página 219.
+Éxito
+Probabilidad
+Se deben mencionar otras cuestiones adicionales relacionadas con la distribución de probabilidad binomial.
+1.
+Si n permanece igual y  se incrementa de 0.05 a 0.95, la forma de la distribución cambia. Observe la tabla 6-3 y la gráfica 6-2. Las probabilidades de que  sea 0.05 presentan
+un sesgo positivo. Conforme  se aproxima a 0.50, la distribución se torna más simétrica.
+A medida que  sea mayor a 0.50 y se aproxime a 0.95, la distribución de probabilidad
+adquiere un sesgo negativo. La tabla 6-3 destaca las probabilidades de n  10 y valores
+de  de 0.05, 0.10, 0.20, 0.50 y 0.70. Las gráficas de estas distribuciones de probabilidad
+se muestran en la gráfica 6-2.
+TABLA 6-3 Probabilidad de 0, 1, 2, … éxitos para valores de  de 0.05, 0.10, 0.20, 0.50 y 0.70
+con una n de 10
+x\
+.05
+.1
+.2
+.3
+.4
+.5
+.6
+.7
+.8
+.9
+.95
+.599
+.349
+.107
+.028
+.006
+.001
+.000
+.000
+.000
+.000
+.000
+.315
+.387
+.268
+.121
+.040
+.010
+.002
+.000
+.000
+.000
+.000
+.075
+.194
+.302
+.233
+.121
+.044
+.011
+.001
+.000
+.000
+.000
+.010
+.057
+.201
+.267
+.215
+.117
+.042
+.009
+.001
+.000
+.000
+.001
+.011
+.088
+.200
+.251
+.205
+.111
+.037
+.006
+.000
+.000
+.000
+.001
+.026
+.103
+.201
+.246
+.201
+.103
+.026
+.001
+.000
+.000
+.000
+.006
+.037
+.111
+.205
+.251
+.200
+.088
+.011
+.001
+.000
+.000
+.001
+.009
+.042
+.117
+.215
+.267
+.201
+.057
+.010
+.000
+.000
+.000
+.001
+.011
+.044
+.121
+.233
+.302
+.194
+.075
+.000
+.000
+.000
+.000
+.002
+.010
+.040
+.121
+.268
+.387
+.315
+.000
+.000
+.000
+.000
+.000
+.001
+.006
+.028
+.107
+.349
+.599
+P (x)
+.60
+ = .05
+ = .10
+ = .20
+ = .50
+ = .70
+n = 10
+n = 10
+n = 10
+n = 10
+n = 10
+.50
+.40
+.30
+.20
+.10
+.00
+0 1 2 3 4 5 6 7 8 9 10
+0 1 2 3 4 5 6 7 8 9 10
+0 1 2 3 4 5 6 7 8 9 10
+0 1 2 3 4 5 6 7 8 9 10
+0 1 2 3 4 5 6 7 8 9 10
+x
+Éxitos
+x
+Éxitos
+x
+Éxitos
+x
+Éxitos
+x
+Éxitos
+GRÁFICA 6-2 Representación gráfica de la distribución de probabilidad binomial para valores de 
+de 0.05, 0.10, 0.20, 0.50 y 0.70 con una n de 10
+2.
+Si , la probabilidad de éxito, conserva el mismo valor, pero n aumenta, la forma de la distribución binomial se torna más simétrica. La gráfica 6-3 muestra el caso en el que  permanece constante en 0.10, pero n se incrementa de 7 a 40.

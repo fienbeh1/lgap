@@ -1,0 +1,85 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+26. Far West University ofrece clases diurnas y nocturnas en administración. Una pregunta de una
+encuesta a estudiantes intenta saber cómo perciben el prestigio asociado con ciertas carreras. A
+un estudiante diurno se le pidió calificar las carreras de 1 a 8, con 1 como la calificación de mayor
+prestigio y 8 la de menor prestigio. A un estudiante nocturno se le pidió hacer lo mismo.
+Calificación de
+Calificación de
+Calificación de
+Calificación de
+los estudiantes
+los estudiantes
+los estudiantes
+los estudiantes
+Carrera
+diurnos
+nocturnos
+Carrera
+diurnos
+nocturnos
+Contador
+Estadístico
+Programador de computadoras
+Investigador de marketing
+Gerente bancario
+Analista bursátil
+Administrador de hospital
+Gerente de producción
+Encuentre el coeficiente de correlación por rangos de Spearman.
+27. Los nuevos representantes de Clark Sprocket and Chain, Inc., asisten a un breve programa de
+capacitación antes de que se les asigne a una oficina regional de ventas. Al final del programa, el
+vicepresidente de ventas calificó a los representantes respecto del potencial de ventas futuras. Al
+término del primer año de ventas, sus calificaciones se comparan con sus ventas en ese periodo:
+Ventas anuales
+Calificación en
+Ventas anuales
+Calificación en
+(miles de
+el programa
+(miles de
+el programa
+Representante
+dólares)
+de capacitación
+Representante
+dólares)
+de capacitación
+Kitchen
+Arden
+Bond
+Crane
+Gross
+Arthur
+Arbuckle
+Keene
+Greene
+Knopf
+a) Calcule e interprete el coeficiente de correlación por rangos entre las ventas en el primer año
+y la calificación después del programa de capacitación.
+b) A un nivel de significancia de 0.05, ¿es posible concluir que hay una asociación positiva entre
+las ventas del primer año y la calificación en el programa de capacitación?
+28. Suponga que la Texas A & M University—Commerce tiene cinco becas disponibles para el equipo
+de basquetbol femenil. El entrenador dio a sus dos asistentes los nombres de 10 jugadoras de preparatoria con potencial para jugar en la universidad. Cada asistente asistió a tres juegos y luego
+calificó a las 10 jugadoras respecto de su potencial. Para explicar lo anterior, el primer asistente calificó a Norma Tidwell como la mejor jugadora entre las 10 observadas, y a Jeannie Black,
+como la peor.
+Calificación del asistente
+Calificación del asistente
+Jugadora
+Jean Cann
+John Cannelli
+Jugadora
+Jean Cann
+John Cannelli
+Cora Jean Seiple
+Candy Jenkins
+Bette Jones
+Rita Rosinski
+Jeannie Black
+Anita Lockes
+Norma Tidwell
+Brenda Towne
+Kathy Marchal
+Denise Ober
+a) Determine el coeficiente de correlación por rangos de Spearman.
+b) Con un nivel de significancia de 0.05, ¿es posible concluir que hay una asociación positiva
+entre los rangos?

@@ -1,0 +1,74 @@
+Caso demostrativo: registro de transacciones
+Servi-Mant, S.A., es una empresa que se dedica al servicio de limpieza de pisos, ventanas e instalaciones en general. Esta empresa inició sus operaciones como una sociedad anónima integrada por tres
+socios, quienes realizaron una aportación de $100 000 cada uno. En la página siguiente se presenta el
+catálogo de cuentas .
+La contabilización de las operaciones que realiza una organización económica supone el conocimiento de aspectos conceptuales de información fi nanciera y también el desarrollo de una gran cantidad de actividades un
+tanto rutinarias.
+Para lograr que te concentres en los aspectos fundamentales del ciclo contable y, al mismo tiempo, facilitarte
+la realización de actividades mecánicas en todo el proceso de registro, en la página web del libro podrás encontrar ContaFin, una versión simplifi cada de un sistema computacional de contabilidad diseñado expresamente
+como apoyo a este libro; también tiene el propósito de propiciar el aprendizaje de los conceptos básicos de
+información fi nanciera.
+Visita la página de internet del libro para que entres en contacto con ContaFin y empieces a familiarizarte
+con su funcionamiento. El conocimiento que obtengas de esta herramienta te será de mucha utilidad, pues será
+utilizado como apoyo en la solución de la mayoría de los ejemplos prácticos y problemas de este libro.
+Servi-Mant, S.A. Catálogo de cuentas
+1010-3
+Bancos
+1030-1
+Clientes
+1040-1
+Materiales de ofi cina
+1040-2
+Productos químicos
+1060-1
+Renta pagada por anticipado
+1070-4
+Equipo de transporte
+1070-5
+Depreciación acumulada de equipo de transporte
+1070-8
+Mobiliario y equipo de ofi cina
+1070-9
+Depreciación acumulada de mobiliario y equipo
+2010-1
+Proveedores
+2010-3
+Acreedores diversos
+2020-1
+Intereses por pagar
+2030-1
+ISR por pagar
+2040-1
+Anticipos de clientes
+2050-2
+Documentos por pagar a largo plazo
+3010-1
+Capital social
+3020-1
+Utilidades retenidas
+3030-1
+Dividendos
+4010-2
+Ingresos por servicios
+5020-4
+Gasto por publicidad
+5020-5
+Gasto por productos químicos
+5020-13
+Gasto por depreciación de equipo de transporte
+5030-1
+Gasto por sueldos y salarios
+5030-2
+Gasto por materiales de ofi cina
+5030-4
+Gasto por renta
+5030-7
+Gasto por servicios públicos
+5030-12
+Gasto por depreciación de mobiliario y equipo de ofi cina
+5030-13
+Gasto por mantenimiento
+5040-1
+Gasto por intereses
+5050-1
+ISR

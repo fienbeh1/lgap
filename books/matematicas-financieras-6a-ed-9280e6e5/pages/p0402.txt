@@ -1,0 +1,14 @@
+Una vez introducidas las fórmulas, éstas se copian a lo largo de las columnas
+utilizando el controlador de relleno.
+Los números de la columna Mes se colocan de la siguiente forma: se escribe el
+número 1 en la celda A8, se seleccionan las celdas A8 a A12 y posteriormente se
+rellenan las celdas como una serie. De esta forma se colocan automáticamente los
+números del 1 al 5.
+La tabla de amortización completa se muestra en la figura 8.8.
+Ejercicios
+Figura 8.8
+■
+1. Utilizando la hoja de cálculo Excel, resuelva los ejercicios 2, 3, 4, 5 y 6 de la serie
+de ejercicios 8.4.
+Amortización y fondos de amortización
+Amortización y fondos de amortización

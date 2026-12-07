@@ -1,0 +1,93 @@
+de retiro le paga el 12% anual capitalizable mensualmente, a los 65 años de edad,
+cuando usted de jubile, tendrá un monto de:
+0.12
+⎞
++
+⎛
+⎤
+⎡
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+0.12
+$5 941 210
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟=
+F
+=
+0.12
+⎛
+⎞
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Si usted empezara a ahorrar para su retiro hasta que cumpla los 35 años, esto es,
+10 años más tarde, el monto que obtendría sería el siguiente:
+⎤
+⎡
+0.12
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+0.12
+$1 764 957
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟=
+F
+=
+0.12
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Como se observa, si usted espera 10 años para empezar a ahorrar, tendrá $4 176 253
+menos al momento de su jubilación. Estos resultados muestran la importancia de
+empezar a ahorrar para el retiro lo más pronto posible.
+Ejercicio
+1. ¿Cuánto deberá depositar al inicio de cada mes en el fondo de retiro si usted
+empezó a ahorrar a los 35 años de edad y desea un monto igual al que se obtiene
+al empezar a los 25 años de edad?
+Ejercicios 7.3
+1. Suponga que usted deposita $1750 cada quincena en una cuenta de ahorro. Si deposita el dinero al inicio de cada quincena, al cabo de un año
+tendrá un monto F1; si deposita al final de cada quincena, al cabo de un
+año tendrá un monto F2. Suponiendo constante la tasa de interés, diga si
+F1 > F2, F1 < F2 o si F1  F2.
+2. Una empresa deposita $250 000 al inicio de cada semestre en un fondo de
+ahorro cuya tasa de interés es del 10% capitalizable semestralmente.
+a) ¿A cuánto ascenderá el monto al cabo de 6 años?
+b) ¿Cuál sería el monto si los depósitos se llevaran a cabo al final del
+semestre?
+c) ¿De cuánto es la diferencia entre ambos montos?
+d) ¿De cuánto es la diferencia de intereses?
+3. El señor Solís alquiló una bodega cobrando una renta bimestral de $110 000
+y estipulándose en el contrato que los pagos deberán ser depositados en
+una cuenta de ahorro al inicio de cada bimestre. Si el banco paga una tasa
+Anualidades vencidas, anticipadas y diferidas

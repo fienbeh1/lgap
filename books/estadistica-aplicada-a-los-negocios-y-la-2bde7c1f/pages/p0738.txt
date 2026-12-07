@@ -1,0 +1,45 @@
+Comandos de software
+Ejercicios de la base de datos
+41. Consulte los datos de Real State, con información de casas del área de Goodyear, Arizona, durante el año pasado.
+a) Utilice una prueba no paramétrica apropiada para determinar si hay una diferencia entre los
+precios de venta habituales de las casas en varias colonias. Suponga que los precios de venta
+no están normalmente distribuidos. Utilice el nivel de significancia 0.05.
+b) Clasifique las casas con 6 o más recámaras en un grupo y determine si hay una diferencia de
+acuerdo con el número de recámaras entre los precios de venta habituales de las casas. Utilice
+un nivel de significancia de 0.05 y suponga que la distribución de los precios de venta no está
+normalmente distribuida.
+c) Suponga que la distribución de la distancia desde el centro de la ciudad tiene un sesgo positivo. Es decir, no es razonable la suposición de normalidad. Compare la distribución de la distancia desde el centro de la ciudad de las casas que tienen una alberca con las que no la tienen.
+¿Es posible concluir que hay una diferencia entre las distribuciones? Utilice el nivel de significancia 0.05.
+42. Consulte los datos de Baseball 2009, con información sobre la temporada 2009 de la Liga Mayor
+de Béisbol.
+a) Clasifique los equipos por el número de partidos ganados y el salario total del equipo. Calcule
+el coeficiente de correlación por rangos entre las dos variables. Con un nivel de significancia de
+0.01, ¿es posible concluir que es mayor que cero?
+b) Suponga que las distribuciones de los salarios de los equipos de la Liga Americana y de la Liga
+Nacional no siguen la distribución normal. Realice una prueba de hipótesis para ver si hay una
+diferencia entre las dos distribuciones.
+c) Clasifique los 30 equipos por asistencia y salario del equipo. Determine el coeficiente de correlación por rangos entre estas dos variables. Con un nivel de significancia de 0.05, ¿es razonable concluir que están relacionados los rangos de estas dos variables?
+43. Consulte los datos sobre los autobuses escolares del Distrito Escolar Buena.
+a) Suponga que la distribución del costo de mantenimiento de tres fabricantes de autobuses no
+sigue una distribución normal. Realice una prueba de hipótesis a un nivel de significancia de
+0.05 para determinar si las distribuciones son diferentes.
+b) Asuma que la distribución del costo de mantenimiento de la flotilla de autobuses no sigue una
+distribución normal. Realice una prueba de hipótesis a un nivel de significancia de 0.05 para
+determinar si las distribuciones son diferentes.
+c) Suponga que la distribución del costo de mantenimiento de los tipos de autobús, de diesel o
+de gasolina, no sigue una distribución normal. Realice una prueba de hipótesis a un nivel de
+significancia de 0.05 para determinar si las distribuciones son diferentes.
+Comandos de software
+1. Los comandos en MegaStat y Excel para la prueba de
+Wilcoxon de la suma de los rangos de la página 697 son:
+a)
+Escriba el número de personas que se presentaron para
+Atlanta en la columna A y para Chicago en la columna B.
+b)
+Seleccione MegaStat, Nonparametric Tests y Wilcoxon-Mann/Whitney Test, luego oprima Enter.
+c)
+Para Group 1, utilice los datos sobre los vuelos de
+Atlanta (B3:B11), y para Group 2, los datos sobre los
+vuelos de Chicago (D3:D10). Haga clic en Correct for
+ties y one-tailed, y less than como alternative; luego
+haga clic en OK.

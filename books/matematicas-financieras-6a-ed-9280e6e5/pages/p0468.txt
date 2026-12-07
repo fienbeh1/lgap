@@ -1,0 +1,87 @@
+Ejemplo 10.10
+Resuelva el ejemplo anterior si el interés semestral crece a razón del 2% cada semestre, por tiempo indefinido.
+Solución
+El diagrama de tiempo es:
+25(1.02)
+25(1.02)2
+25(1.02)3
+4 semestres
+…
+PM
+Tomando como fecha focal el momento actual, se tiene que:
+=
++
++
++
++
+PM
+1.06
+25(1.02)
+(1.06)
+25(1.02)
+(1.06)
+25(1.02)
+(1.06)
+…
+Factorizando,
+=
++
++
++
++
+⎡
+⎤
+…
+PM
+1.06 1
+(1.02)
+(1.06)
+(1.02)
+(1.06)
+(1.02)
+(1.06)
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+La expresión entre corchetes es una serie geométrica infinita con
+r
+1.02
+1.06 y como
+−<
+<
+1.02
+1.06
+1 , entonces por la ecuación (4.6), se tiene que:
+PM
+1.06
+⎡
+⎤
+=
+por cada bono
+■
+$625
+=
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+1.02
+1.06
+⎞
+−
+⎛
+⎠⎟
+⎝⎜
+⎣
+⎦
+Ejercicios 10.2
+1. El gobierno de Estados Unidos es el mayor emisor de deuda del mundo.
+Los instrumentos de deuda del gobierno norteamericano son de la más
+alta calidad y, por lo tanto, son los de menor riesgo. Hay tres tipos de instrumentos de la Tesorería de Estados Unidos, que se clasifican por nombre
+según su período de vencimiento al momento de la emisión:
+r Bonos de la Tesorería (T-Bonds). Tienen un vencimiento a la par que
+varía entre 10 y 30 años y pago anual de cupones a tasa fija. Al vencimiento, el principal se devuelve en un solo pago.
+r Pagarés de la Tesorería (T-Notes). Tienen una estructura idéntica a los
+T-Bonds, pero su vencimiento varía entre 1 y 10 años.
+r Letras de la Tesorería (T-Bills). Son instrumentos emitidos con tasa de
+descuento y vencimiento a 12 meses o menos.
+Bonos y obligaciones

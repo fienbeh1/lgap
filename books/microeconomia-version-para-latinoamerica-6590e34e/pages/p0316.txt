@@ -1,0 +1,82 @@
+CAPÍTULO 12 Competencia perfecta
+Decisión de cierre temporal
+Hemos visto que una empresa maximiza sus ganancias
+al producir la cantidad a la que el ingreso marginal
+(precio) es igual al costo marginal. Sin embargo, imagine que, en esta cantidad, el precio es menor que el
+costo total medio. En este caso, la empresa incurre en
+una pérdida económica. La ganancia máxima es una
+pérdida (una pérdida mínima). ¿Qué hace la empresa?
+Si la empresa espera que la pérdida sea permanente,
+sale del negocio; pero si espera que sea temporal, la empresa debe decidir si cerrar temporalmente y no generar
+producción o seguir produciendo. Para tomar esta decisión, la empresa compara la pérdida por cerrar con la
+pérdida por producir y lleva a cabo la acción que minimice su pérdida.
+Comparaciones de pérdidas La pérdida económica
+de una empresa es igual al costo fijo total, CFT, más el
+costo variable total menos el ingreso total. El costo
+variable total es igual al costo variable medio, CVM,
+multiplicado por la cantidad producida, Q, y el ingreso total es igual al precio, P, multiplicado por la cantidad Q. Por lo tanto,
+Pérdida económica  CFT  (CVM  P)  Q.
+Si la empresa cierra, no genera producción (Q  0).
+La empresa no tiene costos variables ni ingresos, pero
+debe pagar sus costos fijos; así que su pérdida económica equivale a su costo fijo.
+Si la empresa produce, además de sus costos fijos incurre en costos variables, pero también percibe ingresos.
+Su pérdida económica es igual a su costo fijo total (la
+pérdida cuando cierra) más su costo variable total menos
+su ingreso total. Si el costo variable total excede el ingreso
+total, esta pérdida excede el costo fijo total y la empresa
+cierra. De igual modo, si el costo variable medio excede
+el precio, esta pérdida excede el costo fijo total y la empresa cierra.
+Punto de cierre El precio y la cantidad a los que a
+la empresa le es indiferente entre producir y cerrar, se
+denomina punto de cierre de una empresa. El punto de
+cierre ocurre al precio y cantidad a que el costo variable medio está en su nivel mínimo. Al punto de cierre,
+la empresa minimiza su pérdida, que es igual al costo fijo
+total. Si el precio disminuye por debajo del costo variable medio mínimo, la empresa cierra temporalmente
+y sigue incurriendo en una pérdida igual al costo fijo
+total. A precios mayores que el costo variable medio
+mínimo, pero menores que el costo total medio, la
+empresa genera la producción que minimiza la pérdida
+e incurre en una pérdida, pero una pérdida menor
+que el costo fijo total.
+La figura 12.4 ilustra la decisión de cierre y el punto
+de cierre que acabamos de describir para Camisas
+Don Carlos.
+La curva de costo variable medio de la empresa es
+CVM y la curva de costo marginal es CMg. El costo variable medio es como mínimo de 17 dólares por camisa
+cuando la producción es de 7 camisas por día. La curva
+CMg se cruza con el nivel mínimo de la curva CVM.
+(Explicamos esta relación entre el costo marginal y el
+costo medio en el capítulo 11; vea las páginas 258-259).
+La figura muestra la curva de ingreso marginal, IM,
+cuando el precio es de 17 dólares por camisa, un precio
+igual al costo variable medio mínimo.
+El ingreso marginal es igual al costo marginal en
+7 camisas por día; así que esta cantidad maximiza la
+ganancia económica (minimiza la pérdida económica).
+La curva CTM muestra que el costo total medio de la
+empresa cuando produce 7 camisas por día es de 20.14
+dólares por camisa. La empresa incurre en una pérdida
+igual a 3.14 dólares por camisa por 7 camisas diarias;
+por lo tanto, su pérdida es de 22 dólares diarios, que
+es igual al costo fijo total.
+FIGURA 12.4
+La decisión de cierre
+Precio (dólares por camisa)
+CMg
+30.00
+CTM
+25.00
+CVM
+20.14
+17.00
+IMg
+Punto de
+cierre
+15.00
+Cantidad (camisas por día)
+El punto de cierre está en el costo variable medio mínimo. A un precio por debajo del costo variable medio mínimo,
+la empresa cierra y no genera producción. A un precio
+igual al costo variable medio mínimo, la empresa es indiferente entre cerrar y no generar producción, o generar la
+producción al costo variable medio mínimo. De cualquier
+manera, la empresa minimiza su pérdida económica e incurre en una pérdida igual a su costo fijo total.
+animación

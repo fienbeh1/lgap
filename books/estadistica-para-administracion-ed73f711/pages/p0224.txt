@@ -1,0 +1,46 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Una compañía automotriz fabrica a la semana 50 vehículos especializados todo terreno para una
+gran variedad de ejércitos en el mundo. El supervisor de calidad reporta 40 vehículos sin ningún
+problema y 10 que al menos presentaron algún defecto. El gerente de calidad selecciona al azar
+una muestra de cinco vehículos. ¿Qué probabilidad hay de que cuatro de ellos operen sin problemas?
+EJEMPLO 14
+Obsérvese que este muestreo se hace sin reemplazo y que el tamaño de la muestra es 5/50 5
+0.10 o 10% de la población, un tamaño mayor que el 5% establecido para una distribución hipergeométrica.
+Solución
+La probabilidad de que cuatro de ellos operen sin defectos es de 0.43134, como se muestra en la
+figura 4.7.
+F
+Figura 4.7 Distribución de probabilidad hipergeométrica.
+Media y varianza de la distribución de probabilidad hipergeométrica
+La media en la distribución de probabilidad hipergeométrica se define como:
+m5 ny
+N
+donde y/N 5 p, la cual tiende al valor de la media en una distribución binomial (m 5 np) si el tamaño de la población (N) es muy grande con respecto al tamaño de la muestra (n).
+Por otro lado, la varianza está definida con la relación (4.5):
+⎛
+⎞
+N
+n
+N
+s 5
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+N
+y
+N
+n
+y
+N
+⎝⎜
+⎞
+⎠⎟
+(4.5)
+⎝⎜
+⎠⎟
+Una compañía que vende carátulas para teléfonos celulares empaca su producción en cajas de 500
+carátulas. La empresa produce las carátulas en color negro y gris claro. En una caja se empacan
+300 negras y 200 gris claro. ¿Cuál es la probabilidad de obtener en una muestra de 12 carátulas,
+siete negras y cinco gris claro? Si se extraen 60 muestras de 12 carátulas de la caja, ¿cuál es el promedio de muestras que presenta esta composición (siete negras y cinco grises)?
+EJEMPLO 15

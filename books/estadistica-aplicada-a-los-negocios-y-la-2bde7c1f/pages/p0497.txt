@@ -1,0 +1,64 @@
+CAPÍTULO 13 Regresión lineal y correlación
+número de policías y el número de delitos reportados. El jefe de policía reunió la siguiente información muestral.
+Ciudad
+Policías
+Número de delitos
+Ciudad
+Policías
+Número de delitos
+Oxford
+Holgate
+Starksville
+Carey
+Danville
+Whistler
+Athens
+Woodville
+a) ¿Cuál variable es dependiente, y cuál independiente? Sugerencia: Si usted fuera el jefe de policía, ¿qué variable decidiría? ¿Qué variable es aleatoria?
+b) Trace un diagrama de dispersión.
+c) Determine el coeficiente de correlación.
+d) Interprete el coeficiente de correlación. ¿Le sorprende que sea negativo?
+6.
+El propietario de Maumee Ford-Mercury-Volvo desea estudiar la relación entre la antigüedad de un
+automóvil y su precio de venta. La siguiente lista es una muestra aleatoria de 12 automóviles usados que vendió el concesionario durante el año anterior.
+Antigüedad
+Precio de venta
+Antigüedad
+Precio de venta
+Automóvil
+(años)
+(miles de dólares)
+Automóvil
+(años)
+(miles de dólares)
+8.1
+7.6
+6.0
+8.0
+3.6
+8.0
+4.0
+6.0
+5.0
+8.6
+10.0
+8.0
+a) Trace un diagrama de dispersión.
+b) Establezca el coeficiente de correlación.
+c) Interprete el coeficiente de correlación. ¿Le sorprende que sea negativo?
+13.4 Prueba de la importancia
+del coeficiente de correlación
+Recuerde que la gerente de ventas de Copier Sales of America determinó que la correlación
+entre el número de llamadas de ventas y el número de copiadoras vendidas era 0.759, lo que
+indicaba una asociación fuerte entre ambas variables. Sin embargo, en la muestra había sólo
+10 vendedores. ¿Puede ser que la correlación entre la población sea 0? Esto significaría que
+la correlación de 0.759 se debió a la casualidad. En este ejemplo, la población es todo el personal de ventas de la empresa.
+Resolver este dilema requiere una prueba para responder la pregunta obvia: ¿puede haber
+una correlación cero entre la población de la cual se seleccionó la muestra? En otras palabras,
+¿proviene el valor r calculado de una población de observaciones pareadas con correlación
+cero? Para continuar la convención de usar letras griegas para representar un parámetro
+poblacional,
+(se pronuncia “rho”) representará la correlación entre la población.
+
+¿Puede ser cero la correlación
+entre la población?

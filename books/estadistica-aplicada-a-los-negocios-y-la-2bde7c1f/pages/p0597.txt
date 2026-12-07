@@ -1,0 +1,58 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+2. Dada la siguiente captura de pantalla:
+Análisis de regresión
+Tabla ANOVA
+Fuente
+SS
+gl
+MS
+F
+valor p
+Regresión
+227.0928
+56.7732
+9.27
+0.000
+Residuo
+153.0739
+6.1230
+Total
+380.1667
+Salida de regresión
+Variables
+Coeficientes
+Error estándar
+t (gl  25)
+valor p
+Intersección
+68.3366
+8.9752
+7.614
+0.000
+X1
+0.8595
+0.3087
+2.784
+0.010
+X2
+0.3380
+0.8381
+0.403
+0.690
+X3
+0.8179
+0.2749
+2.975
+0.006
+X4
+0.5824
+0.2541
+2.292
+0.030
+a) ¿De qué tamaño es la muestra?
+b) ¿Cuántas variables independientes hay en el estudio?
+c) Determine el coeficiente de determinación.
+d) Realice una prueba global de la hipótesis. ¿Puede concluir que al menos una de las variables independientes no es igual a
+cero? Utilice un nivel de significancia de 0.01.
+e) Realice la prueba de hipótesis individual a cada una de las variables independientes. ¿Consideraría retirar alguna de ellas? Si
+es así, ¿qué variable o variables eliminaría? Utilice un nivel de significancia de 0.01.

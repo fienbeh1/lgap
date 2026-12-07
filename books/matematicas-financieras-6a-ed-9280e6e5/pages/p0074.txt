@@ -1,0 +1,60 @@
+Solución
+Al sustituir los valores numéricos x  6 y y  18 en la ecuación (3.1), se calcula el valor
+de la constante de proporcionalidad.
+k
+(6)
+k
+6 = 3
+La constante de proporcionalidad es 3; por lo tanto, la ecuación que relaciona x
+con y es
+Al graficar la ecuación
+y  3x se tiene una línea
+recta que pasa por el origen
+y su pendiente es igual a 3.
+y
+x
+Si el nuevo valor de x es 10, entonces el nuevo valor de y será
+y
+(3)(10) = 30
+■
+Ejemplo 3.2
+Si z varía en forma directamente proporcional al binomio (x  w) y se sabe que z  2
+cuando x  7 y w  4, calcule x cuando w  3 y z  9.
+Solución
+Por la ecuación (3.1), se tiene que
+z  k(x  w)
+Al sustituir los valores numéricos, se obtiene el valor de k:
+=
+−
+=
+k
+k
+(7
+4)
+k
+Por lo tanto,
+=
+−
+z
+x
+w
+3 (
+)
+Si los nuevos valores de w y z son 3 y 9, respectivamente, entonces el nuevo valor
+de x será
+=
+−
+x
+3 (
+3)
+=
+−
+x
+x
+■
+Ejemplo 3.3
+La distancia que recorre un objeto al caer, partiendo del reposo, es directamente
+proporcional al cuadrado del tiempo transcurrido (descartando la resistencia del
+aire). Si un objeto cae 78.48 metros en 4 segundos, ¿cuánto habrá caído al final de
+6 segundos?
+Variación proporcional

@@ -1,0 +1,94 @@
+PARTE 1 Introducción
+¿Mito o ciencia?
+La administración por paseo (walking around)
+es la más eficaz
+S
+e trata principalmente de un mito,
+pero con una advertencia. La administración por paseo (MBWA, por las
+siglas de management by walking around)
+es un principio organizacional que se hizo
+famoso en 1982 con la publicación de In
+Search of Excellence, y que se basa en
+una iniciativa creada por Hewlett Packard
+en la década de 1970. En otras palabras,
+es un dinosaurio. Años de investigaciones indican que las prácticas administrativas eficaces no se fundamentan en la
+MBWA. Sin embargo, la idea de pedir a
+los gerentes de cualquier nivel de la organización que deambulen por sus departamentos para observar y escuchar a sus
+empleados y conversar con ellos sigue
+siendo una práctica de negocios común.
+remos en el capítulo 6, saber algo
+(o creer que lo sabemos) no debe conducirnos siempre a actuar con base
+en únicamente esa información, ya
+que la toma de decisiones interna es
+subjetiva. Necesitamos datos objetivos para tomar las decisiones administrativas más eficaces.
+de administración más eficaz. Algunas de
+sus limitaciones son las horas disponibles, el enfoque y la aplicación.
+1. Horas disponibles. Los gerentes son
+responsables de planear, organizar,
+coordinar y controlar; sin embargo,
+incluso los directores generales (los
+gerentes que deberían tener mayor
+control de su tiempo) informan dedicar
+53 por ciento de su semana laboral
+(conformada en promedio de 55 horas) a reuniones que consumen gran
+parte de su tiempo.
+2. Enfoque. La MBWA dirige el enfoque
+de la administración hacia las preocupaciones de los empleados. Esto es
+bueno, pero sólo hasta cierto grado.
+Como señaló Jeff Weiner, director general de LinkedIn, “parte de la clave
+para el manejo del tiempo consiste en
+aprovecharlo para pensar, en vez de
+dedicarse a reaccionar constantemente. Y durante ese periodo de reflexión,
+uno no tan sólo piensa de manera estratégica, proactiva y de largo plazo,
+sino que literalmente piensa en lo que
+es urgente frente a lo que es importante”. Weiner y otros directores generales consideran que las reuniones los
+distraen de su objetivo.
+3. Aplicación. El principio que subyace a
+la MBWA es que cuanto más conozcan los gerentes a sus empleados,
+más eficientes serán estos gerentes.
+Sin embargo, esto no siempre ocurre
+(ni siquiera con frecuencia). Como veCon base en la necesidad que tienen
+los gerentes de dedicar sus esfuerzos a
+administrar y hacer crecer los negocios,
+y dada la eficacia demostrada de las medidas objetivas del desempeño, parece
+que es momento de la desaparición de la
+MBWA. Sin embargo, hay una advertencia: los gerentes tienen que conocer bien
+a sus subalternos. Como afirma Rick
+Russell, director general de Greer Laboratories: “Fomentar las relaciones con
+sus dirigentes es la estrategia que produce resultados. Uno debe reunir a las
+tropas y esto no puede lograrse con un
+memorándum”. Por lo tanto, la gerencia
+no debe sustituir el paseo por una verdadera administración.
+Muchas empresas que esperan que
+los gerentes y ejecutivos dediquen “tiempo de piso” de manera habitual afirman
+obtener beneficios, que van desde trabajadores más comprometidos hasta una
+gerencia que entiende mejor los problemas de la compañía. Un estudio reciente
+de tres años de duración también sugiere
+que una forma modificada de MBWA puede incrementar de manera significativa la
+seguridad en las organizaciones, ya que
+los empleados se vuelven más cuidadosos de cumplir con los procedimientos
+regulatorios cuando los supervisores los
+observan y vigilan con frecuencia.
+Fuentes: G. Luria y I. Morag, “Safety Management by Walking Around (SMBWA): A Safety
+Intervention Program Based on Both Peer and
+Manager Participation”, Accident Analysis and
+Prevention (marzo de 2012) 248-57; J. S. Lublin,
+“Managers Need to Make Time for Face Time”,
+The Wall Street Journal (17 de marzo de 2015),
+http://www.wsj.com/articles/managers-needto-make-time-for-face-time-1426624214; y R. E.
+Silverman, “Where’s the Boss? Trapped in a
+Meeting”, The Wall Street Journal (14 de febrero
+de 2012), B1, B9.
+Aun cuando la MBWA parecería útil,
+sus limitaciones sugieren que las prácticas modernas enfocadas en fomentar la
+confianza y las relaciones son la forma
+características. El uso de los datos masivos (big data) —el amplio uso de la recopilación
+y análisis estadísticos— no fue posible sino hasta que se contó con computadoras lo suficientemente avanzadas tanto para almacenar como para manipular grandes cantidades
+de información. Veamos el origen de la aplicación de los datos masivos en los negocios, la
+cual surgió en el departamento de marketing de los vendedores al detalle en línea.
+Antecedentes Es difícil creerlo ahora, pero hace no mucho tiempo las compañías consideraban las ventas en línea como una experiencia en un punto de venta virtual: los
+compradores navegaban en los sitios web de manera anónima, y los vendedores sólo
+guardaban datos de ventas correspondientes a los productos que los clientes adquirían.
+Sin embargo, gradualmente los detallistas en línea empezaron a guardar datos acerca de
+las preferencias de los clientes y a actuar con base en ella. Esa información sólo estaba
+disponible a través de la experiencia de compras por internet, y era mucho mejor que

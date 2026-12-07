@@ -1,0 +1,31 @@
+19.6 Situaciones bajo control y fuera de control
+Gráfica de los rangos
+LCS
+R
+LCI
+2.
+La media de las muestras está bajo control, pero los rangos de las últimas dos muestras
+no lo están. Esto indica que hay una variación considerable en las muestras. Algunos rangos de las muestras son grandes, y otros, pequeños. Es probable que se requiera ajustar
+el proceso.
+Gráfica de la media
+LCS
+X
+LCI
+Variación considerable en los
+rangos
+Gráfica de los rangos
+LCS
+R
+LCI
+3.
+La media está bajo control en las primeras muestras, pero hay una tendencia ascendente hacia el LCS. Las dos últimas medias de las muestras están fuera de control.
+Probablemente sea necesario ajustar el proceso.
+Gráfica de la media
+LCS
+X
+LCI
+Media fuera de control
+Gráfica de los rangos
+LCS
+R
+LCI

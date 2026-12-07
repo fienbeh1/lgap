@@ -1,0 +1,94 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+TABLA 11-1 Medias de muestras aleatorias de plomeros y electricistas
+Muestra
+Plomeros
+Electricistas
+Diferencia
+$29.80
+$28.76
+$1.04
+30.32
+29.40
+0.92
+30.57
+29.94
+0.63
+30.04
+28.93
+1.11
+30.09
+29.78
+0.31
+30.02
+28.66
+1.36
+29.60
+29.13
+0.47
+29.63
+29.42
+0.21
+30.17
+29.29
+0.88
+30.81
+29.75
+1.06
+30.09
+28.05
+2.04
+29.35
+29.07
+0.28
+29.42
+28.79
+0.63
+29.78
+29.54
+0.24
+29.60
+29.60
+0.00
+30.60
+30.19
+0.41
+30.79
+28.65
+2.14
+29.14
+29.95
+0.81
+29.91
+28.75
+1.16
+28.74
+29.21
+0.47
+El término
+parece complejo, pero no es difícil interpretarlo. La parte 2 indica que
+es una varianza, y el subíndice,
+, que es una distribución de las diferencias de las
+medias muestrales.
+X1X2
+
+X1  X2
+Es posible representar esta ecuación en forma más práctica con la raíz cuadrada, de
+modo que se obtenga la desviación estándar de la distribución o “error estándar” de las diferencias. Por último, se estandariza la distribución de las diferencias. El resultado es la ecuación siguiente.
+(11-2)
+A
+z 
+X1  X2
+21
+n1  22
+DE MUESTRAS  CONOCIDA
+n2
+Antes de presentar un ejemplo, repase las suposiciones necesarias para emplear la fórmula (11-2).
+• Las dos poblaciones siguen distribuciones normales.
+• Las dos muestras no deben estar relacionadas, es decir, deben ser independientes.
+• Debe conocerse la desviación estándar de las dos poblaciones.
+En el ejemplo siguiente se muestran los detalles de la prueba de hipótesis de dos medias
+poblacionales.
+Ejemplo
+Los clientes de los supermercados FoodTown tienen una opción al pagar por sus compras.
+Pueden pagar en una caja registradora normal operada por un cajero, o emplear el nuevo procedimiento: Fast Lane. Cuando eligen la primera alternativa, un empleado registra cada artículo, lo pone en una banda transportadora pequeña de donde otro empleado lo toma y lo pone
+en una bolsa, y después en el carrito de víveres. En el procedimiento Fast Lane, el cliente registra cada artículo, lo pone en una bolsa y coloca las bolsas en el carrito. Este procedimiento

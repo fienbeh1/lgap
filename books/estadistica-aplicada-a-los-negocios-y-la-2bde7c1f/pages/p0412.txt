@@ -1,0 +1,99 @@
+11.4 Comparación de medias poblacionales con desviaciones estándares desconocidas
+13. Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1  2
+Una muestra aleatoria de 10 observaciones de una población reveló una media muestral de 23 y
+una desviación estándar de 4. Una muestra aleatoria de 8 observaciones de otra población reveló una media muestral de 26 y una desviación estándar de la muestra de 5. Con un nivel de significancia de 0.05, ¿hay alguna diferencia entre las medias poblacionales?
+14. Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1  2
+Una muestra aleatoria de 15 observaciones de la primera población reveló una media muestral de
+350 y una desviación estándar de la muestra de 12. Una muestra aleatoria de 17 observaciones
+de la segunda población reveló una media de 342 y una desviación estándar de la muestra de 15.
+Con un nivel de significancia de 0.10, ¿hay alguna diferencia entre las medias poblacionales?
+Nota: En los ejercicios siguientes utilice el procedimiento de prueba de cinco pasos.
+15. A continuación se enlistan los salarios en miles de dólares de los 25 jugadores de la jornada inicial del equipo de los Yanquis de Nueva York, de las Ligas Mayores de Béisbol. Estos datos aparecen también en el capítulo 4, ejercicio 22.
+Jugador
+Salario ($000)
+Posición
+Aceves, Alfredo
+435.7
+Pitcher
+Burnett, A.J.
+16 500.0
+Pitcher
+Cano, Robinson
+9 000.0
+Segunda base
+Cervelli, Francisco
+410.8
+Catcher
+Chamberlain, Joba
+488.0
+Pitcher
+Gardner, Brett
+452.5
+Jardinero
+Granderson, Curtis
+5 500.0
+Jardinero
+Hughes, Phil
+447.0
+Pitcher
+Jeter, Derek
+22 600.0
+Receptor de pase corto
+Johnson, Nick
+5 500.0
+Primera base
+Marte, Damaso
+4 000.0
+Pitcher
+Mitre, Sergio
+850.0
+Pitcher
+Park, Chan Ho
+1 200.0
+Pitcher
+Pena, Ramiro
+412.1
+Defensa
+Pettitte, Andy
+11 750.0
+Pitcher
+Posada, Jorge
+13 100.0
+Catcher
+Rivera, Mariano
+15 000.0
+Pitcher
+Robertson, David
+426.7
+Pitcher
+Rodriguez, Alex
+33 000.0
+Tercera base
+Sabathia, CC
+24 285.7
+Pitcher
+Swisher, Nick
+6 850.0
+Jardinero
+Teixeira, Mark
+20 625.0
+Primera base
+Thames, Marcus
+900.0
+Jardinero
+Vazquez, Javier
+11 500.0
+Pitcher
+Winn, Randy
+1 100.0
+Jardinero
+Divida a los jugadores en dos grupos: pitchers y no pitchers (jugadores de posición). Asuma que
+existen varianzas poblacionales iguales para ambos. Pruebe la hipótesis de que los salarios
+medios de los pitchers y los jugadores de posición son los mismos comparados con la hipótesis
+alternativa de que no lo son. Utilice un nivel de significancia de 0.01.
+16. En un estudio reciente se comparó el tiempo que pasan juntas las parejas en que sólo trabaja uno
+de los cónyuges con las parejas en que ambos trabajan. De acuerdo con los registros que llevaron las esposas durante el estudio, la cantidad media de tiempo que pasan juntos viendo televi-

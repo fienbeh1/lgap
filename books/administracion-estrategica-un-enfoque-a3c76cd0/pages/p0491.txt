@@ -1,0 +1,45 @@
+C11
+Introducción: Análisis de un estudio de caso y redacción de un análisis del mismo
+Deuda total
+Razón de deuda a capital 5
+Capital total
+Razón de cobertura de intereses La razón de cobertura de intereses mide el grado
+en que que la utilidad bruta de la empresa cubre sus pagos anuales de intereses. Si esta
+razón disminuye a menos de 1, la empresa no podrá cumplir con sus pagos de intereses
+y será insolvente, en términos técnicos. La razón se deine de la siguiente manera:
+Utilidad antes de impuestos e intereses
+Razón de cobertura de intereses 5
+Cargos totales por intereses
+Razones de rendimiento para los accionistas
+Las razones de rendimiento para los accionistas miden el rendimiento que los accionistas
+ganan por mantener acciones de la empresa. Dada la meta de maximizar la riqueza de
+los accionistas, proporcionarles una tasa de rendimiento adecuada es un objetivo primario de la mayoría de las empresas. Tal como con las razones de utilidad, podría ser útil
+comparar los rendimientos de los accionistas con los de accionistas de empresas similares
+como punto de comparación para determinar si la empresa satisface las demandas de un
+grupo muy importante de elementos organizacionales. Suelen utilizarse cuatro razones.
+Rendimiento total de los accionistas El rendimiento total de los accionistas mide
+los rendimientos obtenidos en el tiempo t 1 1 sobre una inversión en acciones de una
+empresa realizadas en el tiempo t. (El tiempo t es el tiempo al cual se realiza la inversión
+inicial). El rendimiento total de los accionistas incluye tanto el pago de dividendos como
+la apreciación en el valor de la acción (ajustado al fraccionamiento de acciones) y se
+deine de la siguiente manera:
+Precio de la acción (t 1 1) 2 precio de la acción (t)
+1 suma de dividendos anuales por acción
+Rendimiento total del accionista 5
+precio de la acción (t)
+Si un accionista invierte $2 en el tiempo t y en el tiempo t 1 1 la acción vale $3,
+mientras que la suma de dividendos anuales para el periodo t a t 1 1 equivale a $0.20,
+el rendimiento total de los accionistas es igual a (3 2 2 1 0.2)/2 5 0.6, que es un rendimiento porcentual de 60 sobre una inversión inicial de $2 hecha en el tiempo t.
+Razón precio-utilidad La razón precio-utilidad mide la cantidad que los inversionistas están dispuestos a pagar por cada unidad monetaria de utilidad. Se deine de la
+siguiente manera:
+Precio de mercado por acción
+Razón precio-utilidad 5
+Utilidad por acción
+Valor de mercado a valor en libros La razón de valor de mercado a valor en libros
+mide las posibilidades de crecimiento de una empresa en el futuro. Se deine de la manera
+siguiente:
+Precio de mercado por acción
+Valor de mercado a valor en libros 5
+Utilidad por acción
+Rendimiento por dividendos El rendimiento por dividendos mide el rendimiento
+que los accionistas reciben en forma de dividendos. Se deine de la siguiente manera:

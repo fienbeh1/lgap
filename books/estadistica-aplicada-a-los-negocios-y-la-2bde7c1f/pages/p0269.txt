@@ -1,0 +1,88 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+.10
+.09
+.08
+.07
+.06
+.05
+.04
+.03
+.02
+.01
+Probabilidad
+Estadística en acción
+43 44 45 46 47 48 49 50 51 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68
+Clientes
+Como la distribución normal sirve para determinar la probabilidad binomial de 60 o más
+éxitos, debe restar, en este caso, 0.5 de 60. El valor de 0.5 recibe el nombre de factor de
+corrección de continuidad. Debe hacerse este pequeño ajuste porque una distribución continua (la distribución normal) se utiliza para aproximar una distribución discreta (la distribución
+binomial). Al restar se obtiene 60 – 0.5  59.5.
+FACTOR DE CORRECCIÓN DE CONTINUIDAD Valor de 0.5 restado o sumado, según se requiera, a
+un valor seleccionado cuando una distribución de probabilidad discreta se aproxima por
+medio de una distribución de probabilidad continua.
+Cómo aplicar el factor de corrección
+Dicho factor se aplica en los siguientes cuatro casos:
+1.
+Para la probabilidad de que por lo menos ocurra X, se utiliza el área por encima de (X  0.5).
+2.
+Para la probabilidad de que ocurra más que X, se utiliza el área por encima de (X  0.5).
+3.
+Para la probabilidad de que ocurra X o menos, se utiliza el área debajo de (X  0.5).
+4.
+Para la probabilidad de que ocurra menos que X, se utiliza el área debajo de (X  0.5).
+Para utilizar la distribución normal con el fin de aproximar la probabilidad de que regresen
+60 o más clientes de los 80 que van a Santoni por primera vez, se sigue el siguiente procedimiento.
+Paso 1: Se determina el valor z correspondiente a una X de 59.5 con la fórmula (7-5), y las
+Muchas variables tienen
+una distribución normal
+aproximada, como las
+calificaciones del cociente intelectual, las expectativas de vida y la estatura
+en la edad adulta. Esto
+implica que casi todas las
+observaciones ocurrirán
+dentro de 3 desviaciones
+estándares respecto de la
+media. Por otra parte, son
+poco frecuentes las observaciones que ocurren más
+allá de 3 desviaciones
+estándares respecto de la
+media. Por ejemplo, la
+estatura media de un
+adulto de sexo masculino
+es de 68.2 pulgadas (casi
+5 pies con 8 pulgadas),
+con una desviación estándar de 2.74. Esto significa
+que casi todos los hombres miden entre 60.0
+pulgadas (5 pies) y 76.4
+pulgadas (6 pies, 4 pulgadas) de estatura.
+Shaquille O’Neal, jugador de basquetbol profesional de los Phoenix
+Suns, mide 86 pulgadas,
+o 7 pies con 2 pulgadas,
+lo cual rebasa las 3 desviaciones estándares respecto de la media. La
+altura convencional de
+una puerta es de 6 pies
+con 8 pulgadas, y debe
+ser lo bastante alta para
+la mayoría de los hombres adultos, con excepción de una persona poco
+común, como Shaquille
+O’Neal.
+fórmulas (6-4) y (6-5), de la media y la varianza de una distribución binomial:
+  116.8  4.10
+  n  80(.70)  56
+2  n(1  )  80(.70)(1  .70)  16.8
+z  X  
+
+ 59.5  56
+4.10
+ 0.85
+Paso 2: Determine al área bajo la curva normal entre una  de 56 y una X de 59.5. Según
+el paso 1, el valor z correspondiente a 59.5 es de 0.85. En seguida consulte el
+apéndice B.1, vaya hacia abajo del margen izquierdo hasta 0.8 y luego, en línea
+horizontal, hasta la columna con el encabezado 0.05. El área es de 0.3023.
+Otro ejemplo consiste
+en el hecho de que el
+asiento del conductor de
+la mayoría de los vehículos se encuentra colocado
+de manera que una persona que mida por lo
+menos 159 cm (62.5 pulgadas de estatura) se siente con comodidad. La
+(continúa)

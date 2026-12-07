@@ -1,0 +1,66 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+P(A1 ƒ B) 
+P(A1)P(B ƒ A1)
+P(A1)P(B ƒ A1)  P(A2)P(B ƒ A2)
+
+(.05)(.90)
+(.05)(.90)  (.95)(.15)  .0450
+.1875  .24
+De esta forma, la probabilidad de que una persona padezca la enfermedad, dado que la prueba fue positiva, es de 0.24. ¿Cómo interpreta el resultado? Si selecciona al azar a una persona de la población, la probabilidad de que se encuentre enferma es de 0.05. Si se le somete
+a la prueba y resulta positiva, la probabilidad de que la persona padezca realmente la enfermedad se incrementa cinco veces, de 0.05 a 0.24.
+En el problema anterior sólo había dos eventos mutuamente excluyentes y colectivamente exhaustivos A1 y A2. Si hay n eventos A1, A2, …, An, el teorema de Bayes, fórmula (5-7), se
+transforma en
+P(Ai ƒ B) 
+P(Ai)P(B ƒ Ai)
+P(A1)P(B ƒ A1)  P(A2)P(B ƒ A2)      P(An)P(B ƒ An)
+Con la notación anterior, los cálculos del problema de Umen se resumen en la siguiente
+tabla:
+Probabilidad
+Probabilidad
+Probabilidad
+Probabilidad
+Evento,
+a priori,
+condicional,
+conjunta,
+a posteriori,
+Ai
+P(Ai)
+P(B|Ai)
+P(Ai y B)
+P(Ai ƒ B)
+Padece la enfermedad, A1
+.05
+.90
+.0450
+.0450/.1875  .24
+No padece la enfermedad, A2
+.95
+.15
+.1425
+.1425/.1875  .76
+P(B)  .1875
+1.00
+A continuación, otro ejemplo del teorema de Bayes.
+Ejemplo
+Un fabricante de reproductores de DVD compra un microchip en particular,
+denominado LS-24, a tres proveedores: Hall Electronics, Schuller
+Sales y Crawford Components. Treinta por ciento de los chips
+LS-24 se le compran a Hall Electronics; 20%, a Schuller
+Sales y el restante 50%, a Crawford Components. El
+fabricante cuenta con amplios historiales sobre los tres
+proveedores y sabe que 3% de los chips LS-24 de Hall
+Electronics tiene defectos, 5% de los de Schuller Sales
+también y 4% de los que vende Crawford Components son
+defectuosos.
+Cuando los chips LS-24 se reciben, se les coloca directamente en un depósito y no se inspeccionan ni se identifican
+con el nombre del proveedor. Un trabajador selecciona un chip
+para instalarlo en un reproductor de DVD y lo encuentra defectuoso. ¿Cuál es la probabilidad de que lo haya fabricado Schuller
+Sales?
+Como primer paso, resuma parte de la información incluida en el enunciado del problema.
+Solución
+• Hay tres eventos mutuamente excluyentes y colectivamente exhaustivos, es decir, tres
+proveedores:
+A1: el LS-24 se le compró a Hall Electronics;
+A2: el LS-24 se le compró a Schuller Sales;
+A3: el LS-24 se le compró a Crawford Components.

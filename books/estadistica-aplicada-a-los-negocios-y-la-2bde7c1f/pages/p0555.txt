@@ -1,0 +1,112 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+las regresiones entre la variable dependiente y cualquier subconjunto posible de variables
+independientes.
+Desafortunadamente, en ocasiones, el software puede trabajar “demasiado” para encontrar una ecuación que cumpla con las singularidades de su conjunto de datos particular. La
+ecuación sugerida quizá no represente la relación en la población. Es necesario discernir para
+elegir entre las ecuaciones presentadas. Considere si los resultados son lógicos, si tienen una
+interpretación simple y si son consistentes con su conocimiento de la aplicación en estudio.
+Autoevaluación 14-3
+La captura de pantalla de regresión respecto de restaurantes en Myrtle Beach se repite a continuación (vea las autoevaluaciones anteriores).
+Factor de
+predicción
+Coef
+SE Coef
+T
+valor p
+Constante
+2.50
+1.50
+1.667
+—
+X1
+3.00
+1.500
+2.000
+0.056
+X2
+4.00
+3.000
+1.333
+0.194
+X3
+3.00
+0.20
+15.00
+0.000
+X4
+0.20
+.05
+4.00
+0.000
+X5
+1.00
+1.50
+0.667
+0.511
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+valor p
+Regresión
+0.000
+Error residual
+Total
+a)
+Realice una prueba de hipótesis global para verificar si algunos de los coeficientes de regresión
+son diferentes de 0. ¿Cuál es su decisión? Utilice el nivel de significancia 0.05.
+b)
+Haga una prueba individual de cada una de las variables independientes. ¿Qué variables consideraría eliminar? Utilice el nivel de significancia 0.05.
+c)
+Formule un plan para eliminar variables independientes.
+Ejercicios
+7.
+Con la siguiente captura de pantalla de regresión,
+Factor de
+predicción
+Coef
+SE Coef
+T
+P
+Constante
+84.998
+1.863
+45.61
+0.000
+X1
+2.391
+1.200
+1.99
+0.051
+X2
+0.4086
+0.1717
+2.38
+0.020
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Regresión
+77.907
+38.954
+4.14
+0.021
+Error residual
+583.693
+9.414
+Total
+661.600
+responda las siguientes preguntas:
+a) Elabore la ecuación de regresión.
+b) Si X1 es 4 y X2 es 11, ¿cuál es el valor de la variable dependiente?
+c) ¿Cuál es el tamaño de la muestra? ¿Cuántas variables independientes hay?
+d) Realice una prueba de hipótesis global para verificar si alguno de los coeficientes de regresión
+del conjunto es diferente de 0. Utilice el nivel de significancia 0.05. ¿Cuál es su conclusión?
+e) Realice una prueba de hipótesis por cada variable independiente. Utilice el nivel de significancia 0.05. ¿Qué variables consideraría eliminar?
+f) Formule una estrategia para eliminar variables independientes en este caso.

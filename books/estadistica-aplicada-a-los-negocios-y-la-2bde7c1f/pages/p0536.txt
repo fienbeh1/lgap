@@ -1,0 +1,137 @@
+Respuestas a las autoevaluaciones
+Capítulo 13
+Respuestas a las autoevaluaciones
+13-3 a) Vea los cálculos en autoevaluación 13-1, inciso c).
+13-1 a) Los gastos en publicidad son la variable independiente, y el ingreso por ventas, la dependiente.
+b)
+ (0.9648)(2.9439)
+b  rsy
+1.2910
+ 2.2
+sx
+Y
+4  2.2a10
+4 b  7  5.5  1.5
+a  28
+Ingreso por ventas
+b) La pendiente es 2.2. Esto indica que un aumento de
+$1 millón en publicidad generará un aumento de $2.2
+millones en las ventas. La intersección es 1.5. Si no
+hubiera gastos en publicidad, las ventas serían $1.5
+millones.
+c) Yˆ  1.5  2.2(3)  8.1
+X
+Gastos en publicidad
+H0: 1  0; H1: 7 0
+13-4
+, rechaza H0 si t 
+ 3.182.
+c)
+t  2.2  0
+0.42
+ 5.238
+X Y (X 
+) (X 
+)2 (Y 
+) (Y 
+)2 (X 
+)(Y 
+)
+Y
+X
+Y
+Y
+X
+X
+0.5
+.25
+1.5
+2.25
+4
+0.5
+.25
+0.5
+4 10
+1.5
+2.25
+4.5
+10 28
+5.00
+11.0
+Rechace H0. La recta de la pendiente es mayor a cero.
+sy # x  B
+13-5 a)
+Yˆ
+Yˆ
+Yˆ
+Y
+(Y 
+)
+(Y 
+)2
+ B
+©(Y  Yˆ )2
+5.9
+1.1
+1.21
+3.7
+0.7
+.49
+8.1
+0.1
+.01
+10.3
+0.3
+.09
+1.80
+n  2
+sx  B
+4  7
+X  10
+Y  28
+4  2.5
+1.80
+4  2  .9487
+sy  B
+3  1.2909944
+b) r2  (.9487)2  .90
+c) Los gastos de publicidad representan 90% de la varia26
+3  2.9439203
+ción de las ventas.
+13-6 6.58 y 9.62, dado que
+para una X de 3 es 8.1, calculado
+por:
+Yˆ
+r  ©(XX)(Y Y)
+
+(41)(1.2909944)(2.9439203)
+(n  1)sx sy
+X  2.5
+Yˆ  1.5  2.2(3)  8.1,
+entonces
+y
+ 0.9648
+©(X  X)2  5.
+d) Hay una correlación fuerte entre los gastos de publiciYˆ 
+ t(sy # x) B
+t  .43125  2
+t del apéndice B.2 para 4 – 2  2 grados de libertad con
+el nivel 0.10 es 2.920.
+dad y las ventas.
+13-2
+se rechaza si
+11  (.43)2  2.284
+t 7 1.714.
+H0
+H1:  7 0.
+H0:   0,
+n  (X  X)2
+ 8.1 
+ 2.920(0.9487)B
+©(X  X)2
+4  (3  2.5)2
+H0 se rechaza. Hay una correlación positiva entre el porcentaje de los votos recibidos y la cantidad que se gastó
+en la campaña.
+ 8.1 
+ 2.920(0.9487)(0.5477)
+ 6.58 y 9.62 (en millones de dólares)

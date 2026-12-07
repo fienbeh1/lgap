@@ -1,0 +1,49 @@
+13.3 Coeficiente de correlación
+2.
+Las siguientes observaciones muestrales se seleccionaron de manera aleatoria.
+X
+Y
+Determine el coeficiente de correlación e interprete la relación entre X y Y.
+3.
+Bi-Io Appliance Super-Store tiene tiendas en varias áreas metropolitanas de Nueva Inglaterra. El
+gerente general de ventas planea transmitir un comercial de una cámara digital en estaciones de
+televisión locales antes del periodo de ventas que empezará el sábado y terminará el domingo.
+Planea obtener la información de las ventas de la cámara digital durante el sábado y el domingo
+en las diversas tiendas y compararlas con el número de veces que se transmitió el anuncio en las
+estaciones de televisión. El propósito es determinar si hay alguna relación entre el número de
+veces que se transmitió el anuncio y las ventas de cámaras digitales. Los pares son:
+Ubicación de la
+Número de
+Ventas de sábado a domingo
+estación de TV
+trasmisiones
+(miles de dólares)
+Providence
+Springfield
+New Haven
+Boston
+Hartford
+a) ¿Cuál es la variable dependiente?
+b) Trace un diagrama de dispersión.
+c) Determine el coeficiente de correlación.
+d) Interprete estas medidas estadísticas.
+4.
+El departamento de producción de Celltronics International desea explorar la relación entre el
+número de empleados que trabajan en una línea de ensamblado parcial y la cantidad de unidades
+producida. Como experimento, se asignó a dos empleados al ensamblado parcial. Su desempeño fue de 15 productos durante un periodo de una hora. Después, cuatro empleados hicieron los
+ensamblados y su número fue de 25 durante un periodo de una hora. El conjunto completo de
+observaciones pareadas se muestra a continuación.
+Producción
+Número de
+en una hora
+ensambladores
+(unidades)
+La variable dependiente es la producción; es decir, se supone que el nivel de producción depende del número de empleados.
+a) Trace un diagrama de dispersión.
+b) Con base en el diagrama de dispersión, ¿parece haber alguna relación entre el número de
+ensambladores y la producción? Explique.
+c) Calcule el coeficiente de correlación.
+5.
+El consejo de la ciudad de Pine Bluffs considera aumentar el número de policías en un esfuerzo
+para reducir los delitos. Antes de tomar una decisión final, el ayuntamiento pide al jefe de policía
+realizar una encuesta en otras ciudades de tamaño similar para determinar la relación entre el

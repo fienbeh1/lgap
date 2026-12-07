@@ -1,0 +1,50 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+Así, la probabilidad de que un estudiante espere entre 25 y 30 minutos es 0.1667. Tal conclusión se ilustra en la siguiente gráfica:
+P(x )
+.0333
+Área  .1667
+μ  15
+5.
+El área dentro de la distribución en el intervalo de 10 a 20 representa la probabilidad.
+P(10 6 wait time 6 20)  (height)(base) 
+(30  0) (10)  .3333
+P(10 < tiempo de espera < 20)(altura)(base)
+Esta probabilidad se ilustra de la siguiente manera:
+P(x)
+Área  .3333
+.0333
+μ  15
+Autoevaluación 7-1
+Los perros ovejeros australianos tienen una vida relativamente corta, pues su duración obedece a
+una distribución uniforme de entre 8 y 14 años.
+a)
+Trace la distribución uniforme. ¿Cuáles son los valores de la altura y de la base?
+b)
+Demuestre que el área total bajo la curva es de 1.00.
+c)
+Calcule la media y la desviación estándar de esta distribución.
+d)
+¿Cuál es la probabilidad de que un perro en particular viva entre 10 y 14 años?
+e)
+¿Cuál es la probabilidad de que un perro viva menos de 9 años?
+Ejercicios
+1.
+Una distribución uniforme se define en el intervalo de 6 a 10.
+a) ¿Cuáles son los valores de a y de b?
+b) ¿Cuál es la media de esta distribución uniforme?
+c) ¿Cuál es la desviación estándar?
+d ) Demuestre que el área total es de 1.00.
+e) Calcule la probabilidad de un valor mayor que 7.
+f) Calcule la probabilidad de un valor entre 7 y 9.
+2.
+Una distribución uniforme se define en el intervalo de 2 a 5.
+a) ¿Cuáles son los valores de a y b?
+b) ¿Cuál es la media de esta distribución uniforme?
+c) ¿Cuál es la desviación estándar?
+d ) Demuestre que el área total es de 1.00.
+e) Calcule la probabilidad de un valor mayor que 2.6.
+f) Calcule la probabilidad de un valor entre 2.9 y 3.7.
+3.
+El precio de cierre de una acción común de Schnur Sporting Goods Inc., está uniformemente distribuido entre $20 y $30 por acción. ¿Cuál es la probabilidad de que el precio de la acción sea:
+a) mayor a $27?
+b) menor o igual a $24?

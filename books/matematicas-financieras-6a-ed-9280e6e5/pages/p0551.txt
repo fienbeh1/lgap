@@ -1,0 +1,13 @@
+Método del porcentaje fijo
+D = V d
+Vm = C(1 − d)m
+S = C(1 − d)ⁿ
+Método del fondo de amortización
+(DT)(i)
+D
+(1 + i)n − 1
+538 Matemáticas financieras
+(11.6)
+(11.7)
+(11.8)
+(11.9)

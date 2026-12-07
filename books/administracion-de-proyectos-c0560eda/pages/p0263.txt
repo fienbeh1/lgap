@@ -1,0 +1,47 @@
+Planifi cación del proyecto 239
+ciones y propuestas. Adaptando así a nuestras necesidades los formatos mencionados,
+obtendremos los documentos que requerimos para tener listas las licitaciones y los criterios de selección de proveedores.
+4.8.4 Documentos de planifi cación de las compras, adquisiciones
+y contrataciones
+Enunciado del alcance
+EDT
+Planificación
+de compras y
+adquisiciones
+Cronograma
+Presupuesto
+Registro de riesgo
+Plan de adquisiciones
+Enunciado del trabajo
+del contrato
+Figura 4.29 Documentos del proceso de planifi cación de las compras y adquisiciones
+Compras y adquisiciones
+Las principales entradas del proceso son el Enunciado del alcance, la EDT, el Cronograma,
+el registro de riesgos y el Presupuesto del proyecto. A su vez, las salidas de la planifi cación
+de las adquisiciones están constituidas por el plan correspondiente y los enunciados del
+trabajo que harán los proveedores.
+Al fi nal de este apartado se presentan los documentos correspondientes a la planifi cación de las adquisiciones del proyecto de tres casos de estudio. Se le sugiere elegir para su
+lectura y discusión el caso que prefi era: de administración, de ingeniería o de tecnologías
+de información.
+A continuación listamos los elementos que integran el documento producto de la planifi cación de las adquisiciones.
+Plan de adquisiciones
+Este documento permite especifi car qué se comprará, a quién, cómo y cuándo. Está constituido por los elementos siguientes:
+1. Políticas de adquisiciones
+2. Objetivos del plan
+3. Qué adquirir externamente
+4. Listado de posibles proveedores
+5. Tipos de contratos a emplear
+6. Programa de adquisiciones
+7. Responsables
+Errores u omisiones cometidos frecuentemente
+No se defi nieron políticas u objetivos, o no coinciden con los de la
+organización.
+Los proveedores no son los mejores
+disponibles en el mercado.
+Los contratos seleccionados no son
+los más adecuados para la ocasión.
+Se omitió nombrar a los responsables.
+•
+•
+•
+•

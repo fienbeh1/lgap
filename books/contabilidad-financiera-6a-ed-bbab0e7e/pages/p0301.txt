@@ -1,0 +1,52 @@
+Capítulo 8 Cuentas y documentos por cobrar
+El procedimiento para calcular el descuento de documentos es el siguiente:
+1. Determinar el valor al vencimiento del documento.
+2. Calcular el valor del descuento bancario, multiplicando la tasa de interés del banco para descuento
+de documentos al valor de vencimiento del documento, aplicada al número de días de la fecha en
+que se descuenta el documento a la fecha de vencimiento.
+3. Calcular el monto del efectivo a recibir disminuyendo el valor de vencimiento y el valor del descuento bancario.
+4. Determinar el valor en libros del documento, a la fecha del descuento, sumando al valor nominal
+los intereses devengados a la fecha.
+5. Registrar la diferencia entre el valor en libros a la fecha del descuento del documento y el efectivo a
+recibir como ganancia o pérdida (cuando el descuento califi ca como venta), o como ingreso o gasto
+(cuando el descuento califi ca como préstamo).
+Ejemplo
+El 30 de junio de 2014, Delta, S.A., descontó un documento en Banco Nacional con un valor nominal
+de $100 000. El documento fue expedido el 30 de mayo de 2014 a 3 meses y con una tasa de 12% anual
+pagadera al vencimiento. El banco tiene una tasa de descuento de 18% anual. El cálculo del descuento
+y monto a recibir se muestra a continuación.
+Valor nominal del documento
+$100 000
+1. Intereses a pagar al vencimiento
+[$100 000 × 0.12 (3/12)]
+Valor al vencimiento
+3 000
+$103 000
+2. Descuento bancario
+[$103 000 × 0.18 (2/12)]
+3 090
+3. Monto a recibir
+$99 910
+4. Valor en libros a la fecha de la transferencia
+{$100 000 + [$100 000 × 0.12 (1/12)]}
+101 000
+5. Gasto o pérdida en transferencia
+($1 090)
+1. Para calcular el valor al vencimiento es necesario agregar los intereses que se devengarán al vencimiento del documento. En este caso, la tasa anual se aplica al número de meses fi jados como plazo
+de vencimiento.
+2. El cálculo del costo de fi nanciamiento del banco (descuento) se realiza sólo por el periodo en que
+durará el fi nanciamiento, de la fecha del descuento a la de vencimiento que, en este caso, son dos
+meses.
+3. El valor en libros del documento se calcula sumando los intereses devengados a la fecha del descuento al valor nominal del documento. En este ejemplo ha transcurrido un mes de la fecha de la
+emisión a la fecha del descuento. Al igual que el punto 1, solo se agregarán los intereses devengados
+no cobrados.
+4. La diferencia entre el monto recibido de efectivo y el valor en libros genera una ganancia (ingreso)
+o una pérdida (gasto). Cuando la transferencia es una venta, se registra como ganancia o pérdida en
+venta de documentos; cuando el descuento se considera como préstamo, se registra como ingreso
+o gasto fi nancieros.
+Registro contable
+De acuerdo con el ejemplo antes desarrollado, para calcular el descuento, ilustraremos el registro contable de uno de ellos.
+1. Descuento con o sin recursos cuando
+califi ca como venta
+El 30 de junio de 2014 se deben reconocer los intereses devengados por el documento, realizando el
+siguiente registro:

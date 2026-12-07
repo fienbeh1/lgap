@@ -1,0 +1,97 @@
+CAPÍTULO 1 ¿Qué es la economía?
+FIGURA A1.11
+Pendiente a lo largo
+de un arco
+y
+8.0
+7.0
+Pendiente = — = —
+1.5
+6.0
+C
+5.5
+A
+5.0
+Dy = 1.5
+B
+4.0
+3.0
+Dx = 2
+2.0
+1.0
+x
+Para calcular la pendiente media de una curva a lo largo
+del arco BC, trace una línea recta de B a C. La pendiente
+de la línea BC se calcula dividiendo el cambio en y entre
+el cambio en x. Al movernos de B a C, x es igual a 2
+y y es igual a 1.5. La pendiente de la línea BC es 1.5
+dividido entre 2, es decir, 3/4. Así que la pendiente de
+la curva a lo largo del arco BC es 3/4.
+animación
+Por lo tanto, la pendiente de la línea es:
+¢y
+¢x = 1.5
+= 3
+4.
+En conclusión, la pendiente de la curva a lo largo del
+arco BC es 3/4.
+Este cálculo nos proporciona la pendiente de
+la curva entre los puntos B y C. La pendiente que
+realmente estamos calculando es la pendiente de la
+línea recta entre B y C. Esta pendiente aproxima
+la pendiente media de la curva a lo largo del arco BC.
+En este ejemplo en particular, la pendiente a lo largo
+del arco BC es idéntica a la pendiente de la curva en el
+punto A. Sin embargo, el cálculo de la pendiente de
+una curva no siempre funciona así de fácil. Usted
+podría divertirse creando algunos ejemplos más y varios
+contraejemplos.
+Ahora sabemos cómo elaborar e interpretar una
+gráfica. No obstante, hemos limitado nuestro análisis
+a las gráficas de dos variables. A continuación
+aprenderemos cómo hacer gráficas con más de dos
+variables.
+◆Representación gráfica de
+relaciones entre más
+de dos variables
+Hemos visto que es posible representar gráficamente la
+relación entre dos variables como un punto formado
+por las coordenadas x y y en una gráfica de dos dimensiones. Probablemente esté pensando que, si bien una
+gráfica bidimensional proporciona bastante información, casi todo aquello que le interesa involucra relaciones entre muchas variables, no sólo entre dos. Por
+ejemplo, la cantidad de helado que se consume depende
+de su precio y de la temperatura. Si el helado es caro y la
+temperatura es baja, la gente come mucho menos
+helado que cuando es barato y la temperatura es elevada. Para cualquier precio dado del helado, la cantidad
+consumida varía de acuerdo con la temperatura; y para
+cualquier temperatura dada, la cantidad de helado consumida varía de acuerdo con su precio.
+La figura A1.12 muestra una relación entre tres
+variables. La tabla presenta el número de litros de
+helado consumidos cada día a varias temperaturas y con
+diversos precios. ¿Cómo elaborar una representación
+gráfica con estas cifras?
+Para hacer la representación gráfica de una relación
+que involucra más de dos variables utilizamos la suposición ceteris paribus.
+Ceteris paribus La expresión Ceteris paribus significa “si
+todo lo demás permanece igual”. Para aislar la relación
+que nos interesa en un experimento de laboratorio,
+mantenemos todo lo demás constante. Cuando hay más
+de dos variables involucradas empleamos el mismo
+método para elaborar una gráfica.
+En la gráfica (a) de la figura A1.12 se muestra un
+ejemplo. Ahí puede ver lo que sucede con la cantidad de
+helado consumida cuando su precio varía y la temperatura se mantiene constante. La línea con la leyenda 20 °C
+muestra la relación entre el consumo de helado y su
+precio cuando la temperatura permanece en 20 °C. Las
+cifras utilizadas para trazar esa línea son las que aparecen
+en la tercera columna de la tabla de la figura A1.12. Por
+ejemplo, si la temperatura es de 20 °C, se consumen
+10 litros cuando el precio de un barquillo de helado es
+de 60 centavos, y se consumen 18 litros cuando el precio de un barquillo es de 30 centavos. La curva con la
+leyenda 30 °C muestra el consumo conforme el precio
+varía si la temperatura permanece en 30 °C.
+También podemos representar la relación entre
+el consumo de helado y la temperatura cuando su
+precio permanece constante, tal como se muestra en
+la gráfica (b) de la figura A1.12. La curva con la
+leyenda 60 centavos muestra cómo varía el consumo
+de helado según la temperatura cuando el barquillo de

@@ -1,0 +1,62 @@
+Capítulo 13 Capital contable
+Cuando se recibe el pago de las suscripciones se emiten los certifi cados de acciones y el importe se
+traspasa de la cuenta acciones ordinarias suscritas a la de capital social común .
+Emisión de acciones ordinarias sin valor nominal
+Algunas veces ocurre que las empresas emiten acciones sin valor nominal . En estos casos se establece
+un valor asignado de la acción , al cual se coloca en el mercado de valores . Por ejemplo, se van a emitir
+700 000 acciones ordinarias de capital social sin valor nominal. El consejo de directores de la empresa
+establece en $10 el precio al que serán colocadas las acciones en el mercado. Si el total de acciones fuera
+emitido a $14 por acción, el asiento para registrar esta transacción sería el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 3, 2014
+Bancos
+$9 800 000
+Capital social común
+$7 000 000
+Prima en acciones
+2 800 000
+Emisión de 700 000 acciones sin valor nominal a un precio asignado de $10 y vendidas a $14 por acción.
+Acciones preferentes
+1. Ya se hizo referencia a las características de las acciones preferentes , cuyos derechos son:
+2. Derecho preferente a recibir dividendos antes que los propietarios de acciones ordinarias .
+3. En caso de liquidación de la sociedad, derecho preferente a recibir su aportación original antes que
+los accionistas ordinarios .
+4. Derecho de adquirir una parte proporcional de una nueva emisión de acciones de la sociedad .
+5. Derecho de acumular el dividendo anual que le corresponde para aquel periodo en que la sociedad
+no obtenga utilidades.
+El siguiente ejemplo ilustra esta última característica de las acciones preferentes: una sociedad fue
+constituida el 1 de enero de 2014, con una emisión de 200 000 acciones preferentes, un dividendo anual
+establecido de $1 por acción y 200 000 acciones ordinarias.
+Los dividendos pagados durante 2014 fueron de $1 por cada acción preferente (como estaba estipulado) y $0.90 por cada acción común. En 2015 se obtuvieron muy pocas utilidades y se pagó $0.5 de dividendos por cada acción de capital preferente. En 2016 no se pagaron dividendos sobre acciones ordinarias
+ni sobre preferentes. ¿Qué estado guardan los dividendos a que tienen derecho los accionistas preferentes?
+Año
+Dividendo pactado por acción
+Dividendo pagado
+Dividendo acumulado
+$1.00
+$1.00
+$0.00
+1.00
+0.50
+0.50
+1.00
+0.00
+1.00
+Dividendos acumulados por
+acción
+1.50
+Cantidad de acciones
+preferentes
+200 000.00
+Total de dividendos
+$300 000.00
+Supongamos ahora que durante el año 2017 la sociedad obtuvo sufi cientes utilidades para pagar
+los dividendos acumulados de accionistas preferentes y los dividendos de accionistas ordinarios correspondientes solo al presente año. El pago total que efectuaría la compañía sería por $680 000, cantidad
+que corresponde a los $300 000 de dividendos acumulados hasta 2016 más los $200 000 de dividendos
+correspondientes a 2017, más $180 000 pagados a las acciones ordinarias de 2017.
+Los dividendos acumulados por acción no constituyen un pasivo para la sociedad puesto que no
+existen sino hasta que lo decreta el consejo de administración ; sin embargo, los dividendos acumulados
+para los accionistas preferentes deben publicarse en notas al pie de los estados fi nancieros .

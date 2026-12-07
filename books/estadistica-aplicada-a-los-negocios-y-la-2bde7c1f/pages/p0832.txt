@@ -1,0 +1,155 @@
+Q1  66.6  .25(72.9  66.6)  68.175
+L25  (21)(.25)  5.25
+c)
+Diagrama de dispersión del precio en función del tamaño
+L26  21(.26)  5.46
+Q3  87.1  .75(90.2  87.1)  89.425
+L75  21(.75)  15.75
+50 000
+b)
+L83  21(.83)  17.43
+P26  66.6  .46(72.9  66.6)  69.498
+40 000
+ 95.579
+P83  93.3  .43(98.6  93.3)
+30 000
+Precio
+c)
+20 000
+-------------
+---------------
+-------------------------
++
+I
+I
+-------------------------
+10 000
+--------+---------+---------+---------+---------+--------C20
+64.0
+72.0
+80.0
+88.0
+96.0
+33.
+a)
+Q1  26.25, Q3  35.75, Mediana  31.50
+Tamaño
+-------------
+-------------------
+-----------------------
++
+I
+I
+-----------------------
+Existe una relación directa entre ellas. La primera observación
+es más grande en ambas escalas.
+d)
+------+---------+---------+---------+---------+---------+
+24.5
+28.0
+31.5
+35.0
+38.5
+42.0
+Forma/
+De alta
+Ultra
+corte
+Promedio Bueno
+Ideal
+calidad
+ideal Todos
+b)
+Q1  33.25, Q3  38.75, Mediana  37.50
+Esmeralda
+Marquesa
+Oval
+Princesa
+Redondo
+------
+----------------------
+---------------------
++
+I
+I
+---------------------
+------+---------+---------+---------+---------+---------+
+32.5
+35.0
+37.5
+40.0
+42.5
+45.0
+Total
+c)
+El tiempo mediano para el transporte público es de casi 6
+minutos menos. Hay mayor variación en el transporte público.
+La diferencia entre Q1 y Q3 es de 9.5 minutos en el caso del
+transporte público y de 5.5 minutos en el del transporte
+privado.
+35.
+La distribución tiene un sesgo positivo. El primer cuartil es de
+aproximadamente $20 y el tercero de alrededor de $90. Hay un
+extremo localizado en $255. La mediana es de $50 más o menos.
+37.
+a)
+La mayoría de los diamantes son redondos (23). El corte de alta
+calidad es el más común (17). La combinación redondo de alta
+calidad se presenta con mayor frecuencia (13).
+sk
+0.065 o sk
+3(7.7143
+8.0)
+3.9036
+0.22
+39.
+41.
+Diagrama de dispersión de accidentes en función de la edad
+Diagrama de caja del precio
+*
+*
+*
+Accidentes
+10 000
+20 000
+30 000
+40 000
+50 000
+Precio
+La mediana es de 3,373. El primer cuartil es de 1 478. El tercer
+cuartil es de 6 141. Así que los precios sobre 13 135.5, calculados
+mediante 6 141  1.5 (6 141  1 478), son extremos. Hay tres
+(13 925; 20 413 y 44 312).
+15.0 17.5 20.0
+22.5 25.0
+Edad
+27.5 30.0 32.5
+b)
+Gráfica de caja del tamaño
+Conforme la edad aumenta, el número de accidentes se reduce.
+43.
+a)
+139 340 000
+b)
+5.4% desempleados, determinados por (7 523/139 340)100
+c)
+Hombres  5.64%
+d)
+Mujeres  5.12%
+45.
+a)
+*
+*
+*
+Tamaño
+Diagrama de caja de la edad
+La mediana es de 0.84. El primer cuartil es de 0.515. El tercer
+cuartil es 1.12. Así que los tamaños por encima de 2.0275, que se
+calcula mediante 1.12  1.5 (1.12  0.515), son extremos. Hay tres
+(2.03, 2.35 y 5.03).
+**
+**
+Edad
+Hay cinco datos atípicos. Hay un grupo de tres de alrededor de 40
+años (Angels, Athletics y Dodgers) y un grupo de dos cercanos a
+cien años de edad (Cachorros y Medias Rojas).

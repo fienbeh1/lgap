@@ -1,0 +1,60 @@
+7.4 Distribución de probabilidad normal estándar
+Autoevaluación 7-3
+La distribución de los ingresos anuales de un grupo de empleados de mandos medios en Compton
+Plastics se aproxima a una distribución normal, con una media de $47 200 y una desviación estándar de $800.
+a)
+¿Entre qué par de valores se encuentran aproximadamente 68% de los ingresos?
+b)
+¿Entre qué par de valores se encuentran aproximadamente 95% de los ingresos?
+c)
+¿Entre qué par de valores se encuentran casi todos los ingresos?
+d)
+¿Cuáles son los ingresos medio y modal?
+e)
+¿La distribución de ingresos es simétrica?
+Ejercicios
+7.
+Explique el significado del siguiente enunciado: “No existe sólo una distribución de probabilidad
+normal, sino una ‘familia’”.
+8.
+Enumere las características más importantes de una distribución de probabilidad normal.
+9.
+La media de una distribución de probabilidad normal es de 500; la desviación estándar es de 10.
+a) ¿Entre qué par de valores se localiza alrededor de 68% de las observaciones?
+b) ¿Entre qué par de valores se localiza alrededor de 95% de las observaciones?
+c) ¿Entre qué par de valores se localiza casi la totalidad de las observaciones?
+10. La media de una distribución de probabilidad normal es de 60; la desviación estándar es de 5.
+a) ¿Alrededor de qué porcentaje de las observaciones se encuentra entre 55 y 65?
+b) ¿Cerca de qué porcentaje de las observaciones se encuentra entre 50 y 70?
+c) ¿Alrededor de qué porcentaje de las observaciones se encuentra entre 45 y 75?
+11. La familia Kamp tiene gemelos, Rob y Rachel. Ambos se graduaron de la universidad hace dos
+años y actualmente cada uno gana $50 000 anuales. Rachel trabaja en la industria de las ventas
+de menudeo, donde el salario medio de ejecutivos con menos de cinco años de experiencia es de
+$35 000, con una desviación estándar de $8 000. Rob es ingeniero. El salario medio de los ingenieros con menos de cinco años de experiencia es de $60 000, con una desviación estándar de
+$5 000. Calcule los valores z de Rob y de Rachel, y comente los resultados.
+12. Un artículo reciente que apareció en el Cincinnati Enquirer informó que el costo medio de la mano
+de obra para reparar una bomba de calefacción es de $90, con una desviación estándar de $22.
+Monte’s Plumbing and Heating Service terminó la reparación de dos bombas de calefacción por
+la mañana. El costo de la mano de obra de la primera bomba fue de $75, y de la segunda, de $100.
+Calcule los valores z de cada caso y comente sobre sus resultados.
+Determinación de áreas bajo
+la curva normal
+La siguiente aplicación de la distribución normal estándar se relaciona con la determinación
+del área en una distribución normal entre la media y un valor elegido, que se identifica con X.
+El siguiente ejemplo ilustra los detalles.
+En el ejemplo anterior (vea la p. 231), el ingreso medio semanal de un supervisor de turno de
+la industria del vidrio tiene una distribución normal, con una media de $1 000 y una desviación
+estándar de $100. Es decir,   $1 000 y   $100. ¿Cuál es la probabilidad de seleccionar a
+un supervisor cuyo ingreso semanal oscile entre $1 000 y $1 100? Esta pregunta se expresa
+con notación de probabilidad de la siguiente manera: P($1 000 
+ ingreso semanal 
+ $1 100).
+Ejemplo
+Ya sabe que $1 100 tiene un valor z de 1.00 mediante la fórmula (7-5). Para repetir,
+Solución
+z
+X
+$1 100
+$1 000
+$100
+1.00

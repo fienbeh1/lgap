@@ -1,0 +1,33 @@
+Ejercicios del capítulo
+64. Owens Orchards vende manzanas por peso en bolsas grandes. Una muestra de siete bolsas contenía las siguientes cantidades de manzanas: 23, 19, 26, 17, 21, 24 y 22.
+a) Calcule la cantidad media y la cantidad mediana de manzanas que hay en una bolsa.
+b) Verifique que
+.
+65. Una muestra de familias que ha contratado los servicios de la United Bell Phone Company reveló
+el siguiente número de llamadas que recibió cada familia la semana pasada. Determine el número
+medio y la mediana de llamadas que recibieron.
+©(X  X)  0.
+66. La Citizens Banking Company estudia la cantidad de veces que se utiliza al día el cajero automático ubicado en uno de los supermercados de Loblaws, sobre Market Street. En seguida figuran
+las cantidades de ocasiones que se utilizó la máquina al día durante los pasados 30 días.
+Determine la cantidad media de veces que se utilizó la máquina al día.
+67. Un estudio reciente sobre los hábitos de lavado de ropa de los estadounidenses incluyó el tiempo
+en minutos del ciclo de lavado. A continuación hay una muestra de 40 observaciones. Determine
+la media y la mediana de un ciclo de lavado típico.
+68. Trudy Green trabaja en la True-Green Lawn Company. Su tarea consiste en ofrecer por teléfono
+mantenimiento de césped. En seguida aparece una lista de la cantidad de citas por hora que hizo
+durante las últimas 25 horas de llamadas. ¿Cuál es la media aritmética de citas que hace por hora?
+¿Cuál es la cantidad mediana de citas que hace por hora? Redacte un breve informe que resuma
+sus conclusiones.
+69. La Split-A-Rail Fence Company vende tres tipos de cerca a propietarios de los suburbios de
+Seattle, Washington. El pie de instalación de las cercas grado A tienen un precio de $5.00. El de
+las cercas grado B, $6.50, y el de las de grado C, las de alta calidad, $8.00. Ayer, Split-A-Rail instaló 270 pies de cerca grado A, 300 pies de cerca grado B y 100 pies de cerca grado C. ¿Cuál fue
+el costo medio por pie de cerca instalada?
+70. Rolland Poust es un estudiante de primer grado de la Facultad de Administración del Scandia
+Tech. El semestre anterior tomó dos cursos de estadística y contabilidad de 3 horas cada uno y
+obtuvo A en ambos. Obtuvo B en un curso de historia de cinco horas y B en un curso de historia
+del jazz de dos horas. Además, tomó un curso de una hora relativo a las reglas de basquetbol con
+el fin de obtener su licencia para arbitrar partidos de este deporte en escuelas secundarias. Obtuvo
+una A en este curso. ¿Cuál fue su promedio semestral? Suponga que le dan 4 puntos por una A;
+3 por una B y así sucesivamente. ¿Qué medida de ubicación calculó?
+71. La siguiente tabla muestra el porcentaje de fuerza laboral desempleada y el tamaño de la fuerza
+laboral en tres condados del noroeste de Ohio. Jon Elsas es director regional de desarrollo econó-

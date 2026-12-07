@@ -1,0 +1,113 @@
+Capítulo 3 Registro contable
+Servi-Mant, S.A.
+Diario general
+Hoja 1
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 1, 2014
+Bancos
+1010-3
+$300 000
+Capital social
+3010-1
+$300 000
+Aportación de los socios en efectivo para iniciar las operaciones de Servi-Mant, S.A.
+Mayo 2, 2014
+Renta pagada por
+anticipado
+1060-1
+50 000
+Bancos
+1010-3
+50 000
+Pago de renta de tres meses con el cheque número 0001.
+Mayo 2, 2014
+Mobiliario y equipo
+de ofi cina
+1070-8
+120 000
+Bancos
+1010-3
+60 000
+Acreedores
+2010-3
+60 000
+diversos
+Compra de mobiliario y equipo de ofi cina con saldo a pagar el 17 de mayo; se emitió el cheque número 0002.
+Mayo 3, 2014
+Gasto por publicidad
+5020-4
+20 000
+Bancos
+1010-3
+20 000
+Pago por concepto de publicidad con cheque número 0003.
+Mayo 6, 2014
+Equipo de transporte
+1070-4
+270 000
+Bancos
+1010-3
+108 000
+Acreedores
+2010-3
+162 000
+diversos
+Compra de un camión con saldo a pagar en 24 mensualidades, se emitió cheque número 0004 que avala 40% del
+enganche.
+Mayo 8, 2014
+No se registra asiento
+contable
+Mayo 11, 2014
+Materiales de ofi cina
+1040-1
+5 000
+Productos químicos
+1040-2
+63 000
+Proveedores
+2010-1
+68 000
+Adquisición de materiales de ofi cina y productos químicos a crédito.
+Mayo 15, 2014
+Bancos
+1010-3
+40 000
+Documento por
+2050-2
+40 000
+pagar LP
+Préstamo bancario a 24 meses con tasa de 12% anual, pagadero mensualmente.
+Mayo 17, 2014
+Acreedores diversos
+2010-3
+60 000
+Bancos
+1010-3
+60 000
+Pago del resto de la compra de mobiliario y ofi cina del 2 de mayo.
+Mayo 20, 2014
+Bancos
+1010-3
+60 000
+Clientes
+1030-1
+100 000
+Ingreso por
+4010-2
+160 000
+servicios
+Ingreso por servicios brindados.
+Mayo 22, 2014
+Gasto por
+mantenimiento
+5030-13
+1 300
+Bancos
+1010-3
+1 300
+Pago de la reparación de equipo de cómputo con cheque número 0006.
+(continúa)

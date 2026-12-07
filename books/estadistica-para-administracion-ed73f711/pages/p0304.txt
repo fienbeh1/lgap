@@ -1,0 +1,31 @@
+Capítulo 7 Estadística inferencial
+gl 5 n – 1 grados de libertad (n 5 número de elementos en la muestra).
+gl representa el número de valores o datos que pueden elegirse libremente en una muestra para
+encontrar un parámetro.
+Para el ejemplo, gl 5 3 – 1 5 2, lo que significa que se puede seleccionar libremente dos datos
+de la población para formar la muestra (el tercero ya no es libre de seleccionarse) y con ello encontrar el valor del promedio (18).
+Similarmente, una muestra de 20 datos daría 19 grados de libertad. Es decir, en esta muestra
+de 20, 19 datos se eligen libremente para formar la muestra y encontrar el valor del parámetro
+buscado.
+Con base en estas características de la distribución t se pueden realizar estudios de inferencia
+estadística para muestras pequeñas. Los valores de la distribución t pueden obtenerse a partir de
+una tabla similar a la de la normal estandarizada, solo que esta es más compacta y muestra áreas y
+valores de t únicamente para algunos porcentajes. La tabla de la distribución t no se concentra en
+la probabilidad de que el parámetro de la población que se está estimando se encuentre dentro del
+intervalo de confianza; en lugar de ello, mide la probabilidad de que este parámetro no esté dentro
+del intervalo de confianza [mide la probabilidad de que esté fuera, nivel de significancia (a)].
+Del mismo modo que con la tabla de la distribución normal estandarizada, se puede construir
+esta tabla en la hoja electrónica de Excel con la función:
+5DISTR.t.INV(% del nivel de significancia, grados de libertad)
+Por ejemplo, t(a, gl) para a 5 0.05 y gl 5 10 para dos extremos (colas) permite obtener una estimación por intervalo.
+t(0.05, 10) 5 2.2281
+5DISTR.t.INV(0.05,10)
+5 2.2281
+La tabla de la distribución t que se muestra en la figura 7.13 se elaboró en Excel para dos extremos
+(colas).
+F
+Figura 7.13
+Sin embargo, cuando el problema de análisis se realiza para solo un extremo (una cola), se debe
+multiplicar el valor del extremo por 2 y usar la misma tabla (figura 7.14).
+Por ejemplo, para a 5 0.05 y gl 5 20 para un extremo (una cola):
+t(0.05.20) 5 1.7247

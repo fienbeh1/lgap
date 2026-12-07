@@ -1,0 +1,85 @@
+Sección B: Casos corporativos: Nacionales y globales
+C422
+teger su segmento tan rentable a expensas de los consumidores. IBM mantiene la continua popularidad de
+sus mainframe a partir de sus constantes esfuerzos por
+modernizarlas, de modo que puedan ejecutar software
+empresarial más actual. Otros competidores como Sun,
+HP y Microsoft también han intentado desarrollar software para estantes conectados de servidores vinculados
+para permitirles manejar las tareas de enorme procesamiento de datos que las mainframes pueden desempeñar,
+pero sus esfuerzos sólo han tenido un éxito limitado.
+menor precio para promover las ventas a clientes globales
+de tamaño mediano. Por ejemplo, en 2007 introdujo su
+última generación de mainframe, la poderosa z10 Enterprise Class (z10EC) que comercializaba por alrededor
+de $1 millón y la mainframe más pequeña z10 Business
+Class (z10BC) que se comercializaba por alrededor de
+$100 000. La mainframe más grande cuenta con el doble
+de poder que su predecesora; la más pequeña es 40%
+más rápida, tiene más de 50% de capacidad total del
+sistema y hasta cuatro veces la memoria máxima principal comparada con la anterior “mini-mainframe” que
+IBM presentó en 2005. A una fracción del costo de su
+mainframe mayor, la z10BC también representa a IBM
+una forma de ofrecer más equipos a más segmentos de
+mercado. A un precio de $100 000, el equipo no está
+destinado a empresas pequeñas que podrían utilizar económicas coniguraciones de servidores en estante; resulta
+atractivo a empresas más pequeñas y de mercado medio
+que buscan consolidar múltiples estantes de servidores
+en diversos centros de datos en un solo equipo.
+En la actualidad, se encuentra en desarrollo nuevo
+software denominado tecnología de virtualización, que
+puede permitir que estantes de servidores vinculados
+logren emular el poder de las mainframe. Éste puede ser
+un motivo por el cual IBM en 2009 anunció que adquiriría a Sun, aún un fabricante líder de servidores de
+HS&S por cerca de $7 000 millones; el acuerdo además
+proporcionaría el control a IBM sobre los sistemas de
+almacenamiento clave utilizado para los mainframe. Sin
+embargo, al inal el acuerdo se desplomó cuando Oracle
+realizó una oferta mayor por Sun para obtener control
+de sus activos de servidores HS&S, como su software
+Java. Todo parece indicar que el objetivo de Sun será
+expandir el rol de los servidores para también emular el
+poder de las mainframe de IBM, algo que intensiicará la
+competencia entre las dos empresas.
+IBM vende sus mainframe más grandes de forma
+directa a los consumidores mediante su fuerza de ventas
+para proteger los lucrativos ingresos de software y servicio que acompañan a estas ventas. Sin embargo, la mainframe más pequeña se vende a través de sus 20 socios
+globales de canal, quienes también ofrecen el paquete de
+servicio y software adaptado a las necesidades de cada
+cliente. IBM siguió esta estrategia para acelerar la adopción de equipos en todo el mundo, dado que los clientes
+globales, en especial de India y China, son el principal
+objetivo para estos equipos de $100 000. Su estrategia
+funcionó bien, la base instalada de mainframe de IBM se
+duplicó de 2005 a 2009 gracias a la capacidad de IBM
+de proporcionar mayores cantidades de poder de procesamiento a los clientes a un costo cada vez menor. Además, las nuevas mainframe utilizaban menos energía,
+algo que se había convertido en un asunto cada vez más
+relevante en la industria del hardware de TI.
+A IBM siempre le interesó la idea de hospedar la información de sus clientes dentro de su red de mainframe y
+desarrolló un servicio de TI denominado “negocio bajo
+demanda” para ofrecerles esta opción. Sin embargo, a
+mediados de la primera década de este siglo, el costo de
+los estantes de servidores vinculados (que podían contener hasta 10 000 poderosos servidores individuales)
+disminuía en gran medida conforme Intel y AMD presentaban microprocesadores aún más poderosos, los cuales al combinarse con el software de administración de
+base de datos de Oracle, los convertían en alternativas
+de bajo costo ante la opción de renta de espacio de las
+mainframe de IBM. También en la misma fecha, la idea
+de computación en nube era impulsada de manera inicial
+por empresas de internet como Google, Yahoo! y Microsoft, y el concepto ganaba popularidad. En el modelo de
+negocio de computación en nube, compañías de internet
+y otras diseñaban sus centros de información adaptados
+para almacenar enormes cantidades de información a la
+que podía accederse y procesarse de manera remota utilizando computadoras personales, portátiles, teléfonos
+celulares y otros dispositivos. Por ejemplo, Google incursionó con un servicio de hospedaje de documentos en
+línea en el que tanto individuos como empresas podían
+subir documentos que se almacenaban en los centros de
+información de Google en estantes de servidores a los
+que luego se podía acceder mediante software de procesadores de textos, hojas de cálculo, etcétera. Una vez
+más, estos centros de información se encontraban formaEn 2009, se acusó a IBM de adquirir al fabricante de
+software Platform Solutions para reprimir la competencia en el mercado de mainframe y proteger su franquicia.
+Platform Solutions había desarrollado un software que
+convertía a estantes de servidores en un sistema vinculado que podía emular el desempeño de las mainframe
+más caras de IBM, la cual anunció que rehusaría licenciar su software de mainframe a Platform, que permitiría que su software funcionara. Pero cuando su intento
+legal por detener a Platform de acceder a su software
+falló, IBM adquirió la empresa por $150 millones y
+luego desactivó el software. La Asociación de la Industria de Cómputo y Comunicaciones, un grupo comercial
+respaldado por Google, Oracle y Microsoft, describió el
+manejo de Platform como un intento de IBM por adquirir una empresa con el único propósito de imposibilitar
+la competencia en el mercado de las mainframe y pro-

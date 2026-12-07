@@ -1,0 +1,58 @@
+Capítulo 7 Estadística inferencial
+F
+Figura 7.17
+Al sustituir los valores en la ecuación (7.8) se obtiene:
+t(a,n11n222) 5 2.1199
+S
+n
+S
+n
+S
+n
+n
+(
+1)
+(
+1)
+⎡
+⎤
+⎦
+⎥
+a
+(
+)( )
+(
+)
+X
+X
+t
+S
+n
+n
+⎣
+⎢
+S
+1 2
+(9
+1)(4.77)
+(9
+1)(4.50)
+21.5
+4.64
+(34.56 2 31.44) 6 (2.1199)(4.64)
+(34.56 2 31.44) 6 (9.84)(0.47)
+21.52 d 3.12 S 7.76
+Obsérvese que la amplitud del intervalo es mayor que la diferencia entre medias, lo que indica que
+existe un intervalo de tiempo muy grande. Con esta última observación se aconseja aumentar el
+tamaño de las muestras y calcular nuevamente el intervalo. Por tanto, con estas muestras no es
+posible concluir si hay diferencia entre los métodos de capacitación relativos al tiempo que se requiere para solucionar un problema con el nuevo sistema presupuestal de esta universidad.
+Inferencia estadística para muestras grandes
+Estimación del intervalo de una proporción de la población
+Como ya se señaló, una estimación puntual para una proporción de la población se obtiene al
+dividir el número de éxitos que se observan en la muestra entre el total de elementos muestreados
+( p). Esta proporción muestral es un estimador insesgado de una proporción poblacional ( p), y
+que cumple para el caso de muestras grandes (n . 30) con que la distribución muestral de p se
+pueda aproximar con una distribución de probabilidad normal.
+El empleo de la distribución normal como aproximación de la distribución muestral de ( p) se
+fundamenta en la condición de que se cuenta con una muestra grande y de que los productos np y
+n(12 p) valen cinco o más.

@@ -1,0 +1,16 @@
+Distribuciones discretas de probabilidad en Excel
+En una sucursal del banco Aztek ubicada en el centro de la ciudad llega un promedio de seis clientes por minuto. Si se considera una distribución de Poisson, ¿qué desviación estándar de clientes
+se tiene en esta sucursal?
+EJEMPLO 18
+Solución
+E(x) 5 l 5 6 clientes por minuto s2 5 6 clientes por minuto
+s5
+l
+s5
+2.45 clientes por minuto
+Es decir, en promedio arriban seis clientes por minuto, con una dispersión de más y menos 2.45
+clientes. Esto es, en cada minuto se puede esperar la llegada de entre cuatro y ocho clientes.
+Distribuciones discretas de probabilidad en Excel
+Las distribuciones discretas de probabilidad pueden tratarse mediante el uso de funciones construidas para ellas en Excel.
+F
+Figura 4.12 Distribuciones discretas de probabilidad en Excel.

@@ -1,0 +1,89 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+comunican directamente con una gran cantidad de clientes,
+como los departamentos de educación física de los principales
+institutos, universidades y franquicias de artículos deportivos
+profesionales. Además, 30 agentes de ventas representan a la
+compañía ante tiendas de menudeo ubicadas en centros comerciales y grandes almacenes de descuento, como Kmart y Target.
+bres como de mujeres. Elabore los diagramas y redacte un informe que resuma los salarios anuales de los empleados de Wildcat
+Plumbing Supply. ¿Parece que hay diferencias de pago a partir
+del género?
+C.
+Kimble Products: ¿hay alguna diferencia
+en el pago de comisiones?
+En la junta nacional de ventas de enero, al director ejecutivo de
+Kimble Products se le cuestionó sobre la política de la compañía
+en lo que se refiere al pago de comisiones a sus representantes
+de ventas. La compañía vende artículos deportivos en dos mercados importantes. Tiene 40 representantes de ventas que se
+Al llegar a las oficinas centrales, el director ejecutivo solicitó
+al gerente de ventas un informe en el que se compararan las
+comisiones que ganaron el año pasado las dos secciones del
+equipo de ventas. ¿Concluiría usted que existe alguna diferencia? En el informe incluya información sobre la tendencia central,
+así como sobre la dispersión en los dos grupos.
+Comisiones que obtuvieron los representantes de ventas
+que atienden departamentos de deportes ($)
+Comisiones que obtuvieron los representantes de ventas
+que atienden grandes tiendas de menudeo ($)
+87 1 676 1 187
+69 3 202
+39 1 683 1 106
+883 3 140
+299 2 197 175
+159 1 105
+1 168
+7 357
+252 1 602 2 321
+427 1 738
+13 1 604
+1 116
+681 1 294
+754 1 206 1 448
+870 944 1 255
+1 213 1 291
+934 1 313 1 083
+850 886 1 556
+886 1 315 1 858 1 262 1 338 1 066
+807 1 244 758
+Test de práctica
+Existe un cuestionario de práctica al final de cada sección de revisión, que consta de dos partes. La primera contiene diversas preguntas objetivas, por lo general con un espacio en blanco para la respuesta. La segunda consiste en problemas y ejercicios. En la
+mayoría de los casos, debería tomarle de 30 a 45 minutos completar el test. Los problemas requieren de una calculadora. Verifique
+las soluciones en la Sección de respuestas en la parte final del libro.
+Parte 1: Preguntas objetivas
+1. La ciencia de recolectar, organizar, presentar, analizar e interpretar los datos para ayudar a tomar decisiones eficaces se llama
+.
+1.
+2. Los métodos para organizar, resumir y presentar los datos de una manera informativa se llaman
+.
+2.
+3. El grupo completo de individuos u objetos de interés, o las medidas que se obtienen de todos los individuos u objetos de interés se llama
+.
+3.
+4. Mencione dos tipos de variables.
+4.
+5. El número de habitaciones en una casa es un ejemplo de variable
+. (discreta, continua, cualitativa: elija una)
+5.
+6. Los números en los jerseys de los jugadores de las Ligas Mayores de Béisbol, ¿son un ejemplo de qué nivel de medición?
+6.
+7. ¿Qué ejemplo de nivel de medición sería la clasificación de estudiantes por color de ojos?
+7.
+8. ¿A qué valor equivale siempre la suma de las diferencias entre cada valor y la media?
+8.
+9. Un grupo de datos contiene 70 observaciones. ¿Cuántas clases sugeriría usted para construir una distribución de frecuencias?
+9.
+10. ¿Qué porcentaje de los valores en un grupo de datos es siempre más grande que la mediana?
+10.
+11. El cuadrado de la desviación estándar es la
+.
+11.
+12. La desviación estándar asume un valor negativo cuando
+. (Todos los valores son negativos, al menos la mitad de los
+valores son negativos, o nunca: elija una.)
+12.
+13. ¿Cuál de los siguientes es el menos afectado por un dato atípico? (media, mediana o rango: elija una)
+13.
+Parte 2: Ejercicios
+1. El índice de precios de valores Russell 2000 se incrementó en las siguientes cantidades los últimos tres años.
+18%
+4%
+2%
+¿Cuál es la media geométrica del incremento de los tres años?

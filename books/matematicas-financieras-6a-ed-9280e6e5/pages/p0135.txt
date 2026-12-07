@@ -1,0 +1,63 @@
+especificar de forma explícita la unidad de tiempo, entonces se trata de una tasa
+de interés anual.
+&KFNQMP
+Rigoberto pidió prestado $150 000 a pagar en 14 meses. Si la tasa de interés es del
+26.64% anual simple, ¿qué cantidad deberá pagar por concepto de intereses? ¿Cuál es
+el monto?
+4PMVDJÓO
+Los datos son:
+P = $150 000
+i = 26.64% anual
+t = 14 meses
+La unidad de tiempo de la tasa de interés y el tiempo del plazo no coinciden; por
+lo tanto, no es posible sustituir estos datos directamente en la ecuación (5.2). Antes de
+sustituir es necesario convertir la tasa de interés anual a una tasa de interés mensual,
+dividiendo entre 12:
+i
+26.64%anual
+26.64
+2.22% mensual
+Sustituyendo los valores numéricos en la ecuación (5.2), se obtiene
+I
+(150,000)(0.0222)(14)
+$46 620
+Lo anterior significa que al término de los 14 meses, Rigoberto deberá reembolsar
+el capital ($150 000) más los intereses correspondientes ($46 620); esto es, deberá pagar un monto de
+=
++
+=
+F
+150 000
+46 620
+$196 620
+No es necesario llevar a cabo la conversión de tasa anual a tasa mensual antes de
+utilizar la fórmula; se puede convertir la tasa de interés al mismo tiempo que se sustituyen los datos en la fórmula, como se muestra a continuación:
+⎠
+⎟⎟
+=
+I
+(150 000)
+0.2664
+(14)
+$46 620
+■
+⎞
+⎛
+⎝
+⎜⎜
+=
+&KFNQMP
+Marcela posee un capital de $120 000. Invierte el 70% de su capital al 4.11% trimestral
+y el resto al 5.82% semestral. ¿Cuánto recibe de interés total cada mes?
+4PMVDJÓO
+Como el tiempo está dado en meses, es necesario convertir las tasas de interés a forma
+mensual:
+i
+4.11% trimestral
+4.11
+1.37% mensual
+i
+5.82% semestral
+5.82
+0.97% mensual
+Matemáticas financieras

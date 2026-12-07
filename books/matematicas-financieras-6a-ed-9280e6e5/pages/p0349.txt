@@ -1,0 +1,46 @@
+Comienzo del plazo
+de la anualidad vencida
+A
+A
+A
+A
+…
+m
+…
+m+1
+m+(n–1)
+m+n
+n–1
+n
+Período de gracia
+Plazo de la anualidad vencida
+Mientras transcurre el período de gracia, puede ocurrir una de las siguientes
+situaciones:
+r que en el período de gracia no se genere ningún tipo de interés. En este caso, el
+período de gracia es irrelevante y el problema se trata como una anualidad vencida
+o anticipada ordinaria, como se vio en las secciones 7.2 y 7.3.
+r que al final de cada período de pago se liquiden los intereses generados por el capital original en dicho período. En este caso, se dice que hay servicio de intereses.
+Al llevarse a cabo esta situación, el capital original permanece constante todo el
+período de gracia, de tal manera que el valor presente de la anualidad es igual al
+capital original.
+r que los intereses generados dentro del período de gracia se capitalicen. En este
+caso, el valor presente de la anualidad será igual al capital original más los intereses capitalizados.
+En la mayor parte de las situaciones reales se lleva a cabo la tercera opción, razón
+por la cual los problemas de este libro se resolverán de esta forma, excepto que se
+indique lo contrario.
+Ejemplo 7.31
+Antonio compra una computadora de escritorio mediante el pago de 6 mensualidades
+sucesivas de $4100 cada una, pagando la primera mensualidad 3 meses después de la
+compra. ¿Cuál es el precio de contado de la computadora si se está cobrando una tasa
+de interés del 33% capitalizable cada mes? ¿Cuánto se paga de intereses?
+Solución
+A continuación se muestra el diagrama de tiempo, donde P es el precio de contado de
+la computadora.
+8 meses
+plazo de la anualidad
+P
+El período de gracia es de 3 meses y el plazo de la anualidad es de 6 meses.
+Solución 1
+Si se toma como fecha focal el comienzo del plazo de la anualidad, entonces se tiene
+la siguiente ecuación de valor:
+Matemáticas financieras

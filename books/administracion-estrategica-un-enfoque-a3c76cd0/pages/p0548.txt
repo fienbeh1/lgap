@@ -1,0 +1,77 @@
+Sección A: Casos de negocios: Nacionales y globales
+C68
+paración con el año anterior, y esta tasa de crecimiento
+fue el triple que la de la industria en general. El impulsor
+del crecimiento durante el periodo de 2005 a 2008, de
+acuerdo con muchos analistas, fue el súbito incremento
+en la popularidad del reproductor de música iPod de
+Apple y, en 2007, el iPhone. Estos dos productos habían
+incrementado la importancia de Apple entre los consumidores jóvenes y estaba teniendo reacciones en cadena
+que redundaban en las ventas de Mac.19
+tiembre de 2006, los productos de Apple se estaban vendiendo a un descuento en comparación con ofertas de
+productos comparables de Dell y Hewlett Packard.21
+El paso a las ventas al menudeo
+En 2001, Apple dio otro giro estratégico importante:
+la empresa abrió su primera tienda minorista. En una
+industria que por mucho tiempo había dependido de terceros minoristas o de la venta directa, como en el caso
+de Dell, este cambio parecía ser riesgoso. Una inquietud
+consistía en que quizá Apple se encontraría con la reacción violenta de sus antiguos socios minoristas. Otra fue
+que Apple nunca pudiera generar el volumen de ventas
+requerido para justiicar el costo del espacio de ventas minoristas; la línea de producto parecía ser demasiado estrecha. Sin embargo, Apple sentía con claridad
+que le estaba afectando la falta de presencia en tiendas.
+Muchos minoristas de computadoras no manejaban las
+máquinas Apple, y algunos solían esconder los exhibidores Mac por las tiendas.
+Intel Inside, Windows en el escritorio
+Desde sus inicios, Apple no había usado microprocesadores Intel, que se habían convertido en el estándar
+de la industria de los microprocesadores desde la introducción de la PC de IBM en 1981. En junio de 2005,
+Apple anunció que comenzaría a usarlos. Presente en la
+transición fue la creciente frustración con el desempeño
+de la línea de chips PowerPC fabricada por IBM y que
+Apple había usado por más de una década. PowerPC
+no había podido estar a la altura de los chips Intel, que
+eran más rápidos y tenían un menor consumo de energía, algo muy importante en el mercado de las computadoras portátiles, en el que Apple tenía una participación
+respetable.
+Desde el principio, las tiendas Apple presentaban el
+mismo diseño elegante que caracteriza a sus productos:
+líneas limpias, exhibidores atractivos y una sensación
+postindustrial (igura 6). El mismo Steve Jobs había participado activamente en el proceso de diseño. De hecho,
+él es uno de los inventores identiicados en una patente
+de Apple que protege el diseño de las emblemáticas escaleras de vidrio que se encuentran en muchas tiendas, y
+del cubo de cristal que se encuentra en la parte superior de una tienda en Fifth Avenue de Nueva York y que
+abrió sus puertas en 2006. En una entrevista, Jobs advirtió, “Invertimos mucho tiempo en el diseño de la tienda,
+y merece una construcción perfecta”.22
+La transición suponía riesgos importantes para Apple.
+Las aplicaciones antiguas y el OS X habían tenido que
+reeditarse para poderse ejecutar en los procesadores de
+Intel. Para la primavera de 2006, Apple había producido
+versiones compatibles de OS X y tenía sus propias aplicaciones, pero muchas otras aplicaciones no se habían
+reeditado para los chips de Intel. Con el in de facilitar
+la transición, Apple ofreció un software gratuito, conocido como Rosetta, que permitía a los usuarios ejecutar
+aplicaciones antiguas en Macs basadas en Intel. Además, Apple fue un paso más allá, al lanzar un programa
+utilitario, conocido como Boot Camp, que permitía a
+los propietarios de Mac ejecutar Windows XP en sus
+máquinas. Boot Camp se incluyó como parte del OS X
+Leopard, y permite a los propietarios de Macs ejecutar
+el Windows XP o Vista si así lo desean.
+Los clientes y analistas de inmediato quedaron impresionados con la elocuencia y los conocimientos relacionados con los productos que el personal de las tiendas
+Apple exhibía. De hecho, una característica distintiva de
+las tiendas Apple parece ser la atención que el amable
+personal proporciona a sus clientes, un enfoque propio
+de minoristas exclusivos como Nordstrom. También les
+gustó el detalle central de muchas tiendas, la “barra de
+genios”, donde expertos técnicos ayudaban a los clientes
+a resolver los problemas con sus productos Apple. Sin
+embargo, el amplio espacio interior, no ayudó en nada a
+despejar los temores de los críticos de que el portafolio
+de productos de Apple fuera demasiado estrecho para
+generar el tráico requerido para justiicar el espacio de
+primera.
+Las críticas a las máquinas de Apple basadas en Intel
+fueron en general favorables, y muchas de ellas enfatizaban la mejora en velocidad sobre las Mac PowerPC
+más antiguas.20 En el otoño de 2006, Apple reportó que
+su transición a la arquitectura basada en Intel estaba
+completa, unos seis meses antes de lo previsto. La adopción de la arquitectura de Intel puede haber ayudado a
+Apple a cerrar el diferencial de precios que por mucho
+tiempo había existido entre las PC basadas en Windows
+y las ofertas de Apple. Con base en un análisis, para sepLos críticos no podían haber estado más equivocados.
+Estimuladas por el auge de las ventas de iPod, la suerte

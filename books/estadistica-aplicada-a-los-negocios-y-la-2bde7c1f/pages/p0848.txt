@@ -1,0 +1,200 @@
+En el caso del automóvil:
+H0: 1  2  . . .  7; H1: El millaje medio no es el mismo.
+Rechace H0 si F > 3.00.
+29.
+H0: 1  2  3; H1: No todas las medias de tratamiento son
+iguales.
+Se rechaza H0 si F > 3.89.
+Fuente
+SS
+gl
+MS
+F
+Tabla ANOVA
+Tratamiento
+63.33
+31.667
+13.38
+Error
+28.40
+2.367
+Fuente
+SS
+gl
+MS
+F
+Gasolina
+44.095
+22.048
+26.71
+Autos
+77.238
+12.873
+15.60
+Error
+9.905
+0.825
+Total
+91.73
+Se rechaza H0. Hay una diferencia entre las medias de tratamiento.
+31.
+H0: 1  2  3  4; H1: No todas las medias son iguales.
+Se rechaza H0 si F > 3.10.
+Total
+131.238
+Hay una diferencia tanto entre los automóviles como entre la
+gasolina.
+45.
+H0: 1  2  3  4  5  6; H1: Las medias de tratamiento
+no son iguales. Rechace H0 si F > 2.37.
+Fuente
+SS
+gl
+MS
+F
+Factor
+87.79
+29.26
+9.12
+Error
+64.17
+3.21
+Total
+151.96
+Fuente
+SS
+gl
+MS
+F
+Como la F calculada de 9.12 > 3.10, se rechaza la hipótesis nula de
+que no hay diferencia con el nivel de 0.05.
+33.
+a) H0: 1  2; H1: 1  2. Valor crítico de F  4.75.
+Tratamiento
+0.03478
+0.00696
+3.86
+Error
+0.10439
+0.0018
+Total
+0.13917
+Fuente
+SS
+gl
+MS
+F
+Se rechaza H0. Hay una diferencia entre las ponderaciones medias
+de los colores.
+47.
+a)
+Tratamiento
+219.43
+219.43
+23.10
+Error
+114.00
+9.5
+Total
+333.43
+A9.5a 1
+Gráfica de interacción (medias de datos) del salario
+t 
+19  27
+ 4.806
+b)
+1 250
+Género
+Hombres
+Mujeres
+6  1
+8 b
+1 200
+Entonces t2  F. Es decir (4.806)2  23.10.
+c)
+Se rechaza H0. Hay una diferencia entre las calificaciones
+medias.
+35.
+Se rechaza la hipótesis nula debido a que el estadístico F (8.26) es
+mayor que el valor crítico (5.61) al nivel de significancia 0.01. El
+valor p (0.0019) también es menor que el nivel de significancia. Los
+rendimientos medios en millas no son iguales.
+37.
+H0: 1  2  3  4. H1: Al menos una media es diferente.
+Rechace H0 si F > 2.7395. Como 2.72 es menor a 2.7395, no se
+rechaza H0. También puede ver esta conclusión a partir del valor p
+de 0.051, que es mayor a 0.05. No hay diferencia entre las
+medias de los distintos tipos de correo de primera clase.
+39.
+Para el color, el valor crítico de F es 4.76; para el tamaño, es 5.14.
+1 150
+Media
+1 100
+1 050
+1 000
+Privado
+Público
+Fuente
+SS
+gl
+MS
+F
+Sector
+Tratamiento
+25.0
+8.3333
+5.88
+Bloques
+21.5
+10.75
+7.59
+Error
+8.5
+1.4167
+b) ANOVA de dos vías: Salario contra género, sector
+Fuente
+GL
+SS
+MS
+F
+P
+Género
+44086
+44086
+11.44
+0.004
+Sector
+156468
+156468
+40.61
+0.000
+Interacción
+14851
+14851
+3.85
+0.067
+Error
+61640
+Total
+277046
+Total
+55.0
+Las H0 del tratamiento y los bloques (color y tamaño) se rechazan.
+Al menos una media del color difiere y al menos una media del
+tamaño.
+41.
+a)
+El valor crítico de F es 3.49. La F calculada es 0.688. No
+rechace H0.
+b)
+El valor crítico de F es 3.26. El valor calculado de F es 100.204.
+Rechace H0 para las medias de los bloques.
+Hay una diferencia entre las casas pero no entre los asesores.
+43.
+En el caso de la gasolina:
+H0: 1  2  3; H1: El millaje medio no es el mismo.
+Rechace H0 si F > 3.89.
+No hay efecto de interacción del género y el sector en los salarios.
+Sin embargo, hay diferencias relevantes entre los salarios medios
+con base en el género y diferencias significativas entre los salarios
+medios con base en el sector.

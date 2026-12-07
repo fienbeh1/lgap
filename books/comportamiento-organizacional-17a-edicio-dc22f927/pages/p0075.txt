@@ -1,0 +1,20 @@
+Qué es el comportamiento organizacional CAPÍTULO 1
+7.
+Ponga a prueba la experiencia de los candidatos en problemas reales. El director de algoritmos de Netflix pregunta
+lo siguiente a los candidatos: “Usted tiene estos datos que
+provienen de nuestros usuarios. ¿De qué manera podría
+utilizarlos para resolver este problema específico?”
+Preguntas
+1- 18. Digamos que usted trabaja para una importante cadena
+de tiendas departamentales en una ciudad metropolitana, y su jefe lo pone a cargo de un equipo para determinar si el hecho de abrir la tienda una hora más cada día
+aumentaría las ganancias. ¿Qué datos podrían estar
+disponibles para su proceso de toma de decisiones?
+¿Qué datos serían importantes para su decisión?
+1- 19. ¿Qué tipo de datos podríamos requerir en aplicaciones del CO?
+1- 20. Como señala Braverman, uno de los grandes problemas de los datos masivos consiste en dar sentido
+a la información. ¿De qué manera le ayudaría una
+mejor comprensión de la psicología al manejo de
+esos datos?
+Fuentes: M. Taes, “If I Could Have More Data…”, The Wall Street Journal, 24 de marzo de 2014, R5; S. Thurm,
+“It’s a Whole New Data Game”, The Wall Street Journal, 10 de febrero de 2015, R6; y J. Willhite, “Getting
+Started in ‘Big Data’”, The Wall Street Journal, 4 de febrero de 2014, B7.

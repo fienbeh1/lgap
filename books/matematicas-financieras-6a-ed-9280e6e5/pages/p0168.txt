@@ -1,0 +1,98 @@
+Al utilizar logaritmo para despejar n, se tiene:
+=
+−
+=
+n
+log 500
+log 34 600
+log 0.905
+42.45 meses
+T
+La deuda será de $500 al cabo de 43 meses, aproximadamente. Por lo tanto, la
+deuda se liquida en 44 meses, aproximadamente.
+1BSB
+TBCFS
+más
+m
+Ejercicios
+1.
+Resuelva el ejemplo 1 considerando que se paga el 15% del saldo total, en lugar
+del 12%.
+2.
+Sofía compra unos tenis con un valor de $2100 y los paga con su tarjeta de crédito. Si la tasa de interés que cobra el banco es del 32.8% anual y Sofía realiza un
+pago mínimo igual al 10% del saldo total que se debe en la fecha de corte,
+a) plantee una fórmula recursiva que muestre el saldo total no pagado al final del
+mes n; utilice la fórmula para calcular el saldo al final de los tres primeros meses;
+b) a partir de la fórmula recursiva, obtenga una fórmula general que permita
+conocer el saldo al final del mes n; utilice la fórmula para calcular el saldo al
+final de los tres primeros meses y compare con los resultados obtenidos en el
+inciso a); y
+En las siguientes
+páginas de Internet
+se pueden encontrar
+calculadoras de
+tarjeta de crédito y de
+pagos mínimos, que
+permiten calcular el
+tiempo que se tardaría
+en liquidar un adeudo
+si sólo se paga el
+mínimo requerido o
+bien si se paga una
+cantidad mayor que el
+mínimo, así como la
+cantidad de intereses
+generados en ambos
+casos.
+r http://eportalif.
+c) si el saldo total de la deuda es igual o menor que $250, entonces el pago mínimo será igual a dicha cantidad y la deuda quedará liquidada; ¿en cuánto
+tiempo se liquidará la deuda, considerando que no se usa la tarjeta en nuevas
+compras y que la comisión anual se paga de forma inmediata en cuanto aparece en el estado de cuenta cómo aplicada?
+condusef.gob.mx/
+condusef_pagomin/
+datos.php
+r http://banamex.
+com/pagominimo/
+r http://www.
+economia.com.mx/
+calculadora_de_
+tarjeta_de_credito.
+htm
+r &OMBQÃHJOBhttp://
+6TPEF&YDFM
+La hoja de cálculo electrónica es un programa de cómputo de aplicación que, como
+lo indica su nombre, sirve para realizar trabajos que impliquen el uso de operaciones matemáticas. La hoja de cálculo provee un magnífico ambiente para el estudio
+de la representación (modelado) de problemas, para el uso de fórmulas en cálculos
+matemáticos y para la solución de diversos problemas provenientes de campos tan
+diversos como los negocios, la ciencia, la ingeniería, las matemáticas, las ciencias
+sociales, la arquitectura, etcétera.
+www.condusef.
+gob.mx/tutoriales/
+tarjeta-credito/ se
+tiene un tutorial
+sobre las tarjetas de
+crédito.
+Excel, de Microsoft Corporation, es, actualmente, una de las hojas de cálculo más
+utilizada en el campo laboral, académico y personal, y en matemáticas financieras.
+Se utiliza para calcular intereses, valores presentes y futuros, anualidades, tasas de
+interés, amortizaciones de capital, etcétera.
+La hoja de cálculo electrónica está dividida en columnas y renglones, o filas. Las
+columnas están identificadas por medio de letras mayúsculas (A, B, C, etc.), y los
+renglones están numerados (1, 2, 3, etc.).
+El rectángulo formado por la intersección de un renglón y una columna se llama
+celda y es el lugar donde se introducen, editan y manipulan los datos. Una celda determinada se identifica mencionando en primer lugar la letra de la columna seguida
+del número de renglón. Así, la celda llamada “B5” se refiere a la celda que se encuentra en la intersección de la columna B y el renglón 5. Cada celda puede contener
+un valor numérico, alfanumérico o una fórmula que represente una relación entre
+números de otras celdas.
+El primer programa de hoja
+de cálculo fue creado en
+1978 por Dan Bricklin, estuEJBOUFFO)BSWBSE
+ZQPS#PC
+Frankston, estudiante en el
+mit, y se llamó VisiCalc, el
+cual corría en la computadora Apple II.
+El puntero de la celda es un rectángulo oscuro que destaca la celda en la que se está
+trabajando. Esta celda recibe el nombre de celda activa. Al hacer clic con el ratón en
+una celda determinada, ésta se convierte en la celda activa. En la figura 5.5, la celda
+E4 es la celda activa.
+Interés simple y descuento simple

@@ -1,0 +1,47 @@
+314 Administración de proyectos
+Proceso
+A partir de los elementos trabajados en el Enunciado del alcance, se busca
+desglosar un problema complejo —el proyecto— en tareas sencillas para
+mejor entenderlo y controlarlo, y a continuación poder estimar con precisión tiempos y costos. En el primer nivel del gráfi co situamos el entregable (o
+producto) mayor del proyecto, o su nombre; en el segundo nivel colocamos
+los subentregables del proyecto, y de inmediato, en los subsiguientes niveles,
+las tareas necesarias para lograrlos. Así podemos seguir desglosando hasta
+considerar que tenemos un buen control y entendimiento del proyecto. Se
+acostumbra desglosar de arriba hacia abajo y de izquierda a derecha, aunque
+eso no implica necesariamente que ese sea el orden de su ejecución.
+Se deben integrar coherentemente en el EDT las tareas que respondan a los
+aspectos de desarrollo del proyecto y del logro de negocios buscado en la
+empresa.
+Conviene estructurar el proyecto por etapas para darle seguimiento de
+forma conveniente y por partes.
+Preguntas guía. El nivel de desglose de las tareas, ¿permite —al más bajo nivel—
+entender la tarea a quien la va a realizar? ¿Las entradas y salidas de cada tarea
+han sido cuantifi cadas? ¿La EDT permite identifi car el grado de avance? Las
+tareas de más riesgo, consideradas críticas para el éxito del proyecto, ¿han sido
+más detalladas? La duración de la tarea, ¿es menor a tres ciclos de revisión?
+¿Se identifi ca una persona responsable por cada tarea o grupo de tareas? ¿Se
+incluyeron tareas de inducción y capacitación a los integrantes del equipo?
+¿Se pensó en verifi car el planteamiento de solución específi co propuesto por el
+director antes de aplicarlo? Al terminar cada etapa de la ejecución del proyecto, ¿se incluyeron tareas de retroalimentación, corrección, refl exión del equipo
+de trabajo? Todo lo anterior debe dar por resultado que el presupuesto y el
+cronograma sean manejables al momento de la ejecución del proyecto.
+•
+•
+•
+•
+Errores comunes al desarrollar la EDT
+Se confunde con un diagrama de flujos, creyendo que las tareas son secuenciadas de un nivel al otro.
+Se cree que puede haber ciclos de repetición de tareas en la gráfica, siendo
+que toda tarea a ejecutar debe quedar representada gráficamente.
+Se grafican y confunden tareas y entregables indistintamente en los diversos
+niveles de la EDT.
+Los entregables se nombran como tareas, y viceversa.
+La EDT no refleja la metodología definida en el Enunciado del alcance; por
+ejemplo, si implica iteraciones o incrementos, éstos no están reflejados en el
+gráfico mediante tareas repetidas.
+Para lograr una mayor eficiencia en el trabajo, podemos auxiliarnos de la
+herramienta de software WBS Chart Pro, que permite luego exportar el archivo
+correspondiente al MS Project para trabajar el cronograma.
+Salida
+•
+EDT

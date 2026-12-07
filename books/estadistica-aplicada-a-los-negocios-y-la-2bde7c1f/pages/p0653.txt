@@ -1,0 +1,65 @@
+CAPÍTULO 16 Series de tiempo y proyección
+(1)
+(2)
+(3)
+Índice
+Ventas
+Año
+Trimestre
+Ventas
+estacional
+desestacionalizadas
+Invierno
+7.1
+0.765
+9.28
+Primavera
+5.7
+0.575
+9.91
+Verano
+11.1
+1.141
+9.73
+Otoño
+14.5
+1.519
+9.55
+Invierno
+8.0
+0.765
+10.46
+Primavera
+6.2
+0.575
+10.79
+Verano
+11.4
+1.141
+9.99
+Otoño
+14.9
+1.519
+9.81
+Para eliminar el efecto de la variación estacional, la cantidad de ventas en cada trimestre
+(con los efectos de tendencia, cíclicos, irregulares y estacionales) se divide entre el índice estacional de ese trimestre, es decir, TSCI/S. Por ejemplo, las ventas reales del primer trimestre de
+2004 fueron de $6.7 millones. El índice estacional del trimestre de invierno es 76.5%, con los
+resultados de MegaStat de la página 626. El índice de 76.5 indica que las ventas del primer
+trimestre están habitualmente 23.5% debajo del promedio de un trimestre típico. Al dividir las
+ventas reales de $6.7 millones entre 76.5, y multiplicar el resultado por 100, se obtienen las
+ventas desestacionalizadas, es decir, se elimina el efecto estacional sobre las ventas, del primer trimestre de 2004. Éste es $8 758 170, determinado mediante ($6 700 000/76.5)100.
+Continúe este proceso con los demás trimestres en la columna 3 de la tabla 16-9, con los
+resultados reportados en millones de dólares. Como ha eliminado (cancelado) el componente
+estacional de las ventas trimestrales, la cifra de las ventas desestacionalizadas sólo contiene
+los componentes de tendencia (T), cíclica (C) e irregular (I). Al analizar las ventas desestacionalizadas en la columna 3 de la tabla 16-9, observe que las ventas de juguetes mostraron un
+aumento moderado durante el periodo de seis años. En la gráfica 16-9 aparecen tanto las ventas reales como las desestacionalizadas. Es claro que eliminar el factor estacional permite
+enfocarse en la tendencia general de largo plazo de las ventas. También puede determinar la
+ecuación de regresión de los datos de la tendencia y con ella proyectar ventas futuras.
+GRÁFICA 16-9 Ventas reales y desestacionalizadas de Toys International, 2004 a 2009
+Uso de datos desestacionalizados para proyección
+El procedimiento para identificar la tendencia y los ajustes estacionales se combina para producir proyecciones estacionalmente ajustadas. Para identificar la tendencia, determine la
+ecuación de la tendencia de mínimos cuadrados en los datos históricos desestacionalizados.
+Luego proyecte esta tendencia en periodos futuros, y después ajuste las tendencias de los
+valores para calcular los factores estacionales. El siguiente ejemplo lo aclara.
+OA8 Calcular proyecciones
+estacionalmente ajustadas.

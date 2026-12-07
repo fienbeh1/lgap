@@ -1,0 +1,41 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+20.1 Introducción
+Al inicio de la década de 1950 se desarrolló una rama de la estadística denominada teoría
+estadística de decisiones, que se apoya en la probabilidad. Como su nombre lo indica, se
+enfoca en el proceso de toma de decisiones, e incluye de manera explícita los pagos monetarios que pueden resultar. En contraste, la estadística clásica se enfoca en estimar un parámetro, como la media de la población, determinar un intervalo de confianza o realizar una
+prueba de hipótesis. La estadística clásica no aborda las consecuencias financieras.
+La teoría de las decisiones estadísticas se relaciona con determinar, a partir de un conjunto de alternativas posibles, cuál es la decisión óptima ante un conjunto particular de condiciones. Considere los siguientes ejemplos de problemas de la teoría de toma de decisiones.
+• Ford Motor Company debe decidir si compra las cerraduras ensambladas para las puertas de la camioneta Ford F-150 Harley-Davidson modelo 2010 o fabricar y ensamblar las
+cerraduras en su planta en Sandusky, Ohio.
+Si las ventas de la camioneta continúan en
+aumento, sería más rentable fabricar y
+ensamblar las partes. Pero si se estabilizan
+o declinan, sería más rentable comprarlas
+para colocarlas en las puertas ensambladas. ¿Debe Ford fabricar o comprar las
+cerraduras?
+•
+Banana Republic desarrolló una línea nueva
+de chamarras muy populares en las regiones de clima frío del país. Le gustaría comprar tiempo de televisión comercial durante
+la final de basquetbol de la NCAA. Si los dos equipos que jueguen la final son de áreas
+cálidas del país, estima que sólo una proporción pequeña de los televidentes estará interesada en las chamarras. Sin embargo, un juego entre dos equipos de regiones con clima
+frío llegaría a una proporción grande de televidentes que usan chamarras. ¿Debe comprar
+tiempo de televisión comercial?
+• General Electric considera tres opciones respecto de los precios de refrigeradores para el
+próximo año. GE puede 1) aumentarlos 5%, 2) incrementarlos 2.5% o 3) dejar los mismos
+precios. La decisión final tendrá como base las estimaciones de venta y el conocimiento
+que GE tenga de lo que pueden hacer otros fabricantes de refrigeradores.
+En cada uno de estos casos, la decisión se caracteriza por las distintas opciones y los
+diversos factores que no están bajo control de quien toma las decisiones. Por ejemplo, Banana
+Republic no tiene control sobre los equipos que llegarán a la final del campeonato de basquetbol de la NCAA. Estos casos caracterizan la naturaleza de la toma de decisiones. Es posible
+hacer una lista de las opciones, determinar sucesos futuros posibles e incluso establecer probabilidades, pero las decisiones se toman ante la incertidumbre.
+20.2 Elementos de una decisión
+Existen tres elementos que se deben considerar para tomar cualquier decisión: 1) las opciones disponibles; 2) los estados de la naturaleza, que no están bajo el control de quien toma la
+decisión, y 3) los pagos. Estos conceptos se explican en los siguientes párrafos.
+OA1 Identificar y aplicar los
+tres componentes de una
+decisión.
+Las opciones, o acciones, son las posibilidades de quien toma las decisiones. Ford
+puede tomar la decisión de fabricar y ensamblar las cerraduras para puertas en su planta en
+Sandusky o comprarlas. Para simplificar la presentación, suponga que quien toma las decisiones selecciona un pequeño número de resultados. Sin embargo, con ayuda de las computadoras, las opciones de decisión se amplían a una gran cantidad de posibilidades.
+Los estados de la naturaleza son los sucesos futuros incontrolables. El estado de la
+naturaleza en realidad sucede fuera del control de quien toma la decisión. Ford no sabe si

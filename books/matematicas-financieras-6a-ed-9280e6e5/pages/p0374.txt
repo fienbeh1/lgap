@@ -1,0 +1,39 @@
+sobre saldos insolutos conocida, en el método de la amortización constante, es:
+(
+)
+=
++
+i
+i n
+g
+(8.3)
+n
+Donde ig es la tasa de interés global por período, i es la tasa de interés por
+período sobre el saldo insoluto y n es el número de períodos.
+3. Utilice la ecuación (8.3) para calcular la tasa de interés global anual equivalente a la tasa del 20% anual sobre saldos insolutos utilizada en el ejercicio especial número 1.
+4. Utilice la fórmula (8.3) para decidir qué es más conveniente al comprar a
+crédito una motocicleta: adquirirla con un interés global del 7.85% anual
+o con el 17.4% anual sobre saldos insolutos. La motocicleta se pagaría en
+36 pagos mensuales en ambos casos.
+5. Durante el mes de julio, un distribuidor de automóviles estuvo ofreciendo
+un determinado modelo con el 30% de enganche y el saldo para pagar en
+48 mensualidades y una tasa de interés global del 9.84%. Si el automóvil
+cuesta $378 450 de contado, calcule la tasa de interés simple anual equivalente sobre saldos insolutos.
+Uso de Excel
+Ejemplo 1
+Una tienda departamental publicó el siguiente anuncio:
+Deshágase de su viejo televisor y adquiera
+la nueva pantalla de 60”
+r -F PGSFDFNPT FM OVFWP UFMFWJTPS DPO QBOUBMMB led Smart, modelo View
+Bright
+r 1SFDJPEFDPOUBEP
+r y%FTFBDPNQSBSMBBDSÊEJUP
+− Llévesela sin enganche, en 13 abonos mensuales.
+− Tasa de interés: 28.2% anual sobre saldos insolutos.
+Utilice la hoja de cálculo Excel y elabore la tabla de amortización.
+Solución
+En las celdas A4, B4 y C4 se escriben el capital, la tasa de interés y el número de meses, respectivamente. En la celda D4 se inserta la fórmula
+A4/C4
+la cual proporciona la cantidad mensual que amortiza al capital. Vea la figura 8.1. Las
+celdas A4 y D4 están en formato de moneda y la celda B4 en formato de porcentaje.
+Amortización y fondos de amortización

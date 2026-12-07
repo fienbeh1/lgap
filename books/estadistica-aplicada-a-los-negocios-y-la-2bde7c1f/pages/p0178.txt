@@ -1,0 +1,61 @@
+5.4 Algunas reglas para calcular probabilidades
+c) ¿Cuál es la probabilidad de que un conductor haya cometido dos violaciones al límite de velocidad?
+d ) ¿Qué concepto de probabilidad se ilustra?
+9. Los clientes del Bank of America seleccionan su propio número de identificación personal de tres
+dígitos (NIP), para emplearlo en los cajeros automáticos.
+a) Considere esto un experimento y haga una lista de cuatro posibles resultados.
+b) ¿Cuál es la probabilidad de que el señor Jones y la señora Smith seleccionen el mismo NIP?
+c) ¿Qué concepto de probabilidad utilizó en la respuesta b)?
+10. Un inversionista compra 100 acciones de AT&T y registra los cambios de precio diariamente.
+a) Elabore una lista de los posibles eventos de este experimento.
+b) Calcule la probabilidad de cada evento descrito en el inciso a).
+c) ¿Qué concepto de probabilidad utilizó en b)?
+5.4 Algunas reglas para calcular probabilidades
+Ahora, una vez definida la probabilidad y descrito sus diferentes enfoques, cabe atender al
+cálculo de la probabilidad de dos o más eventos aplicando las reglas de la adición y la multiplicación.
+Reglas de la adición
+Existen dos reglas de la adición: la regla especial de la adición y la regla general de la adición.
+Primero la regla especial de la adición.
+Regla especial de la adición
+Para aplicar la regla especial de la adición, los eventos
+deben ser mutuamente excluyentes. Recuerde que mutuamente excluyentes significa que
+cuando un evento ocurre, ninguno de los demás eventos puede ocurrir al mismo tiempo. Un
+ejemplo de eventos mutuamente excluyentes en el experimento del lanzamiento del dado son
+los eventos “un número 4 o mayor” y “un número 2 o menor”. Si el resultado se encuentra en
+el primer grupo {4, 5 y 6}, entonces no puede estar en el segundo grupo {1 y 2}. Otro ejemplo
+consiste en que un producto proveniente de la línea de montaje no puede estar defectuoso y
+en buen estado al mismo tiempo.
+OA3 Calcular probabilidades mediante las reglas de la
+adición.
+Si dos eventos A y B son mutuamente excluyentes, la regla especial de la adición establece que la probabilidad de que ocurra uno u otro es igual a la suma de sus probabilidades.
+Esta regla se expresa mediante la siguiente fórmula:
+P(A o B)  P(A)  P(B)
+(5-2)
+En el caso de los tres eventos mutuamente excluyentes designados A, B y C, la regla se
+expresa de la siguiente manera:
+P(A o B o C)  P(A)  P(B)  P(C)
+Un ejemplo ayudará a entender los detalles.
+Ejemplo
+Una máquina automática llena bolsas de plástico con una combinación de frijoles, brócoli y
+otras verduras. La mayoría de las bolsas contiene el peso correcto, aunque, como consecuencia de la variación del tamaño del frijol y de otras verduras, un paquete
+podría pesar menos o más. Una revisión de 4 000 paquetes que se llenaron el mes pasado arrojó los siguientes datos:
+Número de
+Probabilidad de
+Peso
+Evento
+paquetes
+que ocurra el evento
+d
+4 000
+Menos peso
+A
+.025
+Peso satisfactorio
+B
+3 600
+.900
+Más peso
+C
+.075
+4 000
+1.000

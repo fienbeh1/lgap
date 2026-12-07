@@ -1,0 +1,58 @@
+Evaluación de las suposiciones
+Independencia
+Al evaluar la suposición de independencia de los errores, se tienen que graficar los residuos en el
+mismo orden en que se recolectaron los datos; sin embargo, cuando esto se realiza durante diferentes periodos (t, t 1 1, t 1 2, ...), los residuos en ocasiones pueden mostrar un efecto de autocorrelación entre las observaciones consecutivas, en cuyo caso puede existir una relación entre residuos consecutivos.
+Si se presenta este caso de relación, será aparente en la gráfica de residuos contra el tiempo en
+que se recolectaron los datos; lo anterior contraviene la suposición de independencia.
+La autocorrelación se puede probar con el estadístico de Durbin-Watson, y el objetivo de usar
+este estadístico es medir la correlación que existe entre cada residuo y el residuo para el periodo
+inmediatamente anterior al periodo de interés. Para conocer el valor de correlación se emplea la
+ecuación (9.20):
+donde:
+ei 5 residuo en el periodo i.
+n
+n
+∑
+(
+)
+e
+e
+i
+i
+i
+n
+(9.20)
+D
+∑
+e
+i
+i
+5 suma del segundo valor al n-ésimo valor del cuadrado de la diferencia entre
+∑
+(
+)
+e
+e
+i
+i
+i
+dos residuos sucesivos.
+n
+∑
+5 suma de los residuos al cuadrado.
+ei
+i
+Del cálculo del estadístico pueden obtenerse tres posibles resultados:
+1. Si los residuos sucesivos están autocorrelacionados positivamente, el estadístico de DurbinWatson se acercará al valor de cero.
+2. Si los residuos no se correlacionan, el estadístico de Durbin-Watson se aproximará al valor de
+dos.
+3. Si se encontrara una correlación negativa, el estadístico de Durbin-Watson será mayor de dos
+y podría alcanzar el valor de cuatro.
+Cuando los datos se recolectan durante el mismo periodo, no es necesario evaluar la suposición de independencia.
+Normalidad
+Es posible evaluar la suposición de normalidad a partir de los errores agrupados de los residuos
+dentro de una distribución de frecuencias y presentarlos mediante un histograma.
+También es posible evaluar la suposición de normalidad al comparar los valores reales contra
+los valores teóricos de los residuos y construir una gráfica de distribución normal, una gráfica de
+caja y bigote para los residuos o un diagrama de tallo.
+Cuando el tamaño de la muestra es pequeña, resulta difícil evaluar la suposición de normalidad con las gráficas mencionadas (figura 9.33).

@@ -1,0 +1,23 @@
+6.5 Distribución de probabilidad binomial
+este caso un éxito consiste en que un avión llegue tarde. Como no hay demoras en las llegadas, x  0.
+P(0)  nCx()x(1  )n  x
+ 5C0(.20)0(1  .20)5  0  (1)(1)(.3277)  .3277
+La probabilidad de que exactamente uno de los cinco vuelos llegue tarde hoy es de 0.4096,
+que se calcula de la siguiente manera:
+P(1)  nCx()x(1  )nx
+ 5C1(.20)1(1  .20)51  (5)(.20)(.4096)  .4096
+La distribución de probabilidad binomial completa con   0.20 y n  5 aparece en la siguiente gráfica de barras. Observe que la probabilidad de que exactamente 3 vuelos lleguen
+tarde es de 0.0512, y, del diagrama de barras, que la distribución del número de llegadas
+demoradas tiene un sesgo positivo.
+Distribución de probabilidad del número de vuelos retrasados
+Probabilidad
+Número de vuelos retrasados
+La media () y la varianza (2) de una distribución binomial se calculan con la siguiente fórmula, fácil y rápida:
+(6-4)
+  n
+(6-5)
+2  n(1  )
+Por ejemplo, respecto del número de vuelos retrasados, recuerde que   0.20 y n  5.
+Por lo tanto:
+  n  (5)(.20)  1.0
+2  n(1  )  5(.20)(1  .20)  .80

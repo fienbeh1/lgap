@@ -1,0 +1,59 @@
+Usted está interesado en adquirir el automóvil a crédito y desea saber cuál
+será el valor de los pagos mensuales, así como la cantidad total de interés que
+pagaría. Utilizando la hoja de cálculo Excel, responda las preguntas anteriores y
+elabore la tabla de amortización.
+3. Elabore la tabla de amortización del ejercicio anterior mostrando la columna del
+iva de los intereses y la del pago total, incluyendo el iva.
+8.4 Fondos de amortización
+Un fondo de amortización es un fondo de inversión que permite lograr un determinado monto en un plazo definido y que será destinado para cumplir con una obligación
+futura. El fondo de amortización se constituye mediante depósitos periódicos de cantidades generalmente iguales, realizados a una cuenta que gana intereses.
+En finanzas, la palabra fondo
+se refiere a una cantidad de
+dinero destinada a un fin.
+Los fondos de amortización se establecen con diversos fines; por ejemplo:
+r pagar una deuda que vence en fecha futura,
+r comprar equipo nuevo que sustituya al depreciado u obsoleto.
+r pagar la educación universitaria de un hijo y
+r para la compra de un automóvil, etcétera.
+Si bien los fondos de amortización y la amortización de deudas se utilizan a fin de
+pagar una obligación, existe una clara diferencia entre ellos: los pagos periódicos de una
+amortización se destinan a liquidar una deuda que ya se tiene, mientras que los depósitos periódicos hechos a un fondo de amortización tienen como objetivo la acumulación
+a fin de liquidar una deuda futura.
+Por lo general, los montos que se obtienen de un fondo de amortización se calculan
+mediante las fórmulas del monto de una anualidad, vencida o anticipada.
+Ejemplo 8.16
+La vida útil de un equipo industrial que acaba de ser adquirido por una empresa es de
+5 años. A fin de reemplazarlo al final de este tiempo, la compañía establece un fondo
+de amortización efectuando depósitos anuales vencidos en una cuenta bancaria que
+paga el 9.6% anual. Si se estima que el equipo costará $1 442 740, calcule el valor del
+depósito anual.
+Solución
+Se trata de hallar el pago periódico de una anualidad vencida cuyo monto será de $1 442 740
+al final de 5 años y cuya tasa de interés es del 9.6% anual capitalizable cada año.
+(1 442 740) 0.096
+(1
+0.096)
+$238 206.86
+n
+(
+)
+=
++
+−
+=
+A
+F i
+=
+i
+(1
+)
++
+−
+⎡⎣⎢
+⎤⎦⎥
+El fondo de amortización se constituye depositando $238 206.86 al final de cada
+año, durante 5 años.
+■
+Una tabla de capitalización, llamada también tabla de fondo de amortización, muestra
+la forma en que se acumula el dinero, período tras período, en un fondo de amortización.
+Matemáticas financieras

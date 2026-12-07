@@ -1,0 +1,86 @@
+Capítulo 9 Inventarios
+Aunque la compra inicial de mercancías se registre a su precio de costo, existen varios métodos
+mediante los cuales, al terminar el periodo contable, el contador puede valorar las mercancías no vendidas. La selección del método es importante porque el valor del inventario fi nal afecta el costo de las
+mercancías vendidas y la utilidad neta que aparecen en el estado de resultados, así como el inventario
+fi nal que se presenta como un activo en el balance general.
+Como ya se mencionó, son cuatro los métodos que se utilizan para valuar los inventarios fi nales:
+costos identifi cados ; primeras entradas, primeras salidas (PEPS ); últimas entradas, primeras salidas
+(UEPS ), y promedio ponderado . Todos se estudian a continuación, aunque la norma internacional de
+contabilidad núm. 2 no permite el uso de la fórmula últimas entradas, primeras salidas en la medición
+del costo de los inventarios; aquí se reseñará ese método (al igual que los otros tres), pero sólo con
+propósitos de ilustración.
+Costos identifi cados
+El método de costos identifi cados para valuar inventarios requiere que se lleve un registro detallado de
+la información relacionada con cada operación de compra, para identifi car las facturas específi cas a que
+corresponden las mercancías disponibles, al fi nal del periodo. A cada compra se le asigna un número
+especial, o a los productos de un pedido específi co se le pone una tarjeta, de modo que en el momento
+de la venta sea posible determinar la factura a la que corresponde el artículo vendido. De esta forma
+se conoce a qué facturas corresponden las mercancías disponibles y se calcula el costo real con base
+en dichas facturas. El método de costos identifi cados es el más útil para las compañías que compran
+productos que se identifi can con facilidad mediante un número especial de serie o modelo, o bien para
+compañías que manejan un número limitado de mercancías.
+Este método no es práctico para grandes organizaciones que compren cantidades importantes de
+mercancías durante el periodo contable, debido al trabajo y alto costo que representa identifi carlas y
+llevar los registros de costos, a pesar de que se obtiene una medida exacta del costo de las mercancías
+vendidas en el periodo contable.
+Por ejemplo, Harinera La Providencia, S. A., aplica el método de costos identifi cados para valorar
+el inventario fi nal; durante el primer año de operaciones se hicieron las siguientes compras de costales
+de harina:
+Fecha
+de compra
+Cantidad
+Precio
+por unidad
+Costo total
+Fecha
+de la venta
+Cantidad
+6 de enero
+50 costales
+$100
+$5 000
+10 de enero
+25 costales
+20 de marzo
+100 costales
+10 500
+25 de marzo
+120 costales
+29 de abril
+150 costales
+16 500
+5 de mayo
+145 costales
+26 de octubre
+200 costales
+23 000
+31 de octubre
+195 costales
+7 de noviembre
+75 costales
+9 000
+9 de noviembre
+50 costales
+Total
+575 costales
+$64 000
+535 costales
+En el transcurso del año se vendieron 535 costales de harina; al terminar el año quedaban en existencia 40 costales, de éstos, el encargado del almacén, mediante sus registros, reportó que quedaron 10
+costales de la compra del 7 de noviembre y los otros 30 son de la compra del 26 de octubre. El costo del
+inventario fi nal por el método de costos identifi cados se calcula de la siguiente forma:
+30 costales a $115 cada uno = $3 450
+10 costales a $120 cada uno = 1 200
+40 costales
+$4 650 Costo de inventario fi nal según el método de la factura específi ca
+El costo de ventas sería:
+50 costales a $100 cada uno =
+$5 000
+100 costales a $105 cada uno =
+10 500
+150 costales a $110 cada uno =
+16 500
+170 costales a $115 cada uno =
+19 550
+65 costales a $120 cada uno = 7 800
+535 costales
+= $59 350 Costo de ventas según el método de factura específi ca

@@ -1,0 +1,84 @@
+Costos a largo plazo
+FIGURA 11.7
+Costos a corto plazo de cuatro plantas diferentes
+Costo medio (dólares por camisa)
+La figura muestra las curvas
+de costo total medio a corto
+plazo para cuatro diferentes
+cantidades de capital en Camisas Don Carlos. La empresa
+puede producir 13 camisas
+diarias con 1 máquina de
+coser en CTM1 o con 3 máquinas de coser en CTM3 a un
+costo medio de 7.69 dólares
+por camisa. Puede producir
+el mismo número de camisas
+utilizando 2 máquinas de coser en CTM2 a 6.80 dólares
+por camisa, o 4 máquinas
+en CTM4 a 9.50 dólares
+por camisa.
+12.00
+10.00
+CTM1
+CTM2
+CTM3
+CTM4
+9.50
+8.00
+7.69
+6.80
+6.00
+Si la empresa produce
+13 camisas por día, el método de producción de menor
+costo, el método a largo plazo,
+es con 2 máquinas, en CTM2.
+Producción (camisas por día)
+animación
+1. Todas las curvas CTM a corto plazo tienen forma
+de U.
+2. Para cada curva CTM a corto plazo, cuanto más
+grande sea la planta, mayor será la producción a la
+que el costo total medio se encuentre al mínimo.
+es de 7.69 dólares por camisa. Con 2 máquinas, en CTM2,
+el costo total medio es de 6.80 dólares por camisa.
+Con 3 máquinas, en CTM3, el costo total medio es de
+7.69 dólares por camisa, el mismo que con una máquina.
+Por último, con 4 máquinas, en CTM4, el costo total
+medio es de 9.50 dólares por camisa.
+El tamaño de planta económicamente eficiente para
+generar una producción determinada es aquel cuyo
+costo total medio es el más bajo. En el caso de Camisas
+Don Carlos, la planta económicamente eficiente que
+debe utilizar para producir 13 camisas diarias es la que
+cuenta con 2 máquinas.
+Todas las curvas de costo total medio a corto plazo
+tienen forma de U porque, a medida que la cantidad de
+trabajo aumenta, su producto marginal se incrementa al
+principio para después disminuir. Este patrón del producto marginal del trabajo, que examinamos en detalle
+para la planta con una máquina de coser en las páginas
+254-255, ocurre en todos los tamaños de planta.
+El costo total medio mínimo para una planta más
+grande ocurre a un mayor nivel de producción que en
+el caso de una planta más pequeña; esto se debe a que
+la planta más grande tiene un costo fijo total mayor y,
+por lo tanto, un costo fijo medio mayor para cualquier
+nivel determinado de producción.
+A largo plazo, Camisas Don Carlos elige el tamaño
+de planta que minimiza su costo total medio. Cuando
+una empresa está generando una producción determinada al menor costo posible, se encuentra operando en
+su curva de costo medio a largo plazo.
+La curva de costo medio a largo plazo es la relación entre el costo total medio más bajo posible y la producción
+cuando varían tanto el tamaño de la planta como la cantidad de trabajo.
+Sobre cuál de las curvas de costo total medio a corto
+plazo opera una empresa depende del tamaño de su planta. No obstante, a largo plazo, la empresa elige el tamaño
+de su planta y esta elección depende de la producción
+que planea generar al costo total medio más bajo.
+La curva de costo medio a largo plazo es una curva
+de planeación. Indica a la empresa el tamaño de planta
+y la cantidad de trabajo que debe usar en cada cantidad
+de producción para minimizar el costo medio. Una vez
+que se ha elegido el tamaño de la planta, la empresa
+opera en las curvas de costo a corto plazo que corresponden a ese tamaño de planta.
+Para comprender por qué, suponga que Camisas
+Don Carlos planea producir 13 camisas diarias. Con una
+máquina, la curva de costo total medio es CTM1 en la
+figura 11.7, y el costo total medio de 13 camisas diarias

@@ -1,0 +1,43 @@
+máximas cantidades producidas con
+las
+diferentes
+combinaciones
+de
+factores productivos. Estos factores
+productivos
+son:
+capital,
+trabajo,
+Tabla 2.1 Producción del bien (X)
+tecnología,
+tierra,
+capacidad
+de
+gestión, etc.
+K
+L
+Para el análisis, se parte del
+modelo de mercado de factores en
+donde se produce y se ofrece factores
+productivos que son utilizados por las
+empresas
+para
+producir
+nuevos
+productos o servicios. Que en este
+caso, partimos del supuesto que estas
+unidades
+productivas
+utilizan
+solamente dos factores productivos
+para producir los bienes, estos factores
+serán:
+capital
+(K)
+y
+trabajo
+(L);
+entonces la función de producción del
+bien (X) se expresará de la siguiente
+manera:
+X = f (K, L)

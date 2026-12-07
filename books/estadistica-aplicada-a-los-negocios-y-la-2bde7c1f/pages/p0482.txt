@@ -1,0 +1,52 @@
+Problemas
+Problemas
+En los problemas 1 a 8, establezca: a) las hipótesis nula y alternativa, b) la regla de decisión y c) la decisión respecto de la hipótesis nula, d) interprete el resultado.
+1. Se calibra una máquina para fabricar pelotas de tenis de modo que el rebote medio sea de 36 pulgadas cuando la pelota se deje caer desde una plataforma con una cierta altura. El supervisor sospecha que el rebote medio cambió y es menor que 36 pulgadas. Para comprobarlo, se dejaron
+caer 42 pelotas desde la plataforma y la altura media del rebote fue de 35.5 pulgadas, con una
+desviación estándar de 0.9 pulgadas. A un nivel de significancia de 0.05, ¿puede el supervisor concluir que la altura del rebote medio es menor que 36 pulgadas?
+2. Una investigación del First Bank of Illinois reveló que 8% de sus clientes espera más de cinco
+minutos para hacer sus transacciones bancarias cuando no utiliza la ventanilla de autoservicio. La
+gerencia considera que esta demora es razonable y no pondrá más cajeros a menos que la proporción sea mayor a 8%. El gerente de la sucursal en la Litchfield Branch considera que, en su
+sucursal, la espera es mayor que la estándar, por lo cual solicitó cajeros de medio tiempo. Para
+respaldar su petición determinó que, en una muestra de 100 clientes, 10 esperaron más de cinco
+minutos. Con un nivel de significancia de 0.01, ¿es razonable concluir que más del 8% de los clientes esperó más de cinco minutos?
+3. Se suponía que los trabajadores de construcción de caminos no realizan un trabajo productivo
+durante un promedio de 20 minutos de cada hora. Algunos afirmaban que el tiempo no productivo era aún mayor. Se realizó un estudio en un emplazamiento de construcción, con un cronómetro y otras formas de verificación de hábitos de trabajo. Una verificación aleatoria de los trabajadores reveló los tiempos no productivos siguientes, en minutos, durante un periodo de una
+hora (sin incluir los descansos programados):
+A un nivel de significancia de 0.05, ¿es razonable concluir que el tiempo no productivo medio es
+mayor a 20 minutos?
+4. Se va ha realizar una prueba que implica medir el poder de soporte medio de dos pegamentos
+para plástico. Primero se recubrió el extremo de un gancho pequeño con pegamento Epox y se
+sujetó a una hoja de plástico. Cuando se secó, se agregó peso al gancho hasta que se separó de
+la hoja de plástico. Se registró el peso. Este procedimiento se repitió hasta que se probaron 12
+ganchos. Se siguió el mismo procedimiento con el pegamento Holdtite, pero sólo se emplearon
+10 ganchos. Los resultados de las muestras, en libras, fueron:
+Epox
+Holdtite
+Media muestral
+Desviación estándar muestral
+Tamaño muestral
+A un nivel de significancia de 0.01, ¿hay alguna diferencia entre el poder de soporte medio del
+pegamento Epox y el del pegamento Holdtite?
+5. Pittsburgh Paints desea probar un aditivo formulado para aumentar la vida de las pinturas empleadas en condiciones calurosas y áridas del sureste de Estados Unidos. Se pintó la parte superior
+de una pieza de madera con la pintura normal, y en la parte inferior se usó pintura con el aditivo.
+Se siguió el mismo procedimiento con un total de 10 piezas. Después se sometió cada pieza a una
+luz brillante. Los datos, el número de horas que duró la pintura de cada pieza antes de desvanecerse más allá de un cierto punto, son:
+Número de horas por muestra
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+Sin aditivo
+Con aditivo
+Con el nivel de significancia de 0.05, determine si el aditivo es eficaz para prolongar la vida de la
+pintura.
+6. Un distribuidor de refresco de cola de Búfalo, en el estado de Nueva York, ofrece una oferta especial en empaques de 12 unidades, y se pregunta en qué parte de las tiendas de comestibles se
+debe colocar el refresco para captar más la atención. ¿Se deberá colocar cerca de la puerta de
+acceso, en la sección de refrescos, en las cajas registradoras, o cerca de la leche y otros produc-

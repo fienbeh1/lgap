@@ -1,0 +1,64 @@
+206 Administración de proyectos
+NOMBRE DEL PROYECTO: ELABORACIÓN DE BROCHURE DE PRODUCTO
+ELABORADO POR: LDCO
+FECHA: 2008-06-04
+Persona
+Jorge
+Perla
+Raúl
+Luz
+Gabriel
+Ana
+Francisco
+Requerimientos
+B
+R
+A
+P
+P
+Análisis
+B
+A
+P
+P
+Diseño
+B
+A
+R
+A
+I
+P, R
+Construcción de prototipo
+R
+B
+A
+P
+P, R
+Prueba de campo
+B, A
+P
+I
+A
+P, R
+P = Participante A = Responsable R = Revisor
+I = Suministro de información B = Aprobación
+4.5.7 Referencias a temas avanzados
+Guía de los fundamentos de la dirección de proyectos, PMI, cap. 9.
+Project Management Handbook of Checklists, Mark J. Hiltz y P. Enge, MarkCheck Publishing,
+Ontario, Canadá.
+The PMI Compendium of Project Management Practices, PMI, 2003.
+Principles of Project Management, PMI, 1997
+Human Resource Skills for the Project Manager, PMI.
+Managing the Project Team, vols. 1-3, PMI.
+Software Engineering Project Management (SEPM), Richard H. Thayer, IEEE, Computer Society,
+2a. ed.
+4.5.8 Referencias a páginas Web
+Listas de verifi cación en el área de proyectos: http://www.markcheck.com/products.html
+4.5.9 Desarrollo de su proyecto
+Los alumnos, bajo la dirección del maestro, deberán realizar el plan de los recursos humanos de su proyecto del curso. Éste incluirá el organigrama, matriz de roles y responsabilidades, y la matriz de competencias de los miembros del equipo de trabajo. Si el
+proyecto lo demanda por su duración prolongada o complejidad, el plan debe considerar
+las políticas y objetivos de administración de los recursos humanos; especifi car además
+cómo serán el contrato, la jornada de trabajo y el nivel salarial, y las fechas de entrada y
+salida del proyecto de cada miembro del equipo de trabajo.
+4.5.10 Autoevaluación del aprendizaje
+El alumno podrá darse cuenta de sus aprendizajes mediante las siguientes consideraciones en relación con su proyecto del curso.

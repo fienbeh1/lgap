@@ -1,0 +1,43 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+crítico y reflexivo cuyo propósito es descubrir e interpretar los hechos, fenómenos, características
+y relaciones de un determinado entorno de la realidad.
+En el análisis de correlación simple, se supone que el valor de una variable es conocido (variable independiente, regresora o explicatoria [X]). Este valor se emplea para predecir el valor de la
+otra variable (variable dependiente, pronosticada o explicada [Y]).
+Cuando existe relación entre dos variables X y Y, esta puede ser de dos tipos:
+a) Precisa y exacta o determinística.
+En donde el valor de la variable Y se determina de forma única por el valor especificado de
+la variable X.
+Este caso se utiliza mucho en las ciencias exactas (física y química, entre otras).
+b) Imprecisa e inexacta o estocástica.
+En este caso, muchos de los posibles valores de Y pueden estar asociados con cualquier
+valor de X. La representación gráfica de esta relación entre la variable independiente y la
+dependiente estará dada por una línea recta, llamada línea de regresión. Esta línea reducirá
+al mínimo los errores cometidos al utilizarse para estimar Y a partir de X.
+Este tipo de casos son muy usuales en las ciencias sociales.
+Análisis de correlación
+Las características y las relaciones entre variables y su grado de relación es el objetivo de estudio
+en este capítulo. Como punto de partida, es importante tener presente la definición de variable en
+estadística. Para obtener estadísticas se manejan conjuntos que poseen un determinado o indeterminado número de unidades (personas u objetos, entre otros).
+Las unidades de estudio tienen ciertas características (cualidad, rasgo, atributo o propiedad)
+que toman diferentes valores en cada persona, lugar o cosa, y que son susceptibles de una medición (estatura, peso, edad, ingreso mensual, producción en una empresa, entre otros).1
+En la vida cotidiana se encuentran diferentes tipos de correlaciones o relaciones entre dos (o
+más) variables, tales como la estatura de una persona y su peso corporal; la producción de una
+empresa depende del número de trabajadores que se tenga, la cantidad de materias primas con las
+que cuente, los canales de comercialización que tenga, el número de mercados en que participe,
+etcétera; los ingresos mensuales de un vendedor dependen del número de artículos que venda y de
+la publicidad de esos artículos; de la temperatura a la que se somete un gas dependerá la presión
+que ejerza sobre el recipiente que lo contenga, el material que constituye el recipiente, etc. De los
+ejemplos anteriores se puede deducir que la relación entre variables se clasifica en dos grupos: las
+relaciones directas y las relaciones inversas.
+La relación entre variables es directa si al aumentar el valor de una variable u otras variables
+(por ejemplo, x, x1, x2...), también aumenta el valor de otra variable (Y). En el caso de la relación
+inversa entre variables, al aumentar el valor de una variable u otras variables (x, x1, x2...), disminuye el valor de la otra variable (Y); por ejemplo:
+En una tienda departamental, a mayor número de artículos vendidos, mayores serán las comisiones de los vendedores.
+Cuando se instala mayor número de equipos anticontaminantes, el índice de contaminación es
+menor.
+A mayor número de horas de estudio de los alumnos, menor será el índice de reprobación.
+En una empresa, a menor ausentismo de los trabajadores, mayor será la productividad.
+Al realizar mayor número de pagos en efectivo, menor será el pago de intereses por adeudo.
+A mayor índice de desempleo de trabajadores indocumentados mexicanos en Estados Unidos,
+disminuirán las remesas que se envían a México.
+1 Pierdant A. y Rodríguez J. Elementos básicos de estadística para ciencias sociales, UAM-X, 2008, pp. 15 y 20.

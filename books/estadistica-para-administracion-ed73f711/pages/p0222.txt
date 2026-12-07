@@ -1,0 +1,42 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Datos
+n 5 50 hogares seleccionados
+p 5 0.70 de contar con servicio de internet
+q 5 0.30 de no contar con servicio de internet
+Solución
+Por tanto, m 5 50(0.70) 5 35 hogares en promedio en la zona cuentan con servicio de internet, con
+una desviación estándar de:
+50(0.70)(0.30)
+3.24 hogares.
+s5
+Una máquina empacadora produce 15% de paquetes defectuosos. Si se toma una muestra aleatoria de 45 paquetes, ¿cuál es la media y desviación estándar de esta distribución?
+EJEMPLO 12
+Datos
+n 5 45 paquetes
+p 5 0.15 de que el paquete sea defectuoso
+q 5 0.85 de que el paquete no tenga defectos
+Solución
+Por tanto, m 5 45(0.15) 5 6.75, siete paquetes defectuosos en promedio se obtendrían en la muestra, con una desviación estándar de:
+s 5
+45(0.15)(0.85) 5 2.4 paquetes defectuosos.
+Distribución de probabilidad hipergeométrica
+Una de las características de la distribución binomial es que la probabilidad de éxito debe ser la
+misma para cada ensayo sucesivo, lo que se debe a que se trata de un proceso en el que el número
+de ensayos es finito y con reemplazo de los elementos que forman el experimento. Por ejemplo, en
+un examen la probabilidad de que un individuo adivine la respuesta correcta para una pregunta
+con dos opciones, a y b, es 0.50.
+Sin embargo, en la práctica el muestreo se realiza sin reemplazo; es decir, los resultados no son
+independientes, y en cada nueva observación se obtendrá un nuevo valor de probabilidad. Por
+ejemplo, si se realiza un experimento en 10 individuos, la probabilidad de seleccionar un individuo
+por primera vez es de 1/10. Si se muestrea de nuevo sin reemplazo, solo quedan nueve individuos, por lo que la probabilidad de seleccionar un individuo en la segunda selección ahora es de
+1/9. Si se sigue muestreando sin reemplazo se observará que en cada selección la probabilidad será
+distinta. Por tanto, en estos casos no puede aplicarse una distribución de probabilidad binomial
+sino una distribución de probabilidad hipergeométrica.
+La distribución de probabilidad hipergeométrica surge al seleccionar una muestra sin reemplazo
+de una población finita conocida y que representa una proporción relativamente grande de la
+población, de tal forma que la probabilidad de éxito cambia de una selección a otra. Por lo anterior, la distribución hipergeométrica determina la probabilidad de tener un determinado número
+de éxitos en una muestra que se obtuvo de una población con un determinado número de éxitos.
+En resumen, puede establecerse que una distribución de probabilidad se puede manejar como
+una distribución de probabilidad hipergeométrica si:
+Se selecciona una muestra de una población finita sin reposición.
+El tamaño de la muestra n es mayor que 5% del tamaño de la población (N).

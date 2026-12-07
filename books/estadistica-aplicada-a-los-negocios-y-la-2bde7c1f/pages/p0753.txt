@@ -1,0 +1,57 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+En cada causa posible se encuentran causas derivadas que se deben identificar e investigar, las cuales son factores que quizás estén provocando el efecto particular. Se recopila la
+información concerniente al problema y con ella se completa el diagrama de esqueleto de pez.
+Se investiga cada causa y se eliminan las que no son importantes, hasta identificar la causa
+real.
+La gráfica 19-3 ilustra los detalles de un diagrama de esqueleto de pez. Suponga que
+hace poco un restaurante familiar, como los que se encuentran a lo largo de una autopista interestatal, recibió quejas de los clientes porque les servían la comida fría. Observe que cada
+causa derivada se enumera como suposición, y se deben investigar para encontrar el problema real sobre la comida fría. En un diagrama de esqueleto de pez no hay ponderación de las
+causas derivadas.
+Métodos
+Materiales
+Comida a la temperatura
+inicial correcta
+Comida calentada a la
+temperatura correcta
+El empaque aísla
+lo suficiente
+Comida bajo luces
+de calefacción
+Quejas
+de
+comida
+Termostato que trabaja
+de manera correcta
+Empleados operan
+el equipo correctamente
+fría
+Luces de calefacción
+a la temperatura correcta
+Meseros entregan la
+comida de manera rápida
+Equipamiento
+Personal
+GRÁFICA 19-3 Diagrama de esqueleto de pez para investigar quejas de comida fría en un restaurante
+Autoevaluación 19-1
+Rose Home, al sur de Chicago, es una institución de salud mental. Hace poco hubo quejas sobre
+las condiciones en ella. El administrador quiere utilizar un diagrama de Pareto para investigar la
+situación. Cuando se queja un paciente o familiar, se le pide llenar un formato. El siguiente es el
+resumen de los formatos de quejas de los últimos 12 meses.
+Queja
+Número
+Queja
+Número
+Nada que hacer
+Condiciones insalubres
+Atención deficiente
+del personal
+Mala calidad de los alimentos
+Error en los medicamentos
+Personal irrespetuoso
+Elabore un diagrama de Pareto. ¿Cuáles son las causas que el administrador debe resolver primero
+para lograr la mejora más significativa?
+Ejercicios
+1.
+Tom Sharkey es el propietario de Sharkey Chevy, Buick, GMC, Isuzu. A principios del año, Tom
+implementó un programa de opinión de los clientes a fin de determinar formas para mejorar el servicio. Una semana después de que se realizó el servicio, el asistente administrativo de Tom llama
+al cliente para averiguar si se efectuó de manera satisfactoria y cómo se puede mejorar. El siguiente es un resumen de las quejas de los primeros seis meses. Elabore un diagrama de Pareto.

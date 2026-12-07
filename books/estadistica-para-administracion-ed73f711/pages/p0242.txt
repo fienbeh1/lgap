@@ -1,0 +1,27 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Para el ejemplo anterior:
+Datos
+μ 5 12/60 minutos
+t 5 5 min
+La función queda definida como:
+5DISTR.EXP(5,12/60,1)
+P(X # 5) 5 0.6321
+En un día de trabajo normal, la supercomputadora de la universidad recibe un trabajo de proceso
+electrónico para una investigación de los diferentes institutos de investigación cada 1.5 minutos.
+Si los trabajos llegan aleatoriamente a lo largo del tiempo a una tasa esperada constante, entonces
+¿cuál es la probabilidad de que el tiempo de espera entre procesos se encuentre entre 1 y 4 minutos?
+EJEMPLO 5
+Datos
+m 5 1 proceso/1.5 minutos.
+t1 5 1 minuto.
+t2 5 4 minutos.
+Solución
+P(1 # X # 4) 5 (1 2 e2m(4)) 2 (1 2 e2m(1))
+P(1 # X # 4) 5 (1 2 e2(1/1.5) (4)) 2 (1 2 e2(1/1.5) (1))
+P(1 # X # 4) 5 0.9305 2 0.4866
+P(1 # X # 4) 5 0.4439
+La probabilidad de que un trabajo espere entre 1 y 4 minutos es de 0.4439 (44.4%).
+En la figura 5.3 se muestra la gráfica de la distribución de probabilidad exponencial, así como las
+soluciones de los ejemplos 4 y 5.
+F
+Figura 5.3 Distribución de probabilidad exponencial.

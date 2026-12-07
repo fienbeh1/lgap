@@ -1,0 +1,69 @@
+Error estándar de la estimación
+Error estándar de la estimación
+Los investigadores en estadística han desarrollado el método del error estándar de la estimación
+para medir la confiabilidad de la ecuación de regresión desarrollada, el cual se simboliza con Se,
+y se define como:
+n
+∑(
+)
+ˆ
+y
+y
+Se
+i
+(9.21)
+n
+donde:
+y 5 valores de la variable independiente.
+y 5 valores estimados con la ecuación de estimación que corresponde a cada valor de y.
+n 5 número de puntos utilizados para ajustar la línea de regresión.
+La ecuación (9.21) se divide entre n 2 2 y no entre n, debido a que se pierden dos grados de
+libertad al encontrar la línea de mejor ajuste, ya que se calculan dos parámetros (a y b).
+También se puede calcular el error estándar de la estimación con la siguiente expresión del
+método abreviado:
+n
+n
+n
+∑
+∑
+∑
+Y
+a
+Y
+b
+XY
+i
+i
+i
+i
+i
+Se
+i
+i
+(9.22)
+n
+La desviación estándar es similar al error estándar, porque ambos miden la dispersión:
+La primera mide la dispersión de un conjunto de datos con respecto a la media aritmética (X ),
+mientras que el error estándar de la estimación mide la variabilidad o dispersión de los datos
+alrededor de la línea de estimación o regresión o de mejor ajuste.
+Cabe recordar que la línea de mejor ajuste es más exacta como estimador cuando los datos
+puntuales caen más cerca de la línea (figura 9.35a) que cuando están más lejanos de la línea de
+mejor ajuste (figura 9.35b).
+a) Línea de mejor ajuste como estimador más exacto
+b) Línea de mejor ajuste como estimados menos exacto
+de la relación X y Y
+de la relación X y Y
+y
+y
+x
+x
+F Figura 9.35 Línea de mejor ajuste como estimador en la relación X y Y.
+Si se retoma el problema de la antigüedad de las patrullas de Los Cabos, Baja California Sur y los
+gastos anuales en reparación (pesos), el cálculo del error estándar de la estimación se realizará con
+la ecuación (9.21). El cuadro 9.17 muestra un resumen de los cálculos a los que se les ha agregado
+la columna de:
+∑(
+)
+2 ˆ
+y
+y

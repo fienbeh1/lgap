@@ -1,0 +1,41 @@
+CAPÍTULO 13 Regresión lineal y correlación
+número de llamadas de ventas que se realizó. Es claro que estos datos no forman una línea
+perfecta. En vez de eso, los datos se diseminan alrededor de la recta de regresión de mínimos
+cuadrados que mejor se ajusta, y habrá un error en las predicciones. En la próxima sección se
+utiliza el error estándar de estimación para proporcionar información más específica con respecto al error asociado con el empleo de la ecuación de regresión para hacer predicciones.
+Autoevaluación 13-5
+Consulte la autoevaluación 13-1, donde el propietario de la Haverty’s Furniture Company estudió la
+relación entre la cantidad que gastó en publicidad y los ingresos por ventas en un mes dado. La
+cantidad de ventas es la variable dependiente, y el gasto en publicidad es la variable independiente.
+a)
+Determine el error estándar de estimación.
+b)
+Determine el coeficiente de determinación.
+c)
+Interprete el coeficiente de determinación.
+Ejercicios
+(Quizás desee utilizar un paquete de software como Excel para realizar los cálculos.)
+25. Refiérase al ejercicio 5. Determine el error estándar de estimación y el coeficiente de determinación. Interprete el coeficiente de determinación.
+26. Remítase al ejercicio 6. Determine el error estándar de estimación y el coeficiente de determinación. Interprete el coeficiente de determinación.
+27. Refiérase al ejercicio 15. Determine el error estándar de estimación y el coeficiente de determinación. Interprete el coeficiente de determinación.
+28. Regrese al ejercicio 16. Determine el error estándar de estimación y el coeficiente de determinación. Interprete el coeficiente de determinación.
+Relaciones entre el coeficiente de correlación,
+el coeficiente de determinación y el error
+estándar de estimación
+En la sección 13-7 se analizó el error estándar de estimación, el cual mide la cercanía entre los
+valores reales y la recta de regresión. Cuando el error estándar es pequeño, las dos variables
+están muy relacionadas. En el cálculo del error estándar, el término clave es
+(Y  Yˆ )2
+Si el valor de este término es pequeño, el error estándar también lo será.
+El coeficiente de correlación mide la fuerza de la asociación lineal entre dos variables.
+Cuando los puntos del diagrama de dispersión aparecen cerca de la recta, se observa que el
+coeficiente de correlación tiende a ser grande. Todo ello indica que el error estándar de estimación y el coeficiente de correlación están inversamente relacionados. A medida que aumenta la fuerza de la relación lineal entre dos variables, aumenta el coeficiente de correlación y
+disminuye el error estándar de estimación.
+También se hizo notar que el cuadrado del coeficiente de correlación es el coeficiente
+de determinación, que mide el porcentaje de la variación de Y que se explica por la variación de X.
+Un medio conveniente para mostrar la relación entre estas tres medidas es una tabla
+ANOVA. Observe la porción resaltada en amarillo en la hoja de cálculo de la página 489. Esta
+tabla es similar al análisis de la tabla de la varianza que se desarrolló en el capítulo 12. En ese
+capítulo, la variación total se dividió en dos componentes: la debida a los tratamientos y la
+debida al error aleatorio. El concepto es similar en el análisis de regresión. La variación total
+se divide en dos componentes: 1) la que explica la regresión (a su vez explicada por la varia-

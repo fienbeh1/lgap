@@ -1,0 +1,58 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+3.10 Media geométrica
+La media geométrica resulta útil para determinar el cambio promedio de porcentajes, razones,
+índices o tasas de crecimiento. Posee amplias aplicaciones en la administración y la economía, ya que con frecuencia hay interés en determinar los cambios porcentuales de ventas,
+salarios o cifras económicas, como el producto interno bruto, los cuales se combinan o se
+basan unos en otros. La media geométrica de un conjunto de n números positivos se define
+como la raíz enésima de un producto de n variables. La fórmula de la media geométrica se
+escribe de la siguiente manera:
+OA6 Calcular la media
+geométrica.
+(3-4)
+n2(X1)(X2) (Xn)
+MG
+La media geométrica siempre es menor o igual (nunca mayor que) que la media aritmética.
+Todos los datos deben ser positivos.
+Como ejemplo de media geométrica, suponga que usted recibe 5% de incremento salarial este año y 15% de incremento el siguiente. El incremento porcentual anual promedio es de
+9.886, no de 10.0. ¿Por qué razón? Comience calculando la media geométrica. Recuerde, por
+ejemplo, que 5% de incremento salarial equivale a 105%, que se expresa como 1.05.
+La media geométrica nunca
+es mayor que la media aritmética.
+MG
+1(1.05)(1.15)
+1.09886
+Este resultado puede verificarse suponiendo que su ingreso mensual fue de $3 000 para
+comenzar y que recibió dos incrementos de 5 y 15%.
+Incremento 1
+$3 000 (.05)
+$150.00
+Incremento 2
+$3 150 (.15)
+472.50
+Total
+$622.50
+El incremento total de su salario es de $622.50. Esto equivale a:
+$3 000.00 (.09886)
+$296.58
+$622.48 que es alrededor de $622.50
+$3 296.58 (.09886)
+325.90
+El siguiente ejemplo muestra la media geométrica de diversos porcentajes.
+Ejemplo
+La recuperación de una inversión que realizó Atkins Construction Company durante cuatro
+años consecutivos fue de 30%, 20%, 40% y 200%. ¿Cuál es la media geométrica de la recuperación de la inversión?
+Solución
+El número 1.3 representa 30% de la recuperación de la inversión, que es la inversión original de
+1.0 más la recuperación de 0.3. El número 0.6 representa la pérdida de 40%, que es la inversión original de 1.0 menos la pérdida de 0.4. Este cálculo supone que el total de la inversión de
+cada periodo se reinvierte o se convierte en la base de la siguiente. En otras palabras, la base
+del segundo periodo es 1.3 y la base del tercer periodo es (1.3)(1.2) y así sucesivamente.
+En consecuencia, la media geométrica de la tasa de recuperación es de 29.4%, que se
+determina por medio del siguiente cálculo:
+n2(X1)(X2) (Xn)
+42(1.3)(1.2)(0.6)(3.0)
+422.808
+1.294
+MG
+De esta manera, la media geométrica es la raíz cuarta de 2.808. Así, la tasa promedio de recuperación (tasa de crecimiento anual compuesta) es de 29.4%.
+Observe, asimismo, que si calcula la media aritmética [(30  20  40  200)4  52.5],
+obtendrá un número mucho más grande, lo que dispararía la tasa de recuperación real.

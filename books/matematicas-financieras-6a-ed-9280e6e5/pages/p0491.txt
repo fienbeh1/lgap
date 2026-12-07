@@ -1,0 +1,69 @@
+La base a depreciar se obtiene mediante la ecuación (11.2):
+=
+−
+=
+DT
+620 000
+62 000
+$558 000
+La base a depreciar o depreciación total representa la depreciación acumulada a lo
+largo de los 6 años de vida útil de la máquina.
+Mediante la ecuación (11.3) se obtiene la depreciación anual.
+=
+−
+=
+D
+620 000
+62 000
+$93 000 por año
+La depreciación anual es de $93 000. Esto significa que el fondo de reserva para
+depreciación se forma guardando $93 000 al final de cada año durante 6 años, de tal
+manera que la depreciación acumulada en ese tiempo más el valor de salvamento sea
+igual al costo de reemplazo:
++
+=
+(93 000)(6)
+62 000
+620 000
+■
+Una práctica común consiste en elaborar una tabla de depreciación; esto es, una
+tabla que muestra la depreciación anual, la depreciación acumulada y el valor en libros de un activo fijo, año por año, de su vida útil.
+Ejemplo 11.2
+Elabore una tabla de depreciación para el ejemplo 11.1.
+Solución
+El valor en libros de la máquina después de un año será de $620 000 – $93 000 = $527 000;
+después de dos años será $527 000 – $93 000 = $434 000, y así sucesivamente. La depreciación acumulada al término de un año dado se obtiene al sumar las depreciaciones
+anuales hasta ese año.
+La siguiente tabla muestra cómo disminuye el valor en libros, mientras la depreciación acumulada aumenta.
+Fin de año
+Depreciación anual
+Depreciación acumulada
+Valor en libros
+($)
+($)
+($)
+620 000
+93 000
+93 000
+527 000
+93 000
+186 000
+434 000
+93 000
+279 000
+341 000
+93 000
+372 000
+248 000
+93 000
+465 000
+155 000
+93 000
+558 000
+62 000
+■
+Las principales desventajas del método de línea recta son:
+r la depreciación real es diferente de la calculada por este método, ya que los bienes
+se deprecian en mayor proporción durante los primeros años de su vida útil que
+en los años finales.
+Matemáticas financieras

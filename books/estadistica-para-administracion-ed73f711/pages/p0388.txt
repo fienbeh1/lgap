@@ -1,0 +1,73 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+y 5 Media de gastos de las patrullas en 2015.
+y 5
+10 569
+8 500
+9 760
+7 458
+9 206
+6 967
+5 449
+4 053
+y
+61962
+7 745.25
+El número de parejas (x, y) en este ejemplo es ocho.
+Del cuadro 9.12, se sustituye en la ecuación (9.5) el valor Sxy 5 266 724 y Sx2 5 140, para
+calcular b:
+∑
+∑
+( )
+b
+xy
+nx y
+x
+n x
+b 5
+266 724
+(8)(4)(7 745.25)
+(8)(4)
+Se calcula la ordenada al origen (a) con la ecuación (9.6):
+a 5 y 2 b(x) 5 7 745.25 2 1 573(4) 5 1 453.25
+A continuación se plantea la ecuación de la línea del mejor ajuste:
+y 5 a 1 bx 5 1 453.25 1 1 573x
+El valor de la variable independiente (x) para el año 2016 sería que para cada patrulla con seis
+años de antigüedad y, con base en el modelo lineal, el gasto de reparación es de:
+y 5 a 1 bx 5 1 953.25 1 1 573(6) 5 $10 891.25
+Por tanto, se llega a la conclusión de que en el año 2016 el municipio de Los Cabos, Baja California Sur, tendrá un gasto en reparación por cada patrulla con seis años de antigüedad de
+$10 891.25.
+Línea ajustada por el método de mínimos cuadrados
+Este método permite comprobar que los errores individuales positivos y negativos deben sumar
+cero; además, al obtener una ecuación de la línea del mejor ajuste posibilita hacer pronósticos a
+futuros (véanse, con los datos del ejemplo, el cuadro 9.13 y la figura 9.12).
+C
+Cuadro 9.13 Cálculo de la suma de errores individuales
+Gastos (y )
+yˆ 5 1453.25 1 1573x
+Error
+10 569
+5 1453.25 1 1573 (6)
+2322.25
+08 500
+5 1453.25 1 1573 (5)
+2818.25
+09 760
+5 1453.25 1 1573 (5)
+441.75
+07 458
+5 1453.25 1 1573 (4)
+2287.25
+09 206
+5 1453.25 1 1573 (4)
+1 460.75
+06 967
+5 1453.25 1 1573 (3)
+794.75
+05 449
+5 1453.25 1 1573 (3)
+2723.25
+04 053
+5 1453.25 1 1573 (2)
+2546.25
+Total
+0.00

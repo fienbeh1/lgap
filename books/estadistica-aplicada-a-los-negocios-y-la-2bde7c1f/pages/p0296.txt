@@ -1,0 +1,50 @@
+8.2 Métodos de muestreo
+mayor fidelidad las características de la población que el muestreo aleatorio simple o el muestreo aleatorio sistemático.
+TABLA 8-1 Número seleccionado de una muestra aleatoria estratificada proporcional
+Probabilidad
+Número de
+Frecuencia
+Número
+Estrato
+(recuperación de capital)
+empresas
+relativa
+muestreado
+30% y más
+0.02
+1*
+De 20% a 30%
+0.10
+5*
+De 10% a 20%
+0.54
+De 0% a 10%
+0.33
+Déficit
+0.01
+Total
+1.00
+* 0.02 de 50  1, 0.10 de 50  5, etcétera.
+Muestreo por conglomerados
+Otro tipo común de muestreo es el muestreo por conglomerados, que a menudo se emplea
+para reducir el costo de muestrear una población dispersa en cierta área geográfica.
+MUESTREO POR CONGLOMERADOS La población se divide en conglomerados a partir de los límites naturales geográficos o de otra clase. A continuación se seleccionan los conglomerados
+al azar y se toma una muestra de forma aleatoria con elementos de cada grupo.
+Suponga que desea determinar la opinión de los residentes de algún estado con referencia a las políticas federales y estatales de protección ambiental. Seleccionar una muestra aleatoria de residentes y ponerse en contacto con cada persona requeriría mucho tiempo y resultaría muy costoso. Sería mejor aplicar el muestreo por conglomerados y subdividir el estado
+en pequeñas unidades: condados o regiones. Con frecuencia se les conoce como unidades
+primarias.
+Suponga que dividió el estado en 12 unidades primarias, seleccionó al azar cuatro regiones, 2, 7, 4 y 12, y concentró su atención en estas unidades primarias. Usted puede tomar una
+muestra aleatoria de los residentes de cada una de estas regiones y entrevistarse con ellos
+(observe que se trata de una combinación de un muestreo por conglomerados y un muestreo
+aleatorio simple).
+El estudio de los métodos de muestreo de las secciones anteriores no incluye todos los
+métodos de muestreo disponibles para el investigador. Si usted emprendiera un proyecto de
+investigación importante de marketing, finanzas, contabilidad u otras áreas, necesitaría consultar libros dedicados exclusivamente a la teoría del muestreo y al diseño de muestras.
+Muchos métodos más de
+muestreo.
+Autoevaluación 8-2
+Consulte la autoevaluación 8-1 y la lista de alumnos de la página 269. Suponga que en un muestreo
+aleatorio sistemático se debe elegir a cada noveno estudiante de la clase. Al principio se elige al
+azar al cuarto estudiante de la lista. Dicho estudiante es el número 03. Recuerde que los números
+aleatorios comienzan con 00, entonces, ¿qué estudiantes se elegirán como miembros de la
+muestra?

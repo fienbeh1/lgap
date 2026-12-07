@@ -1,0 +1,129 @@
+CAPÍTULO 12 Análisis de la varianza
+Glosario
+Capítulo 10
+Alpha
+Probabilidad de un error tipo I o del nivel de significancia. Su símbolo es la letra griega .
+Error tipo I
+Se comete cuando se rechaza una H0 verdadera.
+Error tipo II
+Se comete cuando se acepta una H0 falsa.
+Grados de libertad
+Número de elementos de una muestra que
+tienen libertad para variar. Suponga que hay dos elementos en
+una muestra y se conoce la media. Se tiene libertad de especificar sólo uno de los dos valores, debido a que el otro valor se
+determina de manera automática (pues el total de los dos valores es el doble de la media). Ejemplo: si la media es $6, se tiene
+libertad de elegir sólo un valor. Si elige $4, el otro valor es $8, porque $4  $8  2($6). Por lo tanto, hay 1 grado de libertad en este
+ejemplo. Se pueden determinar los grados de libertad mediante
+n – 1  2 – 1  1. Si n es 4, hay 3 grados de libertad, determinados por n – 1  4 – 1  3.
+Hipótesis
+Declaración o afirmación sobre el valor de un parámetro de la población. Ejemplos: 40.7% de todas las personas
+de 65 años o mayores viven solas. El número medio de personas en un automóvil es 1.33.
+Hipótesis alternativa
+Conclusión que se acepta cuando se
+demuestra que la hipótesis nula es falsa. También se denomina
+hipótesis de investigación.
+Hipótesis nula
+Declaración acerca del valor del parámetro
+poblacional, H0, que se compara para probar ante la evidencia
+numérica.
+Nivel de significancia
+Probabilidad de rechazar la hipótesis
+Proporción
+Fracción del porcentaje de una muestra o una
+población con una asimetría particular. Si a 5 de 50 en una muestra les gustó un nuevo cereal, la proporción es 5/50, o bien, 0.10.
+Prueba de dos colas
+Se emplea cuando la hipótesis alternativa no indica una dirección, como
+y se lee “la media
+poblacional no es igual a 75”. Existe una región de rechazo en
+cada cola.
+Prueba de hipótesis
+Procedimiento estadístico con base en
+evidencia muestral y teoría de la probabilidad, para determinar si
+es razonable la declaración acerca del parámetro poblacional.
+Prueba de una cola
+Se emplea cuando la hipótesis alternativa
+indica una dirección, como
+y se lee “la media poblacional es mayor que 40”. En este caso la región de rechazo se
+encuentra sólo en una cola (la derecha).
+Valor crítico
+Valor que indica el punto de división entre la
+región donde la hipótesis nula no se rechaza y la región donde se
+rechaza.
+Valor p
+Probabilidad de calcular un valor del estadístico de
+prueba por lo menos tan extremo como el que se encuentra en
+los datos muestrales cuando la hipótesis nula es verdadera.
+1.
+Es una distribución continua.
+2.
+Puede adoptar valores entre menos infinito y más infinito.
+3.
+Es simétrica respecto de su media de cero. Sin embargo,
+está más dispersa y es más plana en el ápice que la distribución normal estándar.
+4.
+Se aproxima a la distribución normal estándar cuando n
+aumenta.
+5.
+Existe una familia de distribuciones t. Existe una distribución
+t en una muestra de 15 observaciones, otra en 25, y así
+sucesivamente.
+Estimado conjunto de la varianza de la población
+Promedio
+ponderado de
+y
+para estimar la varianza común
+cuando
+se utilizan muestras pequeñas para probar la diferencia entre dos
+medias poblacionales.
+Muestras dependientes
+Las muestras dependientes se caracterizan por una medición, después algún tipo de intervención,
+seguida por otra medición. Las muestras pareadas también son
+dependientes debido a que el mismo individuo o elemento es
+un miembro de las dos muestras. Ejemplo: diez participantes en
+un maratón se pesaron antes y después de competir en la carrera. Se desea estudiar la cantidad media de pérdida de peso.
+Muestras independientes
+Las muestras elegidas al azar no
+están relacionadas entre sí. Se desea estudiar la edad media de
+los presos en las prisiones de Auburn y Allegheny. Se selecciona
+una muestra de 28 internos de la prisión de Auburn y una muestra de 19 de la prisión de Allegheny. Una persona no puede estar
+encerrada en las dos prisiones. Las muestras son independientes, es decir, no se relacionan.
+s2
+2,
+s2
+Capítulo 12
+Análisis de la varianza (ANOVA)
+Técnica para probar de
+manera simultánea si son iguales las medias de varias poblaciones. Usa la distribución F como la distribución del estadístico de
+prueba.
+Bloque
+Segunda fuente de variación, además de los tratamientos.
+Distribución F
+Sirve como el estadístico de prueba en los problemas ANOVA y de otro tipo. Sus características principales
+son:
+H1:  75,
+H1: 7 40,
+1.
+Nunca es negativa.
+2.
+Es una distribución continua que se aproxima al eje X, pero
+nunca lo toca.
+3.
+Tiene sesgo positivo.
+4.
+Se basa en dos conjuntos de grados de libertad.
+5.
+Al igual que la distribución t, hay una familia de distribuciones
+F. Existe una distribución con 17 grados de libertad en el numerador y 9 en el denominador, hay otra distribución F con 7
+grados de libertad en el numerador y 12 en el denominador,
+y así sucesivamente.
+Capítulo 11
+Distribución t
+Investigada y reportada por William S. Gosset en
+1908 y publicada con el seudónimo Student. Es similar a la distribución normal estándar que se presentó en el capítulo 7. Las
+características más importantes de t son:
+Interacción
+Dos variables interactúan si el efecto que un factor
+tiene en la variable estudiada es diferente en distintos niveles del
+otro factor.
+Tratamiento
+Fuente de variación. Identifica las diversas poblaciones que están siendo examinadas.

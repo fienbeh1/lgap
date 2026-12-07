@@ -1,0 +1,92 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+probabilidad, , de que ocurra un evento en particular es muy pequeña. La distribución de
+Poisson es una distribución de probabilidad discreta porque se genera contando.
+En resumen, una distribución de probabilidad de Poisson posee tres características:
+1.
+La variable aleatoria es el número de veces que ocurre un evento durante un intervalo
+definido.
+2.
+La probabilidad de que ocurra el evento es proporcional al tamaño del intervalo.
+3.
+Los intervalos no se superponen y son independientes.
+Estadística en acción
+Esta distribución posee diversas aplicaciones. Se le utiliza como modelo para describir la distribución de errores en una entrada de datos, el número de rayones y otras imperfecciones en
+las cabinas de automóviles recién pintados, el número de partes defectuosas en envíos, el
+número de clientes que esperan mesa en un restaurante o que esperan entrar en una de las
+atracciones de Disney World y el número de accidentes en la carretera federal I-75 en un periodo de tres meses.
+La distribución de Poisson se describe matemáticamente por medio de la siguiente fórmula:
+(6-7)
+P(x)  xe
+x!
+donde:
+ (mu) es la media de la cantidad de veces (éxitos) que se presenta un evento en un
+Cerca del final de la
+Segunda Guerra
+Mundial, los alemanes
+crearon bombas propulsadas por cohetes, que
+lanzaron hacia la ciudad
+de Londres. El comando
+militar aliado no sabía si
+estas bombas se lanzaban
+de forma aleatoria o si
+tenían un objetivo. Con
+el fin de averiguarlo, se
+dividió la ciudad de
+Londres en 586 regiones
+cuadradas. Se registró la
+distribución de los bombardeos en cada región
+cuadrada de la siguiente
+manera:
+Bombardeos
+Regiones
+intervalo particular.
+e es la constante 2.71828 (base del sistema de logaritmos neperianos).
+x es el número de veces que se presenta un evento.
+P(x) es la probabilidad de un valor específico de x.
+La media de número de éxitos, , puede determinarse con n; en este caso, n es el número
+total de ensayos, y , la probabilidad de éxito.
+(6-8)
+  n
+La varianza de Poisson también es igual a su media. Si, por ejemplo, la probabilidad de que
+un cheque cobrado en un banco rebote es de 0.0003 y se cobran 10 000 cheques, la media y
+la varianza del número de cheques rebotados es de 3.0, que se determina mediante la operación   n  10 000(.0003)  3.0.
+Recuerde que, en el caso de una distribución binomial, existe una cantidad fija de ensayos. Por ejemplo, en una prueba de opción múltiple de cuatro preguntas, sólo puede haber
+cero, uno, dos, tres o cuatro éxitos (respuestas correctas). Sin embargo, la variable aleatoria,
+x, en el caso de una distribución de Poisson puede adoptar una infinidad de valores; es decir,
+0, 1, 2, 3, 4, 5, …. No obstante, las probabilidades se tornan muy bajas después de las primeras veces que se presenta un evento (éxitos).
+Con el fin de interpretar
+estos datos, la tabla anterior señala que 229 regiones no fueron bombardeadas. Siete regiones
+fueron atacadas cuatro
+veces. De acuerdo con la
+distribución de Poisson,
+con una media de 0.93
+bombardeos por región,
+se obtiene la siguiente
+cantidad esperada de
+bombardeos:
+Bombardeos
+4 5 o
+más
+Regiones
+231.2 215.0 100.0 31.0 7.2 1.6
+Para ejemplificar el cálculo de la distribución de Poisson, suponga que pocas veces se
+pierde equipaje en Delta Airlines. En la mayoría de los vuelos no se pierden maletas; en algunos se pierde una; en unos cuantos se pierden dos; pocas veces se pierden tres, etc. Suponga
+que una muestra aleatoria de 1 000 vuelos arroja un total de 300 maletas perdidas. De esta
+manera, la media aritmética del número de maletas perdidas por vuelo es de 0.3, que se calcula al dividir 300/1 000. Si el número de maletas perdidas por vuelo se rige por una distribución
+de Poisson con   0.3, las diversas probabilidades se calculan con la fórmula (6-7):
+Puesto que la cantidad
+real de bombardeos se
+aproxima a la cantidad
+esperada, el comando
+militar llegó a la conclusión de que las bombas
+caían de forma aleatoria.
+Los alemanes no habían
+creado una bomba con
+un dispositivo para dar
+en el blanco.
+P(x)  xe
+x!
+Por ejemplo, la probabilidad de que no se pierda ninguna maleta es la siguiente:
+P(0)  (0.3)0(e0.3)
+0!
+ 0.7408

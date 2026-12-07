@@ -1,0 +1,57 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+45. Remítase a la siguiente gráfica, que apareció recientemente en la sección Snapshot de USA Today.
+Un tercio de las parejas
+se casan al aire libre.
+Las novias
+eligen el sitio
+de su boda
+Lugar al
+aire libre
+No está segura
+Algún otro lugar
+Templo
+Club/salón/restaurante
+Por Michelle Healy y Veronica Salazar, USA Today
+Fuente: Revista BRIDE’S
+Reimpreso con autorización (28 de enero de 2010) USA TODAY
+a) ¿Cuál es el nombre de este tipo de gráfica?
+b) Si estudió 500 bodas, ¿cuántas esperaría que tuvieran lugar en un templo?
+c) ¿Sería razonable concluir que cerca de 80% de las bodas se efectúan ya sea en un templo o
+al aire libre? Proporcione evidencia.
+46. La siguiente gráfica representa los ingresos anuales, por tipo de impuesto, del estado de Georgia.
+La gráfica se desarrolló usando Kids Zone, un proyecto de NCES (Centro Nacional de Estadísticas
+de la Educación). Su sitio web es: nces.ed.gov/nceskids/creategraph/.
+Ingresos anuales del estado de Georgia
+Corporativo
+Otros
+0.9%
+Licencias
+8.31%
+2.9%
+Ventas
+44.54%
+ISR
+43.34%
+a) ¿Qué porcentaje de los ingresos estatales representa el impuesto a la venta y el impuesto al
+ingreso individual?
+b) ¿Qué categoría genera más ingresos: los impuestos corporativos o las licencias?
+c) El ingreso anual total del estado de Georgia es de 6.3 mil millones de dólares. Estime el ingreso en miles de millones de dólares que generó los impuestos a la venta y al ingreso individual.
+47. En 2006, Canadá exportó productos a Estados Unidos por un valor de 303.4 mil millones de dólares. Los cinco productos principales fueron:
+Cantidad (miles de
+Producto
+millones de dólares)
+Derivados del petróleo
+63.7
+Autos de pasajeros
+36.6
+Autopartes y accesorios
+15.6
+Aluminio
+7.7
+Madera
+6.6
+a) Utilice un paquete de software para desarrollar una gráfica de barras.
+b) ¿Qué porcentaje de las exportaciones totales de Canadá a Estados Unidos representan las
+categorías “Derivados del petróleo” y “Autos de pasajeros”?
+c) De los cinco principales productos de exportación, ¿qué porcentaje del total representan
+“Derivados del petróleo” y “Autos de pasajeros”?

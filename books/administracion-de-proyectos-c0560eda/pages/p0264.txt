@@ -1,0 +1,45 @@
+240 Administración de proyectos
+Criterios de terminación
+•
+Ha sido autorizado por el cliente o
+destinatario y el patrocinador.
+Contamos con un documento
+completo y coherente, elaborado en
+colaboración con los integrantes del
+departamento de compras.
+•
+Enunciado del trabajo del contrato
+Describe el alcance del trabajo que se va a subcontratar y es un Enunciado del alcance del
+trabajo a realizar por el subcontratista. Como tal, tiene los elementos siguientes:
+1. Justificación
+2. Metodología
+3. Delimitación
+4. Productos a entregar
+5. Criterios de éxito
+6. Factores de éxito
+Se pueden añadir, si el cliente o el patrocinador lo solicitan, o si el administrador del
+proyecto lo considera oportuno, los elementos siguientes:
+1. Organización inicial del proyecto
+2. Riesgos inicialmente identificados
+3. Cronograma preliminar con hitos del proyecto
+4. EDT inicial
+5. Estimado inicial del costo del proyecto; orden de magnitud
+6. Requisitos de administración de la configuración del proyecto
+7. Requisitos de aprobación
+8. Matriz de flexibilidad
+Errores u omisiones cometidos frecuentemente
+No se redactaron todos los elementos propios del enunciado.
+La descripción del producto no está
+completa o es incorrecta.
+Se omitieron los criterios de aceptación del producto o no concuerdan
+con el estándar reconocido en la
+industria.
+•
+•
+•
+Criterios de terminación
+•
+Ha sido autorizado por el cliente o
+destinatario y por el patrocinador.
+Contamos con un documento completo y coherente, elaborado en colaboración con los integrantes del equipo.
+•

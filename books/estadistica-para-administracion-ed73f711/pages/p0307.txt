@@ -1,0 +1,50 @@
+Inferencia estadística con una muestra pequeña
+Dado que n , 30 y que se desconoce la desviación estándar poblacional (s), se usa la distribución
+t para obtener el intervalo buscado.
+t(0.05,13) 5 2.1604 (de la tabla de distribución t de la figura 7.13).
+⎤
+⎦⎥
+a
+( ,
+)
+X
+t
+S
+⎡
+⎣⎢
+n
+gl
+⎤
+⎦⎥
+5.4
+2.1604 1.956
+5.4
+(2.1604)(0.5228)
+5.4
+1.13
+⎡
+⎣⎢
+4.27 d 5.4 S 6.53
+4.27 # m # 6.53
+P(4.27 # m # 6.53) 5 95%
+El administrador está 95% seguro de que el verdadero tiempo promedio de espera en la fila única
+es entre 4.27 y 6.53 minutos, por lo que no será necesario instrumentar una nueva caja en esta
+oficina.
+La solución a este problema con la rutina de Estadística descriptiva se muestra en la figura 7.15.
+F
+Figura 7.15
+Los trabajadores de una empresa ubicada en la Ciudad de México quieren obtener un incremento
+al apoyo que reciben de $45.00 semanales para gasto de transporte. El representante sindical de
+los 250 trabajadores de la empresa indica a la gerencia que el promedio de gasto en transporte es
+mayor en la actualidad. La gerencia lo sabe, por lo que toma una muestra aleatoria de 16 trabajadores para determinar el nuevo nivel de gasto y proponer así un incremento de ese apoyo. Los
+datos de gasto (en pesos) de estos trabajadores fueron:
+EJEMPLO 9
+60 64 65 58 64 58 57 65 59 63 61 64 59 51 63 62
+La gerencia quiere proponer un incremento con base en un intervalo de confianza de 90%. ¿Qué
+puede proponer la gerencia al sindicato?
+Solución
+Se calcula el gasto promedio y la desviación estándar de dicho gasto.
+X 5 $60.81; S 5 $3.75; N 5 250; n 5 16; y gl 5 15; (1 2 a) 5 95%
+Dado que n , 30 y que se desconoce la desviación estándar poblacional (s), ya que la empresa no
+quiere hacer un censo del gasto, se usa la distribución t para obtener el intervalo buscado.
+t(0.10,15) 5 1.7531 (de la tabla de distribución t de la figura 7.13).

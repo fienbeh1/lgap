@@ -1,0 +1,36 @@
+12.3 Comparación de dos varianzas poblacionales
+Como se hizo notar, la práctica habitual es determinar la razón F poniendo la mayor de las dos
+varianzas muestrales en el numerador, lo cual hará que la razón F sea al menos 1.00 y permitirá utilizar siempre la cola derecha de la distribución F para evitar la necesidad de requerir
+tablas F más extensas.
+Respecto de las pruebas de una cola surge una duda lógica. Por ejemplo, suponga que
+en el ejemplo anterior sospecha que la varianza de los tiempos en la carretera 25 es mayor
+que la varianza de los tiempos por la autopista I-75. Las hipótesis nula y alternativa deberán
+ser de la siguiente forma:
+H0: 2
+1  2
+1 7 2
+H1: 2
+El estadístico de prueba se calcula como
+Observe que se designó población 1 a la que
+s2
+1/s2
+2.
+se sospecha que tiene la varianza mayor. Por lo tanto,
+aparece en el numerador. La razón F
+será mayor que 1.00, por lo que se puede utilizar la cola superior de la distribución F. Con
+estas condiciones, no es necesario dividir el nivel de significancia a la mitad. Como en el apéndice B.4 sólo se dan niveles de significancia de 0.05 y 0.10, estamos restringidos a estos niveles en el caso de pruebas de una cola y con 0.10 y 0.02 en el de pruebas de dos colas, a
+menos que se consulte una tabla más completa o se utilice software estadístico para calcular
+el estadístico F.
+s2
+El programa Excel tiene un procedimiento para realizar una prueba de varianzas. A continuación se presenta la captura de pantalla. El valor calculado de F es el mismo que se determinó con la fórmula (12-1).
+Autoevaluación 12-1
+Steele Electric Products, Inc., ensambla componentes eléctricos para teléfonos celulares. Durante
+los últimos 10 días, Mark Nagy ha promediado 9 productos rechazados, con una desviación estándar de 2 rechazos por día. Debbie Richmond promedió 8.5 productos rechazados, con una desviación estándar de 1.5 rechazos durante el mismo periodo. Con un nivel de significancia de 0.05,
+¿podría concluir que hay más variación en el número de productos rechazados por día de Mark?
+Ejercicios
+1.
+¿Cuál es el valor crítico F de una muestra de seis observaciones en el numerador y cuatro en el
+denominador? Utilice una prueba de dos colas y el nivel de significancia de 0.10.
+2.
+¿Cuál es el valor crítico F de una muestra de cuatro observaciones en el numerador y siete en el
+denominador? Utilice una prueba de una cola y el nivel de significancia de 0.01.

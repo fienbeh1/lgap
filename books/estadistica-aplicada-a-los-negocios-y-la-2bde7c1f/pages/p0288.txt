@@ -1,0 +1,94 @@
+Test de práctica
+La puntuación de Sushi (44) se traduciría en una probabilidad de
+rentabilidad aproximada de 0.81. En otras palabras, 81% de los
+clientes como Sushi generarían dinero a las operaciones con tarjeta del banco.
+1. Califique a cada uno de estos clientes y calcule la probabilidad
+de que resulten rentables.
+2. ¿Cuál es la probabilidad de que los tres resulten rentables?
+3. ¿Cuál es la probabilidad de que ninguno sea rentable?
+4. Determine la distribución de probabilidad total del número de
+clientes rentables entre este grupo de tres clientes.
+5. Redacte un breve resumen de sus hallazgos.
+A continuación se muestran los resultados de las entrevistas
+con los tres posibles clientes.
+David
+Edward
+Ann
+Nombre
+Born
+Brendan
+McLaughlin
+Edad
+Tiempo de vivir
+en el mismo domicilio
+Antigüedad con el auto
+Pago mensual del auto
+$140
+$99
+$175
+Costo de vivienda
+$300
+$200
+Propietaria
+Cuenta de cheques o ahorros
+Ambas
+Sólo de cheques
+Ninguna
+Test de práctica
+Parte 1: Objetivo
+1. ¿Bajo qué condiciones una probabilidad sería mayor a 1 o 100%?
+1.
+2. Un
+es la observación de alguna actividad o el acto de tomar algún tipo de medida.
+2.
+3. Un
+es la recolección de uno o más resultados de un experimento.
+3.
+4. Una probabilidad
+es la posibilidad de que dos o más eventos ocurrirán al mismo tiempo.
+4.
+5. En una (5a)
+, el orden en que se cuentan los eventos es importante, pero en una (5b)
+, no es importante.
+5. a)
+5. b)
+6. En una distribución de probabilidad discreta, la suma de los posibles resultados es igual a
+.
+6.
+7. ¿Cuál de los siguientes NO es un requisito para la distribución binomial? (Probabilidad constante de éxito, tres o más resultados, el resultado de los conteos.)
+7.
+8. ¿Cuántas distribuciones normales existen? (Elija una: 1, 10, 30, 1 000, o infinitas.)
+8.
+9. ¿Cuántas distribuciones estándar existen? (Elija una: 1, 10, 30, 1 000, o infinitas.)
+9.
+10. ¿Cuál es la probabilidad de encontrar un valor z entre 0 y –0.76?
+10.
+11. ¿Cuál es la probabilidad de encontrar un valor z mayor a 1.67?
+11.
+12. Dos eventos son
+si la ocurrencia de uno de ellos no afecta la ocurrencia del otro.
+12.
+13. Dos eventos son
+si por virtud de que ocurra uno, el otro no puede ocurrir.
+13.
+14. ¿Cuál de los siguientes conceptos es falso con respecto a la distribución de probabilidad normal.) (Asintótico, familia de distribuciones, sólo dos resultados, 50% de las observaciones son mayores que la media.)
+14.
+15. ¿Cuál de los siguientes conceptos describe mejor la forma de una distribución de probabilidad normal? (Forma de campana,
+uniforme, forma de V, no hay forma constante.)
+15.
+Parte 2: Problemas
+1.
+El contador Fred Friendly tiene que preparar 20 declaraciones de impuestos antes de la fecha límite del 15 de abril. Ya es tarde
+en la noche, así que decide hacer dos más antes de irse a casa. En su paquete de cuentas, 12 son personales, 5 comerciales y
+3 pertenecen a organizaciones de caridad. Si selecciona dos al azar, ¿cuál es la probabilidad de que:
+a) ambas sean comerciales?
+b) al menos una sea comercial?
+2.
+El IRS reporta que 15% de las declaraciones donde el ingreso bruto ajustado asciende a más de un millón de dólares estarán
+sujetas a una auditoría por computadora. Durante el ejercicio de 2008, el contador Fred Friendly completó 16 declaraciones
+donde el ingreso bruto ajustado era de más de un millón de dólares.
+a) ¿Cuál es la probabilidad de que exactamente una de estas declaraciones será auditada?
+b) ¿Cuál es la probabilidad de que al menos una sea auditada?
+3.
+Fred trabaja en un despacho fiscal junto con otros cinco contadores. Hay cinco lugares de estacionamiento a un lado de la oficina. ¿En cuántas formas diferentes pueden ser dispuestos los autos de los contadores en los cinco lugares? Asuma que todos
+usan su auto para ir a trabajar.

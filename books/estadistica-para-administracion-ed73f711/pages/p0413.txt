@@ -1,0 +1,43 @@
+Prueba de hipótesis para la pendiente b1 de población mediante la prueba t
+1. Mantenimiento preventivo. (No importa la antigüedad). Lavado, cambio de aceite y lubricante,
+afinación, alineación y balanceo de llantas, verificación y tenencia, entre otros gastos, que se
+representan con la ordenada (b0) de la línea de regresión de la población.
+2. Mantenimiento correctivo. Gastos de reparación por el uso, antigüedad e imprevistos; cambio
+de frenos, llantas, amortiguadores, rótulas, bomba de agua, bandas de transmisión, ajuste o
+cambio de motor, transmisión, batería, torretas, calaveras, espejos, defensas, pintura, vestidura, robo de partes, choques o daños originados en los operativos de seguridad, entre otros, en
+donde el gasto de mantenimiento correctivo le corresponde al término b1 Xi de la línea de regresión de la población.
+Como se sabe, existen puntos individuales en las patrullas entre los gastos de mantenimiento
+(sin importar la antigüedad) como choques o robo de partes. Otros gastos de las patrullas se presentan cuando sufren un desgaste mayor en algún sistema; es decir, el desgaste no se produce al
+mismo tiempo o de manera uniforme en todas las patrullas (por ejemplo, desgaste de llantas,
+amortiguadores, rótulas y otras partes de la suspensión). Cuando una patrulla transita por calles
+no asfaltadas o empedradas dentro de su área de vigilancia, las partes de la suspensión tendrán
+mayor desgaste, lo que indica que los puntos individuales (gastos) probablemente no caen en la
+línea de regresión de la población, ya que en algunos casos estarán ubicados en la parte superior
+de la línea de regresión y en otros en la parte inferior, de tal forma que no satisfacen la ecuación de
+la línea de regresión poblacional (Yi 5 b0 1 b1Xi ). Por tanto, deberá plantearse la ecuación de línea de regresión con variaciones aleatorias con los puntos individuales y con los que presenten
+variaciones aleatorias:
+(Yi 5 b0 1 b1Xi 1 ei )
+donde:
+b1 5 pendiente que representa la línea (para la población) y el cambio esperado en Y por unidad de cambio en X, o la cantidad media que cambia Y (positiva o negativa) por una
+unidad de cambio en X.
+b0 5 intersección en Y de la línea, que representa el valor promedio de Y cuando X 5 0.
+ei 5 error, perturbación, variación aleatoria en Y para cada observación i que ocurra, o distancia Yi por debajo o por arriba de la línea de regresión de la población.
+Las variaciones por arriba de la línea de regresión de la población se anulan con las situadas
+por abajo, en cuyo caso el valor esperado de la variación aleatoria sería igual a cero (ei 5 0). Si lo
+anterior se cumple, entonces se puede plantear la ecuación de la recta de regresión de la población,
+en donde la línea de regresión de la población (9.24) proporciona el valor medio de Y asociado a
+cada valor de X de la siguiente manera:
+Yi 5 b0 1 b1Xi
+(9.24)
+Si hubiera varias patrullas con la misma antigüedad (X), se esperaría que el gasto anual de
+mantenimiento se realizará a partir de la ecuación (9.24).
+Si la línea de regresión de la muestra estima la línea de regresión de la población, entonces se
+podrá usar la ecuación (9.24) para realizar inferencias sobre la línea de regresión de la población.
+Prueba de hipótesis para la pendiente b1
+de población mediante la prueba t
+Esta prueba sirve para determinar la existencia de una regresión lineal significativa entre X y Y, en
+donde se tiene que probar que b1 5 0.
+Al realizar inferencias con respecto a la pendiente ( b1) de la línea de regresión poblacional se
+toma como base la pendiente (b) de la línea de regresión estimada de una muestra, donde aplicar
+el valor de la pendiente (b) calculado a partir de la muestra permite probar hipótesis respecto al
+valor de ( b1). Conviene recordar que la prueba de la hipótesis respecto a ( b1):

@@ -1,0 +1,97 @@
+9.3 Intervalos de confianza de una media poblacional
+Se supone
+que la población
+es normal
+¿Se conoce la
+desviación estándar
+de la población?
+Sí
+No
+Utilice la
+distribución t
+Utilice la
+distribución z
+GRÁFICA 9-3 Cómo determinar cuándo se debe usar la distribución z o la distribución t
+Un fabricante de llantas desea investigar la durabilidad de sus productos. Una muestra de 10
+llantas que recorrieron 50 000 millas reveló una media muestral de 0.32 pulgadas de cuerda
+restante con una desviación estándar de 0.09 pulgadas. Construya un intervalo de confianza de 95% de la media poblacional. ¿Sería razonable que el fabricante concluyera que después de 50 000 millas la cantidad media poblacional de cuerda restante es de 0.30 pulgadas?
+Ejemplo
+Para comenzar, se supone que la distribución de la población es normal. En este caso no hay
+muchas evidencias, pero tal vez la suposición sea razonable. No se conoce la desviación
+estándar de la población, pero sí la desviación estándar de la muestra, que es de 0.09 pulgadas. Se aplica la fórmula (9-2):
+Solución
+1n
+X  t s
+De acuerdo con la información dada,
+, s  0.09 y n  10. Para hallar el valor de t, utilice el apéndice B.2, una parte del cual se reproduce en la tabla 9-1. El primer paso para localizar t consiste es desplazarse a lo largo de las columnas identificadas como “Intervalos de
+X  0.32
+TABLA 9-1 Una parte de la distribución t
+Intervalos de confianza
+80%
+90%
+95%
+98%
+99%
+Nivel de significancia de una prueba de una cola
+gl
+0.10
+0.05
+0.025
+0.010
+0.005
+Nivel de significancia de una prueba de dos colas
+0.20
+0.10
+0.05
+0.02
+0.01
+3.078
+6.314
+12.706
+31.821
+63.657
+1.886
+2.920
+4.303
+6.965
+9.925
+1.638
+2.353
+3.182
+4.541
+5.841
+1.533
+2.132
+2.776
+3.747
+4.604
+1.476
+2.015
+2.571
+3.365
+4.032
+1.440
+1.943
+2.447
+3.143
+3.707
+1.415
+1.895
+2.365
+2.998
+3.499
+1.397
+1.860
+2.306
+2.896
+3.355
+1.383
+1.833
+2.262
+2.821
+3.250
+1.372
+1.812
+2.228
+2.764
+3.169

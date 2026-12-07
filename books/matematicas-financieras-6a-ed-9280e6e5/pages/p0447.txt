@@ -1,0 +1,36 @@
+Ejercicios
+1. A un trabajador se le depositan $2100 cada bimestre vencido en su cuenta individual de la afore en la cual está afiliado. ¿Cuál será el monto al cabo de 17 años,
+tiempo que falta para su jubilación, considerando una tasa de interés del 11.3%
+capitalizable cada mes?
+2. Una persona recién jubilada por el imss tiene un ahorro de $3 766 120 que desea
+utilizar para recibir una cantidad fija mensual durante los próximos 20 años, y
+así completar lo que recibe del imss. Si el dinero lo deposita en una sociedad de
+inversión que le paga el 10.8% capitalizable cada mes, ¿qué cantidad podrá retirar mensualmente para que al final del plazo establecido el dinero se agote por
+completo?
+3. Roberto desea juntar $6 000 000 en su afore, los cuales serán utilizados para su
+jubilación dentro de 26 años. Suponiendo un rendimiento real del 8% anual capitalizable cada mes, ¿qué cantidad deberá ahorrar al inicio de cada mes para
+poder cumplir con su objetivo? ¿Cree usted que la cantidad mensual deberá actualizarse cada año con respecto a la inflación del año anterior, a fin de mantener el poder adquisitivo del dinero?
+Uso de la calculadora financiera HP 17bII+
+Para calcular el monto y el valor presente de las anualidades variables utilizando la
+calculadora HP, se utiliza el menú F.CAJ (flujos de efectivo). Situado en el menú principal (MAIN) se presiona la tecla que se encuentra debajo del elemento FIN, después
+F.CAJ. El menú F.CAJ contiene los siguientes elementos:
+CALC: Accede al menú Cálculos.
+INSR: Inserta flujos de efectivo (pagos o depósitos) en una lista. El dinero recibido
+es positivo; el dinero pagado es negativo.
+ELIM: Elimina flujos de efectivo de una lista.
+NOMB: Da nombre a una lista.
+OBTR: Permite desplazarse de una lista a otra o crear una nueva.
+N.VCS: Activa y desactiva el Número de Veces.
+Ejemplo 1
+Víctor abre una cuenta de ahorro que paga el 8.6% anual capitalizable cada mes.
+Planea depositar $500 cada fin de mes, durante 4 meses y $800 en los siguientes
+5 meses. Halle el monto que tendrá al cabo de 9 meses.
+Solución
+El diagrama de tiempo o diagrama de flujo de efectivo es:
+F
+meses
+Una vez colocado en el menú F.CAJ es necesario limpiar la lista antes de introducir los datos, si es que ésta no está vacía. Para hacer esto se presiona
+Es conveniente que esté activado el Número de veces. Para esto se presiona la tecla
+y debe aparecer en pantalla el mensaje “N. VCES.PEDIDO: ENC”.
+Matemáticas financieras
+Matemáticas financieras

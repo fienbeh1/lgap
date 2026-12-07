@@ -1,0 +1,43 @@
+Capítulo 4 Ajustes
+Introducción
+Todo lo que sucede en una organización económica debe registrarse en el sistema contable, así el diario y el mayor contendrán un historial completo de todas las operaciones mercantiles del periodo. Si
+no se hubiera registrado una operación o transacción , los saldos de las cuentas no mostrarían la cifra
+correcta al fi nal del periodo contable y, lo que es peor, las cifras contenidas en los estados fi nancieros
+estarían distorsionadas. Por ejemplo, cuando se compran materiales de ofi cina que se utilizarán en el
+negocio, en general se hace un cargo a la cuenta de activo llamada materiales de ofi cina ; estos materiales representan un recurso de valor, propiedad del negocio, y se registran como un activo hasta
+que se usan. A lo largo del periodo contable, el activo disminuye conforme se utiliza, si no se hace un
+ajuste para refl ejar la disminución o el gasto al emplear los materiales de ofi cina en la operación del
+negocio, los gastos de operación del estado de resultados serán menores que los reales, y la cuenta de
+activo materiales de ofi cina será mayor de lo que corresponde en el balance general.
+Una vez que se ha realizado una transacción, como la adquisición de algún activo, la recepción
+del anticipo de un cliente, etc., a medida que pasa el tiempo algunos tipos de cuentas
+de activo, pasivo, ingresos y gastos aumentan o disminuyen, por lo cual es necesario
+ajustarlas al fi nal de cada periodo contable. Los asientos con que se ajustan o actualizan dichas cuentas se llaman asientos de ajuste .
+Asientos de ajuste
+Ajustan o actualizan algunos tipos de
+cuentas.
+Asociación de costos y gastos con ingresos: sustento
+conceptual de los asientos de ajuste
+En el capítulo 2 se analizaron los postulados o supuestos básicos de la información fi nanciera , uno de
+ellos es el punto de partida para este capítulo: el de asociación de costos y gastos con ingresos .
+Recuerda que el valor de la información está muy relacionado con el factor tiempo, por ello la
+información útil en la toma de decisiones debe ser oportuna y, para mayor facilidad, se hacen cortes
+frecuentes en el tiempo , a los que se conoce como periodo contable .
+En contabilidad el postulado periodo contable asume que las actividades de la organización económica se dividen en periodos: mensual, trimestral, cuatrimestral, semestral o anual; por lo regular las
+organizaciones preparan informes trimestrales y un informe anual, y este último no necesariamente
+tiene que coincidir con el año calendario del 1 de enero de 2014 al 31 de diciembre de 2014, sino que
+puede ser un periodo que comprenda 12 meses, por ejemplo, del 1 de julio de 2014 al 31 de junio de
+2015, lo que se conoce como año fi scal .
+Por su parte, el postulado asociación de costos y gastos con ingresos pretende hacer un adecuado
+enfrentamiento de unos y otros en el mismo periodo contable.
+De estos dos postulados se deriva el proceso de ajustes contables , que solo pretende relacionar o
+enfrentar los ingresos del periodo con los gastos que ayudaron a generar dichos ingresos.
+Antes de analizar en detalle los asientos de ajuste, es primordial que te asegures de que comprendes la necesidad
+de realizarlos. Identifi ca algunos portales de internet que muestran información fi nanciera de empresas públicas,
+y fíjate especialmente en el estado de resultados.
+Ahí podrás ver las implicaciones que tiene para la toma de decisiones de los usuarios de la información fi nanciera el que la cifra de utilidad contemple todos los ingresos obtenidos durante el periodo de referencia así como
+todos los costos y gastos que fueron incurridos en su generación.
+Necesidad de los asientos de ajuste
+Los asientos de ajuste se realizan al fi nal de cada periodo contable y tienen el objetivo de actualizar las
+cuentas de ingresos y gastos para que estén adecuadamente enfrentados los ingresos del periodo con
+todos los gastos que se generaron para su obtención.

@@ -1,0 +1,98 @@
+Capítulo 3 Probabilidad
+taron 1050 accidentes, ¿cuántos se deben a exceso de
+velocidad?
+Sabor
+Fresa (F)
+No Fresa (FN)
+Total
+Chocolate (CH)
+22. Los registros llevados por el hospital de especialidades
+Siglo XXI en el tratamiento del cáncer, reporta que de un
+grupo de 1500 pacientes que se les detectó la enfermedad en un estado poco avanzado, 980 sobrevivieron al
+menos 10 años. El hospital reporta que en la actualidad
+tiene internados a 520 enfermos en estas condiciones.
+No Chocolate (CHN)
+Total
+a) Cuál es la probabilidad de que compre un barquillo
+con una bola de nieve de sabor fresa?
+a) ¿Cuántos de ellos se espera que sobrevivan al menos
+10 años?
+b) ¿Cuál es la probabilidad de que compre un barquillo
+con una bola de nieve que no sea de sabor fresa y una
+bola que no sea de chocolate?
+b) ¿Cuál es la probabilidad de morir antes de 10 años?
+23. Se lanzan dos dados normales en forma simultánea.
+Calcular:
+c) ¿Cuál es la probabilidad de que compre un barquillo
+con una bola de nieve de sabor fresa o una de chocolate?
+a) ¿Cuál es la probabilidad de que las dos caras sumen
+el número 10, dado que la cara del dado uno es mayor
+que la cara del dado dos?
+d) ¿Cuál es la probabilidad de que compren un barquillo
+con una segunda bola de nieve sabor fresa, dado que
+la primer bola es de chocolate?
+b) ¿Cuál es la probabilidad de que las dos caras sumen
+un número par, dado que la suma de las dos caras de
+los dados sea mayor que 5?
+28. En la Secundaria Diurna Núm. 22 en la delegación Iztapalapa, los alumnos tienen cinco talleres para seleccionar uno: artes plásticas, carpintería, computación, electricidad y cocina. Un grupo de primer año está formado
+por 55 alumnos, de los cuales 35 son mujeres y 20 hombres. El taller de cocina solo puede admitir 10, de los
+cuales uno es hombre; el taller de carpintería tiene 10
+alumnos, de los cuales cuatro son mujeres; al taller de
+electricidad asisten siete hombres de un total de 12
+alumnos; en el taller de artes plásticas, siete son mujeres; y el de computación tiene 15, de los cuales 10 son
+mujeres. Al entregar por primera vez las boletas a los
+alumnos, el tutor de grupo se pregunta:
+c) ¿Cuál es la probabilidad de que las dos caras sumen
+un número mayor que 5, dado que la cara del dado
+uno es mayor que la cara del dado dos?
+d) ¿Cuál es la probabilidad cuando la cara del dado uno
+es mayor que la cara del dado dos, dado que la suma
+de las dos caras sea mayor que 5?
+24. En una oficina hay 100 máquinas calculadoras. Algunas
+de estas (40) son eléctricas (E), mientras que otras (40)
+son manuales (M); además, algunas son nuevas 70 (N),
+mientras otras son usadas (30) (U), 40 son eléctricas y
+nuevas y 10 son manuales y usadas. Calcular:
+a) ¿Cuál es la probabilidad de que sea hombre, si está en
+a) Una persona entra en la oficina, escoge una máquina
+el taller de cocina?
+al azar y descubre que es nueva.
+b) ¿Cuál es la probabilidad de que esté en el taller de
+b) ¿Cuál es la probabilidad de que sea eléctrica, dado
+electricidad dado que es mujer?
+que se escogió una nueva?
+c) ¿Cuál es la probabilidad de que sea hombre o esté en
+c) ¿Cuál es la probabilidad de que sea nueva dado que se
+el taller de carpintería?
+escogió una eléctrica?
+29. En un curso de recuperación de Estadística I hay 60
+estudiantes: 35 de tercer semestre, 15 del cuarto, seis del
+quinto y cuatro del séptimo. El número de hombres de este
+grupo de Estadística I son: cinco de tercer, 12 de cuarto, y tres de quinto y séptimo semestre. Calcular las siguientes probabilidades.
+d) ¿Cuál es la probabilidad de que sea eléctrica dado que
+se escogió una usada?
+e) ¿Cuál es la probabilidad de que sea usada dado que se
+escogió una mecánica?
+25. A partir del cuadro de contingencia 3.19 para las variables: estudiantes de Economía y promedio mayor que 9;
+calcular:
+a) ¿Cuál es la probabilidad de que sea hombre, dado que
+es del séptimo semestre?
+a) Un estudiante tiene promedio mayor que 9, ¿cuál es
+b) ¿Cuál es la probabilidad de que sea mujer, dado que
+la probabilidad de que sea de otra materia?
+es del quinto semestre?
+b) ¿Calcular la probabilidad de que un estudiante tenga
+c) ¿Cuál es la probabilidad de que sea hombre y de terpromedio mayor que 9, dado que es de Economía?
+cer semestre?
+26. Dado que la última letra de la palabra meet es una “t”,
+¿cuál es la probabilidad de que aparezcan dos letras “e”
+juntas?
+d) ¿Cuál es la probabilidad de que sea hombre o mujer?
+e) ¿Cuál es la probabilidad de que el estudiante sea de
+tercero, cuarto o séptimo semestre?
+27. En la heladería Santa Rosa se aplicó la semana pasada,
+un cuestionario de servicio y demanda de productos. Al
+analizar la pregunta qué sabor de helado se prefiere, los
+resultados se muestran en el cuadro de contingencias.
+30. Se observan las condiciones del tiempo en un día específico; sean los siguientes sucesos: A: se observa un día con
+lluvia; B: se observa un día nublado. Se supone que 10%

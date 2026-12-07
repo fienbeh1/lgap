@@ -1,0 +1,176 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Simulación por computadora
+Con ayuda de una computadora es posible seleccionar al azar muestras de una población,
+calcular con rapidez el intervalo de confianza y mostrar la frecuencia con que los intervalos de
+confianza incluyen, aunque no siempre, el parámetro de la población. El siguiente ejemplo
+aclarará esta cuestión.
+Tras varios años en el negocio de renta de automóviles, Town Bank sabe que la distancia media
+recorrida en un contrato de cuatro años es de 50 000 millas, y la desviación estándar, de 5 000.
+Suponga que desea encontrar la proporción de los intervalos de confianza de 95% que incluirán la media poblacional de 50 000 con el sistema de software de estadística de Minitab. Para
+facilitar los cálculos, trabaje en miles de millas, en lugar de unidades de milla. Seleccione 60
+muestras aleatorias de tamaño 30 de una población con una media de 50, y una desviación
+estándar de 5.
+Ejemplo
+Los resultados de 60 muestras aleatorias de 30 automóviles cada una se resumen en la captura de pantalla que aparece a continuación. De los 60 intervalos de confianza con un nivel de
+confianza de 95%, 2% o 3.33% no incluyen la media poblacional de 50. Se resaltan los intervalos (C3 y C59) que no incluyen la media poblacional. Con la cifra de 3.33% se aproxima al
+cálculo de que 5% de los intervalos no incluirán la media poblacional, y que 58 de 60, es decir,
+96.67%, se aproxima a 95 por ciento.
+Para explicar el primer cálculo con mayor detalle, Minitab comienza con la selección de
+una muestra aleatoria de 30 observaciones de una población con una media de 50 y una desviación estándar de 5. La media de estas 30 observaciones es de 50.053. El error muestral es
+de 0.053, que se determina por medio de
+. Los puntos extremos
+del intervalo de confianza son 48.264 y 51.842. Estos puntos extremos se determinan con la
+fórmula (9-1):
+Solución
+X    50.053  50.000
+1n  50.053  1.96
+130  50.053  1.789
+X  1.96 
+One-Sample Z:
+The assumed sigma = 5
+Variable
+N
+Mean
+StDev
+SE Mean
+95.0% CI
+C1
+50.053
+5.002
+0.913
+( 48.264, 51.842)
+C2
+49.025
+4.450
+0.913
+( 47.236, 50.815)
+C3
+52.023
+5.918
+0.913
+( 50.234, 53.812)
+C4
+50.056
+3.364
+0.913
+( 48.267, 51.845)
+C5
+49.737
+4.784
+0.913
+( 47.948, 51.526)
+C6
+51.074
+5.495
+0.913
+( 49.285, 52.863)
+C7
+50.040
+5.930
+0.913
+( 48.251, 51.829)
+C8
+48.910
+3.645
+0.913
+( 47.121, 50.699)
+C9
+51.033
+4.918
+0.913
+( 49.244, 52.822)
+C10
+50.692
+4.571
+0.913
+( 48.903, 52.482)
+C11
+49.853
+4.525
+0.913
+( 48.064, 51.642)
+C12
+50.286
+3.422
+0.913
+( 48.497, 52.076)
+C13
+50.257
+4.317
+0.913
+( 48.468, 52.046)
+C14
+49.605
+4.994
+0.913
+( 47.816, 51.394)
+C15
+51.474
+5.497
+0.913
+( 49.685, 53.264)
+C16
+48.930
+5.317
+0.913
+( 47.141, 50.719)
+C17
+49.870
+4.847
+0.913
+( 48.081, 51.659)
+C18
+50.739
+6.224
+0.913
+( 48.950, 52.528)
+C19
+50.979
+5.520
+0.913
+( 49.190, 52.768)
+C20
+48.848
+4.130
+0.913
+( 47.059, 50.638)
+C21
+49.481
+4.056
+0.913
+( 47.692, 51.270)
+C22
+49.183
+5.409
+0.913
+( 47.394, 50.973)
+C23
+50.084
+4.522
+0.913
+( 48.294, 51.873)
+C24
+50.866
+5.142
+0.913
+( 49.077, 52.655)
+C25
+48.768
+5.582
+0.913
+( 46.979, 50.557)
+C26
+50.904
+6.052
+0.913
+( 49.115, 52.694)
+C27
+49.481
+5.535
+0.913
+( 47.691, 51.270)
+C28
+50.949
+5.916
+0.913
+( 49.160, 52.739)

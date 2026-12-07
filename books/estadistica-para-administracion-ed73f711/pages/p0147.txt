@@ -1,0 +1,11 @@
+32. Del siguiente grupo de datos calcule:
+a) La media, la mediana y la moda.
+b) El rango, la varianza y la desviación estándar.
+c) El coeficiente de curtosis y la asimetría.
+d) El primer y tercer cuartil.
+33. Del siguiente grupo de datos calcule:
+a) La media, la mediana y la moda.
+b) El rango, la varianza, la desviación estándar y la desviación promedio.
+c) El coeficiente de curtosis y la asimetría.
+d) El primer y tercer cuartil.
+Problemas

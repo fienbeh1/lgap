@@ -1,0 +1,42 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+La última característica de una distribución de probabilidad binomial consiste en que cada
+ensayo es independiente de cualquier otro. Que sean independientes significa que no existen
+patrones en los ensayos. El resultado de un ensayo particular no influye en el resultado de otro
+ensayo. Dos ejemplos de lo anterior son:
+• Una joven familia tiene dos niños, ambos varones. La probabilidad de que el tercer hijo
+sea un varón sigue siendo 0.50. Es decir, el género del tercer hijo es independiente de los
+otros dos.
+• Suponga que 20% de los pacientes atendidos en la sala de urgencias del Waccamaw
+Hospital no tiene seguro médico. Si el segundo paciente atendido en el turno vespertino
+hoy no tiene seguro, eso no afecta la probabilidad de que el tercero, el décimo o cualquiera de los otros pacientes cuente o no con seguro.
+1.
+El resultado de cada ensayo de un experimento se clasifica en una de dos categorías
+mutuamente excluyentes: éxito o fracaso.
+2.
+La variable aleatoria permite contar el número de éxitos en una cantidad fija de ensayos.
+3.
+La probabilidad de éxito y fracaso es la misma en cada ensayo.
+4.
+Los ensayos son independientes, lo cual significa que el resultado de un ensayo no
+influye en el resultado del otro.
+¿Cómo se calcula una probabilidad binomial?
+Para construir una probabilidad binomial particular se necesita: 1) el número de ensayos y 2)
+la probabilidad de éxito de cada ensayo. Por ejemplo, si un examen al término de un seminario de administración incluye 20 preguntas de opción múltiple, el número de ensayos es 20. Si
+cada pregunta contiene cinco opciones y sólo una de ellas es correcta, la probabilidad de éxito
+en cada ensayo es 0.20. Por consiguiente, la probabilidad de que una persona sin conocimientos del tema acierte la respuesta a una pregunta es de 0.20. De modo que se cumplen las condiciones de la distribución binomial recién indicadas.
+Una probabilidad binomial se calcula mediante la fórmula:
+P(x)  nCx x(1  )n  x
+(6-3)
+donde:
+C es el símbolo de combinación.
+n es el número de ensayos.
+x es la variable aleatoria definida como el número de éxitos.
+ es la probabilidad de éxito en cada ensayo.
+Empleamos la letra griega  (pi) para representar un parámetro de población binomial. No confundir con la constante matemática 3.1416.
+Ejemplo
+US Airways tiene cinco vuelos diarios de Pittsburgh al Aeropuerto Regional de Bradford,
+Pennsylvania. Suponga que la probabilidad de que cualquier vuelo llegue tarde sea de 0.20.
+¿Cuál es la probabilidad de que ninguno de los vuelos llegue tarde hoy? ¿Cuál es la probabilidad de que exactamente uno de los vuelos llegue tarde hoy?
+Solución
+Aplique la fórmula (6-3). La probabilidad de que un vuelo llegue tarde es de 0.20, así,   0.20.
+Hay cinco vuelos, por lo que n  5, y x, la variable aleatoria, se refiere al número de éxitos. En

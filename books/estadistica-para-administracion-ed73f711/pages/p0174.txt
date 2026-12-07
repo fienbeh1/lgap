@@ -1,0 +1,71 @@
+Capítulo 3 Probabilidad
+C
+Cuadro 3.9 Espacio muestral
+Partido político
+Género
+PAN
+PRI
+PRD
+PT
+Verde Ecologista
+Convergencia
+Total
+Mujeres (M)
+Hombres (H)
+Total
+Fuente: Datos hipotéticos.
+Sucesos:
+A: hombre.
+B: mujer.
+Con la regla de adición, calcule la probabilidad de que al seleccionar una persona de la
+muestra, esta esté afiliada al partido político PT y sea hombre o mujer.
+P(A o B) 5 P(A x B) 5 P(A) 1 P(B)
+x
+(
+)
+P A
+B 5
+x
+(
+)
+0.083
+P A
+B 5
+2. El periódico El Día lanza una campaña de suscripción solo para los primeros 10 días del mes
+de enero. Esta consiste en entregar, en el domicilio del suscriptor, el periódico durante 365 días
+así como 12 ejemplares de la revista Progreso, todo por un costo de $2 200 al año. La forma de
+suscripción y pago se muestra en el cuadro 3.10.
+C
+Cuadro 3.10 Espacio muestral
+Forma de
+suscripción
+Número de
+suscriptores
+Tarjeta
+de crédito
+Tarjeta
+de débito
+Efectivo
+Módulos
+2 217
+1 255
+Internet
+Bancos
+2 943
+1 546
+Total
+5 831
+1 398
+2 098
+2 235
+Sucesos:
+A: forma de suscripción en módulos.
+B: forma de suscripción por internet.
+Con la regla de adición, calcule la probabilidad de que una persona seleccionada de la
+muestra haya realizado su suscripción en el módulo o por internet.
+P(A o B) 5 P(A x B) 5 P(A) 1 P(B)
+P A
+B
+x
+(
+)

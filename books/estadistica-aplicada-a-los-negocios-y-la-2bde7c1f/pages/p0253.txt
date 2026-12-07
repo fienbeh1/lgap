@@ -1,0 +1,54 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+La curva normal es simétrica
+Dos mitades idénticas
+Cola
+Cola
+En teoría, la curva
+En teoría, la curva
+tiende a – q
+tiende a + q
+La media, la
+mediana y la
+moda son iguales
+GRÁFICA 7-3 Características de una distribución normal
+No sólo existe una distribución de probabilidad normal, sino una familia. Por ejemplo, en
+la gráfica 7-4 se comparan las distribuciones de probabilidad del tiempo de servicio de los
+empleados de tres diferentes plantas. En la planta de Camden, la media es de 20 años, y la
+desviación estándar, de 3.1 años. Existe otra distribución de probabilidad normal del tiempo
+de servicio en la planta de Dunkirk, donde   20 años y   3.9 años. En la planta de Elmira,
+  20 años y   5.0 años. Observe que las medias son las mismas, pero las desviaciones
+estándar difieren.
+Medias iguales, desviaciones
+estándares diferentes.
+σ  3.1 años,
+planta de Camden
+σ  3.9 años,
+planta de Dunkirk
+σ  5.0 años,
+planta de Elmira
+37 40
+7 10 13 16 19 22 25 28
+μ  20 años de servicio
+GRÁFICA 7-4 Distribución de probabilidad normal con medias iguales y desviaciones estándar
+diferentes
+La gráfica 7-5 muestra la distribución de los pesos de las cajas de tres cereales. Los pesos
+tienen una distribución normal con diferentes medias e idéntica desviación o estándar.
+Medias diferentes, desviación
+estándar igual.
+Sugar
+Yummies
+Alphabet
+Weight
+Droppers
+Gems
+σ = 1.6 gramos
+σ = 1.6 gramos
+σ = 1.6 gramos
+
+gramos
+
+gramos
+
+gramos
+GRÁFICA 7-5 Distribución de probabilidad normal con diferentes medias y desviación
+estándar igual

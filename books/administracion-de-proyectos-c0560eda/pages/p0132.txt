@@ -1,0 +1,48 @@
+108 Administración de proyectos
+Variable
+Más fl exible
+Medianamente fl exible
+Rígido
+Comentarios
+Alcance
+X
+Tiempo
+X
+Costo
+X
+Calidad
+X
+C:\Proyectos\Feria\Planeación\EnunciadoAlcance.doc
+Página 1 de 1
+6) Para el mismo evento de la feria estudiantil, otro equipo de la licenciatura en mercadotecnia decidió desarrollar un proyecto de producción a gran escala de una
+salsa picante embotellada que actualmente elabora de manera casera la familia de
+uno de los integrantes del equipo. Como todavía no tienen la autorización de la
+familia para llevar a la práctica este plan, no quieren hacer compromisos comerciales. Al proyecto lo han denominado “Lanzamiento de la salsa Mexibana”.
+a) Dado el Enunciado del alcance que se muestra más adelante, proponga una
+EDT usando como técnica el juicio de expertos y colocando en el primer nivel de
+descomposición las fases del mismo. Elabore paralelamente el Diccionario de la
+EDT. Recuerde que se deben subdividir los principales entregables y el trabajo del
+proyecto en componentes más pequeños y manejables.
+LANZAMIENTO DE LA SALSA “MEXIBANA”
+<AUTORES>
+Control de cambios y versiones
+Versión
+Fecha
+Responsable
+Cambios
+1.0
+01/02/07
+FRM
+1. Justifi cación del proyecto
+Necesidad de empleo y de aprobar la materia de desarrollo de nuevos productos con una califi cación sobresaliente.
+2. Metodología del proyecto
+La parte de ejecución técnica se desarrollará en las siguientes fases:
+• Defi nición de requisitos de stand
+• Diseño de stand y de materiales de promoción
+• Adquisición de partes para montaje
+• Elaboración de 10 muestras de salsa embotellada
+• Registro de propiedad intelectual (marca, diseño, etcétera)
+• Montaje
+• Exposición
+• Desmontaje
+Para la administración del proyecto se empleará la metodología del PMI.

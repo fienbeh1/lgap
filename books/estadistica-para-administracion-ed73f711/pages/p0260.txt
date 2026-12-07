@@ -1,0 +1,41 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+Hay dos técnicas que pueden utilizarse para efectuar un muestreo aleatorio simple: el muestreo
+con sustitución y el muestreo sin sustitución.
+Muestreo con sustitución o con reemplazo
+En este caso, la probabilidad de seleccionar el primer elemento de la muestra es la misma que la
+del segundo, la del tercero, y así sucesivamente, hasta seleccionar el último elemento muestral.
+Esto es posible porque se conoce el número de elementos y nunca se modifica, ya que al seleccionar el primero, este se registra con el código que tiene marcado y regresa al recipiente que contiene todos los elementos de la población. La expresión matemática para conocer la probabilidad de
+cada elemento es la siguiente:
+5 1
+p
+N
+Se tiene una urna con treinta esferas (N 5 30), se van a extraer cinco esferas para conformar una
+muestra (n 5 5), con la técnica de muestreo con sustitución, el resultado de estas extracciones se
+muestran en siguiente cuadro:
+EJEMPLO 1
+Núm.
+Dato
+Probabilidad
+1/30
+1/30
+1/30
+1/30
+1/30
+Muestreo sin sustitución o sin reemplazo
+Este muestreo se caracteriza porque el número de elementos de la población disminuye conforme
+se realiza la selección de cada uno, ya que al seleccionar y registrar un elemento, este ya no regresa al recipiente que contiene a todos los elementos. Entonces, al seleccionar el primer elemento, su
+probabilidad es:
+La probabilidad del segundo es:
+La del tercero será:
+y así sucesivamente.
+5 1
+p
+N
+p
+N
+p
+N
+Se tiene una urna con treinta esferas (N 5 30), se van a extraer cinco esferas para conformar una
+muestra (n 5 5), con la técnica de muestreo sin sustitución, el resultado de estas extracciones se
+muestran en siguiente cuadro:
+EJEMPLO 2

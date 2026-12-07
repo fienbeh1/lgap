@@ -1,0 +1,64 @@
+de granos. En ese caso, la recompensa del inventor del ajedrez debería ocupar un
+volumen aproximado de 12 000 000 000 000 m3, o lo que es lo mismo, 12 000 km3. Si el
+granero tuviera 4 m de alto y 10 m de ancho, su longitud debería de ser de 300 000 000
+de km, o sea, el doble de la distancia que separa la Tierra del Sol.
+El rey hindú no podía, naturalmente, entregar semejante recompensa. Sin embargo, con un conocimiento sólido en matemáticas, hubiera podido librarse de esta
+deuda tan gravosa; para ello le habría bastado simplemente proponer a Seta que él
+mismo contara, grano a grano, el trigo que le correspondía.
+Efectivamente, si Seta, puesto a contar, hubiera trabajado día y noche contando
+un grano por segundo, en el primer día habría contado 86 400 granos, para contar
+un millón de granos habría necesitado como mínimo 10 días de continuo trabajo; un
+metro cúbico de trigo lo habría contado aproximadamente en medio año. Por consiguiente, aunque Seta hubiera consagrado el resto de su vida a contar los granos de
+trigo que le correspondían, habría recibido sólo una parte ínfima de la recompensa
+exigida.
+Ejercicios 4.3
+1.
+Diga si las siguientes sucesiones son geométricas, suponiendo que el
+patrón continúa. En caso afirmativo, obtenga la razón común.
+a) 1, 1.4, 1.96, 2.744, 3.8416, …
+b) 1
+4 , 1
+8 , 1
+16 , 1
+32 , 1
+64 …
+c) 30, 34, 38, 42, 46, …
+d) 2,  6, 18,  54, 162, …
+e) 8, 8(2.7), 8(2.7)2, 8(2.7)3, …
+f) 5, 10, 20, 60, 180, …
+2. Obtenga los primeros cinco términos de la sucesión geométrica así
+como la razón común.
+n 1
+=
+−
+a) a
+4(3)
+n
+n
+b) a
+(2.65)
+n
+c) a
+a
+n 1
+=
+−
+, con a
+2.5
+n
+3. Escriba los primeros seis términos de la sucesión geométrica con:
+a) a
+r
+12 y
+b) a
+r
+4 y
+1 = −
+= −
+c) a
+r
+25 y
+1 = −
+=
+4. Encuentre el término número 30 de la sucesión geométrica 10, 9, 8.1,. . .
+Matemáticas financieras

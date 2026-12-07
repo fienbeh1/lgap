@@ -1,0 +1,59 @@
+Capítulo 10 Inmuebles, planta y equipo
+Navega por internet a través de sitios de empresas públicas e identifi ca ejemplos adicionales de situaciones en las
+que el cálculo de la depreciación es importante para la toma de decisiones.
+b) Depreciación por unidades producidas
+El método de las unidades producidas para depreciar un activo se basa en el número total de unidades
+que se usarán, o las unidades que puede producir el activo, o la cantidad de horas que trabajará el activo,
+o el número de kilómetros que recorrerá de acuerdo con la fórmula.
+Monto de la depreciación por unidad de
+asignación
+Número de unidades, horas o
+kilómetros usados durante el periodo
+×
+Costo – valor de desecho
+Unidades de uso, horas o kilómetros =
+Monto de depreciación anual =
+Monto de la depreciación
+Número de unidades,
+por unidad de asignación, horas o kilómetros usados
+×
+Por ejemplo, la máquina utilizada en el ejemplo anterior tiene una vida útil calculada en cerca de
+720 000 unidades de producción y durante el primer año produjo 60 000 unidades. El costo por unidad es:
+$760 000 – $40 000
+720 000 unidades
+= $1 de gasto por unidad producida
+Para calcular el gasto por depreciación se multiplica el costo por unidades por el total de unidades
+producidas en el periodo:
+$1 × 60 000 unidades = $60 000 de gasto por depreciación anual
+La depreciación anual de la máquina durante seis años se muestra en la siguiente tabla:
+Costo por
+Unidades
+producidas
+Depreciación
+Año
+unidad
+anual
+$1
+$70 000
+$70 000
+80 000
+80 000
+90 000
+90 000
+100 000
+100 000
+60 000
+60 000
+50 000
+50 000
+Total
+$450 000
+$450 000
+Los métodos de depreciación en línea recta y unidades producidas distribuyen el gasto por depreciación de una manera equitativa. Con el método de línea recta , el importe de la depreciación
+es el mismo para cada periodo contable. Cuando se aplica el método de unidades producidas , el costo de depreciación de cada unidad producida es el mismo, ya sean horas o kilómetros, pero la cifra total
+de depreciación de cada periodo depende de cuántas unidades se producen, cuántas horas se emplean o
+los kilómetros recorridos durante el periodo.
+Métodos de depreciación acelerada
+Los métodos de depreciación acelerada , en contraste con los lineales, producen un gasto por depreciación más grande en los primeros años del uso del activo fi jo, que en los últimos años de su vida útil. De
+los métodos de depreciación acelerada, los más importantes son el método del doble saldo decreciente
+y el método de la suma de años dígitos.

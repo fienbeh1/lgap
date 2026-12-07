@@ -1,0 +1,89 @@
+Juegos de oligopolio
+Si las dos engañan en un convenio de colusión, la producción de cada una es de 3 000 unidades por semana y
+el precio es de 6 000 dólares por unidad. Cada una de las
+empresas obtiene utilidades económicas iguales a cero.
+Ambas empresas hacen trampa Suponga que ambas
+empresas engañan como lo hizo Treta en el ejemplo anterior. Cada una le dice a la otra que es incapaz de vender
+su producción al precio estipulado y, por lo tanto, planea
+bajarlo. Pero como ambas empresas engañan, cada una
+propone precios cada vez más bajos. Mientras el precio
+exceda el costo marginal, cada empresa tendrá un incentivo para aumentar su producción, es decir, para engañar
+a la otra; sólo cuando el precio iguala el costo marginal,
+desaparece el incentivo para hacer trampa. Esta situación
+surge cuando el precio ha llegado a 6 000 dólares. A este
+precio, el costo marginal es igual al precio, el cual, a su
+vez, es igual al costo total promedio mínimo. A un precio menor que 6 000 dólares, ambas empresas incurren
+en una pérdida económica. A un precio de 6 000 dólares,
+ambas empresas cubren todos sus costos y obtienen
+una utilidad económica igual a cero (es decir, obtienen una utilidad normal). Además, al precio de 6 000 dólares, cada empresa desea producir 3 000 unidades por
+semana, de modo que la producción de la industria es
+de 6 000 unidades semanales. Dadas las condiciones de
+la demanda, 6 000 unidades pueden venderse a un precio de 6 000 dólares cada una.
+La matriz de recompensas Ahora que se han descrito
+las estrategias y recompensas de un juego de duopolio,
+podemos resumirlas como la matriz de recompensas
+del juego, para luego buscar el equilibrio de Nash.
+La tabla 15.2 presenta la matriz de recompensas
+para este juego. Está elaborada de la misma manera
+que la matriz de recompensas para el dilema de los
+prisioneros de la tabla 15.1. Los cuadros muestran las
+recompensas para las dos empresas, Treta y Engranaje.
+En este caso, las recompensas corresponden a las utilidades (en el del dilema de los prisioneros, las recompensas fueron años de sentencia.)
+La tabla muestra que si ambas empresas hacen trampa
+(cuadro superior izquierdo), logran un resultado perfectamente competitivo: cada una de ellas obtiene utilidades
+económicas de cero. Si ambas empresas cumplen el convenio (cuadro inferior derecho), la industria obtiene las
+mismas utilidades que si se tratara de un monopolio y
+cada empresa produce utilidades económicas de 2 millones de dólares. Los cuadros superior derecho e inferior
+izquierdo muestran la recompensa cuando una empresa hace trampa mientras la otra cumple. La empresa
+que hace trampa obtiene utilidades económicas de
+4.5 millones de dólares, mientras que la que cumple
+incurre en una pérdida de 1 millón de dólares.
+La figura 15.7 ilustra la situación descrita. En la gráfica (a), cada empresa produce 3 000 unidades por semana
+y su costo total promedio es el mínimo (6 000 dólares
+por unidad). El mercado en su conjunto, en la gráfica (b),
+opera en un punto donde la curva de demanda del mercado (D) se cruza con la curva de costo marginal de la
+industria (CMI). Cada empresa ha bajado su precio y
+aumentado su producción en un intento por sacar ventaja sobre la otra. Cada una ha llevado este proceso tan
+lejos como le ha sido posible sin incurrir en una pérdida
+económica.
+El equilibrio de Nash en el dilema de los duopolistas
+Los duopolistas se enfrentan a un dilema semejante al
+de los prisioneros. ¿Deben cumplir el convenio o hacer
+trampa? Para responder esta pregunta debemos encontrar el equilibrio de Nash.
+Acabamos de describir un tercer resultado posible para
+el juego de este duopolio: ambas empresas hacen trampa.
+FIGURA 15.7
+Ambas empresas hacen trampa
+Si ambas empresas hacen trampa y aumentan su producción, el convenio de colusión
+se viene abajo. El límite para que esto ocurra
+es el equilibrio competitivo. Ninguna de
+las empresas bajará su precio a menos
+de 6 000 dólares (el costo total promedio
+mínimo), ya que de hacerlo incurrirían en
+pérdidas. En la gráfica (a), cada empresa
+produce 3 000 unidades por semana a un
+costo total promedio de 6 000 dólares por
+unidad. En la gráfica (b), con una producción total de 6 000 unidades, el precio baja
+a 6 000 dólares. Entonces cada empresa
+obtiene utilidades económicas de cero. Este
+nivel de producción y este precio son los que
+prevalecerían en una industria competitiva.
+Precio y costo
+Precio y costo
+(miles de dólares por unidad)
+(miles de dólares por unidad)
+CM
+CM I
+CTP
+Si ambas empresas
+hacen trampa, se
+logra un resultado
+competitivo
+D
+Cantidad (miles de
+conmutadores por semana)
+Cantidad (miles de
+conmutadores por semana)
+(a) Empresa individual
+(b) Industria
+animación

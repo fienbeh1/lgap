@@ -1,0 +1,62 @@
+13.8 Estimaciones de intervalo de predicción
+El primer paso es determinar el número de copiadoras que se espera que venda un representante de ventas si él o ella hacen 25 llamadas. Éste es 48.5526, determinado por
+1.1842X  18.9476  1.1842(25).
+Para encontrar el valor t, primero necesita conocer el número de grados de libertad. En
+este caso, los grados de libertad son n  2  10  2  8, con un nivel de confianza de 95%.
+Para encontrar el valor de t, desplácese hacia abajo a la izquierda de la columna del apéndice
+B.2 a 8 grados de libertad, y después muévase por la columna con el nivel de confianza de
+95%. El valor de t es 2.306.
+En la sección anterior se calculó que el error estándar de estimación era de 9.901. Sea X
+ 25,
+y de la tabla 13-4,
+Sustituya estos valores en la fórmula (13-10) para determinar el intervalo de confianza.
+Yˆ  18.9476 
+©(X  X )2  760.
+X  ©Xn  22010  22,
+(X
+X )2
+n
+Intervalo de confianza
+Yˆ
+tsy # x B
+©(X
+X )2
+48.5526
+2.306(9.901) B
+(25
+22)2
+48.5526
+7.6356
+Por lo tanto, el intervalo de confianza de 95% de todos los representantes de ventas que hacen
+25 llamadas es de 40.9170 a 56.1882. Para interpretar esto, redondee los valores. Si un representante de ventas hace 25 llamadas, debería vender 48.6 copiadoras. Es probable que estas
+ventas varíen de 40.9 a 56.2 copiadoras.
+Suponga que se desea estimar el número de copiadoras que vendió Sheila Baker, quien
+hizo 25 llamadas. El intervalo de predicción de 95% se determina como sigue:
+(X
+X )2
+Intervalo de predicción
+Yˆ
+tsy # x B1
+n
+©(X
+X )2
+48.5526
+2.306(9.901) B1
+(25
+22)2
+48.5526
+24.0746
+Así, el intervalo es de 24.478 a 72.627 copiadoras. Se concluye que el número de copiadoras
+que venderá un representante que haga 25 llamadas estará aproximadamente entre 24 y 73.
+Este intervalo es muy grande. Es mucho mayor que el intervalo de confianza de todos los representantes que hagan 25 llamadas. Sin embargo, es lógico que deba haber más variación en la
+estimación de ventas de un individuo que de un grupo.
+En la siguiente gráfica de Minitab se muestra la relación entre la recta de regresión (en el
+centro), el intervalo de confianza (en color rojo) y el intervalo de predicción (en color verde). Las
+bandas del intervalo de predicción siempre están más alejadas de la recta de regresión que
+las del intervalo de confianza. Asimismo, a medida que los valores de X se alejan del número
+medio de llamadas (22), ya sea en dirección positiva o negativa, las bandas del intervalo de
+confianza y del intervalo de predicción se ensanchan. Esto se debe al numerador del término
+de la derecha debajo del radical en las fórmulas (13-10) y (13-11). Es decir, cuando el término
+aumenta, también aumentan los anchos del intervalo de confianza y del intervalo
+de predicción. En otras palabras, las estimaciones son menos precisas cuando hay un alejamiento, en cualquier dirección, de la media de la variable independiente.
+(X  X )2

@@ -1,0 +1,42 @@
+Capítulo 8 Pruebas de hipótesis
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de no
+aceptación, la gerencia deberá no aceptar la hipótesis nula (H0) y aceptar la hipótesis
+alternativa (H1 ), ya que hay evidencia estadística de que la proporción de productos
+con algún defecto ha disminuido debido a las modificaciones realizadas a la línea de
+producción.
+Finalmente, cabe mencionar que las pruebas de hipótesis para proporciones poblacionales de
+muestras pequeñas (n , 30) no se describirán en este texto, por un lado porque la distribución
+de probabilidad se aproxima más a una distribución binomial y no a una distribución normal, y
+por otro, que en la práctica casi nunca se realizan pruebas de hipótesis para proporciones poblacionales con muestras pequeñas (n , 30).
+Empleo del valor p en las pruebas de hipótesis
+Con el uso de los paquetes estadísticos para computadora apareció el concepto del valor p, un
+nuevo enfoque que permite probar hipótesis.
+El valor p es la probabilidad de obtener un estadístico de prueba igual o más extremo que el
+resultado obtenido a partir de los datos muestrales, dado que la hipótesis nula H0 es cierta.
+En otras palabras, el valor p es el nivel más bajo de significancia (a) al cual se puede no aceptar
+la hipótesis nula. Comprende el área en la cola que está más allá del valor del estadístico para la
+muestra. A medida que el estadístico de la prueba se adentra en la región de no aceptación, ello
+indica una mayor evidencia para no aceptar la hipótesis nula, y se observa que el valor de p se hace
+más pequeño.
+Al suponer que la hipótesis nula H0 sea cierta, un valor de p muy pequeño es una fuerte evidencia para no aceptar la hipótesis nula, ya que indica que es muy poco probable que el dato observado se presente.
+El valor p también se conoce como nivel observado de significancia.
+Por tanto, la regla para no aceptar una hipótesis nula mediante el uso del valor p es:
+No aceptación H0 si el valor p , a
+Independientemente del tipo de prueba de hipótesis a que se haga referencia, esta regla es válida
+para pruebas de hipótesis de dos extremos, o bien de un extremo.
+Si se retoman los datos del ejemplo 2 y se realiza la prueba de hipótesis utilizando el valor p.
+EJEMPLO 9
+Solución
+Paso 1: X 5 365 toneladas (valor supuesto de la media poblacional).
+H0 : m 5 365 (la producción diaria es de 365 toneladas).
+H1 : m Z 365 (la producción diaria es distinta de 365 toneladas; podría ser de más de 365
+toneladas, o bien de menos de 365 toneladas).
+Prueba de hipótesis de dos extremos, bilateral o de dos colas.
+Paso 2: a 5 0.05, y para la muestra: X 5 370, S 5 18, n 5 35.
+Paso 3: El valor estadístico de prueba será:
+1.643
+Z
+X
+X
+S
+n

@@ -1,0 +1,64 @@
+CAPÍTULO 13 Regresión lineal y correlación
+13.1 Introducción
+En los capítulos 2 a 4 abordamos la estadística descriptiva. Los datos sin procesar se organizaron en una distribución de frecuencias, y se calcularon varias
+medidas de ubicación y de dispersión para describir las características importantes de la distribución. En los capítulos 5 a 7 describimos la probabilidad
+y creamos distribuciones de probabilidad a partir de enunciados de probabilidad. En el capítulo 8 se inició el estudio de la inferencia estadística, donde
+recolectamos una muestra para estimar un parámetro poblacional como la
+media poblacional o la proporción de la población. Además, utilizamos los
+datos de la muestra para probar una inferencia o hipótesis acerca de una
+media poblacional o una proporción poblacional, la diferencia entre dos medias poblacionales, o si varias medias poblacionales eran iguales. Todas estas
+pruebas implicaron sólo una variable de intervalo (o de razón), como la ganancia que se obtiene por la venta de un auto, el ingreso de los presidentes de un
+banco o el número de pacientes admitidos cada mes en un hospital.
+En este capítulo, el foco de interés cambia hacia el estudio de la relación
+entre dos variables de intervalo (o de razón). En todos los campos de negocios, identificar y estudiar las relaciones entre variables puede proporcionar
+información sobre las formas de elevar las ganancias, métodos para reducir
+los costos o variables para predecir la demanda. Para comercializar sus productos, muchas
+empresas reducen sus precios a través de cupones y descuentos para aumentar sus ventas.
+En este ejemplo, nos interesa la relación entre dos variables: la reducción de precios y las ventas. Para recabar datos, una compañía puede probar en el mercado una variedad de métodos
+de reducción de precios y observar el comportamiento de las ventas. En economía, usted
+encontrará muchas relaciones entre ambas variables que constituyen la base de la economía,
+tales como abastecimiento y demanda, y demanda y precio.
+A manera de otro ejemplo familiar, recuerde que en la sección 4-6 del capítulo 4 utilizamos los datos del Applewood Auto Group para mostrar la relación entre dos variables con un
+diagrama de dispersión. Se graficó la ganancia por vehículo en el eje vertical y la edad del
+comprador en el eje horizontal. Vea la captura de pantalla del software estadístico en la página 125. En ese diagrama se observó que, a medida que aumentaba la edad del comprador, la
+ganancia por vehículo también se incrementaba.
+Estadística en acción
+Otros ejemplos de relaciones entre dos variables son:
+• ¿Existe alguna relación entre la cantidad que Healthtex gasta por mes en publicidad y sus
+ventas mensuales?
+• ¿El número de metros cuadrados en una casa está relacionado con el costo de calefacción de esa casa en enero?
+• En un estudio de eficiencia de combustible, ¿existe una relación entre las millas por galón
+y el peso del auto?
+• ¿Hay alguna relación entre el número de horas que estudiaron los alumnos para un examen y la calificación que obtuvieron?
+En este capítulo se amplía esta idea. Es decir, se desarrollan medidas numéricas para
+expresar la relación entre dos variables. ¿Es fuerte o débil la relación, o es directa o inversa?
+Además, se desarrolla una ecuación para expresar la relación entre variables, lo que permite
+estimar una variable con base en otra.
+Para comenzar el estudio de las relaciones entre ambas variables, se examinan el significado y el propósito de un análisis de correlación. Continuamos con el desarrollo de una
+ecuación matemática que permita estimar el valor de una variable con base en el valor de otra,
+procedimiento que se conoce como análisis de regresión. También se evaluará la capacidad
+de la ecuación para hacer estimaciones correctas.
+El transbordador espacial
+Challenger explotó el 28
+de enero de 1986. Una
+investigación para determinar la causa examinó a
+cuatro contratistas:
+Rockwell International,
+responsable del transbordador y motores,
+Lockheed Martin, del
+apoyo terrestre, Martin
+Marietta de los tanques
+de combustible externos,
+y Morton Thiokol de los
+cohetes aceleradores de
+combustible sólido.
+Después de varios meses,
+en la investigación se
+determinó responsable
+de la explosión a los
+empaques en forma de
+“O” producidos por
+Morton Thiokol. Un
+estudio de los precios de
+las acciones del contratis-
+(continúa)

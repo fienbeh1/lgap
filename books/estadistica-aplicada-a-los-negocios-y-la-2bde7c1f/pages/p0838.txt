@@ -1,0 +1,176 @@
+59. a) 0.0968, determinado mediante
+5. a)
+μ = 50(0.40) = 20
+Muestra
+Valores
+Suma
+Media
+σ2 = 50(0.40)(0.60) = 12
+12,12
+σ = √12 = 3.46
+12,14
+z = (24.5 − 20)/3.46 = 1.30.
+12,16
+12,14
+El área es 0.4032. Entonces, para 25 o más, 0.5000 – 0.4032 =
+12,16
+0.0968.
+14,16
+61. a) 1.65 = (45 − μ)/5
+μ = 36.75
+b) 1.65 = (45 − μ)/10
+μ = 28.5
+b) μx = (12 + 13 + 14 + 13 + 14 + 15)/6 = 13.5
+c) z = (30 − 28.5)/10 = 0.15,
+µ = (12 + 12 + 14 + 16)/4 = 13.5
+entonces 0.5000 + 0.0596 = 0.5596
+c)
+Mayor dispersión con los datos de la población, si se compara
+63.
+a)
+21.19%, calculado mediante z = (9.00 – 9.20)/0.25 = -0.80,
+con las medias muestrales, que varían de 12 a 15, mientras
+entonces 0.5000 - 0.2881 = 0.2119
+que la población varía de 12 a 16.
+7. a)
+b)
+Incremente la media, z = (9.00 – 9.25)/0.25 = −1.00,
+Muestra
+Valores
+Suma
+Mediana
+P = 0.5000 - 0.3413 = 0.1587.
+Reduzca la desviación estándar. σ = (9.00 – 9.20)/
+12,12,14
+12.66
+0.15 = −1.33; P = 0.5000 – 0.4082 = 0.0918.
+12, 12, 15
+13.00
+Reducir la desviación estándar es mejor porque un porcentaje
+12,12, 20
+14.66
+menor de jamones estarán por debajo del límite.
+14,15,20
+16.33
+65.
+a)
+z = (60 - 52)/5 = 1.60, así que 0.5000 – 0.4452 = 0.0548
+12,14,15
+13.66
+b) Sea z = 0.67, entonces 0.67 = (X − 52)/5 y X = 55.35, ajuste
+12,14, 15
+13.66
+el millaje a 55 350
+12, 15, 20
+15.66
+c) z = (45 − 52)/5 = −1.40, entonces 0.5000 – 0.4192 = 0.0808
+12,15,20
+15.66
+470 - μ
+500 - μ
+12,14,20
+15.33
+67.
+= 0.25
+= 1.28
+σ = 29 126 y
+12,14,20
+15.33
+σ
+b
+μ = 462 718
+(12.66 + . . . + 15.33 + 15.33)
+69.
+μ = 150(0.15) = 22.5
+σ = √150(0.15)(0.85) = 4.37
+b) μ =
+= 14.6
+z = (29.5 − 22.5)/4.37 = 1.60
+P(z > 1.60) = .05000 – 0.4452 = 0.0548
+μ = (12 + 12 + 14 + 15 + 20)/5 = 14.6
+c)
+La dispersión de la población es mayor que la de las medias
+71.
+a) 0.4262, calculado por 1 – e[(−1/27) (15)]
+muestrales. Las medias muestrales varían de 12.66 a 16.33,
+b) 0.1084, calculado por e[(−1/27) (60)]
+mientras que la población varía de 12 a 20.
+c)
+0.1403, calculado por e[(−1/27) (30)] — e[(−1/27) (45)]
+( )
+20, calculado mediante 6C3
+d)
+2.84 segundos, calculado por -27 In(0.9)
+b)
+73.
+a)
+0.2835, calculado por 1 − e[(−1/300 000) (100 000)]
+Muestra
+Casos
+Suma
+Media
+b)
+0.1889, calculado por e[(−1/300 000) (500 000)]
+Ruud, Wu, Sass
+3,6,3
+4.00
+c)
+0.2020, calculado por e[(−1/300 000) (200 000)]
+e[(-1/300 000)(350 000)]
+Ruud, Sass, Flores
+3,3,3
+3.00
+d)
+Tanto la media como la desviación estándar son 300 000
+horas.
+Sass, Flores, Schueller
+3,3,1
+2.33
+75.
+(e
+0.0655, calculado por 0.5000 – 0.4345, con z = (3 500 –
+2 448)/698 = 1.51; esto nos lleva a 2.0 equipos, calculado por
+30(0.0655). En realidad, tres equipos tuvieron una asistencia de
+c) μx = 2.67, calculado mediante
+53.33
+más de 3.5 millones, así que la estimación es bastante exacta.
+b)
+0.8729, calculado por 0.5000 + 0.3729, con z = (50 –
+μ = 2.67, calculado mediante (3 + 6 + 3 + 3 + 0 + 1)/6.
+88.51)/33.90 = –1.14; esto nos lleva a 26.2 equipos, calculado
+Son iguales.
+por 30(0.8729). Hay 27 equipos con salarios superiores a $50
+d)
+millones, así que la estimación es muy buena.
+Población
+CAPÍTULO 8
+.50
+a) 303 Lousiana, 5 155 S. Main, 3 501 Monroe, 2 652 W. Central.
+b)
+Las respuestas variarán.
+.40
+Probabilidad
+c)
+630 Dixie Hwy, 835 S. McCord Rd, 4 624 Woodville Rd
+d)
+Las respuestas variarán
+.30
+3.
+(e
+Bob Schmidt Chevrolet
+Great Lakes Ford Nissan
+.20
+Grogan Towne Chrysler
+Southside Lincoln Mercury
+.10
+Rouen Chrysler Jeep Eagle
+b)
+Las respuestas variarán
+c)
+Yark Automotive
+2 μ
+Thayer Chevrolet Geo Toyota
+Número de casos
+Franklin Park Lincoln Mercury
+Mathews Ford Oregon, Inc.
+Valiton Chrysler

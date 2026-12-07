@@ -1,0 +1,73 @@
+CAPÍTULO 15 Números índice
+53. La gerencia de las tiendas Ingalls Super Discount, con varios locales en el área de Oklahoma City,
+desea elaborar un índice de la actividad económica del área metropolitana. La gerencia está de
+acuerdo en que, si el índice revela una economía en receso, el inventario se deberá mantener en
+un nivel bajo.
+Tres series parecen prometedoras como factores de predicción de la actividad económica: las
+ventas al menudeo en el área, los depósitos bancarios y el empleo. Todos estos datos se pueden
+obtener del gobierno de Estados Unidos. Las ventas al menudeo tendrán una ponderación de
+40%, los depósitos bancarios, 35%, y el empleo, 25%. Los datos ajustados por temporada del primer trimestre del año son:
+Ventas al
+Depósitos bancarios
+Empleo
+Mes
+menudeo (millones)
+(miles de millones)
+(miles)
+Enero
+8.0
+Febrero
+6.8
+Marzo
+6.4
+Elabore un índice de la actividad económica de cada uno de los tres meses, con enero como periodo base.
+54. En la siguiente tabla se da la información sobre el Índice de Precios al Consumidor y el ingreso
+neto mensual de Bill Martin, empleado de Jeep Corporation.
+Índice de Precios al
+Ingreso neto
+Año
+Consumidor (1982-1984  100)
+mensual de Martin
+1982-1984
+100.0
+$ 600
+214.537
+2 000
+a) ¿Cuál es el poder de compra del dólar en 2009 con base en el periodo 1982-1984?
+b) Determine el ingreso mensual “real” de Martin en 2009.
+55. Suponga que el Índice de Precios al Productor y las ventas de Hoskin’s Wholesale Distributors de
+1995 y 2009 son:
+Año
+Índice de Precios al Productor
+Ventas
+127.9
+$2 400 000
+172.5
+3 500 000
+¿Cuáles son las ventas reales (o ventas deflacionadas) de Hoskin’s en los dos años?
+Comandos de software
+1. Los comandos en Excel de la hoja de cálculo de la página
+582 son:
+a)
+Escriba los datos de los precios y las cantidades.
+Ingrese el identificador Item en la celda A2, y los nombres de los artículos, en las celdas A3 a A8. El identificador 1999 Price se ingresó en B2, y los datos de los
+precios de 1999, en las celdas B3 a B8. El identificador
+1999 Quantity se ingresó en la celda C2, con las cantidades de 1999 en las celdas C3 a C8. La celda E2 se
+identificó 1999 Price*1999 Quantity.
+b)
+Para determinar el producto de los precios de 1999 y las
+cantidades, resalte la celda E3. Escriba  B2*C2 en la
+celda E3 y presione Enter. Deberá aparecer el valor
+43.5. Éste es el producto del precio del pan ($0.87) por
+la cantidad de pan (50) que se vendió en 1999.
+c)
+Con la celda E3 aún resaltada, mueva el cursor al ángulo inferior derecho de la celda E3, oprima el botón
+izquierdo del mouse y arrastre la celda hacia abajo hasta
+la celda E8. Deberán aparecer los productos restantes.
+d)
+Pase a la celda E9, haga clic en , en la barra de herramientas, y presione Enter. Aparecerá el valor 507.64.
+Éste es el denominador del índice de precios de
+Laspeyres. Los demás productos y totales de las columnas se determinan de manera similar. La otra captura de
+pantalla de Excel en el capítulo se calcula de manera
+semejante.
+

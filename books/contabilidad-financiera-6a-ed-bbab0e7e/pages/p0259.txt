@@ -1,0 +1,64 @@
+Capítulo 7 Efectivo e inversiones temporales
+para cada reposición de caja chica, el registro se hace cargando cada uno de los conceptos por
+los que se haya hecho algún desembolso, y acreditarse a bancos. El asiento descrito se realiza de
+la siguiente forma:
+Fecha
+Detalle
+Debe
+Haber
+Enero 14, 2014
+Papelería
+$550
+Gastos de paquetería
+Gastos sin comprobante
+Bancos
+$900
+d ) Incremento o disminución del fondo de caja chica . Si se considera que la cantidad que se dispone en el fondo de caja chica es excesiva o no satisface las necesidades para cubrir los gastos
+menores de la empresa, el responsable debe hacer un reporte en el que aclare cualquiera de las
+dos circunstancias anteriores. Para modifi car la cantidad del fondo se deben realizar los siguientes asientos.
+1. Cuando se desee disminuir el fondo de caja chica:
+Fecha
+Detalle
+Debe
+Haber
+Bancos
+$1 000
+Caja chica
+$1 000
+2. Cuando se desee incrementar el fondo de caja chica:
+Fecha
+Detalle
+Debe
+Haber
+Caja chica
+$600
+Bancos
+$600
+Es de suma importancia subrayar que la cuenta de caja chica solo se verá afectada cuando se desee
+incrementar o disminuir la cantidad que se estableció originalmente.
+Cuando se realizan erogaciones de las que no se tiene comprobante alguno, se recurre a la cuenta
+de gastos varios. Dicha cuenta se debe presentar en el estado de resultados al fi nalizar el periodo como
+un gasto de operación.
+Ejemplo. Registro contable del fondo de caja chica
+El 1 de octubre, la empresa San José, S. A., decidió establecer un fondo de caja chica por la cantidad de
+$5 000. Carmen Fernández fue nombrada responsable del fondo de caja chica.
+El 15 de octubre, Carmen Fernández envió el siguiente resumen de los pagos efectuados en la primera quincena del mes con fondos de la caja chica:
+Gastos de paquetería
+$1 200
+Fletes sobre compras
+Periódicos y revistas
+Papelería
+En esta fecha, el efectivo disponible en el fondo ascendía a $1 950. Junto con el informe, Carmen
+Fernández creyó conveniente solicitar un incremento del fondo de $1 000. Este incremento se autorizó
+el 17 de octubre.
+Los registros correspondientes al fondo de caja chica de abril serían los siguientes:
+Asiento para registrar el fondo de caja chica:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 1, 2014
+Caja chica
+$5 000
+Bancos
+$5 000

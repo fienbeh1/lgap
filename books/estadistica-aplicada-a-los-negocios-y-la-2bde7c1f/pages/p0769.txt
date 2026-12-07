@@ -1,0 +1,60 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Ejemplo
+Como se mencionó antes, Sims Software compra DVD a DVD International. Los artículos se
+empacan en lotes de 1 000 cada uno. Todd Sims, presidente de la empresa, está de acuerdo
+en aceptar lotes con 10% o menos de DVD defectuosos. Todd indicó a su departamento de
+inspección que seleccione una muestra aleatoria de 20 DVD y los examine con detenimiento.
+Aceptará el lote si tiene dos o menos defectos en la muestra. Desarrolle la curva CO de este
+plan de aceptación. ¿Cuál es la probabilidad de aceptar un lote con 10% de DVD defectuosos?
+Solución
+Este tipo de muestreo se denomina muestreo de atributos, pues el artículo muestreado, en
+este caso un DVD, se clasifica como aceptable o inaceptable. No se obtiene una “lectura” o
+“medición” del DVD. Sea  la proporción actual defectuosa en la población.
+Muestreo de atributos.
+Regla de decisión.
+El lote es bueno si   0.10.
+El lote es malo si   0.10.
+Sea X el número de defectos en la muestra. La regla de decisión es:
+Aceptar el lote si X  2.
+Rechazar el lote si X 3.
+Aquí el lote aceptable es uno con 10% o menos de DVD defectuosos. Si el lote es aceptable
+cuando tiene exactamente 10% de DVD defectuosos, sería aún más aceptable si contuviera
+menos de 10%. Por lo tanto, la práctica usual es trabajar con el límite superior del porcentaje
+de defectos.
+Mediante la distribución binomial se calculan los diversos valores en la CO. Recuerde que
+para emplear la distribución binomial hay cuatro requisitos:
+1.
+Sólo hay dos resultados posibles: el DVD es aceptable o inaceptable.
+2.
+Hay un número fijo de ensayos. En este caso, el número de ensayos es el tamaño de la
+muestra de 20.
+3.
+Existe una probabilidad constante de éxito. Un éxito es encontrar un DVD defectuoso. La
+probabilidad de éxito se supone de 0.10.
+4.
+Los ensayos son independientes. La probabilidad de obtener un DVD defectuoso en el tercero seleccionado no está relacionada con la posibilidad de encontrar un defecto en el
+cuarto.
+En el apéndice B.9 se dan varias probabilidades binomiales. Sin embargo, estas tablas
+sólo llegan a 15, es decir, n  15. En este problema n  20; por lo tanto, utilice Excel para
+calcular las varias probabilidades binomiales. La siguiente captura de pantalla de Excel muestra las probabilidades binomiales para n  20 cuando  es igual a 0.05, 0.10, 0.15, 0.20, 0.25
+y 0.30.
+Hay que traducir los términos del capítulo 6 al vocabulario de muestreo de aceptación: 
+representa la probabilidad de encontrar un defecto, c el número de defectos permitidos, y n el
+número de artículos muestreados. En este caso, permitirá hasta dos defectos, por lo que c 
+2. Esto significa que 0, 1 o 2 de los 20 artículos muestreados pueden ser defectuosos y aun
+así se aceptaría el embarque de entrada de DVD.
+Para empezar, determine la probabilidad de aceptar un lote que sea 5% defectuoso. Esto
+significa que   0.05, c  2 y n  20. De la captura de pantalla de Excel, la posibilidad de
+seleccionar una muestra de 20 artículos de un embarque con 5% de defectos y encontrar
+exactamente 0 defectos es 0.358. La posibilidad de encontrar exactamente 1 defecto es 0.377,
+y la de encontrar 2 es 0.189. De aquí que la posibilidad de 2 o menos defectos sea 0.924, que
+se determina mediante 0.358  0.377  0.189. Este resultado por lo general se escribe en
+notación abreviada, como sigue (recuerde que la barra “|” significa “dado que”).
+P(x
+2 ƒ
+.05 y n
+20)
+.358
+.377
+.189
+.924

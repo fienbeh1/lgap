@@ -1,0 +1,83 @@
+CAPÍTULO 11 Producción y costos
+Curva de producto total
+En la figura 11.1 se muestra la curva de producto total, PT, de Camisas Don Carlos, que es una gráfica de
+su plan de producto total. Los puntos A a F sobre la
+curva corresponden a los mismos renglones de la tabla 11.1. Al trazar la curva de producto total, variamos
+la cantidad de trabajo en horas en vez de hacerlo en
+días completos.
+Observe en particular la forma de la curva de producto total. Cuando la cantidad de trabajo empleada
+aumenta de cero a 1 trabajador por día, la curva se
+hace más pronunciada. Después, al aumentar de 3 a 4
+y de 4 a 5 trabajadores por día, la curva se hace menos
+pronunciada.
+La curva de producto total es similar a la frontera de
+posibilidades de producción (la cual se explicó en el capítulo 2). Ésta separa los niveles de producción alcanzables
+de los que no lo son. Todos los puntos que están por
+arriba de la curva son inalcanzables. Los que están debajo de la curva, en el área de color naranja, son alcanzables, pero ineficientes, puesto que utilizan más trabajo del necesario para generar una producción determinada. Únicamente los puntos que están a lo largo
+de la curva de producto total son tecnológicamente
+eficientes.
+FIGURA 11.1
+Curva de producto total
+PT
+Producción (camisas por día)
+F
+E
+D
+Inalcanzable
+C
+Alcanzable
+B
+A
+Trabajo (trabajadores por día)
+Esta curva de producto total, PT, se basa en los datos de
+la tabla 11.1. La curva de producto total indica que, a medida que la cantidad de trabajo empleada se modifica,
+la cantidad de camisas también cambia. Por ejemplo,
+2 trabajadores pueden producir 10 camisas diarias (punto
+C). Los puntos A a F a lo largo de la curva corresponden a
+los renglones de la tabla 11.1. La curva de producto total
+separa las producciones alcanzables de las que no lo son.
+Los puntos que están debajo de la curva PT son ineficientes.
+animación
+Curva de producto marginal
+La figura 11.2 muestra el producto marginal del trabajo
+de Camisas Don Carlos. La gráfica (a) reproduce la curva de producto total de la figura 11.1. La gráfica (b)
+muestra la curva de producto marginal, PMg.
+En la gráfica (a), las barras de color naranja ilustran
+el producto marginal del trabajo. La altura de una barra
+mide el producto marginal, el cual también se indica
+mediante la pendiente de la curva de producto total.
+Recuerde que la pendiente de una curva representa el
+cambio en el valor de la variable medida en el eje de las
+y (producción) dividido entre el cambio de la variable
+medida en el eje de las x (trabajo) conforme nos movemos a lo largo de la curva. Un aumento de una unidad
+de trabajo, de 2 a 3 trabajadores, incrementa la producción de 10 a 13 camisas, así que la pendiente entre los
+puntos C y D es igual a 3 camisas por trabajador adicional, la misma que el producto marginal que acabamos
+de calcular.
+Si variamos nuevamente la cantidad de trabajo
+en las unidades más pequeñas que podamos, esto nos
+da la posibilidad de trazar la curva de producto marginal que se muestra en la gráfica (b) de la figura 11.2.
+La altura de esta curva representa la pendiente de la
+curva de producto total en un punto. La gráfica (a)
+muestra que un aumento de 2 a 3 trabajadores en la
+cantidad de trabajo empleada incrementa la producción de 10 a 13 camisas (un aumento de 3). El aumento
+de 3 camisas en la producción aparece en el eje vertical de la gráfica (b) como el producto marginal de
+pasar de 2 a 3 trabajadores. Este producto marginal
+se marca en el punto medio entre 2 y 3 trabajadores.
+Observe que el producto marginal mostrado en la
+gráfica (b) de la figura 11.2 llega a su punto máximo
+en 1.5 trabajadores; en ese punto, el producto marginal es de 6 camisas por trabajador adicional. Se llega
+al punto máximo en 1.5 trabajadores porque la curva
+de producto total adquiere su mayor inclinación cuando la cantidad de trabajo empleada aumenta de 1 a
+2 trabajadores.
+Las curvas de producto total y de producto marginal son distintas para cada empresa y tipo de bienes.
+Las curvas de producto de GM son diferentes de las
+de PennPower y éstas son distintas de las de Camisas
+Don Carlos. Sin embargo, las formas de las curvas de
+producto son similares, ya que casi todos los procesos
+de producción poseen estas dos características:
+■Rendimientos marginales crecientes al principio.
+■Rendimientos marginales decrecientes más adelante.
+Rendimientos marginales crecientes Los rendimientos
+marginales crecientes ocurren cuando el producto marginal de un trabajador adicional excede el producto
+marginal del trabajador anterior. Los rendimientos marginales crecientes son resultado de una mayor especialización y de la división del trabajo en el proceso de
+producción.

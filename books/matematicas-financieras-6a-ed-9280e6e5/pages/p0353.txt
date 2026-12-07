@@ -1,0 +1,106 @@
+Tomando el comienzo del plazo de la anualidad como fecha focal, se tiene:
++
+=
+−
++
+⎡
+⎤
+−
+i
+i
+i
+87 690(1
+)
+10 000
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+−
+i
+i
+i
+87 690
+10 000
+(1
+)
+(1
+)
+=
+−
++
++
+−
+i
+i
+i
+8.769
+(1
+)
+(1
+)
+=
+−
++
++
+Procediendo por prueba y error, o bien, utilizando una calculadora financiera o
+una computadora, el valor de i que satisface a la igualdad anterior es 1.1916977765%
+mensual. Por lo tanto,
+i
+14.3% anual capitalizable cada mes
+■
+Ejemplo 7.37
+El señor Estrada debe pagar una deuda de $75 000 de la siguiente forma: 5 pagos mensuales consecutivos de 14 000, empezando dentro de 4 meses a partir de hoy, y un pago
+final en el mes 12. Si la tasa de interés es del 2.85% mensual capitalizable cada mes,
+encuentre el valor del pago final.
+Solución
+El diagrama de tiempo es:
+14 000 14 000 14 000 14 000 14 000
+14 000
+x
+meses
+75 000
+Si la fecha focal se escoge en el momento actual, entonces:
+=
+−
++
+⎡
+⎤
+−
+−
+x
+75 000
+14 000
+(1
+0.0285)
+0.0285
+(1
+0.0285)
+(1
+0.0285)
+−
+⎢⎢⎢
+⎥⎥⎥
++
++
++
+⎣
+⎦
+=
++
+x
+75 000
+59 185.47853
+0.7137538233
+x
+$22 156.83
+■
+Uso de la calculadora financiera HP 17bII
+Los problemas de anualidades diferidas se pueden resolver de manera directa utilizando el método mostrado en el ejemplo 7.31, solución 2.
+Ejemplo 1
+Se compra hoy una secadora de 17 kilogramos a crédito, pagando 26 abonos quincenales de $786.36 cada uno, debiendo pagar el primer abono dentro de 6 quincenas.
+Si la operación se realiza al 50% capitalizable cada quincena, calcule el precio de
+contado de la secadora.
+Matemáticas financieras

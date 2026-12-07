@@ -1,0 +1,54 @@
+CAPÍTULO 12 Análisis de la varianza
+(centésimas de segundo) para la máquina nueva y de 12 (centésimas de segundo) para el modelo actual. Con un nivel de significancia de 0.05, ¿puede concluir que hay más variación en el tiempo de procesamiento de la máquina nueva?
+25. En Jamestown, Nueva York, hay dos concesionarios Chevrolet. Las ventas mensuales medias en
+Sharkey Chevy y Dave White Chevrolet son más o menos iguales. Sin embargo, Tom Sharkey, propietario de Sharkey Chevrolet, considera que sus ventas son más consistentes. A continuación se
+presenta el número de automóviles nuevos que vendió Sharkey en los últimos siete meses, y en
+los últimos ocho meses Dave Chevrolet. ¿Concuerda con Sharkey? Utilice el nivel de significancia
+de 0.01.
+Sharkey
+Dave White
+26. De las muestras aleatorias de cinco personas, a partir de tres poblaciones, la suma del total de
+cuadrados fue 100. La suma de cuadrados debida a los tratamientos fue 40.
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión? Utilice el nivel de significancia de 0.05.
+c) Elabore la tabla ANOVA. ¿Cuál es el valor de F?
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+27. En una tabla ANOVA MSE fue igual a 10. Se seleccionaron muestras aleatorias de seis personas a
+partir de cuatro poblaciones y la suma del total de cuadrados fue 250.
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión? Utilice el nivel de significancia de 0.05.
+c) Elabore la tabla ANOVA. ¿Cuál es el valor de F?
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+28. La siguiente es una tabla ANOVA parcial.
+Suma de
+Media
+Fuente
+cuadrados
+gl
+cuadrática
+F
+Tratamiento
+Error
+Total
+Complete la tabla y responda las preguntas siguientes. Utilice el nivel de significancia de 0.05.
+a) ¿Cuántos tratamientos hay?
+b) ¿Cuál es el tamaño total de la muestra?
+c) ¿Cuál es el valor crítico de F?
+d) Formule las hipótesis nula y alternativa.
+e) ¿Cuál es su conclusión respecto de la hipótesis nula?
+29. Una organización de consumidores desea saber si hay una diferencia entre los precios de un
+juguete en particular en tres tipos de tiendas. El precio del juguete se investigó en una muestra de
+cinco tiendas de descuento, cinco de artículos diversos y cinco departamentales. Los resultados
+se muestran a continuación. Utilice el nivel de significancia de 0.05.
+Descuento
+Variedad
+Departamento
+$12
+$15
+$19
+30. Jacob Lee es un viajero frecuente entre Los Ángeles y San Francisco. El mes pasado, anotó los
+tiempos de vuelo en tres aerolíneas distintas. Los resultados son:
+Goust
+Jet Red
+Cloudtran
+(continúa)

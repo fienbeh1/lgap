@@ -1,0 +1,56 @@
+Inferencia estadística con una muestra pequeña
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+E
+Z
+n
+(7.6)
+De la ecuación del error (7.6) se conocen los valores de Z y s, así que puede determinarse el tamaño de la muestra necesario para cualquier error muestral especificado. De la ecuación (7.6) se
+despeja n y se obtiene
+n
+Z
+s
+(7.7)
+E
+Con este tamaño de muestra (n) se obtiene el margen deseado de error con el nivel de confianza
+que se ha seleccionado. Normalmente este nivel de confianza es de 95%, por lo que el valor de
+Z0.025 5 1/96.
+Por otro lado, la ecuación (7.7) requiere el valor de la desviación estándar poblacional (s), el
+cual normalmente es desconocido, por lo que suele aplicarse un criterio para la selección de este
+parámetro que permita utilizar la ecuación del tamaño de muestra. Algunos autores3 proponen
+utilizar los siguientes criterios de selección:
+1. Utilice la desviación estándar de una muestra preliminar, o bien la desviación estándar de algún problema parecido al que se pretende solucionar.
+2. Obtenga una muestra piloto preliminar (n . 30) y calcule su desviación estándar (S). Utilice
+esta desviación como el valor del parámetro en la ecuación.
+3. Utilice su juicio y experiencia para determinar el valor del parámetro (s) buscado. Los autores
+citados proponen elaborar una estimación de este de la manera siguiente: determine el valor
+máximo y mínimo que presentarán los datos, calcule la amplitud y divídala entre cuatro; con
+ello obtendrá un valor aceptable para el parámetro, lo que permitirá utilizarlo en la ecuación
+del tamaño de la muestra.
+El departamento de ingeniería del Infonavit analiza una serie de quejas acerca de la separación
+que debe haber entre casa y casa para evitar ruidos y molestias entre vecinos, en las unidades habitacionales que este instituto construye. Sus técnicos establecen un error máximo en esta separación de 2 cm, es decir, se permite un intervalo de 4 cm entre pared y pared.
+EJEMPLO 10
+Si el instituto quiere establecer un intervalo de confianza de 95% para el tamaño promedio de
+separación entre casas, y una muestra piloto revela una desviación estándar de 6 cm, ¿qué tan
+grande deberá ser la muestra que tome el departamento de ingeniería para realizar este estudio?
+Datos
+Z 5 1.96
+s 5 6 cm (de la muestra piloto)
+E 5 2 cm
+Solución
+n
+Z
+s
+E
+(1.96) (6)
+(3.842)(36)
+138.298
+n
+(2)
+n 5 34.57 separaciones entre casas
+El departamento de ingeniería debe tomar una muestra de 35 separaciones entre casas para poder
+obtener un intervalo de confianza de 95%.
+3 Anderson, Sweeney y Williams, Estadística para administración y economía, vol. II, p. 19.

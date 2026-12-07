@@ -1,0 +1,40 @@
+9.5 Elección del tamaño adecuado de una muestra
+E  z C
+En el caso de la distribución binomial, el margen de error es:
+(1  )
+n
+Si se resuelve la ecuación para despejar n se obtiene lo siguiente:
+(9-6)
+n  (1  )a z
+Eb
+donde:
+n es el tamaño de la muestra.
+z es el valor normal estándar correspondiente al nivel de confianza deseado.
+ es la proporción de la población.
+E es el máximo error tolerable.
+Las elecciones del estadístico z y el margen de error E son las mismas que para calcular
+la media poblacional. Sin embargo, en este caso la desviación estándar de la población de una
+distribución normal está representada por (1  ). Para encontrar el valor de una proporción
+de la población, podemos hallar un estudio similar o conducir un estudio piloto. Si no se puede
+encontrar un valor confiable, entonces se debe usar un valor de  de 0.50. Observe que
+(1  ) tiene el mayor valor utilizando 0.50 y, por lo tanto, sin una buena estimación de la
+proporción de la población, se sobrestima el tamaño de la muestra. Esta diferencia no afectará el estimador de la proporción de la población.
+Ejemplo
+En el estudio del ejemplo anterior también se calcula la proporción de ciudades que cuentan
+con recolectores de basura privados. El estudiante desea que el margen de error se encuentre
+a 0.10 de la proporción de la población; el nivel de confianza deseado es de 90%, y no se
+encuentra disponible ningún estimador de la proporción de la población. ¿Cuál es el tamaño
+de la muestra que se requiere?
+Solución
+El estimador de la proporción de la población se encuentra a 0.10, por lo que E  0.10. El nivel
+de confianza deseado es de 0.90, que corresponde a un valor z de 1.65. Como no se encuentra disponible ningún estimador de la población, se utiliza 0.50. El número de observaciones
+que se sugiere es
+n  (.5)(1  .5)a1.65
+.10 b
+ 68.0625
+El investigador necesita una muestra aleatoria de 69 ciudades.
+Autoevaluación 9-4
+El secretario académico de la universidad desea calcular el promedio aritmético de las calificaciones de los estudiantes que se graduaron durante los pasados 10 años. Los promedios oscilan entre
+2.0 y 4.0. El promedio se va a calcular a 0.05 más o menos de la media poblacional. La desviación
+estándar se calcula que es de 0.279. Utilice el nivel de confianza de 99%. ¿Ayudaría al secretario a
+determinar cuántas boletas tiene que estudiar?

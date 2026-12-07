@@ -1,0 +1,80 @@
+Ajustes a las cuentas de ingresos
+Offi ce Clean, S.A.
+Nombre: clientes
+Cuenta núm. 1030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$100 000
+Junio 30, 2014
+1 D-3
+$15 000
+115 000
+Saldo ajustado
+115 000
+Offi ce Clean, S.A.
+Nombre: ingresos por servicios
+Cuenta núm. 4010-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$180 000
+Junio 30, 2014
+1 D-3
+$15 000
+195 000
+Saldo ajustado
+195 000
+El día 10 del siguiente mes, al cobrarse el adeudo, se tendrá que realizar el asiento correspondiente,
+que no representa ajuste alguno puesto que no cumple con el requisito de afectar a una cuenta del balance general y a una del estado de resultados.
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Julio 10, 2014
+Bancos
+1010-3
+$15 000
+Clientes
+1030-1
+$15 000
+Pago con cheque número 7910 por los servicios prestados durante junio.
+Anticipos de clientes
+Cuando un cliente paga por adelantado los servicios prestados, se carga la cuenta de efectivo (bancos) y,
+en general, se acredita una cuenta de pasivo llamada anticipos de clientes , debido a que no se ha realizado el servicio y el ingreso aún no se ha ganado. Al fi nalizar el periodo contable se necesita un asiento
+de ajuste para disminuir la cuenta de pasivo por el importe de los servicios que se hayan realizado, y
+reconocer la proporción de ingresos correspondiente para anotar el importe ganado durante el periodo.
+Algunos ejemplos típicos de anticipos de clientes son ingresos por servicios de reparación y alquileres
+ganados sobre inmuebles propiedad de la compañía.
+Ejemplo 2. Anticipos de clientes
+El 31 de mayo de 2014 Offi ce Clean, S.A., prestó sus servicios de limpieza a un supermercado, cuyo
+administrador acordó con los dueños de Offi ce Clean, S.A., que en los próximos seis meses se encargarían de limpiar el local, para lo cual expidió el cheque número 0602 por $60 000, cantidad que cubre
+el periodo. Se entregó la factura correspondiente y Offi ce Clean, S.A., se comprometió a brindar dicho
+servicio. Al recibir el pago de esos servicios se realizó el siguiente asiento, sin embargo, en junio 30 de
+2014 aún no se había realizado el registro del asiento de ajuste correspondiente.
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Bancos
+1010-3
+$60 000
+Anticipo de clientes
+1030-1
+$60 000
+Pago con el cheque número 0602 por los servicios pagados por adelantado.

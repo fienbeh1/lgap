@@ -1,0 +1,69 @@
+Resumen del capítulo
+26. Hace poco, el gobierno federal estadounidense otorgó fondos para un programa especial diseñado para reducir los delitos en áreas de alto riesgo. Un estudio de los resultados del programa en
+ocho áreas de alto riesgo de Miami, Florida, produjo los resultados siguientes.
+Número de delitos por área
+A
+B
+C
+D
+E
+F
+G
+H
+Antes
+Después
+¿Hubo alguna disminución en el número de delitos desde la inauguración del programa? Utilice el
+nivel de significancia 0.01. Calcule el valor p.
+Resumen del capítulo
+I. Al comparar dos medias poblacionales se desea saber si pueden ser iguales.
+A. Se investiga si la distribución de la diferencia entre las medias puede tener una media de 0.
+B. El estadístico de prueba sigue la distribución normal estándar si se conocen las desviaciones
+estándares de las poblaciones.
+1. No se requiere de ninguna suposición acerca de la forma de las poblaciones.
+2. Las muestras son de poblaciones independientes.
+3. La fórmula para calcular el valor z es
+A
+z 
+X1  X2
+(11-2)
+ 2
+2
+n1
+n2
+II. También se puede comprobar si dos muestras provienen de poblaciones con la misma proporción
+de éxitos.
+A. Las dos proporciones muestrales se agrupan con la fórmula siguiente:
+pc  X1  X2
+n1  n2
+B. Se calcula el valor del estadístico de prueba a partir de la fórmula siguiente:
+A
+z 
+p1  p2
+pc(1  pc)
+ pc(1  pc)
+n1
+n2
+(11-4)
+(11-3)
+III. El estadístico de prueba para comparar dos medias es la distribución t, si no se conocen las desviaciones estándares poblacionales.
+A. Las dos poblaciones deben seguir la distribución normal.
+B. Las poblaciones deben tener desviaciones estándares iguales.
+C. Las muestras son independientes.
+D. La determinación del valor de t requiere dos pasos.
+1. El primer paso es agrupar las desviaciones estándares de acuerdo con la fórmula siguiente:
+p  (n1  1)s2
+1  (n2  1)s2
+n1  n2  2
+s2
+2. El valor de t se calcula a partir de la fórmula siguiente:
+Bs2
+t 
+X1  X2
+pa 1
+b
+ 1
+n1
+n2
+3. Los grados de libertad de la prueba son n1  n2 – 2.
+(11-5)
+(11-6)

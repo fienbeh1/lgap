@@ -1,0 +1,52 @@
+Capítulo 1 Estadística descriptiva Parte 1
+C
+Cuadro 1.16 Producción de oro y plata en México
+Año
+Oro
+(toneladas)
+%
+Plata
+(toneladas)
+%
+9.5
+3 551.60
+9.9
+4.21
+3 423.60
+23.6
+12.4
+25.2
+3 517.40
+2.7
+13.2
+6.45
+3 615.80
+2.8
+15.4
+16.6
+3 725.60
+3.0
+Fuente: Datos hipotéticos.
+El cuadro 1.16 es de referencia o cuadro analítico; en este se han transformado los datos absolutos, columnas 2 y 4 (cuadro 1.15), en sus respectivos porcentajes, los cuales se muestran en las
+columnas 3 y 5 del cuadro.
+El cálculo del porcentaje se explica detalladamente en el tema “Porcentajes”.
+Elementos para elaborar cuadros estadísticos11
+La construcción de cuadros estadísticos de trabajo o de cuadros de referencia requiere prácticamente de los mismos elementos para su elaboración, ya que ambos presentan las mismas características estructurales, por lo que los elementos que a continuación se describen deberán utilizarse
+de manera indistinta en la elaboración de estos.
+1. Número del cuadro. Es el primer elemento de todo cuadro estadístico. Tiene como objeto permitir una fácil y rápida referencia al mismo.
+2. Título. Es el segundo elemento del cuadro estadístico. En él se indica el contenido del cuadro,
+su circunscripción espacial, el periodo o espacio temporal y las unidades en que están expresados los datos.
+3. Nota en el título (encabezado). Elemento complementario del título. Se emplea solo en aquellos
+cuadros en que se requiere proporcionar información adicional; incluso como un todo o relativa a la parte principal del mismo.
+4. Casillas cabecera. Contienen la denominación de cada característica o variable que se clasifica.
+Por ejemplo, para los cuadros 1.15 y 1.16, las casillas de cabecera están formadas por oro,
+plata y variación anual en porcentaje.
+5. Columnas. Son las subdivisiones verticales de las casillas cabeceras. Se incluyen tantas columnas en una casilla cabecera como categorías le correspondan a la variable. Por ejemplo, al
+clasificar la variable género en un cuadro estadístico, se tendría una columna para hombres y
+otra para mujeres.
+6. Renglones. Son las divisiones horizontales que corresponden a cada criterio en que es clasificada una variable. Por ejemplo, en los cuadros 1.15 y 1.16, la producción de oro y plata es
+clasificada para cada año del periodo 2012 a 2016.
+7. Espacio entre los renglones. Tienen por objeto hacer más clara la presentación de los datos, lo
+que facilita su lectura. Un ejemplo de esto se muestra en el cuadro 1.16.
+8. Líneas de cabecera. Son las líneas que se trazan para dividir las casillas de cabecera de los renglones.
+11 El contenido de este subtema se ha tomado, con modificaciones, del propuesto por F. Holguín Quiñones, op. cit., pp. 44-46.

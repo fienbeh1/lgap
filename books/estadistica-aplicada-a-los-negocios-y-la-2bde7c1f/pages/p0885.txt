@@ -1,0 +1,180 @@
+• Suma total de cuadrados
+g(X  XG)2
+Total SC 
+(12-2)
+• Suma del error de cuadrados
+g(X  Xc)2
+ESC 
+(12-3)
+• Suma del tratamiento de cuadrados
+TSC  SC total  ESC
+(12-4)
+• Intervalo de confianza de las diferencias en las medias de
+tratamiento
+_
+X
+_
+2)
+t
+ESM 1
+n2
+(12-5)
+(X
+n1
+• Suma de los cuadrados, bloques
+g(Xb  XG)2
+SCB  k
+(12-6)
+• Suma de cuadrados ANOVA de dos vías
+SEC  SC total  TSC  SCB
+(12-7)
+• Suma de cuadrados por interacción
+(12-8)
+SCI
+n bk ©© (Xij
+Xi.
+X.j
+XG)2
+• Suma de los errores de cuadrados con interacción
+SEC  SC total  SC factor A  SC del factor B  SCI (12-9)
+CAPÍTULO 13
+• Coeficiente de correlación
+r  g(X  X )(Y  Y )
+(13-1)
+(n  1) sx sy
+• Prueba de la significancia de la correlación
+t  r n  2
+(13-2)
+1  r 2
+• Ecuación de la regresión lineal
+Yˆ
+ a  bX
+(13-3)
+• Pendiente de la recta de regresión
+sy
+sx
+(13-4)
+b  r
+• Intersección de la recta de regresión
+a  Y  bX
+(13-5)
+• Prueba para una pendiente cero
+t  b  0
+(13-6)
+sb
+B
+• Error estándar del estimado
+(Y  Yˆ )2
+sy · x 
+(13-7)
+n  2
+• Coeficiente de determinación
+• Intervalo de predicción
+_
+1  1
+)2
+n  (X  X
+)2
+Yˆ
+t(sy · x)
+(13-10)
+_
+(X  X
+CAPÍTULO 14
+• Ecuación de la regresión múltiple
+Yˆ
+ a  b1X1  b2X2  · · ·  bk Xk
+(14-1)
+B
+• Error estándar de estimación múltiple
+g(Y  Yˆ )2
+sY · 123 · · · k 
+(14-2)
+n  (k  1)
+• Coeficiente de determinación múltiple
+R2
+RSC
+SC total
+(14-3)
+• Coeficiente de determinación ajustado
+SEC
+n
+(k
+1)
+SC total
+(14-4)
+R2
+adj
+n
+• Prueba global de hipótesis
+F
+RSC /k
+SEC /[n
+(k
+1)]
+(14-5)
+• Prueba de un coeficiente de regresión particular
+t  bi  0
+(14-6)
+sbi
+• Varianza del factor de inflación
+FIV
+R2
+(14-7)
+j
+CAPÍTULO 15
+• Índice simple
+pt
+p0
+P 
+(100)
+(15-1)
+• Promedio simple de los precios relativos
+Pi
+P 
+(15-2)
+n
+• Índice simple agregado
+pt
+p0
+P 
+(100)
+(15-3)
+• Índice de precios Laspeyres
+ptq0
+p0q0
+P 
+(100)
+(15-4)
+• Índice de precios Paasche
+ptqt
+p0qt
+P 
+(100)
+(15-5)
+r 2
+RSC
+SC total
+SEC
+SC total
+(Índice de precios Laspeyre)(Índice de preciosPaasche)
+(13-8)
+• Intervalo de confianza
+_
+1
+)2
+n  (X  X
+)2
+Yˆ
+t(sy · x)
+(13-9)
+_
+(X  X
+• Índice ideal de Fischer
+(15-6)
+• Índice de valor
+V 
+(100)
+(15-7)
+ptqt
+p0q0

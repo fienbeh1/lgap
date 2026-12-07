@@ -1,0 +1,108 @@
+DISEÑO Y ADMINISTRACIÓN DE SERVICIOS | CAPÍTULO 14
+Cuenta
+Mostrador
+Vestíbulo
+Área exterior del hotel
+Estacionamiento
+Mostrador
+Registro
+Documentación
+Vestíbulo
+Llave
+Entrega
+Bandeja
+Comida
+Presentación
+Comida
+Elevadores
+Pasillos
+Habitación
+Habitación
+Instalaciones
+Baño
+Menú
+Área exterior
+del hotel
+Estacionamiento
+Carro para
+equipaje
+Cuidado del
+equipaje
+Entrega del
+Llamada para
+Recepción
+de equipaje
+Comer
+Registrar
+salida e irse
+Dormir
+Ducharse
+Llegada
+al hotel
+Recepción
+de la comida
+Traslado a la
+Registro
+equipaje al
+servicio a la
+habitación
+botones
+habitación
+Línea de interacción
+Saludo y
+recepción
+de equipaje
+Entrega
+de comida
+Proceso
+de salida
+Proceso
+de registro
+Entrega
+de equipaje
+Línea de visibilidad
+Traslado del
+Toma de
+equipaje a
+la habitación
+pedido
+de comida
+Línea de interacción interna
+Sistema
+de registro
+Preparación
+de la comida
+Sistema
+de registro
+| Fig. 14.2 |
+Diagrama para la estancia de una noche en un hotel
+Fuente: Valarie Zeithaml, Mary Jo Bitner y Dwayne D. Gremier, Services Marketing: Integrating Customer Focus across the Firm, 4a. ed. (Nueva York: McGraw-Hill, 2006).
+t
+-Bdemanda no pico puede cultivarse. McDonald's promueve su servicio de desayunos y los hoteles promueven
+vacaciones breves de fin de semana.
+t
+-PTservicios complementarios pueden ofrecer alternativas a los clientes en espera, como el servicio de bar en los
+restaurantes o los cajeros automáticos en los bancos.
+t
+-PTsistemas de reservaciones constituyen una forma de controlar el nivel de la demanda. Las aerolíneas, los hoteles y los médicos los utilizan con mucha frecuencia.
+Por el lado de la oferta:
+t
+-PTempleados a tiempo parcial pueden atender durante los picos de demanda. Las universidades añaden profesores de tiempo parcial cuando aumenta la matrícula; las tiendas contratan dependientes adicionales durante las
+festividades.
+t
+-BTrutinas de eficiencia en hora pico pueden permitir que los empleados desempeñen solamente las tareas esenciales durante los periodos de mayor demanda. Por ejemplo, los paramédicos apoyan a los médicos durante los
+periodos más ajetreados.
+t
+&Maumento de la participación del consumidor libera tiempo para el proveedor de servicios. Los consumidores
+llenan sus propias historias clínicas o empaquetan por sí mismos los víveres que han comprado.
+t
+-PTservicios compartidos pueden mejorar las ofertas. Varios hospitales pueden compartir las compras de equipo
+médico.
+t
+-BTinstalaciones para futuras expansiones pueden ser una buena inversión. Un parque de atracciones puede
+comprar los terrenos aledaños para su desarrollo posterior.
+En el caso de las cadenas de comida rápida, las ventanillas de servicio en el automóvil son una forma de ampliar
+las oportunidades de ventas más allá del servicio que se proporciona en las mesas. Un impresionante 70 por ciento de
+los ingresos de la industria de la comida rápida proviene de las ventanillas de servicio en el automóvil. Según la revista
+QSR, Taco Bell opera uno de los servicios en el automóvil más rápidos y más precisos de la industria. Tarda alrededor de
+tres minutos y 30 segundos por pedido y constantemente busca formas de reducir el tiempo y los costos.22

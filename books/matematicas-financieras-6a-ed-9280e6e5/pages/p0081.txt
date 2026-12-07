@@ -1,0 +1,29 @@
+3.2 Variación proporcional inversa
+Se dice que y es inversamente proporcional a x, o y varía inversamente con x, si existe
+una constante k, diferente de cero, tal que
+y x  k
+(3.2)
+La constante k recibe el nombre de constante de proporcionalidad inversa.
+La gráfica de la ecuación (3.2) es una hipérbola, como se muestra en la figura 3.2,
+donde sólo se muestra el primer cuadrante.
+y
+x
+Figura 3.2
+La gráfica muestra que cuando dos cantidades son inversamente proporcionales
+y k es positiva, si una de las variables se incrementa en cierta cantidad, la otra disminuye en la misma cantidad; o bien, si una de las variables disminuye, la otra se incrementa. Por ejemplo, la velocidad de un automóvil y el tiempo necesario para recorrer
+cierta distancia conocida son cantidades inversamente proporcionales entre sí, ya que
+al aumentar la velocidad del automóvil, el tiempo necesario para recorrer la distancia
+conocida disminuye, y viceversa.
+Ejemplo 3.7
+Si x varía en forma inversamente proporcional a y, y se sabe que x  21 cuando y  12,
+encuentre y cuando x  15.
+Solución
+Al sustituir los valores numéricos x  21 y y  12 en la ecuación (3.2), se puede obtener
+el valor de la constante de proporcionalidad.
+k
+(12)(21)
+k
+La constante de proporcionalidad es 252; por lo tanto, la ecuación que relaciona a
+x con y es:
+yx
+Matemáticas financieras

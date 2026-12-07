@@ -1,0 +1,40 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Convertible
+con rines de rayos
+Dos puertas
+con rines de rayos
+Cuatro puertas
+con rines de rayos
+Convertible
+con rines planos
+Dos puertas
+con rines planos
+Cuatro puertas
+con rines planos
+Mediante la fórmula de la multiplicación se verifica el resultado (en cuyo caso m es el
+número de modelos y n el tipo de rin). De acuerdo con la fórmula (5-8):
+Número total de posibles disposiciones  (m)(n) (3)(2)  6
+No resultó difícil contar todas las posibles combinaciones de modelos y rines en este
+ejemplo. Sin embargo, supongamos que el distribuidor decidió ofrecer ocho modelos y seis
+tipos de rines. Resultaría tedioso representar y contar todas las posibles alternativas. Más
+bien, se puede aplicar la fórmula de la multiplicación. En este caso, hay (m)(n) (8)(6)  48
+posibles disposiciones.
+Observe en el ejemplo que, en la fórmula de la multiplicación, había dos o más agrupamientos de los cuales usted hizo selecciones. El distribuidor, por ejemplo, ofreció una variedad
+de modelos y de rines para elegir. Si un constructor de casas le ofrece cuatro diferentes estilos de exteriores y tres modelos de interiores, se aplicaría la fórmula de la multiplicación para
+determinar cuántas combinaciones son posibles. Hay 12 posibilidades.
+Autoevaluación 5-10
+1.
+Women’s Shopping Network ofrece suéteres y pantalones para dama por televisión de cable.
+Los suéteres y pantalones se ofrecen en colores coordinados. Si los suéteres se encuentran
+disponibles en cinco colores y los pantalones en cuatro colores, ¿cuántos diferentes conjuntos se pueden anunciar?
+2.
+Pioneer fabrica tres modelos de receptores estereofónicos, dos reproductores MP3, cuatro bocinas y tres carruseles de CD. Cuando se venden juntos, los cuatro tipos de componentes forman
+un sistema. ¿Cuántos diferentes sistemas puede ofrecer la empresa de electrónica?
+Fórmula de las permutaciones
+Como se ve, la fórmula de la multiplicación se aplica para determinar el número de posibles
+disposiciones de dos o más grupos. La fórmula de las permutaciones se aplica para determinar el número posible de disposiciones cuando sólo hay un grupo de objetos. He aquí algunos ejemplos de esta clase de problemas.
+• Tres piezas electrónicas se van a montar en una unidad conectable a un aparato de televisión. Las piezas se pueden montar en cualquier orden. La pregunta es: ¿de cuántas
+formas pueden montarse tres partes?
+• Un operador de máquinas debe llevar a cabo cuatro verificaciones de seguridad antes
+de hacer arrancar su máquina. No importa el orden en que realice las verificaciones.
+¿De cuántas formas puede hacerlas?

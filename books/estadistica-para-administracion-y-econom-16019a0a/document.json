@@ -1,0 +1,178 @@
+{
+  "meta": {
+    "id": "estadistica-para-administracion-y-econom-16019a0a",
+    "title": "Estadistica para administracion y econom",
+    "subtitle": null,
+    "authors": [],
+    "publisher": "GPL Ghostscript 9.10",
+    "year": null,
+    "edition": null,
+    "isbn": null,
+    "language": "es",
+    "source_path": "data/raw/books/Estadistica_para_administracion_y_econom.pdf",
+    "sha256": "16019a0acf620447e18a4db91a315b00edd68855adddeb569a23972a845cc74a",
+    "page_count": 6,
+    "text_layer_ratio": 0.0,
+    "ocr_pages": 6,
+    "cover_path": "data/raw/covers/Estadistica_para_administracion_y_econom.jpg",
+    "source_kind": "book",
+    "notes": "Documento de 6 páginas; no es un libro de la bibliografía.",
+    "created_at": "2026-12-06T15:32:19+00:00"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "char_count": 829,
+      "quality": 0.717,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0001.txt"
+    },
+    {
+      "page_no": 2,
+      "char_count": 1298,
+      "quality": 0.755,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0002.txt"
+    },
+    {
+      "page_no": 3,
+      "char_count": 1807,
+      "quality": 0.723,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0003.txt"
+    },
+    {
+      "page_no": 4,
+      "char_count": 1578,
+      "quality": 0.735,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0004.txt"
+    },
+    {
+      "page_no": 5,
+      "char_count": 1741,
+      "quality": 0.742,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0005.txt"
+    },
+    {
+      "page_no": 6,
+      "char_count": 1328,
+      "quality": 0.731,
+      "ocr": true,
+      "width": 401.2799987792969,
+      "height": 617.760009765625,
+      "text_path": "data/derived/books/estadistica-para-administracion-y-econom-16019a0a/pages/p0006.txt"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "ordinal": 1,
+      "level": 1,
+      "title": "Contenido completo",
+      "start_page": 1,
+      "end_page": 6,
+      "parent_id": null,
+      "topics": [
+        "prueba",
+        "capítulo",
+        "datos",
+        "introducción",
+        "regresión",
+        "muestra",
+        "probabilidad",
+        "distribución",
+        "repaso",
+        "medidas"
+      ],
+      "sections": []
+    }
+  ],
+  "tables": [],
+  "figures": [],
+  "bibliography": [],
+  "topics": [
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t01-711383",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "prueba",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t02-ef2195",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "capítulo",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t03-ca7492",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "datos",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t04-b87630",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "introducción",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t05-e6a4c1",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "regresión",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t06-f31b17",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "muestra",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t07-ed9c96",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "probabilidad",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t08-2c8f45",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "distribución",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t09-b7b2fc",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "repaso",
+      "weight": 1.0
+    },
+    {
+      "id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c--t10-a24599",
+      "book_id": "estadistica-para-administracion-y-econom-16019a0a",
+      "chapter_id": "estadistica-para-administracion-y-econom-16019a0a--ch01-e5133c",
+      "name": "medidas",
+      "weight": 1.0
+    }
+  ]
+}

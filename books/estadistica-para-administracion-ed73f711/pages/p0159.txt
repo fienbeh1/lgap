@@ -1,0 +1,11 @@
+Capítulo 3
+Probabilidad
+Introducción
+La probabilidad surge de la necesidad de predecir cuánto se podría ganar o perder en los diferentes
+juegos de azar. Por esta razón, en un principio se acostumbra explicar los problemas de probabilidad utilizando esos juegos; sin embargo, no todos los ejemplos que utilizaremos para explicar las
+reglas de probabilidad han sido tomados de los juegos de azar.
+La probabilidad básica se utiliza para evaluar la probabilidad de ocurrencia de diferentes eventos o sucesos (fenómenos). Con la probabilidad básica pueden hacerse inferencias de una muestra
+hacia una población.
+En la vida cotidiana, el profesional se encuentra en situaciones de tomar decisiones cuando
+interviene la incertidumbre, cuya mejor forma de tratarla es empleando los diferentes métodos de
+la probabilidad.

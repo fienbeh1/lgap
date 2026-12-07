@@ -1,0 +1,43 @@
+Capítulo 2 Estadística descriptiva Parte 2
+En el caso de las medidas de tendencia central, estas no indican si la serie tiene datos extremos
+que sesguen los valores de los estadísticos hacia un lado o a hacia el otro de esta. Por ello, todo
+análisis estadístico se inicia con el cálculo de las medidas de tendencia central, y se complementa
+con un análisis de la variabilidad o dispersión de los datos.
+Por tanto, una medida de variabilidad es un número que indica el grado de dispersión (esparcimiento) en un conjunto de datos con respecto a un estadístico de tendencia central (por lo general, la media aritmética). Si este valor es pequeño (con respecto de la unidad de medida), entonces
+hay una gran uniformidad de los datos; si el valor es grande, entonces indica poca uniformidad; y
+finalmente, si el valor es cero, entonces indica que todos los datos son iguales.
+La variabilidad estudia o determina las distintas formas de la distribución, de acuerdo con el
+fin perseguido por el investigador o estudiante de Estadística. En esta sección se describen las
+medidas de variabilidad más comunes:
+El rango (amplitud o recorrido).
+La desviación absoluta promedio.
+La varianza.
+La desviación estándar.
+La dispersión relativa: el coeficiente de variación.
+Rango, amplitud o recorrido
+Es la medida más elemental de las medidas de variabilidad, y también es fácil de entender y calcular. El rango se clasifica como una medida de distancia. El recorrido se puede conocer con facilidad
+a partir de una muestra ordenada de tamaño n, en donde el rango o recorrido es la diferencia que
+hay entre el valor máximo y el valor mínimo. Para el caso de una distribución de frecuencias, se
+encuentra al considerar el valor del límite real superior de la última clase menos el valor del límite
+real inferior de la primera clase (cuando la clasificación se realizó en forma ascendente en valor).
+Matemáticamente, el rango se define como:
+R 5 Dma 2 Dme
+(2.21)
+donde:
+R 5 Recorrido.
+Dma 5 dato de mayor valor en el conjunto de datos.
+Dme 5 dato de menor valor en el conjunto de datos.
+Esta medida de variabilidad es muy útil cuando solo se quiere conocer la diferencia entre los
+datos extremos de un conjunto.
+Encontrar el recorrido de la serie de datos: 2, 7, 8.5, 9.5, 9.5, 10.
+EJEMPLO 30
+R 5 10 2 2
+R 5 8
+Sin embargo, el recorrido presenta dos grandes problemas:
+1. Como se analizan únicamente dos datos (el valor más grande y el valor más pequeño), no se
+obtiene información del comportamiento del resto que forma el conjunto (cómo se distribuyen los datos).
+2. Como no considera ninguna medida de tendencia central, entonces no informa nada acerca
+del comportamiento de los datos con respecto al centro.
+Encontrar el valor del rango de los siguientes datos de peso (kg) de 10 adultos: 55, 60, 45, 45, 68,
+57, 80, 48, 70, 46.
+EJEMPLO 31

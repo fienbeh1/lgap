@@ -1,0 +1,27 @@
+El costo variable total de dicho volumen es: 300 X 2.00 = $600
+de donde: CF = CT-CV
+CF = 1 600 - 600 = 1 000
+El resultado son los costos fijos que, se supone, no se alteran dentro de la gama de 100 horas
+máquina hasta 300, lo cual puede ser probado en cualquier nivel dentro de la ganancia
+relevante. 3. Métodos estadísticos. El análisis de regresión es una herramienta estadística que
+sirve para medir el grado de asociación entre una variable dependiente y una o más variables
+independientes.
+Cuando la relación es entre una variable dependiente y una independiente se llama regresión
+simple; si la relación es entre una variable dependiente y varias independientes, se denomina
+regresión múltiple.
+Este análisis trata de mostrarnos la relación entre ambas variables y la manera en que las
+variables independientes repercuten en la dependiente, expresando dichos efectos en forma de
+ecuación.
+Vamos a utilizar el análisis de regresión para calcular el comportamiento de las partes variables
+y fijas de cualquier partida de costos. Una manera de expresar esta relación simple es:
+Y = a + bx
+donde Y = costo total de una partida determinada (variable dependiente)
+a = costos fijos (intersección con el eje de las ordenadas).
+b = costo variable por unidad de la actividad en torno a la cual cambia (pendiente de la recta).
+x = la actividad en torno a la cual cambia el costo variable (variable independiente).
+En el caso de regresión simple, la técnica de aplicación para encontrar los valores de ambas
+variables es la de mínimos cuadrados, cuya mecánica es la siguiente:
+Esta herramienta encuentra a y b, tal que minimicen la distancia entre las observaciones-y los
+valores generados con la recta.
+Las ecuaciones que expresan las condiciones de los mínimos cuadrados son:
+EY = na + bEx(1)

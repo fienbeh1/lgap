@@ -1,0 +1,37 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+Hay tres asteriscos (*) por encima de los 70 años. ¿Qué es lo que indican? En un diagrama de caja, un asterisco identifica un dato atípico, es decir, que es un valor que no concuerda con el resto de los datos. Se define como un valor más de 1.5 veces la amplitud del rango
+intercuartil más pequeño que Q1, o mayor que Q3. En este ejemplo, un dato atípico sería un
+valor mayor que 71.875 años, el cual se determina con el siguiente cálculo:
+Dato atípico 7 Q3
+1.5(Q3
+Q1)
+52.75
+1.5(52.75
+40)
+71.875
+Un valor menor que 20.875 años también es un dato atípico.
+Dato atípico 6 Q1
+1.5(Q3
+Q1)
+1.5(52.75
+40)
+20.875
+Con base en el diagrama de caja, se concluye que hubo tres compradores de 72 años o
+mayores, y ninguno menor de 21 años. Nota técnica: en algunos casos, un solo asterisco
+puede representar más de una observación, en razón de las limitaciones del software y del
+espacio disponible. Es buena idea verificar los datos reales. En este caso, hubo tres compradores de 72 años o mayores: dos tienen 72 y uno tiene 73.
+Autoevaluación 4-3
+El siguiente diagrama de caja muestra los activos en millones de dólares de cooperativas de crédito
+en Seattle, Washington.
+¿Cuáles son los valores mínimo y máximo, los cuartiles primero y tercero, y la mediana? ¿Estaría
+usted de acuerdo en que la distribución es simétrica? ¿Hay datos atípicos?
+Ejercicios
+15. El diagrama de caja muestra la suma que se gastaron en libros y suministros durante un año los
+estudiantes de cuarto año de universidades públicas.
+$1 750
+1 400
+1 050
+a) Calcule la mediana de la suma que se gastó.
+b) Calcule el primero y el tercer cuartiles de la cantidad que se gastó.
+c) Calcule el rango intercuartil de la cantidad que se gastó.
+d ) ¿Más allá de qué punto un valor se considera dato atípico?

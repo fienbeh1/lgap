@@ -1,0 +1,88 @@
+Problemas
+31. Encuentre el tamaño muestral para cada uno de los siguientes casos:
+cuado, considerando un nivel de significancia a 5 0.01.
+Las cajas son las adecuadas.
+a) Si el valor de x2 5 32.8523 y corta en el 2.5% de la
+25. Un fabricante de autos compactos está probando la proporción de que el nuevo modelo que solo se vende en la
+frontera rinde 25 millas por galón. Un taxista de Ciudad
+Juárez afirma que el rendimiento real en millas es de 22
+millas por galón. Se decide tomar una muestra aleatoria
+de 36 unidades, el promedio es 23 millas por galón y la
+desviación estándar de la población es de 5 millas por
+galón. ¿Es cierta la afirmación del fabricante considerando el nivel de significancia en a 5 0.025?
+cola superior de la distribución.
+b) Si el valor de x2 5 6.57063 y corta en el 5% de la
+cola inferior de la distribución.
+c) Si el valor de x2 5 28.3361 y corta en el 50% de la
+distribución (en el centro).
+d) Si el valor de x2 5 32.6706 y corta en el 5% de la
+cola superior de la distribución.
+26. Encontrar el valor de x2 con 20 grados de libertad, que
+corta cada una de las siguientes áreas bajo la curva:
+32. Encuentre los puntos porcentuales (a) bajo la cola superior de la distribución con 16 grados de libertad, que están cortando los siguientes valores de x2:
+a) corta 2.5% de la cola superior.
+a) Si el valor de x2 5 23.5418.
+b) cuando corta el 5% de la cola inferior.
+b) Si el valor de x2 5 26.2962.
+c) cuando corta el 1% de la cola inferior.
+c) Si el valor de x2 5 31.9999.
+d) cuando corta el 90% de la cola superior.
+d) Si el valor de x2 5 7.26094.
+e) cuando corta el 10% de la cola superior.
+27. Encontrar el valor de x2, con 15 grados de libertad cuando:
+33. La empresa Plastimax acaba de firmar en marzo del presente año un nuevo contrato laboral. Entonces la producción por hora de los trabajadores mostrará una variación
+mayor que antes de firmar el contrato. Se sabe que la
+varianza s2 de las producciones por hora antes de firmar
+el nuevo contrato es de 80, considerando que las producciones por hora se distribuyen normalmente. Se selecciona una muestra de 30 trabajadores después de la firma
+del nuevo contrato y se obtiene una varianza muestral de
+90, ¿Se puede llegar a la conclusión de que la dispersión
+de las producciones por hora a aumentado significativamente, considerando una a 5 0.05?
+a) corta 2.5% de la cola superior.
+b) cuando corta el 5% de la cola inferior.
+c) cuando corta el 10% de la cola inferior.
+d) cuando corta el 90% de la cola superior.
+28. Encuentre los siguientes valores de x:
+a) x2
+(15,0.05) 5
+b) x2
+(30,0.99) 5
+c) x2
+(20,0.01) 5
+d) x2
+(25,0.95) 5
+34. Se sabe que la varianza de la resistencia a la ruptura en
+libras, de cierto tipo de cable de acero fabricado por Altos
+Hornos de México tiene como máximo 40 000 lb. La fundidora en su ampliación implementó un nuevo proceso
+de fabricación, el encargado de esta nueva línea de fabricación sospecha que después de empezar a producir el
+cable de acero su varianza a la resistencia a la ruptura ha
+aumentado. El encargado selecciona aleatoriamente una
+muestra de diez rollos de cable de acero, la varianza
+muestral de la resistencia a la ruptura es de 49 000 lb,
+¿se puede llegar a la conclusión que existe un incremento en la variabilidad, considerando una a 5 0.01 y suponiendo que la resistencia a la ruptura se distribuye normalmente?
+29. Encontrar el valor de x2 con 15 grados de libertad, que
+corta cada una de las siguientes áreas bajo la curva:
+a) corta 1% bajo la cola superior de la distribución.
+b) cuando corta el 5% bajo la cola superior de la distribución.
+c) cuando corta el 50% de la cola superior de la distribución.
+d) cuando corta el 10% bajo la cola inferior de la distribución.
+e) cuando corta el 0.5% bajo la cola inferior de la distribución.
+f ) cuando corta el 90% de la cola superior de la distribución.
+35. Se sabe que la varianza de las estaturas en centímetros
+de todos los estudiantes universitarios de nuevo ingreso de
+escuelas particulares en México es de 30 centímetros2.
+Se cree que la varianza de la estatura de los estudiantes
+varones de las universidades particulares de Chihuahua
+puede ser diferente de la varianza de los demás estudiantes varones de las universidades particulares del resto del
+país. El entrenador de basquetbol de la asociación de
+universidades particulares toma una muestra de 51 estudiantes varones de nuevo ingreso de las universidades del
+estado de Chihuahua y obtiene una varianza muestral de
+25 centímetros2, ¿se desea probar que la hipótesis nula
+30. Encuentre el tamaño muestral para cada uno de los siguientes casos:
+a) Si el valor de x2 5 19.0228 y corta en el 2.5% de la
+cola superior de la distribución.
+b) Si el valor de x2 5 2.73264 y corta en el 5% de la
+cola inferior de la distribución.
+c) Si el valor de x2 5 9.31224 y corta en el 10% de la
+cola inferior de la distribución.
+d) Si el valor de x2 5 32.6706 y corta en el 5% de la
+cola superior de la distribución.

@@ -1,0 +1,28 @@
+Parte de la dificultad para determinar el costo del inventario de trabajos en proceso se debe al
+hecho de que la producción no terminada puede ubicarse en uno o en todos los procesos de
+producción así como entre procesos en un arreglo de proceso secuencial. Por ser más
+conveniente, los inventarios entre procesos se consideran como inventarios en proceso del
+proceso anterior.
+Deben calcularse los distintos inventarios y sumarse juntos para constituir el inventario total
+de trabajos en proceso a usarse en el estado de costo de productos fabricados y en el balance
+general.
+Para poder asignar los costos de producción ya sea a los artículos terminados y transferidos de
+un proceso, o a aquellos que forman el inventario final de los trabajos en proceso, se debe
+conocer la forma en que se agregan los materiales a la producción. En general, los materiales
+pueden agregarse al producto al comienzo de la etapa del procesamiento, continuamente a
+través de todo el procesamiento, en ciertas etapas de terminación, o al final del proceso.
+Generalmente se supone que los costos de mano de obra directa y los costos indirectos de
+fabricación se asignan al producto uniformemente a través del procesamiento. En este libro se
+hará siempre esta suposición. Como se supone que los costos de mano de obra y los costos
+indirectos de fabricación se asignan de acuerdo a algún patrón, el término "costo de
+conversión", que es el término para la combinación de ambos, se usará frecuentemente. Otras
+expresiones que tienen el mismo significado son "costo de procesamiento" y "costo de
+operación".
+Ejemplo: De Costos por Procesos
+Tomaremos como ejemplo a una compañía ficticia, que llamaremos compañía La Luna, para
+demostrar la contabilidad de costos por procesos. Supongamos que los materiales A y B se
+ensamblan para formar los productos Semiterminados X en un proceso llamado proceso 1, y
+que los materiales C y D se ensamblan para formar los productos Semiterminados Y en un
+proceso denominado proceso 2.
+Los productos Semiterminados X y Y se terminan en el proceso 3 convirtiéndose en los
+productos finales X y Y.

@@ -1,0 +1,42 @@
+Planifi cación del proyecto 227
+4.7.4 Documentos de la planifi cación de la respuesta
+a los riesgos
+Como vemos en la fi gura 4.27, las principales entradas del proceso son el Enunciado
+del alcance, la EDT, el Cronograma y el Presupuesto del proyecto; a su vez, la salida
+de la planifi cación de la respuesta a los riesgos está constituida por el plan correspondiente.
+Al fi nal de este capítulo se presentan los documentos de planifi cación de la respuesta a
+los riesgos de tres casos de estudio. Se le sugiere elegir para su lectura y discusión el caso
+que prefi era: de administración, de ingeniería o de tecnologías de información.
+A continuación mostramos los elementos que integran el documento producto de la
+planifi cación de la respuesta a los riesgos, que puede tomar la forma de una matriz.
+Plan de respuesta a los riesgos
+Este documento permite especifi car qué riesgos se presentarán, cómo y quién los enfrentará durante la ejecución del proyecto, así como qué evento nos pondrá en alerta, ya que
+su presencia disparará el riesgo. Está constituido por los elementos siguientes:
+1. Riesgos
+2. Probabilidad de ocurrencia
+3. Monto potencial del impacto
+4. Eventos disparadores de los riesgos
+5. Acciones preventivas
+6. Acciones correctivas
+7. Responsables
+Errores u omisiones cometidos frecuentemente
+No están todos los riesgos o han
+sido descritos de forma poco
+clara.
+Las probabilidades de ocurrencia e
+impactos son irreales.
+Falta especifi car acciones preventivas
+o correctivas. Su costo es demasiado
+alto para el riesgo a mitigar.
+Se omitió nombrar a un responsable
+por riesgo.
+•
+•
+•
+•
+Criterios de terminación
+•
+Ha sido autorizado por el cliente o
+destinatario y por el patrocinador.
+Contamos con un documento completo y coherente, elaborado en colaboración con los integrantes del equipo.
+•

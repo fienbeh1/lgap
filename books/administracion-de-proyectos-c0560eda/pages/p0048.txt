@@ -1,0 +1,34 @@
+24 Administración de proyectos
+Manuales y guías de usuario en línea (texto y video).
+Cobro de la renta mensual a través de una compañía telefónica.
+•
+•
+D. Pruebas y selección del concepto
+Se realizaron dos estudios exploratorios: uno con dueños o administradores de gimnasios y
+otro con usuarios. En cada caso se entrevistó a 20 personas. La mitad de ellas asiste a gimnasios pequeños y la otra mitad a gimnasios medianos. Se usó la técnica de entrevista a profundidad con auxilio de una guía de cuestionario previamente preparada y revisada, y con un
+prototipo del software que se mostró a los consultados.
+Los principales hallazgos fueron:
+Los dueños son los que toman la decisión de adquirir o no el sistema y están dispuestos a
+comprarlo si se les garantiza que ante posibles fallos se contará con un soporte inmediato y
+con restablecimiento del servicio en menos de dos horas. En 80% de los casos los dueños
+son también administradores.
+A 92% de los usuarios les interesa tener acceso desde la Web para consultar su expediente
+de pagos y de avances físicos.
+•
+•
+E. Diseño del producto
+Se subcontrató a un equipo de tres ingenieros de software con experiencia en aplicaciones
+similares, quienes entregaron un documento de diseño de la arquitectura del sistema, así
+como los diseños de datos, de la interfaz humano-máquina y otro detallado de componentes
+de software.
+F. Fabricación del producto
+Una vez aprobado el diseño, se pasó a la codifi cación. En 6.5 meses el producto estuvo listo
+para pruebas. También se subcontrató una empresa especializada en pruebas de software. El
+proceso de pruebas y correcciones tomó dos meses más.
+2.2.2 Consultoría empresarial [Kubr06]
+1. Iniciación
+2. Diagnóstico
+3. Planifi cación de medidas
+4. Aplicación
+5. Terminación
+Tabla 2.2 Método de consultoría empresarial

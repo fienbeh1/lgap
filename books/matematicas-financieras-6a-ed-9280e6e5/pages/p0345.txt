@@ -1,0 +1,28 @@
+42. Durante 5 años, Natalia ha realizado depósitos semestrales anticipados
+de $10 000 en un fondo de ahorro que paga una tasa de interés del 10%
+capitalizable cada semestre. ¿Cuánto deberá depositar al final de los semestres número 10, 11, 12 y 13 para que el monto al final del semestre 14
+sea de $250 000?
+43. Cuando Lourdes cumplió los 35 años de edad abrió un fondo de ahorro para
+el retiro, el cual pagó un interés del 11.4% capitalizable bimestralmente, depositando en él $1500 al inicio de cada bimestre, durante 30 años. Lourdes
+cumple hoy 65 años de edad y empieza su jubilación. Piensa retirar de su
+fondo de jubilación $20 500 cada mes, empezando en este momento. Si
+el fondo de retiro paga ahora un interés del 10.6% capitalizable cada mes,
+¿cuántos retiros podrá realizar?
+44. Gabriel desea tener $35 000 dentro de un año. Por lo tanto, deposita $3000
+al inicio de cada mes, durante 6 meses, y $2500 mensuales en los siguientes 6 meses. ¿Qué tasa de interés nominal anual capitalizable cada mes
+gana la inversión?
+45. Una empresa metalmecánica compra un torno de control numérico computarizado que cuesta 45 900 dólares de contado. Las condiciones de compra a crédito son: ocho pagos bimestrales anticipados de 4541.38 dólares
+cada uno, más un pago extraordinario de 15 000 dólares realizado al inicio del quinto mes, junto con el pago ordinario correspondiente. Calcule
+la tasa de interés anual capitalizable cada bimestre que se cobra por el
+crédito.
+Uso de Excel
+La resolución de problemas de anualidades anticipadas utilizando Excel es muy semejante a la de los problemas de anualidades vencidas. La única diferencia es que
+en el cuadro Tipo se introduce 1, en vez de 0, para indicar que se trata de una anualidad anticipada.
+Ejemplo 1
+Adriana compró en una mueblería un comedor a crédito cuyo precio de contado es
+de $7590. Si el comedor se pagará mediante 104 pagos semanales anticipados de
+$144.50 cada uno, calcule la tasa de interés nominal anual.
+Solución
+Para calcular la tasa de interés se utiliza la función TASA. Vea la figura 7.12. Observe
+que en el cuadro Tipo se escribe el número 1, en lugar del cero.
+Matemáticas financieras

@@ -1,0 +1,48 @@
+xvi Administración de proyectos
+A continuación se enuncia el propósito del proceso de la administración de proyectos
+en cuestión, con el fi n de que quede claro —desde el inicio del capítulo— el valor que agrega
+la realización de este proceso a quien trabaja en un proyecto, y que el lector se ubique y
+se motive por la lectura del capítulo.
+En seguida se presentan los roles, y se describe el proceso de administración de proyectos que se aborda en el capítulo y los documentos asociados con el mismo, tanto sus
+entradas como las salidas correspondientes. Para la mejor comprensión de estos aspectos,
+se sugiere la lectura y discusión en grupo de un caso práctico industrial que se seleccione
+de entre los tres que se ofrecen al fi nal del capítulo. Según el perfi l del lector, se puede elegir
+entre un caso de índole administrativa, de ingeniería o de tecnología de la información.
+Para el desarrollo de la competencia específi ca correspondiente al capítulo, se propone
+que el estudiante —de preferencia trabajando en equipo con otros alumnos y guiados por
+el profesor— elabore un proyecto de su elección conforme avanza en la lectura del libro. Es
+importante que, por un lado, el profesor realimente los avances del alumno y, por el otro,
+que éste autoevalúe su aprendizaje conforme adelanta en los temas. Estas evaluaciones
+consideran, por un lado, un portafolios virtual en el que el alumno guardará los documentos
+que vaya produciendo y las refl exiones sobre su aprendizaje y, por el otro, un instrumento
+de evaluación redactado en términos del desempeño esperado del educando.
+Cada capítulo incluye una breve presentación de herramientas de software útiles para
+trabajar los procesos de la administración de proyectos. Nos hemos basado principalmente
+en el MS Project, de Microsoft, y en paquetes complementarios de la empresa Critical Tools,
+llamados WBS Chart Pro y Pert Chart Expert, ya que todos son de uso común y los consideramos útiles y de un precio accesible.
+Por otro lado, al fi nal de cada capítulo se incluyen referencias a temas avanzados y a
+páginas Web para completar la información sobre los tópicos abordados. Adicionalmente se presentan ejercicios con el fi n de lograr un mejor entendimiento y habilidad en los
+aspectos desarrollados.
+Sugerencias sobre cómo usar este libro
+para impartir el curso de proyectos
+En el caso de un curso de administración de proyectos de nivel de licenciatura, dijimos
+antes que se sugiere cubrir sólo los capítulos correspondientes a conceptos, métodos,
+proceso de iniciación y la planifi cación en lo que toca a alcance, tiempo y costos, y en
+forma breve los procesos de ejecución y control y cierre del proyecto.
+Considerando un curso de 16 semanas con dos sesiones de dos horas (cada una) por
+semana, el curso podría impartirse como un taller de la siguiente manera:
+NO. DE
+SESIÓN
+Dinámica sobre las expectativas de los
+alumnos. Exposición de los objetivos
+y temas. Negociación y acuerdo sobre
+cómo llevar el curso. Organización de
+los equipos y los proyectos a trabajar
+durante el mismo.
+Exposición de las expectativas de los
+alumnos, objetivos y temas del curso.
+Negociación de las reglas del juego:
+acuerdo profesor-alumnos sobre la
+forma de llevar el curso.
+Acuerdo sobre los equipos y proyectos
+a desarrollar durante el curso.

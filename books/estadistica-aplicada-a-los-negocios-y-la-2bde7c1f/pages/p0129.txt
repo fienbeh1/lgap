@@ -1,0 +1,26 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+Sheffield Motors Inc.
+Lunes
+Martes
+Miércoles
+Jueves
+Viernes
+Sábado
+Solución
+El sistema Minitab proporciona un diagrama de puntos y permite calcular la media, la mediana, los valores máximo y mínimo y la desviación estándar de la cantidad de automóviles que
+recibieron servicio en cada concesionaria durante los pasados 24 días hábiles.
+Los esquemas de puntos que se muestran al centro de la captura de pantalla, ilustran gráficamente las distribuciones de ambas concesionarias. Los puntos muestran las diferencias en la
+ubicación y la dispersión de las observaciones. Al observar los esquemas de puntos, se puede
+ver que el número de vehículos que recibieron servicio en la distribuidora Sheffield están más
+dispersos y tienen una media mayor que los de Tionesta. Otras características del número de
+vehículos que recibieron servicio son:
+• Tionesta dio servicio a menos vehículos en cualquier día dado, 23.
+• Sheffield dio servicio a 26 autos en su día más bajo, 4 autos menos que en su siguiente
+día más bajo.
+• Tionesta dio servicio exactamente a 32 vehículos en cuatro días diferentes.
+• Los números de autos que recibieron servicio se acumulan alrededor del 36 en el caso de
+Sheffield y 32 en el de Tionesta.
+A partir de la estadística descriptiva, es posible visualizar que Sheffield dio servicio a un promedio de 35.83 vehículos diarios y Tionesta, un promedio de 31.292 autos al día en el mismo
+periodo. También existe mayor dispersión, o variación, en el número diario de vehículos que
+recibieron servicio en Sheffield que en Tionesta. ¿Cómo se llega a esta conclusión? La desviación estándar de Sheffield es mayor (4.96 automóviles por día) que la de Tionesta (4.112 carros
+por día).

@@ -1,0 +1,111 @@
+el 9.6% capitalizable cada mes? Si los depósitos mensuales se hicieran al final de cada
+mes, ¿cuál sería el monto?
+Solución
+Como se desea el monto de una anualidad anticipada, se utiliza la fórmula (7.5).
+⎤
+⎡
++
+⎛
+⎞
+0.096
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎠⎟
+−
+⎝⎜
++
+⎛
+⎞
+0.096
+F
+150 000
+=
+⎝⎜
+⎠⎟
+⎞
+⎛
+0.096
+⎠⎟
+⎝⎜
+⎦
+⎣
+F
+$40 635 832.11
+Si se tratara de una anualidad vencida, el monto se obtiene mediante la fórmula (7.1).
+⎡
+⎤
++
+⎛
+⎞
+0.096
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎠⎟
+−
+⎝⎜
+F
+150 000
+=
+⎞
+⎛
+0.096
+⎠⎟
+⎝⎜
+⎣
+⎦
+F
+$40 313 325.50
+Entre los dos resultados hay una diferencia de $322 506.61.
+■
+Ejemplo 7.21
+Un automóvil se puede comprar a crédito mediante 48 abonos mensuales anticipados
+de $4800. Si la tasa de interés es del 16% capitalizable cada mes, ¿cuál es el valor de
+contado del automóvil?
+Solución
+El valor de contado del automóvil es el valor presente de los abonos mensuales anticipados; por lo tanto,
+−
+⎡
+⎤
+−
++
+⎛
+⎞
+0.16
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
++
+⎛
+⎞
+0.16
+⎝
+⎜⎜
+⎠
+⎟⎟
+P
+=
+⎞
+⎛
+0.16
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+P
+$171 628.50
+■
+Ejemplo 7.22
+El día de su nacimiento, Patricia recibió $50 000 de parte de sus abuelos maternos para
+que se invirtieran en su educación universitaria. Ese mismo día, su padre le abrió una
+cuenta de inversión a su nombre, donde depositó el regalo de los abuelos junto con
+$2000 que piensa depositar, a partir de ese momento, cada bimestre, durante 15 años.
+Después de transcurridos los 15 años, los depósitos serán suspendidos, pero el dinero
+se mantendrá en la cuenta hasta que la niña cumpla 18 años, edad en que estará por
+ingresar a la universidad. ¿Qué cantidad de dinero habrá en la cuenta dentro de 18 años?
+Suponga que la tasa de interés es del 10% capitalizable cada bimestre.
+Matemáticas financieras

@@ -1,0 +1,85 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Cálculo de los índices estacionales
+1.180
+1.503
+0.772
+0.540
+1.130
+1.550
+0.775
+0.553
+1.141
+1.535
+0.753
+0.581
+1.126
+1.558
+0.733
+0.590
+1.143
+1.466
+0.801
+0.615
+Media:
+0.767
+0.576
+1.144
+1.522
+4.009
+Ajustada:
+0.765
+0.575
+1.141
+1.519
+4.000
+Resumamos ahora de forma breve el razonamiento de los cálculos anteriores. Los datos
+originales en la columna 1 de la tabla 16-7 contienen los componentes de tendencia (T), cíclica (C), estacional (S) e irregular (I). El objetivo principal es eliminar la variación estacional (S)
+de la valuación de las ventas originales.
+De las columnas 2 y 3 de la tabla 16-7 se deriva el promedio móvil centrado dado en la
+columna 4. En esencia, “quedan fuera” las fluctuaciones estacional e irregular de los datos originales en la columna 1. Por lo tanto, en la columna sólo quedan las variaciones por tendencia y la cíclica (TC).
+En seguida, divida los datos de ventas en la columna 1 (TCSI) entre el promedio móvil centrado del tercer trimestre en la columna 4 (TC) para llegar a las variaciones estacionales específicas en la columna 5 (SI). En términos de letras, TCSI/TC  SI. Multiplique SI por 100.0 para
+expresar la variación estacional típica en forma de índice.
+En el último paso, tome la medida de todos los índices comunes de invierno, de todos los
+índices de primavera, etc. Este promedio elimina la mayoría de las fluctuaciones irregulares de
+las variaciones estacionales específicas, y los cuatro índices resultantes indican el patrón
+de ventas estacional típico.
+Autoevaluación 16-4
+En Teton Village, Wyoming, cerca del Grand Teton Park y Yellowstone Park, hay tiendas, restaurantes y moteles. Tiene dos estaciones altas, una en invierno, para esquiar en las pendientes de
+10 000 pies de declive, y la otra en verano, para los turistas que visitan los parques. El número de
+visitantes (en miles) por trimestre en cinco años es el siguiente.
+Trimestre
+Año
+Invierno
+Primavera
+Verano
+Otoño
+117.0
+80.7
+129.6
+76.1
+118.6
+82.5
+121.4
+77.0
+114.0
+84.3
+119.9
+75.0
+120.7
+79.6
+130.7
+69.6
+125.2
+80.2
+127.6
+72.0
+a)
+Desarrolle el patrón estacional habitual de Teton Village con el método de la razón con promedio
+móvil.
+b)
+Explique el índice habitual de la temporada de invierno.
+Ejercicios
+9.
+Victor Anderson, propietario de Anderson Belts, Inc., estudia el ausentismo entre sus empleados.
+Su fuerza laboral es pequeña, de sólo cinco empleados. Durante los últimos tres años registró el
+siguiente número de ausencias entre sus empleados, en días, por trimestre.

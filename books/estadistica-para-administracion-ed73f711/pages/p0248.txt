@@ -1,0 +1,17 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Por ejemplo,
+Z 5 0.22 es en la hoja 5DISTR.NORM.ESTAND(B101E7) 2 0.50
+F
+Figura 5.9 Función de la hoja que calcula la distribución normal estándar Z acumulada
+de 2` al valor de Z. Para calcular un área determinada es necesario restar
+0.50, que corresponde a la primera mitad de la curva.
+5DISTR.NORM.ESTAND(Z) 2 0.50
+En este ejemplo de tabla se utilizó una aproximación a cuatro decimales, pero puede elaborarse
+una con los decimales que se requiera.
+Una microempresa de electrodomésticos tiene una producción diaria que se distribuye normalmente con una media de 158 unidades y una desviación estándar de cuatro unidades. Encuentre
+la probabilidad de que el número de unidades producidas por día:
+EJEMPLO 8
+a) sea menor que 163 unidades.
+b) sea mayor que 164 unidades.
+c) esté entre 150 y 165 unidades.
+d ) esté entre 160 y 168 unidades.

@@ -1,0 +1,46 @@
+11.5 Pruebas de hipótesis de dos muestras: muestras dependientes
+La desviación estándar de las diferencias se calcula mediante la conocida fórmula de la desviación estándar, excepto que X se sustituye por d. La fórmula es:
+sd  C
+©(d  d)2
+n  1
+En el ejemplo siguiente se ilustra esta prueba.
+Ejemplo
+Recuerde que Nickel Savings and Loan desea comparar las dos compañías que contrata para
+valuar las casas. Nickel Savings seleccionó una muestra de 10 propiedades y programa los
+avalúos de las dos empresas. Los resultados, en miles de dólares, son:
+Casa
+Schadek
+Bowyer
+Con un nivel de significancia de 0.05, ¿se puede concluir que hay una diferencia entre los avalúos medios de las casas?
+Solución
+El primer paso es formular las hipótesis nula y alternativa. En este caso es adecuada una alternativa de dos colas porque se tiene interés en determinar si hay una diferencia entre los avalúos. No existe interés en demostrar si una empresa en particular valúa las propiedades con un
+valor mayor que la otra. La pregunta es si las diferencias en la muestra entre los avalúos pueden provenir de una población con una media de 0. Si la media de las diferencias de la población es 0, se concluye que no hay diferencia entre los avalúos. Las hipótesis nula y alternativa
+son:
+H1: d  0
+H0: d  0
+Hay 10 casas valuadas por las dos empresas, por lo que n  10, y gl  n  1  10  1
+ 9. Se tiene una prueba de dos colas, y el nivel de significancia es 0.05. Para determinar el
+valor crítico consulte el apéndice B.2, y vea la fila con 9 grados de libertad hasta la columna de
+una prueba de dos colas y el nivel de significancia 0.05. El valor en la intersección es 2.262.
+Este valor aparece en el cuadro de la tabla 11-2. La regla de decisión es rechazar la hipótesis
+nula si el valor calculado de t es menor que 2.262 o mayor que 2.262. Éstos son los detalles
+del cálculo.
+Casa
+Schadek
+Bowyer
+Diferencia, d
+(d 
+)
+(d 
+)2
+d
+d
+2.4
+5.76
+0.4
+0.16
+7.4
+54.76
+2.6
+6.76
+(continúa)

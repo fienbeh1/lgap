@@ -1,0 +1,84 @@
+10.4 Procedimiento de cinco pasos para probar una hipótesis
+En la mayoría de los casos, la población es tan grande que no es viable estudiarla por completo. Por ejemplo, no sería posible contactar a todos los analistas de sistemas de Estados
+Unidos para preguntarles su ingreso mensual. Del mismo modo, la calidad del departamento
+de control de calidad de Cooper Tire no puede verificar todos los neumáticos que la empresa
+produce para ver si duran más de 60 000 millas.
+Como se observó en el capítulo 8, una opción para medir o entrevistar a toda la población
+es tomar una muestra de ella. Por lo tanto, así se pone a prueba una declaración para determinar si la muestra apoya o no la declaración en lo concerniente a la población.
+Estadística en acción
+10.3 ¿Qué es la prueba de hipótesis?
+Los términos prueba de hipótesis y probar una hipótesis se utilizan indistintamente. La prueba
+de hipótesis comienza con una afirmación, o suposición, sobre un parámetro de la población,
+como la media poblacional. Como ya se indicó, esta afirmación recibe el nombre de hipótesis.
+Una hipótesis puede ser que la comisión mensual media de las comisiones de los vendedores
+de tiendas al menudeo de aparatos electrónicos, como Circuit City, es de $2 000. No es posible entrar en contacto con todos los vendedores para asegurarnos de que la media en realidad sea de $2 000. El costo de localizar a y entrevistarse con todos los vendedores de
+aparatos electrónicos en Estados Unidos sería exorbitante. Para probar la validez de la afirmación (  $2 000) se debe seleccionar una muestra de la población de vendedores de aparatos electrónicos, calcular el estadístico muestral y, con base en ciertas reglas de decisión,
+aceptar o rechazar la hipótesis. Una media muestral de $1 000 de los vendedores de aparatos electrónicos provocaría con certeza el rechazo de la hipótesis. Sin embargo, suponga
+que la media de la muestra es de $1 995. ¿Está lo bastante cerca de $2 000 para aceptar la
+suposición de que la media de la población es de $2 000? ¿La diferencia de $5 entre las dos
+medias se puede atribuir al error de muestreo, o dicha diferencia resulta estadísticamente significativa?
+PRUEBA DE HIPÓTESIS Procedimiento basado en evidencia de la muestra y la teoría de la probabilidad para determinar si la hipótesis es una afirmación razonable.
+10.4 Procedimiento de cinco
+pasos para probar una hipótesis
+Existe un procedimiento de cinco pasos que sistematiza la prueba de una hipótesis; al llegar
+al paso 5, se está en posibilidades de rechazar o no la hipótesis. Sin embargo, la prueba de
+hipótesis, como la emplean los especialistas en estadística, no prueba que algo es verdadero
+de la forma en que un matemático demuestra un enunciado. Más bien, proporciona un tipo de
+prueba más allá de toda duda razonable, como en el sistema judicial. De ahí que existan reglas
+específicas de evidencia, o procedimientos. En el siguiente diagrama aparecen los pasos.
+Analizaremos con detalle cada uno de ellos.
+LASIK es un procedimiento quirúrgico de 15
+minutos de duración con
+un rayo láser para modificar la forma de la córnea
+con el fin de mejorar la
+visión. Las investigaciones demuestran que alrededor de 5% de las
+cirugías presenta complicaciones, como deslumbramientos, visión
+borrosa, corrección excesiva o insuficiente de la
+visión, y su pérdida.
+Desde una perspectiva
+estadística, las investigaciones someten a prueba
+una hipótesis nula acerca
+de que la cirugía no
+mejorará la visión frente
+a la hipótesis alternativa
+de que la cirugía la mejorará. Los datos de la
+muestra de la cirugía
+LASIK indican que 5%
+de los casos presenta
+complicaciones. Este término de 5% representa
+un índice de error tipo I.
+Cuando una persona
+decide someterse a la
+cirugía, espera rechazar
+la hipótesis nula. En 5%
+de los casos futuros, esta
+expectativa no se cumplirá. (Fuente: American
+Academy of Ophthalmology Journal, San
+Francisco, vol. 16,
+núm. 43.)
+Paso 1
+Paso 2
+Paso 3
+Paso 4
+Paso 5
+No se
+rechaza H0
+Se establecen las
+hipótesis nula
+y alternativa
+Se selecciona
+un nivel de
+significancia
+Se identifica
+el estadístico
+Se toma una
+muestra; se llega
+Se formula
+una regla para
+tomar decisiones
+o se
+rechaza H0
+de la prueba
+a una decisión
+y se
+acepta H1

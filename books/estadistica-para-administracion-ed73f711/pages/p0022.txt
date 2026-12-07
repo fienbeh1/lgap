@@ -1,0 +1,51 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Variable
+Nivel conceptual
+Nivel operacional
+EJEMPLOS
+Revisión de las listas de asistencia de las
+diferentes asignaturas durante el último
+mes
+El grado en el cual un estudiante no se
+presentó a clases a la hora en la que
+estaban programadas
+Ausentismo a clases
+Género
+Condición orgánica que distingue a “la
+hembra del macho”
+Asignación de la condición orgánica:
+mujer u hombre
+Variable
+Cuantitativa (métrica,
+Cualitativa (no métrica,
+utiliza números)
+utiliza numerales)
+Discreta
+Nominales
+Continua
+Ordinales
+Nivel conceptual
+Nivel operativo
+F
+Figura 1.4 Clasificación de las variables desde el punto de vista de la Estadística.
+Con estas dos definiciones, el investigador o estudiante tendrá ahora la posibilidad de acotar
+adecuadamente las variables para un uso estadístico adecuado en la realización de un estudio o
+una investigación.
+En esta etapa, se recomienda al investigador o estudiante o profesionista especificar las variables que habrá de utilizar en su investigación, no solo por su tipo desde el punto de vista estadístico, sino de manera principal por su definición conceptual y operacional de tal manera que estas
+queden perfectamente detalladas en la investigación que se está realizando. Una vez definido esto,
+el investigador puede pasar a la etapa de recolección de datos, lo que le permitirá llegar al procesamiento de datos y su descripción.
+Escalas de medición
+Cuando se han especificado y descrito a nivel conceptual las variables que se utilizarán en una
+investigación, es muy conveniente establecer, de manera conjunta con el nivel operacional, la escala de medición, ya que esta permite definir con gran precisión la forma en que el investigador
+medirá sus variables en la práctica.
+La escala es una sucesión ordenada de elementos distintos, pero de la misma especie. A fin de
+entender lo que es una escala, debe considerarse a este un factor de proporcionalidad entre una
+cantidad representada y el segmento que la representa. La medición es la acción de comparar
+una unidad de medida con respecto a cualquier objeto o evento, siguiendo un conjunto de reglas
+diferentes, que previamente fueron establecidas, la medida es el resultado de comparar la unidad
+de medida con respecto a lo que se desea medir; por ejemplo, conocer el largo del salón de clases
+utilizando un metro de madera (unidad de medida) y la medida del largo del salón es de 6 metros;
+conocer la temperatura del agua de una alberca utilizando un termómetro, unidad de medida un
+grado centígrado, medida de la temperatura del agua 20°.
+Los niveles de medición o escalas de medición están definidos mediante cuatro tipos generales
+de escalas: la escala nominal, la escala ordinal, la escala de intervalos y la escala de razón.

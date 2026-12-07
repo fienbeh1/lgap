@@ -1,0 +1,104 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+29. El presidente de Blitz Sales Entreprises, una compañía que vende productos de cocina mediante
+comerciales en televisión, con frecuencia denominados infomerciales, reunió datos de las últimas
+15 semanas de ventas para determinar la relación entre las ventas y el número de infomerciales.
+Ventas (miles
+Ventas (miles
+Infomerciales
+de dólares)
+Infomerciales
+de dólares)
+3.2
+2.5
+2.6
+2.4
+3.4
+3.0
+1.8
+2.7
+2.2
+2.0
+2.4
+2.6
+2.4
+2.8
+1.5
+a) Determine la ecuación de regresión. ¿Es posible predecir las ventas a partir del número de
+comerciales?
+b) Determine los residuos y trace un histograma. ¿Parece razonable la suposición de normalidad?
+30. El director de actos especiales de Sun City consideraba que la cantidad de dinero que se gasta en
+juegos pirotécnicos el 4 de julio (día de la independencia de Estados Unidos) era un factor de predicción de la asistencia al Festival de otoño de octubre, por lo que reunió la siguiente información
+para probar su supuesto.
+4 de julio
+Festival de otoño
+4 de julio
+Festival de otoño
+(miles de dólares)
+(miles)
+(miles de dólares)
+(miles)
+10.6
+8.8
+9.0
+9.5
+8.5
+6.4
+10.0
+9.8
+12.5
+10.8
+7.5
+6.6
+9.0
+10.2
+10.0
+10.1
+5.5
+6.0
+6.0
+6.1
+12.0
+11.1
+12.0
+11.3
+8.0
+7.5
+10.5
+8.8
+7.5
+8.4
+Determine la ecuación de regresión. ¿Está relacionada la cantidad que se gasta en juegos pirotécnicos con la asistencia al Festival de otoño? Realice una prueba de hipótesis para determinar si
+hay algún problema con la autocorrelación.
+31. Usted es un empleado nuevo de Laurel Woods Real State, que se especializa en la venta de casas
+hipotecadas por medio de subastas públicas. Su jefe le pidió aplicar los siguientes datos (saldo de
+la hipoteca, pagos mensuales, pagos hechos antes de la hipoteca y precio final en la subasta) a
+una muestra aleatoria de ventas recientes con el fin de estimar el precio real de la subasta.
+Pagos
+Pagos
+Precio en
+Préstamo
+mensuales
+hechos
+la subasta
+$ 85 600
+$ 985.87
+$16 900
+115 300
+902.56
+75 800
+103 100
+736.28
+43 900
+o
+o
+o
+o
+119 400
+1021.23
+69 000
+90 600
+836.46
+35 600
+104 500
+1056.37
+63 000

@@ -1,0 +1,36 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Utilice el mismo procedimiento y una hoja de cálculo de Excel para determinar la proyección de cada uno de los cuatro trimestres de 2010. Una captura parcial de pantalla de Excel es
+la siguiente.
+Ahora que ya tiene las predicciones de los cuatro trimestres de 2010, las puede ajustar a
+las temporadas. El índice de un trimestre de invierno es 0.765. Por ende, puede ajustar por
+temporada la proyección del trimestre de invierno de 2010 mediante 10.35675(0.765)  7.923.
+Las estimaciones de cada uno de los cuatro trimestres de 2010 aparecen en la columna derecha de la captura de pantalla de Excel. Observe cómo los ajustes estacionales aumentan de
+forma drástica las estimaciones de ventas de los dos últimos trimestres del año.
+Autoevaluación 16-5
+Westberg Electric Company vende motores eléctricos a clientes en el área de Jamestown, Nueva
+Jersey. La ecuación de la tendencia mensual, con base en cinco años de datos mensuales, es
+Yˆ  4.4  0.5t
+El factor estacional de enero es 120, y 95 el de febrero. Determine la proyección estacional ajustada
+de enero y febrero del sexto año.
+Ejercicios
+11. El departamento de planeación de Padget and Kure Shoes, fabricante de una marca exclusiva de
+zapatos para mujeres, desarrolló la siguiente ecuación de la tendencia, en millones de pares, con
+base en cinco años de datos trimestrales.
+Yˆ  3.30  1.75t
+En la siguiente tabla aparecen los factores estacionales de cada trimestre.
+Trimestre
+I
+II
+III
+IV
+Índice
+110.0
+120.0
+80.0
+90.0
+Determine la proyección ajustada por temporada de cada uno de los cuatro trimestres de los seis
+años.
+12. Team Sports, Inc., vende artículos deportivos a preparatorias y universidades por medio de un
+catálogo de distribución nacional. La gerencia de la empresa Sports estima que venderá 2 000
+guantes de “catcher” marca Wilson Modelo A2000 el próximo año. Las ventas desestacionalizadas proyectadas del año próximo serán iguales en cada uno de los cuatro trimestres. El factor
+estacional del segundo trimestre es 145. Determine las ventas ajustadas por temporada del segundo trimestre del próximo año.

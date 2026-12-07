@@ -1,0 +1,46 @@
+Capítulo 3 Probabilidad
+Utilizando la función de Excel para permutaciones:
+5[COMBINAT(3,2)]*[COMBINAT(7,3)]; el resultado es 105 formas.
+Asignación de probabilidades
+C
+Cuadro 3.4 Analogía de la simbología de probabilidad y de teoría
+de conjuntos
+Probabilidad
+Teoría de los conjuntos
+Espacio muestral 5 S
+Conjunto universal 5 U
+Punto muestral 5 s
+Elemento 5 a
+Suceso o evento 5 A
+Subconjunto 5 A
+Suceso complemento 5 A’
+Conjunto complemento 5 A’
+Suceso imposible 5 f
+Conjunto vacío 5 f
+Probabilidad como frecuencia relativa
+El método de frecuencia se fundamenta en el uso de datos históricos para asignar probabilidades.
+Este método es de tipo experimental, por lo que es necesario, por un lado, conocer con precisión las
+características del experimento (e) y, por otro, conocer el número de veces que se repetirá el experimento. El número de repeticiones es fijado por el investigador, y se representa con la letra “n”.
+Definición
+La probabilidad de ocurrencia del suceso A es igual al número de repeticiones que este evento tuvo
+dividido entre el número total de veces que se repitió el experimento (e). La frecuencia relativa
+f (A) se expresa de la siguiente manera:
+( )
+f A
+n
+A
+n
+En donde nA representa el número de veces de ocurrencia del suceso A, de un total de n repeticiones.
+Propiedades de ƒ(A)
+1. 0 , ƒ (A) , 1
+2. ƒ (A) 5 1, si A ocurre cada vez en las “n” repeticiones.
+3. ƒ (A) 5 0, si A no ocurre en las “n” repeticiones.
+4. Si se considera que los sucesos A y B son mutuamente excluyentes entonces se puede afirmar
+que f (A o B) de la frecuencia relativa del suceso A , B. Por tanto:
+ƒ (A x B) 5 ƒ (A) 1 ƒ (B).
+1. El experimento consiste en seleccionar 20 parejas y formular una pregunta a cada una para
+saber quién de los dos responde primero.
+EJEMPLOS
+S 5 {H, M}
+A: Seleccionar a un hombre.
+A 5 {H}

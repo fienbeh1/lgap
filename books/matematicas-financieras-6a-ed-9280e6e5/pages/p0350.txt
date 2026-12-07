@@ -1,0 +1,128 @@
+−
+⎤
+⎡
+0.33
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+P 1
+0.33
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+0.33
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+P
+1.05575625
+22 395.70379
+P
+$21 213
+El interés pagado por el uso del crédito fue:
+=
+−
+=
+I
+(4100)(6)
+21 213
+$3387
+Solución 2
+Tomando como fecha focal el momento inicial o de convenio, se calcula el valor presente de la anualidad, el cual queda ubicado al principio del período en que se realiza
+el primer pago, es decir, en el mes 2. Posteriormente, esta cantidad se traslada al momento inicial o de convenio. La ecuación de valor es la siguiente:
+−
+0.33
+⎞
+−
++
+⎛
+⎤
+⎡
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+P
+0.33
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+0.33
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎣
+⎦
+P  $21 213
+■
+Ejemplo 7.32
+Durante este mes, Mueblería El Portal ofrece la promoción “Compre ahora y pague
+después”, la cual consiste en pagar el precio de todas las mercancías en 8 mensualidades, empezando 4 meses después de la compra. ¿Cuál será la mensualidad que
+deberá pagar la señora Arrieta si compró una lavadora en $5520 y le cargan un interés del
+3.54% mensual capitalizable cada mes?
+Solución
+A
+A
+A
+A
+A
+A
+A
+A
+meses
+plazo de la anualidad
+La anualidad diferida tiene un período de gracia de 4 meses. Si A representa el abono
+mensual y se toma como fecha focal el comienzo del plazo de la anualidad, se tiene la
+siguiente ecuación de valor:
+(
+)
+(
+)
++
+=
+−
++
+⎡
+⎤
+−
+A
+5520 1
+0.0354
+0.0354
+0.0354
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+A
+$892.86
+■
+Anualidades vencidas, anticipadas y diferidas

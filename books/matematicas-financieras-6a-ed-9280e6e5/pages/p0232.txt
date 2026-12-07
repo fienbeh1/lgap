@@ -1,0 +1,177 @@
+Por definición de tasa equivalente,
+F1  F2
+Entonces,
+mt
+q t
+eq
+⎠
+⎟⎟
+=
++
+⎛
+⎞
+i
+⎞
++
+⎛
+⎟⎟⎟
+P
+i
+m
+P
+⎜⎜⎜
+⎝
+⎜⎜
+q
+⎝
+⎠
+Es decir,
+mt
+q t
+eq
+⎠
+⎟⎟
+=
++
+⎛
+⎞
+i
+⎞
++
+⎛
+⎟⎟⎟
+i
+m
+⎜⎜⎜
+⎝
+⎜⎜
+q
+⎝
+⎠
+, se tiene,
+Elevando ambos lados de la igualdad anterior, a la potencia qt
+q t
+q t
+eq
+mt
+q t
+⎠
+⎟⎟
+=
++
+⎛
+⎞
+i
+⎞
++
+⎛
+⎟⎟⎟
+i
+m
+⎜⎜⎜
+⎝
+⎜⎜
+q
+⎝
+⎠
+Esto es,
+m
+i
+⎞
++
+⎛
+⎠
+⎟⎟
+=
++
+i
+m
+q
+eq
+⎝
+⎜⎜
+q
+Por lo tanto,
+⎡
+⎤
+m
+⎥⎥⎥⎥⎥
+i
+i
+m
+q
+⎢⎢⎢⎢⎢
+⎞
+=
++
+⎛
+q
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+eq
+(6.4) ■
+⎣
+⎦
+Ejemplo 6.21
+¿Qué tasa de interés capitalizable semestralmente produce el mismo monto que la
+tasa del 18% capitalizable cada mes?
+Solución
+i  18% anual y m  12, ya que la capitalización es mensual. Se desea obtener una
+tasa equivalente cuya capitalización sea semestral, esto es, q  2. Por la ecuación
+(6.4), se tiene
+⎠
+⎟⎟
+−
+⎡
+⎤
+⎥⎥⎥⎥⎥
+i
+0.18
+1 2
+eq
+⎢⎢⎢⎢⎢
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎣
+⎦
+⎠
+⎟⎟
+−
+⎡
+⎤
+⎥⎥⎥
+=
+−
+=
+i
+0.18
+1 2
+(1.093443264
+1)(2)
+0.186886528
+eq
+=
++
+⎛
+⎞
+⎢⎢⎢
+⎝
+⎜⎜
+⎣
+⎦
+i
+18.6886528%
+eq
+anual capitalizable cada semestre
+■
+Una tasa equivalente muy utilizada en diversas situaciones financieras es la tasa de
+interés anual efectiva o simplemente tasa efectiva, simbolizada como ie. La tasa
+efectiva se define como la tasa de interés anual capitalizable una vez al año que es equivalente
+Interés compuesto e inflación

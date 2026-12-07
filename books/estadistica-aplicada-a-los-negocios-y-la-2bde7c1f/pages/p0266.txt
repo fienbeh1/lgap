@@ -1,0 +1,31 @@
+7.4 Distribución de probabilidad normal estándar
+Autoevaluación 7-6
+Un análisis de las calificaciones del examen final de introducción a la administración revela que tienen una distribución normal. La media de la distribución es de 75, y la desviación estándar, de 8. El
+profesor quiere recompensar con una A a los estudiantes cuyas calificaciones se encuentren dentro
+del 10% más alto. ¿Cuál es el punto de división de los estudiantes que merecen una A y los que
+merecen una B?
+Ejercicios
+23. Una distribución normal tiene una media de 50 y una desviación estándar de 4. Determine el valor
+por debajo del cual se presentará 95% de las observaciones.
+24. Una distribución normal tiene una media de 80 y una desviación estándar de 14. Determine el valor
+por encima del cual se presentará 80% de las observaciones.
+25. Suponga que el costo medio por hora de operación de un avión comercial se rige por una distribución normal, con una media de $2 100 y una desviación estándar de $250. ¿Cuál es el costo de
+operación más bajo de 3% de los aviones?
+26. La Prueba de Razonamiento SAT (antes conocida como la Prueba de Aptitudes Escolares) es quizás la prueba más amplia y la que más se utiliza para la admisión en las universidades de Estados
+Unidos. Las puntuaciones se basan en una distribución normal, con una media de 1 500 y una desviación estándar de 300. Clinton College desearía ofrecer una beca honorífica a aquellos estudiantes que obtengan puntuaciones que los coloquen en el 10% más alto. ¿Cuál es la puntuación mínima que se requiere para obtener la beca?
+27. De acuerdo con una investigación de medios de comunicación, el estadounidense común escuchó 195 horas de música durante el año pasado. Este nivel se encuentra por debajo de las 290
+horas de hace cuatro años. Dick Trythall es un gran aficionado de la música country y del oeste.
+Escucha música mientras trabaja en casa, lee y maneja su camión. Suponga que la cantidad de
+horas que escucha música tiene una distribución de probabilidad normal, con una desviación
+estándar de 8.5 horas.
+a) Si Dick se encuentra por encima de 1% en lo que se refiere al tiempo que escucha música,
+¿cuántas horas al año escucha música?
+b) Suponga que la distribución de tiempos de hace cuatro años también tiene una distribución
+de probabilidad normal, con una desviación estándar de 8.5 horas. ¿Cuántas horas en realidad escucha música 1% de los que menos lo hacen?
+28. Según los datos más recientes disponibles, el costo medio anual para asistir a una universidad privada en Estados Unidos era de $26 889. Suponga que la distribución de los costos anuales se
+rigen por una distribución de probabilidad normal y que la desviación estándar es de $4 500.
+Noventa y cinco por ciento de los estudiantes de universidades privadas paga menos de ¿qué
+cantidad?
+29. En teoría económica, una “tasa mínima de retorno” es, como su nombre lo indica, el retorno mínimo que una persona necesita antes de hacer una inversión. Una investigación revela que los retornos anuales de una clase especial de acciones comunes se distribuye de acuerdo con una distribución normal, con una media de 12% y una desviación estándar de 18%. Un corredor de bolsa
+desearía identificar una tasa mínima de retorno que esté por encima de ese valor en sólo 1 de 20
+acciones. ¿En cuánto debería establecer la tasa mínima de retorno?

@@ -1,0 +1,31 @@
+4.4 Otras medidas de posición
+El diagrama de caja muestra que el valor medio de las entregas, 50%, consume entre 15
+y 22 minutos. La distancia entre los extremos de la caja, 7 minutos, es el rango intercuartil.
+Este rango, que es la distancia entre el primer y el tercer cuartiles, muestra la propagación o
+dispersión de la mayoría de las entregas.
+El diagrama de caja también revela que la distribución de los tiempos de entrega tiene un
+sesgo positivo. En el capítulo 3, página 70, recordemos que definimos el sesgo como la falta
+de simetría en un conjunto de datos. ¿Cómo sabe que esta distribución tiene un sesgo positivo? En este caso hay dos piezas de información que lo sugieren. Primero, la línea punteada
+a la derecha de la caja, que va de 22 minutos (Q3) al tiempo máximo de 30 minutos, es más
+larga que la línea punteada a la izquierda que va de 15 minutos (Q1) al valor mínimo de 13
+minutos. En otras palabras, 25% de los datos mayores que el tercer cuartil se encuentran más
+dispersos que el 25% menor que el primer cuartil. Una segunda indicación del sesgo positivo
+es que la mediana no se encuentra al centro de la caja. La distancia del primer cuartil a la
+mediana es menor que la distancia de la mediana al tercer cuartil. El número de tiempos de
+entrega entre 15 y 18 minutos es el mismo que el número de tiempos de entrega entre 18 y 22
+minutos.
+Ejemplo
+Consulte los datos de Applewood Auto Group. Elabore un diagrama de caja con base en la
+variable edad del comprador. ¿Cuál es la conclusión respecto de la distribución de las edades
+de los compradores?
+Solución
+Para crear el siguiente diagrama y resumen estadístico se utilizó el sistema de software de estadística de Minitab:
+La edad mediana de los compradores fue de 46 años; 25% de ellos tenían menos de 40
+años de edad, y 25% más de 52.75. Basándose en la información resumida y en el diagrama
+de caja, es posible concluir que:
+• Cincuenta por ciento de los compradores están entre los 40 y los 52.75 años.
+• La distribución de edades es simétrica. Existen dos razones para esta conclusión. La
+longitud del bigote por encima de los 52.75 años (Q3) tiene aproximadamente el mismo
+largo que el bigote que está por debajo de los 40 años (Q1). Asimismo, el área de la caja
+entre los 40 años y la mediana de 46 años es más o menos la misma que el área entre
+la mediana y los 52.75 años.

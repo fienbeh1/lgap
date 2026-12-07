@@ -1,0 +1,54 @@
+Ejemplo 7.33
+Resuelva el problema anterior si durante el período de gracia hay servicio de intereses.
+Solución
+En este caso, los intereses generados en el período de gracia no se capitalizan, sino que
+se van pagando cada mes, haciendo que el capital original se mantenga constante. Por
+lo tanto,
+I
+(5520)(0.0354)(1)
+$195.41
+Se deben pagar intereses mensuales de $195.41 durante tres meses. Al iniciar
+el plazo de la anualidad se tendrá que el valor presente de la deuda es de $5520, y el
+abono mensual necesario para saldar dicha deuda será:
+(
+)
+=
+−
++
+⎡
+⎤
+−
+A
+0.0354
+0.0354
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+A
+$804.37
+Como se podrá dar cuenta, el interés total pagado cuando los intereses se capitalizan
+en el período de gracia es mayor que cuando hay servicio de intereses.
+■
+Ejemplo 7.34
+Resuelva el problema anterior si durante el período de gracia no se cobran intereses.
+Solución
+Al igual que en el ejemplo anterior, los $5520 se mantienen constantes hasta el inicio
+del plazo de la anualidad. Por lo tanto, el resultado es el mismo; esto es, $804.37.
+Ejemplo 7.35
+El precio de contado de una casa es de $1 400 000. Se puede comprar a crédito mediante un enganche del 25% del precio de contado y el resto mediante pagos mensuales de $12 750. Si se da un período de gracia de 4 meses y la tasa de interés es
+del 1.1% mensual capitalizable cada mes, calcule el número de pagos mensuales
+que deben hacerse. En caso necesario, ajuste la mensualidad a la parte entera del
+resultado obtenido.
+Solución
+El enganche es de $350 000 y el saldo a financiar es de $1 050 000.
+El diagrama de tiempo se muestra a continuación:
+12 750
+12 750
+12 750
+12 750
+…
+(n – 1)
+n meses
+1 050 000
+Matemáticas financieras

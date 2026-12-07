@@ -1,0 +1,77 @@
+Capítulo 9 Inventarios
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+Compras
+$70 000
+Inventarios
+$70 000
+Proveedores
+$70 000
+Proveedores
+$70 000
+Para registrar la compra de mercancía a crédito bajo condiciones 2/10, n/30.
+Devoluciones sobre compras
+El 15 de enero, Vidrioclaro, S. A., devolvió mercancía defectuosa adquirida el 10 de enero a Kristal,
+S. A., con un valor de $10 000.
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 15, 2014
+Enero 15, 2014
+Proveedores
+$10 000
+Proveedores
+$10 000
+Devoluciones
+$10 000
+Inventarios
+$10 000
+sobre compras
+Para registrar la devolución de mercancía defectuosa.
+Descuentos sobre compras
+Para alentar a los clientes a pagar pronto sus deudas, a menudo se les hace un descuento por pronto
+pago , es decir, si éste se efectúa un número determinado de días a partir de la fecha de la venta. La
+empresa que ofrece el descuento por pronto pago debe presentar las condiciones de pago de la factura.
+Algunos ejemplos comunes de condiciones de descuento por pronto pago son:
+• 2/10, n/30. El comprador puede deducir 2% del importe del adeudo si paga dentro de los primeros 10
+días siguientes a la fecha de la factura. Para aprovechar el descuento es necesario pagar el total de la
+factura. Si el cliente no paga dentro de los 10 días, el neto (n), o sea, el monto total, deberá pagarse
+dentro de los días 11 a 30 siguientes a la fecha de la factura.
+• 2/10, 1/15, n/30. El comprador puede deducir 2% del importe del adeudo si paga dentro de los primeros 10 días siguientes a la fecha de la factura, 1% si paga dentro de los 11 y 15 días siguientes, o pagar
+el importe neto dentro de los 16 a 30 días a partir de la fecha de la factura.
+• 2/10 FDM, n/60. Si el comprador paga dentro de los 10 primeros días del mes siguiente a la fecha de
+la factura, logra un descuento de 2%. Si no ha pagado para el día 10 del mes siguiente a la venta, debe
+pagar el importe neto a partir del día 11 hasta dentro de los 60 días siguientes a la fecha de la factura.
+Ejemplo
+El 20 de enero de 2014, Vidrioclaro, S. A., liquida su adeudo con Kristal, S. A., mediante el cheque
+número 7910. Las condiciones de venta, según el ejemplo 1, son 2/10, n/30 y el pago se realiza 10
+días después de la fecha de venta, por lo que tiene derecho al descuento por pronto pago. El asiento se
+muestra a continuación:
+Vidrioclaro, S. A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 20, 2014
+Enero 20, 2014
+Proveedores
+$60 000
+Proveedores
+$60 000
+Bancos
+$58 800
+Bancos
+$58 800
+Descuento
+1 200
+Inventarios
+1 200
+sobre compras
+Para registrar el pago a proveedores aprovechando el descuento por pronto pago.

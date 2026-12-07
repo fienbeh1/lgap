@@ -1,0 +1,67 @@
+Columna del debe
+o cargos
+Bancos
+1010-01
+Debe
+Cargo
+$5 000
+Haber
+Abono
+Movimientos
+$2 300
+$2 700
+Saldo de la cuenta
+(saldo deudor)
+Figura 3.1 La cuenta T.
+Saldo de la cuenta
+Columna del haber
+o abonos
+Reglas para el registro contable
+En línea directa
+Visita la página del libro y escucha
+en voz del autor una refl exión acerca
+de por qué no coinciden las cifras de
+utilidad del periodo y las del saldo de
+efectivo al fi nal del periodo.
+El saldo de la cuenta o cantidad restante es la diferencia entre las columnas del debe
+y el haber; para obtenerlo, a la suma total de los cargos se resta el total de los abonos.
+La columna con el importe más alto determina si el saldo es un debe (saldo deudor) o
+un haber (saldo acreedor).
+Saldo de la cuenta o cantidad
+restante
+Diferencia entre las columnas del debe
+y el haber.
+Saldo normal
+El saldo normal o habitual de una cuenta se conoce como el movimiento contable
+que debe hacerse (cargo o abono) para incrementarla. Debido a que se necesita un cargo para aumentar las cuentas de activo y gastos, su saldo normal es deudor; por tanto,
+se dice que es de naturaleza deudora. Para aumentar un pasivo se necesita un abono en
+una cuenta de capital o de ingresos; el saldo normal de estas es acreedor, por ello se
+dice que es de naturaleza acreedora. Cuando una cuenta termina con un saldo anormal , es decir, diferente de su naturaleza, se pone entre paréntesis o se imprime en rojo. Más adelante, cuando se analicen
+las reglas del cargo y el abono, se hará referencia a los saldos normales de los conceptos básicos (activo,
+pasivo, capital, ingreso y gasto).
+Saldo normal o habitual
+Movimiento contable que debe hacerse
+(cargo o abono) para incrementar una
+cuenta.
+Catálogo de cuentas
+El catálogo de cuentas representa la estructura del sistema contable. Este catálogo es
+una lista que contiene el número y el nombre de cada cuenta que se usa en el sistema
+de contabilidad de una entidad económica. Dicho listado debe relacionar los números
+y los nombres o títulos de las cuentas y estas deben colocarse en el orden de las cinco
+clasifi caciones básicas: activo, pasivo, capital, ingreso y gasto. Generalmente, en este
+catálogo las cuentas de activo comienzan con el número uno, las cuentas de pasivo con
+el dos, las de capital con tres, las de ingreso con cuatro y las de gasto con cinco.
+Catálogo de cuentas
+Lista que contiene el número y el
+nombre de cada cuenta que se usa en el
+sistema de contabilidad de una entidad
+económica.
+No hay nada como un buen catálogo de cuentas que permita efectuar de forma efi ciente el proceso de registro
+de las operaciones de una organización económica.
+En la página electrónica del libro encontrarás algunos ejemplos interesantes de catálogos de cuentas que
+se usan en empresas reales, para que los analices. Por medio de ellos podrás conocer su estructura y aplicación
+práctica.
+Reglas para el registro contable
+Para registrar las operaciones o transacciones de los negocios es necesario que el alumno conozca las
+reglas básicas de la contabilidad , introducidas por fray Luca Pacioli . Se trata de la lógica contable que
+se basa en la premisa “a todo cargo corresponde un abono”.

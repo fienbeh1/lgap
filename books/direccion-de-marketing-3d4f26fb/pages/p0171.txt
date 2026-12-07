@@ -1,0 +1,81 @@
+CREACIÓN DE RELACIONES DE LEALTAD DE LARGO PLAZO | CAPÍTULO 5
+Perspectivas de
+O si una persona hace clic en tres sitios web relacionados con seguros
+para automóviles y después visita un sitio de deportes o entretenimiento
+sin relación alguna, es muy probable que aparezcan anuncios de seguros
+de automóviles en ese sitio. Microsoft asegura que la segmentación por
+comportamiento puede aumentar hasta en 76 por ciento la probabilidad de
+que un visitante haga clic en los anuncios.
+marketing
+Controversia sobre la
+segmentación por comportamiento
+Los defensores de la segmentación por comportamiento afirman que
+los consumidores ven más anuncios relevantes de esta manera. Dado
+que esto hace que los anuncios sean más efectivos, se producen más ganancias por publicidad para apoyar el contenido gratuito en línea. También
+argumentan que muchos consumidores estarían menos preocupados si
+supieran exactamente cómo funciona el seguimiento; aseguran que estas
+prácticas cumplen con las normas de autorregulación de publicidad en
+línea de la industria al garantizar el anonimato y evitar que las empresas
+tengan acceso a “información personal identificable”.
+El surgimiento de la segmentación por comportamiento permite que las
+empresas rastreen el comportamiento que sus clientes meta adoptan en
+línea y encuentren la mejor coincidencia entre los anuncios y los consumidores potenciales. Rastrear el uso que hace de internet un individuo
+depende de las cookies, que son números, códigos y datos asignados
+aleatoriamente y que se almacenan en el disco duro de la computadora del
+usuario revelando qué sitios ha visitado, cuánto tiempo pasó en ellos, qué
+productos o páginas vio y qué términos de búsqueda ingresó.
+La información sobre la identidad se elimina, protege o separa el
+historial de búsqueda de varias maneras. Por ejemplo, un sitio web podría
+utilizar una fórmula para convertir las direcciones de correo electrónico
+de sus usuarios en secuencias desordenadas de números y letras, igual
+que los anunciantes. Ambos podrían enviar sus listas desordenadas a una
+tercera empresa, que buscara clientes específicos, de manera que su sitio
+web pueda mostrar un anuncio dirigido a una persona específica sin que
+ninguna dirección de correo electrónico real cambie de manos.
+El Wall Street Journal revisó mil de los mejores sitios web y encontró
+que el 75 por ciento incluía códigos de redes sociales como botones “me
+gusta” de Facebook y para el envío de tuits. La existencia del código podía
+ajustar la identidad de las personas con sus actividades de búsqueda en
+internet, siguiendo la llegada del usuario a una página, inclusive si nunca
+hacía clic en los botones de Facebook o Twitter. Otro estudio de Wall Street
+Journal mostró que aproximadamente una cuarta parte de las veces que un
+usuario ingresa a uno de 70 sitios web populares, su nombre real y dirección de correo electrónico u otros datos personales, como el nombre de
+usuario, son transmitidos a otras compañías.
+Sin embargo, como se indicó en el capítulo 3, los consumidores se
+sienten muy recelosos ante la posibilidad de ser seguidos en línea por los
+anunciantes. Una sola página web puede contener el código de la
+computadora de docenas de empresas de publicidad diferentes o de empresas de seguimiento. Los legisladores se preguntan si la autorregulación
+del sector será suficiente o si es necesaria una nueva normativa.
+Cuando un nuevo cliente se registra con Microsoft para obtener
+una cuenta de correo electrónico gratuito de Hotmail, se ve obligado a
+proporcionar su nombre, edad, género y código postal. Microsoft puede
+entonces combinar esos datos con información concerniente a la conducta
+observada en línea y a las características del área donde el cliente vive
+para ayudar a que los anunciantes diluciden mejor si deben contactar a ese
+cliente, cuándo y de qué manera hacerlo.
+Fuentes: Elisabeth Sullivan, “Behave”, Marketing News, 15 de septiembre de
+2008, pp. 12-15; Stephanie Clifford, “Two-Thirds of Americans Object to Online
+Tracking”, New York Times, 30 de septiembre de 2009; Jessica Mintz, “Microsoft
+Adds Behavioral Targeting”, Associated Press, 28 de diciembre de 2006; Laurie
+Birkett, “The Cookie That Won’t Crumble”, Forbes, 18 de enero de 2010, p. 32;
+Alden M. Hayashi, “How Not to Market on the Web”, MIT Sloan Management
+Review (invierno de 2010), pp. 14-15; Deborah L. Golemon y Laurie A. Babin, “How
+Marketers Are Dealing With the Controversy Surrounding Behavioral Targeting”,
+International Journal of Business, Marketing and Decision Sciences 4 (primavera de
+2011), pp. 127-141; Jennifer Valentino-Devries y Jeremy Singer-Vine, “They Know
+What You´re Shopping For”, Wall Street Journal, 7 de diciembre de 2012.
+Aunque Microsoft tiene la responsabilidad de ser cuidadoso en mantener la privacidad del cliente —la empresa asegura que no obtendrá beneficios con el historial de ingresos del individuo— sí puede proporcionar
+a sus clientes publicitarios datos sobre segmentación por comportamiento.
+Por ejemplo, Microsoft puede ayudar a un concesionario de DiningIn
+a centrarse exactamente en las madres trabajadoras, de entre 30 y 40
+años de edad, que vivan en un determinado vecindario para hacerles llegar anuncios específicamente diseñados para ellas antes de las 10 a.m.,
+horario en el que es más probable que estén planeando la comida familiar.
+BRITISH AIRWAYS British Airways (BA) llevó la personalización a un nivel más alto el verano de 2012 con su
+nuevo programa “Know Me”. Una de sus metas era centralizar en una sola base de datos la información sobre los viajeros frecuentes de todos los canales de servicio de la empresa: sitio web, centro de atención telefónica, correo electrónico, a bordo de los aviones y dentro de los aeropuertos. De cada pasajero registrado en un vuelo, BA sabía en qué asiento se encontraba, qué vuelos había
+tomado y qué alimentos había elegido; también conocía su historial de quejas y otros aspectos. BA también distribuyó dos mil iPad
+entre los miembros de su tripulación y personal de tierra para que tuvieran acceso a la base de datos y pudieran recibir mensajes
+de reconocimiento personal acerca de los pasajeros en cualquier vuelo. La meta era tener 4500 mensajes diarios, o aproximadamente siete mensajes actualizados por vuelo. Para facilitar la identificación de pasajeros VIP, British Airways también utilizó fotografías almacenadas de pasajeros descargadas de búsquedas de imágenes en Google. Un representante de la compañía dijo que
+el programa buscaba “recrear la sensación de reconocimiento que se obtiene en el restaurante favorito cuando eres bien recibido,
+pero en nuestro caso este servicio será entregado por miles de trabajadores a millones de clientes”. Aunque algunos observadores
+plantearon preocupaciones sobre la privacidad (incluso calificaron de “escalofriantes” a esas actividades), British Airways señaló que
+la información de los pasajeros ya estaba disponible o que la mayoría de sus pasajeros valiosos la consideraban útil.

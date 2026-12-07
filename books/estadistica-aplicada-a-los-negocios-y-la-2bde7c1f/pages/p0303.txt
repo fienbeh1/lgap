@@ -1,0 +1,61 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Dada una distribución de probabilidad normal o de forma de campana, se aplican los conceptos del capítulo 7 para determinar la probabilidad de seleccionar una muestra con una
+media muestral específica. En la siguiente sección se resalta la importancia del tamaño de
+una muestra en relación con la distribución muestral de la media.
+Autoevaluación 8-3
+Los tiempos de servicio de los ejecutivos que laboran en Standard Chemicals son los siguientes:
+Nombre
+Años
+Señor Snow
+Señora Tolson
+Señor Kraft
+Señora Irwin
+Señor Jones
+a)
+De acuerdo con la fórmula de las combinaciones, ¿cuántas muestras de tamaño 2 son posibles?
+b)
+Elabore una lista de todas las muestras posibles de 2 ejecutivos de la población y calcule las
+medias.
+c)
+Organice las medias en una distribución muestral.
+d )
+Compare la media poblacional y la media de las medias de las muestras.
+e)
+Compare la dispersión en la población con la dispersión de la distribución muestral de la media.
+f)
+A continuación se muestra una gráfica con los valores de la población. ¿Tienen los valores de
+población una distribución normal (en forma de campana)?
+Frecuencia
+20 22 24 26 28
+Tiempo de servicio
+g)
+¿Comienza la distribución muestral de la media que se calculó en el inciso c) a indicar una tendencia a adoptar forma de campana?
+Ejercicios
+5.
+Una población consta de los siguientes cuatro valores: 12, 12, 14 y 16.
+a) Enumere todas las muestras de tamaño 2 y calcule la media de cada muestra.
+b) Calcule la media de la distribución muestral de la media y la media de la población. Compare
+los dos valores.
+c) Compare la dispersión en la población con la de las medias de las muestras.
+6.
+Una población consta de los siguientes cinco valores: 2, 2, 4, 4 y 8.
+a) Enumere todas las muestras de tamaño 2 y calcule la media de cada muestra.
+b) Calcule la media de la distribución muestral de las medias y la media de la población. Compare
+los dos valores.
+c) Compare la dispersión en la población con la de las medias de las muestras.
+7.
+Una población consta de los siguientes cinco valores: 12, 12, 14, 15 y 20.
+a) Enumere todas las muestras de tamaño 3 y calcule la media de cada muestra.
+b) Calcule la media de la distribución muestral de las medias y la media de la población. Compare
+los dos valores.
+c) Compare la dispersión de la población con la de las medias de las muestras.
+8.
+Una población consta de los siguientes cinco valores: 0, 0, 1, 3 y 6.
+a) Enumere todas las muestras de tamaño 3 y calcule la media de cada muestra.
+b) Calcule la media de la distribución muestral de las medias y la media de la población. Compare
+los dos valores.
+c) Compare la dispersión de la población con la de las medias de las muestras.
+9.
+El despacho de abogados Tybo and Associates consta de seis socios. En la siguiente tabla se
+incluye el número de casos que en realidad atendió cada socio en los tribunales durante el mes
+pasado.

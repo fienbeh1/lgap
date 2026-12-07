@@ -1,0 +1,37 @@
+10.4 Procedimiento de cinco pasos para probar una hipótesis
+Paso 2: Se selecciona un nivel de significancia
+Después de establecer las hipótesis nula y alternativa, el siguiente paso consiste en determinar el nivel de significancia.
+NIVEL DE SIGNFICANCIA Probabilidad de rechazar la hipótesis nula cuando es verdadera.
+El nivel de significancia se expresa con la letra griega alfa, . En ocasiones también se
+conoce como nivel de riesgo. Éste quizá sea un término más adecuado porque se trata del
+riesgo que se corre al rechazar la hipótesis nula cuando es verdadera.
+Se selecciona un nivel de significancia o riesgo.
+No existe ningún nivel de significancia que se aplique a todas las pruebas. Se toma la
+decisión de utilizar el nivel de 0.05 (expresado con frecuencia como nivel de 5%), nivel de 0.01,
+nivel de 0.10 o cualquier otro nivel entre 0 y 1. Se acostumbra elegir el nivel de 0.05 en el caso
+de los proyectos de investigación relacionados con los consumidores; el nivel de 0.01 en relación con el del control de calidad, y el de 0.10 en el de las encuestas políticas. Usted, como
+investigador, debe elegir el nivel de significancia antes de formular una regla de decisión y
+recopilar los datos de la muestra.
+Para ilustrar cómo es posible rechazar una hipótesis verdadera, suponga que una empresa fabricante de computadoras personales utiliza una gran cantidad de tarjetas con circuitos
+impresos. Los proveedores participan en una licitación y el que presenta la
+cotización más baja obtiene el contrato. Suponga que éste especifica que el
+departamento de control de calidad del fabricante de computadoras tomará
+una muestra de los envíos que llegan. Si más de 6% de las tarjetas de la
+muestra no cumple con las normas, el envío se rechaza. La hipótesis nula consiste en que el envío de tarjetas contiene 6% o menos tarjetas que no satisfacen las normas. La hipótesis alternativa consiste en que más de 6% de las
+tarjetas están defectuosas.
+Una muestra de 50 tarjetas de circuitos de Allied Electronics, que se recibieron el 21 de julio, reveló que 4, es decir, 8%, no cumplían con las normas.
+El envío se rechazó en virtud de que excedía el máximo de 6% de tarjetas que
+no cumplían con las normas. Si en realidad el envío no cumplía con las normas, fue acertada la decisión de devolver las tarjetas al proveedor. No obstante, suponga que
+las 4 tarjetas elegidas de la muestra de 50 eran las únicas que no cumplían con las normas en
+un envío de 4 000 tarjetas. Entonces, sólo 0.1% se encontraba defectuoso (4/4 000  0.001).
+En este caso, menos de 6% de todo el envío no satisfacía las normas, y rechazarlo fue un
+error. En términos de la prueba de hipótesis, rechazamos la hipótesis nula de que el envío
+cumplía con las normas cuando se debió aceptar. Al rechazar la hipótesis nula, se incurrió en
+un error tipo I. La probabilidad de cometer este tipo de error es .
+ERROR TIPO I Rechazar la hipótesis nula, H0, cuando es verdadera.
+La probabilidad de cometer otro tipo de error, conocido como error tipo II, se expresa con
+la letra griega beta ().
+ERROR TIPO II Aceptar la hipótesis nula cuando es falsa.
+La empresa que fabrica computadoras personales cometería un error del tipo II si, sin que
+lo sepa el fabricante, un envío de tarjetas de Allied Electronics contiene 15% de tarjetas que no
+cumplen con las normas, y aún así lo aceptara. ¿Cómo puede suceder esto? Suponga que

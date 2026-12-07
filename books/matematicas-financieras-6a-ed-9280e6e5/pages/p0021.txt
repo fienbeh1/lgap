@@ -1,0 +1,90 @@
+Solución
+P
+En este caso, se calcula primero el denominador y el resultado se almacena en la
+memoria:
+Para
+saber
+más
+s
+m
+r &OMBQÃHJOB
+17.6
+A continuación se calcula el numerador y el resultado obtenido se divide entre el
+contenido de la memoria:
+web2.0calc.com/ se
+tiene una calculadora científica
+bastante completa,
+la cual también
+sirve para graficar,
+resolver ecuaciones
+y programar.
+r &OMBQÃHJOBhttp://
+www.electronicabasica.com/
+calculadora.html
+se da una breve
+introducción al
+funcionamiento
+de las calculadoras
+electrónicas en
+general.
+r 4PCSFFMVTPEF
+96.3
+14.8
+73.4
+6.1
+7.094621212
+■
+Ejemplo 1.13
+3.1
+−
+(32.6
+25.4)
+(17.5
+7.9)
++
+Calcule la expresión
+2.7 utilizando la memoria de la calculadora.
+Solución
+17.5
+7.9
+2.7
+32.6
+25.4
+3.1
+652.3707053
+■
+Uso de la calculadora financiera HP 17bII
+La calculadora financiera HP 17bII de Hewlett-Packard es una herramienta que
+nos permite resolver una amplia variedad de problemas financieros y de negocios,
+como son: valor del dinero en el tiempo (interés compuesto, anualidades, préstamos,
+amortizaciones, etc.), conversiones de tasas de interés, flujos de efectivo, porcentajes de comercio, depreciación, entre otros.
+la calculadora
+científica, se puede
+consultar la página
+http://amolasmates.
+es/pdf/Curso%20
+avanzado%20
+calculadora%20
+cientifica.pdf
+A continuación se verá el uso de la calculadora financiera, así como varios ejemplos, sin pretender reproducir el manual de instrucciones de la calculadora. Se invita
+al lector a que lea el manual del usuario de su calculadora.
+&OMBDBMDVMBEPSB
+MBtecla de cambio para la segunda función es la tecla con color
+amarillo o azul impreso encima de la tecla,
+. Para operar las funciones secundarias (marcadas en color amarillo o azul), es necesario presionar primero la tecla de
+cambio y luego oprimir la tecla correspondiente a la función deseada. Por ejemplo,
+para elevar 5 al cuadrado, se teclea el 5, luego se oprime la tecla de cambio y posteriormente se oprime la tecla
+, la cual contiene la elevación al cuadrado como
+función secundaria; esto es:
+A fin de no sobrecargar el teclado, la HP 17bII utiliza menús de pantalla para
+acceder a muchas funciones adicionales; las seis teclas superiores marcadas con
+, que se encuentran inmediatamente debajo de la pantalla, se utilizan para seleccionar elementos del menú.
+&MNFOÙNPTUSBEPDPOMPTTJHVJFOUFTFMFNFOUPTTFMMBNBmenú principal (MAIN):
+una o más veces, o bien
+la tecla
+también se utiliza
+para regresar a un menú anterior.
+Para acceder al menú principal se oprime la tecla
+(segunda función de
+) una sola vez.
+Matemáticas financieras

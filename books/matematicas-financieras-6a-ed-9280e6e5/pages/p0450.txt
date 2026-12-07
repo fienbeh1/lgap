@@ -1,0 +1,56 @@
+=SUMA(B7:B18)
+PAGO
+A
+C
+B
+Tasa de
+interés anual
+30.00%
+Mes
+Abono mensual
+Valor presente
+$1,300.00
+$1,500.00
+$1,700.00
+$1,900.00
+$2,100.00
+$2,300.00
+$2,500.00
+$2,700.00
+$2,900.00
+$3,100.00
+$3,300.00
+$3,500.00
+Total
+=SUMA(B7:B18)
+SUMA(número1], [número2], ...)
+C7
+fx
+=B7*(1+$A$4/12)^(-A7)
+A
+C
+B
+Tasa de
+interés anual
+30.00%
+Mes
+Abono mensual
+Valor presente
+$1,300.00
+$1,268.29
+$1,500.00
+$1,700.00
+$1,900.00
+$2,100.00
+$2,300.00
+$2,500.00
+$2,700.00
+$2,900.00
+$3,100.00
+$3,300.00
+$3,500.00
+Total
+$28,800.00
+Figura 9.2
+Figura 9.3
+Otras anualidades 437

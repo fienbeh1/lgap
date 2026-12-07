@@ -1,0 +1,51 @@
+CAPÍTULO 13 Regresión lineal y correlación
+13-11 es 132. Las dos sumas son mayores que la suma de la recta de la gráfica 13-9, determinada mediante el método de los mínimos cuadrados.
+La ecuación de una recta tiene la forma
+(13-3)
+Yˆ  a  bX
+donde:
+que se lee Y prima, es el valor de la estimación de la variable Y para un valor X seleccionado.
+a es la intersección Y. Es el valor estimado de Y cuando X  0. En otras palabras, a es
+Yˆ,
+el valor estimado de Y donde la recta de regresión cruza el eje Y cuando X es cero.
+b es la pendiente de la recta, o el cambio promedio en
+por cada cambio de una unidad (ya sea aumento o reducción) de la variable independiente X.
+X es cualquier valor de la variable independiente que se seleccione.
+Yˆ
+La forma general de la ecuación de la regresión lineal es exactamente la misma que la
+ecuación de cualquier línea. a es la intersección con Y y b es la pendiente. El propósito de un
+análisis de regresión es calcular los valores de a y b para desarrollar una ecuación lineal que
+se ajuste mejor a los datos.
+Las fórmulas de a y b son:
+(13-4)
+b  r sy
+sx
+donde:
+r es el coeficiente de correlación.
+sy
+es la desviación estándar de Y (la variable dependiente).
+es la desviación estándar de X (la variable independiente).
+sx
+(13-5)
+a  Y  bX
+donde:
+es la media de Y (la variable dependiente).
+es la media de X (la variable independiente).
+X
+Y
+Ejemplo
+Recuerde el ejemplo de Copier Sales of America. La gerente de ventas reunió información
+sobre los números de llamadas de ventas y de copiadoras vendidas de una muestra de 10
+representantes de ventas. Como parte de su presentación en la siguiente reunión de ventas, la
+señora Bancer desea presentar información específica acerca de la relación entre el número de
+llamadas y el número de ventas. Con el método de los mínimos cuadrados, determine una
+ecuación lineal que exprese la relación entre ambas variables. ¿Cuál es el número esperado de
+copiadoras vendidas de un representante de ventas que hizo 20 llamadas?
+Solución
+El primer paso para determinar la ecuación de regresión es encontrar la pendiente de la recta de
+regresión de mínimos cuadrados. Es decir, se necesita el valor de b. En la página 468 se determinó el coeficiente de correlación r (0.759). En la captura de pantalla de Excel de la misma página se determinó la desviación estándar de la variable independiente X (9.189) y la desviación
+estándar de la variable dependiente Y (14.337). Los valores están insertados en la fórmula (13-4).
+b  r asy
+b  .759 a14.337
+9.189 b  1.1842
+sx

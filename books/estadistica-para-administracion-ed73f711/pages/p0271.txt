@@ -1,0 +1,44 @@
+Distribución muestral de la media aritmética (x)
+F
+Figura 6.11 Procedimiento con Excel.
+Distribución muestral de la proporción (p )
+Hay situaciones en las cuales la media muestral no es de interés, sino que se quiere analizar, por
+ejemplo, la proporción de mercancía defectuosa o de personas de la tercera edad que tienen la
+credencial del Inapam. La distribución muestral de la proporción es la adecuada para estos casos
+(figura 6.12). Esta se genera del mismo modo que la distribución muestral de medias, con la diferencia de que la población de donde se extraen las muestras tiene una proporción de éxitos determinada, por lo que las muestras extraídas también la tienen.
+La proporción de éxitos de la población se expresa con P 5 x
+N , y la proporción muestral se
+n , en donde x es el número de éxitos o datos de interés y n es el tamaño de la
+muestra.
+calcula con p 5 x
+p1
+p1
+Población
+muestra 1
+p2
+p2
+muestra 2
+•
+pk
+•
+pk
+muestra k
+Distribución de proporción
+de éxitos muestrales p
+F
+Figura 6.12 Manera de construir la distribución de proporción.
+La fórmula para calcular la probabilidad de una distribución muestral de proporciones se basa en
+la aproximación de la distribución binomial a la distribución normal. La primera se puede aproximar a la segunda siempre que el tamaño de la muestra sea grande. La fórmula siguiente se utilizará para calcular la probabilidad de tener muestras de cierto tamaño que tengan una proporción de
+éxitos:
+s
+Z
+p
+P
+p
+s 5
+(1
+)
+P
+P
+n
+P

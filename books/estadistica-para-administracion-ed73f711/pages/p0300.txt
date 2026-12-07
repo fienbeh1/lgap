@@ -1,0 +1,21 @@
+Capítulo 7 Estadística inferencial
+En el subprograma deberán proporcionarse los datos del problema y solicitar en la sección de
+cálculo: Resumen de estadísticas y Nivel de confianza para la media (95%), como se muestra en la
+figura 7.7.
+F
+Figura 7.7
+Al solicitar “Aceptar” se obtienen los resultados del proceso (figura 7.8).
+F
+Figura 7.8
+Con los datos calculados se construye el intervalo de confianza de 95% para el problema de gasto
+en fotocopias:
+$1 122.92 6 $101.50
+$1 021.42 d $1 122.92 S $1 224.42
+$1 021.42 # m # $1 224.42
+Esto significa que el promedio del gasto verdadero en fotocopias de esta población estudiantil se
+ubicará entre $1 021.42 y $1 224.42. Puede hacerse esta afirmación con un nivel de confianza de 95
+por ciento.
+La estimación de un intervalo de 95% de confianza, como el mostrado en el ejemplo anterior,
+debe interpretarse de la siguiente manera: si se toman todas las muestras posibles del mismo tamaño (35) y se calculan sus medias muestrales, 95% de ellas incluyen la media poblacional (m) en
+algún punto del intervalo de confianza que ha sido calculado para cada una de estas muestras, y
+solo 5% de ellas no la incluyen.

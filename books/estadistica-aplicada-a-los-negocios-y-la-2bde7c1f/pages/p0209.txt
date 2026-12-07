@@ -1,0 +1,52 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+2. Los comandos de Excel para determinar el número de combinaciones de la página 175 son los siguientes.
+a)
+Haga clic en Formulas en la barra de herramientas y
+seleccione Insert Function fx.
+b)
+En el cuadro Insert function, seleccione Math & Trig
+como categoría y vaya a COMBIN en la lista Select a
+function. Haga clic en OK.
+c)
+En el cuadro COMBIN, escriba 7 en Number y 3 en
+Number_chosen. La respuesta correcta, 35, aparece
+dos veces en el cuadro.
+Capítulo 5
+Respuestas a las autoevaluaciones
+5-1
+a) Cuente el número que piensa que el nuevo juego es
+(50
+68)
+2 000
+.059
+operable.
+b) A 73 jugadores les gustó el juego. Hay muchas otras
+5-3
+a) i)
+respuestas posibles.
+c) No. La probabilidad no puede ser mayor que 1. La
+2 000
+.849
+ii)
+probabilidad de que el juego sea un éxito si se comercializa es de 65/80, o 0.8125.
+d ) No puede ser menor que 0. Tal vez un error aritmético.
+e) A más de la mitad de los jugadores que probaron el
+b)
+juego, les gustó. (Por supuesto, hay otras posibles
+respuestas.)
+B
+E
+4 reinas en una baraja
+5-2
+1.
+
+ 0.0769. Clásico.
+52 cartas en total
+2.
+ 0.338. Empírico.
+3. El punto de vista del autor al escribir el libro es que la
+probabilidad de que el DJIA aumente a 12 000 es de
+0.25. Usted podría ser más o menos optimista.
+Subjetivo.
+D
+ D

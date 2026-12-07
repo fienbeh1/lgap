@@ -1,0 +1,68 @@
+Capítulo 7 Estadística inferencial
+Con base en lo anterior, se puede estimar un intervalo para la media poblacional (m), para lo cual
+debe considerarse que se ha tomado una muestra grande (n $ 30) de la población y que se conoce
+la desviación estándar poblacional (s). La ecuación que permite estimar este intervalo es la ecuación (7.2) que se definió previamente:
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+X
+Z
+n
+(7.2)
+donde:
+X 5 media aritmética de la muestra.
+Z 5 nivel de confianza (valor estandarizado a una distribución de probabilidad normal).
+s 5 desviación estándar poblacional (conocida).
+n 5 número de observaciones (datos) que forman la muestra.
+El gasto semanal en transporte de un grupo de 100 universitarios mostró un promedio de gasto en
+una semana ordinaria de $85.00. El área administrativa de la universidad cuenta con información
+de estudios previos, en los cuales se indica que la desviación estándar de la población estudiantil
+(10 000 estudiantes) es de $15.50. Se desea hacer una estimación del gasto promedio semanal en
+transporte para un nivel de confianza de 90%, y también para 99%.
+EJEMPLO 16
+Solución
+Para un nivel de confianza de 90%:
+X 5 $85.00
+Z 5 1.64
+s 5 $15.50
+n 5 100
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+X
+Z
+n
+⎝⎜
+⎞
+⎠⎟
+1.64
+15.50
+(
+)⎛
+El intervalo de gasto será de $82.46 d $85.00 S $87.54.
+Para un nivel de confianza de 99%:
+X 5 $85.00; Z 5 2.58; s 5 $15.50; y n 5 100
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+X
+Z
+n
+⎝⎜
+⎞
+⎠⎟
+2.58
+15.50
+(
+)⎛
+El intervalo de gasto será de $81.00 d $85.00 S $89.00.
+$81.00 # m # $89.00
+Sin embargo, en la práctica, la desviación estándar poblacional (s) se desconoce en la mayoría de
+los casos, por lo que la estimación deberá hacerse sustituyendo la desviación estándar de una
+muestra (S) de esa población en la ecuación (7.2), con lo que se obtendría la ecuación (7.3):

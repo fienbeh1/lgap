@@ -1,0 +1,33 @@
+Métodos de trabajo 57
+Algunos benefi cios de trabajar de forma estandarizada, nos dice el IEEE en su página Web, son:
+reducción del tiempo y costo de desarrollo de un proyecto; uso de prácticas de administración o
+ingeniería sólidas; incremento de la calidad y seguridad de los productos a obtener; reducción
+de riesgos de mercado; posibilidad de crecimiento para las tecnologías nuevas o emergentes;
+decrecimiento de los costos de comercialización y de las barreras comerciales de los productos, y
+protección contra su obsolescencia, sin considerar que la estandarización facilita la comunicación
+y el trabajo en equipo de manera globalizada.
+Por ello recomendamos ampliamente a nuestros lectores el uso de estándares en el desarrollo
+de proyectos. Aunque algunos pueden resultar —para un alumno de nivel de licenciatura por ejemplo—, un poco áridos o engorrosos, o demasiado extensos, se recomienda hacer inicialmente una
+selección de algunas de las prácticas recomendadas y aplicarlas en sus proyectos.
+Líneas abajo hemos incluido una serie de páginas Web de organismos nacionales e internacionales que ofrecen estándares y normas para diversas áreas de aplicación.
+2.4 Ciclos de vida de los proyectos [PMID8a],
+[Thayer 97], [Peña 01]
+El ciclo de vida de un proyecto está constituido, según indica la Guía de los fundamentos de
+la Dirección de proyectos, por una serie de fases, que generalmente son secuenciales, cuyos
+nombres y números son determinados por las necesidades de control de la organización
+u organizaciones involucradas en el proyecto. Es más común encontrar los ciclos de vida
+en los libros que tratan de procesos de software, pero en realidad se incorporan a proyectos en cualquier área de aplicación.
+Los ciclos de vida más comunes son los de cascada, incremental, evolutivo y en espiral,
+los cuales permiten combinaciones donde, por ejemplo, podemos encontrar un proyecto
+con un ciclo de vida incremental donde cada fase se realiza en cascada. A continuación
+revisaremos cada uno de ellos.
+Análisis
+Diseño
+Implantación
+Figura 2.5 Ciclo de vida en cascada
+Ciclo de vida en cascada
+Es el modelo más sencillo y nos dice que un proyecto puede ser entendido como una simple secuencia lineal de fases. En la fi gura 2.5 se muestra este ciclo de vida para el ejemplo
+de un proyecto de mejora de procesos, donde se realizan las fases de análisis, diseño e
+3 Nuestra principal fuente para este inciso la constituye [Thayer 97], que trata los ciclos de vida para proyectos de
+procesos de software. Nos hemos permitido usar su información modifi cándola para que, en principio, sea utilizada
+en cualquier proyecto.

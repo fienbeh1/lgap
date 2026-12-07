@@ -1,0 +1,79 @@
+Sección A: Casos de negocios: Nacionales y globales
+C98
+plazó. El nuevo director pronto se mimetizó y comenzó
+a argumentar a favor de proseguir con el chip DRAM
+DE 1MB. También lo reemplazaron y un año después
+de haberse tomado la decisión Intel inalmente salió del
+negocio DRAM.
+cado el mayor tiempo posible. Al mismo tiempo, Apple
+lanzó una nueva máquina, la primera Macintosh, que
+utilizaba un microprocesador Motorola. La Apple Mac
+fue la primera computadora con una interfaz gráica
+de usuario (GUI) y un mouse. A medida que comenzó
+a ganar participación de mercado, Grove temía que el
+mercado cambiara al estándar de Apple. Esto hizo que
+fuera crucial llevar las máquinas basadas en i386 al
+mercado.
+El negocio de los
+microprocesadores
+Intel tenía un aliado en Compaq. En 1986 Compaq
+aprovechó la pereza de IBM por ser el primero en lanzar
+una PC basada en i386. Compaq aprovechó la ocasión
+y otros fabricantes de computadoras hicieron lo mismo y,
+desde ese entonces, IBM comenzó a perder inluencia y participación en el negocio de las PC. A medida que el chip
+i386 con altos márgenes de utilidad comenzó a ganar
+terreno, las ventas de Intel aumentaron y alcanzaron
+los $2 900 millones en 1988, mientras que las utilidades
+repuntaron para llegar a los $450 millones.
+En 1987, Gordon Moore dimitió como CEO de Intel y
+cedió el cargo a Andy Grove, aunque Moore conservó su
+cargo. Grove, que permaneció en el puesto hasta 1998 y
+fue presidente hasta 2005, no tenía intenciones de permitir que el dominio de Intel en el ámbito de los microprocesadores tuviera la misma suerte que el negocio de
+los DRAM.
+Diseño de chips
+Durante las siguientes dos décadas Intel continuó
+impulsando a la industria con avances regulares en su
+arquitectura x86. Entre éstos se encontraba el i486 (lanzado en 1989), el primer chip Pentium (1993), el Pentium Pro (1995), varios derivados de la arquitectura
+Pentium Pro y, hace poco tiempo, su Core 2 Duo de
+64 bits y la línea de procesadores Quad, lanzada por
+primera vez en 2006 (igura 1). Los últimos procesadores de Intel han traspasado los límites del desempeño al
+construir dos o cuatro procesadores en un chip. Los precios de los nuevos chips de Intel son altos y después éstos
+disminuyen al mejorar los rendimientos de manufactura.
+No es extraño ver que los precios disminuyen entre 30 y
+50% en un año.
+Al aumentar de manera continua el desempeño de
+sus chips, Intel pudo desbancar a varios competidores
+potenciales. Entre éstos se encontraba una serie de chips
+rápidos de AMD a principios de este siglo y varios
+chips basados en la arquitectura conocida como computación de conjunto de instrucciones reducidas (RISC)
+durante la década de los noventa, que parecían amenazar el dominio en el mercado de Intel. Un notable chip
+RISC surgió de un intento de Apple, Motorola e IBM
+por aprovechar el impulso y quitar participación de
+mercado a Intel mediante un procesador RISC llamado
+PowerPC. Sin embargo, pocas empresas fuera de Apple
+adoptaron el procesador. El volumen limitado implicaba
+costos mayores, lo cual agudizó más los problemas de
+manufactura en Motorola, y el PowerPC nunca logró
+una aceptación difundida. En 2006, Apple suprimió esta
+tecnología cuando anunció que a partir de entonces utilizaría microprocesadores Intel en sus máquinas.
+Para este momento ya se sabía bien en Intel que el mercado tenía una sed insaciable de microprocesadores más
+poderosos. El software estaba avanzando con rapidez, con
+nuevas aplicaciones disponibles todo el tiempo. Ejecutar estas aplicaciones precisaba mayor poder de cómputo y los usuarios estaban dispuestos a pagar precios más
+altos por esto. Intel sabía que los consumidores sólo
+estarían felices si reemplazaban sus antiguas PC con
+máquinas mejores y más rápidas. Por tanto, se volvió
+crucial desarrollar e introducir nuevos microprocesadores. Al mismo tiempo, el mercado demandaba compatibilidad con sistemas anteriores. Las nuevas máquinas
+tenían que ejecutar software anterior, y esto signiicaba
+que cada nueva generación de chips debía poder ejecutar programas antiguos. Este requisito también implicaba que, hasta cierto grado, Intel estaba atrapada en
+la arquitectura de microprocesadores que había comenzado con el 8086 (a partir del que se derivó el 8088) y
+continuó con el 80286. El siguiente microprocesador en
+lo que se conoce ahora como la arquitectura x86 fue el
+80386, o i386.
+Lanzado primero en octubre de 1985, el i386 era un
+microprocesador de 32 bits que era mucho más rápido
+que el i286. Intel había estado intentando por más de
+un año lograr que IBM lanzara una máquina basada
+en el i386, pero ésta parecía estar dando largas. El problema para IBM era que la PC i386 sería muy parecida
+en potencia a las minicomputadoras con las que IBM
+estaba ganando muchísimo dinero. Como IBM temía
+que las máquinas i386 canibalizaran su línea de producto, parecía querer mantener a la i386 fuera del mer-

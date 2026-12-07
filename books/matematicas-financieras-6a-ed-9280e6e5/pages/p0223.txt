@@ -1,0 +1,32 @@
+Figura 6.7
+Observe como cada variable va separada de la otra por una coma. De todas las
+variables que aparecen entre los paréntesis, pago y [tipo], como se mencionó anteriormente, se dejan en blanco o se les asigna el valor cero, ya que no aplican en este
+caso. Véase la figura 6.8.
+Figura 6.8
+Al cerrar el paréntesis y presionar la tecla ENTER se muestra el resultado en la
+celda seleccionada. Véase la figura 6.9.
+Figura 6.9
+■
+En la siguiente tabla se muestran las cuatro funciones básicas utilizadas en la
+resolución de problemas de interés compuesto.
+Para calcular:
+Se utiliza la función de Excel:
+Monto, F
+VF
+Valor presente, P
+VA
+Tasa de interés, i
+TASA
+Tiempo (número de períodos), n
+NPER
+Ejemplo 2
+Roberto, un comerciante en frutas del Mercado de Abastos, deposita $170 000 en un
+fondo de inversión que capitaliza diariamente. A fin de comprar un cargamento de
+naranja, retira el dinero a los 35 días después de depositarlo. Si el monto obtenido
+fue de $171 660.61, ¿cuál fue la tasa de interés anual ganada? Utilice el año comercial.
+Solución
+Observe en la figura 6.10 que los datos se introdujeron en esta ocasión en celdas
+etiquetadas, y el resultado se mostrará en la celda D2, que es la celda activa. Para
+calcular la tasa de interés debe seleccionarse la función Tasa.
+Matemáticas financieras
+Matemáticas financieras

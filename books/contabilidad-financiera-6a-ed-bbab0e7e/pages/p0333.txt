@@ -1,0 +1,112 @@
+Capítulo 9 Inventarios
+Electrodomésticos, S. A.
+Balance general al 31 de enero de 2014
+Inventario
+fi nal correcto
+Inventario
+fi nal mayor
+Inventario
+fi nal menor
+Activo circulante
+Bancos
+$300 000
+$300 000
+$300 000
+Clientes
+900 000
+900 000
+900 000
+Inventario de mercancías
+550 000
+750 000
+350 000
+Gastos pagados por anticipado
+150 000
+150 000
+150 000
+Total de activo circulante
+$1 900 000
+$2 100 000
+$1 700 000
+Aplicación de la regla de costo o valor neto
+realizable: el menor
+Los inventarios pueden sufrir importantes variaciones de costo debido a cambios de los precios de mercado, obsolescencia u otras razones. Por tal motivo es necesario aplicar la regla de costo o valor neto
+realizable : el menor. Para ilustrar este procedimiento, a continuación se presenta una tabla en la cual se
+aplica la regla de costo o valor neto realizable: el menor, mediante los métodos de partida por partida y
+de categorías :
+Método de partida por partida
+De acuerdo con este método, se valúa partida por partida del inventario y a cada una se le asigna el
+menor valor entre el costo y valor de mercado. Ejemplo:
+Costo
+unitario
+Unidades
+Costo
+Valor neto
+realizable (VNR)
+El menor
+de costo vs. VNR
+Categoría I
+A
+$20.00
+$15.00
+$4 500.00
+B
+22.00
+22.50
+4 400.00
+C
+24.00
+25.00
+2 400.00
+Categoría II
+D
+10.00
+9.00
+$3 600.00
+E
+8.00
+7.00
+3 500.00
+$18 400.00
+Método de categorías
+Según este método, los artículos se agrupan por categorías y el costo total histórico y el valor neto realizable se comparan para determinar el menor de ellos. Con base en los datos del ejemplo anterior, con
+este método el valor del inventario sería:
+Costo
+unitario
+Categoría I
+Costo
+total
+Unidades
+Costo
+Valor neto
+El menor
+de costo vs. VNR
+realizable
+A
+300.00
+$20.00
+$15.00
+$6 000.00
+$4 500.00
+B
+200.00
+22.00
+22.50
+4 400.00
+4 400.00
+C
+100.00
+24.00
+25.00
+2 400.00
+2 400.00
+12 800.00
+11 300.00
+Categoría II
+D
+400.00
+10.00
+9.00
+4 000.00
+3 600.00
+(continúa)

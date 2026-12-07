@@ -1,0 +1,66 @@
+Ejercicios del capítulo
+42. Un factor importante en la venta de propiedades residenciales es la cantidad de personas que le
+echan un vistazo a las casas. Una muestra de 15 casas vendidas recientemente en el área de
+Buffalo, Nueva York, reveló que el número medio de personas que ven las casas fue de 24, y la
+desviación estándar de la muestra, de 5 personas. Construya el intervalo de confianza de 98% de
+la media poblacional.
+43. Warren County Telephone Company afirma en su informe anual que “el consumidor habitual gasta
+$60 mensuales en el servicio local y de larga distancia”. Una muestra de 12 abonados reveló las
+cantidades que gastaron el mes pasado.
+$64
+$66
+$64
+$66
+$59
+$62
+$67
+$61
+$64
+$58
+$54
+$66
+a) ¿Cuál es el estimador puntual de la media poblacional?
+b) Construya el intervalo de confianza de 90% de la media poblacional.
+c) ¿Es razonable la afirmación de la compañía de que el “consumidor habitual” gasta $60 mensuales? Justifique su respuesta.
+44. El fabricante de una nueva línea de impresoras de inyección de tinta desea incluir, como parte de
+su publicidad, el número de páginas que el usuario puede imprimir con un cartucho. Una muestra
+de 10 cartuchos reveló el siguiente número de páginas impresas.
+2 698
+2 028
+2 474
+2 395
+2 372
+2 475
+1 927
+3 006
+2 334
+2 379
+a) ¿Cuál es el estimador puntual de la media poblacional?
+b) Construya el intervalo de confianza de 95% de la media poblacional.
+45. La doctora Susan Benner es psicóloga industrial. En este momento estudia el estrés en los ejecutivos de las compañías de internet. Elaboró un cuestionario que cree que mide el estrés. Un resultado de 80 indica un nivel de estrés peligroso. Una muestra aleatoria de 15 ejecutivos reveló los
+siguientes niveles de estrés.
+a) Determine el nivel medio de estrés de esta muestra. ¿Cuál es el estimador puntual de la media
+poblacional?
+b) Construya el intervalo de confianza de 95% de la media poblacional.
+c) ¿Es razonable concluir que los ejecutivos de internet tienen un nivel medio de estrés peligroso,
+según el cuestionario de la doctora Benner?
+46. Como requisito para obtener el empleo, los candidatos de Fashion Industries deben pasar por una
+prueba de drogas. De los últimos 220 solicitantes, 14 reprobaron. Construya el nivel de confianza
+de 99% de la proporción de solicitantes que no pasan la prueba. ¿Es razonable concluir que más
+de 10% de los solicitantes no la superan?
+47. Fashion Industries aplica pruebas aleatorias a sus empleados a lo largo del año. El año pasado, de
+las 400 pruebas aleatorias aplicadas, 14 empleados no pasaron. ¿Es razonable concluir que
+menos de 5% de los empleados no pasan la prueba aleatoria de drogas? Explique su respuesta.
+48. Durante un debate nacional sobre cambios en el sistema de salud, un servicio de noticias por
+cable realizó una encuesta de opinión entre 500 pequeños propietarios de empresas. Se reveló
+que 65% de estos pequeños empresarios no aprueban los cambios. Construya el intervalo de confianza de 95% de la proporción que se opone a dichos cambios en el sistema de salud. Comente
+los resultados.
+49. En York County, Carolina del Sur, hay 20 000 votantes. Una muestra aleatoria de 500 votantes de
+esa localidad reveló que 350 planean votar por el regreso al senado de Louella Millar. Construya el
+intervalo de confianza de 99% de la proporción de votantes en el condado que planea votar por
+Millar. A partir de la información de esta muestra, ¿es posible confirmar su reelección?
+50. En una encuesta para medir la popularidad del presidente, se pidió a una muestra aleatoria de
+1 000 electores que marcara una de las siguientes afirmaciones:
+1. El presidente hace un buen trabajo.
+2. El presidente realiza un trabajo deficiente.
+3. Prefiero no opinar.

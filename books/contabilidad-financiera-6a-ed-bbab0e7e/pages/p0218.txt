@@ -1,0 +1,48 @@
+Compras y cuentas afi nes
+cías, se carga la cuenta de compras o inventario , según sea el sistema de registro utilizado, y se acredita
+la cuenta de bancos o proveedores , en el caso de que se haya hecho a crédito.
+Ejemplo 1
+El 10 de enero de 2014, la empresa Vidrioclaro, S.A., compra mercancía a crédito con un valor de
+$70 000 a Kristal, S.A., con condiciones 2/10, n/30. El análisis de la transacción se presenta en seguida:
+Análisis de información
+Activo: mediante el sistema periódico aumentará la cuenta compras; sin embargo, si el sistema de
+registro es perpetuo, aumentará la cuenta inventarios por la compra de mercancía.
+Pasivo: debido a que la compra se realizó a crédito, debe aumentarse la cuenta proveedores para
+registrar la obligación de pago que contrae Vidrioclaro, S.A.
+Registro en el diario general
+Por lo tanto, el asiento correspondiente de dicha compra, según el método que Vidrioclaro, S.A., emplee, será:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+Compras
+$70 000
+Inventarios
+$70 000
+Proveedores
+$70 000
+Proveedores
+$70 000
+Para registrar la compra de mercancía a crédito con condiciones 2/10, n/30.
+Clasifi cación en el mayor general
+Luego del registro en el diario general, se deberán hacer los pases al mayor general, que por fi nes prácticos se omitirán en este capítulo.
+Devoluciones sobre compras
+En ciertas ocasiones, las compañías tienen que devolver algunas mercancías compradas debido a que
+llegan dañadas por mal embarque, estar defectuosas, haber comprado más de las necesarias, etc. Una
+vez que el vendedor está de acuerdo en aceptar la devolución y acreditarla en cuenta, se hace un cargo
+a proveedores y se abona a devoluciones y bonifi caciones sobre compras si se tratara del sistema periódico , si fuese el sistema perpetuo debería abonarse a la cuenta inventarios .
+La cuenta devoluciones y bonifi caciones sobre compras está clasifi cada como una cuenta compensatoria de compras y aparece en el estado de resultados como deducción del costo de la mercancía
+adquirida. Por lo general esta cuenta tiene un saldo acreedor y se cierra al fi nalizar el periodo contable
+contra la cuenta pérdidas y ganancias .
+Ejemplo 2
+El 15 de enero, Vidrioclaro, S.A., devolvió mercancía defectuosa adquirida el 10 de enero a Kristal,
+S.A., con un valor de $10 000.
+Análisis de la información
+Pasivo: disminuye la cuenta proveedores por la devolución de la mercancía que había sido adquirida
+a crédito.
+Activo: en el sistema de registro periódico disminuye la cuenta compras mediante un abono a la
+contracuenta llamada devoluciones sobre compras; en el sistema de registro perpetuo, el registro es
+muy similar, con la diferencia de que se abona a la cuenta inventarios.

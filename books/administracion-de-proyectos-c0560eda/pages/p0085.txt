@@ -1,0 +1,39 @@
+Métodos de trabajo 61
+Administración de proyectos PMI
+Administración de proyectos ágil
+1. Enunciado del producto
+1. Visión clara del producto y del valor (concepto, hoja de datos)
+2. Planifi cación del proyecto
+2. Planifi cación ligera
+3. Actitud predictiva
+3. Actitud adaptativa
+4. Diversos ciclos de vida
+4. Ciclo de vida evolutivo: por iteraciones
+5. Para todo tipo de proyectos
+5. Para proyectos de desarrollo de nuevos productos
+6. En un contexto más estable
+6. En un contexto turbulento
+7. Seguimiento y control del proyecto
+7. Disminución sistemática de la incertidumbre y mitigación
+de riesgos
+Tabla 2.13 Administración de proyectos ágil
+Como vemos en la segunda columna, el proyecto se inicia poniendo énfasis en la defi nición clara del objetivo de negocios del proyecto y se privilegia defi nir la propuesta de
+valor del mismo.
+2.7 Ejercicios sugeridos
+1) A continuación se proporcionan fragmentos de tres proyectos. Para cada uno
+de ellos:
+a) Identifique cuáles de los métodos, técnicas o herramientas de trabajo descritos
+en el capítulo se han empleado en ellos.
+b) Identifique qué métodos, técnicas o herramientas no descritas en el capítulo se
+han incluido en el desarrollo de cada proyecto.
+Nota. Tenga en cuenta que las fases, subfases y actividades no tienen necesariamente los mismos nombres que en el capítulo. En la vida práctica tendrá que
+hacer comparaciones e identificar similitudes, ya que cada autor, consultor o
+empresa puede clasificar, ordenar y nombrar de manera diferente.
+PROYECTO 1
+“Propuesta de nuevo proceso de planeación de cursos de licenciatura en un departamento”.
+El cliente requiere:
+Disminuir el tiempo empleado en el proceso.
+Permitir armar una oferta de horarios prácticos y cómodos para los alumnos, respetando las
+restricciones de salones y la historia de horarios.
+•
+•

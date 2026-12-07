@@ -1,0 +1,41 @@
+Postulados básicos de la información fi nanciera
+Postulados básicos referentes a la entidad económica
+Como ya se mencionó, en este apartado se incluyen tres postulados básicos: sustancia económica, entidad económica y negocio en marcha.
+Sustancia económica
+Se refi ere al hecho de que en la operación del sistema de información fi nanciera y las transacciones o
+eventos económicos que afecten a una entidad, la sustancia de la transacción o el evento en cuestión
+debe prevalecer sobre la forma que se le pretenda dar; es decir, que el registro contable de la transacción o evento debe basarse en su naturaleza, más que en la forma en que se concrete. Un ejemplo es la
+aportación temporal de un accionista al negocio para recuperarla después, aquí el registro contable necesariamente deberá afectar a una cuenta de deuda y no de capital, a pesar de que se haya documentado
+para aparecer como aportación de capital.
+Entidad
+Este supuesto indica que las operaciones y la información fi nanciera de una organización económica
+son independientes de las de sus accionistas, acreedores, deudores, patrocinadores y cualquier otra organización. Su objetivo es evitar la confusión de las operaciones económicas celebradas por la empresa
+con alguna otra organización o individuo. En esencia, constituye una guía para identifi car a quién va a
+informarse al considerar una organización como una unidad económica independiente de sus dueños.
+Esto implica que al tener la entidad sus propios recursos y obligaciones, los recursos como casas, vehículos y otras inversiones propiedad de los accionistas, así como sus gastos personales, deberán mantenerse fuera de los registros de la empresa.
+Una aplicación del postulado o principio de la entidad es la siguiente: si una empresa decide invertir
+dinero en la compra de un edifi cio, dicho bien deberá formar parte de los activos del negocio; pero si uno
+de los socios decide comprarse una casa con dinero de la compañía, esta transacción deberá registrar -
+se como un préstamo que el socio deberá liquidar en el futuro, a la vez que la casa no deberá registrarse
+como parte de los activos de la empresa.
+Negocio en marcha
+Este postulado consiste en asumir que la permanencia de una organización económica en el mercado
+no tendrá límite o fi n, con excepción de las entidades en liquidación. Por tanto, permite suponer, salvo
+prueba en contrario, que la entidad seguirá operando por tiempo indefi nido, por lo que no es válido usar
+valores de liquidación, es decir, de remate, al cuantifi car sus recursos y obligaciones.
+Por ejemplo, una empresa dedicada a la compraventa de mercancías por lo regular procedería a
+venderlas para cubrir sus costos y obtener una utilidad razonable. Solo en el caso de que entrara en fase
+de liquidación, la totalidad de sus bienes se remataría y valuaría en el monto que realmente pudiera
+obtenerse por ellos al momento de venderlos.
+Los postulados básicos son algo más que simples supuestos. De hecho, constituyen la base principal sobre la
+cual se procede al registro de transacciones y a la generación de estados fi nancieros. Busca en internet una serie
+de portales electrónicos que muestren la información fi nanciera correspondiente a diversas compañías, luego
+responde a los siguientes cuestionamientos:
+• ¿De qué entidad se está informando?
+• ¿Hay otras entidades que forman parte de una que las agrupe? ¿Cuáles son?
+• ¿A qué periodo contable corresponde el informe que estás analizando?
+Postulados que establecen las bases para el reconocimiento
+contable de operaciones y eventos con efecto en la entidad
+Como ya se mencionó, en esta categoría de supuestos están los de devengación contable, asociación de
+costos y gastos con ingresos, valuación, dualidad económica y consistencia. Veamos cada uno de ellos
+con detalle.

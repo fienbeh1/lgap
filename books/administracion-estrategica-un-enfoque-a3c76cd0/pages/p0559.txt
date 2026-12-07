@@ -1,0 +1,88 @@
+Caso 5 Búsquedas en internet y la fuerza inexorable de Google
+C79
+El ascenso de Google
+de rápido crecimiento, Google, para saber si estaban
+interesados en fusionar las dos empresas. En ese entonces, Google no contaba con ningún modelo de negocio.
+Gross estaba poniendo atención al rápido crecimiento
+del tráico que había en el sitio web de Google. Consideró
+la fusión como la oportunidad de unirse a un motor de
+búsqueda superior con la publicidad y red de sindicación de Overture (la empresa aún utilizaba el motor de
+búsqueda de Inktomi). Sin embargo, las negociaciones
+quedaron estancadas, según se dice, porque los fundadores de Google airmaron que nunca se podrían asociar
+con una empresa que combinara los resultados patrocinados, es decir, por publicidad pagada con los resultados
+por relevancia, u orgánicos.14
+Google comenzó como un proyecto de búsqueda emprendido por Larry Page, cuando él aún era estudiante del
+doctorado en ciencias computacionales en Stanford
+en 1996. Llamado BlackRub, la meta del proyecto era
+documentar la estructura de vínculos de la web. Page
+había observado que si bien era fácil seguir vínculos
+de una página a otra, era mucho más difícil descubrir
+los vínculos anteriores. En otras palabras, con tan sólo
+observar una página, no era posible saber cuál era el vínculo que llevaba a la misma. Page pensó que ésta podía
+ser información muy importante. En especíico, habría
+posibilidad de caliicar el valor de una página web al
+saber qué páginas están vinculadas a ella, y si se puede
+llegar a las mismas por medio de muchas otras páginas.
+No obstante, en meses, Google había lanzado su propio servicio publicitario que utilizaba un modelo de pago
+por clic, en apariencia, muy similar a la concepción del de
+Overture. De inmediato, Overture demandó a Google por
+infracción de patente. Para empeorar las cosas, en 2002,
+AOL declinó la renovación de su contrato con Overture
+y contrató los servicios de búsqueda de Google.
+Para caliicar las páginas, Page sabía que tendría que
+enviar un buscador para indexarlas y archivar vínculos.
+En este punto, otro estudiante de doctorado, Sergey Brin,
+se involucró en el proyecto. Brin, un talentoso matemático, pudo desarrollar un algoritmo que clasiicaba las
+páginas web con base en no sólo el número de vínculos
+a ese sitio, sino también con el número de ellos en cada
+uno de los sitios vinculantes. Esta metodología tenía la
+virtud de descartar vínculos de las páginas que en sí mismas tenían pocos o ninguno en ellas.
+Para 2003 no había duda de que, aunque seguía
+creciendo y siendo rentable, Overture estaba perdiendo
+atractivo a manos de Google (los ingresos de Overture
+estaban a punto de llegar a los $1 000 millones en 2003,
+con 80 000 anunciantes en su red).15 Además, Overture
+era invisible para muchos de sus usuarios, que consideraban este servicio como parte de la oferta de sus ailiados,
+muchos de los cuales eran marcas poderosas por derecho
+propio, como Yahoo! y MSN. Yahoo! y Microsoft también estaban percatándose de la amenaza que suponía
+Google. Al darse cuenta de que la búsqueda patrocinada
+estaba convirtiéndose en un mercado rentable, ambas
+empresas comenzaron a ver a Overture como un medio
+para echar a andar sus servicios de búsqueda patrocinada. Si bien, al parecer, Microsoft decidió desarrollar
+su motor de búsqueda y servicio publicitario a partir de
+cero, Yahoo! decidió licitar por Overture. En junio de
+2003 se anunció un trato que consistía en que Yahoo!
+compraría a Overture por $1 630 millones en efectivo. El
+día de pago fue un día amargo para Bill Gross. IdeaLab
+había tenido resultados muy buenos con Overture, pero
+Gross sólo podía sentir que una oportunidad mayor se
+les había ido de las manos y que había ido a parar a
+manos de los fundadores de Google.
+Brin y Page observaron que los resultados de la búsqueda que este algoritmo generaba eran superiores a
+los que producían Alta Vista y Excite, los cuales solían
+generar resultados irrelevantes, con una buena parte de
+información basura. Habían descubierto el ingrediente
+clave de un mejor motor de búsqueda: clasiicar los resultados de búsqueda con base en su relevancia mediante
+la metodología de vínculo anterior. Además, se dieron
+cuenta de que cuanto más creciera la web, mejores serían
+los resultados.
+Con los detalles básicos de lo que tenía que calcular
+un motor de búsqueda, Brin y Page lo lanzaron en el sitio
+web de Stanford en 1996. Bautizaron su nuevo motor de
+búsqueda como Google, derivado del término googol,
+que es el número 1 seguido por 100 ceros. Al comienzo,
+Brin y Page hablaron con varias empresas acerca de la
+posibilidad de licenciar Google. Los ejecutivos de Excite
+le echaron un vistazo, pero lo rechazaron, así como los
+de Infoseek y Yahoo! Muchas de estas empresas estaban
+enfrascadas en guerras de portales, y el único interés de
+éstos era adquirir tráico, no mandarlo fuera mediante
+búsquedas. La búsqueda no parecía central para su
+misión.
+En cuanto a la demanda relativa a las patentes, se
+dirimió en 2004 cuando GoTo.com aceptó ceder 2.7
+millones de acciones a Yahoo! Esto representaba alrededor de 1% de las acciones circulantes, que en esa época
+estaban valuadas en $330. Hoy el valor de esas acciones
+es de cerca de $1 000 millones.16
+Para inales de 1998, Google estaba atendiendo unas
+10 000 consultas diarias y superando con rapidez los

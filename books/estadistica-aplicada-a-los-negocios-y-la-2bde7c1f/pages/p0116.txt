@@ -1,0 +1,47 @@
+3.15 Media y desviación estándar de datos agrupados
+a)
+¿Qué nombre recibe la tabla?
+b)
+Con base en la distribución, ¿cuál es el cálculo aproximado del ingreso neto medio aritmético?
+c)
+Con base en la distribución, ¿cuál es el cálculo aproximado de la desviación estándar?
+Ejercicios
+57. Cuando calcula la media de una distribución de frecuencia, ¿por qué hace referencia a ésta como
+una media aproximada?
+58. Determine la media y la desviación estándar de la siguiente distribución de frecuencias.
+Clase
+Frecuencia
+0 a 5
+5 a 10
+10 a 15
+15 a 20
+20 a 25
+59. Determine la media y la desviación estándar de la siguiente distribución de frecuencias.
+Clase
+Frecuencia
+20 a 30
+30 a 40
+40 a 50
+50 a 60
+60 a 70
+60. SCCoast, un proveedor de internet del sureste de Estados Unidos, elaboró una distribución de frecuencias sobre la edad de los usuarios de internet. Determine la media y la desviación estándar.
+Edad (años)
+Frecuencia
+10 a 20
+20 a 30
+30 a 40
+40 a 50
+50 a 60
+61. El IRS (Internal Revenue Service) estaba interesado en el número de formas fiscales individuales
+que preparan las pequeñas empresas de contabilidad. El IRS tomó una muestra aleatoria de 50
+empresas de contabilidad pública con 10 o más empleados que operan en la zona de Dallas-Fort
+Worth. La siguiente tabla de frecuencias muestra los resultados del estudio. Calcule la media y la
+desviación estándar.
+Número
+de clientes
+Frecuencia
+20 a 30
+30 a 40
+40 a 50
+50 a 60
+60 a 70

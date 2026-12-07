@@ -1,0 +1,169 @@
+CAPÍTULO 3
+53.
+Como 26  64  80  128  27, utilice 7 clases. El intervalo debe
+ser por lo menos (1 008  741)/7  38.14 millas. Utilice 40. La
+distribución de frecuencia resultante es:
+1.
+  5.4, calculado mediante 27/5.
+3.
+a)
+, calculado mediante 284
+b)
+(5  7)  (9  7)  (4  7)  (10  7)  0
+5.
+, calculado mediante 43.743.
+7.
+a)
+15.4, calculado mediante 154/10.
+b)
+Parámetro de la población, ya que incluye a todos los
+vendedores de Midtown Ford.
+9.
+a)
+$54.55, calculado mediante $1 091/20.
+b)
+Una estadística muestral, suponiendo que la compañía de
+electricidad atienda a más de 20 clientes.
+X  7.0
+Clase
+f
+X  14.58
+730 hasta 770
+770 hasta 810
+810 hasta 850
+850 hasta 890
+890 hasta 930
+930 hasta 970
+970 hasta 1 010
+X  ©X
+11.
+así que
+n
+©X
+X # n
+($5 430)(30)
+$162 900
+a)
+La cantidad típica de millas recorridas es 830. El rango es de
+730 hasta 1 010 millas.
+b)
+La distribución tiene forma de campana, alrededor de 830. Sin
+embargo, hay dos datos atípicos de hasta alrededor de 1 000
+millas.
+c)
+300($20)  400($25)  400($23)
+300  400  400
+13.
+$22.91, determinado por
+15.
+$17.75, determinado por ($400  $750  $2 400)200
+17.
+a)
+Sin moda
+b)
+El valor dado sería la moda
+c)
+3 y 4 bimodal
+19.
+a)
+Media  3.25
+b)
+Mediana  5
+c)
+Moda  5
+21.
+a)
+Mediana  2.9
+b)
+Moda  2.9
+Frecuencia acumulativa de millas recorridas por mes
+Frec. acum.
+X  647
+11  58.82
+23.
+Mediana  58; moda  58
+Cualquiera de las tres medidas sería satisfactoria.
+X  90.4
+12  7.53
+25.
+a)
+b) Mediana  7.45. Hay varias modas: 6.5, 7.3 y 8.7
+Millas
+1 025 1 075
+X  33.8
+ 8.45
+c)
+,
+5 (1.08)(1.12)(1.14)(1.26)(1.05)  1.128
+Mediana  8.7
+Alrededor de 1 punto porcentual más alto en invierno
+27.
+12.8 de incremento porcentual, determinado mediante
+40% de los autobuses recorrieron menos de 820 millas.
+59 autobuses recorrieron menos de 850 millas.
+d)
+5 (1.094)(1.138)(1.117)(1.119)(1.147)  1.1228
+Gráfica de pastel por tipo de autobús
+A
+29.
+12.28 de incremento porcentual, determinado mediante
+214.5
+172.2  1
+31.
+2.47%, calculado por
+Gasolina
+33.8%
+262 700 000
+340 213
+Diésel
+66.3%
+A
+33.
+33.5%, calculado por
+35.
+a)
+7, determinado mediante 10  3
+b)
+6, determinado mediante 30/5
+c)
+2.4, determinado mediante 12/5
+d)
+La diferencia entre el número más alto vendido (10) y el número
+más bajo vendido (3) es de 7. En promedio, el número de
+aparatos HDTV vendidos se desvía 2.4 de la media de 6.
+37.
+a)
+30, determinado mediante 54  24
+b)
+38, determinado mediante 380/10
+c)
+7.2, determinado mediante 72/10
+d)
+La diferencia entre 54 y 24 es de 30. En promedio el número de
+minutos que se requieren para instalar una puerta se desvía 7.2
+minutos de la media de 38 minutos.
+39.
+Gráfica de pastel de número de asientos
+6 pasajeros
+5.0%
+14 pasajeros
+8.8%
+42 pasajeros
+11.3%
+Estado
+Media
+Mediana
+Rango
+California
+33.10
+34.0
+Iowa
+24.50
+25.0
+55 pasajeros
+75.0%
+Las puntuaciones de la media y la mediana fueron más altas, pero
+había aún más variación en California.
+La primera gráfica muestra que alrededor de dos tercios de los
+autobuses son diésel. El segundo diagrama indica que cerca
+de tres cuartos de los autobuses tienen 55 asientos.

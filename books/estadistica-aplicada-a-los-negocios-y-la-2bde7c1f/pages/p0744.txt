@@ -1,0 +1,26 @@
+Test de práctica
+Parte 2: Problemas
+Utilice el procedimiento de la prueba estándar de hipótesis de cinco pasos.
+1. Un reciente reporte de censo indicó que 65% de las familias tienen a ambos padres presentes, 20% sólo a la madre, 10% sólo al
+padre, y 5% no tienen padres presentes. Una muestra aleatoria de 200 niños de un gran distrito escolar rural reveló lo siguiente:
+Ambos padres
+Sólo madre
+Sólo padre
+Sin padres
+Total
+¿Existe suficiente evidencia para concluir que la proporción de familias por tipo de padre presente en este distrito escolar en particular difieren de las reportadas en el censo?
+2. Un editor de libros quiere investigar el tipo de libros que eligen los hombres y las mujeres como lectura de entretenimiento. Una
+muestra aleatoria proporcionó la siguiente información. A un nivel de significancia de 0.05, ¿puede concluir que el género está
+relacionado con el tipo de libro elegido?
+Misterio
+Romance
+Autoayuda
+Total
+Hombres
+Mujeres
+3. Un instructor tiene tres secciones de estadística básica. A continuación se presentan las calificaciones del primer examen de
+cada sección. Asuma que las distribuciones no siguen una distribución de probabilidad normal. A un nivel de significancia
+de 0.05, ¿hay diferencia entre las distribuciones de calificaciones?
+8 a.m.
+10 a.m.
+1:30 p.m.

@@ -1,0 +1,199 @@
+21. a)
+0.0764, calculado con z = (20 – 15)/3.5 = 1.43 en seguida
+c) P(X < 12) =
+12.00-11.96
+.04
+=.44
+0.5000- 0.4236 = 0.0764
+(12.05-11.96)
+b)
+c)
+0.9236, calculado según 0.5000 + 0.4236, donde z = 1.43
+0.1185, calculado con z = (12 – 15)/3.5 = −0.86.
+d) P(X > 11.98)
+=
+(12.05 - 11.96)
+12.05- 11.98
+1a( - 0) = : 35
+= -1.43. El área es 0.4236. Finalmente, 0.4236 – 0.3051 =
+二
+.09
+.07
+=.78
+0.1185.
+e) Todas las latas pueden tener más de 11.00 onzas, así que la
+23. X = 56.60, que se calcula sumando 0.5000 (el área a la izquierda de
+probabilidad es de 100%.
+la media), y en seguida se determina un valor z que obliga a que
+4 + 10
+45% de los datos queden dentro de la curva. Al despejar X: 1.65 =
+43.
+a)
+μ =
+= 7
+(X - 50)/4 = 56.60.
+(10−4)2
+25. $1 630, que se determina mediante $2 100 – 1.88($250)
+27. a) 214.8 horas: se determina un valor z para el que 0.4900 del
+b)
+σ =
+= 1.732
+área se localice entre 0 y z. Dicho valor es z = 2.33. En seguida
+se despeja X: 2.33 = (X – 195)/8.5,; así que X = 214.8 horas.
+= (9 > X)d (0
+(10 − 4)
+6-4
+=
+= .33
+b)
+270.2 horas: se determina un valor z para el que 0.4900 del
+área se localice entre 0 y (-z). Dicho valor es z = -2.33.
+d) P(X > 5) =
+(10 − 4)
+10-5
+=
+= .83
+En seguida se despeja X: −2.33 = (X – 290)/8.5; así que X =
+270.2 horas.
+45.
+a)
+-0.4 de las ventas netas, calculado según (170 – 180)/25.
+29. 41.7%, calculado por 12 + 1.65(18)
+2.92 de los empleados, determinado por (1 850 – 1 500)/120.
+31. a) μ = nπ = 50(0.25) = 12.5
+b)
+Las ventas netas se encuentran a 0.4 desviaciones estándares
+por debajo de la media. Los empleados se encuentran a 2.92
+σ2 = nπ(1 − π) = 12.5(1 − 0.25) = 9.375
+desviaciones estándares sobre la media.
+σ = √9.375 = 3.0619
+c)
+65.64% de los fabricantes de aluminio tienen ventas netas más
+b) 0.2578, determinado por (14.5 – 12.5)/3.0619 = 0.65. El área
+altas en comparación con Clarion, calculadas de acuerdo con
+0.1554 + 0.5000. Sólo 0.18% tienen más empleados que
+es 0.2422. Entonces 0.5000 – 0.2422 = 0.2578.
+c)
+0.2578, determinado por (10.5 – 12.5)/3.0619 = -0.65. El
+Clarion, calculados según 0.5000 – 0.4982.
+30-490
+área es 0.2422. Entonces 0.5000 – 0.2422 = 0.2578.
+47. a) 0.5000, ya que z =
+= -5.11
+33. a)
+µ = nπ = 80(0.07) = 5.6
+σ = √5.208 = 2.2821
+b)
+0.2514, calculado por 0.5000 – 0.2486
+c) 0.6374, calculado por 0.2486 + 0.3888
+0.3483, determinado por z = (6.5 – 5.6)/2.2821 = 0.39 con el
+d)
+0.3450, calculado por 0.3888 – 0.0438
+área correspondiente de 0.1517, entonces 0.5000 – 0.1517 =
+49.
+a)
+0.3015, calculado por 0.5000 – 0.1985
+0.3483.
+b) 0.5160, calculado por z = (5.5 – 5.6)/2.2821 = − 0.04 con el
+b)
+0.2579, calculado por 0.4564 – 0.1985
+c)
+0.0011, calculado por 0.5000 – 0.4989
+área correspondiente de 0.0160, entonces 0.5000
+d)
+1 818, calculado por 1 280 + 1.28(420)
++ 0.0160 = 0.5160
+51. a)
+90.82%: primero se determina z = 1.33 mediante (40 –
+c)
+0.1677, calculado por .5160 – 0.3483.
+34)/4.5. El área entre 0 y 1.33 es 0.4082. En seguida sume
+35. a) Sí 1). Hay dos resultados mutuamente excluyentes: sobrepeso
+0.5000 y 0.2823 y encuentre 0.9082 o 90.82%.
+y no sobrepeso. 2) El resultado de contar el número de éxitos
+b)
+78.23%: primero se determina z = –0.78 mediante (25 –
+(miembros con sobrepeso). 3) Cada prueba es independiente.
+4) La probabilidad de 0.30 sigue siendo igual en cada prueba.
+29)/5.1. El área entre 0 y (–0.78) es 0.2823. En seguida sume
+0.5000 y 0.2823 y encuentre 0.7823 o 78.23%.
+b)
+0.0084, calculado por
+c)
+44.5 horas/semana para las mujeres: se determina un valor z
+μ = 500(0.30) = 150
+σ2 = 500(.30)(.70) = 105
+para el que 0.4900 del área se encuentra entre 0 y z. El valor
+es 2.33. En seguida se despeja X: 2.33 = (X – 34)/4.5, así que
+σ = √105 = 10.24695
+X = 44.5 horas/semana. 40.9 horas/semana en el caso de los
+z =
+X − μ
+174.5-150
+= 2.39
+hombres: 2.33 = (X — 29)/5.1, así que X = 40.9 horas/semana.
+b
+10.24695
+53. Alrededor de 4 900 unidades, calculadas al despejar X.
+El área bajo la curva para z = 2.39 es 0.4916.
+1.65 = (X − 4 000)/60
+Entonces 0.5000 – 0.4916 = 0.0084.
+55. a) 15.39%, calculado por (8 – 10.3)/2.25 = −1.02,
+139.5- 150
+then 0.5000 - 0.3461 = 0.1539.
+c)
+0.8461, calculado mediante z =
+10.24695
+= -1.02
+b) 17.31%, calculado por:
+El área entre 139.5 y 150 es 0.3461.
+z = (12 – 10.3)/2.25 = 0.76. El área es de 0.2764.
+Sumando, 0.3461 + 0.5000 = 0.8461.
+z = (14 – 10.3)/2.25 = 1.64. El área es de 0.4495.
+37. a)
+0.3935, calculado por 1 – e[(−1/60) (30)]
+El área entre 12 y 14 es de 0.1731, determinado por 0.4495 –
+b)
+0.1353, calculado por e[(-1/60) (120)]
+0.2764.
+c)
+0.1859, calculado por e[(−1/60) (45)] — e[(−1/60) (75)]
+c)
+Sí, pero es más bien remota. Razonando: en 99.73% de los
+d)
+41.59 segundos, determinado por —60 In(0.5)
+días, las devoluciones son entre 3.55 y 17.05, calculadas
+39.
+a)
+0.5654, determinado por 1 – e[(−1/18) (15)] y 0.2212,
+mediante 10.3 ± 3(2.25). Por consiguiente, la probabilidad de
+determinado por 1 – e[(−1/60) (15)]
+menos de 3.55 devoluciones es más bien remota.
+b)
+0.0013, calculado por e[(−1/18) (120)] y 0.1353, calculado por
+57. a)
+0.9678, calculado por:
+e[(−1/60) (120)]
+μ = 60(0.64) = 38.4
+c) 0.1821, calculado por e[(−1/18) (30)] — e[(−1/18) (90)] y 0.3834,
+σ2 = 60(0.64)(0.36) = 13.824
+calculado por e[(−1/60) (30)] — e[(−1/60) (90)]
+σ = √13.824 = 3.72
+d)
+4 minutos, determinado por –18 In(0.8) y 13.4 minutos,
+Entonces, (31.5 – 38.4)/3.72 = –1.85, para el cual el área es
+determinado por -60 In(0.8)
+de 0.4678.
+11.96 + 12.05
+Así, 0.5000 + 0.4678 = 0.9678.
+41. a)
+μ =
+= 12.005
+b)
+0.0853, calculado por (43.5 – 38.4)/3.72 = 1.37, donde el área
+(12.05 - 11.96)²
+es de 0.4147. Entonces, 0.5000 – 0.4147 = .0853.
+b) σ = 1
+= .0260
+c) 0.8084, calculado por 0.4441 + 0.3643
+d 0.0348, calculado por 0.4495 – 0.4147

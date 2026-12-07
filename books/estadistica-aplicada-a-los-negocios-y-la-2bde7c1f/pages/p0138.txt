@@ -1,0 +1,39 @@
+4.4 Otras medidas de posición
+Es posible ampliar la idea para incluir tanto deciles como percentiles. Para localizar el 23o.
+percentil en una muestra de 80 observaciones, busque la posición 18.63.
+100  (80  1) 23
+100  18.63
+L23  (n  1) P
+Para determinar el valor correspondiente al 23o. percentil, localice el 18o. valor y el 19o., y
+determine la distancia entre ambos. Luego, multiplique esta diferencia por 0.63 y sume el
+resultado al valor más pequeño. El resultado sería el 23o. percentil.
+Con un paquete de software de estadística, resulta relativamente sencillo ordenar los
+datos de menor a mayor y localizar percentiles y deciles. Tanto las salidas de Minitab como de
+Excel generan resúmenes estadísticos. Abajo aparece una captura de pantalla de Minitab para
+los datos de las comisiones de Smith Barney. Los datos incluyen el primer y el tercer cuartiles, así como la media, la mediana y la desviación. Se concluye que 25% de las comisiones
+fueron de menos de $1 721 y que 75% fueron menores a $2 205. Son los mismos valores
+reportados en el ejemplo previo.
+Excel y MegaStat, que se basa en Excel, calculan también los cuartiles y despliegan los
+resultados. Sin embargo, el método de solución que utilizan es ligeramente distinto. Para simplificar los problemas, asuma que el grupo de datos contiene un número impar de valores. El
+método descrito en el ejemplo, y soportado por Minitab, para el primer cuartil es:
+1.
+Encuentre la mediana del grupo de n observaciones.
+2.
+Concéntrese sólo en las observaciones que están por debajo de la mediana de estos valores. Esto es, no considere a la mediana como parte del nuevo grupo de datos.
+3.
+Reporte este valor como el primer cuartil.
+En los datos de las comisiones de Smith Barney, la comisión mediana es la octava observación en el grupo de 15 observaciones. Esta comisión es de $2 038. La mediana de estas
+siete observaciones se ubica en la cuarta posición, y tiene un valor de $1 721, el mismo valor
+que se encontró en el ejemplo y en la salida de Minitab.
+A continuación se presenta una hoja de cálculo de Excel. También se muestran el primero y tercer cuartiles de los datos de las comisiones de Smith Barney. Note que los resultados
+son diferentes. Nuevamente, para simplificar la situación, asuma que existe un número impar
+de valores. Excel encuentra la mediana a través del siguiente método:
+1.
+Encuentre la mediana en el grupo de n observaciones.
+2.
+Concéntrese en todas las observaciones que son iguales a o menores que la mediana.
+Esto es, incluya la mediana en el nuevo subgrupo de datos.
+3.
+Encuentre la mediana de este grupo de valores.
+4.
+Reporte este valor como primer cuartil.

@@ -1,0 +1,60 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Con base en las hipótesis anteriores, la función de probabilidad de Poisson puede expresarse
+de la siguiente manera:
+λ
+λ
+( )
+!
+P x
+e
+x
+x
+(4.6)
+o bien como:
+x
+5 λ
+λ
+( )
+!
+P x
+x e
+(4.7)
+donde:
+P(x) 5 probabilidad de x éxitos dado el valor de l.
+l 5 número promedio (valor esperado) de ocurrencias por unidad de tiempo, espacio o
+volumen.
+e 5 2.71828, base de los logaritmos naturales o neperianos.
+x 5 número de éxitos deseados por unidad de tiempo, espacio o volumen.
+Sus valores (enteros positivos) varían de 0, 1, 2, 3, 4, 5, …q.
+La Dirección General de Administración de las escuelas de educación primaria en la Ciudad de
+México ha observado que en los últimos seis meses del ciclo escolar, en la zona norte de la ciudad,
+se presentan un promedio de cinco accidentes escolares por semana en las zonas de escaleras de
+estas escuelas. El administrador está preocupado, ya que no sabe si esto se deba a un mal diseño
+de los edificios escolares o a otra causa. Por lo anterior, decide calcular algunas probabilidades
+que le permitan estimar el comportamiento de los accidentes escolares de las próximas semanas.
+EJEMPLO 16
+El administrador se pregunta: ¿cuál es la probabilidad de tener exactamente 0, 1, 2, 3, 4 o 5
+accidentes? ¿Qué probabilidad hay de que sucedan menos de tres accidentes?
+Si la probabilidad de que sucedan más de tres accidentes es mayor que 0.65, el administrador
+presentará un proyecto para revisar el diseño de la infraestructura escolar ante el departamento
+de construcción de escuelas (CAPCE).
+Solución
+Las características de este problema permiten suponer que presenta una distribución de probabilidades de Poisson, para cuya solución se aplica la ecuación (4.7):
+x
+5 λ
+λ
+( )
+!
+P x
+x e
+(4.7)
+Con dicha ecuación pueden calcularse las probabilidades solicitadas, ya que
+l 5 5 accidentes escolares/semana
+La probabilidad de que no ocurran accidentes escolares es:
+(0)
+0!
+P
+e
+(1)(148.4127)
+P(0) 5 0.00674
+La probabilidad de que ocurra exactamente un accidente escolar es:

@@ -1,0 +1,62 @@
+Pruebas de hipótesis
+de dos muestras
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Realizar la prueba de
+hipótesis de que dos medias
+poblacionales independientes
+con desviaciones estándar
+conocidas son iguales.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA2 Efectuar la prueba de la
+hipótesis de que dos
+proporciones de poblaciones
+son iguales.
+OA3 Ejecutar la prueba de
+hipótesis de que dos medias
+poblacionales independientes
+son iguales, bajo el supuesto
+de desviaciones estándares
+poblacionales iguales pero
+desconocidas.
+OA4 Ejecutar una prueba de
+hipótesis de que dos medias
+poblacionales independientes
+son iguales, bajo el supuesto
+de desviaciones estándares
+poblacionales desiguales pero
+desconocidas.
+La familia Damon posee un viñedo grande en el oeste de Nueva York a
+orillas de lago Erie. Las vides deben fumigarse al inicio de la temporada
+de cultivo para protegerlas contra diversos insectos y enfermedades.
+Dos nuevos insecticidas acaban de salir al mercado: Pernod 5 y Action.
+Para probar su eficacia, se seleccionaron tres hileras y se fumigaron
+con Pernod 5, y otras tres se fumigaron con Action. Cuando las uvas
+maduraron, se revisaron 400 vides tratadas con Pernod 5 para saber si
+no estaban infectadas. De igual forma, se revisó una muestra de 400
+plantas fumigadas con Action. Con un nivel de significancia de 0.05,
+¿se puede concluir que existe una diferencia entre la proporción de
+vides infectadas empleando Pernod 5 en comparación con las
+fumigadas con Action? (Vea el ejercicio 9, objetivo 2.)
+OA5 Comprender la
+diferencia entre muestras
+dependientes e
+independientes.
+OA6 Efectuar una prueba de
+hipótesis acerca de la
+diferencia media entre
+observaciones apareadas y
+dependientes.

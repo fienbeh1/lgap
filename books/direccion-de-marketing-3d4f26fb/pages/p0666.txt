@@ -1,0 +1,50 @@
+PARTE 7 | COMUNICACIÓN DE VALOR
+El marketing de bases de datos es utilizado con mayor frecuencia por negocios y proveedores de servicios acostumbrados
+a recopilar en forma rutinaria grandes cantidades de datos de sus clientes, como los hoteles, bancos, líneas aéreas, aseguradoras, compañías de tarjetas de crédito y empresas telefónicas. Otro tipo de empresas que invierten en marketing de bases
+de datos son las que favorecen las ventas cruzadas y el up-selling (como GE y Amazon.com) o aquellas cuyos clientes tienen
+necesidades muy diferenciadas y son de valor muy específico para la compañía. Si bien los minoristas de productos empacados y los fabricantes de bienes de gran consumo emplean el marketing de bases de datos con menor frecuencia, muchos
+de ellos (como Kraft, Quaker Oats, Ralston Purina y Nabisco) han creado bases de datos para algunas de sus marcas.
+Una vez analizadas las ventajas del marketing de bases de datos, también debemos considerar sus desventajas.
+Existen cinco problemas que impiden que una empresa utilice el marketing de bases de datos con eficacia.
+1.
+Algunas situaciones simplemente no se prestan para el marketing de bases de datos. Desarrollar una base de datos de
+clientes quizá no valga la pena cuando: 1) el producto se compra una vez en la vida (un piano de cola, por ejemplo);
+2) los clientes muestran escasa lealtad a la marca (es decir, cuando hay una enorme deserción de clientes); 3) la venta
+por unidades es muy pequeña (una sola golosina) de manera que el valor de vida del cliente es bajo; 4) el costo de recopilar información es demasiado alto y 5) no existe contacto directo entre el vendedor y el comprador final.
+2.
+Crear y mantener una base de datos de clientes requiere de una gran inversión. El hardware de computación, el
+software de bases de datos, los programas analíticos, los vínculos de comunicación y el personal capacitado suelen
+representar costos elevados. Es difícil recopilar los datos correctos, en especial cuando se intentan recabar en todas
+las ocasiones en que la compañía interactúa con clientes individuales. Deloitte Consulting encontró que el 70 por
+ciento de las empresas mostraban escasa o ninguna mejora después de implementar la administración de las relaciones con el cliente (CRM, por sus siglas en inglés) porque el sistema estaba mal diseñado, se volvió demasiado
+costoso, los usuarios no lo utilizaban mucho, no lo encontraban de gran beneficio, o bien, porque los colaboradores lo ignoraban. A veces las empresas se concentran erróneamente en los procesos de contacto con el cliente, sin
+hacer los cambios correspondientes en sus estructuras y sistemas internos.20
+3.
+Tal vez los empleados se resistan a asumir una orientación hacia el cliente y a utilizar la información disponible. Los
+empleados encuentran más fácil seguir con el marketing tradicional de transacciones que practicar la CRM. El marketing
+de bases de datos eficaz requiere administrar y capacitar tanto a los empleados como a distribuidores y proveedores.
+4.
+No todos los clientes desean sostener una relación con la compañía. Algunos clientes pueden recelar de que la empresa recopile tanta información sobre ellos. Para evitarlo, las empresas en línea deberían explicar sus políticas de privacidad y dar a los consumidores el derecho a elegir que su información no sea almacenada. Los países europeos no
+ven favorablemente el marketing de bases de datos y protegen la información privada de los consumidores. La Unión
+Europea autorizó una ley que obstaculiza el crecimiento del marketing de bases de datos en sus 28 países miembros.
+5.
+Las suposiciones detrás de la CRM pueden no ser siempre verdaderas.21 Los clientes que compran grandes volúmenes de mercancía son conscientes de su valor para la empresa y pueden presionarla para obtener un servicio
+especial y/o descuentos, así que tal vez a la organización no le resulte costoso atenderlos. Los clientes leales podrían
+sentirse celosos de la atención que se brinda a otros clientes. Cuando eBay comenzó a tratar de conquistar a grandes clientes corporativos como IBM, Disney y Sears, algunos negocios familiares que ayudaron a construir la
+marca se sintieron abandonados.22 Además, los clientes leales no siempre son los mejores embajadores de la marca.
+Un estudio encontró que los clientes con altas puntuaciones en lealtad conductual, ya que compraban muchos de
+los productos de la empresa, eran menos activos como promotores de boca en boca que otros con altas puntuaciones en lealtad actitudinal, quienes expresaban un mayor compromiso con la empresa.23
+Cuando un almacén de datos funciona bien, produce más de lo que cuesta, pero la información debe estar en buenas
+condiciones y las relaciones descubiertas en los datos deben ser válidas y aceptables para los consumidores.
+Diseño de la fuerza de ventas
+La forma original y más antigua del marketing directo es la visita de ventas en campo. Para identificar a consumidores
+potenciales, convertirlos en clientes y hacer crecer el negocio, casi todas las compañías industriales dependen en gran
+medida de una fuerza de ventas profesional o contratan a representantes y agentes de los fabricantes. Muchas compañías que producen bienes de consumo, como Allstate, Amway, Avon, Mary Kay, Merrill Lynch y Tupperware, utilizan
+una fuerza de ventas directa.
+Las empresas estadounidenses gastan más de un billón de dólares cada año en sus fuerzas de ventas y en materiales
+para habilitarlas, un monto superior a cualquier otro método promocional. En 2012, más del 10 por ciento del total de
+la fuerza laboral trabajó de tiempo completo en tareas de ventas, tanto no lucrativas como lucrativas.24 Los hospitales
+y museos, por ejemplo, organizan eventos de recaudación de fondos para atraer a benefactores y solicitar donaciones.
+Al aseverar que la venta es la función primordial de cualquier compañía, el fundador de Boston Beer, Jim Koch, hace
+notar: “Sin ventas, no hay negocio que administrar”.25 Para muchas empresas, el rendimiento de su fuerza de ventas es
+crucial.26

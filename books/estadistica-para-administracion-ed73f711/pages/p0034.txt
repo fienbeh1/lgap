@@ -1,0 +1,52 @@
+Capítulo 1 Estadística descriptiva Parte 1
+C
+Cuadro 1.17 Universo empresarial mexicano, número de empresas por tamaño y su participación en el total de establecimientos, empleos y del PIB
+Estrato
+Número de empresas
+Del total de empresas
+Del total de empleos
+Del total del PIB
+Mipyme
+3 400 0001
+99.8%1
+70.0%1
+50.0%1
+Micro
+3 276 4732
+95.0%1
+nd
+nd
+Pequeñas
+132 8662
+3.9%1
+nd
+nd
+Medianas
+30 66 2
+0.9%1
+nd
+nd
+Grandes
+6 8142
+0.2%1
+30.0%2
+50.0%2
+Total
+3 406 812
+100%
+100.0%
+100.0%
+Notas: 1 Cifras publicadas. 2 Cifras estimadas con base en la información publicada.
+Fuente: Secretaría de Economía, elaborado y publicado en el Financiero (20 de julio 2006, p. 8), republicado por la revista Emprendedores, Núm. 102, p. 36.
+F
+Figura 1.6 Gasto federal en educación durante tres generaciones.
+Cuadros estadísticos en Excel13
+Las hojas electrónicas como Excel permiten la elaboración rápida de cuadros y gráficas estadísticas. En esta sección se describirá brevemente el procedimiento de elaboración de cuadros estadísticos. Este proceso es similar al de cuadros de trabajo o de referencia. Los elementos considerados
+deberán utilizarse como una guía en la construcción de cualquier tipo de cuadro. Como ejemplo
+de construcción se utilizará el cuadro de trabajo de la figura 1.5.
+Seleccionar, en la hoja electrónica, el área de construcción del cuadro (columnas y renglones
+que se utilizarán).
+Determinar el número de columnas y renglones requeridos. Debe considerarse que cada columna en el cuadro corresponde a una columna en la hoja, y así, respectivamente, para los
+renglones del mismo.
+13 A. Pierdant, J. Rodríguez (2011), Elementos de estadística y probabilidad para ciencias sociales, UAM-X, México, pp. 41
+y 42.

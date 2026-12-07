@@ -1,0 +1,40 @@
+NMX-CC-9001-IMNC-2015
+ISO 9001:2015
+ “puede” indica un permiso, una posibilidad o una capacidad.
+La información identificada como “NOTA” se presenta a modo de orientación para la comprensión o clarificación
+del requisito correspondiente.
+0.2 Principios de la gestión de la calidad
+Esta norma mexicana se basa en los principios de la gestión de la calidad descritos en la NMX-CC-9000-IMNC.
+Las descripciones incluyen una declaración de cada principio, una base racional de por qué el principio es
+importante para la organización, algunos ejemplos de los beneficios asociados con el principio y ejemplos de
+acciones típicas para mejorar el desempeño de la organización cuando se aplique el principio.
+Los principios de la gestión de la calidad son:
+ enfoque al cliente;
+ liderazgo;
+ compromiso de las personas;
+ enfoque a procesos;
+ mejora;
+ toma de decisiones basada en la evidencia;
+ gestión de las relaciones.
+0.3 Enfoque a procesos
+0.3.1
+Generalidades
+Esta norma mexicana promueve la adopción de un enfoque a procesos al desarrollar, implementar y mejorar la
+eficacia de un sistema de gestión de la calidad, para aumentar la satisfacción del cliente mediante el
+cumplimiento de los requisitos del cliente. En el apartado 4.4 se incluyen requisitos específicos considerados
+esenciales para la adopción de un enfoque a procesos.
+La comprensión y gestión de los procesos interrelacionados como un sistema contribuye a la eficacia y eficiencia
+de la organización en el logro de sus resultados previstos. Este enfoque permite a la organización controlar las
+interrelaciones e interdependencias entre los procesos del sistema, de modo que se pueda mejorar el
+desempeño global de la organización.
+El enfoque a procesos implica la definición y gestión sistemática de los procesos y sus interacciones, con el fin
+de alcanzar los resultados previstos de acuerdo con la política de la calidad y la dirección estratégica de la
+organización. La gestión de los procesos y el sistema en su conjunto puede alcanzarse utilizando el ciclo PHVA
+(ver 0.3.2) con un enfoque global de pensamiento basado en riesgos (ver 0.3.3) dirigido a aprovechar las
+oportunidades y prevenir resultados no deseados.
+La aplicación del enfoque a procesos en un sistema de gestión de la calidad permite:
+a) la comprensión y la coherencia en el cumplimiento de los requisitos;
+b) la consideración de los procesos en términos de valor agregado;
+c) el logro del desempeño eficaz del proceso;
+x
+Derechos reservados © IMNC 2015

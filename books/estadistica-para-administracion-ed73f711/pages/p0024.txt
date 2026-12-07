@@ -1,0 +1,57 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Escala ordinal
+La escala ordinal se caracteriza por presentar diferentes niveles de medida entre sus categorías,
+una mayor que otra; de tal manera que todas tienen diferente valor subjetivo. Esta medida diferente tiene dos características importantes:
+1. El valor que toma la variable es un valor subjetivo.
+2. Obliga a clasificarla en las categorías establecidas, en un orden específico (o en orden jerárquico).
+La escala ordinal de medición presenta, del mismo modo que la escala nominal, las mismas
+características; es decir, sus categorías o grupos de clasificación son mutuamente excluyentes y
+exhaustivas.
+1. El profesor revisa los trabajos que solicita:
+EJEMPLOS
+a) Siempre.
+b) Casi siempre.
+c) Pocas veces.
+d) Nunca.
+2. El tiempo para la resolución de problemas estadísticos en el aula por los alumnos es:
+a) Suficiente.
+b) Poco suficiente.
+c) Insuficiente.
+3. Las personas pueden clasificarse por su nivel socioeconómico como:
+a) Bajo.
+b) Medio.
+c) Alto.
+4. La inteligencia puede medirse por:
+a) Arriba del promedio.
+b) En el promedio.
+c) Debajo del promedio.
+5. El profesor de estadística deja a su grupo un trabajo de investigación el cual consiste en conocer la calidad del servicio que presta el transporte público metrobús en la Ciudad de México,
+y para ello entrevistan a una muestra de usuarios en forma aleatoria en la estación La Bobilla,
+dos de las preguntas del cuestionario son:
+¿Cómo considera usted la calidad del servicio del metrobús?
+a) Muy malo.
+b) Malo.
+c) Regular.
+d) Bueno.
+e) Muy Bueno.
+¿Cómo considera usted la limpieza del metrobús ?
+a) Muy malo.
+b) Malo.
+c) Regular.
+d) Bueno.
+e) Muy Bueno.
+El cuestionario de clima organizacional (CCO), evalúa 12 subescalas que se estructuraron
+bajo un tipo de respuesta Diferencial Semántico como sigue: 22) Totalmente en desacuerdo, 21)
+Parciamente en desacuerdo, 0) Ni de acuerdo, ni en desacuerdo, 1) Parcialmente de acuerdo y 2)
+Totalmente de acuerdo. Posteriormente dicha escala se transforma a valores tipo Likert para tener
+valores positivos en el análisis estadístico siendo: 1, 2, 3, 4, 5. Se probaron 90 reactivos.9
+La clasificación de las respuestas sigue un orden de acuerdo con el valor que cada individuo le
+asigna en la muestra; así, un el equipo de alumnos podría mostrar los resultados a la pregunta
+realizada (cuadros 1.4 y 1.5).
+Esta escala se utiliza cuando se desea diferenciar en orden jerárquico los objetos o características que forman la variable. Por otro lado, si se utilizan números, estos solo sirven para diferenciar una posición en un orden de acuerdo con el criterio jerárquico establecido con anticipación,
+por ejemplo:
+1° (primer) lugar de una carrera de fórmula I en la Ciudad de México.
+3° (tercer) lugar de en el maratón de fiscal a nivel nacional.
+6° (sexto) puesto en ser ocupado en una empresa de nueva creación.
+9 Revista Ciencias Administrativas Teoría y Praxis, Academia de Ciencias Administrativas A.C., enero-junio, 2015, Núm. 1,
+Año 11, México, p. 63.

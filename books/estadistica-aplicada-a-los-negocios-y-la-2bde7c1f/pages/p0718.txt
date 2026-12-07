@@ -1,0 +1,83 @@
+18.3 Prueba de rangos con signo de Wilcoxon para muestras dependientes
+2 .15
+.10
+.05
+.04
+.03
+.02
+.01
+n
+ .075
+.05
+.025
+.02
+.015
+.01
+.005
+Autoevaluación 18-4
+El área de ensamblado de Gotrac Products se rediseñó hace poco. La instalación de un nuevo sistema de iluminación y la compra de nuevas mesas de trabajo son dos características de las modificaciones. El supervisor de producción quiere saber si los cambios generaron un aumento de la
+productividad de los empleados. Con el fin de investigar esta cuestión, seleccionó una muestra de
+11 empleados para determinar las tasas de producción antes y después de los cambios. La información de la muestra es la siguiente:
+Producción
+Producción
+Producción
+Producción
+Operador
+antes
+después
+Operador
+antes
+después
+S.M.
+U.Z.
+D.J.
+Y.U.
+M.D.
+U.T.
+B.B.
+Y.H.
+M.F.
+Y.Y.
+A.A.
+a)
+¿Cuántos pares útiles hay? Es decir, ¿cuál es el valor de n?
+b)
+Utilice la prueba de rangos con signo de Wilcoxon para determinar si en realidad los nuevos procedimientos incrementaron la producción. Utilice un nivel de significancia de 0.05 y una prueba
+de una cola.
+c)
+¿Qué suposición debe hacer acerca de la distribución de las diferencias entre las producciones
+antes y después del rediseño?
+Ejercicios
+11. Un psicólogo industrial seleccionó una muestra aleatoria de siete parejas de profesionales urbanas jóvenes que viven en casa propia. El tamaño de su casa (en pies cuadrados) se compara con
+la de sus padres. Con un nivel de significancia de 0.05, ¿es posible concluir que las parejas de profesionales viven en casas más grandes que las de sus padres?
+Apellido de la pareja
+Profesionales
+Padres
+Apellido de la pareja
+Profesionales
+Padres
+Gordon
+1 725
+1 175
+Kuhlman
+1 290
+1 360
+Sharkey
+1 310
+1 120
+Welch
+1 880
+1 750
+Uselding
+1 670
+1 420
+Anderson
+1 530
+1 440
+Bell
+1 520
+1 640
+12. La Toyota Motor Company estudia el efecto de la gasolina normal en comparación con la de alto
+octanaje sobre el ahorro de combustible de su nuevo motor V6 de alto desempeño de 3.5 litros.
+Se selecciona a diez ejecutivos y se les pide que registren el número de millas que recorren por
+galón. Los resultados son:

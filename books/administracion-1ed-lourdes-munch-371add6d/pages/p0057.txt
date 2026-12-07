@@ -1,0 +1,50 @@
+Unidad II Proceso administrativo
+Figura 2.5 Gráfica de Gantt
+Empresa: Dulces Mexicanos, S.A. de C.V.
+Programa de actividades: Lanzamiento producto X
+Elaboró: Departamento de mercadotecnia
+Descripción 
+de actividades
+Inicio
+Fin
+% 
+avance
+Ago
+Sept
+Oct
+Nov
+Dic
+Responsables
+Análisis del entorno
+12/08/2006 26/08/2006
+Juan Nieto y 
+Silvia Galván
+19 26
+16 23 30
+21 28
+18 25
+Investigación 
+de mercados
+26/08/2006 09/09/2006
+Raúl Ávila y 
+Alejandro Pous
+Diseño del producto
+09/09/2006 23/09/2006
+Lilia Fernández
+Prueba de protocolo 
+y de marca
+23/09/2006 14/10/2006
+Lilia Fernández y 
+Juan Nieto
+Diseño de empaque
+14/10/2006 28/10/2006
+Gloria Almazán
+Diseño de la mezcla 
+mercadológica
+28/10/2006 04/11/2006
+Paola Rojas, 
+Carlos Ortiz
+Campaña de medios
+04/11/2006 02/09/2006
+Gaby Hernández, 
+Susy Oca

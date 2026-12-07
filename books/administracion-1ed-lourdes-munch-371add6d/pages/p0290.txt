@@ -1,0 +1,12 @@
+Algunos servomecanismos realizan varias tareas automáticamente,
+tal como soldar o pintar. Los robots operan con sensores que les permiten moverse, responder ante un obstáculo y son con frecuencia
+usados en operaciones muy riesgosas como en la minería, incendios,
+en tratamientos de una planta contaminada y en trabajos debajo del
+mar; algunos son dirigidos por control remoto.
+Gran parte de las industrias emplean robots; por ejemplo, la automotriz en el cortado de piezas de metal y en la pintura. Esta industria es un ejemplo clásico de una fábrica cuya línea de producción y
+algunos sistemas de ensamble requieren trabajadores para un desempeño uniforme con movimientos repetitivos, que pueden ser sustituidos por robots.
+También se han diseñado robots para la exploración espacial y de
+profundidades del mar. En Estados Unidos y Europa la mayor atención se ha enfocado en la robótica aplicada a la exploración de superficies en otros planetas.
+Los robots industriales para el ensamblado o el corte de metal
+pueden parecer menos interesantes que otros robots, pero sus efectos económicos y su efecto en la productividad son impresionantes.
+8.3 Adecuación tecnológica

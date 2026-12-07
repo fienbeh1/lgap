@@ -1,0 +1,59 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+H0 no se
+rechaza
+.05
+Región
+de rechazo
+.4500
+.5000
+–1.65
+Valor crítico
+H0:  ≥ .80
+H1:  < .80
+Escala de z
+GRÁFICA 10-8 Región de rechazo del nivel de significancia de 0.05, prueba de una cola
+izquierda y determina la región de rechazo. El área entre cero y el valor crítico es
+de 0.4500, que se calcula mediante 0.5000 0.0500. Y cuando se busca 0.4500
+en el apéndice B.1, se halla que el valor crítico de z es 1.65. Por lo tanto, la regla
+de decisión es: se rechaza la hipótesis nula y se acepta la hipótesis alternativa si
+el valor calculado de z cae a la izquierda de 1.65; de otra forma no se rechaza
+H0.
+Paso 5: Se toma una decisión y se interpreta el resultado. Se selecciona una muestra
+Se selecciona una muestra
+y se toma una decisión
+respecto de H0.
+y se toma una decisión respecto de H0. Un sondeo de muestra de 2 000 posibles
+electores en la parte norte del estado reveló que 1 550 pensaban votar por el
+gobernador de turno. ¿Se encuentra la proporción de la muestra de 0.775 (calculada con la operación 1 550/2 000) lo bastante cerca de 0.80 para concluir que la
+diferencia se debe al error de muestreo? En este caso:
+p tiene un valor de 0.775 y representa la proporción en la muestra que planea votar por el gobernador.
+n tiene un valor de 2 000 y representa el número de votantes entrevistados.
+ tiene un valor de 0.80 y representa la proporción de población hipotética.
+z es un estadístico de prueba con una distribución normal cuando la hipótesis es verdadera y los demás supuestos son verdaderos.
+Con la fórmula (10-3) se calcula el valor de z:
+1 550
+2 000
+.80
+z
+p
+.775
+.80
+1.00008
+2.80
+(1
+)
+n
+.80(1
+.80)
+2 000
+A
+A
+El valor calculado de z (	2.80) se encuentra en la región de rechazo, por lo
+que la hipótesis nula se rechaza en el nivel 0.05. La diferencia de 2.5 puntos porcentuales entre el porcentaje de la muestra (77.5%) y el porcentaje de la población hipotética en la parte norte del estado que se requiere para ganar las
+elecciones estatales (80%) resulta estadísticamente significativa. Quizá no se
+deba a la variación muestral. En otras palabras, le evidencia no apoya la afirmación de que el gobernador de turno vuelva a su mansión otros cuatro años.
+El valor p es la probabilidad de hallar un valor z inferior a 2.80. De acuerdo
+con el apéndice B.1, la probabilidad de un valor de z entre cero y 2.80 es
+de 0.4974. Así, el valor p es 0.0026, que se determina con el cálculo de 0.5000
+0.4974. El gobernador no puede confiar en la reelección porque el valor p es
+inferior al nivel de significancia.

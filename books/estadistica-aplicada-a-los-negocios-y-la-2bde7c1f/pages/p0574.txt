@@ -1,0 +1,11 @@
+14.9 Repaso de la regresión múltiple
+Observe que R2 y el R2 ajustado cambian muy poco sin la variable hipoteca. Note también
+que el valor p asociado con la edad es mayor que el nivel de significancia 0.05. Así que retiramos la variable edad y rehacemos el análisis. A continuación se presenta la captura de pantalla de la regresión sin las variables edad e hipoteca:
+De esta captura de pantalla concluimos:
+1.
+Los valores R2 y R2 ajustado han disminuido, pero sólo ligeramente. Utilizando las cinco
+variables independientes, el valor R2 fue de 0.750. Al quitar las dos variables no significativas, los valores R2 y R2 ajustado son 0.716 y 0.676 respectivamente. Preferimos tener la
+ecuación con el menor número de variables independientes, porque es más fácil de interpretar.
+2.
+En la tabla ANOVA, observamos que el valor p es menos a 0.05. Por lo tanto, al menos uno
+de los coeficientes de regresión no es igual a cero.

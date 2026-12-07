@@ -1,0 +1,62 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Porcentajes, proporciones, razones, coeficientes e incrementos
+La elaboración de cuadros estadísticos, y estadísticas en general, implica el uso de ciertos conocimientos aritméticos que permiten obtener medidas de comparación de los datos que han sido
+condensados. Estas herramientas que analizan las características de las variables clasificadas de
+un problema particular son los porcentajes, las proporciones, los coeficientes y las razones.
+Porcentajes
+Un porcentaje es la relación que se establece entre un subconjunto “n” de un conjunto “N”, multiplicando esta relación por 100. El porcentaje se representa con el símbolo % (porcentaje o tanto
+por ciento). Por tanto, ese todo o total representa el 100 por ciento, y cada una de las relaciones
+obtenidas al dividir la parte entre el total y multiplicarla por 100 representa un tanto de 100. Esto
+último se define como tanto por ciento.
+Así, para realizar el cálculo del porcentaje o tanto por ciento de un subconjunto “n” de “N”,
+se deberá cumplir que este (subconjunto “n”) tendrá que ser mutuamente excluyente en relación
+con otros subconjuntos.
+El porcentaje se expresa matemáticamente de la siguiente forma:
+N
+% del subconjunto
+Número de elementos del subconjunto
+Total de elementos del conjunto universal
+⎤
+(
+)
+⎡
+⎦
+⎥
+n
+n
+(1.1)
+⎣
+⎢
+Por tanto, la suma del porcentaje de todos los subconjuntos mutuamente excluyentes (o exclusivos) que forman un universo será siempre igual a 100%.
+Una pequeña población de la sierra de Puebla está formada por 68 hombres y 83 mujeres. ¿Cuál
+es el porcentaje de hombres y de mujeres?
+EJEMPLO 6
+Género
+Habitantes
+Mujeres
+Hombres
+Total
+El cociente que resulta de dividir el número de mujeres en relación con el total de habitantes y
+multiplicado por 100, indica el número de mujeres por cada 100 habitantes que hay en esa población.
+Porcentaje de mujeres
+0.55
+(
+)
+⎡
+⎣⎢
+⎤
+⎦⎥
+Porcentaje de hombres
+0.45
+(
+)
+⎡
+⎣⎢
+⎤
+⎦⎥
+La interpretación de los datos obtenidos en este ejemplo es la siguiente: si la población hubiese estado formada por 100 habitantes, 55 serían mujeres y 45 hombres.
+En estadística, la principal utilidad del porcentaje es la comparación de los diferentes subconjuntos numéricos. Cuando se utilizan las cifras absolutas es muy difícil en ocasiones realizar comparaciones de una manera fácil y comprensible, en virtud de que se oscurecen (o enmascaran) las
+relaciones. Es posible poderlas comparar porque los números absolutos se reducen a una escala
+que es fácil de trabajar al realizar la multiplicación y división, y estas transforman al conjunto que
+forma el número base (total de elementos del universo) en la cifra 100 que es fácilmente divisible
+y multiplicable por otros números, permitiendo la determinación de su magnitud relativa.

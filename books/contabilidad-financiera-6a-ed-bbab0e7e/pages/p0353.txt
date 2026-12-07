@@ -1,0 +1,78 @@
+Capítulo 10 Inmuebles, planta y equipo
+para instalar la máquina y hacer pruebas de su funcionamiento. El 15 de marzo llegó una cuenta pendiente de pago por $30 000, por la capacitación del personal que manejará la máquina, cuenta que se
+pagará al fi nal de marzo. Los asientos de diario para registrar cada una de las siguientes operaciones son:
+Fecha
+Detalle
+Debe
+Haber
+Marzo 1, 2014
+Maquinaria
+$600 000
+Bancos
+$350 000
+Documento por pagar
+250 000
+Compra de maquinaria con un pago de $350 000 y la fi rma de un documento a un año por la cantidad
+restante.
+Fecha
+Detalle
+Debe
+Haber
+Marzo 3, 2014
+Maquinaria
+$8 000
+Bancos
+$8 000
+Pago de fl etes y otros gastos de transportación.
+Fecha
+Detalle
+Debe
+Haber
+Marzo 8, 2014
+Maquinaria
+$24 000
+Bancos
+$24 000
+Instalación y prueba de la maquinaria.
+Fecha
+Detalle
+Debe
+Haber
+Marzo 8, 2014
+Maquinaria
+$30 000
+Bancos
+$30 000
+Capacitación y entrenamiento de personal para el manejo de la maquinaria.
+La cuenta del mayor general de la maquinaria se muestra a continuación:
+Nombre: maquinaria
+Cuenta núm. 1070-6
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Abril 1, 2014
+1 D-1
+$600 000
+2 D-1
+8 000
+3 D-1
+24 000
+4 D-1
+30 000
+Saldo fi nal
+$662 000
+El costo total de $662 000 se distribuirá entre los diferentes periodos en los que el activo genere
+ingresos mediante la depreciación de la maquinaria.
+Puede darse el caso de que el activo se fabrique internamente, en cuyo caso el costo de construcción incluiría los costos directos e indirectos incurridos en este, como materiales, mano de obra, costo
+de planeación e ingeniería, gastos de supervisión y administración, impuestos y gastos originados por
+préstamos obtenidos específi camente para este fi n, que se devenguen durante el periodo efectivo de la
+construcción.
+Cuando se compra o recibe a cambio un lote de activo fi jo , sin especifi car el precio que corresponda
+a cada uno de los bienes que incluye, el costo total del lote debe distribuirse entre los diversos bienes
+con base en el valor relativo de cada uno, determinado por un avalúo realizado por peritos. Por ejemplo,
+cuando se compra un terreno y un edifi cio como un solo paquete, debe darse un valor al terreno con
+base en su valor relativo, registrándolo en una cuenta por separado del edifi cio, puesto que los terrenos
+no se deprecian y todos los costos concernientes a la reconstrucción o al acondicionamiento del edifi cio
+se cargan a la cuenta edifi cio. El costo total de un edifi cio

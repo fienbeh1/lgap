@@ -1,0 +1,51 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+Ejercicios
+23. Las hipótesis nula y alternativa son:
+H0: d  0
+H1: d 7 0
+En la información muestral siguiente aparece el número de unidades defectuosas que producen
+los turnos matutino y vespertino en una muestra de cuatro días durante el mes pasado.
+Día
+Turno matutino
+Turno vespertino
+Con un nivel de significancia de 0.05, ¿se puede concluir que se producen más defectos en el
+turno vespertino?
+24. Las hipótesis nula y alternativa son:
+H0: d  0
+H1: d  0
+Las observaciones apareadas siguientes muestran el número de multas de tránsito por conducir a
+exceso de velocidad de los oficiales Dhondt y Meredith, de la South Carolina Highway Patrol,
+durante los últimos cinco meses.
+Día
+Mayo
+Junio
+Julio
+Agosto
+Septiembre
+Oficial Dhondt
+Oficial Meredith
+Con un nivel de significancia de 0.05, ¿hay alguna diferencia entre los números medios de multas
+que dieron los dos oficiales?
+Nota: Para resolver los ejercicios siguientes utilice el procedimiento de prueba de hipótesis de cinco
+pasos.
+25. La gerencia de Discount Furniture, cadena de mueblerías de descuento del noreste de Estados
+Unidos, diseñó un plan de incentivos para sus agentes de ventas. Para evaluar este plan innovador, se seleccionaron a 12 vendedores al azar, y se registraron sus ingresos anteriores y posteriores al plan.
+Vendedor
+Antes
+Después
+Sid Mahone
+$320
+$340
+Carol Quick
+Tom Jackson
+Andy Jones
+Jean Sloan
+Jack Walker
+Peg Mancuso
+Anita Loma
+John Cuso
+Carl Utz
+A. S. Kushner
+Fern Lawton
+¿Hubo algún aumento significativo en el ingreso semanal de un vendedor debido al innovador plan
+de incentivos? Utilice el nivel de significancia 0.05. Calcule el valor p e interprételo.

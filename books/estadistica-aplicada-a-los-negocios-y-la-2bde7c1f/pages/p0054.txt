@@ -1,0 +1,58 @@
+2.3 Construcción de distribuciones de frecuencias: datos cuantitativos
+5.
+Wellstone, Inc., produce y comercializa fundas para teléfonos celulares en una variedad de colores. A la compañía le gustaría circunscribir sus planes de producción a cinco diferentes colores:
+blanco brillante, negro metálico, lima magnético, naranja tangerina y rojo fusión. En consecuencia,
+montó un quiosco en el Mall of America por varias horas y preguntó, a personas elegidas de forma
+aleatoria, qué color de funda era su favorito. Los resultados fueron los siguientes:
+Blanco brillante
+Negro metálico
+Lima magnético
+Naranja tangerina
+Rojo fusión
+a)
+¿Qué nombre recibe la tabla?
+b)
+Elabore una gráfica de barras para la tabla.
+c)
+Dibuje una gráfica de pastel.
+d)
+Si Wellstone, Inc., tiene planes de producir un millón de fundas para teléfonos celulares,
+¿cuántas de cada color debería producir?
+6.
+Un pequeño negocio de consultoría investiga el desempeño de diversas compañías. Las ventas
+del cuarto trimestre del año pasado (en miles de dólares) de las compañías seleccionadas fueron
+las siguientes:
+Ventas del cuarto trimestre
+Compañía
+(miles de dólares)
+Hoden Building Products
+$ 1 645.2
+J & R Printing Inc.
+4 757.0
+Long Bay Concrete Construction
+8 913.0
+Mancell Electric and Plumbing
+627.1
+Maxwell Heating and Air Conditioning
+24 612.0
+Mizelle Roofing & Sheet Metals
+191.9
+La consultora desea incluir una gráfica en su informe, para comparar las ventas de seis compañías. Utilice una gráfica de barras para comparar las ventas del cuarto trimestre de estas
+empresas y redacte un breve informe que resuma la gráfica de barras.
+2.3 Construcción de distribuciones
+de frecuencias: datos cuantitativos
+En el capítulo 1 y al principio de éste se ha distinguido entre datos cualitativos y cuantitativos.
+En la sección anterior, utilizando datos de Applewood Auto Group, aparece un resumen de la
+variable cualitativa —local de la venta— mediante una tabla de frecuencias, una tabla de frecuencias relativas y una gráfica de barras.
+OA4 Crear una distribución
+de frecuencias de un grupo
+de datos.
+Los datos de Applewood Auto Group también incluyen variables cuantitativas: la edad del
+comprador, la ganancia que se obtuvo por la venta del vehículo y el número de compras previas. Suponga que la señora Ball desea resumir las ventas del último mes utilizando ganancia
+por venta; en este caso, describirá la ganancia de venta por medio de una distribución de frecuencias.
+DISTRIBUCIÓN DE FRECUENCIAS Agrupación de datos en clases mutuamente excluyentes, que
+muestra el número de observaciones que hay en cada clase.
+¿Cómo crear una distribución de frecuencias? El primer paso consiste en acomodar los
+datos en una tabla que muestre las clases y el número de observaciones que hay en cada
+clase. Los pasos para construir una distribución de frecuencias se entienden mejor con un
+ejemplo. Recuerde que el objetivo es construir tablas, diagramas y gráficas que revelen rápidamente la concentración, los valores extremos y la distribución de los datos.

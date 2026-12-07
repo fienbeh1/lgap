@@ -1,0 +1,41 @@
+14.5 Evaluación de las suposiciones de la regresión múltiple
+tica, es casi imposible seleccionar variables que carezcan por completo de alguna relación. En
+otras palabras, es casi imposible crear un conjunto de variables independientes que no estén
+correlacionadas hasta cierto punto. Sin embargo, la comprensión general del punto de multicolinealidad es importante.
+Primero, se debe destacar que la multicolinealidad no afecta la capacidad de una ecuación de regresión múltiple para predecir la variable dependiente. No obstante, cuando se tenga
+interés en evaluar la relación entre cada variable independiente y la variable dependiente, la
+multicolinealidad puede presentar resultados inesperados.
+Por ejemplo, si se usan dos promedios de calificaciones de preparatoria con multicolinealidad muy alta y la clasificación de un grupo de preparatoria para predecir el promedio de calificaciones de los alumnos de ingreso a la universidad (variable dependiente), se esperaría que
+las dos variables independientes estén positivamente relacionadas con la variable dependiente. Sin embargo, como las variables independientes están muy correlacionadas, una de las
+variables independientes puede tener un signo negativo inesperado e inexplicable. En esencia, estas dos variables independientes son redundantes cuando se trata de explicar la misma
+variación de la variable dependiente.
+Una segunda razón para evitar variables independientes correlacionadas es que pueden
+generar resultados erróneos en las pruebas de hipótesis de las variables independientes individuales. Esto se debe a la inestabilidad del error estándar de estimación. Varias pistas que
+indican problemas con la multicolinealidad incluyen lo siguiente:
+1.
+Una variable independiente conocida como factor de predicción importante resulta con un
+coeficiente de regresión que no es significativo.
+2.
+Un coeficiente de regresión que debiera tener un signo positivo resulta negativo, o lo contrario.
+3.
+Cuando se agrega o elimina una variable independiente, hay un cambio drástico de los
+valores de los coeficientes de regresión restantes.
+En nuestra evaluación de una ecuación de regresión múltiple, una aproximación para reducir
+los efectos de la multicolinealidad es seleccionar con cuidado las variables independientes
+incluidas en la ecuación de regresión. Una regla general es que, si la correlación entre dos
+variables independientes se encuentra entre 0.70 y 0.70, es probable que no haya problema
+al emplear las dos variables independientes. Una prueba más precisa es utilizar el factor de
+inflación de la varianza, el cual por lo general se escribe VIF. El valor de VIF se determina
+como sigue:
+(14-7)
+VIF 
+1  R2
+j
+El término
+se refiere al coeficiente de determinación, donde la variable independiente seleccionada sirve como una variable dependiente, y las variables independientes restantes, como
+variables independientes. Un VIF mayor que 10 se considera insatisfactorio, e indica que la variable independiente se debe eliminar del análisis. En el siguiente ejemplo se explican los detalles de la determinación del VIF.
+R2
+j
+Ejemplo
+Consulte los datos en la tabla 14-1, donde se relaciona el costo de calefacción con las variables independientes: temperatura externa, cantidad de aislamiento y antigüedad del calentador. Elabore una matriz de correlación de las tres variables independientes. ¿Parece que hay
+un problema con la multicolinealidad? Encuentre e interprete el factor de inflación de la varianza de cada una de las variables independientes.

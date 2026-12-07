@@ -1,0 +1,116 @@
+Ejercicios del capítulo
+Tipo de
+Tipo de
+Número
+Médico
+consultorio
+Número
+Médico
+consultorio
+R. E. Scherbarth, M.D.
+P
+Gregory Yost, M.D.
+S
+Crystal R. Goveia, M.D.
+S
+J. Christian Zona, M.D.
+S
+Mark D. Hillard, M.D.
+S
+Larry Johnson, M.D.
+S
+Jeanine S. Huttner, M.D.
+S
+Sanford Kimmel, M.D.
+S
+Francis Aona, M.D.
+S
+Harry Mayhew, M.D.
+P
+Janet Arrowsmith, M.D.
+S
+Leroy Rodgers, M.D.
+P
+David DeFrance, M.D.
+P
+Thomas Tafelski, M.D.
+P
+Judith Furlong, M.D.
+P
+Mark Zilkoski, M.D.
+G
+Leslie Jackson, M.D.
+G
+Ken Bertka, M.D.
+G
+Paul Langenkamp, M.D.
+P
+Mark DeMichiei, M.D.
+G
+Philip Lepkowski, M.D.
+P
+John Eggert, M.D.
+S
+Wendy Martin, M.D.
+P
+Jeanne Fiorito, M.D.
+S
+Denny Mauricio, M.D.
+S
+Michael Fitzpatrick, M.D.
+S
+Hasmukh Parmar, M.D.
+S
+Charles Holt, D.O.
+S
+Ricardo Pena, M.D.
+S
+Richard Koby, M.D.
+S
+David Reames, M.D.
+S
+John Meier, M.D.
+S
+Ronald Reynolds, M.D.
+G
+Douglas Smucker, M.D.
+P
+Mark Steinmetz, M.D.
+G
+David Weldy, M.D.
+S
+Geza Torok, M.D.
+P
+Cheryl Zaborowski, M.D.
+S
+Mark Young, M.D.
+S
+a) Los números aleatorios que se obtuvieron del apéndice B.6 son 31, 94, 43, 36, 03, 24, 17 y 09.
+¿Con qué médicos se debe establecer comunicación?
+b) Seleccione una muestra aleatoria con los números aleatorios del apéndice B.6.
+c) La muestra debe incluir a cada quinto médico. El número 04 se selecciona como punto de partida. ¿Con qué médicos se debe establecer contacto?
+d) Una muestra debe constar de dos médicos con consultorio propio (P), dos que tienen socios
+(S) y uno con consultorio en grupo (G). Seleccione la muestra correspondiente. Explique su procedimiento.
+21. Una población consiste en los siguientes tres valores: 1, 2, y 3.
+a) Enumere todas las muestras posibles de tamaño 2 (incluya posibles repeticiones) y calcule la
+media de cada muestra.
+b) Encuentre las medias de la distribución de la media muestral y la media poblacional. Compare
+ambos valores.
+c) Compare la dispersión de la población con la de la media muestral.
+d) Describa las formas de ambas distribuciones.
+22. En el Departamento de Educación de la UR University, los registros de los estudiantes sugieren
+que la población estudiantil pasa un promedio de 5.5 horas a la semana practicando deportes
+organizados. La desviación estándar de la población es 2.2 horas a la semana. Basándose en una
+muestra de 121 estudiantes, Healthy Lifestyles Incorporated (HLI) querría aplicar el teorema central del límite para realizar varias estimaciones.
+a) Calcule el error estándar de la media muestral.
+b) ¿Cuál es la probabilidad de que HLI encuentre una media muestral entre 5 y 6 horas?
+c) Calcule la probabilidad de que la media muestral esté entre 5.3 y 5.7 horas.
+d) ¿Qué tan extraño sería obtener una media muestral mayor a 6.5 horas?
+23. El fabricante de eMachines, que manufactura una computadora económica, concluyó el diseño de
+un nuevo modelo de computadora portátil. A los altos ejecutivos de eMachines les gustaría obtener ayuda para poner precio a la nueva computadora portátil. Se solicitaron los servicios de empresas de investigación de mercados y se les pidió que prepararan una estrategia de precios.
+Marketing-Gets-Results probó las nuevas computadoras portátiles de eMachines con 50 consumidores elegidos al azar, quienes indicaron que tenían planes de adquirir la computadora el año
+entrante. La segunda empresa de investigación de mercados, llamada Marketing-Reaps-Profits,
+probó en el mercado la nueva computadora portátil de eMachines con 200 propietarios de computadoras portátiles. ¿Cuál de las pruebas de las empresas de investigación de mercados resulta la
+más útil? Explique las razones.
+24. Responda las siguientes preguntas en uno o dos enunciados bien construidos.
+a) ¿Qué sucede con el error estándar de la media si aumenta el tamaño de la muestra?

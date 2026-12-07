@@ -1,0 +1,48 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Ejercicios
+19. Se calcula que una población tiene una desviación estándar de 10. Desea estimar la media de la
+población a menos de 2 unidades del error máximo admisible, con un nivel de confianza de 95%.
+¿De qué tamaño debe ser la muestra?
+20. Quiere estimar la media de la población a menos de 5, con un nivel de confianza de 99%. Se calcula que la desviación estándar es de 15. ¿De qué tamaño debe ser la muestra?
+21. El estimador de la proporción poblacional debe estar a más o menos 0.05, con un nivel de confianza de 95%. El mejor estimador de la proporción poblacional es de 0.15. ¿De qué tamaño debe
+ser la muestra que se requiere?
+22. El estimador de la proporción poblacional debe estar a más o menos de 0.10, con un nivel de confianza de 99%. El mejor estimador de la proporción poblacional es de 0.45. ¿De qué tamaño debe
+ser la muestra que se requiere?
+23. Se planea llevar a cabo una encuesta para determinar el tiempo medio que ven televisión los ejecutivos corporativos. Una encuesta piloto indicó que el tiempo medio por semana es de 12 horas,
+con una desviación estándar de 3 horas. Se desea calcular el tiempo medio que se ve televisión
+menos de un cuarto de hora. Se utilizará el nivel de confianza de 95%. ¿A cuántos ejecutivos debe
+entrevistarse?
+24. Un procesador de zanahorias corta las hojas, lava las zanahorias y las inserta en un paquete. En
+una caja se guardan veinte paquetes para enviarse. Para controlar el peso de las cajas, se revisaron unas cuantas. El peso medio fue de 20.4 libras, y la desviación estándar, de 0.5 libras.
+¿Cuántas cajas debe tener la muestra para conseguir una confianza de 95% de que la media de
+la muestra no difiere de la media de la población por más de 0.2 libras?
+25. Suponga que el presidente de Estados Unidos desea un cálculo de la proporción de la población
+que apoya su actual política relacionada con las revisiones del sistema de seguridad social. El presidente quiere que el cálculo se encuentre a menos de 0.04 de la proporción real. Suponga un nivel
+de confianza de 95%. Los asesores políticos del presidente calculan que la proporción que apoya
+la actual política es de 0.60.
+a) ¿De qué tamaño debe ser la muestra que se requiere?
+b) ¿De qué tamaño debe ser una muestra si no hubiera disponible ningún estimador de la proporción que apoya la actual política?
+26. Las encuestas anteriores revelan que 30% de los turistas que van a Las Vegas a jugar durante el
+fin de semana gasta más de $1 000 cada uno. La gerencia desea actualizar este porcentaje.
+a) El nuevo estudio utilizará el nivel de confianza de 90%. El estimador estará a menos de 1% de
+la proporción de la población. ¿Cuál es el tamaño necesario de la muestra?
+b) La gerencia indicó que el tamaño de la muestra determinado es demasiado grande. ¿Qué se
+puede hacer para reducir la muestra? Con base en su sugerencia, vuelva a calcular el tamaño
+de la muestra.
+9.6 Factor de corrección
+de una población finita
+Las poblaciones de las que se han tomado muestras hasta ahora han sido muy grandes o infinitas. ¿Qué sucedería si la población de la que se toma la muestra no fuera muy grande? Es
+necesario realizar algunos ajustes en la forma de calcular el error estándar de las medias
+muestrales y del error estándar de las proporciones muestrales.
+Una población con un límite superior es finita. Por ejemplo, hay 12 179 estudiantes en la
+matrícula de la Eastern Illinois University; hay 40 empleados en Spence Sprockets; Chrysler
+ensambló 917 Jeeps Wrangler en la planta de Alexis Avenue el día de ayer; o había 65 pacientes programados para cirugía en St. Rose Memorial Hospital en Sarasota el día de ayer. Una
+población finita puede ser muy pequeña; puede constar de todos los estudiantes registrados
+para este curso. También puede ser muy grande, como todas las personas de la tercera edad
+que viven en Florida.
+OA7 Ajustar el intervalo
+de confianza de poblaciones
+finitas.
+En el caso de una población finita, en la que el número total de objetos o individuos es N
+y el número de objetos o individuos incluidos en la muestra es n, es necesario ajustar los errores muestrales en las fórmulas de los intervalos de confianza. En otras palabras, para determinar el intervalo de confianza de la media, se ajusta el error estándar de la media en las
+fórmulas (9-1) y (9-2). Si quiere determinar el intervalo de confianza de una proporción, necesita ajustar el error estándar de la proporción en la fórmula (9-3).

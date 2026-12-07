@@ -1,0 +1,68 @@
+Capítulo 9 Inventarios
+c ) Últimas entradas, primeras salidas (UEPS) .
+d ) Promedio ponderado .
+tos en existencia, por ello existen dos sistemas de estimación
+de inventarios : el del detallista y el de la utilidad bruta. El
+primero se usa principalmente en las tiendas de minoristas y
+mayoristas, y en este, el contador necesita tener disponibles
+registros del costo y los precios de venta de las compras, de
+las cuentas relacionadas con las compras, igual que del precio de venta de las mercancías vendidas.
+De acuerdo con el método de costos identifi cados es
+necesario llevar los registros detallados del inventario de
+modo que cada venta que se efectúe pueda relacionarse con
+una compra específi ca. Según el método PEPS, las primeras
+mercancías compradas son las primeras que se venden, por
+lo que el inventario fi nal se valora al último precio de compra. Cuando se aplica el método UEPS, las últimas mercancías compradas son las primeras que se venden y, por tanto,
+el inventario fi nal se valora al primer precio de compra, o
+sea, al más antiguo. En el método del promedio ponderado
+se valoran las mercancías en existencia, multiplicando las
+cantidades por el precio unitario promedio de todos los productos disponibles durante el periodo.
+Casi siempre, el sistema de la utilidad bruta se emplea
+para estimar el monto de los inventarios perdidos por incendios, robos y otro tipo de incidentes. También se utiliza a
+menudo para verifi car la exactitud del conteo de las existencias disponibles al término de un periodo contable.
+Un error en el inventario fi nal afecta al estado de resultados y al balance general del periodo en curso. Presentar un
+inventario inicial menor o mayor que el real ocasiona que las
+utilidades netas de ese periodo sean mayores o menores de
+lo que corresponde.
+En ocasiones, el contador necesita estimar el costo del
+inventario fi nal sin realizar un recuento físico de los producCuestionario
+1. Menciona los cuatro métodos básicos para determinar
+los precios, o valorar el inventario fi nal.
+2. Describe en forma breve el método del menudeo para
+estimar el costo del inventario fi nal.
+3. ¿Cómo se obtiene la relación entre el costo y el precio
+de venta cuando se utiliza el método del precio al menudeo para estimar el inventario fi nal?
+4. Menciona dos razones para emplear el método de la utilidad bruta al estimar el inventario fi nal.
+5. Describe dos formas en que los sistemas perpetuo y periódico difi eren en el registro de inventarios.
+6. Menciona las diferencias que existen en la sección del
+costo de ventas del estado de resultados cuando se utilizan los sistemas de inventario periódico y perpetuo.
+7. ¿Qué efecto tiene sobre los estados fi nancieros del periodo en curso presentar el inventario inicial con un valor menor que el real?
+8. Señala cuál es el método de valuación del inventario fi -
+nal que brinda una medida exacta del costo de las existencias y del costo de las mercancías vendidas.
+9. Explica cuáles son las ventajas y desventajas de emplear
+el método de costos identifi cados para valuar inventarios.
+10. Explica de qué manera se puede utilizar la información
+del inventario para la toma de decisiones.
+¿Verdadero o falso?
+5. El método UEPS está permitido por las normas internacionales.
+6. El costo de ventas por PEPS es mayor que por UEPS si
+los precios van en aumento.
+7. Según el método UEPS, se supone que las últimas mercancías compradas serán las primeras en venderse.
+8. Para calcular el valor de los inventarios, el método de
+promedios ponderados distribuye los costos en forma
+uniforme entre todas las unidades.
+9. El fl ete en la compra de mercancía se debe considerar
+como parte de su costo.
+10. Si la rotación de inventarios es alta, comparada con la
+industria a la que pertenecemos, signifi ca que no corremos muchos riesgos en pérdidas por obsolescencia.
+Responde si es verdadero o falso; si es falso, explica por qué.
+1. Según el sistema de inventarios perpetuo, los costos adicionales por fl etes se registran en la cuenta fl etes sobre
+compras.
+2. De acuerdo con el sistema de inventarios periódico es
+necesario realizar cierres de las cuentas de inventarios
+para poder dar de baja el inventario inicial y de alta el
+saldo fi nal.
+3. PEPS (primeras entradas, primeras salidas) es uno de
+los sistemas utilizados para la estimación de inventarios.
+4. Los anticipos a proveedores deben clasifi carse dentro
+del rubro de inventarios, especifi cando que son anticipos.

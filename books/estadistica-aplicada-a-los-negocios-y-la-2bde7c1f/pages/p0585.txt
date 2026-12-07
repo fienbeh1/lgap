@@ -1,0 +1,79 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+a) ¿Parece haber una relación lineal entre el tamaño de la pantalla y el precio?
+b) ¿Cuál es la variable “dependiente”?
+c) Utilizando software estadístico, determine la ecuación de regresión. Interprete el valor de la
+pendiente en la ecuación de regresión.
+d) Incluya al fabricante en un análisis de regresión lineal múltiple empleando una variable “ficticia”.
+¿Parece que algunos fabricantes pueden establecer un precio especial? Sugerencia: Deberá
+usar un grupo de variables indicadoras.
+e) Pruebe cada uno de los coeficientes individuales para ver si son significativos.
+f) Haga un trazo de los residuos y comente si parecen seguir una distribución normal.
+g) Trace los residuos contra los valores ajustados. ¿Parecen tener la misma cantidad de variación?
+22. Una planeadora regional estudia los datos demográficos en un área de un estado en particular. Ha
+recabado los siguientes datos en nueve condados.
+Condado
+Ingreso mediano
+Edad mediana
+Costero
+A
+$48 157
+57.7
+B
+48 568
+60.7
+C
+46 816
+47.9
+D
+34 876
+38.4
+E
+35 478
+42.8
+F
+34 465
+35.4
+G
+35 026
+39.5
+H
+38 599
+65.6
+J
+33 315
+27.0
+a) ¿Existe una relación lineal entre el ingreso mediano y la edad mediana?
+b) ¿Cuál es la variable “dependiente”?
+c) Utilice software estadístico para determinar la ecuación de regresión. Interprete el valor de la
+pendiente en la ecuación de regresión simple.
+d) Incluya el aspecto de que el condado sea “costero” o no en un análisis de regresión lineal múltiple empleando una variable “ficticia”. ¿Parece haber una influencia significativa de los ingresos?
+e) Pruebe cada uno de los coeficientes individuales para ver si son significativos.
+f) Haga un trazo de los residuos y comente si parecen seguir una distribución normal.
+g) Trace los residuos contra los valores ajustados. ¿Parecen tener la misma cantidad de variación?
+23. Great Plains Roofing and Siding Company, Inc., vende productos para techos y recubrimientos de
+paredes a minoristas en reparación de casas, como Lowe’s y Home Depot, y a contratistas comerciales. El propietario desea estudiar los efectos de diversas variables sobre el valor de las tejas
+americanas vendidas (miles de dólares). El gerente de marketing argumenta que la compañía debe
+gastar más dinero en publicidad, en tanto que un investigador de mercado sugiere que se debe
+enfocar más en diferenciar su marca y su producto de sus competidores.
+La compañía dividió a Estados Unidos en 26 distritos de comercialización. En cada distrito reunió información sobre las siguientes variables: volumen de ventas (en miles de dólares), dólares
+gastados en publicidad, número de cuentas activas, número de marcas de competidores y una
+calificación del potencial del distrito.
+Ventas
+Dólares en
+(miles de
+publicidad
+Número de
+Número de
+Potencial
+dólares)
+(miles)
+cuentas
+competidores
+de mercado
+79.3
+5.5
+200.1
+2.5
+163.2
+8.0
+(continúa)

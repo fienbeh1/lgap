@@ -1,0 +1,73 @@
+Leyes de la probabilidad
+C
+Cuadro 3.23 Espacio muestral
+Adeuda una asignatura (AA)
+No adeuda asignatura (AN)
+Total
+Hombre (H)
+Mujer (M)
+Total
+a) Si se elige al azar un estudiante de este grupo. ¿Cuál es la probabilidad de que el estudiante
+sea hombre?
+(
+)
+0.30
+P H 5
+b) ¿Cuál es la probabilidad de que un estudiante elegido al azar adeude una asignatura dado
+que el estudiante es hombre?
+y
+A
+(
+/
+)
+(
+)
+(
+)
+P A H
+P A
+H
+P H
+A
+(
+/
+)
+0.40
+P A H
+A
+c) Demostrar que los sucesos de que es hombre y adeudar una asignatura son independientes.
+P(AA y H) 5 P(AA /H)P(H)
+⎝⎜
+⎞
+⎠⎟
+(
+)
+y
+P A
+H
+A
+5⎛
+⎝⎜
+⎞
+⎠⎟⎛
+Los sucesos son independientes, ya que la probabilidad de que sea hombre y adeudar una
+asignatura P(A y H) es igual que el producto de las probabilidades de que sea hombre P(H)
+y adeudar una asignatura, dado que era hombre P(AA/H).
+Comprobar que son independientes los sucesos de que sea hombre y tener reprobada una
+asignatura, utilizando el producto de las probabilidades marginales.
+P(AA y H) 5 P(AA)P(H)
+⎝⎜
+⎞
+⎠⎟
+(
+)
+y
+P A
+H
+A
+5⎛
+⎝⎜
+⎞
+⎠⎟⎛
+2. El Instituto Mexicano del Seguro Social (IMSS) realizó un estudio de grupo sanguíneo de los
+habitantes de tres municipios del estado de Tlaxcala, para tener en el banco de sangre del hos-

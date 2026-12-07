@@ -1,0 +1,15 @@
+Capítulo
+Preliminares
+Con la reducción del trabajo de varios meses de cálculo a
+unos pocos días, el invento de los logaritmos parece
+haber duplicado la vida de los astrónomos.
+Pierre-Simon Laplace
+(17491827)
+Matemático y físico francés
+Objetivos
+Al finalizar este capítulo, el lector será capaz de:
+r utilizar las reglas de prioridad de las operaciones aritméticas,
+r conocer los aspectos básicos de la calculadora,
+r entender y utilizar la notación científica,
+r entender el concepto y el uso de los logaritmos, y
+r formular y resolver problemas aplicando las leyes de los logaritmos.

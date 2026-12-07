@@ -1,0 +1,80 @@
+Capítulo 2 Estadística descriptiva Parte 2
+11 13 15 17 19 21 23 25 27 29 31
+F
+Figura 2.23
+F
+Figura 2.24
+En una curva de distribución, la curtosis se determina por medio del coeficiente de curtosis, el cual
+se denota como CC y se define de la manera siguiente:
+a) Para datos no agrupados:
+5∑
+⎡
+⎦⎥
+⎡
+⎤
+CC
+n n
+n
+n
+n
+n
+⎡
+⎤
+⎤
+⎦⎥
+(
+1)
+(
+1)(
+2)(
+3)
+(
+)
+3(
+1)
+(
+2)(
+3)
+x
+X
+s
+n
+n
+n
+i
+(2.39)
+⎣
+⎢
+⎢
+⎦
+⎥
+⎥
+⎣⎢
+⎣⎢
+i
+donde:
+xi 5 observación (dato) i.
+n 5 número total de datos en la muestra.
+X 5 media aritmética de la muestra.
+s 5 desviación estándar de la muestra.
+b) Para datos agrupados en una tabla de distribución de frecuencias:
+k
+∑
+(
+)
+f x
+X
+i
+i
+i
+n
+s
+CC
+(2.40)
+donde:
+xi 5 marca de clase del intervalo i.
+fi 5 frecuencia absoluta del intervalo i.
+X 5 media aritmética de la muestra.
+s 5 desviación estándar de la muestra.
+n 5 número total de datos en la muestra.
+k 5 número total de clases o intervalos.

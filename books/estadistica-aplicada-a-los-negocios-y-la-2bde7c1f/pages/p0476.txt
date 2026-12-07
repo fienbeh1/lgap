@@ -1,0 +1,80 @@
+Ejercicios de la base de datos
+Sector
+Género
+Público
+Privado
+Hombres
+$ 978
+$1 335
+1 035
+1 167
+1 236
+1 317
+1 117
+1 192
+Mujeres
+$ 863
+$1 079
+1 160
+1 063
+1 019
+1 110
+1 037
+1 093
+A un nivel de significancia de 0.05:
+a) Trace una gráfica de interacción de las medias de los hombres y las mujeres según el sector.
+b) Pruebe el efecto de interacción del género y el sector en los salarios.
+c) Con base en los resultados del inciso b), realice las pruebas de hipótesis adecuadas para detectar las diferencias entre las medias de los factores.
+d) Interprete los resultados en un reporte breve.
+48. Robert Altoff es vicepresidente de ingeniería de un fabricante de máquinas lavadoras domésticas.
+Como parte del desarrollo de un producto nuevo, Altoff desea determinar el tiempo óptimo del
+ciclo de lavado. Parte del desarrollo es estudiar la relación entre el detergente empleado (cuatro
+marcas) y la duración del ciclo de lavado (18, 20, 22 o 24 minutos). A fin de realizar el experimento se asignan 32 cargas estándar de ropa (con igual contenido de suciedad y pesos totales iguales) a las 16 combinaciones detergente-ciclo de lavado. Los resultados (en libras de suciedad
+eliminada) se muestran en la siguiente tabla.
+Tiempo del ciclo (min)
+Marca del detergente
+A
+0.13
+0.12
+0.19
+0.15
+0.11
+0.11
+0.17
+0.18
+B
+0.14
+0.15
+0.18
+0.20
+0.10
+0.14
+0.17
+0.18
+C
+0.16
+0.15
+0.18
+0.19
+0.17
+0.14
+0.19
+0.21
+D
+0.09
+0.12
+0.16
+0.15
+0.13
+0.13
+0.16
+0.17
+A un nivel de significancia de 0.05:
+a) Trace una gráfica de interacción de las medias del detergente según el tiempo del ciclo.
+b) Pruebe el efecto de interacción de la marca y el tiempo del ciclo sobre la “suciedad eliminada”.
+c) Con base en los resultados del inciso b), realice las pruebas de hipótesis apropiadas de las diferencias entre las medias de los factores.
+d) Interprete los resultados en un reporte breve.
+Ejercicios de la base de datos
+49. Consulte los datos de Real State, en los cuales se reporta información sobre las casas que se vendieron en Goodyear, Arizona, durante el año pasado.
+a) A un nivel de significancia de 0.02, ¿hay alguna diferencia entre la variabilidad de los precios
+de venta de las casas que tienen alberca con las que no tienen?

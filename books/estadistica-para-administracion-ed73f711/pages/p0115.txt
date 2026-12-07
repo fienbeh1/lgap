@@ -1,0 +1,61 @@
+Medidas de posición
+C
+Cuadro 2.15
+Núm.
+Intervalos de clase
+ƒi
+Cuartil
+Fi
+203.5-207.5
+207.5-211.5
+211.5-215.5
+Q1
+215.5-219.5
+219.5-223.5
+223.5-227.5
+Q3
+227.5-231.5
+231.5-235.5
+235.5-239.5
+Total
+1. Se ubica la clase que contiene el cuartil uno:
+i
+k
+n
+⎛
+⎝⎜⎞
+(1)(208)
+⎠⎟
+( ) 4
+Se busca el dato 52 con ayuda de la frecuencia acumulada.
+2. El dato buscado para este ejemplo se ubica en la clase 3.
+3. Se determinan las variables de la fórmula de cálculo del cuartil.
+L1 5 211.5, n 5 208, F1 5 26, f1 5 27, T 5 4
+4. Se sustituyen los valores en la fórmula y se obtiene el valor del cuartil uno.
+/
+⎡
+⎣⎢
+⎤
+⎦⎥
+211.5
+(4) (1)(208 4)
+Q
+Q1 5 215.35
+Lo anterior indica que 25% de los datos en esta muestra tiene un valor menor que 215.35.
+Para el tercer cuartil:
+⎤
+⎦⎥
+223.5
+(4) (3)(208 4)
+/
+Q
+⎡
+⎣⎢
+Q3 5 223.8
+El intervalo intercuartílico más usado es la diferencia entre el tercer y primer cuartiles de una
+serie de datos. Este intervalo contiene exactamente 50% de los datos.
+Rango intercuartílico 5 Q3 2 Q1 5 223.8 2 215.35 5 8.45
+Cálculo de un cuartil de datos no agrupados en Excel
+La función que proporciona la hoja electrónica Excel para el cálculo de un cuartil de datos no
+agrupados, se define como:
+5CUARTIL(rango de datos, número de cuartil deseado).

@@ -1,0 +1,57 @@
+5.2 ¿Qué es la probabilidad?
+Por ejemplo, lanzar una moneda al aire constituye un experimento. Usted puede observar
+el lanzamiento de una moneda, pero no está seguro si caerá cara o cruz. De manera similar,
+preguntar a 500 estudiantes universitarios si comprarían un nuevo sistema de cómputo Dell a
+cierto precio constituye un experimento. Si se lanza una moneda, un resultado particular es
+cara. El otro posible resultado es cruz. En el experimento de la compra de la computadora, un
+posible resultado es que 273 estudiantes indiquen que les gustaría comprar la computadora.
+Otro es que 317 estudiantes la compren. Todavía hay otro resultado, que 423 estudiantes indiquen que la comprarían. Cuando se observan uno o más resultados en los experimentos,
+constituyen un evento.
+EVENTO Conjunto de uno o más resultados de un experimento.
+En la siguiente figura se presentan ejemplos para aclarar las definiciones de los términos
+experimento, resultado y evento.
+En el caso del experimento del lanzamiento de un dado, hay seis posibles resultados, pero
+existen varios posibles eventos. Cuando se cuenta el número de miembros de la junta directiva de las compañías Fortune 500 que tienen más de 60 años de antigüedad, el número posible de resultados varía de cero al total de miembros. Hay un número aún mayor de eventos
+posibles en este experimento.
+Experimento
+Todos los posibles
+resultados
+Algunos posibles eventos
+Lanzamiento de un dado
+Se observa un 1
+Se observa un 2
+Se observa un 3
+Se observa un 4
+Se observa un 5
+Se observa un 6
+Se observa un número par
+Se observa un número mayor que 4
+Se observa un 3 o un número menor
+Listado del número
+de miembros de la junta
+directiva de las compañías
+de Fortune 500, mayores de 60 años
+Ninguno tiene más de 60
+Uno tiene más de 60
+Dos tienen más de 60
+...
+29 tienen más de 60
+...
+...
+48 tienen más de 60
+...
+Más de 13 tiene más de 60
+Menos de 20 tiene más de 60
+Autoevaluación 5-1
+Video Games, Inc., creó recientemente un nuevo videojuego. Ochenta jugadores veteranos van a
+probar su facilidad de operación.
+a)
+¿En qué consiste el experimento?
+b)
+¿Cuál es uno de los posibles resultados?
+c)
+Suponga que 65 jugadores intentaron jugar el nuevo juego y dicen que les gustó. ¿Es 65 una probabilidad?
+d)
+La probabilidad de que el nuevo juego sea un éxito es de 1.0. Haga comentarios al respecto.
+e)
+Especifique un posible evento.

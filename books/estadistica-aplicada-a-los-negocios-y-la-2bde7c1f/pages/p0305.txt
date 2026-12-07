@@ -1,0 +1,53 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Poblaciones
+x
+x
+x
+x
+Distribuciones muestrales
+n  2
+n  2
+n  2
+n  2
+_ x
+_ x
+_ x
+_ x
+n  6
+n  6
+n  6
+n  6
+_ x
+_ x
+_ x
+_ x
+n  30
+n  30
+n  30
+n  30
+_ x
+_ x
+_ x
+_ x
+GRÁFICA 8-2 Resultados del teorema central del límite para diversas poblaciones
+distribución normal sin que importe la forma de la distribución de la población. La mayoría de
+los especialistas en estadística consideran que una muestra de 30 o mayor es lo bastante
+grande para aplicar el teorema central del límite.
+La idea de que la distribución muestral de las medias de una población que no es normal
+converge hacia la normalidad se ilustra en las gráficas 8-3, 8-4 y 8-5. En breve se analizará
+este ejemplo con más detalles, pero la gráfica 8-3 es la gráfica de una distribución de probabilidad discreta con sesgo positivo. Hay varias muestras posibles de tamaño 5 que puede
+seleccionar de esta población. Suponga que selecciona al azar 25 muestras de tamaño 5 cada
+una y calcula la media de cada muestra. Estos resultados aparecen en la gráfica 8-4. Observe
+que la forma de la distribución muestral de las medias cambió la forma de la población original aunque sólo seleccionó 25 de las diversas muestras posibles. En otras palabras, eligió 25
+muestras al azar de tamaño 5 de una población positivamente sesgada, y encontró que la distribución muestral de las medias cambió en lo que se refiere a la forma de la población. A
+medida que toma muestras más grandes, es decir, n  20 en lugar de n  5, la distribución
+muestral de las medias se aproximará a la distribución normal. La gráfica 8-5 muestra los
+resultados de 25 muestras aleatorias de 20 observaciones cada una tomadas de la misma
+población. Note la clara tendencia hacia la distribución de probabilidad normal. Ésta es la
+esencia del teorema central del límite. El siguiente ejemplo pondrá de relieve esta condición.
+Cualquier distribución
+muestral de la media de una
+muestra se moverá hacia
+una distribución normal a
+medida que incrementamos
+su tamaño.

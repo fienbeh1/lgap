@@ -1,0 +1,60 @@
+228 Administración de proyectos
+4.7.5 Herramientas de software
+TIPO DE
+PRODUCTO/ REFERENCIA
+LICENCIA
+KPlato
+www.koffi ce.org/kplato
+No lo incluye
+Open Workbench
+www.openworkbench.org
+gantt Project
+www.ganttproject.biz
+De
+escritorio
+TaskJuggler
+Aplica un análisis de riesgos preprogramado
+para asignar recursos a las tareas; las de
+más riesgo tienen más probabilidades
+de obtener los recursos; el valor del riesgo
+se puede añadir a los reportes usando la
+columna de ruta crítica.
+Código abierto
+www.taskjuggler.org
+dotProject
+www.dotproject.net
+No lo incluye
+Project.net
+Permite discutir amenazas de manera
+colaborativa, así como crear formas para
+documentos de problemas y riesgos.
+Web
+www.project.net
+ProjectPier
+www.projectpier.org
+Primavera
+Incluye documentación y administración de
+riesgos; en particular, Primavera PertMaster
+v8 contempla análisis de compromisos
+costo/programación y benefi cios relativos
+a enfoques de mitigación de riesgos; los
+usuarios pueden crear plantillas de funciones de riesgos, así como vistas y menús que
+facilitan su valoración.
+www.primavera.com
+Microsoft Project
+Con conexión a Project Server se pueden
+enumerar los riesgos de un proyecto; evaluar
+su impacto; planear estrategias de emergencia y reducción de riesgos; asociarlos con
+tareas, problemas, documentos y proyectos;
+vincular unos riesgos con otros; hacer que la
+respuesta a los riesgos sea aprobada por un
+jefe, y elegir si se desea que las alertas de
+riesgos sean enviadas por correo electrónico.
+Comercial
+De
+escritorio
+www.offi ce.microsoft.com
+@Risk
+Realiza análisis de riesgos usando simulación Montecarlo en hojas de Excel; ofrece
+interfaz con MS Project.
+www.palisade.com

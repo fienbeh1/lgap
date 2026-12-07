@@ -1,0 +1,33 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Es conveniente destacar de nuevo la distinción entre un intervalo de confianza y un intervalo de predicción. Un intervalo de confianza se refiere a todos los casos con un valor dado
+de X y su valor se calcula por medio de la fórmula (13-10). Un intervalo de predicción se refiere a un caso particular de un valor dado de X y su valor se determina mediante la fórmula
+(13-11). El intervalo de predicción siempre será más ancho debido al 1 adicional debajo del
+radical en la segunda ecuación.
+Autoevaluación 13-6
+Consulte los datos muestrales en la autoevaluación 13-1, donde el propietario de Haverty’s
+Furniture estudió la relación entre las ventas y la cantidad que gastó en publicidad. La información
+de las ventas de los últimos cuatro meses se repite a continuación.
+Gastos publicitarios (en
+Ingresos por ventas
+Mes
+millones de dólares)
+(en millones de dólares)
+Julio
+Agosto
+Septiembre
+Octubre
+La ecuación de regresión calculada fue
+y el error estándar, 0.9487. Las dos variables se reportan en millones de dólares. Determine el intervalo de confianza de 90% para el mes
+común en el cual se gastaron $3 millones en publicidad.
+Yˆ  1.5  2.2X,
+Ejercicios
+31. Consulte el ejercicio 13.
+a) Determine el intervalo de confianza 0.95 para la media pronosticada cuando X  7.
+b) Establezca el intervalo de predicción 0.95 para un individuo proyectado cuando X  7.
+32. Consulte el ejercicio 14.
+a) Determine el intervalo de confianza 0.95 para la media pronosticada cuando X  7.
+b) Encuentre el intervalo de predicción 0.95 para una predicción individual cuando X  7.
+33. Consulte el ejercicio 15.
+a) Determine el intervalo de confianza 0.95, en miles de kilowatts-hora, de la media de todas las
+casas con seis habitaciones.
+b) Encuentre el intervalo de predicción 0.95, en miles de kilowatts-hora, de una casa en particular con seis habitaciones.

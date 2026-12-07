@@ -1,0 +1,81 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Glosario
+Capítulo 15
+Índice de Precios al Consumidor
+Índice reportado mensualmente por el U.S. Department of Labor. Describe el cambio de
+precios de una canasta básica de bienes y servicios del periodo
+base 1982-1984 al presente.
+Índice simple
+Valor en el periodo dado dividido entre el valor
+en el periodo base. En general, el resultado se multiplica por 100
+y se reporta como porcentaje.
+Índice ponderado Los precios en el periodo base y el periodo
+dado se multiplican por cantidades (ponderaciones).
+Variación cíclica
+Aumento y disminución de una serie de tiempo durante periodos mayores de un año.
+Variación episódica
+Variación de naturaleza aleatoria, pero
+que se puede identificar.
+Variación irregular
+Variación de naturaleza aleatoria que se
+observa en una serie de tiempo y que no se repite regularmente.
+Variación residual
+Variación de naturaleza aleatoria que no se
+puede identificar ni predecir.
+Variación estacional
+Patrones de cambio en una serie de tiempo en un año. Estos patrones de cambio se repiten cada año.
+Tendencia secular
+Dirección de largo plazo suavizada de una
+serie de tiempo.
+Capítulo 16
+Autocorrelación
+Los residuos sucesivos en una serie de tiempo están correlacionados.
+Problemas
+1. En la siguiente tabla aparece el ingreso consolidado (miles de millones de dólares) de General
+Electric de 2005 a 2009.
+Ingresos consolidados
+Año
+(miles de millones de dólares)
+a) Determine el índice de 2009, con 2005 como periodo base.
+b) Utilice el periodo 2005 a 2007 como periodo base y encuentre el índice de 2009.
+c) Con 2005 como año base, utilice el método de mínimos cuadrados para encontrar la ecuación
+de tendencia. ¿Cuál es el ingreso consolidado estimado para 2012? ¿Cuál es la tasa de incremento por año?
+2. En la siguiente tabla aparece la tasa de desempleo y la fuerza laboral disponible en tres condados
+en el noroeste de Pennsylvania en junio de 2007 y mayo de 2010.
+Junio 2007
+Mayo 2010
+Fuerza
+Desempleo
+Fuerza
+Desempleo
+Condado
+laboral
+%
+laboral
+%
+Erie
+141 500
+4.8
+141 800
+10.0
+Warren
+22 700
+4.7
+21 300
+8.5
+McKean
+22 200
+4.9
+21 900
+10.8
+a) En junio de 2007, en Estados Unidos el índice nacional de desempleo fue de 4.6%. Calcule,
+para junio de 2007, un índice simple del promedio de desempleo de la región, utilizando el índice nacional de desempleo como base. Interprete el índice simple promedio.
+b) En mayo de 2010, el índice nacional de desempleo de Estados Unidos fue de 9.7%. Calcule,
+para mayo de 2010, el índice simple del promedio de desempleo de la región, utilizando el índice nacional de desempleo como base. Interprete el índice simple promedio.
+c) Utilice los datos de esta región del noroeste de Pennsylvania para elaborar un índice ponderado de desempleo con el método de Laspeyres. Emplee los datos de junio de 2007 como periodo base. Interprete el índice.
+3. Con base en cinco años de datos mensuales (de enero de 2006 a diciembre de 2010), la ecuación
+de tendencia de una compañía pequeña es
+ 3.5  0.7t. El índice estacional de enero es 120,
+y de junio, 90. ¿Cuál es la proyección de las ventas ajustadas por temporada de enero de 2011 y
+junio de 2011?
+Yˆ

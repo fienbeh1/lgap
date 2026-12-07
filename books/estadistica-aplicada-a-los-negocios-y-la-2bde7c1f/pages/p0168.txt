@@ -1,0 +1,42 @@
+Test de práctica
+2. La siguiente información se refiere a los precios de venta, en miles de dólares, de casas que se vendieron en Warren, PA, durante 2010.
+Precio de venta
+(miles de dólares)
+Frecuencia
+120.0 a 150.0
+150.0 a 180.0
+180.0 a 210.0
+210.0 a 240.0
+240.0 a 270.0
+270.0 a 300.0
+300.0 a 330.0
+a) ¿Cuál es el intervalo de clase?
+b) ¿Cuántas casas se vendieron en 2010?
+c) ¿Cuántas casas se vendieron en menos de $210 000?
+d) ¿Cuál es la frecuencia relativa de la clase 210 a 240?
+e) ¿Cuál es el punto medio de la clase 150 a 180?
+f) ¿Entre cuáles dos cantidades está el rango de los precios de venta?
+3. Una muestra de ocho estudiantes universitarios reveló que poseían el siguiente número de discos compactos.
+a) ¿Cuál es el número medio de discos compactos?
+b) ¿Cuál es el número mediano de discos compactos?
+c) ¿Cuál es el cuadragésimo percentil?
+d ) ¿Cuál es el rango del número de discos compactos?
+e) ¿Cuál es la desviación estándar del número de discos compactos?
+4. Un inversionista compró 200 acciones de Blair Company a 36 dólares cada una en julio de 2010, 300 acciones a 40 dólares cada
+una en septiembre de 2010, y 500 acciones a 50 dólares cada una en enero de 2011. ¿Cuál es la media ponderada de este inversionista del precio por acción?
+5. Durante el Súper Tazón 2008 se consumieron 30 millones de libras de comida chatarra. La siguiente gráfica presenta esta información.
+Nueces
+8%
+Palomitas
+13%
+Nachos
+37%
+Pretzels
+14%
+Papas fritas
+28%
+a) ¿Cuál es el nombre que se le da a esta gráfica?
+b) Estime, en millones de libras, la cantidad de papas fritas consumidas durante el juego.
+c) Estime la relación entre las papas fritas y las palomitas. (El doble, la mitad, el triple, ninguna de las anteriores:
+elija una.)
+d ) ¿Qué porcentaje del total comprenden las papas fritas y los nachos?

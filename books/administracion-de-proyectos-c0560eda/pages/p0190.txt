@@ -1,0 +1,60 @@
+166 Administración de proyectos
+Primavera
+www.primavera.com
+La hoja de costos recolecta y totaliza en forma automática elementos
+de costos de contratos, requisiciones, cambios y propuestas ejecutados
+dinámicamente, y organiza presupuestos, fi nanciamientos y compromisos.
+Permite crear la estructura de códigos de costos para ser compartida
+entre proyectos.
+Microsoft Project
+www.offi ce.microsoft.com
+Permite asignar costos por hora, uso, costos fi jos de tareas, horas extra y
+por periodo de calendario de cada recurso. También posibilita el análisis
+de valor devengado (earned value), reportes de fl ujo de caja y otras vistas
+de seguimiento de costos.
+De
+escritorio
+WBS Chart Pro
+www.criticaltools.com
+Permite asignar costos a tareas, pero no los administra.
+OmniPlan
+www.omnigroup.com
+Asigna un costo a cada uno de los recursos por uso o por horas.
+Web
+@task
+www.attask.com
+Permite elaborar presupuestos y administrar costos.
+4.3.6 Ejercicios sugeridos
+1) Elabore el presupuesto de las fases 4, 5 y 6 (aceptación, feria, evaluación y cierre,
+respectivamente) del proyecto de la Feria de nuevos productos. Las tareas de cada
+fase y el esfuerzo que se debe dedicar a cada una se muestran en la siguiente Tabla
+4.10 de costos de tareas.
+Previamente se recomienda:
+a) Estimar el costo por hora de cada uno de los recursos de trabajo que se incluirán
+y llenar la parte correspondiente en la Tabla 4.11 de costos unitarios que aparece más abajo.
+b) Determinar el costo de cada unidad de recurso material que se empleará, o su
+costo por uso, y llenar la parte correspondiente en la Tabla 4.11 de costos unitarios ya referida.
+c) Asignar recursos a cada tarea en la columna de Recursos de la Tabla 4.10 de
+costos de tareas.
+d) Estimar el costo de cada tarea.
+e) Aplicar la técnica de estimación ascendente para totalizar el costo estimado de
+las fases y llenar la columna de Costo en la Tabla 4.10 de costos de tareas.
+ID
+EDT
+TAREAS
+ESFUERZO
+RECURSOS
+COSTO
+Aceptación de proyectos para feria
+4.1
+Recepción de proyectos
+8 h
+4.2
+Revisión y aceptación de proyectos
+20 h
+4.3
+Cobro de cuotas de proyectos aceptados
+12 h
+4.4
+Publicación de lista de proyectos aceptados
+2 h

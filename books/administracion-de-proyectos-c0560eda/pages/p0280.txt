@@ -1,0 +1,39 @@
+256 Administración de proyectos
+1. Cruzar la información de los documentos obtenidos y verifi car su consistencia
+2. Completar la edt, el cronograma y el presupuesto, incluyendo las actividades, tiempos y costos de los planes
+subsidiarios
+3. Decidir sobre la administración del cambio y la administración de la confi guración
+4. Integrar el plan del proyecto
+Tabla 4.34 Pasos para la integración del plan del proyecto
+Si no se cuenta con un proceso defi nido, la administración del cambio la podemos
+resolver mediante la redacción de un procedimiento donde se especifi que quién y con qué
+formato podrá solicitar modifi caciones al proyecto, quién realizará el estudio de impactos y factibilidad de los cambios solicitados, quién y cómo los autorizará, y quién pagará
+el trabajo adicional necesario para volverlos realidad. Es conveniente prever un soporte
+legal al esquema de cambios en el clausulado de los contratos que se fi rmen con el cliente
+y los proveedores.
+En un primer nivel, la administración de la confi guración trata sobre la identifi cación
+de los ítems producidos durante la administración del proyecto, ya sea los documentos
+o los entregables. Esto nos permite tener control sobre las diversas versiones logradas a
+lo largo de este trabajo, que es iterativo por naturaleza. Para ello hay que contar con un
+código de identifi cación de los ítems producidos y aplicarlo cada vez que se genere uno
+de ellos, o una nueva versión del mismo. En un segundo nivel podemos desarrollar una
+matriz de rastreabilidad para saber en todo momento cómo está constituida cierta confi guración de un producto.
+Un ejemplo típico de administración de la confi guración se da en la industria automotriz.
+Las piezas que constituyen un vehículo, defi nido por su marca, submarca y modelo, están
+identifi cadas y especifi cadas en un manual del transporte respectivo. Cada pieza tiene un código identifi cador, y en el manual encontramos gráfi cos de los ensambles y subensambles de
+las piezas formando sistemas. De esta forma, un mecánico que requiera una pieza de repuesto
+para un vehículo concreto puede fácilmente solicitarla sin que haya lugar a confusión.
+4.9.4 Documentos de la integración
+Las principales entradas de la integración están constituidas por los documentos obtenidos
+previamente en el proceso de planifi cación, como son el Enunciado del alcance y la EDT, el
+Cronograma, el Presupuesto y los Planes subsidiarios. Los productos del proceso son los mismos documentos, ya integrados, y el sistema de administración de los cambios al proyecto.
+Enunciado del alcance
+Plan del proyecto
+EDT
+Esquema de
+administración de los
+cambios
+Cronograma
+Presupuesto
+Planes subsidiarios
+Figura 4.31 Documentos del proceso de integración

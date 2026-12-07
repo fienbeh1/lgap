@@ -1,0 +1,41 @@
+Distribución muestral de la media aritmética (x)
+Deberá de entrevistar 4 144 clientes, para estimar la media poblacional de clientes que pagan con
+tarjeta de crédito o débito, con un error de 62%.
+Cálculo del tamaño de muestra cuando se desconoce
+el tamaño de la población (N )
+Cuando el tamaño de una población (N) se desconoce y se supone que esta presenta una distribución normal, la muestra para estimar una media se puede obtener a partir de las relaciones de los
+intervalos de confianza, especificando el nivel de confianza deseado (90%, 95% o 99%) y el error
+de estimación permitido (E).
+Tamaño de muestra para estimar una media poblacional
+n
+Z
+s
+E
+donde:
+n 5 tamaño de la muestra.
+Z 5 el valor Z estandarizado para el nivel de confianza especificado.
+E 5 error de estimación permitido.
+s2 5 varianza poblacional.
+Como ya se indicó, es muy probable que la varianza poblacional no se conozca en la práctica, por
+lo que deberá sustituirse por una varianza muestral (S 2) estimada.
+El Infonavit analiza una serie de quejas sobre la separación entre casa y casa. Esta debe respetarse
+a fin de evitar a los vecinos molestias ocasionadas por el ruido. Sus peritos establecen en esta separación un error máximo (E) de 2 cm, es decir, se permite un espacio de 4 cm entre pared y pared.
+Si el Instituto desea establecer un intervalo de confianza (IC) de 95% para el tamaño promedio de
+separación entre las casas y una muestra piloto revela una desviación estándar (S) de 6 cm, ¿de qué
+tamaño deberá ser la muestra (n) que se seleccione para el estudio?
+EJEMPLO 16
+Datos
+E 5 2 cm
+IC 5 95%
+S 5 6 cm
+Incógnita n 5 ?
+Solución
+n
+Z
+s
+(1.96) (6)
+n
+(2)
+34.574
+E
+La muestra (n) que se tome para este estudio debe ser de aproximadamente 35 casas.

@@ -1,0 +1,72 @@
+Dos modelos tradicionales de oligopolio
+FIGURA 15.3
+Un oligopolio de empresa dominante
+Precio (dólares por galón)
+Precio y costo (dólares por galón)
+O10
+CM
+A
+B
+A
+B
+D
+XD
+IM
+Cantidad (miles de galones por semana)
+Cantidad (miles de galones por semana)
+(a) Diez empresas pequeñas y la demanda del mercado
+(b) Decisión de precio y producción de Gran G
+La curva de demanda de gasolina en una ciudad es D en la
+gráfica (a). Hay 10 pequeñas empresas competitivas que, en
+conjunto, tienen la curva de oferta O10. Además, existe una
+empresa de gran tamaño, llamada Gran G, la cual se ilustra
+en la gráfica (b). Gran G enfrenta la curva de demanda XD,
+resultado de la demanda de mercado D menos la oferta de
+las 10 empresas más pequeñas O10 (lo cual es igual a la
+demanda que éstas no satisfacen). La curva de ingreso marginal de Gran G es IM y su curva de costo marginal es CM.
+Para establecer el nivel de producción que maximice sus utilidades, Gran G iguala el costo marginal con el ingreso marginal. Dicha producción es de 10 000 galones por semana.
+El precio al que Gran G puede vender esta cantidad es de
+3 dólares por galón. Las 10 empresas más pequeñas toman
+este precio y cada una de ellas vende 1 000 galones por
+semana, en el punto A de la gráfica (a).
+animación
+conjunto, se comportan como empresas en competencia
+perfecta. La cantidad de gasolina demandada en toda
+la ciudad a 3 dólares por galón es de 20 000 galones,
+tal como se indica en la gráfica (a). De esta cantidad,
+Gran G vende 10 000 galones y cada una de las 10 empresas más pequeñas vende 1 000 galones.
+Para ver cómo funciona un oligopolio de empresa
+dominante, suponga que 11 empresas son responsables
+de operar las gasolineras de una ciudad. De ellas, la empresa dominante es Gran G. La figura 15.3 muestra el
+mercado de gasolina de esta ciudad. En la gráfica (a),
+la curva de demanda D nos indica la cantidad total de
+gasolina demandada en la ciudad a cada precio. La curva
+de oferta O10 es la curva de oferta de los 10 proveedores
+más pequeños. La gráfica (b) muestra la situación en
+que se encuentra Gran G. Su curva de costo marginal es
+CM. Gran G enfrenta la curva de demanda XD y su
+curva de ingreso marginal es IM. La curva de demanda
+XD muestra el exceso de demanda que las 10 empresas
+más pequeñas no alcanzan a cubrir. Por ejemplo, a un
+precio de 3 dólares por galón, la cantidad demandada es
+de 20 000 galones, la cantidad ofrecida por las 10 empresas más pequeñas es de 10 000 galones y el exceso
+de la cantidad demandada es de 10 000 galones, el cual
+se mide mediante la distancia AB en ambas gráficas.
+Preguntas de repaso ◆
+1 ¿Qué predice el modelo de curva de demanda
+quebrada, y por qué en ocasiones debe hacer una
+predicción que contradice su supuesto básico?
+2 ¿Considera que un mercado con una empresa
+dominante está en equilibrio a largo plazo?
+Explique por qué sí o por qué no.
+Trabaje en el plan de estudio 15.2 y
+obtenga retroalimentación al instante.
+Para maximizar las utilidades, Gran G opera como un
+monopolio. Vende 10 000 galones por semana (cantidad a
+la que su ingreso marginal es igual a su costo marginal)
+a un precio de 3 dólares por galón. Las 10 empresas más
+pequeñas toman el precio de 3 dólares por galón; en
+Los modelos tradicionales de oligopolio no nos
+permiten comprender todos los mercados de este tipo,
+de modo que ahora estudiaremos algunos modelos
+más nuevos basados en la teoría de juegos.

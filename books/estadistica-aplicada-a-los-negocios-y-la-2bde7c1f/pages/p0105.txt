@@ -1,0 +1,61 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+La varianza es no negativa y es cero sólo si todas las observaciones son las mismas.
+DESVIACIÓN ESTÁNDAR Raíz cuadrada de la varianza.
+Varianza de la población
+Las fórmulas de la varianza poblacional y la varianza de la
+muestra son ligeramente diferentes. La varianza de la población se estudia primero. (Recuerde
+que una población es la totalidad de las observaciones estudiadas.) La varianza de la población se determina de la siguiente manera:
+La varianza y la desviación
+estándar se basan en las desviaciones de la media elevadas al cuadrado.
+(3-8)
+2  (X  )2
+N
+2 es la varianza de la población ( es la letra minúscula griega sigma); se lee sigma al
+En esta fórmula:
+cuadrado.
+X
+es el valor de una observación de la población.
+ es la media aritmética de la población.
+N es el número de observaciones de la población.
+Observe el proceso de cálculo de la varianza:
+1.
+Comience por determinar la media.
+2.
+Calcule la diferencia entre cada observación y la media, y eleve al cuadrado dicha diferencia.
+3.
+Sume todas las diferencias elevadas al cuadrado.
+4.
+Divida la suma de las diferencias elevadas al cuadrado entre el número de elementos de
+la población.
+Así, usted podría pensar que la varianza de la población es la media de las diferencias elevadas al cuadrado entre cada valor y la media. En las poblaciones cuyos valores son cercanos
+a la media, la varianza de la población puede ser pequeña. En las poblaciones cuyos valores
+se apartan de la media, la varianza de la población puede ser grande.
+La varianza compensa el inconveniente que presenta el rango al utilizar todos los valores
+de la población, mientras que el rango incluye sólo los valores máximo y mínimo. El problema
+de que
+(X  )  0, se corrige elevando al cuadrado las diferencias, en lugar de emplear
+valores absolutos. Elevar al cuadrado las diferencias siempre dará como resultado valores no
+negativos.
+
+Ejemplo
+El número de multas de tránsito que se aplicaron el año pasado, por mes, en Beaufort County,
+Carolina del Sur, es de 38, 26, 13, 41 y 22. ¿Cuál es la varianza de la población?
+Mes
+Enero
+Febrero
+Marzo
+Abril
+Mayo
+Junio
+Julio
+Agosto
+Septiembre
+Octubre
+Noviembre
+Diciembre
+Multas
+Determine la varianza de la población.
+Solución
+Dado que se trata de estudiar todas las multas que se aplicaron en un año, los datos integran
+una población. Para determinar la varianza de la población, se utiliza la fórmula (3-8). La
+siguiente tabla detalla los cálculos.

@@ -1,0 +1,91 @@
+CAPÍTULO 11 Producción y costos
+Costo marginal
+En la figura 11.4, el costo variable total y el costo total
+aumentan a una tasa decreciente a niveles de producción
+pequeños y después comienzan a aumentar a una tasa
+creciente conforme se incrementa la producción. Para
+comprender estos patrones en los cambios del costo total, necesitamos utilizar el concepto de costo marginal.
+El costo marginal de una empresa es el aumento en el
+costo total como resultado del incremento de la producción en una unidad. El costo marginal se calcula como
+el incremento del costo total dividido entre el aumento
+de la producción. La tabla de la figura 11.5 muestra
+este cálculo. Cuando, por ejemplo, la producción
+aumenta de 10 a 13 camisas, el costo total aumenta
+de 75 a 100 dólares. El cambio en la producción es
+igual a 3 camisas y el cambio en el costo total es igual
+a 25 dólares. El costo marginal de una de esas 3 camisas
+es 25 dólares dividido entre 3, o sea, 8.33 dólares.
+La figura 11.5 representa gráficamente los datos del
+costo marginal de la tabla como la curva de costo marginal, CMg, en color rojo. Esta curva tiene forma de U
+porque cuando Camisas Don Carlos contrata a un segundo trabajador, el costo marginal disminuye, pero
+cuando contrata a un tercero, a un cuarto y a un quinto
+trabajador, el costo marginal aumenta sucesivamente.
+Con producciones pequeñas, el costo marginal disminuye a medida que la producción aumenta a causa
+de las economías resultantes de una mayor especialización y la división del trabajo; sin embargo, conforme
+la producción aumente todavía más, el costo marginal
+terminará por aumentar debido a la ley de los rendimientos decrecientes. Esta ley implica que cada trabajador
+adicional hace una aportación cada vez menor a la producción. Por ello, para obtener una unidad de producción
+adicional, se necesitan todavía más trabajadores. En vista de lo anterior, el costo de la unidad de producción
+adicional (costo marginal) necesariamente aumentará a
+la larga.
+El costo marginal nos indica de qué manera cambia
+el costo total conforme aumenta la producción. El concepto de costo final nos dice cuál es, en promedio, el
+costo de generar una unidad de producto. Veamos
+ahora los costos medios de Camisas Don Carlos.
+Costo medio
+Hay tres costos medios.
+1. Costo fijo medio.
+2. Costo variable medio.
+3. Costo total medio.
+El costo fijo medio (CFM) es el costo fijo total por
+unidad de producción. El costo variable medio (CVM)
+es el costo variable total por unidad de producción.
+El costo total medio (CTM) es el costo total por unidad
+de producción. Los conceptos de costo medio se calculan a partir de los conceptos de costo total como se
+indica a continuación:
+CT  CFT  CVT.
+Se divide cada término del costo total entre la cantidad
+producida, Q, para obtener:
+CT
+Q = CFT
+Q
++ CVT
+,
+Q
+o
+CTM  CFM  CVM.
+La tabla de la figura 11.5 muestra el cálculo del
+costo total medio. Por ejemplo, en el renglón C, la
+producción es de 10 camisas. El costo fijo medio es
+igual a 25 entre 10; es decir, 2.50 dólares; el costo
+variable medio es igual a 50 entre 10; es decir, 5 dólares,
+y el costo total medio es igual a 75 entre 10; es decir,
+7.50 dólares. Observe que el costo total medio es igual
+al costo fijo medio (2.50 dólares) más el costo variable
+medio (5.00 dólares).
+La figura 11.5 muestra las curvas del costo medio.
+La curva de costo fijo medio (CFM) en color verde,
+tiene una pendiente descendente. A medida que la
+producción aumenta, el mismo costo fijo total constante se distribuye entre una producción cada vez
+mayor. La curva de costo total medio (CTM ) en color
+azul, y la de costo variable medio (CVM) en color
+morado, tienen forma de U. La distancia vertical entre
+las curvas del costo total medio y del costo variable
+medio es igual al costo fijo medio, tal como lo indican
+las dos flechas. Esa distancia se acorta conforme la
+producción aumenta, ya que el costo fijo medio
+disminuye con el incremento de la producción.
+Costo marginal y costo medio
+La curva de costo marginal (CMg) se cruza con la
+curva de costo variable medio y la de costo total medio
+en sus puntos mínimos. Es decir, cuando el costo marginal es menor que el costo medio, el costo medio está
+disminuyendo, y cuando el costo marginal excede el
+costo medio, el costo medio está aumentando. Esta
+relación se mantiene tanto para la curva CTM como
+para la curva CVM y es otro ejemplo de la relación
+que vimos en la figura 11.3 para el producto medio y
+el marginal, y en el ejemplo de sus calificaciones promedio y marginal.
+Por qué la curva de costo total medio
+tiene forma de U
+El costo total medio es la suma del costo fijo medio y el
+costo variable medio. Por lo tanto, la forma de la curva

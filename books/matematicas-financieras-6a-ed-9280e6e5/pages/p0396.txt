@@ -1,0 +1,117 @@
+Ejemplo 8.17
+Construya la tabla de capitalización del ejemplo anterior.
+Solución
+Monto al final
+Interés ganado
+Depósito
+hecho al final
+Año
+Cantidad en el
+fondo al inicio
+del año ($)
+en el año ($)
+del año ($)
+del año ($)
+238 206.86
+238 206.86
+238 206.86
+22 867.86
+238 206.86
+499 281.58
+499 281.58
+47 931.03
+238 206.86
+785 419.47
+785 419.47
+75 400.27
+238 206.86
+1 099 026.60
+1 099 026.60
+105 506.55
+238 206.86
+1 442 740.01
+Total
+251 705.71
+1 191 034.30
+La tabla de capitalización se construye de la siguiente forma:
+r El interés ganado al final de un año (columna 3) se obtiene al utilizar la fórmula del
+interés simple, usando como capital la cantidad al inicio del año (columna 2). Por
+ejemplo, el interés ganado al final del segundo año es:
+I
+(238 206.86)(0.096)(1)
+$22 867.86
+r El monto al final de un año (columna 5) es igual a la suma de las columnas 2, 3 y 4.
+Por ejemplo, el monto al final del segundo año es:
++
++
+=
+238 206.86
+22 867.86
+238 206.86
+$499 281.58
+r Los depósitos hechos al final de un año no ganan intereses.
+■
+Ejemplo 8.18
+Salvador desea comprar una impresora multifuncional que cuesta $3000. Como desea
+comprarla de contado, crea un fondo de ahorro con abonos quincenales anticipados de
+$492.76. Si la tasa de interés que gana el fondo es del 10% capitalizable cada quincena,
+yDVÃOUPTEFQÓTJUPTEFCFSÃSFBMJ[BS &MBCPSFMBUBCMBEFDBQJUBMJ[BDJÓO
+Solución
+La respuesta se obtiene al despejar n de la ecuación (7.5):
+(3000)
+0.10
+⎛
+⎞
+⎤
+⎡
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢
+log
++
++
++
+⎡
+⎤
+F i
+A
+i
+(492.76) 1
+0.10
+⎞
++
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+log
+(1
+)
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+n
+=
++
+=
+i
+log(1
+)
+log 1
+0.10
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+n  6 depósitos quincenales
+Amortización y fondos de amortización

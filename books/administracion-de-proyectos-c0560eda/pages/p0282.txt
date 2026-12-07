@@ -1,0 +1,65 @@
+258 Administración de proyectos
+4.9.5 Herramientas de software
+TIPO DE
+PRODUCTO/REFERENCIA
+LICENCIA
+KPlato
+www.koffi ce.org/kplato
+Open Workbench
+No cuentan con facilidades para administrar el proyecto de manera integral, aunque sí refl ejan el impacto
+del cambio en planifi cación de tiempo, costos o
+recursos.
+www.openworkbench.org
+De
+escritorio
+TaskJuggler
+www.taskjuggler.org
+Código abierto
+GANTT Project
+www.ganttproject.biz
+Project.net
+Sistema de administración de documentos con manejo de versiones, auditoría, discusión de amenazas;
+información organizada en tableros (dashboards).
+www.project.net
+ProjectPier
+Control de versiones para administrar revisiones y
+archivos. Permite búsquedas de mensajes, tareas,
+hitos, archivos; ofrece administración a tres niveles:
+administrador, usuario de compañía desarrolladora y
+usuario de compañía cliente.
+Web
+www.projectpier.org
+Primavera
+Facilita la toma de decisiones de los administradores
+del proyecto mediante la información que suministra;
+cuenta con sistema de administración de cambios y
+se pueden refl ejar impactos en costos y cronogramas
+con cualquier modifi cación, identifi car qué contratistas se afectan o qué nuevos equipos o materiales se
+requieren.
+www.primavera.com
+De
+escritorio
+Microsoft Project
+Interrelaciona variables del proyecto de manera
+que al efectuar un cambio en una, las otras se
+reacomodan (tiempo, unidades de recursos, costos,
+dependencias entre tareas, información de resultados
+reales de avance del proyecto, etc.); cuenta con varias
+opciones de reportes y gráfi cos para la toma de
+decisiones; ofrece algunas facilidades para control de
+versiones (líneas base), no así para administración
+de documentos.
+www.offi ce.microsoft.com
+Comercial
+@task
+Permite la integración con productos como Oracle
+Financial, SAP y Peoplesoft; ofrece facilidades de
+tableros de control, colaboración en web, manejo
+de documentos, y administración de helpdesk y de
+problemas.
+www.attask.com
+Web
+Ofrece biblioteca de documentos y su visualización
+rápida, seguimiento de problemas, personalización
+de plantillas de problemas por proyectos, creación de
+vistas, control de accesos y trabajo colaborativo.

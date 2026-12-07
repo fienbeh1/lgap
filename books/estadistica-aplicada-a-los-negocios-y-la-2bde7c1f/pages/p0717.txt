@@ -1,0 +1,72 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Las otras diferencias se ordenan de manera similar. Hay tres participantes que calificaron
+la diferencia entre los sabores con 8. Es decir, Jones, Badenhop y Sundar tuvieron una
+diferencia de 8 entre la calificación del sabor a especias y la del sabor actual. Para resolver este problema, promedie estas clasificaciones y anote la clasificación promedio de
+cada uno. Esta situación comprende las clasificaciones de 5, 6 y 7, de modo que a los tres
+participantes se les asigna la clasificación de 6. Es la misma situación de los participantes
+con una diferencia de 9. Las clasificaciones comprendidas son 8, 9 y 10, de manera que
+a estos participantes se les asigna una clasificación de 9.
+TABLA 18-3 Calificación de los sabores actual y de especias
+(1)
+(2)
+(3)
+(4)
+(5)
+(6)
+(7)
+Calificación del
+Calificación
+Diferencia entre
+Diferencia
+Rango con signo
+Participante
+sabor a especias
+actual
+calificaciones
+absoluta
+Rango
+R
+R
+Arquette
+Jones
+8
+Fish
+Wagner
+Badenhop
+Hall
+*
+*
+*
+*
+Fowler
+Virost
+10
+Garcia
+Sundar
+Miller
+Peterson
+Boggart
+9
+Hein
+7
+Whitten
+Total
+5.
+A cada clasificación asignada en la columna 6 se le da el mismo signo que tenía en la diferencia original, y los resultados se reportan en la columna 7. Por ejemplo, el segundo participante tiene una diferencia de 8 y un rango de 6. Este valor se coloca en la sección R
+de la columna 7.
+6.
+Se obtienen los totales de las columnas R y R. La suma de los rangos positivos es 75,
+y la suma de los rangos negativos es 30. La menor de las dos sumas de los rangos se utiliza como el estadístico de prueba y se conoce como T.
+En el apéndice B.7 aparecen los valores críticos de la prueba de rangos con signo de Wilcoxon.
+Una parte de esa tabla se muestra en la siguiente página. La fila se utiliza para pruebas de
+una cola, y la fila 2	, para pruebas de dos colas. En este caso desea demostrar que a los clientes les gusta más el sabor a especias, que es una prueba de una cola, por lo que seleccione
+la fila . Elija el nivel de significancia 0.05 y vaya hasta la columna con el encabezado 0.05.
+Baje por la columna hasta la fila donde n es 14. (Recuerde que una persona calificó igual a
+ambos sabores y fue eliminada del estudio; entonces, el tamaño útil de la muestra es 14.) El
+valor en la intersección es 25, por lo que el valor crítico es 25. La regla de decisión es rechazar la hipótesis nula si el menor de los totales de los rangos es 25 o menor. El valor que se
+obtuvo del apéndice B.7 es el valor mayor en la región de rechazo. En otras palabras, la regla
+de decisión es rechazar H0 si la menor de las dos sumas de los rangos es 25 o menor. En este
+caso, la suma menor del rango es 30; en consecuencia, la decisión es no rechazar la hipótesis
+nula. No es posible concluir que hay una diferencia entre las calificaciones del sabor actual y
+el sabor a especias. El señor Frick no demostró que los clientes prefieran el nuevo sabor. Es
+probable que continúe con el sabor actual y no cambie al sabor a especias.

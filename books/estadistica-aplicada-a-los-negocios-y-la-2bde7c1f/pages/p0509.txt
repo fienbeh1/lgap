@@ -1,0 +1,29 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Identificamos el valor de la pendiente como b. Así que la pendiente “b” calculada se basa
+en una muestra y es una estimación de la pendiente de la población, identificada como “	”.
+La hipótesis nula es que la pendiente de la ecuación de regresión de la población es cero. Si
+éste es el caso, la recta de regresión es horizontal y no existe relación entra la variable independiente, X, y la variable dependiente, Y. En otras palabras, el valor de la variable dependiente es el mismo para cualquier valor de la variable independiente, y no nos ayuda para calcular
+el valor de la variable dependiente.
+¿Qué ocurre si se rechaza la hipótesis nula? Si ella se rechaza y se acepta la hipótesis
+alternativa, se deduce que la pendiente de la recta de regresión de la población no es igual a
+cero. Esto es, conocer el valor de la variable independiente permite realizar una mejor estimación de la variable dependiente. Para decirlo de otra forma, existe una relación significativa
+entre ambas variables.
+Antes de probar la hipótesis, utilizamos un software estadístico para determinar los estadísticos de regresión necesarios. Seguimos utilizando los datos de Copier Sales of America de
+la tabla 13-2 y Excel para realizar los cálculos. La hoja de cálculo siguiente muestra tres tablas
+a la derecha de los datos de la muestra.
+1.
+Comenzando en la parte de arriba, están las Regression Statistics (Estadísticos de regresión). Usaremos esta información más adelante en este capítulo, pero note que el valor
+“Multiple R” es familiar. Es 0.759, que es el coeficiente de correlación calculado en la sección 13-2 utilizando la fórmula (13-1).
+2.
+En seguida está la tabla ANOVA. Es una herramienta útil para resumir la información de
+regresión. Nos referiremos a ella más adelante en este capítulo, y la usaremos ampliamente en el siguiente cuando estudiemos la regresión múltiple.
+3.
+Abajo, resaltada en azul, se encuentra la información necesaria para efectuar nuestra
+prueba de hipótesis con respecto a la pendiente de la recta. Incluye el valor de la pendiente, que es 1.18421, y la intersección, que es 18.9474. (Note que estos valores de la pendiente y la intersección son ligeramente distintos a los calculados en las páginas 478 y
+479. Estas pequeñas diferencias se deben al redondeo.) En la columna a la derecha del
+coeficiente de regresión está una columna etiquetada “Standard Error” (“Error estándar”).
+Este valor es similar al error estándar de la media. Recuerde que el error estándar de la
+media reporta la variación entre las medias muestrales. En forma similar, estos errores
+estándares reportan la posible variación de los valores de la pendiente y de la intersección. El error estándar del coeficiente de la pendiente es 0.35914.
+Para probar la hipótesis nula, utilizamos la distribución t con (n – 2 grados de libertad) y la
+siguiente fórmula:

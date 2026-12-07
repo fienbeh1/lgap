@@ -1,0 +1,14 @@
+Medidas de tendencia central y de posición
+F
+Figura 2.5
+Seleccionar el rango (se muestra en la figura 2.6).
+F
+Figura 2.6
+En la figura 2.5 se muestra que cada dato u observación se coloca en una celda, para posteriormente calcular la media muestral con la función ubicada en la celda E10, la cual se define como:
+5PROMEDIO (B7:B31).
+Otra forma de calcular la media aritmética es seleccionar la celda en la que se desea obtener
+el resultado, y escribir lo siguiente en la barra de fórmulas:
+5 PROMEDIO (conjunto de celdas que contienen los datos)
+Para mostrar un ejemplo del cálculo de la media aritmética en el que se utilizan dos o más columnas de la hoja de cálculo, se tiene una muestra de la estatura de 20 estudiantes universitarios del
+grupo SB14.17/O.UAM-X.
+EJEMPLO 5

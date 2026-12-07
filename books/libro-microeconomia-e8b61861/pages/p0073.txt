@@ -1,0 +1,41 @@
+(P0= 10) y la cantidad demandada inicial es (Q0= 20),
+luego el precio disminuye a(P1= 5) y la nueva
+1.14.7 Cálculo de la elasticidad de la
+cantidad demandada es (Q1= 30).
+demanda con respecto al precio
+Cuando se conoce la variación
+porcentual de la cantidad demandada
+(2.4%) y la variación porcentual del
+precio (3%) entonces se divide ambos
+valores para conocer la elasticidad
+demanda precio.
+Solución matemática:
+∆𝑄𝑄
+𝑄𝑄0
+∆𝑃𝑃
+𝑃𝑃0
+𝑒𝑒𝑝𝑝 = -
+𝑒𝑒𝑝𝑝 =
+𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉ó𝑛𝑛 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝 𝑑𝑑𝑑𝑑 𝑙𝑙𝑙𝑙 𝑐𝑐𝑐𝑐𝑐𝑐𝑡𝑡𝑖𝑖𝑖𝑖𝑖𝑖𝑖𝑖 𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑𝑑
+𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉𝑉ó𝑛𝑛 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝 𝑑𝑑𝑑𝑑𝑑𝑑 𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝𝑝
+= -1
+𝑒𝑒𝑝𝑝 = −
+𝑒𝑒𝑝𝑝 =
+2.4%
+3% = 0.8
+𝒆𝒆𝒑𝒑 = | 1 |
+Interpretación: Por cada 1%
+Interpretación: Por cada 1%
+del incremento del precio, la cantidad
+de disminución en el precio, la cantidad
+demandada se reduce en 0.8%.
+demandada tan solo se incrementa en
+1%.
+Cuando se conoce la variación
+nominal de la cantidad demandada y la
+variación
+nominal
+de
+los
+precios,
+entonces se utiliza la siguiente fórmula:

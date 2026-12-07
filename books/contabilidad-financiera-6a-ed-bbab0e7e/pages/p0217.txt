@@ -1,0 +1,40 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+Sistema perpetuo
+El sistema de registro perpetuo mantiene un saldo actualizado de la cantidad de mercancías en existencia y del costo de las mercancías vendidas. Cuando se compra mercancía aumenta la cuenta de inventario de mercancías ; cuando se vende, esta disminuye y se registra el costo de la mercancía vendida.
+En cualquier momento puede conocerse la cantidad de mercancías en existencia y el costo total de las
+ventas del periodo, por ello se le nombra perpetuo. En este sistema no se utilizan las cuentas de compras, fl etes sobre compras, devoluciones y bonifi caciones sobre compras o descuentos sobre compras.
+Cualquier operación que represente cargos o abonos a estas cuentas se registrará directamente en la
+cuenta inventario de mercancías .
+Sistema periódico
+El sistema de registro periódico no mantiene un saldo actualizado de las mercancías en existencia.
+Siempre que se compran mercancías para revenderse se hace un cargo a la cuenta compras . Las cuentas devoluciones y bonifi caciones sobre compras, descuentos sobre compras y fl etes sobre compras se
+utilizan para devoluciones, descuentos recibidos por pronto pago y cargos de fl etes en que se incurre
+al transportar mercancías. Como consecuencia de lo anterior, es necesario hacer un conteo físico para
+determinar las existencias de mercancías al fi nalizar el periodo. Cuando se aplica el sistema periódico
+no se registra el costo de la mercancía vendida cada vez que se efectúa una venta, sino hasta el fi n del
+periodo.
+Costo de la mercancía vendida y utilidad bruta
+En el estado de resultados de una empresa comercial se incluye una sección para explicar la determinación del costo de la mercancía vendida. Este costo se rebaja de las ventas netas para obtener la utilidad
+bruta, a la cual se le restan los otros gastos del periodo para determinar la utilidad neta. Para calcular
+el costo de la mercancía vendida se utiliza la cuenta compras y cuentas afi nes , así como los inventarios
+inicial y fi nal. En el sistema perpetuo esto no es necesario debido a que el saldo del costo de ventas ya
+se tiene.
+La fórmula para determinar el costo de la mercancía vendida es:
+Inventario inicial
++ Compras brutas
++ Fletes sobre compras
+– Descuento sobre compras
+– Devoluciones y bonifi caciones sobre compras
+= Costo de las mercancías disponibles
+– Inventario fi nal
+= Costo de ventas
+Compras y cuentas afi nes
+Compras
+Una empresa comercial compra artículos para revenderlos, el costo de la mercancía adquirida se lleva a
+una cuenta llamada compras cuando se trata de un sistema periódico, y si se utiliza un sistema perpetuo ,
+esta es reemplazada por la cuenta inventario . Al momento de vender, las compras se convertirán en un
+gasto aun cuando se les denominará y clasifi cará como la cuenta costo de ventas , que aparecerá en el
+estado de resultados y se cierra al término del periodo contra la cuenta pérdidas y ganancias .
+La cuenta compras solo se usa para registrar las adquisiciones de artículos destinados a ser vendidos dentro de las operaciones normales de la empresa, cuando se compran artículos que se utilizarán en
+la operación del negocio, el cargo debe hacerse a una cuenta de activo. Por ejemplo, cuando se compran
+materiales de ofi cina se hace un cargo a la cuenta materiales de ofi cina ; cuando la compra es de mercan-

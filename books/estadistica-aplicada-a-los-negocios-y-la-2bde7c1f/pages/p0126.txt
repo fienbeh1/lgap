@@ -1,0 +1,112 @@
+Respuestas a las autoevaluaciones
+3-4
+a)
+d) Hay más variación en la oficina de Pittsburgh, ya que
+la desviación estándar es mayor. La media también es
+mayor en la oficina de Pittsburgh.
+3-8
+2.33, que se calcula de la siguiente manera:
+Frecuencia
+X =
+∑X
+n
+Moda
+Mediana
+Media
+X
+X-X
+(X-X)²
+Venta semanal
+b) Con sesgo positivo, ya que la media es el promedio
+más grande y la moda es el más pequeño.
+3-5
+1. a) Alrededor de 9.9%, que se obtiene con la raíz
+√1.458602236, entonces 1.099 – 1.00 = .099
+b) Alrededor de 10.095%
+c) Mayor que, porque 10.095 > 9.9
+2. 8.63%, que se determina mediante la operación
+z(x-Xx)z
+120 520
+s²
+23 000
+1 = 1.0863 - 1
+n-1
+3-6
+a) 22 000 libras, que se determina restando
+7-1
+112-90
+= 2.33
+b) X =
+= 103 miles de libras
+s = √2.33 = 1.53
+14.15 - 14.00
+c)
+X
+IX − XI
+Desviación absoluta
+3-9
+a)
+k =
+.10
+= 1.5
+-8|
+0|
+k =
+13.85-14.0
+= -1.5
++2|
+.10
++7|
++1|
++2|
+= 1 − .44 = .56
+(1.5)²
+|6+
+|-13|
+b)
+13.8 y 14.2
+3-10 a)
+Distribución de frecuencias.
+Total 42
+b)
+f
+M
+fM
+(M −X)
+f(M − X)²
+-8.2
+67.24
+DM =
+= 5.25 miles de libras
+-4.2
+70.56
+-0.2
+0.40
+3-7
+a)
+μ =
+$16 900
+= $3 380
+3.8
+43.32
+7.8
+121.68
+303.20
+(3 536 – 3 380)²
++·+
+(3 622 – 3 380)²
+b)
+(156)² + (−207)² + (68)²
+∑fM
+$244
+X =
+= $12.20
+M
++(-259)² + (242)²
+303.20
+c) S =
+= $3.99
+20 - 1
+197 454
+= 39 490.8
+c) σ = √39 490.8 = 198.72

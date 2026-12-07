@@ -1,0 +1,68 @@
+XII
+Capítulo 4
+CARACTERISTICAS DE LOS DATOS: MEDIDAS DE RESUMEN
+4.1
+Introducción
+4.2
+Propiedaes de los datos
+4.3
+Medidas de posición
+Medidas de dispersión
+4.5
+Forma .
+4.6
+Obtención de medidas de resumen descriptivas a partir
+de datos agrupados
+4.7
+Interpretaciones gráficas de las medidas descriptivas con
+datos agrupados
+4.8
+Medidas descriptivas: Un repaso y el papel de la computadora
+Capítulo 5
+5.1
+Introducción
+5.2
+Probabilidad objetiva
+5.3
+Conceptos de probabilidad básica .
+5.4
+Probabilidad simple (marginal)
+5.5
+Probabilidad conjunta
+5.6
+Regla de adición
+5.7
+Probabilidad condicional
+5.8
+Regla de multiplicación
+5.9
+La técnica de respuesta aleatorizada: Una aplicación de la
+probabilidad condicional
+5.10 Teoremas de Bayes
+5.11 Reglas de conteo
+5.12 Resumen
+Capítulo 6
+6.1
+Introducción
+6.2
+Esperanza matemática
+6.3
+Distribuciones discretas
+6.4
+Distribuciones uniformes
+6.5
+Distribución binominal
+6.6
+Distribución hipergeométrica
+6.7
+Distribución de Poisson
+6.8
+Funciones de densidad de probabilidad continua
+6.9
+Distribución normal
+6.10 La distribución normal como aproximación a varias distribuciones
+de probabilidad discretas
+6.11 La distribución normal como.aproximación a varias distribuciones
+de probabilidad discretas: Uso de la corrección para el ajuste por
+continuidad.
+6.12.Resumen.

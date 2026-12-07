@@ -1,0 +1,47 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Es importante tomar en cuenta los pasos siguientes al elaborar los intervalos de clase:
+a) Cuando el valor de ti no es un número entero, se puede usar la fracción (redondear a décimas), o bien, redondear el inmediato superior.
+b) Se recomienda que los intervalos de clase no sean muy grandes, al grado que encubra la
+forma de la distribución, ni tan pequeños que no contribuyan a facilitar los cálculos (mínimo cuatro máximo 20).
+c) La diferencia entre el dato mayor y el menor del conjunto que se analiza recibe el nombre
+de rango o amplitud (P2).
+d) Cuando el investigador o estudiante o profesionista decidan utilizar intervalos de clase con
+amplitudes desiguales, deberá considerarse que los cálculos serán más laboriosos, al no
+poder aplicar los métodos simplificados que son los empleados en este libro.
+e) Al conocer el número de intervalos (k) y su tamaño (ti ), el siguiente paso consiste en fijar
+el límite inferior (lInf ) del primer intervalo de clase, el cual puede ser un valor igual o ligeramente menor que el dato con el valor mínimo del conjunto de datos.
+f ) Se pueden construir dos tipos de intervalos de clase: no exactos (ficticios) o exactos (reales).
+Para el caso de los intervalos no exactos, la construcción del límite inferior y superior no
+considera el error mínimo y máximo permitido del dato.
+En los intervalos exactos, la elaboración del límite inferior y superior debe tomar en cuenta el
+error mínimo y máximo permitido del dato. Cuando la amplitud de la serie de datos es pequeña,
+se tendrán longitudes del intervalo de clase menores a la unidad, por lo que el error mínimo y
+máximo permitido es de ± 0.05, es decir se le resta 0.05 al límite inferior y se le suma 0.05 al límite
+superior, como se muestra en el cuadro 1.29.
+C
+Cuadro 1.29
+EJEMPLO 15
+Intervalos de clase no exactos
+Intervalos de clase exactos
+4.2-4.8
+4.15-4.85
+4.9-5.5
+4.85-5.55
+5.6-6.2
+5.55-6.25
+Longitud del intervalo de clase 5 0.7 de unidad.
+Para construir los intervalos de clase no exactos (ficticios) con longitud menor a la unidad, en
+el ejercicio anterior puede observarse que al límite inferior se le sumó la longitud menos una décima (ti – 0.1).
+lsup 5 linf + (ti – 0.1)
+lsup 5 4.2 + (0.7 – 0.1)
+(1.13)
+lsup 5 4.8
+Como el límite superior del primer intervalo es 4.8 y el límite inferior del segundo intervalo de
+clase es 4.9, entonces hay un salto o interrupción de 0.1. Como ya se mencionó, al límite inferior
+del segundo intervalo de clase que inicia en 4.9, se le debe sumar (0.7 – 0.1 5 0.6) para encontrar
+el valor del límite superior de este intervalo; se procede de esta misma manera, para encontrar los
+intervalos de clase siguientes.
+En los casos en que la longitud del intervalo de clase (exactos) sean mayores que la unidad, el
+error mínimo y máximo permitido del dato es ± 0.5; es decir, se le resta 0.5 al límite inferior y se le
+suma 0.5 al límite superior. Siendo la longitud del intervalo de clase de cinco unidades (cuadro
+1.30), se obtendría:

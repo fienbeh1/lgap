@@ -1,0 +1,145 @@
+Solución
+Al dar un pago inmediato de $1874.70 seguida de 11 pagos mensuales por la misma
+cantidad, el problema se considera como una anualidad anticipada formada por
+12 pagos mensuales.
+La tasa de interés se obtiene utilizando el método de prueba y error visto en la
+sección anterior, o bien, utilizando una calculadora científica, una calculadora gráfica
+o una computadora que tenga una hoja de cálculo como Excel.
+Al sustituir los datos en la ecuación (7.6) se tiene:
+=
+−
++
+⎡
+⎤
+−
+i
+i
+i
+17 600
+1874.70
+(1
+)
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+=
+−
++
+⎡
+⎤
+i
+i
+i
+9.388168774
+(1
+)
+(1
+)
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+Suponiendo una tasa de interés del 5% mensual, entonces,
+9.388168774
+(1
+0.05)
+0.05
+(1
+0.05)
+?
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+z
+9.388168774
+9.306414218
+La diferencia entre ambos valores es pequeña; por lo tanto, la tasa de interés es un
+valor cercano al 5%. Suponiendo que la tasa es del 4.5% mensual, entonces,
+9.388168774
+(1
+0.045)
+0.045
+(1
+0.045)
+?
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+z
+9.388168774
+9.528916916
+Para
+saber
+más
+P
+s
+m
+El resultado anterior muestra que la tasa de interés está entre 4.5% y 5% mensual.
+Si se utiliza el valor 4.8%,
+Visite la siguiente
+página de Internet
+para ver un video
+sobre las anualidades:
+r https://www.
+9.388168774
+(1
+0.048)
+0.048
+(1
+0.048)
+?
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+z
+9.388168774
+9.394356657
+Debido a que la diferencia entre ambos valores es muy pequeña, se puede considerar que la tasa de interés es del 4.8% mensual, lo cual corresponde al 57.6% anual.
+Al utilizar una calculadora científica, el valor que se obtiene es 4.81396936%
+mensual.
+■
+youtube.com/
+watch?v
+9DwiF8Q02EI
+En la página http://
+www.calkoo.com/?
+lang6&page5
+podrá encontrar
+una calculadora de
+anualidades.
+Uso de la calculadora financiera HP 17bII
+La solución de problemas de anualidades anticipadas es muy semejante a la de los
+problemas de anualidades vencidas. La única diferencia es que, estando posicionado
+en el menú secundario del menú VDT, se presiona la tecla debajo del elemento INIC
+(Inicial) para que la calculadora pase a modo de anualidad anticipada.
+Anualidades vencidas, anticipadas y diferidas

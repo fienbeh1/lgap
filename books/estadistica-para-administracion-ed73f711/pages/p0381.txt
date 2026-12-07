@@ -1,0 +1,36 @@
+Estimación mediante la línea recta de regresión
+Por tanto, para analizar la relación lineal entre dos variables es necesario utilizar la ecuación
+de la línea recta:
+y 5 a 1 bx
+(9.2)
+donde:
+a 5 ordenada al origen o punto de intersección con el eje y, si x 5 0.
+b 5 pendiente de la recta.
+x 5 variable independiente.
+y 5 variable dependiente.
+Cuando la pendiente es positiva se presenta un incremento; es decir, a un valor determinado
+de x se tiene un valor en y en la misma proporción.
+El incremento dependerá del valor de la pendiente (b). Así, si la relación es directa, b tiene un
+valor positivo, pero cuando el valor de la pendiente es negativo, entonces se tiene que a cada valor
+de x le corresponde un valor en y disminuido en función del valor de la pendiente, por lo que la relación es inversa. Tanto la ordenada al origen (a) como la pendiente (b) son constantes numéricas.
+Cuando se quiere conocer el valor de la ordenada al origen en forma gráfica, deberá localizarse el punto en que la línea recta cruza con el eje y. Por tanto, la pendiente se calcula a partir de la
+siguiente expresión:
+y
+y
+x
+x
+b
+y
+x
+(9.3)
+Por ejemplo, al seleccionar dos puntos de una gráfica, cuyas coordenadas son (x1, y1 ) y (x2, y2),
+y sustituirlos en la ecuación (9.3), se conocerá el valor de la pendiente de la línea y su signo correspondiente.
+Cuando se conoce la ordenada al origen y la pendiente, se puede encontrar la expresión matemática que describe esa línea recta (cuadro 9.6).
+C
+Cuadro 9.6 Datos para encontrar la ecuación de la
+línea recta
+Variable independiente (x)
+Variable dependiente (y)
+y
+x
+F Figura 9.8 Línea recta con pendiente positiva.

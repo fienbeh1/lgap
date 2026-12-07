@@ -1,0 +1,92 @@
+La tabla de capitalización es la siguiente:
+Monto al
+final de la
+quincena ($)
+Interés
+ganado en la
+Cantidad en el
+fondo al inicio de
+Quincena
+Depósito hecho
+al inicio de la
+quincena ($)
+la quincena ($)
+quincena ($)
+492.76
+492.76
+2.05
+494.81
+492.76
+987.57
+4.12
+991.69
+492.76
+1484.45
+6.19
+1490.64
+492.76
+1983.40
+8.26
+1991.66
+492.76
+2484.42
+10.35
+2494.77
+492.76
+2987.53
+12.45
+2999.98
+Total
+2956.56
+43.42
+Observe que:
+r El interés ganado en la quincena (columna 4) se obtiene al usar la fórmula del interés simple, donde el capital es la cantidad que se tiene en el fondo al inicio de la
+quincena (columna 3).
+r
+El monto al final de la quincena (columna 5) se obtiene al sumar las columnas 3 y 4.
+r La cantidad que se tiene en el fondo al inicio de una quincena (columna 3) es
+igual al monto al final de la quincena anterior más el depósito hecho al inicio de
+la quincena.
+■
+Ejemplo 8.19
+Eduardo desea comprar un automóvil a crédito por el cual le piden un enganche
+de $48 000. Como no tiene el dinero requerido, planea depositar una cantidad cada
+quincena vencida en un fondo de ahorro hasta lograr la cantidad requerida. La cuenUBQBHBFMDBQJUBMJ[BCMFDBEBRVJODFOBy$VÃOUPEFCFSÃEFQPTJUBSTJEFTFBEBSFM
+enganche dentro de 10 meses y se estima que la inflación promedio de la industria
+BVUPNPUSJ[TFSÃEFMNFOTVBM
+Solución
+La inflación hace que el enganche dentro de 10 meses sea mayor al requerido en este
+momento. Por lo tanto, el enganche necesario al cabo de 10 meses será:
+Enganche =
++
+=
+48 000(1
+0.01)
+$53 021.86
+El depósito quincenal para lograr el enganche deberá ser:
+(53 021.86)
+0.08
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+■
+A
+$2568.12
+=
+0.08
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+Ejemplo 8.20
+Norma desea tomar unas vacaciones dentro de un año. Por tal motivo, crea un fondo
+vacacional mediante depósitos bimestrales vencidos de $5000. Mediante la elaboración
+Matemáticas financieras

@@ -1,0 +1,22 @@
+Figura 6.23
+Ejercicios
+Utilizando la hoja de cálculo Excel, resuelva los siguientes ejercicios.
+1. Calcule la tasa efectiva que se obtiene al prestar a una tasa de interés del 17.78%
+capitalizable cada semana.
+2. ¿Cuál es la tasa nominal convertible trimestralmente cuya tasa efectiva es
+28.10392% anual?
+6.4 Ecuaciones de valor
+Hay ocasiones en que un deudor desea reemplazar un conjunto de deudas, previamente contraídas con un determinado acreedor, por otro conjunto que le sea equivalente, pero con otras cantidades y fechas de vencimiento.
+Para lograr lo anterior es necesario plantear una ecuación de valores equivalentes o, simplemente, ecuación de valor. Una ecuación de valor es una igualdad que establece que la suma de los valores de un conjunto de deudas es igual a la suma de
+los valores de un conjunto de deudas propuesto para reemplazar al conjunto original,
+una vez que sus valores de vencimiento han sido trasladados a una fecha común, llamada fecha focal, o fecha de valuación. La fecha focal, elegida de manera arbitraria,
+permite plantear la ecuación de valor.
+La ecuación de valor se basa en el hecho de que el dinero tiene un valor que depende del tiempo. El valor futuro de una cantidad invertida o prestada es mayor que
+su valor presente debido a los intereses que gana. Inversamente, el valor presente de
+una cantidad de dinero es menor que su valor futuro debido al descuento racional
+que sufre. Por tal motivo, dos o más cantidades de dinero no se pueden sumar mientras no se
+hayan trasladado todas a una fecha de comparación, llamada fecha focal.
+Las ecuaciones de valor son una de las técnicas más útiles de la matemática financiera, ya que permiten resolver diversos tipos de problemas financieros. Asimismo, son
+la base para el estudio de los diferentes tipos de anualidades que existen, las cuales
+serán analizadas en los siguientes capítulos.
+Matemáticas financieras

@@ -1,0 +1,159 @@
+Ejercicios del capítulo
+a) Organice los datos en una distribución de frecuencias utilizando $100 como intervalo de clase
+y $0 como punto de partida.
+b) Elabore un polígono de frecuencias acumulativas.
+c) El banco considera a cualquier estudiante con un saldo final de $400 o más como cliente preferido. Calcule el porcentaje de clientes preferidos.
+d) El banco hace un cargo por servicio de 10% a los saldos finales más bajos. ¿Qué cantidad
+recomendaría como punto límite entre los que pagan un cargo por servicio y los que no lo
+hacen?
+41. Los residentes de Carolina del Sur ganaron un total de 69.5 mil millones de dólares por concepto
+de ingreso bruto ajustado. Setenta y tres por ciento del total correspondía a sueldos y salarios;
+11% a dividendos, intereses y utilidades sobre capital; 8% a fondos para el retiro y pensiones sujetas a impuestos; 3% a pensiones de ingresos por negocio; 2% a seguridad social, y 3% a otras fuentes. Genere una gráfica de pastel que describa el desglose del ingreso bruto ajustado. Redacte un
+párrafo que resuma la información.
+42. Un estudio reciente de tecnologías domésticas informó el número de horas de uso semanal de las
+computadoras personales en una muestra de 60 personas. Se excluyeron del estudio personas
+que laboraban fuera del hogar y empleaban la computadora como parte de su trabajo.
+9.3
+5.3
+6.3
+8.8
+6.5
+0.6
+5.2
+6.6
+9.3
+4.3
+6.3
+2.1
+2.7
+0.4
+3.7
+3.3
+1.1
+2.7
+6.7
+6.5
+4.3
+9.7
+7.7
+5.2
+1.7
+8.5
+4.2
+5.5
+5.1
+5.6
+5.4
+4.8
+2.1
+10.1
+1.3
+5.6
+2.4
+2.4
+4.7
+1.7
+2.0
+6.7
+1.1
+6.7
+2.2
+2.6
+9.8
+6.4
+4.9
+5.2
+4.5
+9.3
+7.9
+4.6
+4.3
+4.5
+9.2
+8.5
+6.0
+8.1
+a) Organice los datos en una distribución de frecuencias. ¿Cuántas clases sugeriría? ¿Qué valor
+sugeriría para un intervalo de clase?
+b) Elabore un histograma. Interprete el resultado que obtuvo.
+43. Merrill Lynch concluyó un estudio relacionado con el tamaño de las carteras de inversión en línea
+(acciones, bonos, fondos mutuos y certificados de depósito) en una muestra de clientes del grupo
+de 40 a 50 años de edad. A continuación aparece el valor de las inversiones en miles de dólares
+de los 70 participantes.
+$669.9
+$ 7.5
+$ 77.2
+$ 7.5
+$125.7
+$516.9
+$ 219.9
+$645.2
+301.9
+235.4
+716.4
+145.3
+26.6
+187.2
+315.5
+89.2
+136.4
+616.9
+440.6
+408.2
+34.4
+296.1
+185.4
+526.3
+380.7
+3.3
+363.2
+51.9
+52.2
+107.5
+82.9
+63.0
+228.6
+308.7
+126.7
+430.3
+82.0
+227.0
+321.1
+403.4
+39.5
+124.3
+118.1
+23.9
+352.8
+156.7
+276.3
+23.5
+31.3
+301.2
+35.7
+154.9
+174.3
+100.6
+236.7
+171.9
+221.1
+43.4
+212.3
+243.3
+315.4
+5.9
+1 002.2
+171.7
+295.7
+437.0
+87.8
+302.1
+268.1
+899.5
+a) Organice los datos en una distribución de frecuencias. ¿Cuántas clases sugeriría? ¿Qué valor
+propondría para un intervalo de clase?
+b) Diseñe un histograma. Interprete el resultado que obtuvo.
+44. Un total de 5.9% del público que veía la televisión durante las horas de mayor audiencia se concentraba en programas de la ABC; 7.6%, de la CBS; 5.5%, de Fox; 6.0%, de la NBC; 2.0%, de
+Warner Brothers, y 2.2%, de UPN. Un total de 70.8% de la audiencia veía programas de otras
+cadenas televisivas de cable, como CNN y ESPN. El siguiente sitio web contiene información
+reciente sobre la audiencia televisiva: http://tv.zap2it.com/news/ratings. Diseñe una gráfica de pastel o de barras para describir esta información. Redacte un párrafo que resuma sus hallazgos.

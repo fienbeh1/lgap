@@ -1,0 +1,49 @@
+14.3 Evaluación de una ecuación de regresión múltiple
+Estas operaciones se repiten con las otras 19 observaciones y se suman todas las 20 diferencias al cuadrado; el total será la suma de los cuadrados del error o residuo de la tabla
+ANOVA. Utilizando esta información, podemos calcular el error estándar de estimación múltiple como:
+(14-2)
+sY.123...k  B
+n  (k  1)  B
+©(Y  Yˆ )2
+SSR
+n  (k  1)
+donde:
+Y es la observación actual.
+Yˆ
+es el valor estimado calculado mediante la ecuación de regresión.
+n es el número de observaciones en la muestra.
+k es el número de variables independientes.
+SSR es la suma de los cuadrados del residuo de la tabla ANOVA.
+Todavía hay más información en la tabla ANOVA que se puede usar para calcular el error
+estándar de estimación múltiple. Note que la siguiente columna en ella está etiquetada como
+MS, siglas en inglés de media al cuadrado. En el caso de las fuentes de variación de la regresión y del residuo, las medias cuadradas se calculan como la suma de los cuadrados divididos por sus correspondientes grados de libertad. En el caso del error estándar de estimación
+múltiple de la media, el error estándar de estimación múltiple es la raíz cuadrada de la media
+cuadrada residual.
+sY.123...K  2MSE  22605.995  $51.05
+¿Cómo interpretar el error estándar de estimación de 51.05? Es el “error” típico cuando
+se emplea esta ecuación para predecir el costo. Primero, las unidades son las mismas que en
+la variable dependiente, por lo cual el error estándar es en dólares ($51.05). Segundo, se espera que los residuos sean aproximados a una distribución más o menos normal, por lo que alrededor de 68% de ellos estará dentro de ±$51.05 y cerca de 95% dentro de
+
+Como ocurrió con similares medidas de dispersión, como el error estándar de estimación del capítulo 13, un error estándar múltiple indica una mejor ecuación de predicción o
+más eficiente.
+2(51.05)
+$102.10.
+Coeficiente de determinación múltiple
+En seguida, se considera el coeficiente de determinación múltiple. Recuerde, del capítulo
+anterior, que el coeficiente de determinación se define como el porcentaje de la variación de
+la variable dependiente explicada, o contabilizada, por la variable independiente. En el caso
+de la regresión múltiple se amplía esta definición, como sigue.
+COEFICIENTE DE DETERMINACIÓN MÚLTIPLE Es el porcentaje de variación de la variable dependiente, Y, explicada por el conjunto de variables independientes, X1, X2, X3, …, Xk.
+Las características del coeficiente de determinación múltiple son:
+1.
+Se representa por una letra R mayúscula al cuadrado. En otras palabras, se escribe
+como R2 debido a que se comporta como el cuadrado de un coeficiente de correlación.
+2.
+Puede variar de 0 a 1. Un valor cercano a 0 indica poca asociación entre el conjunto de
+variables independientes y la variable dependiente. Un valor cercano a 1 significa una asociación fuerte.
+3.
+No puede adoptar valores negativos. Ningún número que se eleve al cuadrado o se
+eleve a la segunda potencia puede ser negativo.
+4.
+Es fácil de interpretar. Como R2 es un valor entre 0 y 1 es fácil de interpretar, comparar
+y comprender.

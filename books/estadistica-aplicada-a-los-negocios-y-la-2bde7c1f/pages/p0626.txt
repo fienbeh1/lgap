@@ -1,0 +1,103 @@
+Ejercicios del capítulo
+39. Calcule un índice de precios simple para cada uno de los artículos. Utilice 2000 como periodo
+base.
+40. Calcule un índice de precios agregado simple. Utilice 2000 como periodo base.
+41. Calcule el índice de precios de Laspeyres de 2009 con 2000 como periodo base.
+42. Calcule el índice de Paasche de 2009 con 2000 como periodo base.
+43. Determine el índice ideal de Fisher con los valores de los índices de Laspeyres y Paasche que se
+calcularon en los dos ejemplos anteriores.
+44. Determine un índice de valores de 2009 con 2000 como periodo base.
+En la siguiente tabla se presentan los precios de ciertos artículos en 1990 y 2009. Además, se proporcionan las cifras de la producción de ambos periodos.
+Precio
+Cantidad
+Artículo
+Aluminio (centavos por libra)
+$
+0.287
+$
+0.76
+1 000
+1 200
+Gas natural (1 000 pies cúbicos)
+0.17
+2.50
+5 000
+4 000
+Petróleo (barril)
+3.18
+26.00
+60 000
+60 000
+Platino (onza troy)
+133.00
+490.00
+45. Calcule un índice de precios simple de cada uno de los cuatro artículos. Utilice 1990 como periodo base.
+46. Calcule un índice de precios agregado simple. Utilice 1990 como periodo base.
+47. Calcule el índice de precios de Laspeyres de 2009 con 1990 como periodo base.
+48. Calcule el índice de precios de Paasche de 2009 con 1990 como periodo base.
+49. Determine el índice ideal de Fisher con los valores de los índices de Laspeyres y Paasche que se
+calcularon en los dos problemas anteriores.
+50. Determine un índice de valores de 2009 con 1990 como periodo base.
+51. Se diseñará un índice para propósitos especiales para vigilar la economía global del suroeste de
+Estados Unidos. Se seleccionaron cuatro series claves. Después de una deliberación considerable se decidió ponderar las ventas al menudeo 20%, los depósitos bancarios totales 10%, la producción industrial en el área 40%, y el empleo en el área no agrícola 30%. Los datos de 1996 y
+2009 son los siguientes:
+Ventas
+Depósitos
+al menudeo
+bancarios (en
+Producción
+(en millones
+miles de millones
+industrial
+Año
+de dólares)
+de dólares)
+(1990  100)
+Empleo
+1 159.0
+110.6
+1 214 000
+1 971.0
+114.7
+1 501 000
+Elabore un índice para propósitos especiales de 2009 con 1996 como periodo base, e interprete
+su resultado.
+52. Se realizó un estudio histórico de la economía estadounidense de 1950 a 1980, para lo cual se
+recopilaron datos sobre precios, fuerza de trabajo, productividad y PIB. Observe en la siguiente
+tabla que el IPC tiene 1967 como periodo base, el empleo está en millones de personas, etc. Por
+lo tanto, no es posible una comparación directa.
+a) Realice los cálculos necesarios para comparar la tendencia en las cuatro series de 1950 a 1980.
+b) Interprete sus resultados.
+Producto
+Índice de
+Fuerza
+Índice de
+Interno
+Precios al
+laboral
+productividad
+Bruto (miles
+Consumidor
+total
+en la manufactura
+de millones
+Año
+(1967  100)
+(millones)
+(1967  100)
+de dólares)
+72.1
+64.9
+286.2
+100.0
+100.0
+789.6
+121.3
+110.3
+1 063.4
+161.2
+114.9
+1 516.3
+246.8
+146.6
+2 626.0

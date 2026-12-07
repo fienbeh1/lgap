@@ -1,0 +1,49 @@
+482 Apéndice B
+la historia o la experiencia en proyectos similares. Una vez identificadas las actividades, se
+debe determinar la secuencia de realización. ¿Qué actividades deben realizarse antes de que
+otras puedan comenzar? ¿Qué actividades se pueden llevar a cabo de manera simultánea?
+Con frecuencia en esta etapa se utilizan diagramas de flujo tales como una gráfica de Gantt,
+una gráfica de carga, o una red PERT. A continuación, se deben calendarizar las actividades
+del proyecto. Se crean las estimaciones de tiempo para cada una, y estas estimaciones se utilizan para desarrollar un calendario global del proyecto y una fecha de terminación. A continuación se compara la calendarización del proyecto con los objetivos, y se hacen los ajustes
+necesarios. Si el tiempo de realización del proyecto es demasiado largo, es posible que el gerente asigne más recursos a las actividades críticas a fin de llevarlas a cabo más rápidamente.
+En la actualidad, el proceso de administración del proyecto puede llevarse a cabo en
+línea dada la disponibilidad de un número de paquetes basados en Web. Estos paquetes
+cubren aspectos que van desde la contabilidad del proyecto y la estimación de sus tiempos,
+así como el seguimiento de fallas.28
+El rol del gerente de proyecto. La naturaleza temporal de los proyectos hace que su administración sea diferente de, digamos, una línea de producción o la preparación del cálculo
+de costos. La naturaleza de trabajo de única vez hace que los gerentes de proyecto sean
+el equivalente organizacional de un matón. Hay un trabajo que debe hacerse. Tiene que
+definirse, y a detalle. Y el gerente de proyecto es responsable de cómo se realice. En J.B.
+Hunt Transportation Services, el jefe de la gerencia de proyectos entrena a sus gerentes de
+proyectos tanto en habilidades técnicas como interpersonales, de modo que saben cómo
+“llevar un proyecto de manera efectiva”.29
+Incluso con la disponibilidad de sofisticados programas de calendarización computarizados y en línea, y otras herramientas de administración de proyectos, el rol del gerente de proyecto sigue siendo difícil debido a que maneja gente que por lo general sigue asignada en sus
+áreas permanentes de trabajo. La única influencia real que tienen los gerentes en el proyecto
+son sus habilidades de comunicación y su poder de convencimiento. Para empeorar el panorama, los miembros del equipo rara vez trabajan solamente en un proyecto. Por lo general
+se les asignan dos o tres proyectos al mismo tiempo. De manera que los gerentes de proyecto
+terminan compitiendo entre sí para ganar la atención de su proyecto en particular.
+Planeación de escenarios
+Durante la década de 1990, el negocio iba tan bien en Colgate-Palmolive que la preocupación de su presidente Reuben Mark era respecto a lo que “pudiera ir mal”. Instaló un
+“sistema de alertas tempranas para detectar problemas antes de que estalle una crisis dentro de la compañía”. Por ejemplo, un reporte en alerta roja previno a Mark de que “los
+oficiales en Baddi, India, tenían preguntas respecto a la forma de tratamiento de las aguas
+residuales”. La respuesta de Mark fue asignar rápidamente un equipo de ingeniería para
+verificar y prevenir problemas potenciales.30
+Sabemos ya qué tan importante es que los gerentes en la actualidad hagan lo que hace
+Mark Reuben, es decir, el registro y la evaluación de las tendencias y los cambios en los
+entornos externos. Al evaluar el entorno, es posible revelar problemas y preocupaciones
+que pudieran afectar la operación actual o planeada de su organización. No todas serán
+igualmente importantes, de manera que por lo general es necesario enfocarse en el conjunto limitado más importante y desarrollar escenarios basados en cada uno.
+Un escenario es una visión consistente de lo que podría ser el futuro. El desarrollo de
+escenarios puede ser descrito también como planeación de contingencias, esto es, si esto es lo
+que sucede, éstas son las acciones que debemos realizar. Por ejemplo, si la exploración del
+entorno revela un creciente interés respecto a la decisión del congreso de Estados Unidos
+por elevar el salario mínimo nacional, es posible que los gerentes de Subway pudieran
+crear diversos escenarios para evaluar las posibles consecuencias de tal acción. ¿Cuáles
+serían las implicaciones en los costos de salario si el salario mínimo es de 9.00 dólares por
+hora? ¿Y si es de 10.00 dólares? ¿Qué efecto tendrán estos cambios en los resultados de la
+cadena? ¿Cómo podrían responder los competidores? Suposiciones diferentes provocan
+resultados diferentes. El propósito de la planeación de escenarios no es tratar de predecir
+el futuro, sino reducir la incertidumbre al simular situaciones potenciales en condiciones
+específicas diferentes.31 Por ejemplo, Subway podría desarrollar un conjunto de escenarios que van del optimismo al pesimismo en términos del problema del salario mínimo.
+Luego, estarían preparados para implementar nuevas estrategias para obtener y mantener
+una ventaja competitiva. Un experto en planeación de escenarios comentó, “sólo el simple

@@ -1,0 +1,56 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+1. La razón aritmética o por diferencia consiste en saber cuántas veces excede una a la otra. Estas
+se escriben de dos maneras: se separan las dos cantidades por el signo (–) o con un punto (·);
+por ejemplo, 14 – 11, o bien, 14 · 11, y se lee 14 es a 11. La equidiferencia se escribe de la siguiente manera: a – b 5 c – d y a · b :: c · d , se lee a es a b como c es a d; por ejemplo, cuando
+una estudiante mujer ingresa en la secundaria tiene 11 años de edad, mientras que otro estudiante hombre ingresa en el bachillerato a los 15 años. Al terminar sus estudios de secundaria
+y bachillerato tienen 14 y 18 años de edad, respectivamente. La diferencia de edades al iniciar y
+terminar sus estudio es la misma, tres años.
+2. Cuando se habla de razones se supone que se trata de la razón geométrica o por cociente. Esta
+consiste en encontrar cuántas veces contiene una cantidad a la otra. En estadística, la razón se
+conoce como la relación que se da entre dos subconjuntos o dos conjuntos. Si se consideran
+dos magnitudes y se establece entre ellas una proporcionalidad “f ”, como se ilustra en la figura 1.9.
+f
+f (X1)
+X1
+f
+f (X2)
+X2
+F
+Figura 1.9
+Por consiguiente, a la relación
+(
+)
+(
+)
+f X
+f X
+K se le denomina razón.
+Al retomar el ejemplo de la unidad habitacional de cuatro edificios de una colonia de Celaya,
+Guanajuato, formada por 80 habitantes, se tiene que la razón existente de hombres a mujeres es
+de 1 a 3; es decir, un hombre por cada tres mujeres.
+20 hombres
+60 mujeres
+0.33
+También puede interpretarse con base en el número de habitantes, como se muestra en cuadro
+1.25.
+C
+Cuadro 1.25
+Hombres
+Mujeres
+a
+3.3
+a
+a
+a
+1 000
+La razón de hombres a mujeres se usa mucho en estudios de demografía, los cuales indican el
+número de hombres por cada 100 mujeres. Esta relación se conoce como relación de masculinidad, índice de masculinidad, razón de masculinidad o sex ratio, y puede expresarse de manera
+matemática de la siguiente manera:
+Razón de masculinidad
+Hx
+Mx
+K
+(1.3)

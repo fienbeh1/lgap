@@ -1,0 +1,44 @@
+25. ¿Con qué tasa de interés mensual deberían invertirse $300 000 para retirar
+$4500 cada mes por tiempo indefinido?
+26. El día de hoy se estableció un fondo con un capital de $10 000 000, invertido a una tasa de interés del 10% capitalizable cada bimestre, el cual
+proporcionará una perpetuidad de $1 042 604.24, la cual se destinará a un
+laboratorio de investigación biológica y médica. Calcule cada cuándo recibirá el dinero el laboratorio.
+27. Las acciones de cierta empresa pagan dividendos de $100 por acción al final
+de cada semestre, por tiempo indefinido. Si un inversionista desea obtener
+un rendimiento anual efectivo del 15%, ¿cuánto debe pagar por cada acción?
+Ejercicios especiales
+1. Al inicio de esta sección se mencionó que el valor presente de una anualidad perpetua se obtiene al calcular el límite en la ecuación (7.2) cuando n
+tiende a infinito. Por lo tanto, a medida que el plazo de una anualidad aumenta, su valor presente converge hacia el valor presente de la anualidad
+perpetua. Por lo anterior, la diferencia entre una anualidad a largo plazo, y
+el de una perpetuidad, no es significativa.
+Usted puede verificar lo anterior al resolver el siguiente problema: El
+señor Lara depositó $900 000 en un fondo que le paga el 15% anual capitalizable cada mes. ¿Cuánto podrá retirar cada mes vencido si se establece un
+plazo de 50 años? ¿Cuánto podrá retirar cada mes por tiempo indefinido?
+2. Una acción paga un dividendo anual de $72 en este momento e, históricamente, estos han aumentado el 5% cada año. Si un inversionista quiere
+comprar de estas acciones y desea una tasa de rendimiento del 15% anual,
+¿cuánto deberá pagar por cada acción? El diagrama de tiempo se muestra
+a continuación.
+72(1 + 0.05)
+72(1 + 0.05)2
+72(1 + 0.05)3
+72(1 + 0.05)4
+…
+P
+3. El señor Martínez es un exitoso empresario que desea donar a perpetuidad el pago de la fiesta de graduación anual de la Maestría en Finanzas
+de la universidad donde él la estudió. Si destinó $350 000 para la fiesta del
+año escolar que acaba de terminar, ¿cuál debe ser el valor presente de la
+donación si la universidad gana el 10% anual capitalizable cada año y se
+va a tomar en cuenta el efecto de la inflación, considerada el 4% anual?
+4. Demuestre que un capital P invertido a una tasa de interés i (expresada
+en forma decimal) con capitalización continua, producirá una anualidad
+perpetua A, al final de cada período t, dada por la fórmula
+=
+−
+A
+P e(
+1)
+it
+5.
+Utilice la fórmula anterior para calcular el capital inicial que se necesita
+para obtener una renta perpetua de $100 000 al final de cada año, suponiendo una tasa de interés del 10% capitalizable continuamente.
+Otras anualidades

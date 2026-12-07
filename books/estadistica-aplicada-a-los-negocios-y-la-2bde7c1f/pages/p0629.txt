@@ -1,0 +1,34 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Definir los componentes
+de una serie de tiempo.
+OA2 Calcular un promedio
+móvil.
+OA3 Determinar una
+ecuación de tendencia lineal.
+OA4 Utilizar la ecuación de la
+tendencia para calcular
+proyecciones.
+OA5 Calcular una ecuación
+de tendencia no lineal.
+OA6 Determinar e interpretar
+un conjunto de índices
+estacionales.
+OA7 Desestacionalizar datos
+mediante un índice estacional.
+OA8 Calcular proyecciones
+estacionalmente ajustadas.
+OA9 Probar la
+autocorrelación.
+Series de tiempo
+y proyección
+Team Sports, Inc., vende artículos deportivos a preparatorias y
+universidades por medio de un catálogo de distribución nacional. La
+gerencia de la empresa estima que venderá 2 000 guantes de
+“catcher” marca Wilson Modelo A2000 el próximo año. Las ventas
+desestacionalizadas proyectadas serán iguales en cada uno de los
+cuatro trimestres el año próximo. El factor estacional del segundo
+trimestre es 145. Determine las ventas ajustadas por temporada en el
+segundo trimestre del próximo año. (Vea ejercicio 12, objetivo 8.)

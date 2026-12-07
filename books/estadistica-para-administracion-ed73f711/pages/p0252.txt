@@ -1,0 +1,68 @@
+Capítulo 5  Distribuciones continuas de probabilidad
+0.5
+0.45
+1.645 Z
+F
+Figura 5.15
+X 5 Zb 1 m
+Sustituyendo:
+m 5 220
+s 5 5
+Z0.45 5 1.645
+X 5 1.645(15) 1 220 5 244.68 cm
+P
+Problemas
+1. X se distribuye uniformemente entre un rango de valores
+de 35 a 41.
+a) ¿Cuál es la altura para esta distribución?
+b)	Determine la media y desviación estándar de esta disa) ¿Cuál es la desviación estándar de esta distribución?
+b)	¿Qué proporción de personas gasta más de $12 500.00
+al año en el seguro de gastos médicos mayores?
+c) ¿Entre $13 800.00 y $16 700.00?
+tribución.
+c) ¿Cuál es la probabilidad de (38 # X # 39.5)?
+d )	¿Cuál es la probabilidad de (X , 40.8)?
+e) ¿Cuál es la probabilidad de (X $ 36.2)?
+2. Una encuesta realizada a los diferentes fabricantes de
+pan integral en rebanadas con empaque de bolsa de plástico reporta que el costo de fabricación está entre $ 7.35
+y $ 7.90. Suponga que los costos están uniformemente
+distribuidos.
+a) ¿Cuál es el costo promedio y la desviación estándar de
+5. El tiempo para correr una muestra de gas licuado en un
+cromatógrafo de gases se ha programado mediante una
+distribución de probabilidad uniforme entre 4.35 y 5.12
+minutos.
+a) ¿Cuál es la probabilidad de que llegue una muestra de
+gas licuado y tarde por lo menos en correr 4.7 minutos?
+b)	¿Cuál es la desviación estándar del tiempo de corrimiento de la muestra?
+6. Una compañía embotelladora de jugos naturales cuenta
+con una máquina embotelladora que se comporta de
+acuerdo con una distribución uniforme. Su producto principal es el jugo de naranja en botellas de 150 ml, pero su
+línea de envasado llena las botellas entre 145 y 158 ml.
+La compañía desea saber la probabilidad de que:
+a) una sola botella (x) pueda contener entre 145 y 151
+los costos en esta distribución?
+b)	¿Cuál es la probabilidad de que el costo sea mayor
+que $ 7.50?
+3. La compañía Vitayogurt llena en promedio la presentación de yogurt para beber con 250 gramos del producto.
+Suponga que la cantidad al llenarlos está entre 248 y
+250.3 gramos uniformemente distribuida.
+a) ¿Cuál es la altura de esta distribución?
+b)	¿Cuál es la probabilidad de que el yogurt seleccionado
+ml.
+b)	una sola botella (x) pueda contener entre 148 y 152 ml.
+7. Se estima que el tren suburbano de la Ciudad de México,
+que corre del Estado de México a Buenavista, presentará
+un tiempo de retraso en su recorrido de entre 0 y 16 minutos. Este tiempo puede modelarse con una distribución
+uniforme.
+a) ¿Qué probabilidad hay de que el tren llegue por lo
+al azar contenga menos de 250 gramos?
+c) ¿Cuál es la probabilidad de que la cantidad de llenado
+esté entre 248.5 y 250.1 gramos?
+4. Una persona gasta en promedio $15 000.00 al año por
+concepto de seguro de gastos médicos mayores. Suponga
+que las cifras se encuentran uniformemente distribuidas
+entre $10 000.00 y $20 000.00.
+menos con cinco minutos de retraso?
+b) ¿Cuál es la desviación estándar del tiempo de retraso
+de este tren?

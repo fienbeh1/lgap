@@ -1,0 +1,52 @@
+Resumen del capítulo
+Resumen del capítulo
+I. La distribución uniforme es una distribución de probabilidad continua con las siguientes características:
+A. Tiene forma rectangular.
+B. La media y la mediana son iguales.
+C. Queda completamente descrita por su valor mínimo a y su valor máximo b.
+D. También queda descrita por la siguiente ecuación de la región de a a b.
+P(x) 
+b  a
+(7-3)
+E. La media y la desviación estándar de una distribución uniforme se calculan de la siguiente manera:
+  B
+  (a  b)
+(b  a)2
+(7-1)
+(7-2)
+II. La distribución de probabilidad normal es una distribución continua con las siguientes características:
+A. Tiene forma de campana y posee una sola cima en el centro de la distribución.
+B. La distribución es simétrica.
+C. Es asintótica, lo cual significa que la curva se aproxima al eje X sin tocarlo jamás.
+D. Se encuentra completamente descrita por su media y su desviación estándar.
+E. Existe una familia de distribuciones de probabilidad normal.
+1. Se genera otra distribución de probabilidad normal cuando cambia la media o la desviación
+estándar.
+2. La distribución de probabilidad normal queda descrita por medio de la fórmula:
+P(x) 
+12 ec(x  )2
+2
+d
+(7-4)
+III. La distribución de probabilidad normal estándar es una distribución normal particular.
+A. Posee una media de 0 y una desviación estándar de 1.
+B. Toda distribución de probabilidad normal puede convertirse en una distribución de probabilidad
+normal estándar mediante la fórmula:
+z  X  
+(7-5)
+
+C. Al estandarizar una distribución de probabilidad normal, se indica la distancia de un valor de la
+media en unidades de desviación estándar.
+IV. La distribución de probabilidad normal puede aproximar una distribución binomial en ciertas condiciones.
+A. n y n(1 – ) deben ser (ambos) por lo menos 5.
+1. n es el número de observaciones.
+2.  es la probabilidad de un éxito.
+B. Las cuatro condiciones de una distribución de probabilidad binomial son:
+1. Sólo hay dos posibles resultados.
+2.  permanece igual de una prueba a otra.
+3. Las pruebas son independientes.
+4. La distribución es el resultado de la enumeración del número de éxitos en una cantidad fija
+de pruebas.
+C. La media y la varianza de una distribución binomial se calculan de la siguiente manera:
+  n
+2  n(1  )

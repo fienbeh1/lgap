@@ -1,0 +1,41 @@
+336 Administración de proyectos
+610.12-1990, IEEE Standard Glossary of Software Engineering Terminology, IEEE Computer
+Society Press, Los Alamitos, CA, 1990.
+830-1998, “IEEE Recommended Practice for Software Requirements Specifi cations”, IEEE Computer Society Press, Los Alamitos, CA, 1998.
+1233-1998, IEEE Guide for Developing System Requirements Specifi cations, IEEE Computer Society Press, Los Alamitos, CA, 1998.
+Ireland, Lewis R., Quality Management for Projects and Programs, Project Management Institute, 1991.
+ISO (1997a) ISO 9241, Ergonomics requirements for offi ce work with visual display terminals
+(VDT), 17parts., British Standards Institute, 2 Park Street, London, W1A 2BS, UK.
+9000-3: 1997, Quality Management and quality assurance standards-part 3: guidelines for the application of ISO 9001: 1994 to the development, supply, installation
+and maintenance of computer software.
+9001: 1994, Quality systems-Models for quality assurance in design, development, production, installation and servicing.
+ISO/IEC 12207: 1995, Information Technology-Software life cycle processes.
+9126: 1991, Information Technology-Software product evaluation-Quality characteristics and guidelines for their use.
+Jacobson, I., Object Oriented Software Engineering, Addison Wesley, 1992.
+, Ivar et al., Object Oriented Software Engineering: A Use Case Driven Approach, Addison
+Wesley, 1992.
+, I., G. Booch y J. Rumbaugh, The Unifi ed Software Development Process, Addison Wesley, 1999.
+Katzenbach, Jon R. y Douglas K. Smith, The Wisdom of Teams, Harper Business, 1993.
+Kendall, Scott, The Unifi ed Process Explained, 2002.
+Kroll, Per y Philippe Kruchten, The Rational Unifi ed Process Made Easy: A Practitioner’s Guide to
+the RUP, 2003.
+Kruchten, Philippe, The Rational Unifi ed Process: An Introduction, 3a. ed., 2004.
+Kubr, Milan, La consultoría de empresas, 3a. ed., Limusa, 2006.
+Larman, Craig, Agile and Iterative Development: A Manager’s Guide, 2004.
+Lewis, James P., Project Planning, Scheduling and Control, ed. rev., McGraw-Hill, 2001.
+McConnell, Steve, Desarrollo y gestión de proyectos informáticos, McGraw-Hill Interamericana,
+1998.
+Pressman, R., Ingeniería del software. Un enfoque práctico, 6a. ed., McGraw-Hill, 2006.
+Pritchard, Carl, How to Build a Work Breakdown Structure, ESI International, 1998.
+Rodríguez Beltrán, Rubén, Midiendo el rendimiento fi nanciero y el riesgo de operación, ImpreJal,
+2000.
+Rumbaugh, James, Ivar Jacobson y Grady Booch, El lenguaje unifi cado de modelado. Manual
+de referencia, Addison Wesley, 2000.
+, J. et al., El lenguaje unifi cado de modelado. Manual de Referencia, Addison Wesley,
+2000.
+, J. et al., Object Oriented Modeling and Design, Prentice Hall, 1991.
+, J., et al., Object Oriented Modeling and Design, Prentice Hall, 1991.
+Shelly, G. B., T. J. Cashman y H. J. Rosenblatt, Systems Analysis and Design, Thomson,
+2006.
+Thayer, Richard H., Software Engineering Project Management, IEEE Computer Society, 1997.
+The PMI book of Project Management Forms, Project Management Institute, 1997.

@@ -1,0 +1,37 @@
+Pasos de una prueba de hipótesis
+0.99
+Zona de
+aceptación
+Zona de
+rechazo
+0.01
+23.14 22.33
+F
+Figura 8.2
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de no
+aceptación, la Secretaría deberá no aceptar la hipótesis nula, es decir, la empresa entrega al consumidor menos producto que el marcado en la etiqueta. Por tanto, la Secretaría deberá multar a la empresa.
+Una compañía de publicidad que elabora anuncios en televisión para la población infantil realizó
+un estudio en 60 niños que habitan zonas urbanas cuyas edades son de cuatro a siete años. Esta
+observó que los niños ven televisión en promedio 25.5 horas a la semana. Un investigación publicada por la Secretaría de Educación indica que los niños en ese intervalo de edad ven televisión
+23.5 horas en promedio a la semana, con una desviación estándar poblacional (s) de 6.1 horas. La
+compañía publicitaria deberá rechazar los resultados de la investigación de la Secretaría de Educación si desea como nivel de significancia un valor de 0.05.
+EJEMPLO 4
+Solución
+Paso 1: X 5 23.5 horas (valor supuesto de la media poblacional).
+H0 : m # 23.5 (los niños ven televisión 23.5 horas o menos a la semana).
+H1 : m . 23.5 (los niños ven más de 23.5 horas de televisión a la semana).
+Prueba de hipótesis de un extremo, unilateral o de una cola.
+Paso 2: a 5 0.05, para la muestra: X 5 25.5, n 5 60, y para la población: s 5 6.1.
+Paso 3: El valor estadístico de prueba será:
+25.5
+23.5
+6.1
+2.539
+Z
+X
+X
+S
+n
+Paso 4: Establecer la regla de decisión. Con a 5 0.05 se busca el valor Z en las tablas de distribución normal estandarizada para una probabilidad de 0.95.
+La región de rechazo será Z . 1.645. Se calculó en Excel con:
+5DISTR.NORM.ESTAND.INV(0.5 1 0.45).

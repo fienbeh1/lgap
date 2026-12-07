@@ -1,0 +1,103 @@
+Índice
+Fórmula
+de la multiplicación, 171, 259
+de las combinaciones, 174-176, 259
+de las permutaciones, 172-173, 259
+Frecuencia(s)
+acumulativas, 42-44
+de clase, 23, 138
+distribución de, 29
+polígono de, 38-40
+relativas de clase, 23-24
+Función del control de calidad, 722
+G
+Grados de libertad estadística, 388
+Gráfica(s), 6, 138
+de barras, 24-25
+de interacción, 436
+de pastel, 25-27
+de residuos, 532-533
+de tallo y hojas, 105-110
+H
+Hipótesis, 334
+alternativa, 336
+nula, 336
+prueba de, 335
+Histograma, 36-38, 138
+Homoscedasticidad, 534
+I
+Independiente, 259
+Índice, 577
+Compuesto de Precios Accionarios de
+Standard & Poor’s, 590
+de deflación, 593, 594
+de la Bolsa de Valores de Nueva York,
+de Precios al Consumidor, 577,
+592-598, 646
+de Precios al Productor, 589
+de precios de Laspeyres, 581
+de precios de Paasche, 582
+de valores, 585-587
+especiales, 587-591
+ideal de Fisher, 584-585
+no ponderado, 579
+ponderado, 577, 646
+simple, 646
+S&P 500. Véase Índice Compuesto de
+Precios Accionarios de Standard
+& Poor’s
+Índice de Precios al Consumidor
+ajustes del costo de vida, 595
+índice de deflación, 593, 594
+ingreso deflacionado, 593
+ingreso real, 593
+poder de compra, 594-595
+series con diferentes periodos base,
+595-598
+ventas deflacionadas, 594
+Inferencia estadística. Véase Estadística
+inferencial
+Ingreso deflacionado y real, 593
+Interacción, 540
+Intersección con el eje Y, 478
+Intervalo
+datos de nivel de, 11-12
+de clase, 34
+de predicción, 490-495
+Intervalo de confianza, 298, 299, 315
+de 95% y de 99%, 300
+de la diferencia entre dos poblaciones,
+de la media poblacional, 302-303,
+308-309
+de una proporción, 313-314
+e intervalo de predicción, 492
+simulación por computadora,
+304-306
+Intuición, 2
+L
+Ley de los grandes números,
+149-150
+Límites de control
+de la media, 730-731
+de proporciones, 737
+del número de defectos por unidad,
+Localización de un percentil, 111
+M
+Margen de error, 317
+Media(s)
+aritmética, 88-89, 138
+error estándar de la, 730
+geométrica, 138
+pares de, 426-430
+ponderada, 138
+total, 730
+Mediana, 64-65, 70, 111, 138
+Medición
+razón de la, 12-13
+Medida
+de dispersión, 138
+de intervalo, 137
+de razón, 137
+de ubicación, 138
+nominal, 137-138
+ordinal, 138

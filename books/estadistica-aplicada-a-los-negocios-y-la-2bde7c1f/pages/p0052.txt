@@ -1,0 +1,32 @@
+2.2 Construcción de una tabla de frecuencias
+nes de cada una de las variables de la escala nominal. Es preferible usar una gráfica de barras
+cuando el objetivo es comparar el número de observaciones en cada categoría.
+SkiLodges.com realiza una prueba de mercado de su nuevo sitio web y le interesa saber con
+qué facilidad se navega en su diseño de página web. Selecciona al azar 200 usuarios frecuentes de internet y les pide que lleven a cabo una búsqueda en la página web. A cada uno de
+ellos le solicita que califique la relativa facilidad para navegar como mala, buena, excelente o
+sobresaliente. Los resultados aparecen en la siguiente tabla:
+Ejemplo
+Sobresaliente
+Excelente
+Buena
+Mala
+1.
+¿Qué tipo de escala de medición se emplea para facilitar la navegación?
+2.
+Elabore una gráfica de barras con los resultados de la encuesta.
+3.
+Construya una gráfica de pastel con los resultados de la encuesta.
+Los datos se miden de acuerdo con una escala ordinal. Es decir, que la escala se gradúa en
+conformidad con la facilidad relativa y abarca de malo a sobresaliente. Además, se desconoce
+el intervalo entre cada calificación, así que resulta imposible, por ejemplo, concluir que una
+buena calificación representa el doble de una mala calificación.
+Solución
+Es posible usar una gráfica de barras para representar los datos. La escala vertical muestra la frecuencia relativa y la horizontal, los valores relativos a la escala de facilidad de navegación.
+Facilidad de navegación de la página web de SkiLodges.com
+Frecuencia relativa %
+Mala
+Buena
+Excelente Sobresaliente
+Facilidad de navegación
+También se emplea una gráfica de pastel para representar estos datos. La gráfica de pastel
+hace hincapié en que más de la mitad de los encuestados calificaron de sobresaliente la relativa facilidad para utilizar el sitio web.

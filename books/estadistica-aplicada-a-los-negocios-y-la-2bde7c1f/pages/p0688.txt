@@ -1,0 +1,46 @@
+17.6 Enfoques gráficos y estadísticos para confirmar la normalidad
+distribución de frecuencias. Estas pruebas incluyen las pruebas de normalidad KolmogorobSmirinov, Lilliefors y Anderson-Darling. Para complementar estas pruebas estadísticas, se dispone de métodos gráficos para tener un acceso visual a la normalidad de una distribución. Se
+utilizan valores p para evaluar la hipótesis de normalidad.
+Nos enfocaremos en la prueba de normalidad Anderson-Darling, que se basa en dos
+pasos:
+1.
+Se crean dos distribuciones acumulativas. La primera es una distribución acumulativa de
+los datos crudos y, la segunda, es una distribución acumulativa normal.
+2.
+Se comparan las dos distribuciones acumulativas para determinar la mayor diferencia
+numérica absoluta entre ambas. Utilizando una prueba estadística, si la diferencia es
+amplia, se rechaza la hipótesis nula de que los datos siguen una distribución normal.
+Además, se puede graficar la distribución acumulativa de los datos crudos y la distribución acumulativa normal. La gráfica de la distribución acumulativa normal es una línea recta.
+La gráfica de los datos rudos estará diseminada alrededor de la recta que representa la acumulativa normal. Mediante la gráfica, se puede observar que los datos están normalmente distribuidos si la diseminación está relativamente cerca de la línea recta que representa la
+distribución acumulativa normal.
+Para demostrar la prueba de normalidad Anderson-Darling, usaremos los datos de las
+ganancias de Applewood Auto Group que se muestran en la tabla 2-4. Utilizando métodos gráficos, podemos comparar la distribución acumulativa de la ganancia individual en la tabla 2.4
+con una distribución acumulativa normal. Buscamos diferencias entre ambas gráficas. Como
+buscamos distribuciones acumulativas, las gráficas aumentarán de izquierda a derecha. En la
+gráfica que se muestra a continuación, los puntos negros representan la ganancia que se
+obtuvo en cada uno de los 180 vehículos que vendió Applewood Auto Group. Los puntos
+están cerca unos de otros y parecen formar una curva. La línea verde, que está casi cubierta
+por puntos negros, representa la distribución normal acumulativa. La gráfica muestra que los
+datos de ganancias siguen de cerca la línea verde, y que la distribución de ganancias sigue
+muy de cerca una distribución normal.
+Prueba de normalidad Anderson-Darling
+Normal
+99.9
+Media
+643.6
+0.292
+0.602
+Desv. est.
+N
+AD
+Valor p
+Porcentaje
+0.1
+$0
+$1 000
+$2 000
+$3 000
+$4 000
+Ganancia
+La distribución de ganancias parece alejarse de una distribución normal en las colas, pero,
+¿es este alejamiento suficiente para rechazar la idea de que las ganancias siguen una distri-

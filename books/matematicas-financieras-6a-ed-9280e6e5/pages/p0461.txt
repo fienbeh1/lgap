@@ -1,0 +1,55 @@
+financiar el proyecto de inversión. Los bonos vencerán a la par dentro de 10 años y
+pagarán un interés trimestral del 15% anual.
+El señor Jiménez compró un bono a través de su agente de bolsa por $90. ¿A qué
+pagos tiene derecho el señor Jiménez? ¿Cuál será el interés total que recibirá por su
+inversión?
+Aunque en teoría es posible la compra de un solo
+bono, en la práctica existe
+un mínimo de compra. La
+cantidad mínima es establecida por cada casa de bolsa o
+institución bancaria.
+Solución
+El señor Jiménez recibirá $100 en la fecha de vencimiento o redención del bono, dentro de 10 años. Además, recibirá cada 3 meses, durante 10 años, el interés del cupón
+correspondiente, el cual tiene un valor de:
+I
+(100)
+0.15
+(3)
+$3.75
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+El bono se compró con descuento o bajo la par, debido a que se pagó por él una
+cantidad inferior a su valor nominal. Esto hace que la rentabilidad de la inversión sea
+mayor que el 15% anual.
+Como en 10 años hay 40 períodos trimestrales, el interés total ganado por el inversionista es
+($3.75/cupón)(40 cupones) = $150
+■
+Ejercicios 10.1
+1. ¿Cuál es el objetivo de una empresa al emitir bonos?
+2. ¿Qué es un cupón?
+3. Cuando se dice que un bono con valor nominal de $100 se redime a 98,
+¿qué se está indicado con esto?
+4. Calcule el valor de redención de un bono con valor nominal de $500 que
+se redime a 112.38.
+5. ¿Cuál es el significado de la expresión: “Un bono con valor nominal de
+$1000 que se redime a la par, se compra a 94”?
+6. Calcule el valor de vencimiento de un bono con valor nominal de $500 que
+se redime:
+a) en 11% más de su valor nominal y
+b) el 8% menos de su valor nominal.
+7. ¿Qué significa la expresión: “Un bono con valor nominal de $500 se redime a
+la par”?
+8. Calcule el interés que usted recibirá por período si compra un bono con
+valor nominal de 100 dólares con vencimiento a la par a 15 años si el pago
+de los intereses es cada semestre a la tasa de cupón del 8.5% anual.
+9. Se desea ampliar una fábrica de muebles y para financiar el proyecto se
+emiten bonos corporativos con un valor nominal de $500 cada uno pagando intereses mensuales del 15.25% anual. Si el señor Pérez invierte en
+la compra de 1100 bonos, ¿a qué pagos tiene derecho si la compra de los
+bonos y el vencimiento de los mismos es a la par?
+Matemáticas financieras

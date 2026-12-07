@@ -1,0 +1,124 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+El siguiente ejemplo ilustra la construcción de una distribución muestral de la media.
+Tartus Industries cuenta con siete empleados de producción (a quienes se les considera la
+población). En la tabla 8-2 se incluyen los ingresos por hora de cada uno de ellos.
+Ejemplo
+TABLA 8-2 Ingresos por hora de empleados de producción en Tartus Industries
+Empleado
+Ingresos por hora
+Empleado
+Ingresos por hora
+Joe
+$7
+Jan
+$7
+Sam
+Art
+Sue
+Ted
+Bob
+1.
+¿Cuál es la media de la población?
+2.
+¿Cuál es la distribución muestral de la media de muestras de tamaño 2?
+3.
+¿Cuál es la media de la distribución muestral de la media?
+4.
+¿Qué observaciones es posible hacer sobre la población y la distribución muestral de la
+media?
+Solución
+He aquí las respuestas.
+1.
+La media de la población es de $7.71, que se determina de la siguiente manera:
+  ©X
+N  $7  $7  $8  $8  $7  $8  $9
+ $7.71
+Identifique la media de la población por medio de la letra griega . En los capítulos 1, 3 y
+4 se convino en identificar los parámetros poblacionales con letras griegas.
+2.
+Para obtener la distribución muestral de la media se seleccionó, sin reemplazos de la población, todas las muestras posibles de tamaño 2 y se calcularon las medias de cada muestra. Hay 21 muestras posibles, que se calcularon con la fórmula (5-10) de la página 174.
+NCn 
+N!
+n!(N  n)! 
+7!
+2!(7  2)!  21
+donde N  7 es el número de elementos de la población, y n  2, el número de elementos de la muestra.
+En la tabla 8-3 se ilustran las 21 medias muestrales de todas las muestras posibles de
+tamaño 2 que pueden tomarse de la población. Estas 21 muestras se utilizan para construir una distribución de probabilidad, que es la distribución muestral de la media, la cual
+se resume en la tabla 8-4.
+TABLA 8-3 Medias muestrales de todas las muestras posibles de 2 empleados
+Ingresos
+Ingresos
+Muestra Empleados
+por hora
+Suma
+Media
+Muestra
+Empleados
+por hora
+Suma Media
+Joe, Sam
+$7, $7
+$14
+$7.00
+Sue, Bob
+$8, $8
+$16
+$8.00
+Joe, Sue
+7, 8
+7.50
+Sue, Jan
+8, 7
+7.50
+Joe, Bob
+7, 8
+7.50
+Sue, Art
+8, 8
+8.00
+Joe, Jan
+7, 7
+7.00
+Sue, Ted
+8, 9
+8.50
+Joe, Art
+7, 8
+7.50
+Bob, Jan
+8, 7
+7.50
+Joe, Ted
+7, 9
+8.00
+Bob, Art
+8, 8
+8.00
+Sam, Sue
+7, 8
+7.50
+Bob, Ted
+8, 9
+8.50
+Sam, Bob
+7, 8
+7.50
+Jan, Art
+7, 8
+7.50
+Sam, Jan
+7, 7
+7.00
+Jan, Ted
+7, 9
+8.00
+Sam, Art
+7, 8
+7.50
+Art, Ted
+8, 9
+8.50
+Sam, Ted
+7, 9
+8.00

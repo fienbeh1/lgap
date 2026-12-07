@@ -1,0 +1,47 @@
+C10
+Introducción: Análisis de un estudio de caso y redacción de un análisis del mismo
+inventarios. Ésta es una medida valiosa, dado que en la práctica, la venta de inventarios
+es difícil. Se deine de la siguiente manera:
+Activo circulante – inventario
+Razón rápida =
+Pasivo circulante
+Razones de actividad
+Las razones de actividad indican con cuánta efectividad una empresa está administrando
+sus activos. Las razones particularmente útiles son dos.
+Rotación del inventario Ésta mide el número de veces que el inventario se renueva.
+Es útil para determinar si una empresa está manejando un exceso de existencias en
+inventario. Se deine de la siguiente manera:
+Costo de los bienes vendidos
+Rotación del inventario =
+Inventario
+El costo de los bienes vendidos es una mejor medida de la rotación que las ventas,
+pues representa el costo de los artículos en el inventario. El inventario se toma a la
+fecha del balance general. Algunas empresas optan por calcular un inventario promedio,
+inventario inicial e inventario inal, pero con ines de simplicidad se usa el inventario que
+se tiene a la fecha del balance general.
+Promedio de días para la recuperación de las ventas (DSO) o periodo promedio
+de cobro Esta razón es el tiempo promedio que una empresa tiene que esperar para
+recibir su efectivo después de hacer una venta. Mide la eicacia de los procedimientos de
+crédito, facturación y cobro de una empresa. Se deine de la manera siguiente:
+Cuentas por cobrar
+DSO =
+Ventas totales/360
+Las cuentas por cobrar se dividen entre las ventas promedio diarias. El uso de 360 es
+el número estándar de días para la mayoría de los análisis inancieros.
+Razones de apalancamiento
+Se dice que una empresa está altamente apalancada si utiliza más deuda que capital,
+incluidas las acciones y las utilidades retenidas. El equilibrio entre deuda y capital se
+denomina estructura de capital. La estructura de capital óptima está determinada por
+cada empresa. La deuda tiene un costo menor porque los acreedores asumen menos riesgos; saben que obtendrán su interés y el capital que han invertido. Sin embargo, la deuda
+puede ser riesgosa para la empresa, puesto que si no se generan las utilidades suicientes
+para cubrir los pagos de intereses y pagos a capital, la empresa puede quebrar. Suelen
+utilizarse tres razones de apalancamiento.
+Razón de deuda a activo La razón de deuda a activo es la medida más directa del
+grado al que se han usado fondos prestados para inanciar las inversiones de una empresa.
+Se deine de la siguiente manera:
+Deuda total
+Razón de deuda a activo 5
+Activo total
+Razón de deuda a capital La razón de deuda a capital indica el equilibrio entre la
+deuda y el capital en la estructura de capital de una empresa. Es quizá la medida que más
+se utiliza del apalancamiento de una empresa. Se deine de la siguiente manera:

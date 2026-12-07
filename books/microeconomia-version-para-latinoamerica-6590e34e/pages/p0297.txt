@@ -1,0 +1,117 @@
+Costos a corto plazo
+FIGURA 11.5
+Costo marginal y costos medios
+El costo marginal se calcula como el cambio en el costo total
+dividido entre el cambio en la producción. Cuando la producción aumenta de 4 a 10 camisas, un incremento de 6, el costo
+total aumenta en 25 dólares y el costo marginal es igual a
+25 dólares 4 6, lo cual es 4.17 dólares.
+Cada concepto de costo medio se calcula dividiendo el
+costo total relacionado entre la producción. Cuando se producen 10 camisas al día, CFM es 2.50 dólares (25 dólares 4 10),
+CVM es 5 dólares (50 dólares 4 10) y CTM es 7.50 dólares
+(75 dólares 4 10).
+Costo (dólares por camisa)
+CMg
+CTM = CFM + CVM
+CTM
+CVM
+La gráfica muestra que la curva de costo marginal (CMg)
+tiene forma de U y se cruza con la curva de costo variable
+medio y la curva de costo total medio en sus puntos mínimos.
+La curva de costo fijo medio (CFM) describe una pendiente
+descendente. La curva de costo total medio (CTM) y la curva de costo variable medio (CVM ) tienen forma de U. La distancia vertical entre estas dos curvas es igual al costo fijo
+medio, como lo indican las dos flechas.
+CFM
+Producción (camisas por día)
+Costo
+Costo
+Costo
+Costo
+Costo
+Costo
+fijo
+variable
+Costo
+marginal
+fijo
+variable
+total
+Trabajo
+Producción
+total
+total
+total
+(CM)
+medio
+medio
+medio
+(trabajadores
+(camisas
+(CFT )
+(CVT )
+(CT )
+(dólares por
+(CFM)
+(CVM)
+(CTM)
+por día)
+por día)
+(dólares por día)
+camisa adicional)
+(dólares por camisa)
+A
+. . . . . . . 6.25
+B
+. . . . . . . 4.17
+C
+. . . . . . . 8.33
+D
+. . . . . . .12.50
+E
+. . . . . . .25.00
+—
+—
+—
+6.25
+6.25
+12.50
+2.50
+5.00
+7.50
+1.92
+5.77
+7.69
+1.67
+6.67
+8.33
+F
+1.56
+7.81
+9.38
+animación
+CTM combina las formas de las curvas CFM y CVM.
+La forma de U de la curva CTM ocurre por la influencia
+de dos fuerzas opuestas:
+1. La distribución del costo fijo total entre una producción mayor.
+2. La disminución, a la larga, de los rendimientos.
+Cuando la producción aumenta, la empresa distribuye su costo fijo total entre una producción mayor y,
+por lo tanto, su costo fijo medio (CFM) disminuye:
+su curva de costo fijo medio describe una pendiente
+descendente.
+Los rendimientos decrecientes implican que, a medida que la producción aumenta, se requieren cantidades cada vez mayores de trabajo para generar una
+unidad adicional de producción. Por lo tanto, a medida
+que la producción aumenta, el costo variable medio
+disminuye inicialmente, pero aumenta a la larga, y la
+curva CVM describe una pendiente ascendente y tiene
+forma de U.
+La forma de la curva de costo total medio combina
+estos dos efectos. Al principio, a medida que la producción aumenta, tanto el costo fijo medio como el costo
+variable medio disminuyen; por lo tanto, el costo total
+medio disminuye y la curva CTM describe una pendiente descendente.
+Pero conforme la producción se incrementa aún más
+y aparecen los rendimientos decrecientes, el costo variable medio comienza a aumentar. Al disminuir el costo
+fijo medio con más rapidez de lo que aumenta el costo variable medio, la curva CTM continúa describiendo
+una pendiente descendente. A la larga, el costo variable
+medio aumenta más rápidamente de lo que disminuye
+el costo fijo medio, de modo que el costo total medio
+aumenta y la curva CTM describe una pendiente
+ascendente.

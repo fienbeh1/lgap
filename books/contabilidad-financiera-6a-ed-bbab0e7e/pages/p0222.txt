@@ -1,0 +1,54 @@
+Ventas y cuentas afi nes
+Entra a la página de internet del libro y podrás analizar con mayor detalle algunos ejemplos de transacciones
+relacionados con operaciones de compra de mercancía que efectúan las empresas y el tipo de decisiones que se
+pueden tomar con dicha información.
+Ventas y cuentas afi nes
+Ventas
+Esta es la cuenta que se utiliza para registrar la venta de mercancías , cuya contabilización se realiza en
+forma similar al registro de los ingresos por servicios. Cuando se venden mercancías se hace un cargo a
+la cuenta bancos o clientes , si es que la venta es a crédito, y se abona a ventas. En el caso del sistema de
+inventario perpetuo, el asiento de la venta se registra de la misma manera, pero se hace un asiento adicional para registrar en ese momento el costo de la mercancía vendida. Dicho registro se hace mediante
+un cargo a la cuenta costo de ventas y un abono a inventario .
+Ejemplo 4
+El 10 de enero de 2014, Vidrioclaro, S.A., vendió a crédito a Constructores del Norte, S.A., cinco vitrales para ventana por $10 000 cada uno. Las condiciones de venta fueron 2/10, n/30. El costo de los
+vitrales es de $5 500 cada uno.
+Análisis de la información
+Activo: aumenta la cuenta clientes por la venta de mercancía a crédito.
+Ingresos: aumenta la cuenta ventas para registrar la transacción de venta de mercancías a crédito.
+Solo en caso de que Vidrioclaro, S.A., utilizara el sistema de inventarios perpetuo se tendría que
+hacer el análisis y registro de un asiento contable adicional, referente al costo de ventas y al inventario.
+Activo: disminuye el inventario con la venta de mercancías.
+Gastos: aumenta la cuenta costo de ventas mediante un cargo.
+Registro en el diario general
+El asiento para registrar la venta será:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+Clientes
+$50 000
+Clientes
+$50 000
+Ventas
+$50 000
+Ventas
+$50 000
+Para registrar la venta de cinco vitrales a Constructores del Norte, S.A., con condiciones 2/10, n/30.
+El costo de la mercancía vendida se registra de la siguiente manera:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+No se hace ningún registro
+Costo de
+ventas
+$27 500
+Inventarios
+$27 500
+Para registrar el costo de la mercancía vendida (solo para el sistema de inventarios perpetuo).

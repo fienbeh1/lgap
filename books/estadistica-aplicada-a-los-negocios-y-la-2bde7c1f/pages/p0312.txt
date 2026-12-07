@@ -1,0 +1,55 @@
+8.6 Uso de la distribución muestral de la media
+de llenado indican que la cantidad media por recipiente es de 100 onzas líquidas y que la
+desviación estándar es de 2 onzas líquidas. A las diez de la mañana el técnico de calidad
+realiza la verificación de 40 recipientes y encuentra que la cantidad media por recipiente
+es de 99.8 onzas líquidas. ¿Debe interrumpir el proceso de llenado, o el error de muestreo
+es razonable?
+2.
+A.C. Nielsen Company proporciona información a las empresas que se anuncian en televisión. Las investigaciones indican que, en promedio, los adultos estadounidenses ven
+televisión 6.0 horas al día. La desviación estándar es de 1.5 horas. En el caso de una
+muestra de 50 adultos que viven en el área de Greater de Boston, ¿sería razonable seleccionar al azar una muestra y encontrar que en promedio ven 6.5 horas al día?
+3.
+Haughton Elevator Company pretende formular especificaciones relacionadas con el
+número de personas que pueden desplazarse en un elevador nuevo de gran capacidad.
+Suponga que el peso medio de un adulto es de 160 libras, y que la desviación estándar
+es de 15 libras. Ahora bien, la distribución de pesos no sigue una distribución de probabilidad normal. Tiene un sesgo positivo. ¿Cuál es la probabilidad de que, en una muestra
+de 30 adultos, el peso medio sea de 170 o más libras?
+En cada una de estas situaciones hay una población de la cual existe determinada información. Se toma una muestra de esta población y se quiere saber si el error de muestreo, es
+decir, la diferencia entre el parámetro de población y la muestra estadística, se debe al azar.
+¿O la diferencia no es un error de muestreo aleatorio y, por tanto, una diferencia estadísticamente significativa?
+De acuerdo con los conceptos que se analizaron en la sección anterior, es posible calcular la probabilidad de que la media de una muestra se encuentre dentro de cierto margen. La
+distribución de muestreo seguirá la distribución de probabilidad normal con dos condiciones:
+1.
+Cuando se sabe que las muestras se toman de poblaciones regidas por la distribución
+normal. En este caso, el tamaño de la muestra no constituye un factor.
+2.
+Cuando se desconoce la forma de la distribución de la población o se sabe que no es normal, pero la muestra contiene por lo menos 30 observaciones. En este caso, el teorema
+central del límite garantiza que la distribución muestral de la media sigue una distribución
+normal.
+Aplique la fórmula (7-5) de la sección 7.5 para convertir cualquier distribución normal en
+una distribución normal estándar. A este hecho también se le denomina valor z. Así, se emplea
+la tabla de la distribución normal estándar del apéndice B.1 para determinar la probabilidad de
+seleccionar una observación que caerá dentro de un intervalo específico. La fórmula para
+determinar un valor z es:
+z  X  
+
+En esta fórmula, X es el valor de la variable aleatoria;  es la media de la población, y  es la
+desviación estándar de la población.
+Sin embargo, la mayor parte de las decisiones de negocios se refieren a una muestra, no
+a una sola observación. Así, lo importante es la distribución de
+, la media muestral, en lugar
+de X, el valor de una observación. Éste es el primer cambio en la fórmula (7-5). El segundo
+consiste en emplear el error estándar de la media de n observaciones en lugar de la desviación estándar de la población. Es decir, se usa
+en el denominador en vez de . Por consiguiente, para determinar la probabilidad de una media muestral con rango específico, primero aplique la fórmula para determinar el valor z correspondiente. Después consulte el apéndice B.1 para localizar la probabilidad.
+1n
+OA7 Aplicar el teorema
+central del límite para
+calcular probabilidades de
+seleccionar posibles medias
+muestrales de una población
+específica.
+X
+CÁLCULO DEL VALOR z DE X CUANDO SE CONOCE
+(8-2)
+z  X  
+1n

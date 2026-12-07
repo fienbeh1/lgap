@@ -1,0 +1,70 @@
+CAPÍTULO 12 Análisis de la varianza
+por la autopista I-75 es varias millas más larga. Es importante que el servicio que ofrece sea
+tanto puntual como consistente, por lo que decide realizar una prueba estadística para determinar si en realidad existe una diferencia entre las variaciones de las dos rutas.
+Empleará el procedimiento habitual de la prueba de hipótesis de cinco pasos.
+Paso 1: Inicia por formular las hipótesis nula y alternativa. La prueba es de dos colas debido a que se busca una diferencia entre las variaciones de las dos rutas. No se
+trata de demostrar que el tiempo que se emplea varía más por una ruta que por
+la otra.
+H0: 2
+1  2
+H1: 2
+1  2
+Paso 2: Selecciona el nivel de significancia de 0.10.
+Paso 3: El estadístico de prueba apropiado sigue la distribución F.
+Paso 4: Obtiene el valor crítico del apéndice B.4, del cual se reproduce una parte como
+tabla 12-1. Puesto que conduce una prueba de dos colas, el nivel de significancia en la tabla es 0.05, determinado mediante /2  0.10/2  0.05. Hay n1 – 1 
+7 – 1  6 grados de libertad en el numerador, y n2 – 1  8 – 1  7 grados de libertad en el denominador. Para encontrar el valor crítico, recorre en forma horizontal
+la parte superior de la tabla F (tabla 12-1 o apéndice B.4) del nivel de significancia 0.05 con 6 grados de libertad en el numerador. Después va hacia abajo por
+esa columna hasta el valor crítico opuesto a 7 grados de libertad en el denominador. El valor crítico es 3.87. Por lo tanto, la regla de decisión es: rechazar la hipótesis si la razón de las varianzas muestrales es mayor que 3.87.
+TABLA 12-1 Valores críticos de la distribución F,   0.05
+Grados de libertad del numerador
+Grados de
+libertad del
+denominador
+19.3
+19.3
+19.4
+19.4
+9.01
+8.94
+8.89
+8.85
+6.26
+6.16
+6.09
+6.04
+5.05
+4.95
+4.88
+4.82
+4.39
+4.28
+4.21
+4.15
+3.97
+3.87
+3.79
+3.73
+3.69
+3.58
+3.50
+3.44
+3.48
+3.37
+3.29
+3.23
+3.33
+3.22
+3.14
+3.07
+Paso 3: Por último debe tomar la razón de las dos varianzas muestrales, determinar el
+valor del estadístico de prueba y tomar una decisión respecto de la hipótesis nula.
+Observe que la fórmula (12-1) se refiere a las varianzas muestrales, pero se calcularon las desviaciones estándares de las muestras, las cuales se deben elevar al
+cuadrado para determinar las varianzas.
+F  s2
+ (8.9947)2
+s2
+(4.3753)2  4.23
+La decisión es rechazar la hipótesis nula, debido a que el valor F calculado (4.23)
+es mayor que el valor crítico (3.87). Se concluye que hay una diferencia entre las
+variaciones de los tiempos de recorrido por las dos rutas.

@@ -1,0 +1,74 @@
+en donde iR es la tasa de interés real en determinado período, ie es la tasa de interés
+efectiva en el período y l es la tasa de inflación en el mismo período que la tasa de
+interés efectiva.
+Ejemplo 6.54
+Utilizando la fórmula de Fisher, obtenga la tasa de interés real del ejemplo anterior.
+Solución
+Antes de utilizar la fórmula de Fisher, es necesario expresar la tasa de interés en el
+mismo período en que está expresada la tasa de inflación, es decir, 18 meses.
+Como se trata de una tasa de interés simple, entonces
+Tasa efectiva por período 
+10%
+12 (18)
+15% en el período de 18 meses
+Sustituyendo los datos en la fórmula de Fisher, se tiene
+=
+−
++
+=
+=
+i
+0.15
+0.059145
+0.059145
+0.0857815
+8.57815%
+R
+en el período de 18 meses
+■
+Ejemplo 6.55
+Si la tasa de inflación anual fue del 4.4% y se ganó en una inversión por el mismo
+plazo una tasa de interés del 3.7% anual capitalizable cada mes, ¿cuál fue la tasa real
+obtenida en el año?
+Solución
+Para utilizar la fórmula de Fisher es necesario expresar la tasa de interés nominal en
+forma efectiva anual, ya que la inflación está expresada en forma efectiva anual:
+anual
+⎠
+⎟⎟
+−
+=
+i
+0.037
+3.7634%
+e
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Sustituyendo en la ecuación (6.17), se tiene
+=
+−
++
+= −
+= −
+i
+0.037634
+0.044
+0.044
+0.0061
+0.61%
+R
+anual
+La tasa real es negativa; por lo tanto, la inversión no resultó redituable, ya que se
+tuvo una pérdida en términos de poder adquisitivo.
+■
+Ejemplo 6.56
+El 7 de abril del 2015, Rodolfo vendió su automóvil en $104 000 y, el mismo día, invirtió el dinero en una cuenta que le paga una tasa de interés del 7% capitalizable
+cada mes.
+a) ¿Cuál fue el valor final de su inversión un año después, en pesos constantes del
+7 de abril del 2015 si la inflación mensual promedio en el año fue del 0.334%?
+b) ¿Cuál es la tasa real anual capitalizable cada mes y la tasa real anual efectiva?
+Interés compuesto e inflación

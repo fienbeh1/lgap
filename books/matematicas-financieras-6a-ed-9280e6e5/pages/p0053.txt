@@ -1,0 +1,55 @@
+Por lo tanto,
+x
+1 061 317
+720 713
+1.4726
+147.26%
+■
+A continuación se desarrolla una fórmula para calcular el cambio porcentual de
+una variable. Sea N1 un número que aumenta o disminuye en un determinado porcentaje, dando como resultado el número N2. Si cp es el cambio porcentual que sufre el
+número al cambiar de N1 a N2, expresado en forma decimal, entonces se puede escribir
+la siguiente ecuación:
+N2  N1  (cp)(N1 )
+Factorizando la expresión anterior, se tiene:
+N2  N1 (1  cp )
+Esto es:
+N2
+N1
+ 1  cp
+Por lo tanto,
+N2
+N1
+ 1
+(2.1) ■
+cp 
+Ejemplo 2.7
+Resuelva el ejemplo 2.6 utilizando la ecuación (2.1).
+Solución
+El valor inicial es 720 713 y el valor final es 1 782 030. Por lo tanto, el cambio porcentual es:
+=
+−
+=
+−
+=
+=
+N
+N
+cp
+1 782 030
+720 713
+1.4726
+147.26%
+■
+Ejemplo 2.8
+¿De qué número es 35 el 5%?
+Solución
+Sea x la base buscada. Como el 5% de x debe ser igual a 35, entonces se tiene la siguiente ecuación:
+x
+(0.05)( )
+x
+0.05
+■
+Ejemplo 2.9
+El gerente de una tienda de ropa aumentó el precio de los pantalones para caballero
+en 15%. ¿Cuál era el precio original de los pantalones si el actual es de $552?
+Matemáticas financieras

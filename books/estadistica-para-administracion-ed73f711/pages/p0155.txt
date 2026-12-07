@@ -1,0 +1,304 @@
+Respuestas
+35.
+Estadística para Administración - Microsoft Excel
+X
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+A
+Colores
+Ancho:
+Auto máticr
+Líneas de la cuadrícula
+Encabezados
+AFuentes
+Alto:
+Auto mátic
+ver
+☐ver
+Temas
+Efectos
+Márgenes Orlentación Tamaño
+impresión
+Area de
+Saltos Fondo Imprimir
+titulos
+國Escals:
+100%
+☐Imprimir
+Imprimir
+adelante- atrás" selección
+Traer
+Enviar Panel de Alinear Agrupar
+Girar
+Temas
+Configurar página
+Ajustar área de impresión
+Opciones de la hoja
+Organizar
+Q26
+fx
+5.7
+K = 5.8022
+Q1
+6.57
+7.38
+6.98
+25.81
+8/31
+25.81
+5.8
+K= 6
+Q3
+7.38
+8.19
+7.79
+29.03
+9/31
+29.03
+6.1
+8.19
+9.00
+8.60
+19.35
+6/31
+19.35
+6.4
+ti = Dato mayor-Dato menor/ K
+9.00
+9.81
+9.41
+3.23
+1/31
+3.23
+6.5
+ti = 0.8
+9.81
+10.62
+10.22
+0.00
+6.6
+Total
+100.00
+6.7
+error =
+0.05
+6.8
+6.9
+Madidas de Tendencia Central
+Variabilidad
+Sesgo a la izquierda o negativo
+7.0
+X < Mdn < Mo
+7.1
+Media = 7.34
+Rango = 4.7
+7.34
+7.43
+7.58
+7.2
+Mediana = 7.43
+Varianza 1.13
+7.3
+Moda = 7.58
+D.S. = 1.06
+Coeficiente de Sesgo Izquierda
+7.4
+d1 = 1
+CV = 14.48
+%
+CS = -0.24
+7.5
+d2 = 3
+DAP = 0.88
+7.6
+Q1 = 6.65
+Coefiente de curtosis Platocurtica
+7.7
+Q3 = 8.12
+CC = 2.22
+7.8
+Hoja1
+Histograma
+Poligono
+ojivaHoja2
+Calif.32
+Hoja3
+Hoja4
+fig.2.28
+日4
+I
+ito
+100%
++
+W
+P
+09:33 a. m.
+08/02/2016
+36.
+二G区
+Agrupados por frecuencia - Microsoft Excel
+X
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+口
+Colores
+Ancho:
+Auto máticr
+Líneas de la cuadrícula
+Encabezados
+AFuentes
+Alto:
+Auto mátic
+ver
+Temas
+Efectos
+Márgenes Orlentación Tamaño
+impresión
+Area de
+Saltos Fondo Imprimir
+titulos
+國Escals:
+100 %
+☐Imprimir
+Imprimir
+adelante- atrás" selección
+Traer
+Enviar
+Panel de Allnear Agrupar
+Girar
+Temas
+Configurar página
+Ajustar área de impresión
+Opciones de la hoja
+Si
+Organizar
+L10
+fx
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+xi
+f
+fa
+fi(xi)
+d
+fd2
+f/d/
+fd3
+fd4
+-4.50
+182.25
+40.50
+-820.13
+3690.56
+-3.50
+183.75
+52.50
+-643.13
+2250.94
+-2.50
+218.75
+87.50
+-546.88
+1367.19
+-1.50
+81.00
+54.00
+-121.50
+182.25
+-0.50
+13.50
+27.00
+-6.75
+3.38
+0.50
+15.00
+30.00
+7.50
+3.75
+1.50
+78.75
+52.50
+118.13
+177.19
+2.50
+156.25
+62.50
+390.63
+976.56
+3.50
+281.75
+80.50
+986.13
+3451.44
+4.50
+162.00
+36.00
+729.00
+3280.50
+Totales
+18150
+1373.00
+523.00
+93.00
+15383.75
+Medidas de tendencia central
+Medidas de dispersión
+Medidas de forma
+Media Aritmética
+60.50
+4.58
+CS
+0.03
+Mediana
+61.00
+S
+2.14
+CC
+2.45
+Moda
+61.00
+DAP
+1.74
+Rango
+Cuartil 1
+CV
+3.54%
+Cuartil 2
+Cuartil 3
+Gráfico1
+EJERCICIO 1
+EJERCICIO 2
+EJERCICIO 3
+EJERCICIO 4
+III
+Listo
+120%
++
+P
+09:40 a. m.
+08/02/2016

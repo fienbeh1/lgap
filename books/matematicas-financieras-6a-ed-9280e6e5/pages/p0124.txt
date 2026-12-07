@@ -1,0 +1,77 @@
+anual. Si la circulación actual es de 350 000 ejemplares por día, ¿en cuánto
+tiempo se tendrá una circulación de 100 000 ejemplares por día?
+27. Antonio debe $85 000 y cada mes paga el 10% del saldo que tiene en ese
+momento.
+a) Escriba una fórmula recursiva que muestre el saldo de la cuenta en el
+n-ésimo mes. Utilice la fórmula para calcular el saldo en cada uno de
+los próximos ocho meses.
+b) Escriba una fórmula que proporcione el saldo al cabo de n meses.
+Utilice la fórmula para calcular el saldo en el octavo mes.
+c) Utilice la fórmula obtenida en el inciso anterior para calcular en qué
+mes el saldo será de $10 334.
+28. La exportación de sarapes fabricados en Teocaltiche, Jalisco, hacia Estados
+Unidos fue de 54 600 sarapes en el 2011 y de 87 450 en el 2014. ¿Qué cantidad de sarapes se estarán exportando en el 2020 si se mantiene la tasa de
+crecimiento anual?
+29. Un cultivo tiene al principio 18 000 bacterias, y su tamaño aumenta el 7%
+cada hora. ¿Cuántas bacterias hay al final de 24 horas? ¿Cuántas horas tienen que transcurrir para que el número inicial de bacterias se triplique?
+30. Al comprar a crédito una máquina, una empresa debe pagar $20 000 al
+final del primer mes, $22 400 al final del segundo mes, $25 088 al final del
+tercer mes, y así sucesivamente. ¿Cuánto se paga por la máquina si se
+realizan 12 pagos en total? ¿Cuál es el valor del último pago?
+31. ¿Qué cantidad, sin contar intereses ni descuentos por comisiones, tendrá
+en su fondo de ahorro para el retiro (afore) dentro de 10 años un trabajador que ahora gana $223 200 anuales, si la aportación que hace a su afore
+es del 6.5% de su salario y éste crece a razón del 5% anual? Considere que
+el salario inicial corresponde al año uno.
+32. Calcule la suma, si existe, de las siguientes series geométricas infinitas.
+a) 3
+…
+
+
+
+
+b) 1
+…
+
+
+
+
+c) 10
+8.5
+7.225
+6.14125
+…
+
+
+
+
+33. Calcule el valor de la serie geométrica infinita para la sucesión geométrica
+dada.
+a) 1,(0.25),(0.25) ,(0.25) ,
+3 …
+b) 1000,1000 (1.015) –1,1000 (1.015)–2,1000(1.015)–3,...
+⎠
+⎟⎟
+5, 5
+, 5
+, 5
+,…
+⎛
+⎞
+⎛
+⎞
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+c)
+34. A una persona se le suministra diariamente una dosis de 100 miligramos
+de un medicamento para el corazón. Después de 24 horas, el 80% de la
+Sucesiones y series

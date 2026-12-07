@@ -1,0 +1,44 @@
+4.2 Diagramas de puntos
+4.1 Introducción
+En el capítulo 2 se inició el estudio de la estadística descriptiva. Con el fin de transformar datos
+que están en bruto o no agrupados en alguna forma significativa, es necesario organizarlos en
+una distribución de frecuencias, la cual se representa en forma gráfica en un histograma o en
+un polígono de frecuencias. Este arreglo permite visualizar el lugar en donde tienden a acumularse los datos, los valores máximo y mínimo y la forma general de los datos.
+En el capítulo 3 se calcularon primero diversas medidas de ubicación, tales como la media
+y la mediana, que permiten informar un valor típico de un conjunto de observaciones. También
+se calcularon diversas medidas de dispersión, tales como el rango y la desviación estándar,
+que permiten describir la variación o la dispersión en un conjunto de observaciones.
+En este capítulo continúa el estudio de la estadística descriptiva. Se presentan los siguientes temas: 1) diagramas de puntos; 2) gráfica de tallo y hojas; 3) percentiles, y 4) diagramas de
+caja. Estos diagramas y la estadística proporcionan una idea adicional del lugar en el que los
+valores se concentran, así como de la forma general de los datos. En seguida se consideran
+datos bivariados de cada una de las observaciones individuales o seleccionadas. Algunos
+ejemplos incluyen: la cantidad de horas que estudia un alumno y los puntos que obtiene en un
+examen; si un producto tomado de la muestra es aceptable o no y el horario en el que se le
+fabrica; y la cantidad de electricidad que consume una casa en un mes, así como la temperatura alta media diaria de la región durante el mes.
+4.2 Diagramas de puntos
+Recuerde que en los datos de Applewood Auto Group, la ganancia obtenida por la venta de
+180 vehículos se resumió en ocho clases. Al organizar los datos en ocho clases se perdió el
+valor exacto de las observaciones. Por su parte, un diagrama de puntos agrupa los datos lo
+menos posible y evita la pérdida de identidad de cada observación. Para crear un diagrama
+de puntos se coloca un punto que representa a cada observación a lo largo de una recta
+numérica horizontal, la cual indica los valores posibles de los datos. Si hay observaciones
+idénticas o las observaciones se encuentran muy próximas, los puntos se apilan uno sobre
+otro para que se puedan ver de manera individual. Esto permite distinguir la forma de la distribución, el valor en torno al cual tienden a acumularse los datos y las observaciones máxima
+y mínima. Los diagramas de puntos son más útiles en el caso de conjuntos de datos pequeños, mientras que los histogramas lo son para conjuntos grandes de datos. Un ejemplo mostrará cómo construir e interpretar diagramas de puntos.
+OA1 Elaborar e interpretar
+un diagrama de puntos.
+Los diagramas de dispersión
+dan una idea visual de la dispersión y concentración de
+los datos.
+Ejemplo
+Los departamentos de servicio de Tionesta Ford Lincoln Mercury y Sheffield Motors Inc., dos
+de las cuatro distribuidoras de Applewood Auto Group, abrieron 24 días hábiles el mes pasado. A continuación aparece el número de vehículos que recibieron servicio el mes pasado en
+ambas distribuidoras. Elabore un diagrama de puntos y presente un resumen estadístico para
+comparar a estas dos distribuidoras.
+Tionesta Ford Lincoln Mercury
+Lunes
+Martes
+Miércoles
+Jueves
+Viernes
+Sábado

@@ -1,0 +1,33 @@
+Distribuciones continuas de probabilidad
+Con base en estos resultados, un analista de la empresa construye el siguiente gráfico (figura 5.5)
+y observa que se trata de una distribución de frecuencias (probabilidad) normal. Este se pregunta
+qué características tiene una distribución de este tipo.
+Trabajadoras
+100 105 110 115 120 130
+85 90
+Gasto ($)
+F
+Figura 5.5 Gasto semanal en transporte de trabajadoras de la planta
+maquiladora de Puebla.
+Características de una distribución de probabilidad normal
+La distribución de probabilidad normal y su curva normal, como se muestra en la figura 5.5, tienen las siguientes características:
+1. La curva normal tiene un perfil parecido al de una campana y tiene un solo pico en el centro
+exacto de la distribución. Por ello en algunas ocasiones también es llamada campana de Gauss.
+2. Si se traza una línea vertical del pico a la base de la distribución, podrá observarse que esta se
+divide en dos partes iguales (mitad 1 y mitad 2). Esta es una distribución simétrica.
+3. La media aritmética, la mediana y la moda son iguales en esta distribución de probabilidad y
+están ubicadas en el punto que la divide en dos partes iguales.
+4. La curva normal decrece uniformemente en ambas direcciones a partir de su valor central. Es
+asintótica, lo que significa que esta se aproxima cada vez más al eje X, pero nunca llega a tocarlo. Cada uno de estos extremos se llaman colas de la distribución. La que se ubica a la derecha
+del centro es la cola derecha y crece a 1 q, mientras que la otra es la cola izquierda y crece
+a 2 q. En la figura 5.6 se muestran estas características.
+Mitad 1 5 Mitad 2
+Mitad 1
+Mitad 2
+Cola izquierda
+Cola derecha
+Media aritmética, mediana y moda
+2`
+1`
+F
+Figura 5.6 Distribución de probabilidad normal o curva de Gauss.

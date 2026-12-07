@@ -1,0 +1,56 @@
+Al despejar x, se obtiene:
+=
++
+=
+x
+12 730.24
+16 400
+1.04346225
+$27 916.91
+■
+Ejemplo 6.30
+Una deuda de $30 000, con intereses incluidos, vence en un año. El deudor da un abono de $10 000 a los 4 meses y da otro de $15 000 a los 9 meses. Encuentre la cantidad
+por pagar en la fecha de vencimiento si se acuerda una tasa de interés del 2.3% mensual capitalizable cada mes.
+Solución
+Estableciendo el final del mes 9 como fecha focal, el diagrama de tiempo es:
+Deuda original
+30 000
+0 1 2
+4 5 6
+8 9
+11 12 meses
+10 000
+15 000
+x
+Deuda propuesta
+La fecha focal se encuentra en el pasado con respecto a los $30 000; por lo tanto,
+será necesario calcular el valor presente de $30 000 a 3 meses de plazo.
+donde x representa la cantidad por pagar en la fecha de vencimiento.
+P
+30 000
+(1 + 0.023)
+La fecha focal se encuentra en el futuro con respecto a los $10 000; por lo tanto, es
+necesario calcular el monto de $10 000 a 5 meses de plazo.
+F
+10 000(1 + 0.023)5
+La fecha focal se encuentra en el pasado con respecto a $x; por lo tanto, será necesario calcular el valor presente de $x a 3 meses de plazo.
+P
+x
+(1 + 0.023)
+Los $15 000 se encuentran en la fecha focal; por lo tanto, no se trasladan. Al encontrarse todas las cantidades en la fecha focal, se plantea la ecuación de valor:
+Valor total de las deudas originales  Valor total de las deudas propuestas
+Esto es,
+=
++
++
+P
+F
+P
+15 000
+Por lo tanto,
+
+x
+30 000
+(1 + 0.023) = 15 000 + 10 000(1 + 0.023)
+(1 + 0.023)
+Interés compuesto e inflación

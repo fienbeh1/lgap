@@ -1,0 +1,55 @@
+Variables
+Desde el punto de vista de la Estadística, la clasificación de las variables mencionadas no es
+única, ya que cada disciplina científica crea su propia clasificación de variables. Por ejemplo, en las
+ciencias sociales es común establecer relaciones entre variables experimentales, las cuales se clasifican, desde el punto de vista metodológico, en variables dependientes y variables independientes.
+La variable dependiente es aquella cuyos valores están condicionados por los valores que toma la
+variable o las variables independientes con las que tiene relación.
+Variable independiente
+Variable dependiente
+F
+Figura 1.3 Relación entre variables.
+La variable o las variables independientes son la causa iniciadora de una acción, es decir, de
+acuerdo con sus valores condicionan a los valores de la variable dependiente.
+Cabe recordar que las características cualidad, rasgo, atributo o propiedad es una variable,
+que toma diferentes valores en cada persona, lugar o cosa y que es susceptible de una medición.
+Un problema cotidiano de tipo económico es el comportamiento del ahorro de una persona
+en una ciudad; el ahorro permite establecer una relación con las variables.
+EJEMPLO 3
+El modelo económico que explica el ahorro es:
+Ahorro 5 ingreso – gasto
+En el modelo del ahorro, la variable dependiente, presentará una situación específica de acuerdo con el comportamiento que tengan las variables independientes de la relación. En el cuadro 1.1
+se muestran cuatro escenarios del ahorro con base en el comportamiento del ingreso y gasto.
+C
+Cuadro 1.1 Comportamiento del ahorro con base en el ingreso y gasto
+Ahorro 5 ingreso 2 gasto
+Ahorro ($)
+Ingreso ($)
+Gasto ($)
+Tipo de ahorro
+Observaciones
+1 100
+2 800
+1 700
+Alto
+Ideal
+2 800
+1 200
+Bajo
+Mínimo recomendado
+2 500
+2 500
+No hay
+No recomendable
+2 800
+3 425
+No hay
+Hay déficit cubierto con crédito
+En la última etapa de la definición de variables que se usarán en una investigación, y de acuerdo con Hernández, Fernández y Baptista,8 su definición se establece en dos niveles, los cuales se
+especifican como nivel conceptual y nivel operacional.
+Nivel conceptual. Define el término o variable con otros términos. Por ejemplo, el término poder puede definirse como “influir más en los demás que lo que estos influyen en uno”. Este tipo de
+definición es necesaria pero insuficiente para definir una variable, debido a que no nos relaciona
+directamente con la realidad, ya que como puede observarse, siguen siendo conceptos.
+Nivel operacional. Lo constituye un conjunto de procedimientos que describen las actividades
+que un observador realiza para recibir las impresiones sensoriales que indican la existencia de un
+concepto teórico (conceptual) en mayor o menor grado, es decir, consiste en especificar las actividades u operaciones necesarias que deben realizarse para medir una variable.
+8 Hernández R., Fernández C. y Baptista P. (1991), Metodología de la Investigación, México, McGraw-Hill, pp. 99-102.

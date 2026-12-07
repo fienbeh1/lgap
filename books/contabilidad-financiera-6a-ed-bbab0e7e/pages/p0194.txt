@@ -1,0 +1,38 @@
+Apéndice 5.1
+Gastos: la cuenta de Gasto por reparaciones de equipo de cómputo aumenta, por lo cual se debe
+registrar un cargo de $2 000.
+Transacción 15
+En esta operación no se ve afectada ninguna cuenta contable, por tanto no se requiere hacer asiento
+contable.
+Transacción 16
+Ingreso: la cuenta de Ingreso por servicios debe aumentarse porque deben reconocerse los ingresos
+con un abono de $25 000.
+Activo: se deben registrar como un activo pendiente de cobro los ingresos que debe pagar Delicatessen, para ello se hará un cargo a la cuenta de Clientes por $25 000.
+Transacción 17
+Activo: disminuye la cuenta de Bancos por el pago de los servicios; se registra un abono de $2 200.
+Gasto: aumenta la cuenta de Gasto por servicios públicos con un cargo de $2 200.
+Transacción 18
+Activo: con la compra de la impresora aumenta la cuenta de Equipo de cómputo, para lo cual se deberá registrar un cargo de $18 500.
+Pasivo: debido a que esta compra se realizó a crédito, se deberá registrar un aumento en la cuenta de
+Proveedores mediante un abono de $18 500.
+Transacción 19
+Activo: se debe registrar una disminución en la cuenta de cheques por la salida de los $5 000 mediante un abono.
+Activo: como se hizo un préstamo se debe reconocer un aumento en la cuenta de Deudores diversos, ya
+que representa el derecho que Compunet, S.A., tiene para cobrar los $5 000 otorgados en préstamo.
+Transacción 20
+Activo: disminuye la cuenta de Bancos debido al pago realizado con la cuenta de cheques de Compunet, S.A. Se deberá registrar un abono de $11 500.
+Pasivo: la cuenta de Proveedores se deberá disminuir mediante un cargo por $11 500.
+Transacción 21
+Activo: disminuye la cuenta de Clientes en $25 000 porque se está cobrando el adeudo, por tanto se
+tiene que abonar.
+Activo: aumenta la cuenta de Bancos por $25 000 porque se incrementa el efectivo, por lo que se
+tiene que realizar un cargo a dicha cuenta.
+Transacción 22
+Activo: por concepto de pago de dividendos, la cuenta de Bancos va a disminuir con un abono por
+$12 000.
+Capital contable: la cuenta de Dividendos pagados se debe cargar para registrar una disminución en
+el capital por el reparto de utilidades.
+Transacción 23
+Gastos: aumenta la cuenta de Impuesto sobre la renta mediante un cargo de $15 000.
+Pasivo: aumenta el pasivo porque para noviembre se tendrá el compromiso de pagar los impuestos,
+por ello se registra un abono a la cuenta de Impuestos por pagar por $15 000.

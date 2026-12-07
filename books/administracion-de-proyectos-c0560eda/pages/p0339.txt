@@ -1,0 +1,48 @@
+Procedimientos de planifi cación del proyecto 315
+2. Planificación del tiempo
+Objetivo
+Se busca tener una buena estimación de la duración del proyecto y de sus tareas.
+Este cronograma puede ser visto también como un “mapa” que nos permitirá en
+todo momento saber dónde estamos durante su ejecución. Es necesario que el director ponga a consideración del destinatario, para su aprobación, el borrador del
+cronograma del proyecto antes de continuar con el proceso.
+Para realizar el cronograma del proyecto se muestran a continuación las entradas
+o insumos para esta fase; el proceso o acciones a seguir para lograr el resultado, y
+la salida o producto de la fase.
+Entradas
+Enunciado del alcance
+•
+•
+EDT
+Calendario de trabajo anual de la empresa
+•
+Procesos:
+Trabajando sobre la EDT, debemos estimar el esfuerzo en horas-persona de cada
+tarea al más bajo nivel; posteriormente secuenciamos esas tareas en el orden de
+su ejecución; y pasamos luego a estimar su duración en periodos, sean horas,
+días, semanas, etc., considerando el calendario de trabajo, los horarios y las
+jornadas de cada participante, sean de medio tiempo, tiempo completo, etcétera.
+Se recomienda hacer tres estimaciones de esfuerzo y duración para cada tarea
+con la participación del equipo: una optimista (si todo sale bien); otra pesimista
+(si todo sale mal), y fi nalmente la más probable (si algunas cosas salen mal).
+Luego se ponderan de la manera siguiente:
+•
+•
+Estimación ponderada = E. optimista + 4 E. más probable + E. pesimista/6
+Conviene estructurar el proyecto por etapas para darle seguimiento de una
+forma conveniente y por partes.
+Para lograr una mayor efi ciencia en el trabajo, debemos apoyarnos en la herramienta de software MS Project, u otra, para trabajar el cronograma.
+Al terminar el cronograma, los miembros del equipo realizarán una refl exión
+de sus aprendizajes y desempeños.
+•
+•
+•
+Errores frecuentes
+Los tiempos del proyecto son estimados de manera muy optimista sin considerar los
+imprevistos que pudieran aparecer.
+Salida
+Cronograma del proyecto
+•
+3. Planificación del costo
+Objetivo
+Se quiere tener una buena estimación del costo del proyecto y sus flujos de efectivo.
+Es necesario que el director ponga a consideración del destinatario, para correc-

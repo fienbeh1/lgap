@@ -1,0 +1,126 @@
+CAPÍTULO 12 Análisis de la varianza
+mismo día. A un nivel de significancia de 0.05, ¿hay alguna diferencia entre los precios medios de
+los supermercados o de los artículos?
+Artículo
+Súper$
+Ralph’s
+Lowblaws
+$1.12
+$1.02
+$1.07
+1.14
+1.10
+1.21
+1.72
+1.97
+2.08
+2.22
+2.09
+2.32
+2.40
+2.10
+2.30
+4.04
+4.32
+4.15
+5.05
+4.95
+5.05
+4.68
+4.13
+4.67
+5.52
+5.46
+5.86
+45. A continuación se enumeran los pesos (en gramos) de una muestra de dulces M&M, clasificados
+según su color. Utilice un paquete de software estadístico para determinar si hay alguna diferencia entre los pesos medios de los dulces de colores distintos. Emplee un nivel de significancia de
+0.05.
+Rojo
+Naranja
+Amarillo
+Café
+Café claro
+Verde
+0.946
+0.902
+0.929
+0.896
+0.845
+0.935
+1.107
+0.943
+0.960
+0.888
+0.909
+0.903
+0.913
+0.916
+0.938
+0.906
+0.873
+0.865
+0.904
+0.910
+0.933
+0.941
+0.902
+0.822
+0.926
+0.903
+0.932
+0.838
+0.956
+0.871
+0.926
+0.901
+0.899
+0.892
+0.959
+0.905
+1.006
+0.919
+0.907
+0.905
+0.916
+0.905
+0.914
+0.901
+0.906
+0.824
+0.822
+0.852
+0.922
+0.930
+0.930
+0.908
+0.965
+1.052
+0.883
+0.952
+0.833
+0.898
+0.903
+0.939
+0.895
+0.940
+0.882
+0.906
+46. Hay cuatro estaciones de radio en Midland con formatos diferentes (rock pesado, música clásica,
+country/western e instrumental). Cada una de ellas tiene interés por saber el número de minutos
+de música que transmite por hora. De una muestra de 10 horas de cada estación, se obtuvieron
+las medias muestrales siguientes.
+X4  50.85
+X3  47.2
+X2  44.64
+X1  51.32
+SS total  650.75
+a) Determine SST.
+b) Determine SSE.
+c) Elabore una tabla ANOVA.
+d) A un nivel de significancia de 0.05, ¿hay alguna diferencia entre las medias de tratamiento?
+e) ¿Hay alguna diferencia entre las cantidades medias del tiempo de música entre la estación 1 y
+la estación 4? Utilice el nivel de significancia de 0.05.
+Se recomienda que resuelva los ejercicios siguientes con un paquete de software estadístico como
+Excel, MegaStat o Minitab.
+47. La American Accounting Association realizó un estudio para comparar los salarios semanales de
+hombres y mujeres empleados en el sector público o privado en contabilidad.

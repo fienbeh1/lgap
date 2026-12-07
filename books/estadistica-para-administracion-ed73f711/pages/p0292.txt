@@ -1,0 +1,14 @@
+Capítulo 7 Estadística inferencial
+Solución
+Se capturan los datos en Excel y se obtienen los estimadores de asistencia (figura 7.2).
+F
+Figura 7.2
+Como puede observarse, este recinto recibe un promedio de 15 193 asistentes por evento, con una
+dispersión de 4 770 asistentes.
+Si el estimador que desea utilizarse es la mediana, entonces la asistencia mediana sería de
+14 100 asistentes.
+Solución con SPSS
+Capture los datos de los ejemplos 1 y 2 en el editor del SPSS. Seleccione del menú “Analyze”, la
+opción “Descriptive Statistics”, y de esta “Descriptives”. Finalmente, seleccione las variables acerca de las cuales se quiere obtener una estimación puntual (como se muestra en la figura 7.3).
+F
+Figura 7.3

@@ -1,0 +1,84 @@
+A1.9. En la gráfica (a), cuando x aumenta de 2 a 6,
+y lo hace de 3 a 6. El cambio en x es 4, es decir,
+x es igual a 4. El cambio en y es 3, esto es, y es
+igual a 3. La pendiente de esa línea es:
+¢y
+¢x = 3
+4.
+En la gráfica (b), cuando x aumenta de 2 a 6, y
+disminuye de 6 a 3. El cambio en y es menos 3, es decir,
+y es igual a 3. El cambio en x es más 4, por lo tanto,
+x es igual a 4. La pendiente de la curva es:
+¢y
+¢x = -3
+4 .
+Observe que las dos pendientes tienen la misma
+magnitud (3/4), pero la pendiente de la línea de la
+gráfica (a) es positiva (3/4  3/4), en tanto que
+en la gráfica (b) es negativa (3/4  3/4).
+La pendiente de una relación positiva es positiva; la
+pendiente de una relación negativa es negativa.
+La pendiente de una línea curva
+La pendiente de una línea curva es un poco más
+complicada. Debido a que no es constante, esta
+pendiente depende del lugar de la curva en donde la
+calculemos. Hay dos maneras de calcular la pendiente
+de una línea curva: puede calcularse en un punto dado
+o bien a lo largo de un arco de la curva. Analicemos
+ambas alternativas.
+Pendiente en un punto Para calcular la pendiente en
+un punto dado de una curva es necesario trazar una
+línea recta que muestre la misma pendiente que la curva
+en el punto en cuestión. La figura A1.10 muestra cómo
+hacerlo. Imagine que desea calcular la pendiente de la
+curva en el punto A. Coloque una regla sobre la gráfica
+de tal manera que toque el punto A, pero ningún otro
+punto de la curva. Después trace una línea recta a lo
+largo del borde de la regla. La línea recta de color rojo es
+esta línea y es la tangente de la curva en el punto A. Si la
+regla toca la curva sólo en el punto A, la pendiente de la
+curva en el punto A debe ser la misma que la pendiente
+del borde de la regla. Si la curva y la regla no tienen la
+misma pendiente, la línea a lo largo del borde de la regla
+cortará la curva en lugar de sólo tocarla.
+Ahora que ha encontrado una línea recta con la
+misma pendiente que la curva en el punto A, puede
+calcular la pendiente de la curva en el punto A calculando la pendiente de la línea recta. A lo largo de la
+línea recta, conforme x aumenta de 0 a 4 (x  4),
+Apéndice: Las gráficas en la economía
+FIGURA A1.10
+Pendiente en un punto
+y
+Pendiente = —
+A
+Dy = 3
+Dx = 4
+x
+Para calcular la pendiente de la curva en el punto A,
+trace la línea roja que apenas toca la curva en el punto A:
+la tangente. La pendiente de esta línea recta se calcula
+dividiendo el cambio en y entre el cambio en x a lo largo
+de la línea. Cuando x aumenta de 0 a 4, x es igual a 4.
+Ese cambio en x está asociado con un aumento de 2 a 5
+en y, por lo que y es igual a 3. La pendiente de la línea
+roja es 3/4. Así, la pendiente de la curva en el punto A
+es 3/4.
+animación
+y aumenta de 2 a 5 (y  3). Por lo tanto, la
+pendiente de la línea recta es:
+¢y
+¢x = 3
+4.
+Por tanto, la pendiente de la curva en el punto A es
+igual a 3/4.
+Pendiente a lo largo de un arco Un arco de una
+curva es un segmento de la misma. En la figura A1.11
+vemos la misma curva de la figura A1.10, pero en lugar
+de calcular la pendiente en el punto A, la calcularemos
+a lo largo del arco que va de B a C. Puede ver que la
+pendiente en B es mayor que en C. Cuando calculamos
+la pendiente a lo largo de un arco, estamos calculando la
+pendiente media entre dos puntos. Conforme nos
+movemos a través del arco de B a C, x aumenta de 3 a 5
+y y aumenta de 4 a 5.5. El cambio en x es igual a 2
+(x  2) y el cambio en y es 1.5 (y  1.5).

@@ -1,0 +1,41 @@
+Distribuciones continuas de probabilidad
+En la hoja electrónica Excel:
+5DISTR.NORM(168,158,4,1) 2 DISTR.NORM(160,158,4,1)
+5 0.30232787
+El profesor Robles comunica a sus alumnos que calificará con la letra E 10% de los resultados con
+más alta puntuación del examen final. El promedio de los resultados obtenidos por los alumnos
+en el examen final es de 75 puntos y la desviación estándar es de cinco puntos. ¿A partir de qué
+puntuación calificará el profesor con la letra E? Las calificaciones se distribuyen normalmente.
+EJEMPLO 9
+EJEMPLO 9
+Respuesta
+Con la tabla de la normal estandarizada en forma inversa Z0.40 5 1.282, o bien en Excel: 5DISTR.
+NORM.ESTAND.INV(0.510.4), es igual que 1.28155157 (se agrega 0.5, ya que se trata de una
+función acumulativa).
+0.5
+0.4
+1.282 Z
+0.1
+F
+Figura 5.14
+De la expresión:
+2m
+s
+Z
+X
+despejamos X, que corresponde al valor de la variable aleatoria.
+X 5 Zs 1 m
+Sustituyendo:
+m 5 75
+s 5 5
+Z0.40 5 1.282
+X 5 1.282 (5) 1 75 5 81.41 puntos
+El despacho de arquitectos Uribe, S.A., gana una licitación para diseñar y construir un centro
+comercial en la zona poniente de la ciudad. ¿Qué altura debe tener el acceso al estacionamiento
+para que pueda pasar 95% de los automóviles sin ningún problema? La altura de los automóviles
+sigue un comportamiento normal; se sabe que la altura promedio es de 220 cm, con una desviación estándar de 15 cm.
+EJEMPLO 10
+Respuesta
+Con la tabla de la normal estandarizada en forma inversa Z0.45 5 1.645, o bien en Excel:
+5DISTR. NORM.ESTAND.INV(0.510.45), es igual que 1.64485363 (se agrega 0.5, ya que se
+trata de una función acumulativa).

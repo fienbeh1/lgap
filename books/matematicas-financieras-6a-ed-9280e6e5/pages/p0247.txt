@@ -1,0 +1,85 @@
+
+x
+28 021.69189 = 15 000 + 11 204.13076
+1.070599167
+−
+−
+=
+x
+28 021.69189
+15 000
+11 204.13076
+1.070599167
+x
+1 817.56113
+1.070599167
+x
+$1 945.88
+En la fecha de vencimiento se deberá pagar $1945.88.
+■
+Ejemplo 6.31
+Rigoberto debe pagar $27 810 dentro de 4 meses y $46 560 dentro de 8 meses, pero
+debido a una situación personal, le propone a su acreedor pagar mediante dos pagos
+iguales: el primero dentro de 5 meses y el segundo al cabo de 11 meses. Obtenga el
+valor de los pagos si ambas partes acuerdan utilizar una tasa de interés del 23% capitalizable cada quincena.
+Solución
+El diagrama de tiempo es el siguiente:
+Deuda original
+27 810
+46 560
+0 1 2
+3 4 5 6
+8 9
+12 meses
+x
+x
+Deuda propuesta
+donde x representa el valor de los nuevos pagos. Si la fecha focal se ubica en el mes 11,
+entonces, al trasladar las cantidades a la fecha focal, se tiene la siguiente ecuación de
+valor:
+⎠
+⎟⎟
++
+x
+x
+27 810 1 + 0.23
+46 560 1 + 0.23
+1 + 0.23
+⎛
+⎞
+⎛
+⎞
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+⎝
+⎜⎜
++
+=
++
+x
+x
+31 782.74495
+49 302.16675
+1.121259328
+x
+81 084.9117
+2.121259328
+Por lo tanto,
+x
+$38 224.89
+La deuda original queda sustituida por dos pagos iguales de $38 224.89 cada uno: el
+primero con vencimiento a 5 meses y el segundo con vencimiento a 11 meses.
+El lector notará que, en esta ocasión, las cantidades no se trasladaron a la fecha focal por separado, como en los ejemplos anteriores; en vez de ello, la ecuación de valor
+se planteó de manera directa. Este método se usará de aquí en adelante.
+■
+Matemáticas financieras

@@ -1,0 +1,43 @@
+Capítulo 2 Estadística descriptiva Parte 2
+C
+Cuadro 2.12
+Clase
+Dato
+Frecuencia
+Total
+La clase modal es 6, la frecuencia absoluta es 14 y el valor de la moda es 27.
+Cálculo de la moda cuando los datos están agrupados en frecuencias en un cuadro con intervalos
+de clases.
+Al realizar el cálculo de la moda a partir de los datos agrupados en intervalos de clase, es difícil determinar el valor exacto de esta; sin embargo, hay diferentes métodos para poder determinarla en forma aproximada. A continuación se mencionan dos casos:
+1. Si la serie de datos está agrupada en intervalos de clase y la distribución de frecuencias presenta una simetría o asimetría moderada, se puede tomar como valor de la moda el punto medio
+del intervalo de clase que tenga la mayor frecuencia; esto se cumple siempre y cuando sea pequeño el tamaño del intervalo de clase (ti), por ejemplo: 6.5-8.5. Cuando el intervalo de clase
+es grande, el valor del punto medio o marca de clase no se puede tomar como la moda, por
+ejemplo 6.5-12.5.
+2. Cuando el conjunto de datos está agrupado en un cuadro de distribución de frecuencias con
+intervalos de clase, se debe seguir el procedimiento:
+a) Localizar la clase modal; esta se identifica fácilmente por ser la que presenta mayor frecuencia absoluta. También puede presentarse el caso en que haya dos o más clases modales, o
+bien, que no haya (todas las clases tienen la misma frecuencia).
+b) Una vez que se ubica la clase modal, se procede a calcular la moda por interpolación mediante la relación siguiente:
+M
+L
+d
+d
+d
+t
+o
+i
+⎡
+⎤
+( )
+inf
+⎦⎥
+(2.13)
+⎣⎢
+donde:
+Linf 5 límite real inferior de la clase modal (la clase de mayor frecuencia absoluta).
+d1 5 diferencia entre la frecuencia de la clase modal y la que la antecede.
+d2 5 diferencia entre la frecuencia de la clase modal y la que le sigue.
+ti 5 tamaño del intervalo de la clase modal.
+Se quiere calcular la moda de los ingresos por tiempo extra, de 20 trabajadores de una compañía
+manufacturera de celulares, en Ciudad Juárez, Chihuahua (cuadro 2.9).
+EJEMPLO 23

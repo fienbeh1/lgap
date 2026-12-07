@@ -1,0 +1,57 @@
+Planifi cación del proyecto 141
+Cuando el proyecto no tiene una única actividad de inicio o una única actividad de fi n,
+como en este ejemplo, es recomendable agregarlas, y se colocan como eventos de duración cero. Esto facilita su visualización.
+Los siguientes son los pasos que se sugieren para construir la red.
+Paso 1. Dibujar la red. Se deben tener en cuenta las precedencias y colocar el nombre o
+identifi cador de cada actividad y su duración.
+El siguiente diagrama muestra los eventos de inicio y fi n del proyecto como hitos con duración cero. Fueron elaborados con PERT Chart EXPERT y modifi cados con fi nes didácticos.
+Iniciación
+Actividad A
+Dur. 0 días
+Dur. 3 días
+Actividad E
+Dur. 2 días
+cierre
+Dur. 0 días
+Actividad D
+Dur. 1 días
+Actividad C
+Dur. 2 días
+Actividad B
+Dur. 2 días
+Atn. Iniciación y cierre
+Figura 4.13 Diagrama de red con actividades y sus duraciones
+Paso 2. Calcular el Inicio más temprano (ES) y la Terminación más temprana (EF). Los
+inicios y terminaciones se estimarán en días y posteriormente se determinarán las fechas.
+Se procederá de izquierda a derecha (del inicio del proyecto hacia el fi n), nodo a nodo,
+calculando para cada uno el ES y la EF.
+2.1 Si la actividad no tiene predecesoras, ES será cero.
+2.2 EF = ES + Dur.
+2.3 Si la actividad tiene predecesoras, ES será la mayor de las EF de las actividades
+que la preceden.
+La siguiente tabla de fechas y días laborables puede ayudar. Es importante tener en cuenta que si la actividad dura un día y comienza desde el inicio de la jornada laboral, la fecha
+de ES y EF es la misma. En ese caso la actividad que sigue no puede empezar el mismo
+día, sino el siguiente.
+FECHA
+FECHA
+29/01/09
+Sí
+03/02/09
+Sí
+30/01/09
+Sí
+04/02/09
+Sí
+31/01/09
+No
+05/02/09
+Sí
+01/02/09
+No
+06/02/09
+Sí
+02/02/09
+Sí
+07/02/09
+No
+Tabla 4.6 Fechas y días laborables

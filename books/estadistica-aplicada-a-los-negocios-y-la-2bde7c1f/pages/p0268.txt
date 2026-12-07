@@ -1,0 +1,59 @@
+7.5 Aproximación de la distribución normal a la binomial
+babilidad de que 60% o más clientes regresen a comer durante una semana en la que 80 nuevos (primera vez) clientes comieron en Santoni?
+Observe que se cumplen las condiciones relacionadas con la distribución binomial: 1) sólo
+hay dos posibles resultados: un cliente regresa para consumir alimentos o no lo hace; 2) es
+posible contar el número de éxitos, lo cual significa, por ejemplo, que 57 de los 80 clientes
+regresan; 3) las pruebas son independientes, lo cual significa que si la persona número 34
+regresa a comer por segunda vez, esto no influye en el hecho de que la persona 58 vuelva;
+4) la probabilidad de que un cliente vuelva se mantiene en 0.70 para los 80 clientes.
+Por consiguiente, es aplicable la fórmula binomial (6-3), descrita en la página 196.
+P(x)  nCx ()x (1  )nx
+Para determinar la probabilidad de que 60 o más clientes regresen para consumir pizza,
+primero necesita calcular la probabilidad de que regresen exactamente 60 clientes. Es decir:
+P(x  60)  80C60 (.70)60 (1  .70)20  .063
+En seguida determine la probabilidad de que exactamente 61 clientes regresen. Es decir:
+P(x  61)  80C61 (.70)61 (1  .70)19  .048
+Continúe con el proceso hasta obtener la probabilidad de que regresen los 80 clientes. Por último, sume las probabilidades de 60 a 80. Resulta engorroso resolver este problema con este
+procedimiento. También se puede utilizar un paquete de software de computadora, como
+Minitab o Excel, para determinar las diversas probabilidades. A continuación aparece una lista
+de las probabilidades binomiales para n  80 y   0.70, y x, el número de clientes que regresan, que oscila de 43 a 68. La probabilidad de que regrese cualquier cantidad de clientes inferior a 43 o superior a 68 es menor que 0.001. También es posible suponer que estas probabilidades son iguales a 0.000.
+Número
+Número
+de clientes
+de clientes
+que regresan
+Probabilidad
+que regresan
+Probabilidad
+.001
+.097
+.002
+.095
+.003
+.088
+.006
+.077
+.009
+.063
+.015
+.048
+.023
+.034
+.033
+.023
+.045
+.014
+.059
+.008
+.072
+.004
+.084
+.002
+.093
+.001
+Se determina la probabilidad de que 60 o más clientes regresen al sumar 0.063  0.048
+ . . .  0.001, que equivale a 0.197. Sin embargo, un vistazo a la gráfica de la página siguiente muestra la similitud de esta distribución con una distribución normal. Todo lo que necesita
+es “arreglar” las probabilidades discretas para obtener una distribución continua. Además, trabajar con una distribución normal implicará unos cuantos cálculos más que hacerlo con la
+binomial.
+El truco consiste en permitir que la probabilidad discreta de 56 clientes quede representada por un área bajo la curva continua entre 55.5 y 56.5; después, permitir que la probabilidad de los 57 clientes quede representada por un área entre 56.5 y 57.5, etc. Este enfoque es
+exactamente contrario al de redondear las cifras a un número entero.

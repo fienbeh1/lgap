@@ -1,0 +1,127 @@
+La base es $300 y el gradiente es $50. Por lo tanto, utilizando la ecuación (9.4), se
+tiene
+⎤
+⎡
+0.14
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎤
+⎠
+⎟⎟
+−
+−
+⎡
+=
+0.14
+(48)(0.14)
++
+⎛
+⎞
+⎥⎥⎥
+⎢⎢⎢
+⎝
+⎜⎜
+F
++
+0.14
+⎞
+⎛
+0.14
+⎞
+⎛
+⎦
+⎣
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+F
+$78 356.22
+Para calcular la cantidad total depositada por Pablo, se utiliza la ecuación (4.2):
+=
++
+=
+S
+2 (300
+2650)
+$70 800
+Si Pablo depositó un total de $70 800 y el monto obtenido fue de $78 356.22, entonces el interés ganado fue:
+=
+−
+=
+I
+78 356.22
+70 800
+$7556.22
+■
+Ejemplo 9.14
+La compañía Alfa & Omega, S.A., ha firmado un contrato según el cual tiene que realizar los siguientes pagos: $200 000 de inmediato; $100 000 al final del primer trimestre;
+$80 000 al final del segundo; $60 000 al final del tercero; $40 000 al final del cuarto y
+$20 000 al final del quinto trimestre. ¿Qué cantidad de dinero debe invertir la compañía en este momento en un fondo especial que gana el 12% capitalizable en forma
+trimestral, para poder realizar los pagos indicados?
+Solución
+40 000
+100 000
+200 000
+80 000
+60 000
+20 000
+P
+5 trimestres
+Eliminando el pago inmediato de $200 000, los flujos de efectivo decrecen en forma
+aritmética, por lo tanto,
+A  100 000
+G  20 000
+n  5
+i  12% anual  3% trimestral
+Sustituyendo los datos en la ecuación (9.3), se tiene
+(
+)
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+−
+P
+100 000
+0.03
+0.03
+20 000
+(0.03)
+(5)(0.03)
+(1
+0.03)
+⎥⎥⎥+ −
+−
++
+⎢⎢⎢
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+⎣
+⎦
+P
+$280 195.21
+La cantidad de dinero que debe invertirse es de $280 195.21. Esta cantidad no toma
+en cuenta el pago inmediato de $200 000.
+■
+Matemáticas financieras

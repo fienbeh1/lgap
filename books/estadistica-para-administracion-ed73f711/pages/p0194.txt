@@ -1,0 +1,64 @@
+Capítulo 3 Probabilidad
+Sean los sucesos que se muestran en el cuadro 3.22:
+C
+Cuadro 3.22
+Suceso
+Estado del tiempo
+A
+Un día con lluvia (LL)
+B
+Un día nublado (N)
+a) ¿Cuál es la probabilidad de que sea un día lluvioso y nublado?
+y
+(
+)
+0.60
+P L
+N
+L
+b) ¿Cuál es la probabilidad de seleccionar un día lluvioso, dado que sabemos que el día está
+nublado?
+y
+(
+/
+)
+(
+)
+(
+)
+P L N
+L L
+N
+P N
+L
+L
+(
+/
+)
+0.86
+P L N
+L
+¿Cómo saber cuándo dos o más sucesos son independientes?
+Para encontrar la probabilidad de sucesos independientes, se parte del hecho de que los sucesos A y B sean mutuamente excluyentes (A y B) 5 f; si se cumple lo anterior, entonces la
+probabilidad del suceso B dado que el suceso A ocurrió es igual que cero [P(B/A) 5 0]. Esto se
+debe a que A impide la ocurrencia de B; en otras palabras, B no puede ocurrir si A ha ocurrido
+[P(A) Z 0].
+Definición
+Dados los sucesos A y B, se dice que el suceso A es independiente del suceso B si la probabilidad
+de ocurrencia de A no influirá de ninguna forma en la probabilidad de ocurrencia de B.
+P(B/A) 5 P(B) o P(A/B) 5 P(A)
+Si el muestreo se realiza con sustitución, entonces para que el suceso A y el suceso B sean independientes debe cumplirse:
+P(A y B) 5 P(A) P(B) o P(A y B) 5 P(B) P(A)
+Cuando el muestreo es sin sustitución, para que el suceso A y el suceso B sean independientes
+se debe cumplir:
+P(A y B) 5 P(B/A) P(A) o P(A y B) 5 P(A/B) P(B)
+1. En un grupo de estudiantes de la universidad formado por 35 mujeres y 15 hombres, se sabe
+que 14 mujeres y 6 hombres adeudan una asignatura. Calcular los siguientes sucesos:
+EJEMPLO 10
+Sucesos
+A 5
+un estudiante hombre adeude una asignatura (H).
+B 5
+un estudiante elegido al azar adeude una asignatura dado que el estudiante es hombre (AA/H).
+C 5
+los sucesos de que sea hombre y adeudar una asignatura son independientes.

@@ -1,0 +1,50 @@
+La depreciación anual en un año cualquiera es la suma del depósito hecho más el
+interés ganado en ese año.
+■
+Ejemplo 11.16
+Una empresa pagó $510 000 por un equipo acondicionador de aire. El aparato tiene una
+vida útil promedio de 12 años y se le estima un valor de desecho de cero. Determine la
+depreciación acumulada y el valor en libros al cabo de 6 años considerando una tasa
+promedio de interés del 12% anual.
+Solución
+En primer lugar, es necesario obtener la depreciación anual.
+=
+−
+=
+D
+(510 000)(0.12)
+(1.12)
+$21 132.77
+El depósito de $21 132.77 anuales es una cantidad constante. Por lo tanto, la depreciación acumulada al cabo de 6 años será el valor futuro del depósito anual; esto es:
+6 −
+⎡
+⎤
+Depreciación acumulada = 21 132.77 (1.12)
+0.12
+$171 496.42
+⎢⎢⎢
+⎥⎥⎥
+=
+⎣
+⎦
+Por lo tanto,
+Valor en libros = Costo – Depreciación acumulada
+Valor en libros = 510 000 – 171 496.42 = $338 503.58
+■
+Ejercicios 11.5
+Utilice el método del fondo de amortización en cada uno de los siguientes
+ejercicios.
+1. Un equipo industrial tiene un costo de $435 000 y un valor de salvamento
+de $50 000, siendo su vida útil de 5 años. Elabore la tabla de depreciación
+tomando en cuenta que los depósitos anuales producen el 12% de interés
+anual.
+2. Una escuela adquiere equipo de cómputo con valor de $240 000. Su vida
+útil esperada es de 3 años y su valor de desecho de $45 000. Elabore la tabla
+de depreciación considerando una tasa de interés del 10%.
+3. La construcción de una bodega ha costado $634 000, tiene una vida útil
+de 20 años y se estima que no tendrá valor de desecho. Considerando una
+tasa de interés del 9% anual, calcule:
+a) la depreciación anual y
+b) la depreciación acumulada y el valor en libros al cabo de 15 años.
+4. Una empresa embotelladora de refrescos compró 10 camiones para el reparto de refrescos a tiendas de autoservicio y de abarrotes a un costo de
+Matemáticas financieras

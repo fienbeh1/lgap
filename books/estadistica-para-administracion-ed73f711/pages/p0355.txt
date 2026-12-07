@@ -1,0 +1,81 @@
+Pruebas con dos muestras
+Paso 1: H0: m1 5 m2, no hay diferencia entre los sistemas de atención al contribuyente
+(m1 2 m2 5 0).
+H1 : m1 Z m2, hay diferencia entre los sistemas de atención al contribuyente.
+Prueba de hipótesis para la diferencia entre dos medias de dos extremos, bilateral o de dos colas.
+Paso 2: a 5 0.10, para la muestra 1: X 1 5 4, S1 5 2.345 y n1 5 5; para la muestra 2: X 2 5 5,
+S2 5 2.828 y n2 5 6
+Paso 3: El valor del estadístico de prueba es:
+Primero se calcula la estimación conjunta de la varianza:
+1 2
+(
+1)
+(
+1)
+(5
+1)(2.345)
+(6
+1)(2.828)
+2.624
+S
+n
+S
+n
+S
+n
+n
+c
+después calcula el error estándar para la diferencia de dos medias muestrales:
+⎡
+⎤
+s
+(2.624)
+1.5889
+⎦⎥
+S
+n
+n
+X
+X
+c
+⎣⎢
+y t es:
+2 m 2 m
+s
+(
+)
+(
+)
+(4
+6)
+(0)
+1.588
+0.6294
+t
+X
+X
+X
+X
+Paso 4: Establecer la regla de decisión. Buscar en las tablas de la distribución t el valor ta(n11n222)
+para pruebas de dos extremos: t(0.010,9)51.833.
+La región de rechazo es t . 1.833 o t , 21.833. Se calcula en Excel con:
+5DISTR.t.INV(0.10,9),
+ya que se trata de una prueba de dos extremos (figura 8.14).
+Zona de
+rechazo
+Zona de
+rechazo
+Zona de aceptación
+0.05
+0.05
+21.833
+1.833
+20.6294
+F
+Figura 8.14
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de aceptación, el administrador deberá aceptar la hipótesis nula, la cual indica que no hay suficiente evidencia de que los tiempos medios de atención sean diferentes entre estos dos
+sistemas.
+Prueba de hipótesis para diferencia entre proporciones:
+muestras grandes
+Esta prueba permite comparar las proporciones poblacionales desconocidas de dos poblaciones
+(P1 y P2 no se conocen) mediante las proporciones de dos muestras (p1 y p2), una de cada población. Las muestras tomadas de cada población binomial son independientes y suficientemente

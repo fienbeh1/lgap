@@ -1,0 +1,61 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+El área bajo la curva menor a Z 5 21.56, es de 0.06 o 6%
+P (p , 0.16/P 5 0.20) 5 0.5 2 0.4406 5 0.059 > 0.06
+La distribuidora Equipo de Computo S.A. de C.V., realiza pedidos grandes de USB, históricamente ha detectado que el embalaje de la USB en un 10% llega dañado. El encargado de control
+de calidad de la distribuidora selecciona una muestra de 100 embalajes del último pedido que se
+recibió. ¿Cuál es la probabilidad de que la proporción muestral tenga:
+EJEMPLO 10
+a) entre 9% y 12% del embalaje de la USB dañado?
+b) menos del 8% del embalaje de la USB dañado?
+Datos
+a) P 5 0.10
+n 5 100
+Incógnita
+P (9% , p , 12%) 5 ?
+Solución
+P
+P
+n
+p
+s 5
+(1
+)
+0.1(0.9)
+0.03
+Factor de corrección de continuidad:
+0.005
+n
+(0.09
+0.005)
+0.1
+0.095
+0.1
+0.03
+0.17
+Z
+(0.12
+0.005)
+0.1
+0.03
+0.115
+0.1
+0.03
+0.5
+Z
+El área bajo la curva desde Z 5 20.17 hasta Z 5 0.5 es 0.2590 o 25.90%
+P (9% , p , 12% /0.10) 5 0.1915 1 0.0675 5 0.259
+b) P ( p , 8%/P 5 0.10) 5 ?
+(0.08
+0.005)
+0.1
+0.03
+0.075
+0.1
+0.03
+0.83
+Z
+El área bajo la curva menor a Z 5 20.83 es 0.2033 o 20.33%
+P (p , 8% /P 5 0.10) 5 0.5 2 0.2967 5 0.2033
+El administrador de Gemsa S.A. de C.V., ha determinado que el 20% de las ventas de la maquinaria de importación del año pasado, fue entrega después de 30 días de su compra. Si el administrador selecciona una muestra aleatoria de 400 ventas. ¿Cuál es la probabilidad de que la proporción
+muestral de los pedidos entregados dentro de los 30 días siguientes sea entre 0.20 y 0.25 inclusive.
+EJEMPLO 11

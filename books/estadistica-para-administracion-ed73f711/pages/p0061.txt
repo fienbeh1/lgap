@@ -1,0 +1,20 @@
+&QƥB@R
+acción anterior hasta completar el total de series del cuadro de distribución de frecuencias ver
+figura 1.18.
+F
+Figura 1.18
+6. Para quitar el número uno del eje de las abscisas, seleccionar el botón editar del cuadro de
+diálogo etiquetas del eje horizontal, después con la barra espaciadora del teclado dar varios
+espacios.
+7. Para cambiar la serie al eje horizontal, seleccionar las series que están en forma vertical y después dar doble clik al botón derecho del ratón y en el cuadro de diálogo Formato de leyenda
+del gráfico selecciona inferior.
+8. En este paso, se debe especificar el título de la gráfica, la etiqueta del eje equis (X ) y la del eje
+de las “Y ”. También pueden definirse aquí otras características de la gráfica como: poner o
+quitar líneas de división (figura 1.19).
+Intervalos de clase
+F
+Figura 1.19 Histograma.
+Polígono de frecuencias
+Este consiste en un gráfico de línea que se construye sobre el sistema de coordenadas cartesianas,
+en el eje de las abscisas se colocan las marca de clase del intervalo (valor medio del intervalo) y un
+punto a la altura igual a la frecuencia absoluta asociada con ese intervalo de clase; después estos

@@ -1,0 +1,59 @@
+12.8 ANOVA de dos vías con interacción
+20. Considere la tabla ANOVA de dos vías parcialmente terminada. Suponga que hay cuatro niveles
+del factor A y tres niveles del factor B. El número de réplicas por celda es 5. Complete la tabla y
+realice pruebas para determinar si hay alguna diferencia significativa entre las medias del factor A,
+entre las medias del factor B o entre las medias de la interacción. Utilice el nivel de significancia
+de 0.05. (Sugerencia: estime los valores de la tabla F.)
+ANOVA
+Fuente
+SS
+gl
+MS
+F
+Factor A
+Factor B
+Interacción
+Error
+Total
+1 000
+21. El distribuidor del Wapakoneta Daily News, periódico regional del suroeste de Ohio, considera tres
+tipos de máquinas expendedoras, o “anaqueles”. La gerencia desea saber si los modelos de
+máquinas afectan las ventas. Los anaqueles se designan como J-1000, D-320 y UV-57. La gerencia también desea saber si la ubicación de los anaqueles, ya sea dentro o fuera de los supermercados, afecta las ventas. A cada una de las seis tiendas similares les asignan de forma aleatoria
+una combinación de máquina y ubicación. Los siguientes datos muestran el número de periódicos
+vendidos durante cuatro días.
+Ubicación/máquina
+J-1000
+D-320
+UV-57
+Dentro
+33, 40, 30, 31
+29, 28, 33, 33
+47, 39, 39, 45
+Fuera
+43, 36, 41, 40
+48, 45, 40, 44
+37, 32, 36, 35
+a) Trace la gráfica de interacción. Con base en sus observaciones, ¿hay algún efecto de interacción? A partir de la gráfica, describa el efecto de interacción entre la máquina y su posición.
+b) Utilice el nivel de significancia de 0.05 para probar los efectos de posición, máquina e interacción sobre las ventas. Reporte los resultados estadísticos.
+c) Compare las ventas medias dentro y fuera de cada máquina mediante técnicas estadísticas.
+¿Cuál es su conclusión?
+22. Una compañía importante está organizada en tres áreas funcionales: manufactura, marketing e
+investigación y desarrollo. Los empleados afirman que la compañía les paga a las mujeres menos
+que a los hombres en puestos similares. La compañía hizo una selección aleatoria de cuatro hombres y cuatro mujeres en cada área, y registró sus salarios semanales en dólares.
+Área/género
+Femenino
+Masculino
+Manufactura
+1 016, 1 007, 875, 968
+978, 1 056, 982,
+Marketing
+1 045, 895, 848, 904
+1 154, 1 091, 878,
+Investigación y desarrollo
+770, 733, 844, 771
+926, 1 055, 1 066, 1 088
+a) Dibuje la gráfica de interacción. Con base en sus observaciones, ¿hay algún efecto de interacción? A partir de la gráfica, describa el efecto de la interacción del género y el área sobre el
+salario.
+b) Utilice el nivel de significancia de 0.05 para probar los efectos del género, el área e interacción
+sobre el salario. Reporte los resultados estadísticos.
+c) Compare las ventas medias de hombres y mujeres en cada área mediante técnicas estadísticas. ¿Qué le recomendaría a la compañía?

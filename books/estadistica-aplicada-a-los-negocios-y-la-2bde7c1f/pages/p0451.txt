@@ -1,0 +1,41 @@
+CAPÍTULO 12 Análisis de la varianza
+9.
+Un inversionista en bienes raíces considera invertir en un centro comercial en los suburbios de
+Atlanta, Georgia, para lo cual evalúa tres terrenos. El ingreso familiar en el área circundante al centro comercial propuesto tiene una importancia particular. Se selecciona una muestra aleatoria de
+cuatro familias cerca de cada centro comercial propuesto. A continuación se presentan los resultados de la muestra. A un nivel de significancia de 0.05, ¿el inversionista puede concluir que hay
+una diferencia entre los ingresos medios? Utilice el procedimiento de prueba de hipótesis habitual
+de cinco pasos.
+Área de Southwyck
+Franklin Park (en
+Old Orchard (en
+(en miles de dólares)
+miles de dólares)
+miles de dólares)
+10. La gerente de una compañía de software desea estudiar el número de horas que los directivos de
+diversas empresas utilizan sus computadoras de escritorio. El gerente seleccionó una muestra
+de cinco ejecutivos de cada una de tres industrias. A un nivel de significancia de 0.05, ¿puede la
+gerente concluir que hay una diferencia entre los promedios de horas por semana que se utilizan
+las computadoras en la industria?
+Bancaria
+Detallista
+De seguros
+12.6 Tratamiento e inferencia
+sobre pares de medias
+Suponga que realiza el procedimiento ANOVA y toma la decisión de rechazar la hipótesis nula.
+Esto permite concluir que no todas las medias de tratamiento son iguales. Algunas veces esta
+conclusión sería satisfactoria, pero otras se desea conocer cuáles medias de tratamiento difieren. En esta sección se proporcionan los detalles de prueba para saber cuáles medias de tratamiento difieren.
+Recuerde que en el ejemplo de Brunner Research respecto de las calificaciones que aplicaron los pasajeros de aerolíneas, había una diferencia entre las medias de tratamiento. Es
+decir, se rechazó la hipótesis nula y se aceptó la hipótesis alternativa. Si las calificaciones
+de los pasajeros no difieren, la pregunta es: ¿entre qué grupos difieren las medias de tratamiento?
+Se dispone de varios procedimientos para responder esta pregunta. El más simple es
+emplear intervalos de confianza, es decir, la fórmula (9-2). A partir de la captura de pantalla de
+la computadora del ejemplo anterior (consulte la página 424), observe que la calificación media
+muestral de los pasajeros del servicio de la aerolínea Northtern es 87.25, mientras la media muestral de los que califican el servicio de la aerolínea Branson es 69.00. ¿Existe suficiente disparidad para justificar la conclusión de que hay una diferencia significativa entre las
+calificaciones de satisfacción medias de las dos aerolíneas?
+OA6 Desarrollar intervalos
+de confianza de la diferencia
+entre medias de tratamiento
+e interpretar los resultados.
+La distribución t, descrita en los capítulos 10 y 11, sirve como base de esta prueba.
+Recuerde que una de las suposiciones de ANOVA es que las varianzas poblacionales de todos
+los tratamientos son las mismas. Este valor común de la población es el error medio cuadrá-

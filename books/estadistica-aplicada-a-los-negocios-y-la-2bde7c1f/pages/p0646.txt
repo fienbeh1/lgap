@@ -1,0 +1,59 @@
+16.8 Variación estacional
+16.8 Variación estacional
+Con anterioridad se mencionó que la variación estacional es otro componente de
+una serie de tiempo. Las series de negocios, como las ventas de automóviles, los
+embarques de botellas de bebidas de cola y la construcción residencial, tienen
+periodos de actividad superior e inferior al promedio cada año. En el área de producción, una razón para analizar las fluctuaciones estacionales es contar con un
+abastecimiento suficiente de materias primas que permita cumplir con la cambiante demanda estacional. La división de recipientes de vidrio de una compañía importante del sector, por ejemplo, fabrica botellas de cerveza no retornables, frascos
+para yodo, frascos para aspirina, botellas para cemento plastificado, etc. El departamento de programación de producción necesita saber cuántas botellas debe producir y cuándo de cada tipo. Una corrida de demasiadas botellas de un tipo puede
+ocasionar un problema grave de almacenamiento. La producción no se puede basar
+por completo en los pedidos existentes, pues muchos pedidos se hacen por teléfono para su embarque inmediato. Como la demanda de muchas botellas varía de
+acuerdo con la temporada, una proyección con una anticipación de un año o dos,
+por mes, es esencial para lograr una programación adecuada.
+Un análisis de las fluctuaciones estacionales durante un periodo de años también puede ayudar para evaluar las ventas actuales. Las ventas habituales de tiendas departamentales en Estados Unidos, salvo las ventas por correo, aparecen
+como índices en la tabla 16-5. Cada índice representa las ventas promedio de un
+periodo de varios años. Las ventas reales de algunos meses estuvieron arriba del promedio
+(representado por un índice mayor que 100), y las ventas de los demás meses, debajo del promedio. El índice de 126.8 de diciembre indica que, por lo regular, las ventas de diciembre son
+26.8% superiores al mes promedio; el índice de 86.0 de julio indica que las ventas departamentales de este mes casi siempre son 14% menores a las de un mes promedio.
+TABLA 16-5 Índices estacionales habituales de ventas en tiendas departamentales en Estados Unidos,
+excluyendo las ventas por correo
+Enero
+87.0
+Julio
+86.0
+Febrero
+83.2
+Agosto
+99.7
+Marzo
+100.5
+Septiembre
+101.4
+Abril
+106.5
+Octubre
+105.8
+Mayo
+101.6
+Noviembre
+111.9
+Junio
+89.6
+Diciembre
+126.8
+Suponga que un gerente de tienda emprendedor, en un esfuerzo por estimular las ventas
+durante diciembre, introdujo diversas promociones únicas, como coros de villancicos por toda
+la tienda, exhibiciones mecánicas y dependientes vestidos con trajes de Santa Claus. Cuando
+se calculó el índice de ventas de ese mes, fue 150.0. En comparación con las ventas de
+diciembre habituales de 126.8, se concluyó que el programa de promoción fue un gran éxito.
+Determinación de un índice estacional
+Un conjunto habitual de índices mensuales consta de 12 índices representativos de los datos
+de un periodo de 12 meses. Es lógico que haya cuatro índices estacionales habituales con los
+datos reportados en el trimestre. Cada índice es un porcentaje, cuyo promedio anual es igual
+a 100.0; es decir, cada índice mensual indica el nivel de ventas, producción u otra variable en
+relación con el promedio anual de 100.0. Un índice habitual de 96.0 en enero indica que las
+ventas (o cualquier otra variable) están, en general, 4% debajo del promedio del año. Un índice de 107.2 en octubre significa que la variable está, en general, 7.2% arriba de él.
+OA6 Determinar e interpretar un conjunto de índices
+estacionales.
+Hay varios métodos para medir las fluctuaciones estacionales habituales en una serie de
+tiempo. El método más común para calcular el patrón estacional habitual se denomina méto-

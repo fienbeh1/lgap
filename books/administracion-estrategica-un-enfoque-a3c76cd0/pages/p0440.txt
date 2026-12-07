@@ -1,0 +1,51 @@
+Parte 4 *NQMFNFOUBOEPFTUSBUFHJBT
+reales, como la tasa de interés y el plazo del préstamo. Por último, el departamento de
+empaque armaba un paquete completo de información y lo entregaba al representante
+de ventas, quien a su vez se lo entregaba al cliente.
+Esta serie de actividades transfuncionales tardaban un promedio de siete días en
+completarse, y los representantes de ventas se quejaban siempre de que este retraso generaba un bajo nivel de capacidad de respuesta que reducía la satisfacción de los clientes. Se
+dieron cuenta de que el tiempo que pasaban los diferentes especialistas de las diferentes
+funciones procesando una solicitud de crédito era sólo de noventa minutos. El proceso
+de aprobación de siete días fue resultado de la tardanza en transmitir la información
+y las solicitudes entre departamentos. Los directivos también se percataron de que las
+actividades que ocurrían en cada departamento no eran complejas, cada departamento
+tenía su sistema de cómputo propio que contenía sus procedimientos laborales, pero el
+trabajo que se realizaba era rutinario.
+Armados con esta información, los directivos de IBM se dieron cuenta de que el proceso de aprobación podía sujetarse a la reingeniería y convertirse en un proceso central,
+realizado por sólo una persona con un sistema de cómputo que contuviera toda la información necesaria y los procedimientos laborales para realizar las cinco actividades para
+procesar un préstamo. Si la aplicación fuera compleja, un equipo de expertos estaba listo
+para ayudar a procesarlo, pero IBM encontró que, después del esfuerzo de reingeniería,
+se podía realizar una solicitud típica en cuatro horas, en lugar de los siete días de antes.
+Un representante de ventas podía regresar con el cliente ese mismo día para cerrar el
+trato y toda la incertidumbre que rodeaba a la transacción se eliminó.
+Como lo observan los consultores de reingeniería, Hammer y Chamy, esta sorprendente mejora en el desempeño fue producto de un cambio radical a todo el proceso.
+El cambio por medio de la reingeniería requiere que los administradores regresen a lo
+básico y separen cada paso en el proceso de trabajo para identiicar una forma mejor
+de coordinar e integrar las actividades necesarias para ofrecer a los clientes bienes y
+servicios. Tal como este ejemplo explica, la introducción de una nueva TI es un aspecto
+integral de la reingeniería. TI también permite a una empresa reestructurar su jerarquía
+debido a que ofrece más información y de mejor calidad. La TI en la actualidad es parte
+integral del proceso de implementación de estrategias.
+Resumen
+3. Las principales cuestiones en el diseño de la estruc1. Implementar con éxito el modelo y estrategias de
+tura organizacional son: cómo agrupar las tareas,
+funciones y divisiones; cómo asignar la autoridad
+y la responsabilidad (si tener una organización alta
+o plana o tener una estructura centralizada o descentralizada), y cómo usar los mecanismos integradores para mejorar la coordinación entre funciones
+(como contratos directos, roles de enlace y equipos).
+4. El control estratégico ofrece los sistemas de moninegocio de una empresa depende del diseño organizacional, del proceso de elegir la combinación
+correcta entre estructura organizacional, sistemas
+de control y cultura. Las empresas necesitan monitorear y supervisar el proceso de diseño organizacional para lograr una rentabilidad superior.
+2. El diseño organizacional eicaz puede aumentar la
+rentabilidad de dos maneras. Primero, economiza
+en los costos burocráticos y ayuda a una empresa
+a reducir su estructura de costos. Segundo, mejora
+la capacidad de las funciones creadoras de valor
+de una empresa para lograr una superioridad en la
+eiciencia, calidad, innovación y capacidad de respuesta al cliente, y obtener las ventajas de la diferenciación.
+toreo e incentivos necesarios para hacer funcionar
+la estructura organizacional como se pretende y
+extender el gobierno corporativo hacia todos los
+niveles dentro de la empresa. Los principales tipos
+de sistemas de control estratégico son el control
+personal, el control del resultado y el control del

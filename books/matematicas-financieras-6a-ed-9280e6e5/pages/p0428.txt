@@ -1,0 +1,206 @@
+Ejemplo 9.17
+¿Por qué cantidad fue un crédito para la compra de una máquina si ésta se amortiza
+mediante 6 pagos mensuales a una tasa de interés del 26% capitalizable cada mes? El
+primer pago es por $5000, el segundo pago es el doble del primero, el tercer pago es el
+doble del segundo, y así sucesivamente.
+Solución
+40 000
+160 000
+10 000
+20 000
+80 000
+P
+6 meses
+Se observa que los pagos forman una serie de gradiente geométrico, donde A 
+$5000 y g  2. Por la ecuación (9.5), se tiene:
+−
+⎡
+⎤
+0.26
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+P
+=
+0.26
+−
+−
+⎣
+⎦
+P
+$282 501.78
+■
+La situación más común que se presenta en las series de gradiente geométrico es
+que el gradiente sea un porcentaje fijo. En este caso, cada pago es igual al anterior
+multiplicado por la constante (1  j), donde j es el gradiente en porcentaje, expresado
+en forma decimal.
+Para esta situación, el diagrama de tiempo es el siguiente:
+A(1 + j)3
+A(1 + j)n – 1
+A
+A(1 + j)
+A(1 + j)2
+A(1 + j)n – 2
+n
+…
+n – 1
+El valor presente de la serie de gradiente anterior se obtiene al sustituir g por (1  j)
+en la ecuación (9.5). Esto es,
+⎡
+⎤
+⎡
+⎤
+n
+n
+n
+n
+−
+−
+P
+A
+g
+i
+g
+i
+A
+j
+i
+j
+i
+(1
+)
+(1
+)
+(1
+) (1
+)
+(1
+)
+(1
+)
+=
++
+−
+−
++
+=
++
++
+−
++
+−
++
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+⎣
+⎦
+Por lo tanto,
+⎡
+⎤
+P
+A
+j
+i
+j
+i
+(1
+) (1
+)
+n
+n
+=
++
++
+−
+−
+−
+⎢⎢⎢
+⎥⎥⎥
+donde z
+i
+j
+(9.6) ■
+⎣
+⎦
+El valor futuro de la serie de gradiente geométrico se obtiene al sustituir la ecuación (9.6) en la fórmula del interés compuesto; esto es,
+⎧
+⎨⎪
+⎫
+⎬⎪
+⎡
+⎤
+n
+n
+−
+F
+P
+i
+A
+j
+i
+j
+i
+i
+(1
+)
+(1
+) (1
+)
+(1
+)
+n
+=
++
+=
++
++
+−
+−
+⎢⎢⎢
+⎥⎥⎥
+n
+⎭⎪
++
+⎩⎪
+⎣
+⎦
+Simplificando se tiene,
+⎡
+⎤
+F
+A
+j
+i
+j
+i
+(1
+)
+(1
+)
+n
+n
+=
++
+−
++
+−
+⎢⎢⎢
+⎥⎥⎥
+donde z
+i
+j
+(9.7) ■
+⎣
+⎦
+Otras anualidades

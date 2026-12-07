@@ -1,0 +1,62 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Para calcular el cuartil 1 del siguiente conjunto de datos: 1, 3, 4, 2, 3, 5, 5, 6, 6, 7 capturados por
+columna en las celdas C5 a C14, se usa la función de la celda E6, la cual es:
+EJEMPLO 28
+5CUARTIL(C5:C14,1),
+que da como resultado tres, es decir, Q1 5 3; lo que significa que 25% de los datos es menor que tres.
+Deciles
+Los deciles son números que dividen a una serie ordenada de datos en 10 partes porcentualmente
+iguales, y no en cuatro como en el caso de los cuartiles. Los deciles pueden calcularse del decil 1
+(D1) al decil 9 (D9).
+La fórmula para el cálculo de datos agrupados en una tabla de distribución de frecuencias es:
+⎡
+⎤
+⎦⎥
+(2.19)
+( /10)
+(
+)
+D
+L
+k n
+F
+f
+T
+k
+k
+k
+⎣⎢
+k
+donde:
+k 5 1, 2, 3, 4, 5, 6, 7, 8, 9 el número de decil por calcular.
+Lk 5 límite real inferior de la clase que contiene el decil k.
+La clase del decil k se determina de forma similar que el caso de la mediana (k (n/10)).
+n 5 número de datos.
+Fk 5 frecuencia acumulada de la clase que antecede a la clase del decil k.
+ƒk 5 frecuencia absoluta de la clase del decil k.
+T 5 tamaño del intervalo de la clase del decil k.
+Con los datos del cuadro 2.15 del ejemplo 2.27, encuentre el decil 6.
+1. Se ubica la clase que contiene el decil 6:
+k (n/10) 5 6(208/10) 5 dato 125
+Con ayuda de la frecuencia acumulada se busca el dato 125.
+2. El dato buscado se ubica en la clase 5.
+3. Se determinan las variables de la fórmula de cálculo del decil.
+L6 5 219.5, n 5 208, F65102, ƒ6552 y T 5 4
+4. Se sustituyen los valores de las variables en la fórmula y se obtiene el valor del decil 6.
+219.5
+6(208 /10)
+(102)
+(4)
+D
+⎡
+⎣⎢
+⎤
+⎦⎥
+D6 5 221.25
+Este estadístico indica que 60% de los trabajadores de la muestra tiene un ingreso extra inferior que 221.25 pesos.
+Percentiles
+Es una medida estadística que se usa mucho cuando se quiere clasificar o ubicar características en
+las personas (peso, estatura, etc.). Estas medidas son números que dividen una sucesión de datos
+ordenados en 100 partes porcentualmente iguales.
+Si los datos se encuentran agrupados en una tabla de frecuencias, entonces los percentiles se
+calculan mediante la siguiente fórmula:

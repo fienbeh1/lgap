@@ -1,0 +1,54 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+32. A un inspector de carne del estado de Iowa se le encargó calcular el peso neto medio de los
+paquetes de carne molida con la etiqueta “3 libras”. Por supuesto, se da cuenta de que los paquetes no pesan precisamente 3 libras. Una muestra de 36 paquetes revela que el peso medio es de
+3.01 libras, con una desviación estándar de 0.03 libras.
+a) ¿Cuál es la media poblacional estimada?
+b) Determine el intervalo de confianza de 95% de la media poblacional.
+33. Como parte de su paquete promocional, la Cámara de Comercio de Milwaukee desea tener una
+estimación del costo medio mensual de un apartamento de una recámara. Una muestra aleatoria
+de 40 apartamentos disponibles para renta reveló que el costo medio mensual era de $323. La
+desviación estándar de la muestra es $25.
+a) Determine un intervalo de confianza de 98% para el precio medio de la población.
+b) ¿Es razonable concluir que la media poblacional fue de $350 por mes?
+34. Una encuesta reciente a 50 ejecutivos despedidos reveló que tardaron 26 semanas en colocarse
+en otro puesto. La desviación estándar de la muestra fue de 6.2 semanas. Construya el intervalo
+de confianza de 95% de la media de población. ¿Es razonable que la media poblacional sea de
+28 semanas? Justifique su respuesta.
+35. Marty Rowatti recién asumió el puesto de director de la YMCA de South Jersey. Le gustaría contar con datos recientes sobre el tiempo que han pertenecido a la YMCA sus miembros actuales.
+Para investigarlo, suponga que selecciona una muestra aleatoria de 40 miembros actuales. El
+tiempo medio de membresía de quienes se encuentran en la muestra es de 8.32 años, y la desviación estándar, de 3.07 años.
+a) ¿Cuál es la media de la población?
+b) Construya un intervalo de confianza de 90% para la media poblacional.
+c) La directora anterior, en el breve informe que preparó al retirarse, indicó que ahora el tiempo
+medio de membresía era de “casi 10 años”. ¿Confirma la información esta aseveración? Cite
+evidencias.
+36. La American Restaurant Association reunió información sobre la cantidad de veces que los matrimonios jóvenes comen fuera de casa a la semana. Una encuesta de 60 parejas indicó que la cantidad media de comidas fuera de casa es de 2.76 comidas semanales, con una desviación
+estándar de 0.75, también por semana. Construya el intervalo de confianza de 97% de la media
+poblacional.
+37. La National Collegiate Athletic Association (NCAA) informó que la cantidad media de horas semanales que los asistentes de los entrenadores de fútbol invierten en entrenamiento y reclutamiento
+durante la temporada es de 70. Una muestra aleatoria de 50 asistentes indicó que la media de la
+muestra es de 68.6 horas, con una desviación estándar de 8.2 horas.
+a) De acuerdo con los datos de la muestra, construya el intervalo de confianza de 99% de la
+media de la población.
+b) ¿Incluye el intervalo de confianza de 99% el valor que sugiere la NCAA? Interprete este resultado.
+c) Suponga que decidió cambiar el intervalo de confianza de 99 a 95%. Sin realizar cálculos,
+¿aumentará el intervalo, se reducirá o permanecerá igual? ¿Qué valores de la fórmula cambiarán?
+38. El Departamento de Recursos Humanos de Electronics, Inc., desea incluir un plan dental como
+parte del paquete de prestaciones. La pregunta que se plantea es: ¿cuánto invierte un empleado
+común y su familia en gastos dentales al año? Una muestra de 45 empleados revela que la cantidad media que se invirtió el año pasado fue de $1 820, con una desviación estándar de $660.
+a) Construya el intervalo de confianza de 95% de la media poblacional.
+b) Al presidente de Electronics, Inc., se le proporcionó la información del inciso a). Éste indicó que
+podía pagar $1 700 de gastos dentales por empleado. ¿Es posible que la media poblacional
+pudiera ser de $1 700? Justifique su respuesta.
+39. Un estudiante llevó a cabo un estudio e informó que el intervalo de confianza de 95% de la media
+variaba de 46 a 54. Estaba seguro de que la media de la muestra era de 50; de que la desviación
+estándar de la muestra era de 16, y de que la muestra era de por lo menos 30 elementos, pero no
+recordaba el número exacto. ¿Puede usted ayudarle?
+40. Un estudio reciente llevado a cabo por la American Automobile Dealers Association reveló que la
+cantidad media de utilidades por automóvil vendido en una muestra de 20 concesionarias fue de
+$290, con una desviación estándar de $125. Construya el intervalo de confianza de 95% de la
+media poblacional.
+41. Un estudio de 25 graduados de universidades de cuatro años llevado a cabo por la American
+Banker’s Association reveló que la cantidad media que debía un estudiante por concepto de crédito estudiantil era de $14 381. La desviación estándar de la muestra fue de $1 892. Construya el
+intervalo de confianza de 90% de la media poblacional. ¿Es razonable concluir que la media de la
+población en realidad es de $15 000? Indique por qué.

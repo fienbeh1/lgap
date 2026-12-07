@@ -1,0 +1,62 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Resumen del capítulo
+I. Un diagrama de dispersión es una herramienta gráfica para representar la relación entre dos variables.
+A. La variable dependiente se representa a escala en el eje Y, y es la variable que se debe estimar.
+B. La variable independiente se representa a escala en el eje X, y es la variable que se emplea como
+estimador.
+II. El coeficiente de correlación mide la fuerza de la asociación lineal entre dos variables.
+A. Las dos variables deben estar al menos en la escala de medición del intervalo.
+B. El coeficiente de correlación varía desde 1.00 hasta 1.00.
+C. Si la correlación entre dos variables es 0, no hay asociación entre ellas.
+D. Un valor de 1.00 indica una correlación positiva perfecta, y uno de 1.00 indica una correlación
+negativa perfecta.
+E. Un signo positivo indica que hay una relación directa entre las variables, y un signo negativo, que
+hay una relación inversa.
+F. Se designa con la letra r, y se determina mediante la siguiente ecuación:
+r  ©(X  X)(Y  Y)
+(13-1)
+(n  1)sxsy
+G. Con la siguiente ecuación se determina si la correlación en la población es distinta de 0.
+t  r1n  2
+11  r 2
+con n  2 grados de libertad
+(13-2)
+III. En el análisis de regresión, se estima una variable con base en otra variable.
+A. La variable que se estima es la variable dependiente.
+B. La variable con la cual se hace la estimación es la variable independiente.
+1. La relación entre las variables debe ser lineal.
+2. Las dos variables, independiente y dependiente, deben estar a escala de intervalo o de
+razón.
+3. Con el criterio de mínimos cuadrados se determina la ecuación de regresión.
+IV. La recta de regresión de mínimos cuadrados es de la forma
+Yˆ  a  bX.
+Yˆ
+A.
+es el valor estimado de Y para un valor seleccionado de X.
+B. a es la constante o intersección.
+Yˆ
+1. Es el valor de
+cuando X  0.
+2. a se calcula con la siguiente ecuación.
+a  Y  bX
+(13-5)
+C. b es la pendiente de la recta ajustada.
+1. Muestra la cantidad de cambio de
+ante un cambio de una unidad en X.
+2. Un valor positivo de b indica una relación directa entre las dos variables, y un valor negativo, una relación inversa.
+3. El signo de b y el signo de r, el coeficiente de correlación, siempre son iguales.
+4. b se calcula con la siguiente ecuación.
+Yˆ
+b  rasy
+b
+(13-4)
+sx
+D. X es el valor de la variable independiente.
+V. En el caso de una ecuación de regresión, se prueba la pendiente para saber su significancia.
+A. Probamos la hipótesis de que la pendiente de la recta en la población es 0.
+1. Si no se rechaza la hipótesis nula, se concluye que no hay relación entre las dos variables.
+2. La prueba es equivalente a la que se realiza para el coeficiente de correlación.
+B. Al probar la hipótesis nula con respecto a la pendiente, el estadístico de prueba es n  2 grados de libertad.
+(13-6)
+t  b  0
+sb

@@ -1,0 +1,65 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+c)
+¿Qué límite inferior recomendaría para la primera clase?
+d)
+Organice el número de cambios de aceite como distribución de frecuencias.
+e)
+Comente la forma de la distribución de frecuencias. Determine, asimismo, la distribución de
+frecuencias relativas.
+13. El gerente de Bilo Supermarket, en Mt. Pleasant, Rhode Island, reunió la siguiente información
+sobre la cantidad de veces que un cliente visita la tienda durante un mes. Las respuestas de 51
+clientes fueron las siguientes:
+a)
+Comience a partir de 0 como límite inferior de la primera clase, utilice un intervalo de clase
+de 3 y organice los datos en una distribución de frecuencias.
+b)
+Describa la distribución. ¿Dónde tienden a acumularse los datos?
+c)
+Convierta la distribución en una distribución de frecuencias relativas.
+14. La división de servicios alimentarios de Cedar River Amusement Park, Inc., estudia la cantidad
+que gastan al día en alimento y bebida las familias que visitan el parque de diversiones. Una
+muestra de 40 familias que visitó el parque ayer revela que éstas gastan las siguientes cantidades:
+$77
+$18
+$63
+$84
+$38
+$54
+$50
+$59
+$54
+$56
+$36
+$26
+$50
+$34
+$44
+a)
+Organice los datos como distribución de frecuencias utilizando siete clases y el 15 como
+límite inferior de la primera clase. ¿Qué intervalo de clase eligió?
+b)
+¿Dónde tienden a acumularse los datos?
+c)
+Describa la distribución.
+d)
+Determine la distribución de frecuencias relativas.
+2.6 Representación gráfica
+de una distribución de frecuencias
+Es frecuente que gerentes de ventas, analistas de bolsa, administradores de hospitales y otros
+ejecutivos necesiten una vista rápida de las tendencias de las ventas, los precios de las acciones o costos de hospitalización. A menudo, estas tendencias se describen por medio de
+tablas y gráficas. Tres herramientas que serán de utilidad para representar gráficamente una
+distribución de frecuencias son el histograma, el polígono de frecuencias y el polígono de frecuencias acumuladas.
+OA6 Representar una
+distribución de frecuencias
+de datos por medio de
+histogramas o polígonos
+de frecuencia.
+Histograma
+Un histograma de una distribución de frecuencias basadas en datos cuantitativos se asemeja mucho a la gráfica de barras, que muestra la distribución de datos cualitativos. Las clases
+se señalan en el eje horizontal y las frecuencias de clase en el eje vertical. Las frecuencias de
+clase se representan por medio de las alturas de las barras. Ahora bien, existe una importante diferencia como consecuencia de la naturaleza de los datos. Por lo general, los datos cuantitativos se miden con escalas continuas, no discretas. Por consiguiente, el eje horizontal
+representa todos los valores posibles y las barras se colocan de forma adyacente para que
+muestren la naturaleza continua de los datos.
+HISTOGRAMA Gráfica en la que las clases se señalan en el eje horizontal y las frecuencias de
+clase en el eje vertical. Las frecuencias de clase se representan por medio de las alturas de
+las barras, que se dibujan de manera adyacente.

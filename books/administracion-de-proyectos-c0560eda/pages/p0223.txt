@@ -1,0 +1,46 @@
+Planifi cación del proyecto 199
+con los conocimientos y habilidades necesarios para realizar las tareas encomendadas.
+De no ser así, será necesario programar actividades de entrenamiento al equipo de trabajo participante.
+Adicionalmente, en proyectos grandes o complejos se justifi ca preparar un plan formal
+de administración de los recursos humanos. En éste se especifi can las políticas de administración de los recursos humanos; los objetivos del plan; quién participará, si es interno
+o externo; las fechas de entrada y salida del proyecto, de preferencia previendo cuál será
+su siguiente destino terminando el proyecto, cómo serán su contrato, jornada de trabajo
+y nivel salarial, y las acciones de entrenamiento que serán necesarias para que desarrolle
+sus tareas en forma conveniente.
+Matriza de roles y
+responsabilidades
+Organigrama
+Plan de administración de los
+recursos humans
+Elementos de contexto
+Activos organizacionales
+Requisitos del equipo de
+trabajo
+Planificación
+de los recursos
+humanos
+Figura 4.25 Documentos del proceso de planifi cación de los recursos humanos
+4.5.4 Documentos de la planifi cación de los recursos humanos
+La principal entrada del proceso lo constituye el listado de requisitos del equipo de trabajo, mientras que las salidas de la planifi cación de los recursos humanos están integradas
+por el organigrama, la matriz de roles y responsabilidades y el plan de administración de
+los recursos humanos del proyecto.
+Al fi nal de este capítulo se presentan los documentos correspondientes a la planifi cación de los recursos humanos del proyecto de tres casos de estudio. Se sugiere al lector
+elegir para su lectura y discusión el caso concreto que prefi era: de administración, de
+ingeniería o de tecnologías de información.
+A continuación presentamos una breve descripción de los documentos de la planifi cación de los recursos humanos de acuerdo con lo establecido por la Guía del PMBOK.
+4.5.4.1 Matriz de roles y responsabilidades
+Es “una matriz de asignación de responsabilidades que se utiliza para ilustrar las conexiones entre el trabajo que debe realizarse y los miembros del equipo del proyecto”.
+Errores y omisiones cometidos frecuentemente
+La matriz está incompleta.
+No contempla a todo el equipo de
+trabajo o todos los roles y responsabilidades necesarios en el proyecto.
+Incluye a recurso humano que no fue
+consultado sobre su participación en
+el proyecto, o éste no fue negociado
+con su jefe.
+El trabajo a realizar no corresponde
+con el real o se nombra de una manera ambigua.
+•
+•
+•
+•

@@ -1,0 +1,76 @@
+C185
+Caso 12 La radio satelital (A): XM frente a Sirius
+En los túneles, ediicios y cañones urbanos de las ciudades
+estadounidenses, esto no era posible. Para resolver este
+problema, ambas empresas tenían planes de construir una
+red nacional de repetidoras terrestres. Sirius en un inicio
+planeó colocar 105 repetidoras en 42 ciudades, y XM
+alrededor de 1 700 repetidoras en aproximadamente 70
+ciudades. Sirius podía conformarse con menos repetidoras, pues las órbitas de sus satélites permitían una mejor
+cobertura del área de Estados Unidos, pero para lograrlo
+Sirius tuvo que colocar tres satélites en el espacio, no dos,
+y hacerlo en ocho órbitas, las cuales tenían dos de los tres
+satélites que sobrevolaban los cielos de Estados Unidos
+en cualquier momento del día. En cambio, los dos satélites de XM Radio están en órbitas geoestacionarias. Los
+chips que se requerían para captar las señales de Sirius
+eran más costosos que los de XM Radio.
+2004, alrededor de 69% de los hogares con televisión
+estaban suscritos a la televisión por cable básico y 20%
+de los hogares estaban suscritos a la televisión satelital.5
+Infraestructura
+Aunque la tecnología que usan Sirius y XM tiene diferencias importantes, ambas empresas siguieron el mismo
+plan de negocios básico. Sirius y XM decidieron colocar
+satélites en órbita para atender al mercado estadounidense. Sirius planeó colocar tres satélites en órbitas elípticas a 23 000 millas por encima de la Tierra, mientras
+que XM planeó colocar un par de satélites más poderosos en órbitas geoestacionarias a 22 300 millas. Se
+esperaba que los satélites tuvieran una vida útil de hasta
+15 años. Tanto Sirius como XM planearon mantener
+en almacenamiento un satélite de reserva que pudiera
+lanzarse de inmediato en el caso de falla de uno de los
+otros. Si un satélite en órbita fallara, tardarían alrededor
+de seis meses en reemplazarlo con otro en el espacio. El
+servicio se interrumpiría de manera parcial durante este
+lapso. Los planes iniciales exigían que Sirius lanzara sus
+satélites en 1999 y XM en 2000, para comenzar sus servicios inmediatamente después.
+Además de los satélites y las repetidoras, el tercer elemento de la infraestructura requerido para ofrecer el servicio eran los estudios de grabación. XM estableció tres
+estudios de grabación, uno en Washington, D. C., uno en
+la ciudad de Nueva York y otro en Nashville. En conjunto, los tres estudios comprenden todo un complejo de
+radio digital que es uno de los más grandes del mundo,
+con más de 80 estudios a prueba de ruido de diferentes coniguraciones. Sirius construyó sólo un complejo
+de estudios en la ciudad de Nueva York.
+Los satélites transmitían una señal digital que podía
+convertirse en un sonido con calidad de CD por las
+radios adaptadas con el conjunto de chips adecuado y
+receptores que decodiicaran, descomprimieran y produjeran señales digitales desde un satélite. Los vehículos
+en movimiento podían detectar la señal de banda S, que
+usaban ambas empresas, y las densas nubes no la podían
+distorsionar. Se esperaba que los radios costaran entre
+$200 y $400. Dado que una radio estándar no puede
+captar la señal digital, se requería que los clientes invirtieran en un nuevo equipo de radio.
+A mediados de 2000, Sirius esperaba gastar $1 200
+millones y XM Radio $1 100 millones para desarrollar
+esta infraestructura. Estas estimaciones habían aumentado de manera considerable de las estimaciones iniciales hechas a mediados de la década de los noventa, que
+eran de alrededor de $500 millones. Dada la infraestructura y los costos operativos y publicitarios, las empresas estimaron que necesitaban tener 2 a 3 millones de
+suscriptores cada uno para ser rentables. En 2000, los
+pronósticos de las irmas de investigación de mercados
+y de los analistas bursátiles sugirieron que, en total, la
+radio satelital podría tener hasta 15 millones de suscriptores para 2006, 36 millones para 2010 y alrededor de
+50 millones para 2014.6
+Al menos en un principio, una radio con un receptor Sirius no captaría la transmisión de XM Radio, ni
+viceversa. El 16 de febrero de 2000, XM y Sirius irmaron un acuerdo para desarrollar un estándar uniicado
+para radios satelitales que permitiría a los consumidores
+comprar una radio capaz de recibir los servicios tanto
+de Sirius como de XM. La tecnología relacionada con
+este estándar uniicado se desarrolló y inanció por las
+dos empresas, que compartían su propiedad. El estándar
+uniicado fue impuesto por la FCC, que requería la interoperabilidad de los dos sistemas licenciados de radio
+satelital. Las radios basadas en el estándar uniicado
+comenzaron a venderse a inales de 2004.
+Distribución
+Tanto Sirius como XM pensaban que la instalación en
+automóviles y camiones probablemente impulsaría el
+crecimiento temprano de la radio satelital. A principios
+de este siglo, se vendían de 17 a 18 millones de nuevos automóviles y camiones ligeros en Estados Unidos
+cada año. Se vendieron alrededor de 30 millones de
+radios para automóviles, ya sea como parte de los vehículos nuevos o en los mercados secundarios. En total, había
+Para ofrecer una cobertura nacional en verdad integrada, los satélites solos no eran suicientes. Para recibir
+una señal satelital era necesaria una clara línea de visión.

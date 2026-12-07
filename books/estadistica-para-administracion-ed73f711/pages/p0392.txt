@@ -1,0 +1,49 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+En el método de mínimos cuadrados, para cualquier conjunto de datos solo existe una línea
+que reduce al mínimo la suma de los cuadrados del error:
+n
+∑(
+)
+Y
+Y
+i
+i
+i
+ˆ
+donde:
+Y 5 punto de a o valor individual de la variable (x).
+Y 5 punto b, o valor de y, que es estimado por el valor dado de x con la ayuda de la línea
+de mejor ajuste (regresión).
+El método de mínimos cuadrados fija la línea de regresión entre las líneas posibles, cuando se
+reduce al mínimo la suma de cuadrados de dichas desviaciones verticales o errores.
+Al conocer la ecuación de la línea del mejor ajuste, esta permitirá realizar pronósticos (estimaciones) a futuro con base en el comportamiento de la variable (o variables) independientes.
+Solución del modelo de regresión lineal con SPSS
+Otro paquete que permite realizar un análisis de regresión es el SPSS. El siguiente ejemplo tiene la
+finalidad de mostrar su procedimiento.
+Se conocen los datos de la relación entre el dinero gastado en inversión y la derrama económica anual por concepto de turismo en ocupación hotelera en el estado de Baja California Sur. La
+información de los últimos ocho años (en millones de pesos) se encuentra en el cuadro 9.14. Con
+estos datos y con ayuda del SPSS (versión 21) determinar:
+a) La ecuación de regresión que describe la relación.
+b) La posible derrama económica para el año 2009, si la inversión esperada es de 498 millones de
+pesos.
+C
+Cuadro 9.14 Dinero gastado en inversión y derrama económica
+anual por concepto de turismo en ocupación hotelera
+en el estado de Baja California Sur (millones de pesos).
+Año
+Inversión
+Derrama económica
+(x )
+(y )
+6 376
+6 778
+6 498
+6 578
+6,982
+7 019
+7 232
+6 773
+Total
+3 867
+54 236
+Capture en el editor de SPSS las variables del modelo (figura 9.19).

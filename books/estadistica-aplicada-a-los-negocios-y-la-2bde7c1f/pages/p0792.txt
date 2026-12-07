@@ -1,0 +1,43 @@
+Ejercicios del capítulo
+En el caso de la decisión de no inspeccionar ninguna parte, el costo de calidad es C  NSjK. Por
+inspeccionar todas las partes del lote es C  Nk, donde:
+N  20 (tamaño del lote)
+K  $18.00 (el costo de encontrar un defecto)
+k  $0.50 (el costo de muestreo de una parte)
+a) Elabore una tabla de pagos.
+b) ¿Qué decisión se debe tomar con el criterio del valor esperado?
+c) ¿Cuál es el valor esperado de la información perfecta?
+15. Dude Ranches Incorporated se fundó con la idea de que muchas familias, en las áreas del este y
+sur de Estados Unidos, no tienen suficiente tiempo de vacaciones para viajar en automóvil a los
+ranchos turísticos de las áreas del suroeste y las Montañas Rocallosas. Sin embargo, varias
+encuestas indican que hay mucho interés en este tipo de vacaciones familiares, para montar a
+caballo, arrear ganado, nadar, pescar y realizar actividades similares. Dude Ranches Incorporated
+compró una granja grande cerca de varias ciudades del este y construyó un lago, una alberca y
+otras instalaciones. No obstante, para construir cierta cantidad de cabañas familiares en el rancho
+hace falta una inversión considerable. Además, los propietarios argumentaron que la mayoría de
+su inversión se perdería si el complejo del rancho fuera un fracaso económico. En cambio, decidieron llegar a un acuerdo con Mobile Homes Manufacturing Company para que les suministrara
+una casa móvil auténtica y muy atractiva tipo rancho. Mobile Homes acordó entregar una casa
+móvil el sábado por $300 a la semana. Mobile Homes debe saber el sábado por la mañana cuántas casas móviles quiere Dude Ranches Incorporated para la semana siguiente. Tiene que atender
+otros clientes y sólo puede entregar las casas a Dude Ranches el sábado. Esto representa un problema, pues Dude Ranches tendrá algunas reservaciones para el sábado pero hay indicaciones de
+que muchas familias no hacen reservaciones. En lugar de eso, prefieren examinar las instalaciones antes de tomar una decisión. Un análisis de los diversos costos indicó que se debe cobrar
+$350 por semana por una casa tipo rancho, con todos los servicios. El problema básico es cuántas casas móviles ordenar a Mobile Homes cada semana. ¿Debe pedir Dude Ranches 10 (considerado el mínimo), 11, 12, 13 o 14 (considerado el máximo) casas móviles?
+Sin embargo, cualquier decisión tomada sólo con base en la información de la tabla de pagos
+pasaría por alto la valiosa experiencia que Dude Ranches adquirió en los cuatro años anteriores
+(aproximadamente 200 semanas) operando un rancho para turistas en el suroeste. Sus registros
+revelaron que siempre tenían nueve reservaciones. Asimismo, nunca tuvo una demanda por 15 o
+más cabañas. La ocupación de 10, 11, 12, 13 o 14 cabañas, en parte, representó familias que llegaron a inspeccionar las instalaciones antes de rentar una cabaña. En la siguiente tabla aparece
+la distribución de la frecuencia con el número de semanas en que se rentaron 10, 11,...,14 cabañas durante el periodo de 200 semanas.
+Número de
+cabañas
+Número de
+rentadas
+semanas
+a) Elabore una tabla de pagos.
+b) Determine los pagos esperados y tome una decisión.
+c) Elabore una tabla de pérdida de oportunidad.
+d) Calcule las pérdidas de oportunidad esperada y tome una decisión.
+e) Determine el valor esperado de la información perfecta.
+16. El propietario del recién construido White Mountain Ski and Swim Lodge considera comprar o rentar varias motonieves para uso de los huéspedes. El dueño descubrió que otras obligaciones
+financieras hacían imposible comprar las unidades. Snowmobiles Incorporated (SI) rentará una
+máquina por $20 a la semana, con servicio de mantenimiento. De acuerdo con Snowmobiles, el
+cargo habitual por renta a los huéspedes del hotel es de $25 a la semana. Los cargos por gasolina y aceite son adicionales. Snowmobiles Incorporated sólo renta una máquina para toda la temporada. El propietario de Ski and Swim sabe que el arrendamiento de un número excesivo de

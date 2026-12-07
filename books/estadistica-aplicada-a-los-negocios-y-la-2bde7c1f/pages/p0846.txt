@@ -1,0 +1,270 @@
+F 6 B
+H1:
+F  B
+H0:
+59.
+t
+454.8
+441.5
+1.05
+gl
+24, calculado por
+a 53.22
+48.32
+B2 878 a 1
+27b
+12 b
+24.546
+a 53.22
+a 48.32
+No rechace H0. Puede no haber diferencia en el costo medio de
+mantenimiento entre los dos tipos de autobuses.
+15 b
+12 b
+CAPÍTULO 12
+Redondee hacia abajo los grados de libertad.
+1.
+9.01, del apéndice B.4
+3.
+Rechace H0 si F > 10.5, donde los grados de libertad en el
+numerador son 7 y 5 en el denominador. F  2.04, calculada
+mediante:
+Rechace H0 si t < 2.492.
+t
+39.4
+187.5
+7.57
+Rechace H0.
+(48.3)2
+(53.2)2
+A
+F  s2
+ (10)2
+s2
+(7)2  2.04
+Comenzar con las cinco primeras filas (en contraste con las últimas
+cuatro) disminuye las probabilidades.
+61.
+a) 1  sin alberca
+2  con alberca
+No rechace H0. No hay una diferencia entre las variaciones de las
+dos poblaciones.
+5.
+Rechace H0 donde F > 3.10 (3.10 se encuentra casi a la mitad entre
+3.14 y 3.07). F  1.44, calculada mediante:
+1  2
+H1:
+1  2
+H0:
+1  
+H0:
+1  
+H1:
+Rechace H0 si t > 2.000 o t < 2.000
+n1  38
+s1  33.7
+X1  202.8
+n2  67
+s2  50.46
+X2  231.5
+F  (12)2
+(38
+1)(33.7)2
+(67
+1)(50.46)2
+(10)2  1.44
+s2
+2 041.05
+p
+No rechace H0. No hay diferencia entre las variaciones de las dos
+poblaciones.
+7.
+a)
+No todas las medias de tratamiento son
+iguales.
+b)
+Rechace H0 si F > 4.26
+c) y d)
+t
+202.8
+231.5
+3.12
+A2 041.05a 1
+67b
+H1:
+1  2  3;
+H0:
+Rechace H0. No hay diferencia entre los precios medios de
+venta de las casas con y sin alberca.
+b)
+1  sin cochera
+2  con cochera
+H0: 1  2
+Rechace H0 si t > 2.000 o t < 2.000
+Fuente
+SS
+gl
+MS
+F
+Tratamiento
+62.17
+31.08
+21.94
+Error
+12.75
+1.42
+1  2
+H1:
+Total
+74.92
+gl
+  0.05
+s1  28.00
+X1  185.45
+e)
+Rechace H0. No todas las medias de tratamiento son iguales.
+9.
+No todas las medias de tratamiento son
+iguales. Rechace H0 si F > 4.26.
+s2  44.88
+X2  238.18
+H1:
+1  2  3;
+H0:
+(34
+1)(28.00)2
+(71
+1)(44.88)2
+s2
+1 620.07
+p
+Fuente
+SS
+gl
+MS
+F
+t
+185.45
+238.18
+6.28
+Tratamiento
+276.50
+138.25
+14.18
+Error
+87.75
+9.75
+A1 620.07a 1
+71 b
+Rechace H0. No todas las medias de tratamiento son iguales.
+11.
+a)
+H0:
+H1: No todas las medias de tratamiento son
+iguales.
+b)
+Rechace H0 si F > 4.26
+c)
+SST  107.20, SSE  9.47, SS total  116.67.
+d)
+«entra tabla» 1 Fuente 2 gl 3 Tratamiento
+Rechace H0. Hay diferencia entre los precios medios de venta
+de las casas con y sin cochera.
+c)
+1  2  3;
+1  2
+H1:
+1  2
+H0:
+Rechace H0 si t > 2.036 o t < 2.036
+n1  15
+s1  35.78
+X1  196.91
+n2  20
+s2  44.19
+X2  227.45
+Fuente
+SS
+gl
+MS
+F
+(15
+1)(35.78)2
+(20
+1)(44.19)2
+s2
+1 667.43
+Tratamiento
+107.20
+53.600
+50.96
+Error
+9.47
+1.052
+p
+t
+196.91
+227.45
+(X1  X2) t1MSE(1n1  1n2)
+2.19
+Total
+116.67
+A1 667.43a 1
+20 b
+ [5.777, 9.157]
+ 7.467 1.69
+ (9.667  2.20) 2.262 11.052(13  15)
+e)
+Como 50.96 > 4.26. Se rechaza H0. Al menos una de las
+medias difiere.
+f)
+Rechace H0. Hay diferencia entre los precios medios de venta
+de las casas en el barrio 1 y el barrio 2.
+d)
+1  2
+H1:
+1  2
+H0:
+Si z no se encuentra entre 1.96 y 1.96, rechace H0.
+z 
+0.462  0.811
+10.64 
+ 0.3652  0.64 
+ 0.3653  3.73
+pc  24  43
+Sí, puede concluir que los tratamientos 1 y 2 tienen medias
+diferentes.
+13.
+H0:
+H1: No todas las medias son iguales.
+Se rechaza H0 si F > 3.71.
+52  53  0.64
+1  2  3  4;
+Rechace la hipótesis nula. Hay una diferencia.
+63.
+Fuente
+SS
+gl
+MS
+F
+1  2
+H1:
+1  2
+H0:
+Tratamiento
+32.33
+10.77
+2.36
+Error
+45.67
+4.567
+Rechace H0 si t no está entre 1.991 y 1.991.
+(53
+1) (52.9)2
+(27
+1)(55.1)2
+Total
+78.00
+s2
+2 878
+p

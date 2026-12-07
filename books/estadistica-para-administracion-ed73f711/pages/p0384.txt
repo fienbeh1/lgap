@@ -1,0 +1,52 @@
+Capítulo 9  Análisis de correlación y regresión lineal simple
+En la gráfica a de la figura 9.10 se observa que la línea recta se ajusta mejor a los tres puntos
+que en la línea recta de la gráfica b. Si se analizan los resultados obtenidos en el cuadro 9.7, el error
+total (suma de las diferencias individuales) para las dos gráficas es cero, lo cual indica que las dos
+líneas de estimación describen bien los datos; por tanto, sumar las diferencias individuales para
+calcular el error total no es un método muy confiable para el ajuste de la línea de estimación.
+Suma de valores absolutos
+El segundo método consiste en sumar el valor absoluto de la diferencia (error individual) de cada
+punto medido u observado con respecto a cada punto de la línea de estimación (cuadro 9.8).
+C
+Cuadro 9.8  Suma de errores absolutos
+Gráfica a
+Gráfica b
+y 2 yˆ
+Error
+y 2 yˆ
+Error
+|10 2 8| 5
+|8 2 2| 5
+|2 2 6| 5
+|1 2 5| 5
+|6 2 4| 5
+|6 2 8| 5
+Total
+Total
+Error absoluto total menor
+Error absoluto total mayor
+En el cuadro 9.8 se puede observar que el error absoluto de la figura 9.10a es menor que el de
+la figura 9.10b. De estas dos gráficas se deduce que la línea de mejor ajuste es la de la figura 9.10a.
+A partir del análisis anterior también se puede afirmar que el método de minimización de los
+valores absolutos de los errores es un mejor criterio para encontrar un buen ajuste de la línea de
+estimación que el método de diferencias individuales. Sin embargo, en otros casos el método de los
+valores absolutos no penaliza los errores absolutos grandes (véase el cuadro 9.9 y las gráficas a y
+b de la figura 9.11).
+C
+Cuadro 9.9  Suma de errores absolutos
+Gráfica a
+Gráfica b
+y 2 yˆ
+Error
+y 2 yˆ
+Error
+|5 2 5| 5
+|4 2 5| 5
+|8 2 4| 5
+|7 2 4| 5
+|3 2 3| 5
+|2 2 3| 5
+Total
+Total
+Error absoluto total menor
+Error absoluto total mayor

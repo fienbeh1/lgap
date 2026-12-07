@@ -1,0 +1,53 @@
+7.4 Distribución de probabilidad normal estándar
+15. Un estudio reciente con respecto a salarios por hora de integrantes de equipos de mantenimiento de las aerolíneas más importantes demostró que el salario medio por hora era de $20.50, con
+una desviación estándar de $3.50. Suponga que la distribución de los salarios por hora es una distribución de probabilidad normal. Si elige un integrante de un equipo al azar, ¿cuál es la probabilidad de que gane:
+a) entre $20.50 y $24.00 la hora?
+b) más de $24.00 la hora?
+c) menos de $19.00 la hora?
+16. La media de una distribución de probabilidad normal es de 400 libras. La desviación estándar es
+de 10 libras.
+a) ¿Cuál es el área entre 415 libras y la media de 400 libras?
+b) ¿Cuál es el área entre la media y 395 libras?
+c) ¿Cuál es la probabilidad de seleccionar un valor al azar y descubrir que es menor que 395
+libras?
+Otra aplicación de la distribución normal se relaciona con la combinación de dos áreas
+o probabilidades. Una de las áreas se encuentra a la derecha de la media y la otra a la izquierda.
+Recuerde la distribución de ingresos semanales de los supervisores de turno de la industria del
+vidrio. Los ingresos semanales tienen una distribución de probabilidad normal, con una media
+de $1 000 y una desviación estándar de $100. ¿Cuál es el área bajo esta curva normal, entre
+$840 y $1 200?
+Ejemplo
+El problema se puede dividir en dos partes. En el caso del área entre $840 y la media de $1 000:
+Solución
+z
+$840
+$1 000
+$100
+$160
+$100
+1.60
+En el del área entre la media de $1 000 y $1 200:
+z
+$1 200
+$1 000
+$100
+$200
+$100
+2.00
+El área bajo la curva de un valor z de 1.60 es 0.4452 (apéndice B.1). El área bajo la curva de
+un valor z de 2.00 es 0.4772. Si suma las dos áreas: 0.4452  0.4772  0.9224. Por consiguiente, la probabilidad de elegir un ingreso entre $840 y $1 200 es de 0.9224. En notación probabilística: P($840 < ingreso semanal < $1 200)  0.4452  0.4772  0.9224. Para resumir, 92.24%
+de los supervisores tiene un ingreso semanal de entre $840 y $1 200. Eso se muestra en el
+siguiente diagrama:
+.4772
+.4452
+¿Cuál es esta
+probabilidad?
+1.6
+Escala de z
+2.0
+Escala en dólares
+$1 200
+$1 000
+$840
+Otra aplicación de la distribución normal se relaciona con determinar el área entre valores
+del mismo lado de la media.

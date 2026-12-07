@@ -1,0 +1,45 @@
+9.3 Intervalos de confianza de una media poblacional
+2.
+Litchfield Home Builders, Inc., construye casas en la zona sureste de Estados Unidos. Una
+de las principales preocupaciones de los compradores es la fecha en que concluirán las
+obras. Hace poco Litchfield comunicó a sus clientes: “Su casa quedará terminada en 45
+días a partir de la fecha de instalación de los muros.” El departamento de atención a clientes de Litchfield desea comparar este ofrecimiento con experiencias recientes. Una muestra de 50 casas terminadas este año reveló que el número medio de días de trabajo a partir
+del inicio de la construcción de los muros a la terminación de la casa fue de 46.7 días hábiles. ¿Es razonable concluir que la media poblacional aún es de 45 días y que la diferencia
+entre la media muestral (46.7 días) y la media de población propuesta es un error de muestreo? En otras palabras, ¿la media muestral difiere en forma significativa de la media
+poblacional?
+OA1 Definir un estimador
+puntual.
+3.
+Estudios médicos recientes indican que el ejercicio constituye una parte
+importante de la salud general de una persona. El director de recursos
+humanos de OCF, fabricante importante de vidrio, desea calcular la cantidad de horas semanales que los empleados dedican al ejercicio. Una
+muestra de 70 empleados revela que la cantidad media de horas de ejercicio de la semana pasada fue de 3.3. La media muestral de 3.3 horas
+aproxima la media poblacional desconocida, la media de horas de ejercicio de todos los empleados.
+X
+La media muestral, , no es el único estimador puntual de un parámetro
+poblacional. Por ejemplo, p, una proporción muestral, es un estimador puntual
+de , la proporción poblacional; y s, la desviación estándar muestral, es un
+estimador puntual de , la desviación estándar poblacional.
+9.3 Intervalos de confianza de una
+media poblacional
+Ahora bien, un estimador puntual sólo dice parte de la historia. Aunque se espera que el estimador puntual se aproxime al parámetro poblacional, sería conveniente medir cuán próximo
+se encuentra en realidad. Un intervalo de confianza sirve para este propósito. Por ejemplo, se
+estima que el ingreso anual medio de los trabajadores de la construcción en el área de Nueva
+York a Nueva Jersey es de $85 000. Un intervalo de este valor aproximado puede oscilar entre
+$81 000 y $89 000. Para describir cuánto es posible confiar en que el parámetro poblacional
+se encuentre en el intervalo se debe generar un enunciado probabilístico. Por ejemplo: se
+cuenta con 90% de seguridad de que el ingreso anual medio de los trabajadores de la construcción en el área de Nueva York a Nueva Jersey se encuentra entre $81 000 y $89 000.
+INTERVALO DE CONFIANZA Conjunto de valores que se forma a partir de una muestra de datos
+de forma que exista la posibilidad de que el parámetro poblacional ocurra dentro de dicho
+conjunto con una probabilidad específica. La probabilidad específica recibe el nombre de
+nivel de confianza.
+OA2 Definir nivel de
+confianza.
+Para calcular el intervalo de confianza, consideraremos dos situaciones:
+• Utilizamos los datos de la muestra para calcular  con , mientras que la desviación
+estándar de la población () es conocida.
+• Utilizamos los datos de la muestra para calcular  con , mientras que la desviación estándar de la población es desconocida. En este caso, sustituimos la desviación estándar de
+la(s) muestra(s) por la desviación estándar de la población ().
+X
+X
+Existen diferencias importantes en las suposiciones entre estas dos situaciones. Consideraremos primero el caso donde se conoce .

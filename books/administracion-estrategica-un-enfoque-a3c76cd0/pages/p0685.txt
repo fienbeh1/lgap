@@ -1,0 +1,74 @@
+C205
+Caso 14 Facebook
+Había estado renuente en cuanto a expandirme
+fuera de Estados Unidos. Tenemos una gran cantidad de universidades, como Oxford y Cambridge,
+[ya en Facebook]. Existen muchas universidades
+en países como China, pero no estoy muy seguro
+de si la cultura en torno a las universidades es
+suicientemente similar para que la misma aplicación funcione. Hablan un idioma diferente,
+así que necesitamos tener las aplicaciones en ese
+idioma para que sean relevantes...
+La organización Facebook es relativamente
+plana y orgánica. He visto que no es bueno
+hacer demasiadas recomendaciones con antelación, porque es posible bloquearse con tantas
+cosas. Por ejemplo, si designas a alguien a cargo
+de lo “local”, eso signiica que estás desarrollando un producto “local”, sin importar si es el
+momento correcto para desarrollar un producto
+“local” o si lo correcto es asignar tus recursos a
+otras cosas. Si tienes a una persona de alto nivel
+a cargo de lo “local”, estarás construyendo algo
+“local”.
+Pienso que podría ser muy relevante, pero
+esto requiere que se piense bien de qué culturas
+especíicas se trata y quizá en la densidad de estudiantes en esas culturas... Pienso que, a medida
+que el tiempo pase, deinitivamente invertiremos
+el tiempo y los recursos [en expandirnos a nivel
+internacional].
+Tratamos de permitir a las personas desarrollar
+cosas que consideran buenas y después les damos
+cierta dirección estratégica jerárquica. Hay algunas prioridades, y después hay una gran cantidad
+de experimentación.
+Segundo, la gerencia de Facebook evaluaba posibles
+vías para la expansión de la tecnología hacia nuevas
+áreas. Una idea consistía en licenciar la plataforma de
+Facebook a otros grupos e instituciones para desarrollar sus Facebooks. Por ejemplo, los grupos comunitarios o clubes de socios podrían crear sus redes sociales
+mediante la plataforma de Facebook y establecer las
+reglas del servicio; y Facebook podría cobrar una cuota
+por el licenciamiento. Otra oportunidad era abrir una
+plataforma Facebook para que un tercero la desarrollara. Por ejemplo, si los usuarios quisieran compartir
+videos y no quisieran tener que esperar hasta que los
+recursos de ingeniería de la empresa pudieran desarrollar una aplicación de esta naturaleza, una arquitectura tecnológica más abierta permitiría que terceros, es
+decir, ingenieros emprendedores cubrieran esas necesidades.
+El mercado de los egresados
+Como es natural, una prioridad del equipo directivo de
+Facebook era atraer al mercado de egresados. Zuckerberg dijo:
+Tenemos un crecimiento natural inherente a nuestro sistema, puesto que más de tres millones de
+personas egresan del bachillerato y se inscriben a
+la universidad cada año. El año pasado tuvimos
+entre 700 000 y 800 000 graduados del último
+año de universidad y que ahora son egresados en
+el sitio. Alrededor de 45% de ese grupo regresa a
+Facebook a diario. Así que si se excluye a la parte
+universitaria del sitio, aún así éste seguirá siendo
+el sitio más estable de la web.
+Al inal de este año escolar tendremos un grupo
+de egresados universitarios que han estado en Facebook durante dos años. En lugar de decirles que
+sólo los dejaremos continuar si tienen una dirección de correo electrónico de egresado, tratamos de
+hacer algo más proactivo para atraerlos al sitio.
+Por último, la gerencia de Facebook estaba comprometida a mejorar sus herramientas de directorio para su
+base central de usuarios. Con esta aplicación horizontal,
+Facebook necesitaba asegurar que la amplitud de lo que
+ofrecía (una amplia gama de aplicaciones) y la experiencia general de sus usuarios fueran satisfactorias. Primero
+y lo más importante, el sitio necesitaba contar con un
+ritmo rápido para mantener el nivel de atención de su
+joven audiencia, lo que suponía que su infraestructura
+técnica necesitaba ser capaz de crecer para soportar el
+uso masivo progresivo. Segundo, Facebook necesitaba
+solucionar en su totalidad los problemas cada vez mayores de seguridad y privacidad. Tercero, su oferta debía
+ser más atractiva para sus usuarios que la lista en constante desarrollo de competidores.
+Oportunidades adicionales
+de crecimiento
+La administración de Facebook también exploraba otras
+oportunidades estratégicas de crecimiento. Primero, Facebook no estaba disponible en la mayoría de las universidades fuera de Estados Unidos; aparte de algunas escuelas
+prominentes de habla inglesa en Reino Unido y Canadá,
+Facebook era en su mayor parte un fenómeno estadounidense. Zuckerberg agregó:

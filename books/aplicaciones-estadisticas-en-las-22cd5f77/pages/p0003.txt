@@ -1,0 +1,55 @@
+Módulo 1: Matemáticas y Sociedad Aplicaciones estadísticas en las Ciencias Sociales
+•
+en Economía para medir la evolución de los precios mediante números índice o para
+estudiar los hábitos de consumo mediante encuestas,
+•
+en Ciencias Políticas para conocer las preferencias de los electores antes de la votación
+mediante sondeos y así orientar las estrategias de los candidatos,
+•
+en Sociología para estudiar las opiniones de los colectivos sociales sobre temas de
+actualidad,
+•
+en Psicología para elaborar las escalas de los tests y cuantificar aspectos del
+comportamiento humano,
+•
+en general en las Ciencias Sociales para medir la relación entre variables y hacer
+predicciones sobre ellas.
+En las Ciencias Sociales la Estadística se estudia en tres secciones: la Estadística
+Descriptiva, la Estadística Inferencial y el Diseño Experimental. La Estadística Descriptiva sirve
+de herramienta para describir, resumir o reducir las propiedades de un conglomerado de datos al
+objeto de que se pueda manejar. La Estadística Inferencial se utiliza para estimar las
+propiedades de una población a partir del conocimiento de las propiedades de una muestra de
+ella. Y en tercer lugar, el diseño y análisis de experimentos se desarrolla para determinar y
+confirmar relaciones causales entre variables.
+En la investigación la Estadística es importante porque:
+•
+permite el tipo más exacto de descripción,
+•
+fuerza a ser exactos y definidos en nuestros procedimientos y pensamiento,
+•
+permite resumir nuestros resultados de una forma conveniente,
+•
+permite extraer conclusiones generales,
+•
+permite predecir, y
+•
+permite analizar algunos de los factores causales que subyacen a eventos complejos.
+Dentro del campo de la Psicología hay tres vertientes metodológicas (lo cualitativo, lo
+no experimental y lo longitudinal) que son el autentico punto de partida de las actuales líneas de
+desarrollo. Las ecuaciones estructurales permiten la modelación de la causalidad. La regresión
+logística, los modelos log-linear y el análisis de correspondencias se utilizan para el análisis de
+datos cualitativos. Las series temporales investigan el aspecto longitudinal.
+La mayoría de las técnicas utilizadas en los cuasi-experimentos se deriva del modelo de
+la regresión múltiple, de modo que las hipótesis rivales son probadas una a una. Por el contrario,
+en los estudios aleatorizados, se estima exactamente un efecto y se eliminan otros, dado que
+existe garantía de que influyen por igual en el grupo experimental y en el grupo control.
+Estadística Descriptiva
+La estadística puede estudiar tanto las características de las muestras en sí como hacer
+inferencias acerca de las características de las poblaciones. Población es el conjunto de valores
+que tienen una propiedad común y muestra es un subconjunto (aleatorio o no) de la población.
+Si se estudia la variable “edad de los estudiantes que estudian cuarto de Psicología en España”
+la población es el conjunto de edades de todos esos estudiantes, y muestra es el conjunto de las
+edades de los que estudian en una de sus universidades.
+Las características de las poblaciones se estudian mediante indicadores de uno o más
+aspectos particulares. A estos indicadores se les llama parámetros cuando se refieren a la
+Curso Universitario Interdisciplinar “Sociedad, Ciencia, Tecnología y Matemáticas” 2003

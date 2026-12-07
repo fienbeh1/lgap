@@ -1,0 +1,81 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Camden regresó a su ciudad natal y tuvo una adaptación extraordinaria a la vida civil. Su caso
+es una de las 27 marcas en el recuadro superior izquierdo.
+Residencia
+Adaptación a la vida civil
+al salir de
+prisión
+Sobresaliente
+Buena
+Regular
+Insatisfactoria
+//// //// ////
+//// ////
+//// //// ////
+//// //// ////
+///
+//// //// ////
+//// //// ////
+////
+//// //// ////
+//// //// //
+Ciudad natal
+No en la ciudad natal
+//// //// ////
+//// ////
+//// //// ////
+//// //// //
+//// //// ////
+//// //// ///
+Se contaron las marcas en cada recuadro, o celda. Los conteos se dan en la siguiente
+tabla de contingencia. (Vea la tabla 17-8.) En este caso, a la Federal Correction Agency le
+interesa determinar si el ajuste a la vida civil es contingente respecto del lugar donde vaya el
+prisionero después de salir en libertad.
+La tabla de contingencia
+consiste en datos contados.
+TABLA 17-8 Adaptación a la vida civil y lugar de residencia
+Residencia
+Adaptación a la vida civil
+al salir de
+prisión
+Sobresaliente
+Buena
+Regular
+Insatisfactoria
+Total
+Ciudad natal
+No en la ciudad natal
+Estadística en acción
+Total
+Una vez que conoce cuántas filas (2) y columnas (4) hay en la tabla de contingencia, puede
+determinar el valor crítico y la regla de decisión. En la prueba de significación ji cuadrada
+donde los rasgos se clasifican en una tabla de contingencia, los grados de libertad se obtienen por medio de:
+gl  (número de filas  1)(número de columnas  1)  (r  1)(c  1)
+En este problema:
+gl  (r  1)(c  1)  (2  1)(4  1)  3
+Para encontrar el valor crítico de 3 grados de libertad y el nivel de 0.01 (seleccionado
+antes), consulte el apéndice B.3. Es 11.345. La regla de decisión es: rechace la hipótesis nula
+si el valor calculado de 2 es mayor que 11.345. La regla de decisión se representa visualmente en la gráfica 17-4.
+Un estudio de 1 000 estadounidenses mayores de
+24 años reveló que 28%
+nunca se ha casado. De
+ellos, 22% terminó la
+universidad; 23% de los
+1 000 se casó y terminó la
+universidad. ¿Es posible
+concluir, con esta información, que estar casado
+se relaciona con terminar
+la universidad? El estudio
+indicó que había una
+relación entre las dos
+variables, que el valor calculado del estadístico ji
+cuadrada fue 9.368, y el
+valor p, 0.002. ¿Puede
+repetir estos resultados?
+A continuación se determina el valor calculado de 2. Las frecuencias observadas, fo, se
+muestran en la tabla 17-8. ¿Cómo se determinan las frecuencias esperadas correspondientes,
+fe? Observe en la columna “Total” de la tabla que 120 de los 200 exprisioneros (60%) regresaron a sus ciudades natales. Si no hubiera relación entre la adaptación y la residencia después
+de salir de prisión, se debería esperar que 60% de los 40 exprisioneros que tuvieron una adaptación sobresaliente a la vida civil viviera en su ciudad natal. Por lo tanto, la frecuencia esperada fe de la celda superior izquierda es 0.60 
+ 40  24. De igual forma, si no hubiera relación
+entre la adaptación y la residencia actual, esperaría que 60% de los 50 exprisioneros (30%)
+que tenían una adaptación “buena” a la vida civil viviera en su ciudad natal.

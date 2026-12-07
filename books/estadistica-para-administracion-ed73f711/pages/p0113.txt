@@ -1,0 +1,72 @@
+Medidas de posición
+Las expresiones para calcular la posición del primer y tercer cuartil son:
+i
+n ⎡
+⎤
+⎦⎥
+(2.15)
+Q1 5 P25 cuando n
+( ) 25
+⎣⎢
+i
+n ⎡
+⎤
+⎦⎥
+(2.16)
+Q3 5 P75 cuando n
+( ) 75
+⎣⎢
+donde:
+i 5 ubicación del cuartil.
+n 5 número de datos de la serie.
+P% 5 porcentaje del cuartil de interés.
+Qk 5 cuartil de interés.
+k 5 número de cuartil.
+El uso del intervalo intercuartílico permite medir la extensión o dispersión de los datos. El
+rango intercuartílico es la diferencia entre el primer y el tercer cuartiles. La expresión matemática
+para el cálculo del rango intercuartílico es:
+Rango intercuartílico 5 Q3 2 Q1
+(2.17)
+Observación más baja
+de las
+observaciones
+de las
+observaciones
+más alta
+1er. cuartil
+3er. cuartil
+2do. cuartil
+(mediana)
+Observación
+Observación
+más alta
+Q1
+Q2
+Q3
+F
+Figura 2.13
+El dueño de la taquería El Taco Gourmet quiere saber cuál es el tiempo de entrega de pedidos, en
+su nueva sucursal de Av. Jalisco 53-A, con un área de cobertura de 5 km. El día de hoy, en el turno
+matutino, se entregaron 11 pedidos.
+EJEMPLO 26
+C
+Cuadro 2.14
+Pedido
+Tiempo (min)
+1. ¿Cuál es el rango de entrega (intercuartílico) para estos datos?
+Se empieza por encontrar el valor del primer cuartil y después el del tercero.
+Q1 5 P25 cuando n 5 11
+i 5
+⎡
+⎣⎢
+⎤
+⎦⎥
+(11) 5 2.75
+Como i no es un número entero, entonces P25 es el tercer término a partir de abajo; entonces:
+Q1 5 P25 5 15
+⎤
+⎦⎥ (11) 5 8.25
+Q3 5 P75 cuando n 5 11
+i 5
+⎡
+⎣⎢

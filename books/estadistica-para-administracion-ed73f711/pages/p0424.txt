@@ -1,0 +1,66 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Venta de casa (X )
+3.3
+3.6
+3.2
+4.2
+2.5
+4.6
+4.8
+Venta de cortinas y persianas (Y )
+7.2
+7.7
+8.4
+5.5
+9.7
+a) Encuentre la ecuación que relaciona la venta de casas con la de cortinas y persianas.
+b) Calcule el error estándar de estimación y el intervalo de confianza con 90%.
+12. En el municipio de Benito Juárez, Quintana Roo, se registró el número de accidentes automovilísticos menores que ocurren
+los fines de semana y el número de bares y centros de baile abiertos en los hoteles. Si existe una relación entre estas variables, determine:
+Bares y centros de baile (X )
+Accidentes automovilísticos (Y )
+a) La ecuación de estimación.
+b) El error estándar de estimación.
+13. El despacho de contadores Contabilidad Confiable tiene la siguiente información acerca de los gastos generales Y (en miles
+de pesos) de diferentes fábricas de envases de plástico X (unidades). Si existe una relación entre estas variables, determine:
+a) La ecuación de estimación.
+b) El error estándar de estimación.
+c) A cuánto ascenderá el gasto general si el número de fábricas fuera de 70 unidades.
+Unidades (X )
+Gastos generales (Y )
+14. De la siguiente ecuación de estimación, yˆ 5 2 1 5x, calcule los valores de X cuando se presenta una variación de 2 a 30
+unidades, e indique si se puede utilizar este modelo lineal para predecir el valor de Y cuando X es igual a:
+a) 4
+b) 0
+15. Calcule el coeficiente de determinación y el coeficiente de correlación para la siguiente muestra:
+Nivel de ruido (X )
+5.5
+6.5
+4.5
+Grado de ansiedad (Y )
+16. El editor del periódico El mundo actual notó que cuando se imprime el periódico, las prensas producen un alto nivel de
+ruido que produce estrés y ansiedad en los trabajadores. La siguiente tabla muestra el índice de su grado de ansiedad y el
+nivel del ruido (1 es bajo y 10 es alto) al que se vieron expuestos los trabajadores. Determine:
+Nivel de ruido (X )
+Grado de ansiedad (Y )
+a) Coeficiente de determinación.
+b) Coeficiente de correlación.
+c) El error estándar de estimación.
+d) Cuál es el grado de ansiedad si el nivel de ruido es 8 unidades.
+17. Cierta cadena de tiendas de autoservicio selecciona una sucursal en Chilpancingo, Guerrero, para aplicar una prueba de ventas. El gerente general está interesado en determinar la relación entre la calificación obtenida en la capacitación y las ventas
+(en miles de pesos) logradas por 10 vendedores seleccionados durante tres meses de trabajo. Por tanto, desea calcular lo
+siguiente:
+Calificación (X )
+3.6
+4.7
+2.5
+5.5
+2.8
+5.3
+2.5
+3.4
+4.7
+4.4
+Ventas (Y )
+a) Coeficiente de determinación.
+b) Coeficiente de correlación.

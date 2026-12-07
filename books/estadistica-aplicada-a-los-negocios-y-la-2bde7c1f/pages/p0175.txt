@@ -1,0 +1,46 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Número de ensayos
+Número de caras
+Frecuencia relativa de las caras
+.00
+.30
+.52
+.52
+.472
+1 000
+.494
+10 000
+5 027
+.5027
+¿Qué hemos demostrado? A partir de la definición clásica de probabilidad, la posibilidad de
+obtener una cara en un solo lanzamiento de una moneda común es de 0.5. Según el enfoque
+empírico de la frecuencia relativa de la probabilidad, la probabilidad del evento se aproxima al
+mismo valor determinado de acuerdo con la definición clásica de probabilidad.
+Este razonamiento permite emplear el enfoque empírico y de la frecuencia relativa para
+determinar una probabilidad. He aquí algunos ejemplos.
+• El semestre anterior, 80 estudiantes se registraron para Estadística Administrativa 101 en
+la Scandia University. Doce estudiantes obtuvieron A. Con base en dicha información y de
+acuerdo con la regla empírica de la probabilidad, la posibilidad calculada de que un estudiante obtenga una A es de 0.15.
+• Kobe Bryant, jugador de Los Angeles Lakers logró 403 de 491 intentos de tiro libre durante la temporada 2009-2010 de la NBA. De acuerdo con la regla empírica de la probabilidad, las posibilidades de lograr su siguiente intento de tiro son de 0.821.
+Las compañías de seguros de vida confían en datos similares a los anteriores para determinar
+la aceptabilidad de un solicitante, así como la prima que se le va a cobrar. Las tablas de mortalidad incluyen una lista de las posibilidades de que una persona de determinada edad fallezca en el siguiente año. Por ejemplo, la probabilidad de que una mujer de 20 años de edad
+fallezca en el siguiente año es de 0.00105.
+El concepto empírico se ilustra con el siguiente ejemplo.
+Ejemplo
+El 1 de febrero de 2003 explotó el transbordador espacial Columbia. Éste fue el segundo desastre en 113 misiones espaciales de la NASA. Con base en esta información, ¿cuál es la probabilidad de que una futura misión concluya con éxito?
+Solución
+Para simplificar, utilice letras o números. P representa a la probabilidad y, en este caso, P(A)
+representa la probabilidad de que una futura misión concluya con éxito.
+Número de vuelos exitosos
+Probabilidad de un vuelo exitoso 
+Número total de vuelos
+P(A)  111
+113  .98
+Este resultado sirve como aproximación de la probabilidad. En otras palabras, por experiencia, la probabilidad de que una futura misión del transbordador espacial concluya con éxito
+es de 0.98.
+Probabilidad subjetiva
+Si se cuenta con poca o ninguna experiencia o información con la cual sustentar la probabilidad, es posible aproximarla en forma subjetiva. En esencia, esto significa que un individuo
+evalúa las opiniones e información disponibles y luego calcula o asigna la probabilidad. Esta
+probabilidad se denomina adecuadamente probabilidad subjetiva.
+CONCEPTO SUBJETIVO DE PROBABILIDAD Posibilidad (probabilidad) de un evento en particular
+que asigna un individuo a partir de cualquier información que encuentre disponible.

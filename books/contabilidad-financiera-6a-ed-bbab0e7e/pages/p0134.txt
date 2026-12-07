@@ -1,0 +1,103 @@
+Registro en el diario general
+(continuación)
+Mayo 31, 2014
+Gasto por renta
+5030-4
+10 000
+Renta pagada por anticipado
+1060-1
+10 000
+Asiento de ajuste para registrar el gasto por renta de mayo.
+Mayo 31, 2014
+Gasto por intereses
+5040-1
+Intereses por pagar
+2020-1
+Asiento de ajuste para registrar los intereses generados en mayo.
+Servi-Mant, S.A.
+Diario general
+Hoja 5
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Gasto por materiales de ofi cina
+5030-2
+$500
+Materiales de ofi cina
+1040-1
+$500
+Asiento de ajuste para registrar el gasto de material de ofi cina utilizado en el mes.
+Mayo 31, 2014
+Gasto por productos químicos
+5020-5
+10 000
+Productos químicos
+1040-2
+10 000
+Asiento de ajuste para registrar el gasto de productos químicos del mes.
+Mayo 31, 2014
+Gasto por depreciación del
+equipo de transporte
+5020-13
+3 750
+Depreciación acumulada de
+equipo de transporte
+1070-5
+3 750
+Asiento de ajuste por la depreciación del equipo de transporte del mes de mayo.
+Mayo 31, 2014
+Gasto por depreciación del
+mobiliario de ofi cina
+5030-12
+1 500
+Depreciación acumulada de
+mobiliario de ofi cina
+1070-9
+1 500
+Asiento de ajuste por la depreciación del mobiliario de ofi cina durante mayo.
+Clasifi cación en el mayor general
+Una vez registrados los asientos de ajuste en el diario general, se realizan los pases a cada cuenta del mayor general. A continuación se ponen las cuentas de mayor que resultaron modifi cadas por algún ajuste.
+Servi-Mant, S.A.
+Nombre: materiales de ofi cina
+Cuenta núm. 1040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 11, 2014
+7 D-2
+$5 000
+$5 000
+Saldo antes de ajustes
+5 000
+Mayo 31, 2014
+4 DA-5
+$500
+4 500
+Saldo ajustado
+4 500
+Servi-Mant, S.A.
+Nombre: productos químicos
+Cuenta núm. 1040-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 11, 2014
+7 D-2
+$63 000
+$63 000
+Saldo antes de ajustes
+63 000
+Mayo 31, 2014
+5 DA-5
+$10 000
+53 000
+Saldo ajustado
+53 000
+(continúa)

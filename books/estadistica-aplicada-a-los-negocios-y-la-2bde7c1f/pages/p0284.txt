@@ -1,0 +1,105 @@
+Glosario
+estándar de 1. Resulta de utilidad porque la probabilidad de cualquier evento a partir de una distribución de probabilidad normal puede calcularse mediante tablas de probabilidad normal estándar.
+La distribución exponencial describe el tiempo entre eventos que ocurren en secuencia. Estos
+eventos suceden independientemente a un ritmo constante por unidad o duración de tiempo. La distribución de probabilidad exponencial tiene un sesgo positivo, con 
+ como el parámetro de “ritmo”. La
+media y la desviación estándar son iguales y son recíprocas de 
+. Si la vida media de un televisor es
+de 8 años, entonces el ritmo anual de falla es 1/8 y la desviación estándar del ritmo de falla también
+es de 1/8.
+Glosario
+Capítulo 5
+Evento
+Conjunto de uno o más resultados de un experimento.
+Por ejemplo, un evento consiste en el conjunto de números pares
+en el lanzamiento de un dado no cargado.
+Experimento
+Actividad que se observa o se mide. Por ejemplo,
+un experimento puede consistir en contar el número de respuestas correctas a una pregunta.
+Fórmula de la multiplicación
+Una de las fórmulas para contar
+el número de posibles resultados de un experimento. Establece
+que si hay m formas de hacer algo y n formas de hacer otra cosa,
+hay m  n formas de hacer ambas. Por ejemplo: una tienda de
+artículos deportivos ofrece dos chaquetas deportivas y tres pantalones deportivos combinados en $400. ¿Cuántos diferentes
+trajes completos se pueden ofrecer? La respuesta es m  n  2
+ 3  6.
+Fórmula de las combinaciones
+Fórmula para enumerar los
+posibles resultados. Si el orden a, b, c se considera el mismo que
+b, a, c, o c, b, a, etc., el número de disposiciones se determina
+mediante
+A partir de esta experiencia, Metropolitan calcula la probabilidad
+de que ocurra una muerte accidental en el caso de un habitante
+de Wyoming: 100.2/100 000  0.001002.
+Probabilidad subjetiva
+Posibilidad de que suceda un evento
+con base en cualquier información disponible: presentimiento,
+opinión personal, opiniones de otros, rumores, etcétera.
+Regla especial de la adición
+Para que esta regla sea aplicable, los eventos deben ser mutuamente excluyentes. En el caso
+de dos eventos, la probabilidad de que ocurran A o B se determina mediante la fórmula
+P(A o B)  P(A)  P(B)
+Por ejemplo: la probabilidad de que en el lanzamiento de un dado
+aparezca un punto o dos puntos.
+P(A o B)
+Regla especial de la multiplicación
+Si dos eventos no se
+encuentran relacionados —son independientes—, se aplica esta
+regla para determinar la probabilidad de que sucedan al mismo
+tiempo.
+nCr 
+n!
+r!(n  r)!
+P(A y B)  P(A)P(B)
+Fórmula de las permutaciones
+Fórmula para contar el número de posibles resultados. Si a, b, c es un arreglo, b, a, c otro, c,
+a, b otro, y así sucesivamente, el número total de arreglos se
+determina mediante la fórmula
+Por ejemplo: la probabilidad de que caigan dos caras en dos lanzamientos de una moneda es:
+P(A y B)
+P(A)P(B)
+nPr 
+n!
+(n  r)!
+Regla general de la adición
+Se utiliza para determinar las probabilidades de eventos complejos compuestos por A o B.
+Independiente
+La incidencia de un evento no influye en la probabilidad de que ocurra otro evento.
+Mutuamente excluyente
+La ocurrencia de un evento significa
+que ninguno de los otros eventos puede ocurrir al mismo tiempo.
+Probabilidad
+Valor entre 0 y 1, inclusive, que indica la posibilidad de que ocurra un evento.
+Probabilidad clásica
+Probabilidad basada en el supuesto de
+que cada uno de los resultados tiene la misma probabilidad. De
+acuerdo con este concepto de probabilidad, si hay n resultados
+posibles, la probabilidad de un resultado es de 1/n. Por lo tanto,
+cuando se lanza una moneda al aire, la probabilidad de que salga
+una cara es de 1/n  1/2.
+Probabilidad condicional
+Posibilidad de que un evento ocurra
+dado que haya ocurrido ya otro evento.
+Probabilidad empírica
+Concepto probabilístico asentado en la
+experiencia previa. Por ejemplo, la compañía Metropolitan Life
+Insurance informó que, durante el año, 100.2 de cada 100 000
+personas del estado de Wyoming murieron por accidentes (accidentes automovilísticos, caídas, ahogados, por armas de fuego).
+P(A o B)  P(A)  P(B)  P(A y B)
+Regla general de la multiplicación
+Se utiliza para determinar
+probabilidades de eventos A y B, los cuales se presentan al
+mismo tiempo. Por ejemplo: se sabe que hay 3 radios defectuosos en una caja que contiene 10 radios. ¿Cuál es la probabilidad
+de seleccionar 2 radios defectuosos en las primeras dos selecciones de la caja?
+P(A y B)
+P(A)P(B ƒ A)
+.067
+En este caso, P(B|A) es la probabilidad condicional, y significa la
+probabilidad de que B ocurra dado que ha ocurrido A.
+Resultado
+Observación o medición de un experimento.
+Teorema de Bayes
+Formulado por el reverendo Bayes en el
+siglo VIII, está diseñado para determinar la probabilidad de que
+ocurra un evento A, dado que haya ocurrido otro evento B.

@@ -1,0 +1,34 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Explicar las
+características de una
+distribución de probabilidad.
+OA2 Distinguir entre una
+variable aleatoria discreta y
+una continua.
+OA3 Calcular la media de
+una distribución de
+probabilidad.
+OA4 Calcular la varianza y la
+desviación estándar de una
+distribución de probabilidad.
+OA5 Describir y calcular las
+probabilidades de una
+distribución binomial.
+OA6 Describir y calcular las
+probabilidades de una
+distribución hipergeométrica.
+OA7 Describir y calcular las
+probabilidades de una
+distribución de Poisson.
+Distribuciones de
+probabilidad discreta
+Estadísticas recientes sugieren que 15% de los que visitan un sitio de
+ventas de menudeo en la web realiza la compra. Un minorista desea
+verificar esta afirmación. Para hacerlo, seleccionó una muestra de 16
+“visitas” de su sitio y descubrió que en realidad 4 realizaron una compra.
+¿Cuál es la probabilidad de que exactamente cuatro realicen una compra?
+¿Cuántas compras deben esperarse? ¿Cuál es la probabilidad de que
+cuatro o más “visitas” terminen en compra? (Vea el ejercicio 49, objetivo 5.)

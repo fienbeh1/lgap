@@ -1,0 +1,35 @@
+Métodos de trabajo 41
+Identifi cador
+RSTD-005
+Nombre
+Formato de la información del GPS
+Tipo
+Estándares
+Descripción
+MAPOSA debe basarse en el formato NMEA para el intercambio de
+información entre el GPS y el sistema.
+Propósito
+Que el sistema pueda obtener la información necesaria para el posicionamiento del aparato GPS.
+Dependencias
+-
+Estabilidad
+Alta
+Criterio de éxito
+Todos los datos de posicionamiento en formato NMEA.
+Referencias
+-
+Responsable
+NC
+Estado
+Modifi cado
+Fecha de captura
+2004.12.1, 2005.2.2
+Se especifi caron 49 requisitos clasifi cados en las categorías funcionales y no funcionales (interfaces externas, desempeño, almacenamiento de datos, restricciones de diseño, estándares,
+disponibilidad, seguridad y otros). Los requisitos funcionales fueron modelados con actores y
+casos de uso.
+Finalmente se desarrolló un prototipo para su aprobación por el cliente.
+2. Análisis y diseño
+El modelo de análisis consistió en el refi namiento de los casos de uso y su especifi cación, determinando cada una de las clases que intervienen en su realización, así como los atributos y
+operaciones de cada una. Además, se modeló un diagrama de secuencia por escenario de cada
+caso de uso.
+En la fi gura 2.2 se muestra uno de los diagramas de este tipo.

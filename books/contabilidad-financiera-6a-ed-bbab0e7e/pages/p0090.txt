@@ -1,0 +1,71 @@
+Concepto de balanza de comprobación
+a) Se comienza con el cargo. Se localiza(n) la(s) cuenta(s) en el mayor y se anotan las cantidades en
+la columna o sección del debe junto con la fecha correspondiente. En los diarios y mayores no se
+utiliza el signo de pesos.
+b) En la columna de referencia del mayor se anota el número correspondiente a la página del diario,
+donde originalmente se registró la transacción. Esta anotación permite tener una referencia cruzada
+completa entre los dos registros. El primer número signifi ca el número de transacción o registro
+y la letra seguida de un número representa el número de hoja del diario donde quedó asentado el
+registro; por ejemplo: 1 D-1.
+c) Después se anotan los datos del (los) abono(s). Se localiza(n) la(s) cuenta(s) de mayor y se anotan
+las cantidades en la sección del haber, además de anotar la fecha correspondiente.
+d ) Al igual que se hizo con el cargo, también con el abono se debe anotar en la columna de referencia
+del mayor el número correspondiente a la página origen del diario.
+e) Debe observarse que, en general, las explicaciones no se traspasan a las cuentas de mayor; sin embargo, pueden anotarse algunas aclaraciones especiales.
+f ) Se obtiene el saldo de cada cuenta de mayor afectada por la transacción.
+Concepto de balanza de comprobación
+Después de haber efectuado los pases al mayor de todas las operaciones del periodo contable, se determina el saldo de cada cuenta al fi nal del periodo. Cuando se conocen los saldos de las
+cuentas del mayor, puede prepararse una balanza de comprobación , que es una lista
+del saldo de cada una de las cuentas del mayor general, cuyo objetivo es realizar una
+verifi cación del mayor general para determinar si los totales de los saldos deudores
+y acreedores son iguales. Es necesario efectuar los siguientes pasos para elaborar la
+balanza de comprobación:
+Balanza de comprobación
+Lista del saldo de cada una de las cuentas del mayor general para determinar
+si los totales de los saldos deudores y
+acreedores son iguales.
+Offi ce Clean, S.A.
+Balanza de comprobación antes de ajustes
+Al 30 de junio del 2014
+Cuenta
+Debe
+Haber
+Bancos
+$177 900
+Clientes
+100 000
+Material de limpieza
+35 500
+Seguro pagado por anticipado
+54 000
+Equipo de transporte
+180 000
+Mobiliario y equipo de ofi cina
+150 000
+Proveedores
+$84 350
+Anticipo de clientes
+60 000
+Intereses por pagar
+ISR por pagar
+61 500
+Documentos por pagar a C.P.
+120 000
+Capital social
+300 000
+Dividendos
+8 000
+Ingreso por servicios
+180 000
+Gasto por sueldos y salarios
+45 000
+Gasto por publicidad
+21 300
+Gasto por servicios públicos
+2 150
+ISR
+32 000
+Total
+805 850
+805 850
+Figura 3.5 Balanza de comprobación.

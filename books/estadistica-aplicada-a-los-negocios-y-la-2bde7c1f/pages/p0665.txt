@@ -1,0 +1,62 @@
+CAPÍTULO 16 Series de tiempo y proyección
+28. La producción trimestral de madera de pino, en millones de pies-tabla, de Northwest Lumber
+desde 2006 es:
+Trimestre
+Año
+Invierno
+Primavera
+Verano
+Otoño
+7.8
+10.2
+14.7
+9.3
+6.9
+11.6
+17.5
+9.3
+8.9
+9.7
+15.3
+10.1
+10.7
+12.4
+16.8
+10.7
+9.2
+13.6
+17.1
+10.3
+a) Determine el patrón estacional habitual de los datos de la producción con el método de razón
+con promedio móvil.
+b) Interprete el patrón.
+c) Desestacionalice los datos y determine la ecuación de la tendencia lineal.
+d) Proyecte la producción estacionalmente ajustada de los cuatro trimestres de 2011.
+29. Work Gloves Corp., estudia sus ventas trimestrales de Toughie, el tipo de guantes más durables
+que produce. Los números de pares producidos (en miles) por trimestre son:
+Trimestre
+I
+II
+III
+IV
+Año
+Ene-Mar
+Abr-Jun
+Jul-Sep
+Oct-Dic
+a) Con el método de la razón con promedio móvil, determine los cuatro índices trimestrales habituales.
+b) Interprete el patrón estacional habitual.
+30. Las ventas de material para techos, por trimestre, desde 2004 de Carolina Home Construction,
+Inc., aparecen en la siguiente tabla (en miles de dólares).
+Trimestre
+Año
+I
+II
+III
+IV
+a) Determine los patrones estacionales habituales de las ventas con el método de la razón con
+promedio móvil.
+b) Desestacionalice los datos y determine la ecuación de la tendencia.
+c) Proyecte las ventas de 2011 y luego ajuste estacionalmente cada trimestre.
+31. Blueberry Farms Golf and Fish Club de Hilton Head, Carolina del Sur, quiere encontrar los índices
+estacionales mensuales del juego en paquete, juego sin paquete y juego total. El juego en paquete se refiere a los golfistas que visitan el área como parte de un paquete para jugar golf. En general, éste incluye las tarifas del green, del carrito, del alojamiento, del servicio al cuarto y de los

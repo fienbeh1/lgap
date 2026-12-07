@@ -1,0 +1,46 @@
+116 Administración de proyectos
+Matriz para registrar los productos entregables de cada etapa asociados con los requisitos.
+Mejora de
+Implantación de los
+procesos mejorados
+Evaluación fi nal de
+Análisis situacional
+procesos
+resultados
+F01
+F02
+F03
+F04
+…
+(MARCAR CON UNA X CUANDO ALCANCE EL ESTATUS.)
+Aprobado
+(línea base)
+Analizado
+Mejorado
+Implantado
+Evaluado
+y cerrado
+F01
+F02
+F03
+….
+E01
+E02
+…
+1. Justifi cación del proyecto
+El proyecto responde a las necesidades siguientes, detectadas durante su planifi cación estratégica y tecnológica:
+La empresa necesita integrar sus procesos de trabajo porque actualmente cada uno de sus departamentos se
+comporta como un feudo, lo que da como resultado la segmentación e inefi ciencia consecuente de los fl ujos de
+trabajo, materiales e información.
+Nos referimos en concreto a los procesos siguientes:
+•
+•
+•
+•
+Compras–recepción–inventario de materia prima–cuentas por pagar
+Ventas–entrega–cuentas por cobrar
+Contabilidad y bancos
+2. Metodología del proyecto
+La metodología es de tipo espiral, puesto que habrá una planifi cación inicial del proyecto y luego a cada inicio de las
+dos etapas se realizará una planifi cación más detallada, considerando preferentemente la organización, comunicación
+y riesgos del proyecto en cada una de ellas.

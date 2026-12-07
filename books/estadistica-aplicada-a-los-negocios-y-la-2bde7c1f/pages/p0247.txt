@@ -1,0 +1,39 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Enumerar las
+características de la
+distribución uniforme.
+OA2 Calcular probabilidades
+con la distribución uniforme.
+OA3 Enumerar las
+características de la
+distribución de probabilidad
+normal.
+OA4 Convertir una
+distribución normal en una
+distribución normal estándar.
+OA5 Encontrar la
+probabilidad de que una
+variable aleatoria
+normalmente distribuida se
+ubique entre dos valores.
+OA6 Encontrar las
+probabilidades por medio de
+la regla empírica.
+OA7 Aproximar la
+distribución binomial
+mediante la distribución
+normal.
+OA8 Describir las
+características y calcular las
+probabilidades mediante la
+distribución exponencial.
+Distribuciones de
+probabilidad continua
+Ochenta por ciento de las habitaciones de los cruceros de la línea
+Royal Viking se encuentra ocupado durante septiembre. En el caso de
+un crucero con 800 habitaciones, ¿cuál es la probabilidad de que 665
+o más habitaciones se encuentren ocupadas ese mes? (Vea ejercicio
+60, objetivo 7.)

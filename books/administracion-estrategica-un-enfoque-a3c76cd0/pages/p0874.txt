@@ -1,0 +1,82 @@
+Sección B: Casos corporativos: Nacionales y globales
+C394
+nicos mecánicos en 1950 a más de 4 000 ingenieros eléctricos para 1956. Watson hijo también creó un pequeño
+laboratorio en California especializado en dispositivos de
+almacenamiento. En menos de tres años, este laboratorio
+inventó el disco de computadora que almacenaba datos en
+una cinta magnética y que llegaría a ser la columna vertebral de los futuros sistemas de cómputo de la empresa.
+a mediados de 1948, se vendieron miles de ellas. Ambas
+máquinas eran compatibles con el equipo existente de
+perforación de tarjetas de IBM, lo que facilitó a los clientes de ésta que actualizaran sus máquinas por las nuevas.
+El éxito convenció a Tom Watson, hijo y padre, de que la
+electrónica crecería aún con mayor rapidez. A partir de
+ese entonces, la empresa destinó sus recursos a desarrollar un nuevo sistema de cómputo avanzado, tal como
+30 años atrás Tom padre le había apostado al futuro de
+CTR en las máquinas tabuladoras avanzadas.29
+Watson hijo también lideró el desarrollo de la IBM
+650 en 1956 que ofrecía el poder suiciente de procesamiento de datos para la mayoría de las aplicaciones
+comerciales. La 650 era menos poderosa que la serie
+700, pero mucho más barata. La 650 fue el primer contacto de miles de usuarios de tarjetas perforadoras con
+las computadoras. Estaba diseñada para trabajar con el
+equipo ordinario de perforación de tarjetas, pero hacía
+de este sistema uno mucho más poderoso y versátil. Por
+ejemplo, las compañías de seguros de vida calculaban
+las primas a partir de tablas actuariales basadas en edad,
+sexo y otros factores del cliente. Con la 650, estas tablas
+podían descargarse en la memoria de la computadora,
+y cuando se cargaba a la máquina una tarjeta de perforación con la información sobre un cliente, la computadora hacía los cálculos y generaba un total.34 Antes,
+un oicinista tenía que calcular los totales y registrar la
+información en una tarjeta de perforación para ines
+contables; la 650 lo hacía todo.
+IBM comenzó a trabajar en su primera familia de
+computadoras electrónicas, llamadas 701, en 1949. Tom
+hijo fue nombrado presidente de su división nacional en
+1952, el mismo año en el que la 701 fue lanzada.30 La
+701 era una computadora cientíica para uso de laboratorios, pero no era tan avanzada como la Univac. Sin
+embargo, aunque Remington Rand estaba a la cabeza
+en tecnología, la empresa carecía de la visión de IBM,
+y Rand no permitía que los vendedores de tarjetas de
+perforación vendieran Univac. Sin embargo, Tom Jr. hizo
+que su personal de ventas respaldara a la computadora y
+pidió a los altos directivos e ingenieros que capacitaran
+a sus vendedores en la operación de la nueva máquina.
+Para 1953, IBM instaló 32 de sus computadoras 701 y
+tenía 164 pedidos, en comparación con las 33 instalaciones y 24 pedidos de Remington Rand.
+IBM respaldó su máquina 650 con un enorme equipo
+de ventas, y como consecuencia de sus esfuerzos, en
+menos de un año, había vendido casi 1 000 máquinas. La
+mayoría de las computadoras se usaba en oicinas administrativas y fábricas para controlar el proceso de manufactura.35 Para inales de la década de 1950, IBM tenía
+75% de la participación de mercado. El resto estaba
+dividido entre Remington Rand, Honeywell Electronics,
+NCR y algunos otros. Aunque Underwood Typewriter
+y NCR intentaron lanzar pequeñas computadoras, la
+650 tenía un mejor desempeño.
+La 702, una computadora comercial para aplicaciones
+contables generales, fue lanzada en 1954. Esta máquina
+era más rápida que la Univac, y con ella IBM asumió el
+liderazgo tecnológico. Para 1956, IBM tenía 87 computadoras instaladas en varios negocios y 190 pedidos, en
+comparación con todas las instalaciones combinadas de
+los demás competidores de 41 y pedidos de 40 computadoras.31 Como arrendaban todas sus máquinas, fue
+fácil para IBM que sus clientes sustituyeran sus máquinas
+por las más avanzadas. Cuando se desarrolló la 705 para
+reemplazar a la 702, y la 704 para reemplazar a la 701,
+IBM conservó y aumentó su participación de mercado.32
+Entre 1950 y 1956, sus ingresos se triplicaron de $214.9
+millones a $743.3 millones.33 La tasa de crecimiento promedio de la empresa de 1946 a 1955 fue de 22%. Watson
+Jr. decidió ampliar la línea de productos de IBM con tanta
+rapidez como el mercado lo permitiera.
+El transistor
+En 1956, el transistor, desarrollado por William Shockley en Bell Labs, pesaba 100 veces menos que un bulbo.
+En comparación con un tubo de este tipo, el transistor
+requería mucho menos energía eléctrica, podía realizar
+cálculos a una velocidad mucho mayor y tenía el potencial de miniaturizar los sistemas de cómputo. El transistor hizo factible el diseño de una computadora más
+compleja y poderosa, y venderla a un precio asequible
+para la mayoría de las empresas.36
+El éxito tecnológico de IBM se debió al cambio total
+que Watson hijo había impreso en la orientación, la división de investigación y desarrollo de la empresa. El laboratorio de investigación de IBM estaba dominado por
+ingenieros, debido a que sus máquinas perforadoras operaban en función de principios mecánicos. Sin embargo,
+ninguno de estos ingenieros comprendía los principios
+electrónicos, así que Watson hijo contrató a un nuevo jefe
+de laboratorio y aumentó el staff de 500 ingenieros y técLos investigadores de IBM habían usado con éxito
+el bulbo y, al igual que los ingenieros mecánicos que los
+antecedieron, estaban reacios a cambiar a la tecnología

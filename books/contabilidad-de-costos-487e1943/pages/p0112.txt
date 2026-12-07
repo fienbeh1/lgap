@@ -1,0 +1,30 @@
+Utilizando estos datos, los costos de materiales asignados a la producción terminada y al
+inventario final se ilustrarán para los casos en los cuales se tomara en cuenta:
+1.
+Materiales que se agreguen
+2.
+En forma continua a través del procesamiento al final del procesamiento, y
+3.
+Al nivel de 30% del procesamiento
+Los materiales que se agregan en forma continua. En este caso, el costo de 1 materiales se trata
+de la misma manera que los costos de conversión, es decir, usando unidades equivalentes de
+producción.
+Las unidades equivalentes de producción son 24
+000. El costo de materiales incurrid durante el periodo es de
+$720 000 o 30 pesos por unidad equivalente
+La asignación del costo de los materiales se hace
+así:
+Semiterminados X completado (25 000 unidades):
+10 000 unidades, $360 000 + $150 000
+(5 000 unidades equivalentes X $30)
+$510 000
+15 000 unidades X $30......................450 000
+$960 000
+Inventario final (5 000 unidades, cuatro quintas partes terminadas)
+4 000 unidades equivalentes X $30. 120 000 $ 1 080 000
+Materiales agregados al final del procesamiento.
+En el ejemplo, el costo total de materiales para el periodo que es de $720 000 se asignaría a las
+25 000 unidades terminadas a razón de 28.8 pesos. No se asignarían costos al inventario final
+porque no está terminado todavía.
+Materiales agregados en una determinada etapa de procesamiento. Frecuentemente, como en
+los procesos de fabricación de la industria química y en los procesos de ensamblado, los

@@ -1,0 +1,81 @@
+4.2 Sucesiones y series aritméticas
+Una sucesión aritmética se define como aquella en la cual cada término, después del
+primero, se obtiene sumándole al término anterior una cantidad constante llamada
+diferencia común. Esto es,
+A las sucesiones aritméticas
+también se les llama progresiones aritméticas.
+=
++
+−
+a
+a
+d
+n
+n 1
+Así, 4, 10, 16, 22, 28, 34, 40,… es una sucesión aritmética cuya diferencia común es
+6, ya que 4  6  10, 10  6  16, 16  6  22, y así sucesivamente. Por ejemplo: 35, 25,
+15, 5, 5,… es una sucesión aritmética con diferencia común de 10.
+A partir de la definición anterior se tiene que, en toda sucesión aritmética la diferencia común se obtiene restándole a un término cualquiera el término anterior. Esto es,
+donde a1 es el primer término y d es la diferencia común.
+=
+−
+−
+d
+a
+a
+n
+n 1
+Sea a1, a2, a3, a4, …, an,… una sucesión aritmética y sea d su diferencia común. Por
+definición, se tiene que:
+a1  a1
+a2  a1  d
+a3  a2  d  (a1  d)  d  a1  2d
+a4  a3  d  (a1  2d)  d  a1  3d
+a5  a4  d  (a1  3d)  d  a1  4d
+o
+an  a1  (n  1)d
+El n-ésimo término se obtuvo al observar que el coeficiente numérico de d en cada
+término es uno menos que el correspondiente número de orden del término. Por lo tanto, el n-ésimo término de una sucesión aritmética está dado por la siguiente ecuación.
+a
+a
+n
+d
+(
+1)
+n
+=
++
+−
+(4.1)
+Ejemplo 4.4
+Encuentre el n-ésimo término y el trigésimo quinto término de la sucesión aritmética
+10, 14, 18, 22, . . .
+Solución
+La diferencia común es d  14  10  4. Al sustituir a1  10 y d  4 en la ecuación (4.1)
+se obtiene la fórmula para el n-ésimo término de la sucesión.
+=
++
+−
+=
++
+−
+a
+n
+n
+(
+1)4
+n
+=
++
+a
+n
+n
+El valor del término número 35 se obtiene al sustituir n  35 en la expresión
+obtenida.
+=
++
+=
+a
+4(35)
+■
+Matemáticas financieras

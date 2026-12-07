@@ -1,0 +1,49 @@
+el logaritmo decimal de un número positivo N se escribe como log10 N. Es costumbre
+omitir el subíndice 10 al trabajar con logaritmos decimales; de esta forma:
+N
+N
+log
+log
+Para obtener el logaritmo decimal de un número se utilizan tablas de logaritmos,
+regla de cálculo o calculadora. El uso de las tablas de logaritmos es raro en la actualidad; sin embargo, todavía existen. La forma más rápida y fácil de obtener el logaritmo
+de un número es por medio de una calculadora.
+Para encontrar el logaritmo decimal de un número N con la calculadora, se emplea
+una de las siguientes secuencias de tecleo, dependiendo del modelo de calculadora
+que se tenga.
+N o bien N
+Ejemplo 1.21
+Utilizando una calculadora, encuentre el logaritmo decimal de los números 726 y
+0.0497.
+Solución
+2.860936621
+0.0497
+1.303643611
+■
+Considérese ahora el problema inverso; es decir, conocido el logaritmo de un número
+desconocido N, encontrar el valor del número N. En este caso, se conoce el valor del
+exponente y se desconoce el valor del número que resulta al elevar la base a dicho exponente. Por lo tanto, la respuesta se obtiene al aplicar la definición de logaritmo (1.1),
+dada al inicio de la sección anterior.
+Ejemplo 1.22
+Se sabe que el logaritmo decimal de un número N es 3.146128036. Encuentre el valor
+de N.
+Solución
+Con la información dada se puede escribir la siguiente ecuación:
+N
+log
+3.146128036
+Por lo tanto, de acuerdo con la definición de logaritmo, se escribe la igualdad anterior en forma exponencial:
+N
+10 3.146128036
+Entonces:
+N  1400
+, que por lo general se encuentra
+como función secundaria de la tecla
+Al proceso de obtener el
+valor de N, conocido el
+logaritmo de dicho número,
+se le llama obtención del
+antilogaritmo.
+El resultado se obtuvo utilizando la tecla
+. La secuencia de tecleo es:
+3.146128036
+Matemáticas financieras

@@ -1,0 +1,63 @@
+7.2 La familia de distribuciones de probabilidad uniforme
+La Southwest Arizona State University proporciona servicio de transporte de autobús a los
+estudiantes mientras se encuentran en el recinto. Un autobús llega a la parada de North Main
+Street y College Drive cada 30 minutos, entre las 6 de la mañana y las 11 de la noche entre
+semana. Los estudiantes llegan a la parada en tiempos aleatorios. El tiempo que espera un
+estudiante tiene una distribución uniforme de 0 a 30 minutos.
+Ejemplo
+1.
+Trace una gráfica de la distribución.
+2.
+Demuestre que el área de esta distribución uniforme es de 1.00.
+3.
+¿Cuánto tiempo esperará el autobús “normalmente” un estudiante? En otras palabras,
+¿cuál es la media del tiempo de espera? ¿Cuál es la desviación estándar de los tiempos
+de espera?
+4.
+¿Cuál es la probabilidad de que un estudiante espere más de 25 minutos?
+5.
+¿Cuál es la probabilidad de que un estudiante espere entre 10 y 20 minutos?
+En este caso, la variable aleatoria es el tiempo que espera un estudiante. El tiempo se mide en
+una escala continua, y los minutos de espera varían de 0 a 30.
+Solución
+1.
+La gráfica 7-2 muestra la distribución uniforme. La línea horizontal se traza a una altura
+de 0.0333, que se calcula mediante 1/(30 – 0). El intervalo de esta distribución es de 30
+minutos.
+.060
+Probabilidad
+.0333
+Tiempo de espera (minutos)
+GRÁFICA 7-2 Distribución de probabilidad uniforme de tiempos de espera de los estudiantes
+2.
+El tiempo que los estudiantes esperan el autobús es uniforme a lo largo del intervalo de 0
+a 30 minutos; así, en este caso, a es 0 y b 30.
+Área  (altura)(base)
+(30
+0) (30
+0)
+1.00
+3.
+Para determinar la media, aplique la fórmula (7-1):
+  a  b
+ 0  30
+ 15
+La media de la distribución es de 15 minutos; así, el tiempo de espera habitual del servicio de autobús es de 15 minutos.
+Para determinar la desviación estándar de los tiempos de espera, aplique la fórmula (7-2):
+  B
+ B
+(b  a)2
+(30  0)2
+ 8.66
+La desviación estándar de la distribución es de 8.66 minutos. Es la variación de los tiempos de espera de los estudiantes.
+4.
+El área dentro de la distribución en el intervalo de 25 a 30 representa esta probabilidad en
+particular. De acuerdo con la fórmula del área:
+OA2 Calcular
+probabilidades con la
+distribución uniforme.
+(30
+0) (5)
+.1667
+P(25 6 tiempo de espera 6 30)
+(altura)(base)

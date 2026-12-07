@@ -1,0 +1,73 @@
+CAPÍTULO 12 Análisis de la varianza
+ción de lectura y televisión. Al final del curso, a cada grupo se le aplicó un examen de 50 preguntas. La siguiente lista contiene el número correcto de respuestas de cada uno de los dos grupos.
+Lectura
+y enseñanza
+Lectura
+programada
+y televisión
+a) Con las técnicas del análisis de la varianza, demuestre H0 que las dos calificaciones medias son
+iguales;   0.05.
+b) Con la prueba t descrita en el capítulo 11 calcule t.
+c) Interprete los resultados.
+34. Hay cuatro talleres de hojalatería en Bangor, Maine, y los cuatro afirman que dan servicio de manera eficiente a sus clientes. Para comprobar si hay alguna diferencia en el servicio, se seleccionó a
+algunos clientes de manera aleatoria de cada taller y se registraron los tiempos de espera, en días.
+Los resultados en un paquete de software estadístico son:
+Resumen
+Grupos
+Conteo
+Suma
+Promedio
+Varianza
+Taller A
+15.4
+5.133333
+0.323333
+Taller B
+1.433333
+Taller C
+25.2
+5.04
+0.748
+Taller D
+25.9
+6.475
+0.595833
+ANOVA
+Fuente de variación
+SS
+gl
+MS
+F
+Valor p
+Entre grupos
+23.37321
+7.791069
+9.612506
+0.001632
+Dentro de grupos
+9.726167
+0.810514
+Total
+33.09938
+¿Hay alguna evidencia que sugiera una diferencia entre los tiempos de espera medios en los cuatro talleres de hojalatería? Utilice el nivel de significancia de 0.05.
+35. Se ingresan los rendimientos de combustible de una muestra de 27 automóviles compactos,
+medianos y grandes en un paquete de software estadístico. Con el análisis de varianza se investiga si hay una diferencia entre los kilometrajes medios de los tres tipos de automóviles. ¿Cuál es
+su conclusión? Utilice el nivel de significancia de 0.01.
+Resumen
+Grupos
+Conteo
+Suma
+Promedio
+Varianza
+Compactos
+268.3
+22.35833
+9.388106
+Medianos
+172.4
+19.15556
+7.315278
+Grandes
+100.5
+16.75
+7.303

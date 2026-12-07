@@ -1,0 +1,49 @@
+Medidas de dispersión o de variabilidad
+R 5 80 2 45 5 35
+Como el rango en este problema es de 35 kg, esta medida muestra que entre el adulto de mayor
+peso y el de menor peso hay 35 kg de diferencia, pero no indica cuál es el comportamiento de variabilidad del resto de los datos (o el comportamiento de variabilidad del peso de las demás personas), ni cuál es su comportamiento con respecto a un centro.
+Finalmente, el rango es un estadístico muy débil y sensible a los valores extremos en una serie
+de datos, por lo que su utilidad puede ser escasa en muchos casos prácticos e inadecuados si se
+utiliza el recorrido como medida de dispersión cuando el dato mayor o menor (o ambos) son valores extremos.
+Casos en que los valores son extremos (en negritas):
+EJEMPLO 32
+a) 2, 7, 8.5, 9.5, 10
+b) 7.0, 7.5, 8.5, 9.5, 9.5, 19
+c) 2, 7, 8.5, 9.5, 9.5, 10, 20
+Cálculo del rango en Excel
+Para su cálculo se le resta a la función que encuentra el valor máximo MAX(rango de datos), la
+función que encuentra el valor mínimo MIN(rango de datos) en ese mismo conjunto.
+Si los datos de peso de los 10 adultos del ejemplo 2.31 se ubican en las celdas C5 a C14 en una hoja
+electrónica, la amplitud puede calcularse en la celda F9 con la fórmula:
+EJEMPLO 33
+5MAX(C5:C14) 2 MIN(C5:C14)
+y se obtiene como resultado 35.
+Como ya se mencionó, la variabilidad de cualquier serie de datos se analiza en términos de la
+desviación de cada valor observado individual (x) con respecto algún valor central, como m o X.
+Ahora la pregunta es: ¿cuánto varía cada dato con respecto a la media? La respuesta es: si las
+desviaciones de todos los datos son pequeñas con respecto a la media, entonces los datos son
+menos variables o están menos dispersos, a diferencia de cuando las desviaciones son grandes.
+Entonces (x 2 X ) proporciona información del grado de dispersión de una serie de datos.
+Para calcular la variabilidad es necesario establecer una fórmula con base en el promedio de
+las desviaciones de la serie de datos.
+Sea la serie 2, 3, 5, 5, 7, 8, y su media aritmética cinco.
+EJEMPLO 34
+C
+Cuadro 2.16
+Núm.
+Dato
+d
+x
+X
+i
+i
+(
+)
+2 2 5 5 23
+3 2 5 5 22
+5 2 5 5 0
+5 2 5 5 0
+7 2 5 5 2
+8 2 5 5 3
+Sumatoria
+Cero

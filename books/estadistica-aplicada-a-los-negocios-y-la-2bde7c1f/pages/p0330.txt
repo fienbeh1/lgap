@@ -1,0 +1,200 @@
+9.3 Intervalos de confianza de una media poblacional
+Variable
+N
+Mean
+StDev
+SE Mean
+95.0% CI
+C29
+49.106
+4.641
+0.913
+( 47.317, 50.895)
+C30
+49.994
+5.853
+0.913
+( 48.205, 51.784)
+C31
+49.601
+5.064
+0.913
+( 47.811, 51.390)
+C32
+51.494
+5.597
+0.913
+( 49.705, 53.284)
+C33
+50.460
+4.393
+0.913
+( 48.671, 52.249)
+C34
+50.378
+4.075
+0.913
+( 48.589, 52.167)
+C35
+49.808
+4.155
+0.913
+( 48.019, 51.597)
+C36
+49.934
+5.012
+0.913
+( 48.145, 51.723)
+C37
+50.017
+4.082
+0.913
+( 48.228, 51.806)
+C38
+50.074
+3.631
+0.913
+( 48.285, 51.863)
+C39
+48.656
+4.833
+0.913
+( 46.867, 50.445)
+C40
+50.568
+3.855
+0.913
+( 48.779, 52.357)
+C41
+50.916
+3.775
+0.913
+( 49.127, 52.705)
+C42
+49.104
+4.321
+0.913
+( 47.315, 50.893)
+C43
+50.308
+5.467
+0.913
+( 48.519, 52.097)
+C44
+49.034
+4.405
+0.913
+( 47.245, 50.823)
+C45
+50.399
+4.729
+0.913
+( 48.610, 52.188)
+C46
+49.634
+3.996
+0.913
+( 47.845, 51.424)
+C47
+50.479
+4.881
+0.913
+( 48.689, 52.268)
+C48
+50.529
+5.173
+0.913
+( 48.740, 52.318)
+C49
+51.577
+5.822
+0.913
+( 49.787, 53.366)
+C50
+50.403
+4.893
+0.913
+( 48.614, 52.192)
+C51
+49.717
+5.218
+0.913
+( 47.927, 51.506)
+C52
+49.796
+5.327
+0.913
+( 48.007, 51.585)
+C53
+50.549
+4.680
+0.913
+( 48.760, 52.338)
+C54
+50.200
+5.840
+0.913
+( 48.410, 51.989)
+C55
+49.138
+5.074
+0.913
+( 47.349, 50.928)
+C56
+49.667
+3.843
+0.913
+( 47.878, 51.456)
+C57
+49.603
+5.614
+0.913
+( 47.814, 51.392)
+C58
+49.441
+5.702
+0.913
+( 47.652, 51.230)
+C59
+47.873
+4.685
+0.913
+( 46.084, 49.662)
+C60
+51.087
+5.162
+0.913
+( 49.297, 52.876)
+Autoevaluación 9-1
+Bun-and-Run es una franquicia de comida rápida de la zona noreste, la cual se especializa en hamburguesas de media onza, y sándwiches de pescado y de pollo. También ofrece refrescos y papas
+a la francesa. El departamento de planeación de la firma informa que la distribución de ventas diarias de los restaurantes tiende a seguir la distribución normal. La desviación estándar de la distribución de ventas diarias es de $3 000. Una muestra de 40 mostró que las ventas medias diarias
+suman $20 000.
+a)
+¿Cuál es la media de la población?
+b)
+¿Cuál es la mejor estimación de la media de la población? ¿Qué nombre recibe este valor?
+c)
+Construya un intervalo de confianza de 99% de la media poblacional.
+d)
+Interprete el intervalo de confianza.
+Ejercicios
+1.
+Se toma una muestra de 49 observaciones de una población normal con una desviación estándar
+de 10. La media de la muestra es de 55. Determine el intervalo de confianza de 99% de la media
+poblacional.
+2.
+Se toma una muestra de 81 observaciones de una población normal con una desviación estándar
+de 5. La media de la muestra es de 40. Determine el intervalo de confianza de 95% de la media
+poblacional.
+3.
+Se selecciona una muestra de 250 observaciones de una población normal en la cual la desviación estándar poblacional se sabe que es de 25. La media de la muestra es de 20.
+a) Determine el error estándar de la media.
+b) Explique por qué se debe utilizar la fórmula (9-1) para determinar el intervalo de confianza de
+95 por ciento.
+c) Determine el intervalo de confianza de 95% de la media de la población.
+4.
+Suponga que desea un nivel de confianza de 85%. ¿Qué valor utilizaría para multiplicar el error
+estándar de la media?
+5.
+Una empresa de investigación llevó a cabo una encuesta para determinar la cantidad media que
+los fumadores gastan en cigarrillos durante una semana. La empresa descubrió que la distribución

@@ -1,0 +1,45 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+mantenimiento como variable dependiente y la edad, millas y tipo de autobús como variables independientes.
+a) Escriba el análisis de la ecuación de regresión múltiple. Comente cada variable.
+b) Determine e interprete el valor R2.
+c) Elabore una matriz de correlación. ¿Qué variables independientes tienen correlaciones fuertes
+o débiles con la variable dependiente? ¿Detecta algunos problemas con la multicolinealidad?
+d) Realice una prueba global de hipótesis en el conjunto de variables independientes. Interprete
+sus resultados.
+e) Realice una prueba de hipótesis con cada una de las variables independientes. ¿Consideraría
+eliminar algunas de estas variables? Si es así, ¿cuáles?
+f) Realice de nuevo el análisis, hasta que sólo queden los coeficientes de regresión significativos.
+Identifique estas variables.
+g) Elabore un histograma o bien un diagrama de tallo y hojas de los residuos a partir de la ecuación de regresión final desarrollada en el inciso f). ¿Es razonable concluir que se cumplió la
+suposición de normalidad?
+h) Trace los residuos contra los valores ajustados a partir de la ecuación de regresión final. Trace
+los residuos en el eje vertical, y los valores ajustados, en el eje horizontal.
+Comandos de software
+Nota: No se presentan todos los pasos para todo el software
+estadístico que se emplea en este capítulo. A continuación se
+presentan los primeros dos, donde se muestran los pasos básicos.
+1. Los comandos en Minitab para la captura de pantalla de la
+regresión múltiple de la página 516 son:
+a)
+Importe los datos del sitio web del libro: www.mhhe.
+com/lind15e. El nombre del archivo es Tbl14-1.
+b)
+Seleccione Stat, Regression, y luego haga clic en
+Regression.
+c)
+Seleccione Cost como la variable Response, y Temp,
+Insul, y Age como los Predictors; después haga clic en
+OK.
+2. Los comandos en Excel para producir la captura de pantalla
+de la regresión múltiple de la página 516 son:
+a)
+Importe los datos del sitio web del libro: www.mhhe.
+com/lind15e. El nombre del archivo es Tbl14.
+b)
+Seleccione Data en la barra de herramientas. En el
+extremo derecho, seleccione Data Analysis, resalte
+Regression, y haga clic en OK.
+c)
+Haga el Input Y Range A1:A21, el Input X Range
+B1:D21, marque el cuadro de Labels, el Output Range
+es G1, y luego haga clic en OK.

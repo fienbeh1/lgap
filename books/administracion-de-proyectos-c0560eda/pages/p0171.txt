@@ -1,0 +1,71 @@
+Planifi cación del proyecto 147
+Criterios de terminación
+•
+ha sido validado por el cliente y el
+patrocinador del proyecto, y verifi cado
+por un miembro del equipo de trabajo.
+Se dispone de un cronograma completo que incluye actividades de producción de entregables y de soporte. Éste
+4.2.5 Herramientas de software
+Se recomiendan al lector las herramientas de software siguientes:
+TIPO DE
+PRODUCTO/ REFERENCIA
+LICENCIA
+Se enfoca en la planifi cación , específi camente en el Cronograma del proyecto.
+Puede editar un diagrama de Gantt, calcular rutas críticas, soportar diferentes
+tipos de restricciones de programación (lo más pronto posible, lo más tarde
+posible, etcétera).
+KPlato
+www.koffi ce.org/kplato
+No permite visualizar diagramas de red.
+Ofrece programación manual y automática de tareas, edición de calendarios, reprogramación automática de tareas con restricciones de recursos, diagrama de Gantt,
+creación de dependencias fi n-comienzo, comienzo-comienzo, etc., programación
+de proyectos con subproyectos asociados, elaboración de calendarios generales o
+individuales, estimación a través del método PERT y cálculo de rutas críticas.
+Open Workbench
+www.openworkbench.org
+De
+escritorio
+Permite programación manual y automática de tareas, edición de calendarios,
+reprogramación automática de tareas con restricciones de recursos, diagrama de
+Gantt, horas de trabajo fl exibles, manejo de vacaciones y múltiples husos horarios.
+TaskJuggler
+www.taskjuggler.org
+GANTT Project
+www.ganttproject.biz
+Permite crear jerarquía de tareas y dependencias, diagramas de Gantt y de PERT.
+Permite crear una estructura de tareas y planearlas.
+dotProject
+www.dotproject.net
+Project.net
+www.project.net
+Permite administrar cronogramas y mostrar diagramas de Gantt. Tiene interfaz
+con Microsoft Project.
+Web
+ProjectPier
+www.projectpier.org
+Gestiona hitos. No tiene diagrama de Gantt ni muestra calendarios.
+Primavera
+www.primavera.com
+Cuenta con diagrama de Gantt interactivo basado en Web para adicionar,
+eliminar y modifi car la EDT, actividades, relaciones, etc. Se pueden hacer cronogramas usando el método de la ruta crítica.
+WBS Chart Pro
+www.criticaltools.com
+Permite registrar inicio, fi n, duración y dependencias entre tareas.
+De
+escritorio
+Ofrece creación de diagramas PERT desde Microsoft Project o de manera
+independiente, basados en duración, dependencias y restricciones, manejo de
+calendario y cálculo automático de rutas críticas.
+PERT Chart Expert
+www.criticaltools.com
+OmniPlan
+www.omnigroup.com/
+applications
+Brinda programación visual de restricciones (lo más pronto posible, lo más
+tarde posible, etc.), así como de calendarios de recursos, visualización de
+diagramas de Gantt, rutas críticas y violaciones de programación.
+Web
+@task
+www.attask.com
+Permite manejar calendarios, cronogramas y eventos, diagrama de Gantt,
+reportes de carga de trabajo y rutas críticas.

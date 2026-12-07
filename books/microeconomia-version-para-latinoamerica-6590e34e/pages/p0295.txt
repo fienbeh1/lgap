@@ -1,0 +1,96 @@
+◆Costos a corto plazo
+Para generar más producción en el corto plazo, una empresa debe emplear más trabajo, lo cual significa que debe
+aumentar sus costos. Para describir la relación entre producción y costo se consideran tres conceptos de costo:
+■Costo total.
+■Costo marginal.
+■Costo medio.
+Costo total
+El costo total (CT ) de una empresa es el costo de todos
+los factores de producción que utiliza. El costo total se
+divide en costo fijo total y costo variable total.
+El costo fijo total (CFT ) es el costo de los factores fijos de la empresa. En el caso de Camisas Don Carlos,
+el costo fijo total incluye el costo del alquiler de las máquinas de coser y las ganancias normales, que consisten
+en el costo de oportunidad de las habilidades empresariales de Carlos (vea el capítulo 10, p. 229). Como las
+cantidades de los factores fijos no cambian conforme lo
+hace la producción, el costo fijo total es igual en todos
+los niveles de producción.
+El costo variable total (CVT ) es el costo de los factores
+variables de la empresa. En el caso de Camisas Don
+Carlos, el trabajo es el factor variable, así que este componente del costo corresponde a su nómina. El costo
+variable total cambia al cambiar la producción.
+El costo total es la suma del costo fijo total y del costo
+variable total. Es decir:
+CT  CFT  CVT.
+La tabla de la figura 11.4 muestra los costos totales
+de Camisas Don Carlos. Con una máquina de coser
+que alquila en 25 dólares diarios, el CFT es igual a
+25 dólares. Para producir más camisas contrata trabajo,
+lo cual cuesta 25 dólares diarios. El CVT es el número
+de trabajadores multiplicado por 25 dólares. Por ejemplo, para producir 13 camisas diarias, en el renglón D,
+Camisas Don Carlos contrata 3 trabajadores y su CVT
+es de 75 dólares. El CT es la suma de CFT y CVT, así
+que, para producir 13 camisas al día, el costo total, CT,
+es igual a l00 dólares. Revise los cálculos de cada renglón
+de la tabla.
+La figura 11.4 muestra las curvas de los costos totales
+de Camisas Don Carlos, las cuales grafican el costo total
+en relación con la producción. La curva de costo fijo total (CFT ), de color verde, es horizontal porque el costo
+fijo total permanece constante en 25 dólares; es decir,
+no cambia cuando lo hace la producción. La curva de
+costo variable total (CVT ), de color morado, y la curva
+de costo total (CT ), de color azul, tienen pendiente
+ascendente porque para incrementar la producción debe
+emplearse más trabajo, lo que aumenta el costo variable
+total. La distancia vertical entre las curvas CVT y CT
+representa el costo fijo total.
+Analicemos ahora el costo marginal de una empresa.
+Costos a corto plazo
+FIGURA 11.4
+Curvas del costo total
+Costo (dólares por día)
+CT
+CT = CFT + CVT
+CVT
+CFT
+Producción (camisas por día)
+Costo
+Costo
+fijo
+variable
+Costo
+total
+total
+total
+Trabajo Producción
+(trabajadores
+(camisas
+(CFT )
+(CVT)
+(CT)
+por día)
+por día)
+(dólares por día)
+A
+B
+C
+D
+E
+F
+Camisas Don Carlos alquila una máquina de coser por
+25 dólares diarios. Esta cantidad representa su costo fijo
+total. También contrata trabajadores con una tasa salarial
+de 25 dólares diarios; éste es su costo variable total.
+Por ejemplo, en el renglón D, si Carlos emplea 3 trabajadores, su costo variable total es de 3 3 25 5 75 dólares.
+El costo total es la suma del costo fijo total y el costo
+variable total. Por ejemplo, cuando Camisas Don Carlos
+emplea 3 trabajadores, el costo total es de 100 dólares
+(el costo fijo total de 25 dólares más el costo variable
+total de 75 dólares).
+La gráfica muestra las curvas del costo total de Camisas Don Carlos. El costo fijo total (CFT ) es constante y se
+representa en la gráfica con una línea horizontal, y el costo
+variable total (CVT ) aumenta conforme se incrementa la
+producción. El costo total (CT ) aumenta a medida que
+aumenta la producción. La distancia vertical entre la curva
+de costo total y la curva de costo variable total es el costo
+fijo total, como muestran las dos flechas.
+animación

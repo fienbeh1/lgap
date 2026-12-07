@@ -1,0 +1,106 @@
+2.3 Construcción de distribuciones de frecuencias: datos cuantitativos
+vehículos. Así que n = 180. Si supone que k = 7, lo cual significa que utilizará siete clases, entonces 27 = 128, algo menos que 180. De ahí que 7 no represente suficientes
+clases. Si k = 8, entonces 28 = 256, que es mayor que 180. Por lo tanto, el número de
+clases que se recomienda es de 8.
+Paso 2: Determine el intervalo o ancho de clase. El intervalo o ancho de clase debería ser
+el mismo para todas las clases. Todas las clases juntas deben cubrir por lo menos la
+distancia del valor más bajo al más alto de los datos. Expresado esto en una fórmula
+sería:
+Estadística en acción
+i  H  L
+k
+en la que i es el intervalo de clase; H, el máximo valor observado; L, el mínimo valor
+observado, y k, el número de clases.
+En el caso de Applewood Auto Group, el valor más bajo es $294 y el más alto,
+$3 292. Si necesitamos 8 clases, el intervalo debería ser por lo menos
+i
+H
+L
+k
+$3 292
+$294
+$374.75
+En la práctica, por lo general este tamaño de intervalo se redondea a una cifra conveniente, tal como un múltiplo de 10 o 100. En este caso, el valor de $400 podría emplearse sin inconvenientes.
+En las distribuciones de frecuencia son preferibles los intervalos de clase iguales.
+Sin embargo, en ciertos casos se necesita que no lo sean para evitar una gran cantidad de clases vacías, o casi vacías. Es el caso de la tabla 2-6, el Internal Revenue
+Service de Estados Unidos utilizó intervalos de clase de diferente tamaño para informar el ingreso bruto ajustado sobre declaraciones de impuestos. De haber utilizado
+intervalos del mismo tamaño, de $1 000, se habrían requerido más de 1 000 clases
+para representar todos los impuestos. Una distribución de frecuencias de 1 000 clases sería difícil de interpretar. En este caso la distribución resulta fácil de entender a
+pesar de las clases desiguales. Observe que en esta tabla en particular, el número de
+declaraciones de impuestos sobre la renta o frecuencias se presenta en miles de unidades. Esto también facilita la comprensión de la información.
+En 1788, James Madison,
+John Jay y Alexander
+Hamilton publicaron
+anónimamente una serie
+de ensayos titulados The
+Federalist. Estos documentos constituían un
+intento para convencer a
+la gente de Nueva York de
+que era necesario ratificar
+la Constitución. En el
+transcurso de la historia,
+se llegó a conocer a los
+autores de estos documentos, aunque doce permanecieron en el anonimato.
+A través del análisis estadístico y, en particular,
+del estudio de la frecuencia con la que se utilizan
+varias palabras, ahora
+podemos concluir que
+James Madison es el probable autor de los doce
+documentos. En realidad,
+la evidencia estadística de
+que Madison es el autor
+es abrumadora.
+TABLA 2-6 Ingreso bruto ajustado de personas que presentan declaraciones del impuesto
+sobre la renta
+Número de declaraciones
+Ingreso bruto ajustado
+(en miles)
+Ingreso bruto no ajustado
+178.2
+$ 1 a
+$ 5 000
+1 204.6
+5 000 a
+10 000
+2 595.5
+10 000 a
+15 000
+3 142.0
+15 000 a
+20 000
+3 191.7
+20 000 a
+25 000
+2 501.4
+25 000 a
+30 000
+1 901.6
+30 000 a
+40 000
+2 502.3
+40 000 a
+50 000
+1 426.8
+50 000 a
+75 000
+1 476.3
+75 000 a
+100 000
+338.8
+100 000 a
+200 000
+223.3
+200 000 a
+500 000
+55.2
+500 000 a
+1 000 000
+12.0
+1 000 000 a
+2 000 000
+5.1
+2 000 000 a
+10 000 000
+3.4
+10 000 000 o más
+0.6

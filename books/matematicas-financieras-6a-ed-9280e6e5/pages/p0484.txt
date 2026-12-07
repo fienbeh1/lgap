@@ -1,0 +1,23 @@
+Figura 10.2
+Ejemplo 1
+Un inversionista compró bonos de desarrollo del gobierno federal con tasa de interés
+fija (bonos) de la emisión del 24 de junio del 2010; véase la figura 10.1. Si la compra
+de los bonos fue el 23 de diciembre del 2010, justo el día de pago del primer cupón,
+¿cuánto deberá pagar por cada bono si desea un rendimiento del 8% anual capitalizable cada 6 meses (182 días)?
+Solución
+El interés semestral del cupón es I
+(100)
+0.06
+(182)
+$3.03
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+.
+Bonos y obligaciones
+Bonos y obligaciones

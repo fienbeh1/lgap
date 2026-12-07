@@ -1,0 +1,54 @@
+Comandos de software
+Número de trabajadores (miles)
+Género
+Empleados
+Desempleados
+Hombres
+70 415
+4 209
+Mujeres
+61 402
+3 314
+a) ¿Cuántos trabajadores se registraron?
+b) ¿Qué porcentaje de trabajadores estaban desempleados?
+c) Compare el porcentaje de desempleados en el caso de hombres y mujeres.
+Ejercicios de la base de datos
+44. Consulte los datos Real Estate, que incluyen información sobre las casas vendidas en Goodyear,
+Arizona, el año pasado. Prepare un reporte sobre los precios de venta de las casas. Asegúrese de
+responder en su informe las siguientes preguntas:
+a) Elabore un diagrama de caja. Estime el primer y tercer cuartiles. ¿Hay datos atípicos?
+b) Desarrolle un diagrama de dispersión con el precio en el eje vertical y el tamaño de la casa en
+el horizontal. ¿Le parece que hay alguna relación entre las dos variables? ¿La relación es directa o inversa?
+c) Elabore un diagrama de dispersión con el precio en el eje vertical y la distancia al centro de la
+ciudad en el horizontal. ¿Parece que hay alguna relación entre las dos variables? ¿La relación
+es directa o inversa?
+45. Busque en Baseball 2009 la información sobre los 30 mejores equipos de la Liga Mayor en la temporada 2009.
+a) Seleccione la variable que se refiere al año en que el estadio fue construido. (Sugerencia: Reste
+el año en el que el estadio se construyó del año actual para determinar la edad del estadio, y
+trabaje con esta variable.) Diseñe un diagrama de caja ¿Hay datos atípicos?
+b) Seleccione la variable relacionada con el salario del equipo y diseñe un diagrama de caja. ¿Hay
+datos atípicos? ¿Cuáles son los cuartiles? Redacte un breve resumen de su análisis. ¿Cómo se
+comparan los salarios de los Yanquis de Nueva York con los otros equipos?
+c) Trace un diagrama de dispersión en cuyo eje vertical se indique el número de juegos ganados
+y el salario del equipo en el eje horizontal. ¿Cuáles son sus conclusiones?
+d ) Seleccione la variable juegos ganados. Trace un diagrama de puntos. ¿Qué conclusiones
+puede obtener a partir de esta gráfica?
+46. Consulte los datos sobre los autobuses que operan en el distrito escolar Buena.
+a) Refiérase a la variable costo de mantenimiento. Desarrolle un diagrama de caja. ¿Cuáles son el
+primer y tercer cuartiles? ¿Hay datos atípicos?
+b) Determine el costo mediano de mantenimiento. Basándose en la mediana, desarrolle una tabla
+de contingencias en donde el fabricante sea una variable y la otra si el costo de mantenimiento estuvo por arriba o por debajo de la mediana. ¿Cuáles son sus conclusiones?
+Comandos de software
+Variables, haga clic en Statistics, seleccione las estadísticas que desee obtener y, finalmente, haga doble clic
+en OK.
+1. Los comandos de Minitab para elaborar el diagrama de puntos de la página 104 son los siguientes:
+a)
+Introduzca el número de vehículos que recibieron servicio en Tionesta Ford Lincoln Mercury en la columna C1
+y en Sheffield Motors en C2. Ponga el nombre adecuado a las variables.
+b)
+Seleccione Graph y Dotplot. En el primer cuadro de diálogo, seleccione Multiple Y’s Simple en la esquina inferior izquierda y haga clic en OK. En el siguiente cuadro
+de diálogo, seleccione Tionesta y Sheffield como variables para Graph, haga clic en Labels y escriba un título
+adecuado. Haga clic en OK.
+c)
+Para calcular las estadísticas descriptivas que aparecen en la pantalla, seleccione Stat, Basic statistics
+y, en seguida, Display Descriptive statistics. En el cuadro de diálogo, seleccione Tionesta y Sheffield como

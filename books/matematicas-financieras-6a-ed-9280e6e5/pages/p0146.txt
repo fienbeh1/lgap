@@ -1,0 +1,77 @@
+4PMVDJÓO
+Observe que el valor nominal causará intereses a la tasa del 32% anual. Por lo tanto,
+en este caso, el valor nominal es el capital obtenido en préstamo y el valor de vencimiento es el monto.
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+94 300 1+
+0.32
+(100)
+$102 682.22
+■
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+Cuando una deuda no se paga en la fecha de vencimiento, empieza a ganar intereses
+llamados JOUFSFTFTNPSBUPSJPT, los cuales se deben calcular sobre el capital originalmente
+prestado, y no sobre el monto, ya que los intereses moratorios son interés simple. Es
+usual que la tasa de interés moratorio sea de 50% más de la tasa normal aplicada,
+aunque ésta no es una regla general. En el pagaré anteriormente mostrado, se observa
+que la tasa de interés moratorio es del 48% anual.
+&KFNQMP
+Suponga que el pagaré anterior se liquidó 22 días después de la fecha de vencimiento.
+Calcule el interés moratorio y la cantidad total por pagar.
+4PMVDJÓO
+⎠
+⎟⎟
+=
+(94 300)
+0.48
+(22)
+$2766.13
+⎞
+⎛
+⎝
+⎜⎜
+Interés moratorio =
+Cantidad total a pagar = Capital + Intereses ordinarios + Intereses moratorios
+Esto es,
+Cantidad total por pagar = Monto + Intereses moratorios
+Cantidad total por pagar = 102 682.22 + 2766.13 = $105 448.35
+■
+&KFNQMP
+Alejandro Chávez firmó el 19 de noviembre del 2015 el pagaré mostrado a continuación, el cual ampara un préstamo en efectivo. Calcule,
+a) la cantidad que pidió prestada el señor Chávez y
+b) la cantidad que debe pagar el señor Chávez si desea saldar su deuda el 23 de
+diciembre del 2015.
+P A G A R É Documento número: Único
+BUENO POR: $64 685.42
+En Zapopan, Jalisco
+a
+19 de noviembre
+del 2015
+Por este Pagaré me (nos) obligo(amos) a pagar incondicionalmente a la orden de Srita. Susana Gómez
+en Zapopan, Jalisco
+el día 14 de febrero del 2016
+La cantidad de:
+Sesenta y cuatro mil seiscientos ochenta y cinco pesos 42/100 Moneda Nacional
+Valor recibido a mi (nuestra) entera satisfacción. La suma anterior incluye intereses a la tasa del
+25%
+anual hasta la fecha de su vencimiento, y si no es pagada al vencimiento causará una tasa de interés
+moratorio del 43.75%
+anual.
+Nombre: Alejandro Chávez
+Dirección: Calle Euler # 12 – B
+Población: Zapopan, Jalisco
+Acepto (amos)
+__________________________
+Interés simple y descuento simple

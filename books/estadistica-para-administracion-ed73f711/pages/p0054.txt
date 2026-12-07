@@ -1,0 +1,46 @@
+Capítulo 1 Estadística descriptiva Parte 1
+En la primera columna del cuadro de frecuencias para variables discretas se clasificarán, las
+subclases de la variable; en la siguiente se indicarán los casos o frecuencias en ellas; en la tercera,
+se calculará la frecuencia relativa, en la cuarta, la frecuencia acumulada, y en la quinta, la frecuencia acumulada relativa.
+Una compañía aseguradora de automóviles tiene contratados 26 agentes de ventas, cuyas ganancias (en pesos) por comisiones se les pagan cada semana. Las ganancias recibidas la semana pasada se muestran en la siguiente serie simple de datos:
+EJEMPLO 19
+Al presentarse en forma desorganizada las cantidades cobradas por los agentes de ventas, su
+interpretación es muy difícil, pero al organizarlas en forma tabular, los datos son más fáciles de
+analizar y se pueden aplicar las estadísticas necesarias para su estudio.
+En ocasiones resulta útil, como primer paso, ordenar los datos originales en forma ascendente
+o descendente; este tipo de arreglo se conoce como arreglo ordenado de una serie simple de datos.
+En el cuadro 1.37 se muestran las comisiones de los agentes de ventas organizados en una
+distribución de frecuencias de una serie simple.
+C
+Cuadro 1.37
+No.
+Comisiones ($)
+fi
+fR
+Fi
+Fi /n
+1/26
+1/26
+2/26
+3/26
+2/26
+5/26
+3/26
+8/26
+3/26
+11/26
+4/26
+15/26
+6/26
+21/26
+3/26
+24/26
+2/26
+26/26
+Total
+26/26
+En el municipio de Magdalena, Jalisco, la Secretaría de Salud del estado realizó una campaña de
+vacunación. Dicha secretaría consultó los archivos de la campaña de vacunación de hace 3 años,
+y encontró que el número de hijos por familia (350 familias) es el que se muestra en el cuadro 1.38.
+EJEMPLO 20
+Datos (hijos por familia): 2, 4, 2, 3, 1, 3, 4, 2, 1, 3, 4, 4, 2, 1, 3, 3, 1, 2, 4, 1, 3, 2, 4, …

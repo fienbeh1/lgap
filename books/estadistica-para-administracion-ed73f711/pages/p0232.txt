@@ -1,0 +1,81 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+P
+Problemas
+1. Una compañía hotelera del estado de Chiapas hace un
+descuento de 5% a los clientes que pagan en efectivo en
+vez de hacerlo con tarjeta de crédito. Su experiencia indica que 30% de los clientes aceptan el descuento. Se
+obtiene una muestra de los próximos 20 clientes.
+equipos llama al departamento de compras de la universidad para avisar que tres de las computadoras están defectuosas y que han sido enviadas en el embarque por
+error. Servicios de cómputo decide probar dos de las diez
+computadoras. ¿Qué probabilidad hay de que ninguna
+esté defectuosa?
+a) Si se supone una distribución binomial, ¿qué probabilidad hay de que exactamente cinco clientes en la
+muestra acepten el descuento?
+8. Se crean cinco pequeñas empresas (PyMES). Si la probabilidad de que sobrevivan es de 0.5,
+b) ¿Qué probabilidad hay de que cinco o menos clientes
+a) ¿cuál es la probabilidad de que tres de ellas sobreviacepten el descuento?
+van hasta el quinto año?
+c) ¿Cuál es el número más probable de personas que
+b) ¿cuál es la probabilidad de que cuatro de ellas sobreacepten el descuento en la muestra?
+vivan hasta el quinto año?
+2. ¿Qué probabilidad hay de que 8 de 15 perredistas empadronados en la colonia Tabacalera no voten en las elecciones preliminares para elegir jefe de gobierno de la Ciudad
+de México? Una encuesta indica que 25% de ellos no
+votará.
+c) ¿cuál es la probabilidad de que cinco de ellas sobrevivan hasta el quinto año?
+9. Setenta por ciento de todos los tarjetahabientes de una
+institución financiera pagan a tiempo su crédito. ¿Cuál es
+la probabilidad de que 20 tarjetahabientes paguen a
+tiempo su crédito si la muestra tomada es de 30?
+3. Solo 60% de los empleados en una compañía portan su
+gafete de identificación personal. Si llegan 10 empleados, ¿cuál es la probabilidad de que el personal de seguridad de la compañía registre:
+10. Se sabe que 30% de la población no tiene credencial de
+elector. Si se selecciona una muestra aleatoria de 10 personas de esta población,
+a) ocho empleados con identificación?
+a) ¿cuál es la probabilidad de que cuatro de ellas no tenb) cuatro empleados con identificación?
+gan la credencial de elector?
+c) por lo menos cuatro empleados con identificación?
+b) ¿cuál es la probabilidad de que cuatro de ellas sí la
+d) a lo sumo cinco empleados con identificación?
+tengan?
+e) entre cuatro y siete empleados con identificación in11. Se sabe que 20% de la población de la ciudad de San
+Cristóbal recibe atención médica en instituciones privadas. Si se selecciona una muestra en forma aleatoria de
+tamaño de 15 personas de la población, ¿cuál es la probabilidad de seleccionar cinco personas que asisten a
+instituciones privadas?
+clusive?
+4. En un cuestionario acerca de empleo se pregunta: ¿Usted
+trabaja actualmente? Mediante encuestas previas de este
+tipo se ha considerado que 45% de los entrevistados responderá que sí. Se toman 15 cuestionarios.
+a) ¿Qué probabilidad hay de que en cinco de ellos se
+12. Se sabe que 90% de los estudiantes que toman un curso
+de actualización de Recursos Humanos en una universidad lo aprueba. ¿Cuál es la probabilidad de que al menos
+tres estudiantes en un grupo de 15 alumnos no aprueben
+el curso?
+responda afirmativamente?
+b) ¿Qué probabilidad hay de que en más de diez se responda afirmativamente?
+5. En un estudio realizado en la ciudad de Guadalajara se
+encontró que 90% de las casas en la ciudad tienen un
+radio con frecuencia modulada (FM). En una muestra de
+nueve casas,
+13. Un examen de Recursos Humanos contiene 20 preguntas
+y sus respuestas son de opciones falso y verdadero. Si un
+estudiante las contesta adivinando, ¿cuál es la probabilidad de que conteste correctamente:
+a) ¿cuál es la probabilidad de que todas tengan este tipo
+a) 10 preguntas?
+de radio?
+b) cinco o menos?
+b) ¿de que menos de cinco lo tengan?
+c) siete o más?
+c) ¿de que más de cinco lo tengan?
+14. Se sabe que 10% de todas las personas que permiten
+que un vendedor de libros los visite en su casa termina
+comprando libros. En una unidad habitacional, 30 personas han permitido que el vendedor entre en sus casas.
+¿Cuál es la probabilidad de que:
+d) ¿de que por lo menos siete de estas casas lo tengan?
+6. Una máquina que fabrica focos incandescentes de 40 W
+produce 10% de focos defectuosos. Si se toma una
+muestra aleatoria de 50 focos, ¿cuál es la media de focos
+defectuosos y su desviación estándar?
+a) exactamente 20 personas no compren libros?
+7. Un embarque de 10 computadoras HP ha sido enviado al
+centro de cómputo de la universidad. El proveedor de los
+b) más de cinco personas los compren?

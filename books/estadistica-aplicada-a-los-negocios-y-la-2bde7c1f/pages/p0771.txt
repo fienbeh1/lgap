@@ -1,0 +1,62 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Ejercicios
+15. Determine la probabilidad de aceptar lotes con 10, 20, 30 y 40% de DVD defectuosos, una muestra de tamaño 12 y un número de aceptación de 2.
+16. Determine la probabilidad de aceptar lotes con 10, 20, 30 y 40% de DVD defectuosos, una
+muestra de tamaño 14 y un número de aceptación de 3.
+17. Warren Electric fabrica fusibles para muchos clientes. Para asegurar la calidad del producto de
+salida, prueba 10 fusibles cada hora. Si no más de un fusible es defectuoso, empaca los fusibles
+y los prepara para su embarque. Desarrolle la curva CO de este plan de muestreo. Calcule las probabilidades de aceptar lotes con 10, 20, 30 y 40% de unidades defectuosas. Trace la curva CO de
+este plan de muestreo con los cuatro niveles de calidad.
+18. Grills Radio Products compra transistores de Mira Electronics. De acuerdo con su plan de muestreo, el propietario, Art Grills, aceptará un embarque de transistores si tres o menos son defectuosos en una muestra de 25. Elabore la curva CO de estos porcentajes de defectos: 10, 20, 30 y
+40%. Necesitará un paquete de software estadístico.
+Resumen del capítulo
+I. El objetivo del control estadístico de calidad es seguir de cerca la calidad del producto o servicio a
+medida que se elabora.
+II. El diagrama de Pareto es una técnica para contar el número y tipo de defectos que se presentan
+en un producto o servicio.
+A. Esta gráfica recibe su nombre en honor de un científico italiano, Vilfredo Pareto.
+B. El concepto del diagrama es que 20% de los factores ocasiona 80% de la actividad.
+III. Un diagrama de esqueleto de pez destaca la relación entre una posible causa de un problema que
+producirá el efecto particular.
+A. También se denomina diagrama de causa y efecto.
+B. El enfoque habitual es considerar cuatro áreas del problema: métodos, materiales, equipamiento y personal.
+IV. El propósito de un diagrama de control es supervisar la calidad de un producto o servicio.
+A. Hay dos tipos de diagramas de control.
+1. Un diagrama de control de variables es el resultado de una medición.
+2. Un diagrama de atributos indica si el producto o servicio es aceptable o no.
+B. Existen dos fuentes de variación de la calidad de un producto o servicio.
+1. Variación casual, de naturaleza aleatoria y no se puede controlar o eliminar.
+2. Variación asignable, que no es por causas aleatorias y se puede eliminar.
+C. En este capítulo se consideraron cuatro gráficas de control.
+1. Una gráfica de la media indica la media de una variable, y una gráfica de rangos presenta el
+rango de la variable.
+a) Los límites de control superior e inferior se determinan en más o menos 3 desviaciones
+estándar de la media.
+b) Las fórmulas de los límites de control superior e inferior de la media son:
+LCS
+X
+A2R
+LCI
+X
+A2R
+c) Las fórmulas de los límites de control superior e inferior del rango son:
+LCS
+D4R
+LCI
+D3R
+(19-4)
+(19-5)
+2. Un diagrama del porcentaje defectuoso es un diagrama de atributos que presenta la proporción del producto o servicio que no cumple con el estándar.
+a) El porcentaje defectuoso medio se determina mediante
+p
+Número total de defectos
+Número total de artículos muestreados
+(19-6)
+b) Los límites de control de la proporción defectuosa se determinan a partir de la ecuación
+LCI, LCS
+p
+3 B
+p(1
+p)
+n
+(19-8)

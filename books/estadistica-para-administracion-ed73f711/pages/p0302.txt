@@ -1,0 +1,30 @@
+Capítulo 7 Estadística inferencial
+$ 1 021.42 d $ 1 122.92 S $ 1 224.42
+$ 1 021.42 # m # $1 224.42
+F
+Figura 7.11b
+Inferencia estadística con una muestra pequeña
+Al realizar la estimación por intervalos es muy importante determinar con anterioridad el tamaño
+que presenta la muestra de la que se obtendrá la inferencia. En general, se considera que una
+muestra es pequeña cuando tiene menos de 30 elementos o datos, y se considera muestra grande
+cuando es igual o mayor que 30 datos o elementos, sobre todo en este último caso, cuando es varias veces mayor que 30 datos.
+Esta clasificación actual se debe a los estudios realizados en 1908 por William S. Gosset (18761937), quien trabajaba como experto cervecero en la Guinnes Breweries en Dublín, Irlanda. Gosset
+realizaba un dictamen acerca de la calidad media de varias cervezas, pero las muestras proporcionadas para este dictamen eran muy pequeñas. Por otro lado, al usar el estadístico Z para muestras
+pequeñas y sustituir la desviación estándar poblacional (s) por la desviación estándar muestral
+(S) observó que se había subestimado la variabilidad en el estadístico. Por tanto, resolvió derivar
+la distribución muestral para n , 30 y concluyó que solo para n $ 30 era recomendable sustituir
+(S) por (s) en la estimación.
+En esa época la compañía cervecera para la que trabajaba Gosset no permitía a sus empleados
+publicar sus trabajos con su nombre, así que este lo publicó con el seudónimo de Student, de ahí
+que a esta distribución de probabilidad se le conozca como distribución t de Student, o simplemente distribución t.
+La distribución t de Student se utiliza cuando se cumplen tres condiciones:
+La muestra es pequeña (n , 30).
+La desviación estándar poblacional (s) es desconocida.
+La población es normal o casi normal.
+En aquellos casos en donde la muestra es pequeña, pero la desviación estándar poblacional (s) es
+conocida, se debe utilizar Z para elaborar la estimación.
+Por otro lado, si la muestra original del estudio es pequeña y se puede aumentar su tamaño
+(n $ 30), entonces también debe utilizarse Z; pero si esto no es posible, entonces se debe confiar
+en las pruebas no paramétricas.
+Distribución t de Student
+La distribución de probabilidad t de Student presenta características muy similares a la distribución normal estandarizada (Z), siendo estas las siguientes:

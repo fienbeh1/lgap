@@ -1,0 +1,74 @@
+C417
+Caso 30 IBM en 2009
+dirigida a demostrar a las empresas cómo podían realizarse en línea las transacciones de la cadena de valor con
+otras empresas y clientes. Pronto las empresas observaron que su experiencia en negocios electrónicos les
+proporcionaba una ventaja competitiva sobre empresas
+como SAP, Oracle y HP, quienes ahora buscaban ponerse
+al día. Como resultado de esto, se atrajo a un creciente
+número de clientes de negocios electrónicos, lo que provocó un importante incremento en sus ingresos de servicios de cómputo globales. Las primeras en adoptar el
+software de negocios electrónicos de IBM fueron empresas grandes que requerían administrar transacciones con
+cientos o incluso miles de proveedores y distribuidores.
+Empresas como Walmart y Goodyear irmaron contratos con IBM para utilizar sus enormes recursos computacionales para administrar su extenso volumen de
+transacciones en línea.
+Una ventaja adicional del enfoque de estándares
+abiertos era que los consultores de IBM acudirían de
+un cliente a otro en la evaluación de sus necesidades,
+por lo que serían capaces de proporcionar una retroalimentación detallada a las otras divisiones de IBM acerca
+de si sus productos satisfarían de manera adecuada las
+necesidades de los clientes. De modo que si un consultor
+decidía que el software de un competidor resultaba más
+adecuado que el ofrecido por IBM, la división que desarrollaba el software podría identiicar con facilidad el
+motivo por el que su producto no cubría las necesidades
+del cliente y lo que se requería para mejorar su software
+para convertirlo en el “mejor producto de su clase”. De
+esta forma, el fuerte énfasis de Gerstner en mantenerse
+cerca de los clientes ofrecía la ventaja adicional para promover la innovación en toda la organización; los gerentes
+tenían un claro objetivo a perseguir y sabían que Gerstner y su equipo directivo monitoreaban su desempeño.
+Si una división no satisfacía las necesidades de los clientes, sus gerentes perderían su trabajo o la división sería
+vendida o cerrada.
+Sin embargo, IBM también observó que las empresas pequeñas y medianas representaban otro importante
+grupo de clientes para sus servicios de cómputo, en especial dado que ya habían desarrollado software y hardware escalables que podían venderse a un precio que se
+ajustara al presupuesto del cliente. IBM había desarrollado software menos costoso dirigido a atender las necesidades de los clientes de empresas pequeñas y medianas,
+el cual ya trabajaba con cientos de empresas incipientes
+punto com, como empresas de diseño y almacenamiento
+web, para ayudarles a instalar y dar mantenimiento a
+su software en empresas pequeñas y medianas. IBM
+esperaba que una vez que esta clase de empresas realizara una conexión con IBM, comenzarían a adquirir
+otro tipo de software, por ejemplo, para administrar sus
+bases de datos y tareas de la cadena de suministro como
+el control de inventarios y el manejo contable.
+Negocios electrónicos
+en IBM
+Otra señal de lo bien sintonizado que se encontraba
+Gerstner con el dinámico entorno de TI fue su temprana observación de que el crecimiento de internet y
+del comercio electrónico se convertiría en una fuerza
+dominante que dictaría el tipo de TI necesaria para el
+futuro. IBM acuñó el término e-business y Gerstner estableció una división de internet en IBM en 1995 antes
+que la mayoría de las otras empresas de TI. El temprano
+reconocimiento de IBM de las futuras posibilidades de
+los negocios electrónicos permitió a sus ingenieros adaptar su software y hardware para atender transacciones
+de cadena de valor relacionadas con internet, antes que
+su competencia. Una vez más, encontrarse cerca de sus
+clientes ayudó a IBM a comprender sus cambiantes necesidades y a construir su ventaja competitiva. Además, la
+adquisición de Lotus ayudó a que IBM comprendiera el
+potencial de internet. Lotus Notes era una aplicación de
+colaboración interna o especíica de una empresa, mientras que internet ofrecía un canal importante de colaboración entre distintas empresas. Gracias a la adquisición
+de Lotus por IBM se reveló la manera en que el poder de
+internet podría dar forma a transacciones de la cadena
+de suministro entre empresas, sus proveedores y distribuidores. El software de colaboración de Lotus ofrecía
+un modelo para convertir al middleware de IBM en
+“compatible con internet”.
+Palmisano toma
+el control
+En 2003, Lou Gerstner presentó su renuncia y Sam Palmisano asumió el cargo de CEO de IBM; desde entonces,
+IBM continúa modiicando sus estrategias y reorganizando
+las actividades de sus grupos operativos para fortalecer su
+modelo de negocio. De hecho, el aumento de la presencia global de IBM obligó a sus principales competidores
+a modiicar sus modelos de negocio para competir de
+forma más eicaz. Por ejemplo, HP se fusionó con Compaq y adquirió a EDS en 2008 con el objetivo de ofrecer una combinación de hardware, software y servicios
+(HS&S) para competir con IBM. Oracle había invertido
+más de $50 000 millones en la primera década de este
+siglo para adquirir compañías de software y consultoría
+como PeopleSoft y BEA Systems por los mismos motivos.
+Los principales proveedores de TI tuvieron que ajustar
+IBM puso en marcha su iniciativa de negocios electrónicos en 1996 con una campaña global de marketing

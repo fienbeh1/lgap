@@ -1,0 +1,54 @@
+xxiv
+Contenido
+19.4 Diagramas de diagnóstico
+Diagramas de Pareto
+Diagramas de esqueleto de pez
+Ejercicios
+19.5 Objetivo y tipos de diagramas de control
+de calidad
+Diagramas de control de variables
+Diagrama de rangos
+19.6 Situaciones bajo control y fuera
+de control
+Ejercicios
+19.7 Diagramas de control de atributos
+Diagrama de porcentaje defectuoso
+Diagrama de líneas c
+Ejercicios
+19.8 Muestreo de aceptación
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+20 Introducción a la teoría
+de decisiones
+20.1 Introducción
+20.2 Elementos de una decisión
+20.3 Un caso que supone la toma de decisiones
+en condiciones de incertidumbre
+Tabla de pagos
+Pagos esperados
+Ejercicios
+Pérdida de oportunidad
+Ejercicios
+Pérdida de oportunidad esperada
+Ejercicios
+20.4 Estrategias maxi-min, maxi-max y mini-max
+de arrepentimiento
+20.5 Valor de la información perfecta
+20.6 Análisis de sensibilidad
+Ejercicios
+20.7 Árboles de decisión
+Resumen del capítulo
+Ejercicios del capítulo
+Respuestas a las autoevaluaciones
+Apéndices
+Apéndice A: conjuntos de datos
+Apéndice B: tablas
+Apéndice C: respuestas a los ejercicios impares de cada
+capítulo
+Créditos de fotografías
+Índice

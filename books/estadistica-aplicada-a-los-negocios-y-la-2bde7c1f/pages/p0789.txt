@@ -1,0 +1,60 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+20.7 Árboles de decisión
+Una herramienta analítica que se presentó en el capítulo 5 también útil para estudiar una situación de decisión es el árbol de decisión, una representación de todos los cursos de acción y
+resultados consecuentes posibles. Se indica en un cuadro el punto en el cual se debe tomar
+una decisión, y las ramas señalan las opciones que se deben considerar. Con referencia a la
+gráfica 20-1, a la izquierda aparece el cuadro con tres ramas, que representan los sucesos de
+comprar acciones de Kayser Chemicals, Rim Homes y Texas Electronics.
+Árbol de decisión:
+Representación de todos los
+resultados posibles.
+El árbol de decisión muestra
+que las acciones de Kayser
+Chemicals son la mejor
+compra.
+Mercado al alza (0.60)
+$2 400
+$1 840
+Mercado a la baja (0.40)
+Comprar acciones de Kayser
+$1 000
+Mercado al alza (0.60)
+$2 200
+$1 840
+$1 760
+Comprar acciones
+de Rim Homes
+Mercado a la baja (0.40)
+Comprar acciones
+de Texas Electronics
+$1 100
+Mercado al alza (0.60)
+$1 900
+$1 600
+Mercado a la baja (0.40)
+$1 150
+GRÁFICA 20-1 Árbol de decisiones del inversionista
+Los tres nodos, o círculos, numerados 1, 2 y 3, representan el pago esperado de la compra de las tres acciones. Las ramas que salen hacia la derecha de los nodos indican los eventos aleatorios (mercado al alza o a la baja) y sus probabilidades correspondientes entre
+paréntesis. Los números en los extremos finales de las ramas son los valores futuros estimados al terminar el proceso de decisión en estos puntos. A esto algunas veces se le llama pago
+condicional, para denotar que el pago depende de una elección particular de acción y de un
+resultado particular de la elección. Por lo tanto, si el inversionista compra acciones de Rim
+Homes y el mercado sube, el valor condicional de las acciones sería de $2 200.
+OA6 Organizar los posibles
+resultados en un árbol de
+decisión e interpretar el
+resultado.
+Con el árbol de decisiones se aprecia la mejor estrategia de decisión mediante lo que se
+conoce como inducción inversa. Por ejemplo, suponga que el inversionista considera comprar
+acciones de Texas Electronics. A partir del punto inferior derecho de la gráfica 20-1, con el
+pago esperado de un mercado al alza ($1 900) contra un mercado a la baja ($1 150) y hacia
+atrás (a la izquierda), se aplican las probabilidades correspondientes para dar el pago esperado de $1 600 [determinado mediante 0.60 ($1 900)  0.40 ($1 150)]. El inversionista marcaría
+el valor esperado de $1 600 arriba del nodo 3 encerrado con un círculo, como aparece en la
+gráfica 20-1. De manera similar, determinaría los valores esperados de Rim Homes y Kayser
+Electronics.
+Si el inversionista quiere maximizar el valor esperado de su compra de acciones, preferiría $1 840 a $1 740 o $1 600. Al continuar a la izquierda hacia el cuadro, trazaría una barra
+doble “||” a través de las ramas que representan las dos opciones que rechazó (los números 2
+y 3, que representan Rim Homes y Texas Electronics). Es obvio que la rama sin la marca “||”
+que conduce al cuadro es el mejor suceso, que es comprar acciones de Kayser Chemicals.
+El valor esperado en condiciones de certidumbre también se representa por medio de un
+análisis del árbol de decisión (vea la gráfica 20-2). Recuerde que, en condiciones de certidumbre, el inversionista sabría antes de comprar las acciones si el mercado de valores subirá o
+bajará. Entonces compraría acciones de Kayser Chemicals en un mercado al alza y de Texas

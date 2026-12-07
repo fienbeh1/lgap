@@ -1,0 +1,71 @@
+Inferencia estadística para muestras grandes
+F
+Figura 7.19
+Estimación de la diferencia entre dos medias (muestras grandes)
+Otro problema de interés en el ámbito de la estimación es la comparación de dos medias poblacionales por medio de su diferencia (m1 2 m2). Esta comparación permite analizar, mediante dos
+muestras independientes, el comportamiento de un fenómeno que está sometido a dos condiciones diferentes. Por ejemplo, el comportamiento de la producción promedio en una empresa donde
+la materia prima la suministran dos proveedores distintos, y se desea saber si esta diferencia en el
+suministro causa una diferencia en el promedio de la producción.
+La estimación de intervalos de confianza mediante la diferencia entre dos medias se fundamenta en los supuestos siguientes:
+Las muestras se seleccionan aleatoriamente y de manera independiente cada una.
+Las muestras seleccionadas presentan una distribución normal o casi normal.
+La diferencia entre las medias muestrales (X 1 2 X 2) es un estimador puntual insesgado de la diferencia entre las medias poblacionales (m1 2 m2); es decir, la media y la desviación estándar de esta
+diferencia pueden calcularse con:
+5m 2m
+(
+)
+E X
+X
+s
+s 1 s
+n
+n
+X
+X
+
+(
+)
+Con lo anterior puede obtenerse un intervalo de confianza de x% (90, 95 o 99%) para la diferencia
+de medias poblacionales en el caso de muestras grandes con la ecuación (7.11):
+⎡
+⎤
+⎦
+⎥
+⎥
+s 1 s
+(
+)
+(
+)
+X
+X
+Z
+n
+n
+(7.11)
+⎣
+⎢
+⎢
+Sin embargo, puede observarse que las varianzas poblacionales se desconocen en la mayoría de los
+casos, por lo que pueden utilizarse las varianzas muestrales para estimarlas, con lo que se obtendría la ecuación (7.12), que permite obtener un intervalo de confianza para la diferencia entre
+medias con la condición de que el tamaño de las muestras sea grande.
+⎦
+⎥
+⎥
+X
+X
+Z
+S
+S
+⎡
+⎤
+(
+)
+(
+)
+n
+(7.12)
+⎣
+⎢
+⎢
+n

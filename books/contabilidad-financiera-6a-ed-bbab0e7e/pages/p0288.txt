@@ -1,0 +1,56 @@
+Relación de clientes con el ciclo de ventas y cobros
+Navega por internet y visita sitios electrónicos de empresas públicas, ahí podrás consultar su información fi nanciera y, en particular, su sección de cuentas por cobrar.
+Relación de clientes con el ciclo
+de ventas y cobros
+En el capítulo anterior se estudió parte del ciclo de operaciones de una compañía; en este se analiza la
+importancia que tienen las ventas a crédito en cualquier empresa, porque la mayoría de las veces, si no
+se concede crédito, el nivel de ventas disminuye en gran proporción, pero lo más relevante de otorgar
+crédito consiste en administrar correctamente los cobros para evitar quedarse sin efectivo disponible.
+Como se aprecia en la fi gura 8.2, las cuentas por cobrar son generadas por las ventas a crédito que
+realiza la compañía. Al efectuarse el cobro de estas, el efectivo aumenta, condición indispensable para
+que la empresa siga operando.
+Salida de mercancía
+Entrada de mercancía
+Inventario de
+mercancías
+Ventas al
+Compras al
+Compras
+Ventas
+Ventas a
+crédito
+contado
+contado
+Efectivo
+Cobranza
+Pagos
+Clientes
+Proveedores
+• Gastos de operación
+• Gastos y productos fi nancieros
+• Otros gastos y productos
+• Impuestos
+Excedente
+de efectivo
+Inversiones
+temporales
+Capital
+contable
+Pasivo a
+largo plazo
+Adquisiciones
+de activo fi jo
+Figura 8.2 Ciclo de operación de una organización económica.
+Control contable de clientes
+Faltante
+de efectivo
+Pasivo a
+corto plazo
+En capítulos anteriores se mencionó que cada operación relacionada con la venta de una mercancía o
+servicio a crédito se registraba en cuentas por cobrar o clientes . El saldo de estas cuentas representa el
+importe total que todos los clientes deben a una compañía; sin embargo, para conocer lo que adeuda
+cada uno de ellos deben revisarse detalladamente sus movimientos contables individuales. Para generar esta información se cuenta con un registro individual específi co por cliente . Estos registros de las
+cuentas auxiliares de clientes se clasifi can en orden alfabético en un archivo electrónico o libro mayor
+llamado mayor auxiliar de cuentas por cobrar o mayor auxiliar de clientes .
+La cuenta del mayor general, clientes, se conoce como cuenta de control ; esta contiene el total o
+saldo de todas las cuentas individuales de clientes que aparecen en el mayor auxiliar, el cual detalla el

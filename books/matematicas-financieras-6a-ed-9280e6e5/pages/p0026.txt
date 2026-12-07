@@ -1,0 +1,47 @@
+Transformación de notación científica
+a notación ordinaria
+Se mueve el punto decimal a la derecha si el exponente es positivo, y a la izquierda si
+es negativo; el número de lugares que se mueve el punto decimal está indicado por el
+exponente.
+Ejemplo 1.15
+Escriba cada número en notación ordinaria.
+a) 6.7  105
+b) 5.671  102
+c) 4.613  107
+d) 7.08  102
+Solución
+a) 6.7  105  670 000
+El punto decimal se movió 5 lugares
+a la derecha
+b) 5.671  102  567.1
+El punto decimal se movió 2 lugares
+a la derecha
+c) 4.613  107  0.0000004613
+El punto decimal se movió 7 lugares
+a la izquierda
+d) 7.08  102  0.0708
+El punto decimal se movió 2 lugares
+a la izquierda
+■
+Para introducir números expresados en notación científica en la calculadora, se
+emplea la tecla
+(Enter Exponent). Al introducir un número
+expresado en notación científica, la base 10 se omite en la mayoría de las calculadoras
+y únicamente aparece el exponente. Por ejemplo, la pantalla de una calculadora puede mostrar el número 4.1896  107 como:
+(Exponent), o bien
+4.1896 07 o bien 4.1896 E 7 o como 4.1896  107
+En la primera presentación, observe que después del número 4.1896 hay un espacio y luego aparece el exponente. En la segunda forma de presentación, después del
+número 4.1896 aparece la letra E, la cual se interpreta como la base 10 y, por último,
+aparece el exponente.
+Para introducir un número expresado en notación científica en la calculadora, se
+sigue el procedimiento que se menciona a continuación:
+1. Teclee los dígitos que forman el número.
+2. Oprima la tecla
+o
+.
+3. Teclee el exponente.
+Por ejemplo, para introducir el número 3.47  103, se teclea:
+3.47
+El resultado se muestra en la pantalla en una de las siguientes formas:
+3.47 03 o 3.47 E 3 o 3.47  103
+Preliminares

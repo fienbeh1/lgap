@@ -1,0 +1,63 @@
+Ejercicios del capítulo
+en una tabla de pérdida de oportunidad esperada y complétela con la pérdida de oportunidad
+esperada de 41, 42 y 44.
+e) De acuerdo con la tabla de pérdida de oportunidad esperada, ¿cuál es el curso de acción más
+redituable? ¿Concuerda con su decisión en el inciso c?
+f) Determine el valor esperado de la información perfecta. Explique qué indica en este problema.
+18. Tim Waltzer es propietario y administrador de Waltzer’s Wrecks, una agencia de renta de automóviles de descuento cerca de Cleveland Hopkins International Airport. Renta automóviles en mal
+estado por $20 al día y tiene un arreglo con Landrum Leasing para comprar automóviles usados a
+$6 000 cada uno. Sus automóviles reciben sólo el mantenimiento necesario, como resultado, sólo
+valen $2 000 al final del año de operación. Tim decidió vender todos sus automóviles en mal estado cada año y comprar un conjunto completo de automóviles en mal estado a Landrum Leasing.
+Su contador le proporcionó una distribución de probabilidad del número de automóviles rentados por día.
+Número de automóviles rentados por día
+Probabilidad
+.10
+.20
+.50
+.20
+Tim es un ávido jugador de golf y tenis, por lo que está en el campo de golf los fines de semana o juega tenis en canchas bajo techo. Por lo tanto, su agencia de renta de automóviles sólo abre
+entre semana. Asimismo, cierra durante dos semanas en el verano y asiste a un tour de golf.
+El contador estimó que el costo de mantenimiento mínimo y la limpieza de cada automóvil rentado es de $1.50.
+a) ¿Cuántos automóviles debe comprar para maximizar la ganancia?
+b) ¿Cuál es el valor esperado de la información perfecta?
+19. Usted contrata un plan de telefonía celular y le presentan la siguiente gráfica que muestra que su
+plan se “ajusta de manera automática” a los minutos que usa cada mes. Por ejemplo, si selecciona la opción 1 y usa 700 minutos el primer mes, sólo paga $79.99. Si su uso disminuye a 200 minutos el segundo mes, sólo pagará $29.99. Usted supone que usará 100, 300, 500 o 700 minutos.
+Suponga que las probabilidades de cada suceso son iguales.
+Opción 1: Inicia en $29.99 por mes
+Minutos
+Costo
+0-200
+$29.99
+201-700
+$5 por cada 50 minutos
+Más de 700
+Minutos adicionales a sólo 10¢ cada uno
+Opción 2: Inicia en $34.99 por mes
+Minutos
+Costo
+0-400
+$34.99
+401-900
+$5 por cada 50 minutos
+Más de 900
+Minutos adicionales a sólo 10¢ cada uno
+Opción 3: Inicia en $59.99 por mes
+Minutos
+Costo
+0-1 000
+$59.99
+1 001-1 500
+$5 por cada 50 minutos
+Más de 1 500
+Minutos adicionales a sólo 10¢ cada uno
+a) Elabore una tabla de pagos (costo) para esta decisión.
+b) Con el principio del valor monetario esperado, ¿qué decisión sugeriría?
+c) Con el enfoque optimista (costo maxi-max), ¿qué decisión sugeriría?
+d) Con la estrategia pesimista (costo maxi-min), ¿qué decisión sugeriría?
+e) Elabore una tabla de pérdida de oportunidad para esta decisión.
+f) Con la estrategia mini-max, ¿qué opción sugeriría?
+g) ¿Cuál es el valor esperado de la información perfecta?
+20. Usted está a punto de conducir a Nueva York. Si el motor de su automóvil no está afinado, el costo
+de la gasolina aumentará $100. Verificar su motor cuesta $20. Si no está afinado, las reparaciones
+cuestan $60. Antes de verificar el motor, la probabilidad de que el motor no esté afinado es de
+30%. ¿Qué debe hacer?

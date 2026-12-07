@@ -1,0 +1,66 @@
+Capítulo 3 Registro contable
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
+–$80 000
+Equipo de transporte
+=
++$80 000
+Total $0
+Total $0
+=
+Transacción 5: compra de mobiliario a crédito
+Offi ceMart, S.A., ha tenido mucho éxito en sus servicios y por ello decidió comprar más equipo para
+después ofrecerlo en renta. El señor Santos acordó con su proveedor de muebles de ofi cina la compra
+a crédito de escritorios y sillas de diferentes modelos por $50 000, que serán pagados en 30 días. En
+seguida se ilustra gráfi camente el efecto de esta transacción en la ecuación contable:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Mobiliario
++$50 000
+Cuentas por pagar
++$50 000
+=
+Total $50 000
+Total $50 000
+Transacción 6: prestación de servicios con pago en efectivo
+El primer servicio que brinda Offi ceMart, S.A., es al despacho de arquitectos Diseña, S.C., que renta
+una copiadora por ocho días, paga $4 000 con el cheque número 7910. Esta transacción afecta a la ecuación contable de dos formas: incrementa la cuenta de bancos y la de capital contable por un aumento
+en los ingresos:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
++$4 000
+Ingreso por servicios
++$4 000
+=
+Total $4 000
+Total $4 000
+Transacción 7: pago de renta del local
+A mitad del mes se debe pagar la renta del local en donde opera Offi ceMart, S.A. Para ello se extiende
+el cheque número 0003 de la cuenta de Offi ceMart por un total de $15 000 y el efecto en la ecuación
+contable básica es de dos formas: disminuye la cuenta de bancos, y disminuye la cuenta de capital contable por los gastos efectuados:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
+–$15 000
+Gastos por renta
+–$15 000
+=
+Total –$15 000
+Total –$15 000

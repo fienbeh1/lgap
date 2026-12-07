@@ -1,0 +1,68 @@
+Análisis fi nanciero
+El 31 de diciembre de 2014, la compañía Textil del Norte realizó los asientos de ajustes para elaborar los estados fi nancieros. En esa fecha el tipo de cambio bancario peso/dólar era de $13.00. El asiento
+de ajuste al pasivo es:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2014
+Gasto por fl uctuación cambiaria
+$25 000
+Pasivo a largo plazo en moneda extranjera
+$25 000
+Ajuste para reconocer los efectos de la fl uctuación cambiaria.
+El 15 de junio de 2015, Textil del Norte, S. A., pagó su adeudo de $250 000 dólares, cuando el tipo
+de cambio estaba en 12.95. El asiento correspondiente a esta transacción es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Junio 15, 2015
+Pasivo a largo plazo en moneda extranjera
+$3 250 000
+Ingreso por fl uctuación cambiaria
+$12 500
+Bancos
+3 237 500
+Pago del adeudo en moneda extranjera por 250 000 dólares.
+Fondos de pensiones
+El fondo de pensión es un contrato entre una compañía y sus empleados mediante el
+cual la primera se compromete a contribuir con una determinada cantidad de dinero
+para la creación de un fondo de jubilación . Los recursos de dicho fondo solo serán
+utilizados por los empleados que se hayan considerado inicialmente, por los cuales la
+compañía efectúa contribuciones periódicas.
+El registro contable que se realiza cada vez que la empresa efectúa sus aportaciones al fondo es el siguiente:
+Fondo de pensión
+Contrato entre una compañía y sus
+empleados mediante el cual la primera
+se compromete a contribuir con una
+cantidad de dinero para crear un fondo
+de jubilación.
+Fecha
+Detalle
+Debe
+Haber
+Fondo de pensiones
+$250 000
+Bancos
+$250 000
+Registro de las aportaciones de empleados al fondo de pensiones.
+Análisis fi nanciero
+En capítulos anteriores se mencionaron algunas razones que involucran determinadas partidas del pasivo. La razón circulante y la prueba del ácido se calculan dividiendo los activos circulantes por los
+pasivos a corto plazo . Estas razones fi nancieras son de vital importancia para administrar los recursos con que cuenta una entidad, especialmente el efectivo . De esta manera se asegura que la empresa
+cuenta con la capacidad necesaria para cubrir sus obligaciones a corto plazo.
+Sin embargo, existen otras razones fi nancieras que involucran otras partidas del pasivo, de las cuales una de las más usadas es la razón de endeudamiento , también conocida como razón de apalancamiento fi nanciero .
+Razón de endeudamiento =
+Pasivo total
+Activos totales
+=
+Activos totales
+Otra forma de calcular esta razón es:
+Razón de endeudamiento =
+Pasivo total
+Capital contable
+=
+Capital contabl
+Ambas razones arrojan resultados diferentes; sin embargo, tienen como objetivo calcular el apalancamiento o el grado en que los recursos de la empresa están fi nanciados por terceras personas o
+acreedores y el grado de riesgo que corre la empresa en problemas de liquidez. Además, el grado de
+apalancamiento depende del giro o la actividad que realice la entidad, ya que ciertas actividades empresariales permiten un mayor grado de apalancamiento por su propia naturaleza.

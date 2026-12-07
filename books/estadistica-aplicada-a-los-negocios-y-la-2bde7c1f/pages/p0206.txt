@@ -1,0 +1,53 @@
+Ejercicios del capítulo
+de las veces los candidatos fueron evaluados como buenos; 30% de las veces regulares y 10% de
+las ocasiones, malos. De los que fueron calificados como buenos, 80% hicieron mejoras el primer
+año; los que fueron calificados como regulares, 60% hicieron mejoras el primer año y de los que
+fueron mal evaluados, 20% hicieron mejoras el primer año. Connie’s Apparel fue uno de los clientes de Flashner. Connie’s Apparel hizo mejoras el año pasado. ¿Cuál es la probabilidad de que se
+le haya dado originalmente una mala calificación?
+72. Se recibieron de la fábrica dos cajas de camisas para caballero Old Navy. La caja 1 contenía 25
+camisas polo y 15 camisas Super-T. La caja 2 contenía 30 camisas polo y 10 camisas Super-T. Una
+de las cajas se seleccionó al azar y se eligió una camisa de dicha caja, también en forma aleatoria, para revisarla. La camisa era polo. Dada esta información, ¿cuál es la probabilidad de que la
+camisa polo provenga de la caja 1?
+73. En la compra de una pizza grande en Tony’s Pizza, el cliente recibe un cupón, que puede raspar
+para ver si tiene premio. Las posibilidades de ganar un refresco son de 1 en 10, y las posibilidades de ganar una pizza grande son de 1 en 50. Usted tiene planes de almorzar mañana en Tony’s
+Pizza. ¿Cuál es la probabilidad de que usted:
+a) gane una pizza grande o un refresco?
+b) no gane nada?
+c) no gane nada en tres visitas consecutivas a Tony’s?
+d ) gane por lo menos algo en sus siguientes tres visitas a Tony’s?
+74. Para el juego diario de la lotería en Illinois, los participantes seleccionan tres números entre 0 y 9.
+No pueden seleccionar un número más de una vez, así que un billete ganador podría ser, por ejemplo, 307, pero no 337. La compra de un billete le permite seleccionar un conjunto de números. Los
+números ganadores se anuncian en televisión todas las noches.
+a) ¿Cuántos diferentes resultados (números de tres dígitos) es posible formar?
+b) Si compra un billete para el juego de la noche, ¿cuál es la probabilidad de que gane?
+c) Suponga que compra tres boletos para el juego de lotería de la noche y selecciona un número
+diferente para cada boleto. ¿Cuál es la probabilidad de que no gane con cualquiera de los boletos?
+75. Hace varios años, Wendy’s Hamburgers anunció que hay 256 diferentes formas de pedir una hamburguesa. Es posible elegir entre cualquiera de las siguientes combinaciones: mostaza, cátsup,
+cebolla, pepinillos, tomate, salsa, mayonesa y lechuga. ¿Es correcto el anuncio? Explique la forma
+en la que llegó a la respuesta.
+76. Se descubrió que 60% de los turistas que fue a China visitaron la Ciudad Prohibida, el Templo del
+Cielo, la Gran Muralla y otros sitios históricos dentro o cerca de Beijing. Cuarenta por ciento de
+ellos visitó Xi’an, con sus magníficos soldados, caballos y carrozas de terracota, que yacen enterrados desde hace 2 000 años. Treinta por ciento de los turistas fueron tanto a Beijing como a
+Xi’an. ¿Cuál es la probabilidad de que un turista haya visitado por lo menos uno de estos lugares?
+77. Considere una nueva goma de mascar que ayuda a quienes desean dejar de fumar. Si 60% de la
+gente que mastica la goma tiene éxito en dejar de fumar, ¿cuál es la probabilidad de que en un
+grupo de cuatro fumadores que mascan la goma por lo menos uno deje el cigarro?
+78. Reynolds Construction Company está de acuerdo en no construir casas iguales en una nueva subdivisión. Se ofrecen cinco diseños de exterior a los posibles compradores. La constructora ha uniformado tres planos de interior que pueden incorporarse a cualquiera de los cinco modelos de
+exteriores. ¿Cuántos planos de exterior e interior se pueden ofrecer a los posibles compradores?
+79. A un nuevo modelo de automóvil deportivo le fallan los frenos 15% del tiempo y 5% un mecanismo de dirección defectuoso. Suponga —y espere— que estos problemas se presenten de manera independiente. Si ocurre uno u otro problema, el automóvil recibe el nombre de limón. Si ambos
+problemas se presentan, el automóvil se denomina riesgo. Su profesor compró uno de estos automóviles el día de ayer. ¿Cuál es la probabilidad de que sea:
+a) un limón?
+b) un riesgo?
+80. En el estado de Maryland, las placas tienen tres números seguidos de tres letras. ¿Cuántas diferentes placas son posibles?
+81. Hay cuatro candidatos para el cargo de director ejecutivo de Dalton Enterprises. Tres de los solicitantes tiene más de 60 años de edad. Dos son mujeres, de las cuales sólo una rebasa los 60
+años.
+a) ¿Cuál es la probabilidad de que un candidato tenga más de 60 años y sea mujer?
+b) Si el candidato es hombre, ¿cuál es la probabilidad de que tenga menos de 60 años?
+c) Si el individuo tiene más de 60 años, ¿cuál es la probabilidad de que sea mujer?
+82. Tim Beckie es propietario de Bleckie Investment y Real Estate Company. La compañía recientemente compró cuatro terrenos en Holly Farms Estates y seis terrenos en Newburg Woods. Los
+terrenos eran igual de atractivos y se venden en el mismo precio aproximadamente.
+a) ¿Cuál es la probabilidad de que los siguientes dos terrenos que se vendan se ubiquen en
+Newburg Woods?
+b) ¿Cuál es la probabilidad de que por lo menos uno de los siguientes cuatro que se vendan se
+ubique en Holly Farms?
+c) ¿Estos eventos son independientes o dependientes?

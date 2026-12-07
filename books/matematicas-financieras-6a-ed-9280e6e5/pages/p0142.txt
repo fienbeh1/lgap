@@ -1,0 +1,62 @@
+Por lo tanto, $100 000 disponibles hoy valen más que $100 000 disponibles dentro
+de 13 meses o de cualquier otro tiempo futuro, pues los $100 000 disponibles hoy
+pueden ser invertidos y ganar, de esta manera, intereses.
+El WBMPSQSFTFOUF, simbolizado como P o VP, de un monto o valor futuro F que vence en fecha futura se define como la cantidad de dinero que, invertida hoy a una tasa
+de interés dada, producirá el monto F.
+Valor presente o valor actual de una deuda o inversión es el capital calculado en
+cualquier fecha conveniente, anterior a la fecha de vencimiento de la deuda o inversión;
+por lo tanto, no siempre coincide con el capital originalmente prestado o invertido.
+Es común que el valor presente se simbolice con la letra P (capital), en lugar de VP,
+ya que se considera al valor
+presente como el capital que
+se transformará en el monto
+o valor futuro conocido.
+Cuando se calcula un valor presente, a la tasa de interés utilizada se le llama a
+menudo UBTBEFEFTDVFOUPSBDJPOBM.
+Por lo expuesto anteriormente, vemos que $100 (o cualquier otra cantidad de dinero) recibidos en una fecha futura no tienen el mismo valor que $100 recibidos el día de
+hoy; valen más $100 disponibles hoy que $100 recibidos en una fecha futura, ya que
+$100 recibidos el día de hoy pueden invertirse y ganar intereses durante el periodo
+de inversión. Por otro lado, debido a la inflación, el dinero tiene un poder adquisitivo, o
+poder de compra de bienes y servicios, que se va deteriorando a medida que transcurre el
+tiempo. Por lo tanto, $100 recibidos el día de hoy valen más que $100 recibidos en una
+fecha futura, ya que $100 recibidos hoy tienen un mayor poder de compra de bienes y
+servicios. Esta relación que existe entre el tiempo, el interés y el poder de compra del
+dinero se conoce como WBMPSEFMEJOFSPFOFMUJFNQP y constituye uno de los conceptos fundamentales de las matemáticas financieras.
+El concepto de valor del dinero en el tiempo establece que VOBDBOUJEBEEFEJOFSP
+EJTQPOJCMFFOFMQSFTFOUFWBMFNÃTRVFMBNJTNBDBOUJEBEFOFMGVUVSP.
+&KFNQMP
+Encuentre el valor presente de $25 000 que vencen dentro de 7 meses si la tasa de
+interés o tasa de descuento racional es del 28%.
+4PMVDJÓO
+Obtener el valor presente de un monto dado equivale a responder esta pregunta: ¿qué
+cantidad, invertida hoy a una tasa de interés y periodo dados, producirá el monto
+conocido? Por lo tanto, el valor presente se calcula despejando P de la ecuación (5.3):
+=
+=
++
+VP
+P
+F
+it
+Sustituyendo los datos,
+=
+VP
+25 000
+$21 489.97
+=
+1+
+0.28
+(7)
+⎛
+⎞
+⎝⎜
+⎠⎟
+La interpretación del resultado obtenido es: $21 489.97 invertidos hoy, al 28% anual,
+se convertirán en $25 000 al cabo de 7 meses. También se dice que $21 489.97 son equivalentes a $25 000 si el tiempo es de 7 meses y la tasa de interés o tasa de descuento
+racional es del 28% anual simple. También se dice que $21 489.97 es el valor del dinero
+7 meses antes de su vencimiento, y no necesariamente corresponden al capital originalmente prestado.
+■
+&KFNQMP
+Francisco pidió prestado $170 000 a 20 meses de plazo y una tasa de interés simple del
+24% anual. Calcule el valor presente de la deuda seis meses antes de su vencimiento.
+Interés simple y descuento simple

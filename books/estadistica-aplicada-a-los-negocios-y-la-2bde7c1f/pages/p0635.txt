@@ -1,0 +1,74 @@
+CAPÍTULO 16 Series de tiempo y proyección
+El número de valores de datos que se incluirán en un promedio móvil depende del carácter de los datos recopilados. Si son trimestrales, puesto que hay cuatro trimestres en un año,
+sería adecuado tener cuatro términos. Si los datos son diarios, como hay siete días en una
+semana, sería apropiado tener siete términos. También se puede emplear el método de prueba y error para determinar un número que nivele mejor las fluctuaciones debidas al azar.
+Un promedio móvil se calcula muy fácil con Excel, pues sólo requiere un comando. Si los
+datos originales se encuentran en las ubicaciones D3 a D20 y se quiere obtener un promedio
+móvil con tres periodos, se puede ir a la posición E4 y escribir  (D3  D4  D5)/3, y luego
+copiar la misma fórmula en la posición E19.
+En la tabla 16-2 se muestran los promedios móviles de tres y cinco años de algunos datos
+de producción, y se ilustran en la gráfica 16-4.
+TABLA 16-2 Promedio móvil de tres y cinco años
+Total móvil
+Promedio
+Total móvil
+Promedio
+Producción,
+de tres
+móvil de
+de cinco
+móvil de
+Año
+Y
+años
+cinco años
+años
+cinco años
+6.3
+8.0
+6.8
+7.7
+6.4
+6.0
+6.6
+5.0
+7.0
+6.7
+7.4
+9.7
+8.6
+11.0
+9.8
+10.7
+11.0
+11.0
+12.0
+12.3
+13.2
+15.3
+14.0
+16.0
+14.4
+14.7
+14.6
+13.3
+15.0
+14.0
+15.8
+17.7
+Las ventas, la producción y otras series económicas y de negocios en general no tienen
+1) periodos de oscilación con igual longitud ni 2) oscilaciones con amplitudes iguales. Por lo
+tanto, en la práctica, la aplicación de un promedio móvil no genera de manera precisa una
+recta. Por ejemplo, la serie de producción de la tabla 16-2 se repite casi cada cinco años, pero
+la amplitud de los datos varía de una oscilación a otra. La tendencia parece ser ascendente y
+un tanto lineal. Los dos promedios móviles, el de tres años y el de cinco, parecen adecuados
+para describir la tendencia en la producción desde 1991.
+El promedio móvil de cuatro años, seis años y otros números de años pares presentan un
+problema menor respecto del centrado de los totales móviles y de los promedios móviles.
+Observe en la tabla 16-3 que no hay un periodo central, por lo que los totales móviles se colocan entre dos periodos. El total de los primeros cuatro años ($42) se coloca entre 2002 y 2003.
+El total de los siguientes cuatro años es $43. Se obtiene la media de los promedios de los primeros cuatro años y de los segundos cuatro años ($10.50 y $10.75, respectivamente), y la cifra
+resultante se centra en 2003. Este procedimiento se repite hasta calcular todos los promedios
+posibles de cuatro años.
+Determinación de un promedio móvil de un periodo con
+número par, como cuatro
+años.

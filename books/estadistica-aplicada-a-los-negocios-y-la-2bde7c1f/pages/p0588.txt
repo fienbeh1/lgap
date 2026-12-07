@@ -1,0 +1,74 @@
+Ejercicios del capítulo
+27. Una asesora en inversiones estudia la relación entre un precio accionario común de la razón de
+ganancias (P/E) y los factores que considera que influirían en él, y para esto cuenta con la siguiente información sobre las ganancias por acción (EPS) y el porcentaje de dividendos (rendimiento)
+de una muestra de 20 acciones.
+Acción
+P/E
+EPS
+Rendimiento
+20.79
+$2.46
+1.42
+3.03
+2.69
+4.05
+44.46
+0.28
+4.16
+o
+o
+o
+o
+30.21
+1.71
+3.07
+32.88
+0.35
+2.21
+15.19
+5.02
+3.50
+a) Determine una ecuación de regresión lineal múltiple con P/E como variable dependiente.
+b) ¿Son cualquiera de las dos variables independientes un factor eficaz de predicción de P/E?
+c) Interprete los coeficientes de regresión.
+d) ¿Alguna de estas acciones parece estar subvalorada de manera particular?
+e) Trace los residuos y verifique la suposición de normalidad. Trace los valores ajustados contra
+los residuos.
+f) ¿Parece haber problemas de homoscedasticidad?
+g) Determine una matriz de correlación. ¿Alguna de las correlaciones indica multicolinealidad?
+28. El Conch Café, ubicado en Gulf Shores, Alabama, ofrece almuerzos casuales con una gran vista
+al Golfo de México. Para adaptarse al aumento de la clientela durante la temporada vacacional de
+verano, Fuzzy Conch, el propietario, contrata a un gran número de meseros como ayuda temporal. Cuando entrevista a un mesero potencial, a Fuzzy le gustaría contar con información sobre la
+cantidad monetaria en propinas que un mesero puede ganar. Fuzzy considera que la cantidad de
+la cuenta y el número de clientes se relacionan con el monto de la propina, y reunió la siguiente
+información.
+Monto de
+Monto de
+Número de
+Cliente
+la propina la cuenta
+clientes
+$7.00
+$48.97
+4.50
+28.23
+1.00
+10.65
+o
+o
+o
+o
+2.50
+26.25
+9.25
+56.81
+8.25
+50.65
+a) Desarrolle una ecuación de regresión múltiple con la cantidad monetaria en propinas como
+variable dependiente, y la cantidad monetaria de la cuenta y el número de clientes como variables independientes. Escriba la ecuación de regresión. ¿Cuánto dinero más agrega otro cliente a la cantidad de las propinas?
+b) Realice una prueba global de hipótesis para determinar si al menos una de las variables independientes es significativa. ¿Cuál es su conclusión?
+c) Realice la prueba individual para cada una de las variables. ¿Se debe eliminar una u otra?
+d) Utilice la ecuación elaborada en el inciso c) para establecer el coeficiente de determinación.
+Interprete su valor.
+e) Trace los valores de los residuos. ¿Es razonable suponer que siguen la distribución normal?
+f) Trace los valores residuales frente a los ajustados. ¿Es razonable concluir que son aleatorios?

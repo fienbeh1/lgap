@@ -1,0 +1,61 @@
+Ejemplo 9.18
+Un padre de familia ha destinado cierta cantidad de dinero para que su hijo estudie
+una carrera universitaria. La carrera dura 9 semestres y, debido a la inflación, la colegiatura aumenta el 1.5% semestral. Si el padre deposita el dinero en una cuenta bancaria que paga el 9% capitalizable cada semestre, ¿qué cantidad de dinero se tendrá
+que depositar hoy en la cuenta si la colegiatura correspondiente al primer semestre es
+de $61 741? ¿Cuál será la colegiatura por pagar en el noveno semestre?
+Solución
+Los datos son los siguientes:
+A  $61 741
+j  1.5% semestral
+n  9
+i  9% anual  4.5% semestral
+Al sustituir los datos en la ecuación (9.6), se tiene que:
+⎡
+⎤
+−
+P
+61 741 (1
+0.015)
+0.045
+0.015
+0.045
+(
+)
+=
++
++
+−
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+P
+$474 598.59
+El padre de familia tiene que depositar $474 598.59 en este momento. Con ese dinero se pagará la colegiatura de los próximos 9 semestres.
+La colegiatura por pagar en el noveno semestre se calcula mediante la ecuación (4.4):
+(
+)
+=
+=
+−
+a
+a r
+61 741 1.015
+9 1
+a
+$69 550.78
+■
+Ejemplo 9.19
+Calcule el monto de la siguiente serie de gradiente geométrico.
+1898.75
+665.50
+…
+15 meses
+i = 16% capitalizable cada mes
+Solución
+Se identifica una serie de gradiente geométrico si el cociente entre dos pagos sucesivos
+cualesquiera es constante.
+665.50
+1.1
+Matemáticas financieras

@@ -1,0 +1,40 @@
+164 Administración de proyectos
+Para preparar el presupuesto a partir de la estimación de costos, y antes de realizar la
+suma total, se hacen algunas consideraciones adicionales del tipo de análisis de reservas,
+considerando posibles riesgos y su fi nanciamiento, o la conciliación con las restricciones
+impuestas por el destinatario del proyecto respecto de los límites del fi nanciamiento.
+Enunciado
+del alcance
+EDT
+Presupuesto
+Costeo del
+proyecto
+Flujo de efectivo
+Figura 4.22 Documentos del proceso de costeo
+4.3.4 Documentos de la preparación del presupuesto
+En el proceso de administración de los costos encontramos como entradas el Enunciado
+del alcance, la EDT y el Cronograma del proyecto, mientras que como salidas fi guran el
+presupuesto y el fl ujo de caja del proyecto.
+En este capítulo se presentan el presupuesto y el fl ujo de caja de tres casos de estudio.
+Se sugiere al lector elegir para su lectura y discusión el caso concreto que prefi era: de administración, de ingeniería o de tecnologías de información.
+4.3.4.1 Presupuesto
+Este documento, resultado del proceso de costeo, nos presenta las actividades del proyecto y sus costos correspondientes, así como sus sumas parciales y totales. Se puede
+estructurar de diversas maneras; una forma común es diferenciando los costos directos
+de los indirectos. Se pueden también especifi car cuentas y subcuentas para asociarlas con
+la contabilidad de la organización.
+Errores u omisiones cometidos frecuentemente
+•
+elección de materiales, herramientas,
+equipos, economías de escala, factores de desplazamiento de los costos
+en el tiempo y los imprevistos que pudieran aparecer durante la ejecución.
+Los costos del proyecto fueron
+estimados de manera optimista, incompleta o imprecisa, sin considerar
+todos los factores que intervienen en
+los costos reales, como la adecuada
+Criterios de terminación
+•
+aprobado por el cliente y el patrocinador, y verifi cado por un miembro
+del equipo de trabajo.
+Se dispone de un documento que
+especifi ca los costos parciales y
+totales del proyecto, el cual ha sido

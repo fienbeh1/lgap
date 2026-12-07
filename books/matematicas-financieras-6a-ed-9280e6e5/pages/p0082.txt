@@ -1,0 +1,50 @@
+Si el nuevo valor de x es 15, entonces el nuevo valor de y será
+y
+x
+16.8
+■
+Ejemplo 3.8
+El costo unitario de producción de una revista de publicación mensual varía en forma
+inversamente proporcional con la raíz cuadrada del tiraje de la revista. Si el costo unitario de producción es de $30 cuando el tiraje es de 25 000 ejemplares, ¿cuál será el
+costo si el tiraje se eleva a 40 000 ejemplares?
+Solución
+Sea C el costo unitario de producción y t el tiraje. Como C varía inversamente a la raíz
+cuadrada de t, se tiene
+C
+t
+k
+Como C  30 cuando t  25 000, entonces
+k
+25 000
+k
+4743.41649
+Si el nuevo valor de t es 40 000, entonces:
+C
+k
+4743.41649
+40 000
+$23.72
+■
+t
+Ejemplo 3.9
+Se lleva a cabo un cierto trabajo en 12 días, trabajando 8 horas diarias. ¿En cuántos
+días se realizará el mismo trabajo si se labora 10 horas al día?
+Solución
+Como a más horas por día menos días se necesitan para terminar el trabajo, estas
+cantidades son inversamente proporcionales. Si D es el número de días de trabajo y h
+es el número de horas por día, entonces
+Dh
+k
+Es decir,
+k
+(12)(8)
+Por lo tanto,
+D
+k
+h
+9.6 días
+■
+Ejemplo 3.10
+Una compañía da una gratificación de $200 000 a tres de sus empleados en forma inversamente proporcional a sus sueldos mensuales, siendo éstos los siguientes: Agustín
+gana $7800; Susana, $8350, y Arturo, $9400. ¿Cuánto le toca a cada uno?
+Variación proporcional

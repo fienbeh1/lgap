@@ -1,0 +1,133 @@
+es la más redituable es comparando las tasas efectivas. El banco que proporcione la
+tasa efectiva más alta, es el que conviene para invertir.
+Tasa efectiva en el banco ABC:
+r Si
+i
+26% y
+m
+365 días, entonces
+⎠
+⎟⎟
+−
+=
+i
+0.26
+29.681%anual
+e
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Tasa efectiva en el banco XYZ:
+r Si
+i
+27.5% y
+m
+13.03571429 períodos de 28 días, entonces
+13.03571429
+⎠
+⎟⎟
+−
+=
+i
+0.275
+13.03571429
+31.277%anual
+e
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Se escogería el banco XYZ.
+■
+Ejemplo 6.24
+Calcule la tasa de interés nominal capitalizable cada quincena que produce una tasa
+efectiva del 16.1292% anual.
+Solución
+Se conoce el valor de la tasa efectiva y la frecuencia de capitalización de la tasa nominal. Por lo tanto, se despeja i de la ecuación (6.5):
+m
+⎞
+=
++
+⎛
+i
+i
+m
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+e
+m
+⎞
++
+=
++
+⎛
+i
+i
+m
+⎠
+⎟⎟
+⎝
+⎜⎜
+e
+i
+i
+m
+m
++
+=
++
+e
+i
+i
+m
+m
++
+−
+=
+e
+Por lo tanto,
+=
++
+−
+⎡
+⎣⎢
+⎤
+⎦⎥
+i
+i
+m
+m
+e
+(6.6)
+Sustituyendo los valores en la ecuación anterior, se tiene
+i
+0.161292
+1 (24)
+1.00625
+1 (24)
+[
+]
+=
++
+−
+⎡
+⎣⎢
+⎤
+⎦⎥
+=
+−
+i
+15% anual capitalizable cada quincena
+■
+Ejemplo 6.25
+¿Cuál será el monto de $70 000 en 5 años si se invierten a una tasa efectiva del 10%
+anual? Los intereses se capitalizan cada mes.
+Interés compuesto e inflación

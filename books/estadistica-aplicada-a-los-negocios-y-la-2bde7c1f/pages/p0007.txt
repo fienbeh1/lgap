@@ -1,0 +1,33 @@
+Nota de
+En el transcurso de los años, hemos recibido muchas felicitaciones por este texto,
+y comprendido que es un favorito de los estudiantes. Reconocemos que eso es
+un gran cumplido y seguimos trabajando muy duro para mantener ese estatus.
+El objetivo de Estadística aplicada a los negocios y la economía consiste en
+proporcionar a aquellos estudiantes de administración, marketing, finanzas, contabilidad, economía y otros campos de la administración de negocios, una visión
+introductoria de las muchas aplicaciones de las estadísticas descriptivas e inferenciales. Nos enfocamos en sus aplicaciones comerciales, pero también podemos utilizar muchos ejercicios y ejemplos que se relacionan con el mundo actual
+del estudiante universitario. No es necesario contar con un curso previo en estadística, y los requisitos matemáticos corresponden al álgebra de primer año.
+En este texto, mostramos a los estudiantes principiantes los pasos que necesitan para tener éxito en un curso básico de estadística. Este enfoque paso a
+paso aumenta el desempeño, acelera la preparación y mejora significativamente
+la motivación. Su enfoque principal es entender los conceptos, ver y realizar muchos ejemplos y ejercicios, así como comprender la aplicación de los métodos
+estadísticos en los negocios y la economía.
+En 1967 se publicó la primera edición de este texto. En aquel entonces era
+difícil localizar datos relevantes con respecto a los negocios. ¡Todo eso ha cambiado! Hoy en día, localizar los datos ya no constituye un problema. El número de
+artículos que se compran en la tienda de abarrotes se registra de manera automática en la máquina registradora. Las compañías telefónicas rastrean constantemente la fecha y hora de nuestras llamadas, su duración y la identidad de la
+persona a quien llamamos. Las compañías de tarjetas de crédito conservan la información relacionada al número, hora, fecha y cantidad de nuestras compras.
+Los aparatos médicos monitorean nuestro ritmo cardiaco, presión sanguínea y
+temperatura desde lugares remotos. Una gran cantidad de información de negocios se registra y se reporta casi al instante. CNN, USA Today y MSNBC, por
+ejemplo, poseen sitios web que rastrean los precios de las acciones con un retraso menor a los 20 minutos.
+En la actualidad se requieren habilidades para manejar un gran volumen de
+información numérica. Primero, debemos ser consumidores críticos de la información que nos presentan. Segundo, necesitamos ser capaces de reducir grandes cantidades de información en una forma concisa y significativa que nos
+permita realizar interpretaciones, juicios y decisiones eficaces. Todos los estudiantes tienen calculadoras y la mayoría cuenta con computadoras personales o
+con acceso a ellas en un laboratorio del campus; y, en general, tienen instalado
+el software estadístico, Microsoft Excel y Minitab. Los comandos necesarios para
+obtener resultados del software aparecen en una sección especial al final de cada
+capítulo. Utilizamos capturas de pantalla en los capítulos, para que el estudiante
+se familiarice con la naturaleza de la aplicación.
+Debido a la disponibilidad actual de software y computadoras, ya no es necesario perder tiempo haciendo cálculos. Hemos reemplazado muchos de los ejemplos de cálculo con ejemplos interpretativos, para ayudar al estudiante a entender
+e interpretar los resultados estadísticos. Además, ahora hacemos mayor hincapié
+en la naturaleza conceptual de los temas estadísticos. No obstante esos cambios,
+seguimos presentando, en la mejor forma posible, los conceptos clave junto con
+ejemplos de apoyo interesantes y relevantes.
+vi

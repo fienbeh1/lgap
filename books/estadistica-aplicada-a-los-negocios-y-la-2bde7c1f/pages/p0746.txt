@@ -1,0 +1,40 @@
+19.2 Breve historia del control de calidad
+19.1 Introducción
+A lo largo de este libro se han presentado muchas aplicaciones de las pruebas de hipótesis.
+En el capítulo 10 se describieron métodos para probar una hipótesis respecto de un valor
+único de la población; en el capítulo 11 fueron métodos para probar una hipótesis acerca de
+dos poblaciones. En éste se presenta otra aplicación, distinta de la prueba de hipótesis, denominada control estadístico del proceso (statiscal process control, SPC).
+El control estadístico del proceso está conformado por un grupo de estrategias, técnicas
+y acciones de una organización para asegurar que fabrica un producto o proporciona un servicio de calidad. SPC se inicia en la etapa de planeación del producto o servicio, cuando se
+especifican los atributos de ambos, y continúa en la etapa de producción. Cada atributo
+durante el proceso contribuye a incrementar la calidad general del producto. Para un uso eficaz del control de calidad, se desarrollan atributos y especificaciones mensurables con las
+cuales se comparan los atributos reales del producto o servicio.
+19.2 Breve historia del control de calidad
+Antes del siglo XX, la industria estadounidense se caracterizaba por tiendas pequeñas que
+hacían productos relativamente simples, como velas o muebles. En estas tiendas, el trabajador era un artesano totalmente responsable de la calidad del trabajo. El trabajador podía asegurar la calidad mediante la selección personal de los materiales, su habilidad en la
+fabricación, colocación y ajuste selectivos.
+A principios del siglo XX comenzaron a surgir las fábricas, donde se alineaban personas
+con capacitación limitada en largas líneas de ensamblado. Los productos se hicieron mucho
+más complejos. El trabajador ya no tenía el control total de la calidad del producto. Un grupo
+de personal semiprofesional, en general llamado departamento de inspección, se responsabilizaba de la calidad del producto. En general, la responsabilidad por la calidad se lograba
+mediante una inspección de todas las características importantes. Si había alguna discrepancia, el supervisor del departamento de manufactura se encargaba del problema. En esencia,
+la calidad se lograba “con la inspección de la calidad del producto”.
+Durante la década de 1920, el doctor Walter A. Shewhart, de Bell Telephone Laboratories,
+desarrolló los conceptos del control estadístico de la calidad. Introdujo la idea de “controlar”
+la calidad de un producto a medida que se fabricaba, en lugar de inspeccionar la calidad del
+producto terminado. Para controlar la calidad, Shewhart desarrolló técnicas de representación
+para controlar las operaciones de la manufactura en proceso. Además, introdujo el concepto
+de inspección estadística de la muestra para estimar la calidad de un producto a medida que
+se fabricaba. Este enfoque reemplazó el método anterior de inspeccionar cada parte después
+de finalizar el proceso productivo.
+El reconocimiento pleno del control estadístico de la calidad ocurrió durante la Segunda
+Guerra Mundial. La necesidad de producir artículos bélicos en masa, como visores de bombardeo, radares precisos y demás equipo electrónico con el menor costo posible, aceleró el
+uso del muestreo estadístico y de las tablas de control de calidad. Desde entonces, estas técnicas estadísticas se refinaron y perfeccionaron. El uso de computadoras también amplió la
+aplicación de dichas técnicas.
+Virtualmente, la Segunda Guerra Mundial destruyó la capacidad de producción japonesa.
+Sin embargo, en lugar de rediseñar los métodos de producción anteriores, los japoneses consiguieron la ayuda del ahora fallecido doctor W. Edwards Deming, del Departamento de
+Agricultura de Estados Unidos, para elaborar un plan global. En una serie de seminarios con
+planificadores japoneses, destacó la filosofía que en la actualidad se conoce como los 14 puntos de Deming. Estos 14 puntos se presentan en la siguiente página. El doctor Edwards recalcó que la calidad tiene su origen en la mejora del proceso, no en la inspección, y que son los
+clientes quienes determinan la calidad. El fabricante debe adquirir capacidad, por medio de
+una investigación de mercado, de anticipar las necesidades de los clientes. La gerencia general tiene la responsabilidad de hacer mejoras de largo plazo. Otro de sus puntos, al que los
+japoneses respaldan en gran medida, es que cada miembro de la compañía debe contribuir a

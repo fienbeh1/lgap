@@ -1,0 +1,101 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+14. En una ecuación de regresión múltiple se consideran dos variables independientes, y el tamaño de
+la muestra es 25. Los coeficientes de regresión y los errores estándares son los siguientes.
+sb1  0.56
+b1  2.676
+sb2  0.71
+b2  0.880
+Realice una prueba de hipótesis para determinar si alguna variable independiente tiene un coeficiente igual a cero. ¿Consideraría eliminar alguna variable de la ecuación de regresión? Utilice el
+nivel de significancia 0.05.
+15. Se obtuvo el siguiente resultado.
+Análisis de la varianza
+FUENTE
+DF
+SS
+MS
+Regresión
+Error
+Total
+Factor de
+Desviación
+predicción
+Coef
+estándar
+Razón t
+Constante
+3.00
+1.50
+2.00
+X1
+4.00
+3.00
+1.33
+X2
+3.00
+0.20
+15.00
+X3
+0.20
+0.05
+4.00
+X4
+2.50
+1.00
+2.50
+X5
+3.00
+4.00
+0.75
+a) ¿Cuál es el tamaño de la muestra?
+b) Calcule el valor de R2.
+c) Calcule el error estándar de estimación múltiple.
+d) Realice una prueba global de hipótesis para determinar si algunos de los coeficientes de regresión son significativos. Utilice el nivel de significancia 0.05.
+e) Pruebe los coeficientes de regresión de manera individual. ¿Consideraría omitir alguna(s) variable(s)? De ser así, ¿cuál o cuáles? Utilice el nivel de significancia 0.05.
+16. En una ecuación de regresión múltiple k  5 y n  20, el valor de MSE es 5.10, y SS total es
+519.68. Con un nivel de significancia 0.05, ¿se puede concluir que alguno(s) de los coeficientes de
+regresión no son iguales a 0?
+17. La gerente de distrito de Jasons, una cadena grande de productos electrónicos, investiga por qué
+ciertas tiendas de su región tienen mejor rendimiento que otras. La gerente considera que los tres
+factores se relacionan con las ventas totales: el número de tiendas de la competencia, la población del área circundante y la cantidad que cada una gasta en publicidad. De su distrito, que consiste en varios cientos de tiendas, selecciona una muestra aleatoria de 30 tiendas. Por cada tienda
+reunió la siguiente información.
+Y
+ ventas totales el año pasado (en miles de dólares)
+X1  número de tiendas de la competencia en la región.
+X2  población de la región (en millones).
+X3  gastos en publicidad (en miles de dólares).
+Los datos muestrales se corrieron en Minitab, con los siguientes resultados.
+Análisis de la varianza
+FUENTE
+DF
+SS
+MS
+Regresión
+3050.00
+1016.67
+Error
+2200.00
+84.62
+Total
+5250.00
+Factor de
+Desviación
+predicción
+Coef
+estándar
+Razón t
+Constante
+14.00
+7.00
+2.00
+X1
+1.00
+0.70
+1.43
+X2
+30.00
+5.20
+5.77
+X3
+0.20
+0.08
+2.50

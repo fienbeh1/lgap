@@ -1,0 +1,57 @@
+9.3 Intervalos de confianza de una media poblacional
+muestra grande, la distribución de las medias muestrales tenderá a seguir la distribución normal. En este caso, una muestra de 256 gerentes es lo bastante grande para suponer que la distribución muestral tenderá a seguir la distribución normal. A continuación se responden las
+preguntas planteadas en el ejemplo.
+1.
+¿Cuál es la media de la población? En este caso se ignora. Sí se sabe que la media de
+la muestra es de $45 420. De ahí que la mejor estimación del valor de población sea el
+estadístico de la muestra correspondiente. Por consiguiente, la media de la muestra de
+$45 420 constituye un estimador puntual de la media poblacional desconocida.
+2.
+¿Cuál es el conjunto de valores razonable de la media poblacional? La asociación
+decide utilizar un nivel de confianza de 95%. Para determinar el intervalo de confianza
+correspondiente, se aplica la fórmula (9-1):
+X
+z 1n
+$45 420
+1.96 $2 050
+$45 420
+$251
+Es costumbre redondear estos puntos extremos a $45 169 y $45 671. Estos puntos extremos reciben el nombre de límites de confianza. El grado de confianza o nivel de confianza
+es de 95%, y el intervalo de confianza abarca de $45 169 a $45 671. Con frecuencia,
+±$251 se conoce como margen de error.
+3.
+¿Cómo se deben interpretar estos resultados? Suponga que selecciona varias muestras de 256 gerentes, tal vez varios cientos. Para cada muestra, calcula la media y después construye un intervalo de confianza de 95%, como en la sección anterior. Puede
+esperar que alrededor de 95% de estos intervalos de confianza contenga la media de la
+población. Cerca de 5% de los intervalos no contendrán el ingreso anual medio poblacional, . No obstante, un intervalo de confianza particular contiene el parámetro poblacional
+o no lo contiene. El siguiente diagrama muestra los resultados de seleccionar muestras de
+la población de gerentes de la industria del menudeo: se calcula la media de cada una y,
+posteriormente, con la fórmula (9-1), se determina un intervalo de confianza de 95% de la
+media poblacional. Observe que no todos los intervalos incluyen la media poblacional. Los
+dos puntos extremos de la quinta muestra son inferiores a la media poblacional. Esto se
+debe al error de muestreo, que constituye el riesgo que se asume cuando se selecciona el
+nivel de confianza.
+Ën
+μ + 1.96 s
+μ
+μ – 1.96 s
+Escala de X
+Ën
+Muestra 1 de tamaño 256.
+Incluye la media de la población.
+Muestra 2 de tamaño 256.
+Incluye la media de la población.
+X1
+X2
+Muestra 3 de tamaño 256.
+Incluye la media de la población.
+Muestra 4 de tamaño 256.
+Incluye la media de la población.
+X3
+X4
+Muestra 5 de tamaño 256.
+No incluye la media de la población.
+X5
+Muestra 6 de tamaño 256.
+Incluye la media de la población.
+X6
+Media de la población

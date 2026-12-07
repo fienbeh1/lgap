@@ -1,0 +1,39 @@
+Planifi cación del proyecto 101
+Los atributos asociados con cada requisito pueden ser registrados en la matriz. Estos
+atributos ayudan a defi nir la información clave sobre el requisito. Los típicos son: id,
+descripción textual, razones de inclusión del requisito, propietario, fuente, prioridad, versión, estatus actual (activo, cancelado, diferido, añadido, aprobado) y fecha de completamiento. Se pueden adicionar otros atributos que aseguren que se ha alcanzado la satisfacción de los involucrados, como estabilidad, complejidad y criterios de aceptación.
+En la fase de planifi cación del proceso de administración del alcance encontramos como
+entradas principales el Enunciado del trabajo a realizar y el Acta del proyecto, ambos desarrollados durante el proceso de iniciación, y como salidas el Enunciado del alcance y la EDT.
+Acta del
+proyecto
+Definición del
+Enunciado del
+alcance
+alcance
+Documento de
+requisitos
+Figura 4.3 Documentos de la defi nición del alcance
+Al fi nal de este capítulo se presenta el Enunciado del alcance de tres casos de estudio. Se
+sugiere al lector elegir para su lectura y discusión el caso concreto que prefi era: de administración, de ingeniería o de tecnologías de información.
+Los componentes del Enunciado del alcance se muestran a continuación.
+4.1.4.3 Enunciado del alcance
+Como mínimo debe contener:
+1. Justificación
+2. Metodología
+3. Delimitación
+4. Productos a entregar
+5. Criterios de éxito
+6. Factores de éxito
+Se pueden añadir —si el cliente o el patrocinador lo solicitan o si el administrador del
+proyecto lo considera oportuno— los elementos siguientes:
+7. Organización inicial del proyecto
+8. Riesgos inicialmente identificados
+9. Cronograma preliminar con hitos del proyecto
+10. EDT inicial
+11. Estimado inicial del costo del proyecto y orden de magnitud
+12. Requisitos de administración de la configuración del proyecto
+13. Requisitos de aprobación
+14. Matriz de flexibilidad
+Como se puede apreciar, los 14 puntos constituyen un embrión del plan del proyecto.
+Este documento es útil para llegar a un primer acuerdo con el cliente o destinatario del
+proyecto y con el patrocinador.

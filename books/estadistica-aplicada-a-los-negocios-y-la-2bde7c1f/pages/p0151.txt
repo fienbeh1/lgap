@@ -1,0 +1,49 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+En el ejemplo anterior hay una débil relación positiva, o directa, entre las variables. Sin
+embargo, hay muchos casos en los que existe una relación entre las variables, pero dicha relación es inversa o negativa. Por ejemplo:
+• El valor de un vehículo y el número de millas recorridas. Conforme la cantidad de millas
+se incrementa, el valor del vehículo desciende.
+• La prima de un seguro de automóvil y la edad del conductor. Las cuotas de automóvil tienden ser las más altas para los adultos jóvenes y menores para personas de más edad.
+• En el caso de muchos oficiales encargados de hacer que se cumpla la ley, conforme
+aumenta el número de años de trabajo, la cantidad de multas de tránsito disminuye. Esto
+puede deberse a que el personal se torna más liberal en sus interpretaciones o a que quizá
+tengan puestos de supervisión y no un cargo en el que puedan levantar tantas multas.
+Pero en cualquier caso, conforme la edad aumenta, la cantidad de multas se reduce.
+Un diagrama de dispersión requiere que las dos variables sean por lo menos de escala de
+intervalo. En el ejemplo de Applewood Auto Group, tanto la edad como la ganancia de la venta
+son variables de escala de razón. La altura también es una escala de razón, según la manera
+en la que se utilizó en el estudio de la relación entre la altura de los padres y la de los hijos. ¿Y
+si desea estudiar la relación entre dos variables cuando una o ambas son de escala nominal u
+ordinal? En este caso, debe registrar los resultados en una tabla de contingencia.
+TABLA DE CONTINGENCIA Tabla que se utiliza para clasificar observaciones de acuerdo con
+dos características identificables.
+OA7 Construir e interpretar
+una tabla de contingencia.
+Una tabla de contingencia es una tabulación cruzada, que resume simultáneamente dos
+variables de interés. Por ejemplo:
+• Los estudiantes en una universidad se clasifican por género y lugar en la clase.
+• Un producto se clasifica como aceptable o inaceptable y de acuerdo con el turno (matutino, vespertino, nocturno) en el que se le fabrica.
+• Un votante de una escuela que lleva a cabo un referendo para otorgar becas se clasifica
+de acuerdo con su afiliación partidista (demócrata, republicano u otro), y el número de
+hijos que asisten a la escuela del distrito (0, 1, 2, etcétera).
+Ejemplo
+Hay cuatro distribuidoras en el Applewood Auto Group. Suponga que desea comparar la
+ganancia que se obtuvo por cada vehículo vendido por una concesionaria en particular. Dicho
+de otra forma, ¿existe una relación entre el monto de ganancia y la distribuidora?
+Solución
+El nivel de medida de la variable concesionaria es nominal y de razón en el caso de la variable
+ganancia. Para usar con eficiencia una tabla de contingencias, ambas variables deben ser ya
+sea nominales u ordinales. Para hacer que las variables sean compatibles, hay que clasificar la
+variable ganancia en dos categorías: aquellos casos en los que la ganancia que se obtuvo es
+mayor a la mediana, y aquellos en que es menor. En la página 69 se calculó que la ganancia
+mediana por todas las ventas del mes pasado en Applewood Auto Group es de $1 882.50.
+Tabla de contingencia sobre la relación entre ganancia y concesionaria
+Abajo/arriba
+Ganancia mediana Kane
+Olean
+Sheffield
+Tionesta
+Total
+Por abajo
+Por arriba
+Total

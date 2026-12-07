@@ -1,0 +1,87 @@
+Sección B: Casos corporativos: Nacionales y globales
+C416
+Welsh, ex presidente de General Electric (GE), había desarrollado para su empresa. GE vendía un producto, como
+una turbina, aeronave o motor diesel, a un precio relativamente bajo para incrementar sus ventas, debido a que cada
+venta generaría un lujo rentable de ingreso futuro derivado del servicio y mantenimiento del complejo equipo
+que vendió. Gerstner reconoció que este modelo resultaba
+viable en el nuevo entorno de TI; también observó que en
+el sector de TI, los clientes requieren ayuda experta para
+decidir el tipo de solución computacional que satisface
+mejor sus necesidades de negocios presentes y futuras.
+En TI, empresas como Electronic Data Services (EDS) y
+Accenture eran los líderes y obtenían grandes utilidades
+ofreciendo a las empresas ayuda experta; este mercado
+crecía dos dígitos cada año. Por ejemplo, SAP no podía
+satisfacer la demanda de grandes clientes globales de instalar su software en sus empresas cliente, quienes pagaban
+miles de millones de dólares a irmas de consultoría como
+Accenture y Cap Gemini por su ayuda experta.
+que diseñaba, implementaba y daba mantenimiento a la
+infraestructura tecnológica de los clientes; y 3) servicios
+de consultoría de negocios que proporcionaba valor a
+los clientes mediante servicios de innovación, implementación de aplicaciones y servicios de integración.
+El modelo de negocio de Gerstner para IBM consistía
+en que la empresa desarrollara una gama de software y
+hardware tan amplia y soisticada, respaldada por las mejores habilidades de consultoría y servicio en la industria,
+que doblegaría a su competencia en el futuro. Por ejemplo, EDS y Accenture proveían de consultoría y servicios,
+y HP, Dell, Sun, Oracle y Microsoft producían hardware y
+software de computadora, pero ninguno de ellos contaba
+con la capacidad para igualar la amplitud y especialización
+de la creciente oferta computacional de IBM. A inales de
+la década de 1990, la capacidad para integrar productos
+de forma conjunta se había convertido en una importante
+ventaja para los clientes que buscaban una forma transparente y rentable de administrar sus sistemas de TI, y desde
+entonces había adquirido aún más importancia.
+En 1996, Gerstner cambió el nombre de la división
+de servicios a Global Services y le encomendó la tarea de
+encabezar el esfuerzo de IBM en el negocio de outsourcing
+y administración de la cadena de valor para competir de
+forma directa con EDS y Accenture. El modelo de negocio
+de Gerstner ahora implicaba que Global Services ofrecería a los clientes un servicio de outsourcing y consultoría
+de negocios basado en la evaluación del sistema actual de
+legado del cliente y sus futuras necesidades de cómputo.
+Los consultores de IBM después diseñarían, planearían,
+implementarían, darían mantenimiento y actualizarían
+el sistema de TI del cliente para ayudarle a reducir su
+estructura de costos, mejorar sus productos y desarrollar
+su ventaja competitiva. Gerstner también esperaba que al
+ofrecer estos servicios profesionales, una vez más creara
+costos de intercambio y mantendría la lealtad de los clientes a largo plazo, gracias a su capacidad para demostrarles
+la forma en que su solución computacional personalizada
+podía ayudarles a incrementar su rentabilidad futura.
+Global Services experimentó un éxito continuo durante
+la década de 1990 y la primera década de este siglo.
+En la ejecución de este modelo de negocio, Gerstner
+reconoció que en múltiples áreas especíicas de productos de software y hardware, IBM ya no era el líder de la
+industria. De modo que Gerstner y Palmisano emprendieron la estrategia de ofrecer a los clientes de IBM productos mejores o más vanguardistas existentes hasta el
+momento, como el software ERP de SAP, el software de
+administración de recursos humanos de PeopleSoft, los
+servidores de Sun o las computadoras personales de Dell
+cuando éstos fueran a todas luces superiores o con mejor
+precio que los suministrados por las propias divisiones
+de IBM. Después, en una jugada crucial, los consultores de IBM, como resultado de su enfoque en desarrollar conocimiento experto en middleware, integrador
+de cualquier producto de cómputo, fueron capaces de
+garantizar a los clientes que podrían instalar, dar mantenimiento e integrar productos de cómputo, para lograr
+que funcionaran a la perfección.
+En la adopción de esta estrategia, IBM fortalecía su
+compromiso con “estándares abiertos” en la industria
+de las computadoras al anunciar de manera pública que
+más adelante continuaría trabajando para hacer que todo
+el software y hardware futuro de todos los fabricantes
+(sus competidores) fuera compatible fortaleciendo de
+este modo su experiencia en middleware. Al hacer esto,
+Gerstner e IBM también garantizaban a los clientes que
+cuando ellos utilizaran los servicios de consultoría de
+cómputo de IBM, no quedarían cautivos del hardware y
+software protegido de IBM, es decir, no se crearían costos de intercambio a raíz de su utilización; sin embargo,
+Gerstner esperaba que los clientes se vieran impresionados por la capacidad de IBM para ofrecer un servicio
+tan completo que se verían “atrapados” gracias a la alta
+calidad del servicio que podían proveer.
+La nueva división de
+servicios globales
+La estrategia de Gerstner ahora se centraba en fortalecer
+la división de Global Services, dirigida por Sam Palmisano, pues consideraba que ésta representaba la nueva
+base sobre la que descansaría el éxito futuro de IBM.
+Global Services contaba con tres principales líneas de
+negocio: 1) servicios estratégicos de outsourcing que
+proporcionaba a los clientes ventajas competitivas de
+costos mediante el outsourcing de procesos y operaciones del cliente; 2) servicios integrados de tecnología

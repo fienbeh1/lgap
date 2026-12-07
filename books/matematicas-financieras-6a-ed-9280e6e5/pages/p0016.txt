@@ -1,0 +1,46 @@
+Cada tecla de las calculadoras científicas, financieras y graficadoras puede llevar
+a cabo más de una función. La función marcada sobre la tecla recibe el nombre de
+función primaria, y las funciones impresas arriba de las teclas se llaman funciones
+secundarias. Las funciones secundarias se eligen presionando antes la tecla de cambio y después la tecla donde se encuentre la función deseada. La tecla de cambio varía
+con la marca y modelo de calculadora. En algunas viene marcada como
+y en otras
+como
+.
+Para utilizar otras funciones, la calculadora debe estar en determinado modo de
+funcionamiento mediante la tecla
+o
+. Como el uso de esta tecla varía con la marca
+y modelo de calculadora, el lector debe consultar el manual de su calculadora.
+Con respecto a la forma en que las calculadoras llevan a cabo las operaciones
+aritméticas, se tiene:
+r lógica algebraica o
+r lógica aritmética.
+r lógica rpn.
+Las calculadoras con lógica algebraica están programadas para realizar los cálculos de acuerdo con las reglas del álgebra para el orden de las operaciones, llamadas
+reglas de prioridad de las operaciones.
+Reglas de prioridad de las operaciones
+Para evaluar expresiones matemáticas, es necesario seguir un orden establecido a fin
+de garantizar que los cálculos sólo tengan un resultado. El orden es el siguiente:
+r En primer lugar se llevan a cabo todas las operaciones que se encuentren dentro
+de signos de agrupación (paréntesis, corchetes, llaves).
+r En segundo lugar se efectúan las elevaciones a potencia y las raíces.
+r Enseguida se resuelven las multiplicaciones y divisiones.
+r Al final se realizan las sumas y las restas.
+Cuando un conjunto de operaciones se encuentra en el mismo nivel de prioridad,
+las operaciones se realizan de izquierda a derecha.
+Las calculadoras con lógica aritmética realizan las operaciones en el orden en que
+van apareciendo los números y los operadores al ser ingresados; esto es, no siguen las
+reglas de prioridad. El resultado de un cálculo llevado a cabo de esta manera estará
+equivocado la mayoría de las veces.
+Ejemplo 1.1
+Obtenga el resultado de 250  (21) (45).
+Solución
+250  (21) (45)
+ 250  945
+Primero se lleva a cabo la multiplicación.
+ 1 195
+Al final se efectúa la suma.
+Al efectuar la operación anterior directamente con una calculadora que utilice
+lógica algebraica, la secuencia de tecleo sería en el orden en que se encuentra escrita
+la expresión; esto es:
+Preliminares

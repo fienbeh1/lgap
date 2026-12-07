@@ -1,0 +1,42 @@
+128 Parte Dos Planeación
+de compras recibe la solicitud de 15 computadoras de mano de un gerente de almacén
+para los empleados de inventario. El gerente de compras sabe cómo tomar esta decisión,
+por medio del procedimiento de compras establecido.
+Una regla es una afirmación explícita que le indica a un gerente lo que puede o no
+hacer. Las reglas se utilizan frecuentemente debido a que son sencillas de seguir y garantizan consistencia. Por ejemplo, las reglas sobre los retardos y el ausentismo permiten a los
+supervisores tomar decisiones disciplinarias rápida y justamente.
+El tercer tipo de decisiones programadas son las políticas, las cuales son pautas para
+tomar una decisión. A diferencia de una regla, las políticas establecen parámetros generales para el tomador de decisiones, en lugar de establecer específicamente qué debe o no
+hacer. Por lo general, las políticas contienen un término ambiguo que permite la interpretación del tomador de decisiones. Aquí hay algunos ejemplos de políticas:
+• El cliente siempre tiene preferencia y siempre debe estar satisfecho.
+• Ascendemos en la medida de lo posible.
+• Los salarios de los empleados deben ser competitivos con los estándares de la comunidad.
+Observe que los términos, satisfecho, en la medida de lo posible y competitivo requieren una
+interpretación. Por ejemplo, la política de pagar sueldos competitivos no le dice al gerente
+de recursos de la empresa la cantidad exacta que debe pagar, pero le guía al tomar la
+decisión.
+Problemas no estructurados y decisiones no programadas. No todos los problemas que enfrentan los gerentes pueden resolverse mediante decisiones programadas. Muchas situaciones
+organizacionales involucran problemas no estructurados, los cuales son problemas que son
+nuevos o inusuales y para los cuales la información es ambigua o incompleta. Construir o
+no una nueva fábrica en China es un ejemplo de un problema no estructurado. Entonces,
+también lo es el problema que enfrentan los gerentes de restaurantes en Illinois, quienes
+deben decidir cómo modificar sus negocios para cumplir con la nueva prohibición de
+fumar. Cuando los problemas son no estructurados, los gerentes deben confiar en la toma
+de decisiones no programada para desarrollar soluciones únicas. Las decisiones no programadas son únicas y no recurrentes, e involucran soluciones a la medida.
+La figura 6-7 describe las diferencias entre decisiones programadas y no programadas. Los gerentes de nivel bajo en general confían en decisiones programadas (procedimientos, reglas y políticas) debido a que enfrentan problemas conocidos y repetitivos.
+Conforme los gerentes ascienden en la jerarquía de la organización, los problemas que
+enfrentan se vuelven menos estructurados. ¿Por qué? Porque los gerentes de nivel bajo
+manejan decisiones de rutina y dejan a los gerentes de niveles superiores lidiar con las
+decisiones inusuales o difíciles. Además los gerentes de nivel alto delegan decisiones
+rutinarias a sus subordinados para que ellos puedan lidiar con asuntos más difíciles.17
+Mucha gente cree que China es el siguiente
+gran mercado para poderosos productos de
+marca, y Zong Qinghou, fundador del grupo
+chino de bebidas Wahaha, está listo. Pero
+las marcas son un concepto nuevo en los
+mercados chinos, y Zong prefiere su propia
+información de primera mano en cuanto
+a investigación de mercado. Él enfrentará
+muchas decisiones no programadas mientras
+intente mantener fuerte su marca en casa y en
+el extranjero.

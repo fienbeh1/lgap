@@ -1,0 +1,60 @@
+Métodos de trabajo 69
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos de producción
+El proyecto trata sobre la mejora de los procesos productivos de Plásticos decorativos, empresa industrial que produce
+globos para fi estas. Se consideran los procesos de producción en su contexto, tomando en consideración por una
+parte la producción misma, y por la otra su relación con compras y la comercialización del producto, de manera tal que
+se logre un desempeño coherente de los tres. Adicionalmente se considera el proceso de mantenimiento, indispensable para que producción opere en forma conveniente. Los procesos considerados en este proyecto son entonces los
+siguientes, con énfasis en los dos últimos:
+Compras-recepción-inventario de materia prima-cuentas por pagar.
+Ventas-facturación-entrega-cuentas por cobrar.
+Producción-inventario de producto terminado.
+Mantenimiento preventivo y correctivo.
+•
+•
+•
+•
+La empresa ha contratado un despacho de consultores –que ya conocen la planta– para que, en colaboración con su
+personal, realice el trabajo.
+Factores
+Ciclo de vida
+Recursos
+Conocimientos
+Experiencia
+Tiempo
+Riesgo
+Cascada
+Sí
+Sí
+Sí
+Sí
+No
+Incremental
+No
+Sí
+Sí
+No
+Sí
+Evolutivo
+Sí
+No
+No
+Sí
+Sí
+Espiral
+Sí
+Sí
+Sí
+Sí
+Sí
+Los métodos a aplicar en este proyecto son el de consultoría, que incluye las etapas de diagnóstico, planifi cación de
+medidas a tomar, su aplicación y la terminación del proyecto, y el método de mejora de procesos, ambos entrelazados.
+El ciclo de vida que consideramos adecuado para este caso es el de cascada, como vemos en la tabla, ya que
+se cuenta con los recursos necesarios para trabajar todos los procesos simultáneamente, y con los conocimientos,
+experiencia y tiempo necesarios para efectuar el trabajo. Además, los consultores contratados ya conocen la planta a
+detalle, por lo que el diagnóstico les permitirá conocer alguna particularidad adicional sobre ésta, pero no los sorprenderá. Por otro lado, el riesgo asociado con el proyecto es relativamente pequeño, ya que el equipo de trabajo se
+ha desempeñado exitosamente en diversas ocasiones.
+A consecuencia de lo anterior, las etapas previstas para el proyecto son las siguientes: análisis situacional o diagnóstico; mejora de procesos de producción (que incluye el desarrollo de un sistema de indicadores); implantación de
+los procesos mejorados, y evaluación fi nal del logro de los resultados esperados.
+Ya que la forma de trabajo es de tipo cascada, habrá entonces una planifi cación total del proyecto, que se podrá
+detallar en todas sus etapas desde un inicio.

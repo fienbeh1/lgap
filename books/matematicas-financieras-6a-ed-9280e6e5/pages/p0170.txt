@@ -1,0 +1,43 @@
+Asimismo, observe que el capital, el interés y el monto están en formato de moneda, el tiempo en formato general (o formato de número), y la tasa de interés, en
+formato de porcentaje. Al estar la tasa de interés en formato de porcentaje no es
+necesario indicar en la fórmula que ésta se debe dividir entre 100, Excel lo hace de
+manera automática.
+Para calcular el monto se activa la celda E4, haciendo clic en ella, y se inserta en
+dicha celda la fórmula del monto:
+Fórmula en notación estándar
+Fórmula en Excel en la celda E4
+F  P  l
+=A4+D4
+Observe que el monto se calcula sumando el capital (celda A4) al interés generado (celda D4). En la figura 5.6 se muestra el resultado obtenido.
+■
+Ejemplo 2
+Verónica invierte $50 000 en una cuenta de inversión bancaria que paga intereses
+cada 28 días. Si el interés ganado en el primer periodo fue de $332.11, utilizando la
+hoja de cálculo Excel, calcule la tasa de interés anual que ganó la inversión.
+Solución
+En la celda A4 se introduce el capital; en la B4, el interés, y en la C4, el tiempo. En
+la celda D4 se inserta la fórmula para calcular la tasa de interés; véase la figura 5.7.
+Fórmula en notación estándar
+Fórmula en Excel en la celda D4
+i
+I
+Pt
+=B4/(A4*C4)*360
+La fórmula indica que la tasa de interés se calcula al dividir el interés (celda B4)
+entre el producto del capital (celda A4) con el tiempo (celda C4). Al multiplicar el resultado por 360 se convierte la tasa de interés diaria a tasa anual. En la figura 5.7 se
+muestra el resultado. La conversión en porcentaje es automática, ya que la celda D4
+tiene formato de porcentaje.
+'JHVSB
+■
+Ejemplo 3
+Complete la siguiente tabla.
+$BQJUBM	
+5BTBEFJOUFSÊTBOVBM	
+5JFNQP	NFTFT
+.POUP
+100 000
+150 000
+200 000
+250 000
+300 000
+Interés simple y descuento simple

@@ -1,0 +1,35 @@
+b)
+Identificar el nivel relevante dentro del cual no hay cambios de los costos fijos; dicho
+nivel se refiere a la capacidad instalada dentro de la cual no se requerirán cambios en los costos
+fijos.
+c)
+Determinar el costo total a los dos diferentes niveles.
+d)
+Interpolar, entre los dos niveles, para determinar la parte fija y la variable de la siguiente
+manera:
+d.l Restar al volumen máximo, el volumen mínimo.
+d.2
+Restar al costo máximo, el costo mínimo.
+d.3
+Dividir la diferencia de costos entre la diferencia de volúmenes.
+d.4
+Determinar el costo fijo, restándole al costo total de cualquier nivel, la parte de costos
+variables (calculada multiplicando la tasa variable por el volumen de que se trate). Veamos un
+ejemplo:
+Aplicando el método punto alto-punto bajo, se desea conocer el comportamiento de
+la
+partida de energéticos a diferentes niveles.
+Niveles de Actividad
+$ 1 200
+1 300
+1 400
+1 500
+1 600
+1 600
+1 200
+$ 400
+Costos Totales
+Horas máquina
+Tasa variable = $ 400 = 2.00 por hora máquina
+Ahora se calculará la parte fija usando el nivel máximo de 300 unidades en el cual el costo total
+es: CT = $1 600

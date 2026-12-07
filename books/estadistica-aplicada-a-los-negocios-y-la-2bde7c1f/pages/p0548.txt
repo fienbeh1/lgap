@@ -1,0 +1,75 @@
+14.4 Inferencias en la regresión lineal múltiple
+Autoevaluación 14-2
+Consulte la autoevaluación 14-1 respecto de los restaurantes en Myrtle Beach. La parte de la tabla
+ANOVA de la captura de pantalla de la regresión es la siguiente.
+Análisis de regresión
+Fuente
+DF
+SS
+MS
+Regresión
+Error residual
+Total
+a)
+¿Cuál fue el tamaño de la muestra?
+b)
+¿Cuántas variables independientes hay?
+c)
+¿Cuántas variables dependientes hay?
+d)
+Calcule el error estándar de estimación. ¿Entre qué valores estará aproximadamente 95% de los
+residuos?
+e)
+Determine el coeficiente de determinación múltiple. Interprete este valor.
+f)
+Encuentre el coeficiente de determinación múltiple, ajustado según los grados de libertad.
+Ejercicios
+5.
+Considere la siguiente tabla ANOVA.
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Regresión
+77.907
+38.954
+4.14
+0.021
+Error residual
+583.693
+9.414
+Total
+661.600
+a) Determine el error estándar de estimación. ¿Entre qué valores estará cerca de 95% de los residuos?
+b) Determine el coeficiente de determinación múltiple. Interprete este valor.
+c) Determine el coeficiente de determinación múltiple, ajustado según los grados de libertad.
+6.
+Considere la siguiente tabla ANOVA.
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+Regresión
+3710.00
+742.00
+12.89
+Error residual
+2647.38
+57.55
+Total
+6357.38
+a) Determine el error estándar de estimación. ¿Entre qué valores estará aproximadamente 95%
+de los residuos?
+b) Determine el coeficiente de determinación múltiple. Interprete este valor.
+c) Determine el coeficiente de determinación múltiple, ajustado por los grados de libertad.
+14.4 Inferencias en la regresión lineal múltiple
+Hasta este punto, el análisis de regresión múltiple se consideró sólo como una forma para describir la relación entre una variable dependiente y varias variables independientes. Sin embargo, el método de mínimos cuadrados también permite inferir o generalizar a partir de la
+relación de una población completa. Recuerde que cuando se crearon intervalos de confianza o cuando se realizaron pruebas de hipótesis como parte de la estadística inferencial, los
+datos se consideraron una muestra aleatoria tomada de una población.
+En el escenario de la regresión múltiple, se supone que hay una ecuación desconocida de
+regresión múltiple de la población que relaciona la variable dependiente con las k variables

@@ -1,0 +1,55 @@
+de inversión fuera de 5 años, es decir, ¡60 períodos de capitalización! A continuación
+se deduce una fórmula que permitirá obtener de manera directa el monto compuesto.
+Sea P un capital invertido a la tasa de interés compuesto i por período de capitalización. Se desea obtener el monto compuesto o valor futuro F al cabo de n períodos
+de capitalización.
+Número de período
+Capital al inicio
+Interés ganado
+Monto compuesto
+al final del período
+de capitalización
+del período
+en el período
+P
+P i
+P  P i  P(1  i)
+P(1  i)
+P(1  i) i
+P(1  i)  P(1  i) i 
+P(1  i) [1  i] 
+P (1  i)2
+P(1  i)2
+P(1  i)2 i
+P(1  i)2  P(1  i)2 i 
+P(1  i)2 [1  i] 
+P(1  i)3
+P(1  i)3
+P(1  i)3 i
+P(1  i)3  P(1  i)3 i 
+P(1  i)3 [1  i] 
+P(1  i)4
+De la tabla anterior se observa que el monto compuesto al final del primer período es
+P(1  i); el monto compuesto al final del segundo período es P(1  i)2; el monto compuesto al final del tercer período es P(1  i)3, y así sucesivamente, de tal forma que al
+final de n períodos de capitalización el monto compuesto viene dado por:
+F  P (1  i)n
+(6.2)
+donde F es el monto compuesto o valor futuro de un capital original P, i es la tasa de
+interés por período de capitalización (expresada en forma decimal) y n es el número
+total de períodos de capitalización.
+■
+Ejemplo 6.2
+Calcule el monto compuesto y el interés compuesto después de 10 años si se invierten
+$325 000 a una tasa del 12% con capitalización trimestral.
+Solución
+La tasa de interés dada es anual y el período de capitalización es trimestral. Por lo
+tanto, la tasa de interés por período de capitalización es:
+i
+3% trimestral capitalizable cada trimestre
+El tiempo de inversión es de 10 años, esto es, 40 trimestres, ya que un año consta
+de 4 trimestres. Por lo tanto, hay 40 períodos de capitalización.
+Sustituyendo los valores en la ecuación (6.2) se tiene
+= 325 000(1 + 0.03)40
+F = 325 000 1 + 0.12
+F
+$1 060 162.28
+Interés compuesto e inflación

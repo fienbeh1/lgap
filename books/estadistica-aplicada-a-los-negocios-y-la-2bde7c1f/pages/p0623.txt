@@ -1,0 +1,89 @@
+CAPÍTULO 15 Números índice
+15. En 1995, el salario medio de los maestros del Tinora School District fue de $28 650. En 2004,
+aumentó a $33 972, y en 2009 aún más, a $37 382. La American Federation of Classroom Teachers
+recolecta información sobre las tendencias de los salarios de maestros en Estados Unidos. Su
+índice, cuyo periodo base es 1995, fue 122.5 en 2004 y 136.9 en 2009. Compare los salarios de
+los maestros del distrito de Tinora con las tendencias nacionales.
+16. Sam Steward es un diseñador de páginas web que trabaja de manera independiente. En la siguiente tabla se pueden observar sus salarios anuales durante varios años entre 2002 y 2008. En la tabla
+también se incluye un índice industrial de diseñadores de páginas web que reporta la tasa de inflación de los salarios en la industria. Este índice tiene a 1995 como periodo base.
+Salario (en miles
+Año
+de dólares)
+Índice (1995  100)
+134.8
+160.6
+145.2
+173.6
+156.6
+187.9
+168.8
+203.3
+Calcule el ingreso real de Sam en los años seleccionados durante el periodo de seis años. ¿Van a
+la par sus salarios con la inflación o ha perdido ingresos?
+Resumen del capítulo
+I. Un número índice mide un cambio relativo de un periodo a otro.
+A. Las características importantes de un índice son:
+1. Es un porcentaje, pero en general se omite el signo de porcentaje.
+2. Se refiere a un periodo base.
+3. La mayoría de los índices se reportan hasta el décimo más cercano, como 153.1.
+4. La base de la mayoría de los índices es 100.
+B. Las razones para calcular un índice son:
+1. Facilita la comparación de series desiguales.
+2. Si los números son muy grandes, con frecuencia es más fácil comprender el cambio del
+índice que las cifras reales.
+II. Hay dos tipos de índices de precios: ponderados y no ponderados.
+Estadística en acción
+A. En un índice no ponderado, no se consideran las cantidades.
+1. En un índice simple se compara el periodo base con el periodo dado.
+P  pt
+ 100
+(15-1)
+p0
+donde pt se refiere al precio del periodo actual, y p0 es el precio del periodo base.
+2. En el promedio simple de los índices de los precios, se suman los índices simples de cada
+artículo y el resultado se divide entre el número de artículos.
+P  ©Pi
+(15-2)
+n
+3. En un índice de precios agregado simple, el precio de los artículos del grupo que se considera de los dos periodos se suman y se comparan.
+P  ©pt
+ 100
+(15-3)
+©p0
+B. En un índice ponderado se consideran las cantidades.
+1. Cuando se emplea el método de Laspeyres se utilizan las cantidades del periodo base
+tanto en el periodo base como en el dado.
+En la década de 1920, en
+Alemania, los precios al
+mayoreo aumentaron de
+forma drástica. En 1920,
+crecieron casi 80%, en
+1921 la tasa aumentó a
+140%, y en 1922 fue un
+sorprendente 4 100%.
+Entre diciembre de 1922
+y noviembre de 1923 los
+precios al mayoreo
+aumentaron otro 4 100%.
+En esa época, las prensas
+de impresión de papel
+dinero no podían mantener ese ritmo, ni siquiera
+con billetes con denominaciones tan grandes
+como 500 millones de
+marcos. Se cuenta que a
+los trabajadores se les
+pagaba todos los días, y
+luego dos veces al día,
+para que sus esposas
+pudieran hacer sus compras antes de que sus
+salarios se devaluaran
+demasiado.
+P  ©pt q0
+ 100
+(15-4)
+©p0 q0
+2. En el método de Paasche se utilizan las cantidades del periodo actual.
+(15-5)
+P  ©ptqt
+ 100
+©p0qt

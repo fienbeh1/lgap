@@ -1,0 +1,49 @@
+Teorema de Bayes
+La probabilidad de seleccionar un recipiente de plástico con aceptación excelente o media,
+dado que el estudio de mercado tiene un informe favorable.
+C
+Cuadro 3.28
+Resultado del estudio de mercado favorable
+Probabilidad
+condicional
+Aceptación media
+P (F/B) 5 0.25
+Aceptación excelente
+P (F/A) 5 0.65
+La probabilidad de que la nueva línea de recipientes de plástico tendrá una aceptación excelente, dado que el estudio de mercado tiene un informe favorable. La probabilidad se calcula utilizando el teorema de Bayes.
+( / )
+(0.60)(0.65)
+(0.60)(0.65)
+(0.40)(0.25)
+P A F 5
+( / )
+0.39
+0.39
+0.1
+0.39
+0.49
+P A F 5
+P(A/F) 5 0.796
+Una fábrica de no breaks tiene dos tiendas autorizadas para la venta y distribución de su producto:
+zona sur y zona norte de la ciudad. La proporción de ventas de las tiendas es de 3 a 1. Se sabe que
+80% de los no breaks vendidos por la tienda sur y 60% de los no breaks de la tienda norte están trabajando de acuerdo con las especificaciones exigidas. Se le pregunta al azar por teléfono a un comprador por el funcionamiento del no break y él responde que está trabajando de acuerdo con las
+normas especificadas. ¿Cuál será la probabilidad de que haya sido vendido por la tienda del sur?
+EJEMPLO 14
+Sucesos:
+A: cualquier no break recibido que trabaje de acuerdo con las especificaciones.
+B1: no break de la tienda sur.
+B2: no break de la tienda norte.
+El primer paso es establecer el espacio muestral, auxiliándose de un diagrama Venn.
+B1 5 3/4
+B2 = 1/4
+F
+Figura 3.7
+Del espacio muestral se deducen las siguientes probabilidades:
+C
+Cuadro 3.29
+Tienda
+Probabilidad
+Sur
+P (B1) 5 3/4
+Norte
+P (B2) 5 1/4

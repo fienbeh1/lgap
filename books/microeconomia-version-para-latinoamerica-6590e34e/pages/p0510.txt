@@ -1,0 +1,92 @@
+CAPÍTULO 20 Incertidumbre e información
+concepto de pérdida irrecuperable (vea el capítulo 5,
+páginas 115-116).
+A la cantidad ofrecida de autos sin fallas, los
+compradores están dispuestos a pagar 25 000 dólares
+por un auto en esa condición; están dispuestos a
+pagar más de lo que vale un auto sin fallas para su
+propietario actual, hasta una cantidad de 400 autos
+sin fallas al mes. El triángulo gris muestra la pérdida
+irrecuperable que surge porque hay muy pocos autos
+usados sin fallas.
+A la cantidad ofrecida de autos defectuosos, los
+compradores están dispuestos a pagar 5 000 dólares
+por un auto en esa condición; están dispuestos a pagar
+menos de lo que vale un auto defectuoso para su propietario actual, hasta una cantidad de 150 autos defectuosos al mes. El triángulo gris muestra la pérdida
+irrecuperable que surge porque hay demasiados autos
+usados defectuosos.
+Podemos ver el problema de selección adversa en este
+mercado de autos usados porque hay un mayor incentivo
+para ofrecer en venta un auto defectuoso. También podemos ver el problema de riesgo moral porque el propietario
+de un auto defectuoso tiene pocos incentivos para mantener el auto en buenas condiciones, así que este tendrá
+todavía más defectos. El mercado de autos usados no funciona bien, ya que se negocian demasiados autos defectuosos y muy pocos autos usados sin fallas.
+Un mercado de autos usados con garantías de los
+concesionarios
+¿Cómo convencen los concesionarios de autos usados
+a los compradores de que un auto no está defectuoso?
+La respuesta es introduciendo garantías en el mercado.
+Al otorgar garantías sólo sobre los autos sin fallas, los
+concesionarios señalan cuáles autos están en buenas condiciones y cuáles están defectuosos.
+Una señal ocurre cuando una persona informada lleva
+a cabo una acción que comunica información a personas
+desinformadas. Las calificaciones y los grados que una universidad otorga a sus estudiantes son señales que informan
+a los posibles empleadores (desinformados) acerca de la
+habilidad de las personas que desean contratar.
+En el mercado de autos usados, los concesionarios
+envían señales al otorgar garantías sobre los autos usados
+que ofrecen en venta. El mensaje de la señal es que el
+concesionario acepta pagar los costos de reparación del
+auto si resulta que tiene alguna falla.
+Los compradores creen en la señal porque el costo de
+enviar una señal falsa es demasiado alto. Un concesionario
+que otorga una garantía sobre un auto defectuoso termina
+pagando el alto costo de las reparaciones, además de que
+se arriesga a adquirir una mala reputación. Un concesionario que concede una garantía sólo por autos en buenas
+condiciones no incurre en costos de reparación y logra que
+su reputación mejore con cada venta. Conviene enviar seFIGURA 20.7
+Las garantías hacen eficiente el mercado de automóviles usados
+Precio (dólares por auto)
+O
+25 000
+Resultado eficiente
+en el mercado de
+autos usados sin fallas
+20 000
+Precio de
+un auto
+sin fallas
+15 000
+10 000
+D
+5 000
+Cantidad de
+autos sin fallas
+Cantidad (autos por mes)
+(a) Autos sin fallas
+Como las garantías que otorgan los concesionarios actúan
+como señales, el precio de equilibrio de un auto usado
+sin fallas es de 20 000 dólares y se negocian 400 autos.
+El mercado de autos usados sin fallas es eficiente. Como la
+animación
+Precio (dólares por auto)
+O
+25 000
+20 000
+Precio
+de un auto
+defectuoso
+15 000
+Resultado eficiente
+en el mercado de
+autos defectuosos
+10 000
+5 000
+6 667
+Cantidad de
+autos defectuosos
+D
+Cantidad (autos por mes)
+(b) Autos defectuosos
+señal permite a los compradores detectar un auto defectuoso, el precio de uno de estos autos es de 6 667 dólares
+y se negocian 150 autos defectuosos. El mercado de autos
+defectuosos es eficiente.

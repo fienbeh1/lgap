@@ -1,0 +1,23 @@
+Ejercicios
+Utilizando la hoja de cálculo Excel, resuelva los siguientes ejercicios.
+1. Con respecto al ejemplo 1, obtenga el precio de la canasta básica de productos
+alimenticios al término del primer cuatrimestre del año, sabiendo que al inicio
+del año ésta costaba $960.
+2. ¿Cuál fue la inflación en el 2007 en México si las tasas mensuales fueron: 0.516,
+0.28, 0.216, 0.06, 0.488, 0.120, 0.425, 0.407, 0.776, 0.39, 0.705, 0.413%?
+3. Calcule la inflación anual para los años 2000 al 2005, inclusive, si el inpc de cada
+año fue el mostrado en la siguiente tabla.
+Año
+inpc
+85.581
+93.248
+97.354
+102.904
+106.996
+112.550
+116.301
+4. Fernando quiere invertir su dinero de tal manera que obtenga un rendimiento
+real del 10% anual. La inflación esperada para el año es del 6.4%. Calcule la tasa
+de interés efectiva a la cual Fernando deberá invertir su dinero.
+Interés compuesto e inflación
+Interés compuesto e inflación

@@ -1,0 +1,63 @@
+Capítulo 3 Registro contable
+1. Prepare el encabezado adecuado (nombre de la compañía, nombre del estado fi nanciero, fecha).
+2. Elabore una lista de los nombres de las cuentas del mayor en el orden apropiado (activo, pasivo,
+capital, ingresos y gastos).
+3. Registre en las columnas del debe y haber de la balanza de comprobación los saldos deudores o
+acreedores de cada una de las cuentas del mayor general.
+4. Sume tanto la columna del debe como la del haber. Ambas deben sumar igual.
+En la fi gura 3.5 se presenta un ejemplo de la balanza de comprobación.
+Impuestos en operaciones de compra y venta
+Como el lector probablemente sabrá, los impuestos se calculan ya sea con base en las utilidades obtenidas u operaciones de compra y venta. En el caso del impuesto a la utilidad, el gravamen se denomina
+normalmente impuesto sobre la renta y se calcula aplicando un porcentaje a la cifra
+de utilidad de un periodo. A este impuesto nos referimos en el capítulo 1 de este libro,
+al explicar las diferencias entre los subsistemas de información fi nanciera y el fi scal.
+En el caso del impuesto que se determina con base en el consumo, las operaciones de compra y venta de ciertos bienes y servicios generan un impuesto que puede
+determinarse de diferentes formas y en función de ello adoptar un nombre, ya sea imImpuesto sobre la renta
+Impuesto a la utilidad que se calcula
+aplicando un porcentaje a la cifra de
+utilidad de un periodo.
+puesto sobre ventas o impuesto al valor agregado . Los impuestos
+p
+al consumo en cualesquiera de las dos formas descritas, e incluso
+en ambas, existen en prácticamente todos los países, aunque están
+e
+exentos los bienes que son exportados del país, convirtiéndolos en
+artículos que no son sujetos a dicho impuesto o mejor conocidos
+por su denominación en inglés, artículos duty free .
+Por lo anterior, un aspecto muy importante en las operaciones de compra y venta en una organización económica es el tratamiento de los impuestos aplicables a ese tipo de transacciones.
+En la siguiente sección veremos la mecánica de cálculo y registro
+contable de los bienes y servicios que son sujetos a un impuesto
+al valor agregado (IVA) o, por su denominación en inglés, value
+added tax (VAT).
+Impuesto al valor agregado (IVA)
+La mecánica de este impuesto consiste fundamentalmente en que se causará
+sólo con el valor adicional que se le incorpore a un bien o servicio en cada
+una de sus etapas de comercialización. La tasa de impuesto al valor agregado
+puede variar dependiendo del país de que se trata. Puede ser tan bajo como
+7% o tan alto como 23% del valor de la operación de compra venta. Las disposiciones
+fi scales para determinar si una operación de compra o venta está sujeta a este gravamen es
+compleja y depende del tipo de bien o servicio que se esté negociando y si se paga o no en
+efectivo. En los siguientes párrafos de esta sección describiremos en forma simplifi cada
+la mecánica de cálculo, registro contable y compensación de este impuesto en operaciones
+básicas de compra y venta, realizadas de contado.
+La mecánic
+En las tiendas duty free no aplican impuestos ni
+tasas locales; generalmente se encuentran en los
+aeropuertos internacionales y puertos de mar.
+Este impuesto obliga al vendedor a cobrar al consumidor un impuesto sobre el ingreso
+por la venta o prestación de un servicio, según sea el caso. Cuando se realiza una venta o
+presta un servicio y se paga en efectivo, se utiliza la cuenta IVA por pagar , ya que en este
+caso el vendedor actúa como recaudador de dicho impuesto y debe declararlo al fi sco.
+c
+A continuación se muestra el registro contable de una venta por $100 000 donde se
+cobra 16% de IVA al cliente o consumidor y la operación que debe hacerse para obtener el
+monto de dicho impuesto:
+El IVA es aplicado en muchos países y la tasa varía en cada uno.
+VA
+li
+d
+h
+í
+c
+m
+$100 000 × 0.16 = $16 000 Este es el IVA que se genera.

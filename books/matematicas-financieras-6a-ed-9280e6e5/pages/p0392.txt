@@ -1,0 +1,85 @@
+El pago mensual en unidades de inversión será:
+(3500.410778)
+0.10
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+−
+udi
+600.5353533
+=
+A
+0.10
+⎞
+−
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+Para
+saber
+más
+P
+s
+m
+Con una inflación del 0.5% mensual, el pago mensual en pesos se muestra en la
+siguiente tabla:
+En la siguiente página
+del Banco de México
+podrá encontrar
+información muy
+completa sobre las
+udi:
+r http://www.
+Mes
+Pago mensual
+Valor de la udi al final
+Pago mensual en pesos
+en udi
+del mes, en pesos
+600.5353533
+(5.285094) (1.005)  5.311519
+(600.5353533) (5.311519)  3 189.75
+600.5353533
+(5.311519) (1.005)  5.338077
+(600.5353533) (5.338077)  3 205.70
+banxico.org.mx/
+ayuda/temasmas-consultados/
+udis--unidadesinversion-.html
+600.5353533
+(5.338077) (1.005)  5.364767
+(600.5353533) (5.364767)  3 221.73
+600.5353533
+(5.364767) (1.005)  5.391591
+(600.5353533) (5.391591)  3 237.84
+600.5353533
+(5.391591) (1.005)  5.418549
+(600.5353533) (5.418549)  3 254.03
+600.5353533
+(5.418549) (1.005)  5.445642
+(600.5353533) (5.445642)  3 270.30
+■
+Ejercicios
+1. José Luis invirtió $500 000 en un instrumento financiero denominado en
+unidades de inversión a un año de plazo. La inversión se realizó el 3 de
+junio del 2014, cuando la udi tenía un valor de $5.130403. Si la tasa de interés real fue del 4% anual capitalizable cada mes, calcule el monto de la
+inversión en pesos sabiendo que en la fecha de vencimiento, 3 de junio del
+2015, la udi tuvo un valor de $5.284495.
+2. Se van a invertir $300 000 en unidades de inversión a un plazo de 16 meses. Si el valor de la udi al inicio de la inversión es de $5.181983 pesos, la
+tasa de interés real es del 3.65% anual capitalizable cada bimestre y se
+estima que la inflación en el período de inversión es del 4.32%, obtenga el
+valor final de la inversión en pesos.
+3. Se tiene un crédito hipotecario con un banco por $858 000. La deuda se
+contrató en udi y el valor de la udi al inicio fue de 5.285714 pesos. Si el crédito es por 15 años y la tasa real de interés es del 8.3% anual capitalizable
+cada mes, obtenga el valor del pago mensual en udi. Asimismo, obtenga el
+valor en pesos de las tres primeras mensualidades si la tasa de inflación se estima el 0.28% mensual.
+4. ¿En qué circunstancias sería posible que las unidades de inversión bajen
+de valor? Mencione un ejemplo real de una baja en el valor de las udi.
+5. Actualmente hay muchas personas que tienen contratados créditos hipotecarios en unidades de inversión. Investigue si estos créditos son convenientes para estos deudores o si sería mejor cambiarlos a un crédito en pesos.
+Amortización y fondos de amortización

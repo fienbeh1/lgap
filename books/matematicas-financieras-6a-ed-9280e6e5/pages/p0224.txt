@@ -1,0 +1,14 @@
+Figura 6.10
+En el cuadro Nper (número total de períodos) se indica el valor que se encuentra en
+la celda C2. En el cuadro Va (valor presente o actual) se indica el valor de la celda
+A2, en forma negativa, ya que se trata de una salida de dinero para Roberto, y en el
+cuadro Vf (valor futuro), el valor de la celda B2. Véase la figura 6.11. El resultado
+se muestra en la parte inferior de los cuadros de datos: 0.000277778. Este número es
+la tasa de interés diaria en forma decimal. Al hacer clic en Aceptar, el resultado
+se muestra en la celda activa, D2. Para obtener la tasa anual es necesario multiplicar el
+resultado por 360 días (año comercial). Véase la figura 6.12.
+Figura 6.11
+Figura 6.12
+■
+Interés compuesto e inflación
+Interés compuesto e inflación

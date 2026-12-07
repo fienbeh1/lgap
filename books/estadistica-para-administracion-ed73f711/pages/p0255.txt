@@ -1,0 +1,15 @@
+Capítulo 6
+Muestreo y
+distribuciones
+muestrales
+Introducción
+El muestreo se aplica en muchas situaciones de la vida cotidiana sin tener conciencia de ello; por
+ejemplo, una ama de casa, al preparar la sopa y los guisados, prueba una pequeña porción de ellos
+para determinar si quedó bien el sazón o le falta algo; una persona, mientras ve el televisor, toma
+el control remoto y cambia de un canal a otro, mira algunos instantes cada uno hasta que, por fin,
+elige; un catador de vinos paladea cada bebida a fin de determinar sus características organolépticas y, con base en la prueba, describe el contenido de una barrica; cuando alguien entra a una librería y hojea los libros, o lee el resumen de una contraportada, tiene la posibilidad de concluir si
+el libro le es de utilidad o interés.
+Muestreo y tipos de muestreo
+A continuación se presenta un caso en el cual se analiza la conveniencia de efectuar un muestreo
+en un trabajo de investigación. Considérese al conjunto de todas las empresas textiles que hay en
+México, denominado población de estudio, del que interesa conocer el número total de trabajadores de dicha población registrados en cada compañía. Sin embargo, el registro de trabajadores que

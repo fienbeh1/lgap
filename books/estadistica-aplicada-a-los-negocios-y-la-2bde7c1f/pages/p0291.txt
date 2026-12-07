@@ -1,0 +1,64 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+8.1 Introducción
+En los capítulos 2 a 4 se hizo hincapié en las técnicas para describir datos. Con el fin de ilustrar dichas técnicas, se organizaron las ganancias sobre 180 vehículos que el mes pasado vendió Applewood Auto Group en una distribución de frecuencias para calcular las diversas medidas de ubicación y dispersión. Dichas medidas, como la media y la desviación estándar, describen el precio de venta habitual y la dispersión de las ganancias. En esos capítulos se destacó la descripción de la condición de los datos: se describió algo que ya había sucedido.
+Estadística en acción
+En el capítulo 5 se comienza a establecer el fundamento de la inferencia estadística con
+el estudio de la probabilidad. Recuerde que, en la inferencia estadística, el objetivo es determinar algo sobre una población a partir sólo de una muestra. La población es todo el grupo de
+individuos u objetos en estudio, y la muestra es una parte o subconjunto de dicha población.
+El capítulo 6 amplía los conceptos de probabilidad al describir tres distribuciones de probabilidad discreta: binomial, hipergeométrica y de Poisson. En el capítulo 7 se describen tres distribuciones de probabilidad continua: la uniforme, la normal y la exponencial. Las distribuciones de probabilidad abarcan todos los posibles resultados de un experimento, así como la
+probabilidad asociada con cada resultado. Mediante las distribuciones de probabilidad se evaluó la posibilidad de que algo ocurra en el futuro.
+En este capítulo comienza el estudio del muestreo, herramienta para inferir algo sobre una
+población. Primero se analizan los métodos para seleccionar una muestra de una población.
+Después se construye una distribución de la media de la muestra para entender la forma en
+que las medias muestrales tienden a acumularse en torno a la media de la población. Por último, se demuestra que, para cualquier población, la forma de esta distribución de muestreo
+tiende a seguir la distribución de probabilidad normal.
+8.2 Métodos de muestreo
+Ya se mencionó en el capítulo 1 que el propósito de la estadística inferencial consiste en determinar algo sobre una población a partir de una muestra. Una muestra es una porción o parte
+de la población de interés. En muchos casos, el muestreo resulta más accesible que el estudio de toda la población. En esta sección se explican las razones principales para muestrear
+y, en seguida, diversos métodos para elegir una muestra.
+Razones para muestrear
+Cuando se estudian las características de una población, existen diversas razones prácticas
+para preferir algunas partes o muestras de ella para observar y medir. He aquí algunas razones para muestrear:
+1.
+Establecer contacto con toda la población requeriría mucho tiempo. Un candidato
+para un puesto federal quizá desee determinar las posibilidades que tiene de resultar elegido. Una encuesta de muestreo en la que se utiliza el personal y las entrevistas de campo
+convencionales de una empresa especializada en encuestas tardaría de uno a dos días.
+Con el mismo personal y los mismos entrevistadores, y laborando siete días a la semana,
+se requerirían 200 años para ponerse en contacto con toda la población en edad de votar.
+Aunque fuera posible reunir a un numeroso equipo de encuestadores, quizá no valdría la
+pena entrar en contacto con todos los votantes.
+2.
+El costo de estudiar todos los elementos de una población resultaría prohibitivo. Por
+lo general, las organizaciones que realizan encuestas de opinión pública y pruebas entre
+consumidores, como Harris International, CBS News Polls y Zogby International, entran
+en contacto con menos de 2 000 de las casi 60 millones de familias en Estados Unidos.
+Una organización que entrevista a consumidores en panel cobra cerca de $40 000
+por enviar muestras por correo y tabular las respuestas con el fin de probar un producto (como un cereal para el desayuno, alimento para gato o algún perfume). La misma
+prueba del producto con las 60 millones de familias tendría un costo de alrededor de
+$1 000 000 000.
+Con el importante papel
+que desempeña la estadística inferencial en
+todas las ramas de la
+ciencia, es ya una necesidad disponer de fuentes
+copiosas de números aleatorios. En 1927 se publicó el primer libro de
+números aleatorios, con
+41 600 dígitos, generados
+por L. Tippett. En 1938,
+R.A. Fisher y E. Yates
+publicaron 15 000 dígitos
+aleatorios, generados con
+dos barajas. En 1955,
+RAND Corporation
+publicó un millón de
+dígitos aleatorios, generados por pulsos de frecuencia aleatorios de una
+ruleta electrónica. En
+1970, las aplicaciones del
+muestreo requerían miles
+de millones de números
+aleatorios. Desde entonces se han creado métodos para generar, con
+ayuda de computadoras,
+dígitos “casi” aleatorios,
+por lo que se les llama
+pseudoaleatorios. Aún es
+motivo de debate la pregunta acerca de si un programa de computadora
+sirve para generar números aleatorios que de verdad lo sean.

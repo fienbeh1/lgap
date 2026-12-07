@@ -1,0 +1,83 @@
+Capítulo 8 Pruebas de hipótesis
+grandes (n1 $ 30 y n2 $ 30), lo que permite suponer que sus distribuciones de probabilidad se
+pueden aproximar mediante una distribución normal.
+Para que este último supuesto sea válido y permita realizar una prueba de hipótesis para la
+diferencia entre proporciones, se debe cumplir que:
+n1p1 $ 5, n1(1 2 p2) $ 5, n2 p2 $ 5, n2 (1 2 p2) $ 5
+donde:
+n1 5 tamaño de la muestra aleatoria simple de la población 1 (n1 $ 30).
+n2 5 tamaño de la muestra aleatoria simple de la población 2 (n2 $ 30).
+p1 5 proporción de éxitos en la muestra aleatoria de la población 1.
+p2 5 proporción de éxitos en la muestra aleatoria de la población 2.
+Si se cumplen todos los productos señalados, entonces la distribución de probabilidad de la diferencia entre proporciones (p1 2 p2) se puede aproximar, como ya se indicó, por medio de una
+distribución normal de probabilidad.
+La hipótesis indica que las dos muestras son independientes, por lo que puede estimarse su
+varianza como:
+(
+)
+(
+)
+s
+p
+p
+p
+p
+(
+)
+n
+p
+p
+n
+y su error estándar como:
+(
+)
+(
+)
+s
+p
+p
+p
+p
+(
+)
+n
+p
+p
+n
+Este método de estimación es una aproximación de una distribución binomial a una distribución
+normal, por lo que el estadístico que permite probar la diferencia entre dos proporciones se fundamenta en el estadístico Z de la distribución normal estandarizada, el cual se define como:
+(
+)
+(
+)
+(
+)
+(
+)
+Z
+p
+p
+P
+P
+p
+p
+n
+p
+p
+n
+donde:
+n1 5 tamaño de la muestra aleatoria simple de la población 1 (n1 $ 30).
+n2 5 tamaño de la muestra aleatoria simple de la población 2 (n2 $ 30).
+p1 5 proporción de éxitos en la muestra aleatoria de la población 1.
+p2 5 proporción de éxitos en la muestra aleatoria de la población 2.
+P1 5 proporción de éxitos en la población 1 (valor desconocido).
+P2 5 proporción de éxitos en la población 2 (valor desconocido).
+Pero como la hipótesis nula es H0: P1 5 P2 (lo que indica que las dos poblaciones tienen la misma
+proporción de éxitos), entonces el estimador de la diferencia entre proporciones (p) se puede escribir como un promedio ponderado en la forma siguiente:
+p
+n p
+n p
+n
+n
+Al sustituir este valor (p) en el error estándar del estadístico de prueba se obtiene el estadístico Z
+de la distribución normal estandarizada para esta prueba:

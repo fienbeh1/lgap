@@ -1,0 +1,34 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+una de 35. El requisito de una variación constante respecto de la recta de regresión se denomina homoscedasticidad.
+HOMOSCEDASTICIDAD La variación respecto de la ecuación de regresión es igual para todos
+los valores de las variables independientes.
+Para verificar la homoscedasticidad, los residuos se trazan contra los valores ajustados de Y.
+Ésta es la misma gráfica con la cual se evalúa la suposición de linealidad. (Vea la página 533.)
+Con base en el diagrama de puntos en esa captura de pantalla, es razonable concluir que esta
+suposición no se ha violado.
+Distribución de los residuos
+Para tener la seguridad de que las inferencias de las pruebas de hipótesis global e individual
+son válidas, se evalúa la distribución de los residuos. En un caso ideal, los residuos deberán
+seguir una distribución de probabilidad normal.
+Para evaluar esta suposición, los residuos se organizan en una distribución de frecuencias. A continuación se muestra el histograma en Minitab de los residuos del lado izquierdo
+para el ejemplo del costo de calefacción de una casa. Aunque es difícil demostrar que los residuos siguen una distribución normal sólo con 20 observaciones, parece que la suposición de
+normalidad es razonable.
+Minitab y Excel ofrecen otra gráfica que ayuda a evaluar la suposición de residuos con una
+distribución normal. Esta gráfica se denomina gráfica de probabilidad normal, y se encuentra a la derecha del histograma. Volveremos a describir esta gráfica en la sección 17-6, que
+comienza en la página 663. Básicamente, la gráfica de probabilidad normal confirma la suposición de residuos normalmente distribuidos si los puntos trazados están muy cerca de la recta
+trazada desde la izquierda inferior hasta la derecha superior de la gráfica.
+Histograma de los residuos
+Gráfica de probabilidad normal de los residuos
+(la respuesta es el costo)
+(la respuesta es el costo)
+Frecuencia
+Porcentaje
+Residuos
+Residuos
+En este caso, las dos gráficas confirman la suposición de que los residuos siguen la distribución de probabilidad normal. Por lo tanto, las inferencias que se hicieron con base en las hipótesis global e individual se confirman con los resultados de esta evaluación.
+Multicolinealidad
+La multicolinealidad existe cuando las variables independientes están correlacionadas. Las
+variables independientes correlacionadas dificultan las inferencias acerca de los coeficientes
+de regresión individuales y sus efectos individuales sobre la variable dependiente. En la prácOA7 Evaluar los efectos de
+las variables independientes
+correlacionadas.

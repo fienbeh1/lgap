@@ -1,0 +1,52 @@
+8. ¿Cuántos depósitos semestrales vencidos de $65 000 son necesarios para acumular $1 500 000? Suponga una tasa de interés del 5.5% semestral capitalizable
+continuamente.
+9. Seis depósitos bimestrales iguales de $20 000 cada uno se realizan al inicio de
+cada bimestre en una cuenta que paga el 12% capitalizable en forma continua.
+Posteriormente se harán dos retiros iguales de $x cada uno en los bimestres 9
+y 12. Si con el segundo retiro la cuenta queda en ceros, ¿cuál es el valor de esos
+retiros?
+10. Ana ha hecho depósitos semestrales vencidos de $10 000 durante 5 años, en un
+fondo de ahorro que paga una tasa de interés del 10.75% capitalizable en forma continua. ¿Cuánto deberá depositar semestralmente en los próximos 2 años
+para que el monto al final de 7 años sea de $500 000?
+7.3 Anualidades anticipadas
+Una anualidad anticipada es aquella en la cual los pagos se realizan al inicio del período de pago. Son ejemplos de anualidades anticipadas los pagos anuales (o primas)
+de un seguro de vida, la renta de una casa u oficina, algunos planes de crédito que estipulan que los pagos deben realizarse al comienzo de los períodos convenidos, etcétera.
+En esta sección se estudian las anualidades ciertas, simples, anticipadas e inmediatas. Recuerde que una anualidad es cierta cuando se conoce con anticipación las
+fechas de inicio y fin de la anualidad. La anualidad es simple cuando el período de
+capitalización coincide con el período de pago. La anualidad es inmediata cuando los
+pagos se inician en el mismo período en que la operación se formaliza.
+A las anualidades ciertas, simples, anticipadas e inmediatas se les conoce comúnmente con el nombre de anualidades anticipadas.
+Es una práctica común que en los problemas de anualidades anticipadas, al igual
+que en las vencidas, no se haga mención explícita del período de capitalización; se
+sobrentiende que la capitalización de los intereses coincide con el período de pago.
+La diferencia entre una anualidad ordinaria y una anticipada se puede ver gráficamente en los siguientes diagramas de tiempo.
+Diagrama de tiempo de una anualidad vencida
+A
+A
+A
+A
+A
+A
+n – 2
+n – 1
+n
+…
+Diagrama de tiempo de una anualidad anticipada
+A
+A
+A
+A
+A
+A
+n – 2
+n – 1
+n
+…
+Observe que la anualidad anticipada comienza con un pago y conclu ye un período
+después de que se haya cubierto el último pago. Por tal motivo, el n-ésimo pago gana
+intereses por un período debido a que fue depositado al inicio del último período.
+El siguiente ejemplo muestra el cálculo del monto o valor futuro de una anualidad
+anticipada.
+Se depositan $3000 al inicio de cada mes en un banco que paga el 2% mensual
+capitalizable en forma mensual. ¿Cuál será el valor futuro después de 6 depósitos?
+Anualidades vencidas, anticipadas y diferidas

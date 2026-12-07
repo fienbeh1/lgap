@@ -1,0 +1,46 @@
+Pruebas con dos muestras
+Encuentre el tamaño muestral para cada uno de los siguientes casos:
+a) Si el valor de x2 5 34.1696 y corta en el 2.5% de la cola superior de la distribución.
+EJEMPLO 19
+b) Si el valor de x2 5 3.9403 y corta en el 5% de la cola inferior de la distribución.
+a) Datos
+a 5 0.025
+Valor crítico de x2
+(20,0.025) 5 34.1696
+Incógnita n 5 g 1 1 5 20 1 1 5 21
+b) Datos
+a 5 5% 5 0.95 inferior
+Valor crítico de x2
+(10,0.95) 5 3.9403
+Incógnita n 5 g 1 1 5 10 1 1 5 11
+Encuentre los puntos porcentuales (a) bajo la cola inferior o superior de la distribución con 19
+grados de libertad, que están cortando los siguientes valores de x2:
+EJEMPLO 20
+a) Si el valor de x2 5 27.2036.
+b) Si el valor de x2 5 10.1170.
+c) Si el valor de x2 5 22.7178.
+d ) Si el valor de x2 5 6.84397.
+a) Datos
+n 5 20
+g 5 19
+Valor crítico de x2
+(19,?) 5 27.2036
+Incógnita a 5 10% 5 0.1 superior
+b) Datos
+n 5 20
+g 5 19
+Valor crítico de x2
+(19,?) 5 10.1170
+Incógnita a 5 5% 5 0.95 inferior
+c) Datos
+n 5 20
+g 5 19
+Valor crítico de x2
+(19,?) 5 22.7178
+Incógnita a 5 25% 5 0.250 superior
+d ) Datos
+n 5 20
+g 5 19
+Valor crítico de x2
+(19,?) 5 6.84397
+Incógnita a 5 5% 5 0.995 inferior

@@ -1,0 +1,45 @@
+34 Administración de proyectos
+EJEMPLO
+Objeto de la mejora. Proceso de administración de requisitos de software de la empresa Diseño
+de sistemas automatizados S.A. de C.V. (Disa).
+Esta organización es una microempresa de software cuya actividad económica fundamental gira
+en torno del desarrollo, implantación y mantenimiento de sistemas de compra, venta, inventarios,
+control escolar en colegios, procesamiento de encuestas, mapas y gráfi cos para aplicaciones científi cas.
+Tiene tres objetivos de negocio fundamentales:
+Mejorar la calidad de los productos fi nales de sus proyectos, especialmente el proyecto de
+creación de una aplicación típica de inventarios para microempresas importadoras, con seguimiento de los pedidos de entrada e interfaz para el paquete de contabilidad más usado
+en la región.
+Disminuir tiempos de desarrollo.
+Aumentar ganancias.
+•
+•
+•
+A. Organización
+Equipo de mejora
+Los principales participantes en el equipo de mejora fueron:
+Administrador del proyecto: consultor líder.
+Director general de la empresa.
+Gerente de Proyectos.
+•
+•
+•
+B. Documentación
+Para el modelado y especifi cación de los procesos actuales se eligieron los diagramas de fl ujo de
+actividades o fl ujogramas, y tablas con la siguiente estructura:
+Act.
+Descripción
+Responsable
+El cliente presenta su solicitud con los requerimientos generales del sistema.
+Se analiza la conveniencia de licitar o no (si es el caso) o
+de tomar el proyecto si Disa es la única considerada. Si no
+se toma, se comunica por escrito al cliente exponiendo las
+razones.
+Se realiza estudio de factibilidad técnica, económica y organizativa.
+Cliente
+Gerente
+de proyecto
+Gerente
+de proyecto
+……………..
+Gerente
+de proyecto

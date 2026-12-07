@@ -1,0 +1,47 @@
+6. Antonio posee una cuenta de ahorro con tarjeta de débito en un banco cuya
+fecha de corte es el día 25 de cada mes. A continuación se muestra el saldo anterior, los depósitos efectuados y los retiros realizados para el ciclo de corte del 26
+de julio al 25 de agosto.
+Si la tasa de interés para el mes es del 5% anual, obtenga el saldo promedio
+diario y el interés devengado en el mes.
+'FDIB
+%FQÓTJUPT	
+3FUJSPT	
+4BMEP	
+26 de julio
+30 de julio
+10 050
+10 de agosto
+16 de agosto
+21 de agosto
+7. Lorenzo recibe su sueldo mensual el día 10 de cada mes, el cual es depositado
+en una cuenta bancaria de nómina con tarjeta de débito. El movimiento de la
+cuenta para el ciclo de corte que va del 6 de febrero al 5 de marzo inclusive, se
+muestra a continuación. Si el saldo en la fecha de corte fue de $500, y el banco
+paga el 2.12% anual sobre el saldo promedio diario, calcule el interés ganado en
+el ciclo de corte.
+'FDIB
+0QFSBDJÓO
+$BOUJEBE	
+5 de febrero
+Fecha de corte
+10 de febrero
+Abono a la cuenta
+14 800
+12 de febrero
+Retiro en cajero automático
+20 de febrero
+Compra de ropa
+28 de febrero
+Pago de colegiatura
+2 de marzo
+Pago de medicinas
+2 de marzo
+Pago del Internet
+8. Si usted o algún miembro de su familia tiene una tarjeta de débito, consulte el
+estado de cuenta y localice:
+a) la tasa de interés,
+b) el saldo promedio diario y
+c) el interés ganado.
+Asimismo, calcule el número de días del periodo y el interés ganado. Verifique
+que el interés calculado es igual al mostrado en el estado de cuenta.
+Interés simple y descuento simple

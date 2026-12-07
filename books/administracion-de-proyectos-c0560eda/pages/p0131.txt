@@ -1,0 +1,43 @@
+Planifi cación del proyecto 107
+Uno de los equipos participantes, integrado por cinco alumnos de ingeniería electrónica, ha estado desarrollando, como parte de un curso llamado “Innovación y
+gestión de proyectos”, un prototipo de prótesis de mano en colaboración con una
+empresa trasnacional ubicada en la región. El grupo estudiantil cuenta con un asesor técnico de la universidad.
+En dicho curso se les ha sugerido a los alumnos que aborden su participación
+en la feria como un proyecto, al cual han denominado “Presentación de prótesis de
+mano M8b en feria estudiantil”.
+Analice el Enunciado del alcance elaborado por los alumnos y añada propuestas
+para:
+a) Organización inicial del proyecto
+b) Riesgos
+c) EDT inicial
+M8B EN FERIA ESTUDIANTIL
+<ALC, GHN, LMN>
+Control de cambios y versiones
+Versión
+Fecha
+Responsable
+Cambios
+1.0
+01/02/07
+ALC
+1. Justifi cación del proyecto
+Necesidad de mercado del producto “prótesis de mano M8b”, que abre posibilidades de emprender un
+negocio a partir de su fabricación.
+2. Metodología del proyecto
+Planear, ejecutar, revisar y actuar en ciclos iterativos e incrementales.
+3. Delimitación del proyecto
+Incluye todas las actividades requeridas para montar el stand en la feria, exponer durante todo un día y
+desmontar el stand.
+4. Productos a entregar
+• Stand
+• Prototipo del producto
+• Papelería y presentación del producto
+• Plan de negocio
+5. Criterios de éxito
+• Patrocinio de proveedores para mejorar el prototipo actual
+• Al menos tres citas con inversionistas interesados para discutir posible negocio
+6. Factores de éxito
+• Modelo de negocio bien precisado
+• Finanzas atractivas para posibles inversionistas
+• Prototipo concluido totalmente
+7. Matriz de fl exibilidad

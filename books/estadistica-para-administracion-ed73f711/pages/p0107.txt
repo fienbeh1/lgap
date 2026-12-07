@@ -1,0 +1,60 @@
+Medidas de tendencia central y de posición
+Cálculo de la mediana para datos agrupados en intervalos de clase
+Para realizar el análisis estadístico en ocasiones es necesario que el conjunto de datos esté agrupado en una tabla de distribución de frecuencias. El procedimiento de cálculo debe realizarse mediante una interpolación, que se lleva a cabo de la siguiente manera:
+1. El intervalo de clase que contiene a la mediana se ubica mediante el cálculo del cociente del
+número de datos en la tabla (n) entre 2, n/2.
+2. Se procede a encontrar el valor de las variables siguientes:
+Linf 5 límite real inferior del intervalo de clase que contiene la mediana.
+n 5 número total de datos en la tabla de frecuencias.
+Fac 5 frecuencia acumulada hasta el intervalo de clase que antecede al que contiene la
+mediana.
+fi 5 frecuencia absoluta del intervalo de clase que contiene a la mediana.
+ti 5 tamaño del intervalo de la clase que contiene la mediana.
+3. La mediana se calcula mediante la relación de interpolación siguiente:
+n
+F
+⎡
+⎤
+( )
+inf
+M
+L
+⎢
+⎢
+⎢
+⎥
+⎥
+⎥
+ac
+(2.12)
+f
+t
+e
+i
+i
+⎣
+⎦
+Encontrar el valor de la mediana de los ingresos por tiempo extra, de 20 trabajadores de una compañía manufacturera de celulares, en Ciudad Juárez, Chihuahua (cuadro 2.9).
+EJEMPLO 18
+C
+Cuadro 2.9
+Núm.
+Ingresos
+fi
+Fac
+7.5 – 12.5
+12.5 – 17.5
+17.5 – 22.5
+22.5 – 27.5
+27.5 – 32.5
+32.5 – 37.5
+37.5 – 42.5
+Total
+Se siguen los pasos descritos anteriormente:
+1. Se realiza el cálculo de la posición que divide en dos partes iguales la serie de datos y después
+se busca qué intervalo de clase la contiene y en este se ubica la mediana:
+n 5
+La mediana se ubica aproximadamente en la posición 10, se localiza en el cuatro intervalo de
+clase (22.5 2 27.5), después en la columna de frecuencia acumulada se busca la intersección
+de la fila correspondiente del tercer intervalo, que solo contiene hasta el dato ocho (posición),
+y el cuarto intervalo comprende en frecuencia acumulada hasta el dato 13 (posición).

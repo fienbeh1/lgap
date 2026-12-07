@@ -1,0 +1,100 @@
+CAPÍTULO 15 Oligopolio
+◆Juegos de oligopolio
+Los economistas equiparan al oligopolio con un juego
+y, para estudiar los mercados oligopólicos utilizan un
+conjunto de herramientas denominado teoría de juegos.
+La teoría de juegos es una herramienta para estudiar el
+comportamiento estratégico es decir, la conducta que
+toma en cuenta el comportamiento esperado de los
+demás y que reconoce la interdependencia mutua. La
+teoría de juegos fue desarrollada en 1937 por John von
+Neumann y fue ampliada por el propio Neumann y
+Oskar Morgenstern en 1944 (página 369). Hoy en día
+es uno de los principales campos de investigación de la
+economía.
+El objetivo de la teoría de juegos es comprender
+tanto el oligopolio como otras formas de rivalidad
+económica, política, social e incluso biológica, mediante
+un método de análisis diseñado específicamente para
+explicar los juegos de todo tipo, incluyendo los juegos
+de la vida diaria (vea la Charla con Drew Fudenberg en
+las páginas 370-372). Comenzaremos nuestro estudio
+de la teoría de juegos y su aplicación al comportamiento de las empresas con una consideración sobre los
+juegos que nos son familiares.
+¿Qué es un juego?
+¿Qué es un juego? A primera vista, esta pregunta parece un poco absurda. Después de todo, hay muchos
+juegos diferentes. Hay juegos de pelota y juegos de
+salón, juegos de azar y juegos de habilidad. Pero, ¿qué
+características hay en todas esas diferentes actividades
+que las identifican como juegos? ¿Qué tienen todas
+ellas en común? Responderemos estas preguntas analizando un juego llamado “el dilema de los prisioneros”.
+En este juego se reúnen las características esenciales de
+muchos juegos, entre ellos el oligopolio, y nos da una
+buena idea de cómo funciona la teoría de juegos y cómo
+es capaz de hacer predicciones.
+El dilema de los prisioneros
+Arturo y Roberto son capturados in fraganti mientras
+robaban un automóvil. En vista de que no podían alegar
+inocencia, fueron condenados a dos años de cárcel cada
+uno por este delito. Durante sus entrevistas con los dos
+prisioneros, el fiscal comienza a sospechar que, además,
+son responsables del robo de varios millones de dólares
+de un banco, realizado unos meses antes. Pero sólo es
+una sospecha. El fiscal no puede condenarlos por este
+delito mayor a menos que consiga hacerlos confesar.
+Pero, ¿cómo lograrlo? La respuesta es hacer que los
+prisioneros entren a un juego con las siguientes reglas.
+Todos los juegos comparten cuatro características:
+■Reglas.
+■Estrategias.
+■Recompensas.
+■Resultados.
+Reglas Cada uno de los prisioneros (jugadores) es
+colocado en una habitación independiente, de modo
+que no puedan comunicarse entre sí. A cada uno se le
+dice que es sospechoso de haber participado en el robo
+al banco y que
+Si ambos confiesan haber cometido este delito más
+grave,cada uno recibirá una sentencia de 3 años por
+ambos delitos.
+Si sólo uno confiesa,pero su cómplice no,el primero
+que lo haga recibirá una sentencia reducida de un año,
+mientras que su cómplice recibirá una sentencia de
+10 años.
+Estrategias En la teoría de juegos, las estrategias son
+todas las acciones posibles de cada uno de los jugadores.
+Arturo y Roberto pueden realizar, cada uno, dos
+posibles acciones:
+1. Confesar el robo al banco.
+2. Negar haber cometido el robo al banco.
+Debido a que hay dos jugadores y cada uno de ellos
+puede utilizar dos estrategias, existen cuatro resultados
+posibles:
+1. Que los dos confiesen.
+2. Que los dos nieguen el delito.
+3. Que Arturo confiese y Roberto lo niegue.
+4. Que Roberto confiese y Arturo lo niegue.
+Recompensas Cada prisionero puede determinar la
+recompensa que obtendrá en cada una de estas
+situaciones. Es posible tabular las cuatro recompensas
+posibles para cada prisionero mediante lo que se
+denomina matriz de recompensas para el juego. Una
+matriz de recompensas es una tabla que muestra las
+recompensas para cada acción posible de cada jugador,
+tomando en cuenta cada acción posible de cada uno de
+los demás jugadores.
+La tabla 15.1 muestra la matriz de recompensas de
+Arturo y Roberto. Los cuadros muestran las recompensas para cada prisionero: el triángulo rojo de cada
+cuadro representa las recompensas de Arturo y el
+triángulo azul las de Roberto. Si ambos prisioneros
+confiesan (cuadro superior izquierdo), cada uno obtiene una condena de 3 años de prisión. Si Roberto
+confiesa, pero Arturo niega su participación en el
+robo (cuadro superior derecho), Arturo obtiene una
+condena de 10 años de prisión y Roberto una sentencia de 1 año. Si Arturo confiesa y Roberto niega
+su participación (cuadro inferior izquierdo), Arturo
+obtiene una sentencia de 1 año y Roberto una de
+10 años. Por último, si ambos niegan haber robado
+el banco (cuadro inferior derecho), a ninguno se le
+puede sentenciar por ese delito, pero ambos deberán
+cumplir la sentencia de 2 años de prisión por el robo
+del automóvil.

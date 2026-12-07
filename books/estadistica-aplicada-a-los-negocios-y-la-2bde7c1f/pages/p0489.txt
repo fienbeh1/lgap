@@ -1,0 +1,38 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Solución
+Con base en la información de la tabla 13-1, la señora Bancer sospecha que hay una relación
+entre el número de llamadas de venta hechas en un mes y el número de copiadoras vendidas.
+Soni Jones vendió más copiadoras el mes anterior, y fue una de las tres representantes que
+hicieron 30 llamadas o más. Por otro lado, Susan Welch y Carlos Ramírez sólo hicieron 10 llamadas de ventas durante el mes anterior. La señora Welch, junto con otros dos, tuvo el número menor de copiadoras vendidas entre los representantes muestreados.
+La implicación es que el número de copiadoras vendidas se relaciona con el número de
+llamadas de ventas. Conforme aumenta el número de llamadas de venta, parece que el número de copiadoras vendidas también lo hace. De este modo, el número de llamadas de ventas
+se considera variable independiente, y el de copiadoras vendidas, variable dependiente.
+OA1 Definir los
+términos variable
+dependiente e
+independiente.
+La variable independiente proporciona la base para la estimación. Es la variable predictora. Por ejemplo, digamos que se desea predecir el número esperado de copiadoras que se venderán si un representante realiza 20 llamadas de ventas. Observe que elegimos este valor. La
+variable independiente no es un número aleatorio.
+La variable dependiente es la variable que se desea predecir o estimar. También puede ser
+descrita como el resultado de un valor conocido de la variable independiente. La variable
+dependiente es aleatoria, esto es, por cada valor dado a la variable independiente, existen
+muchos posibles resultados para la variable dependiente. En este ejemplo, note que cinco
+representantes de ventas hicieron 20 llamadas de ventas. El resultado de realizar esta cantidad
+de llamadas se traduce en tres valores distintos de variable dependiente.
+Es práctica común situar la variable dependiente (copiadoras vendidas) en el eje vertical o
+Y y la variable independiente (número de llamadas de ventas) en el eje horizontal o X. Para elaborar un diagrama de dispersión de la información de Copier Sales of America, inicie con el primer representante de ventas, Tom Keller, quien hizo 20 llamadas el mes anterior y vendió 30
+copiadoras, por lo cual X  20 y Y  30. Para trazar esta información, a partir del origen vaya
+por el eje horizontal hasta el valor X  20, después haga lo mismo en el eje vertical hasta Y 
+30 y marque un punto en la intersección. Continúe este proceso hasta que trace todos los
+datos pareados, como se muestra en la gráfica 13-1.
+Copiadoras vendidas
+Llamadas
+de ventas
+GRÁFICA 13-1 Diagrama de dispersión que representa las llamadas de ventas y las copiadoras
+vendidas
+El diagrama de dispersión muestra en forma gráfica que los representantes que hacen más
+llamadas tienden a vender más copiadoras. Es razonable que la señora Bancer, gerente nacional de ventas en Copier Sales of America, diga a sus vendedores que, entre más llamadas de
+ventas hagan, se espera que vendan más copiadoras. Observe que, aunque parece haber una
+relación positiva entre las dos variables, no todos los puntos se encuentran en una recta. En la
+siguiente sección se miden la fuerza y la dirección de esta relación entre dos variables, para
+determinar el coeficiente de correlación.

@@ -1,0 +1,63 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+a) ¿Cuál es la media del porcentaje de defectos? ¿Cuáles son los límites de control superior e
+inferior?
+b) ¿Hay algunas observaciones en la muestra que indiquen que el proceso está fuera de control?
+¿Cuáles números de muestra son?
+c) ¿Parece que hay alguna tendencia en el proceso? Es decir, ¿parece que el proceso mejora,
+empeora o permanece igual?
+10. Inter State Moving and Storage Company establece un diagrama de control para supervisar la proporción de mudanzas residenciales que generan quejas por escrito por tardanzas, o artículos perdidos o dañados. Se selecciona una muestra de 50 mudanzas de cada uno de los últimos 12
+meses. El número de quejas en cada muestra es 8, 7, 4, 8, 2, 7, 11, 6, 7, 6, 8 y 12.
+a) Diseñe un diagrama de porcentaje de defectos. Intercale la media del porcentaje de defectos
+en el rango LCS y LCI.
+b) Grafique la proporción de quejas por escrito en los últimos 12 meses.
+c) Interprete el diagrama. ¿Parece que el número de quejas está fuera de control en algún mes?
+11. Un fabricante de bicicletas selecciona al azar 10 cuadros cada día y los prueba para detectar algún
+defecto. El número de cuadros defectuosos que se determinó durante los últimos 14 días es 3, 2,
+1, 3, 2, 2, 8, 2, 0, 3, 5, 2, 0 y 4. Elabore el diagrama de control de este proceso y comente si está
+“bajo control”.
+12. Scott Paper, con el fin de probar su papel higiénico, somete 15 rollos a una prueba de resistencia
+en húmedo para ver si se rasga, y con qué frecuencia. Los siguientes son los números de defectos que se encontraron durante los últimos 15 días: 2, 3, 1, 2, 2, 1, 3, 2, 2, 1, 2, 2, 1, 0 y 0. Elabore
+el diagrama de control del proceso y comente si está “bajo control”.
+13. Sam’s Supermarkets prueba sus cajeros al examinar al azar los recibos impresos para detectar
+errores de exploración de precios. Los siguientes números corresponden a cada recibo del 27 de
+octubre: 0, 1, 1, 0, 0, 1, 1, 0, 1, 1, 0. Elabore el diagrama de control del proceso y comente si está
+“bajo control”.
+14. Dave Christi dirige una cadena de autolavado con sucursales en todo Chicago y le preocupa que
+algunos gerentes locales lavan gratis los automóviles de sus amigos, por lo que decide recopilar
+datos sobre el número de recibos de venta “anulados”. Por supuesto, algunos son legítimos. 3, 8,
+3, 4, 6, 5, 0, 1, 2, 4, ¿indicarían un número razonable de anulaciones en sus instalaciones? Elabore
+un diagrama de control del proceso y comente si está “bajo control”.
+19.8 Muestreo de aceptación
+Estadística en acción
+La sección anterior trató acerca de mantener la
+calidad del producto a medida que se fabrica. En
+muchas situaciones de negocios también interesa
+la calidad del producto terminado que se recibe.
+¿Qué tienen en común los siguientes casos?
+•
+Sims Software, Inc., es cliente de DVD International. La orden de compra normal es de
+100 000 DVD, empacados en lotes de 1 000.
+Todd Sims, el presidente, no espera que todos
+los DVD sean perfectos. En realidad, ha aceptado lotes de 1 000 hasta con 10% de defectos, y quiere desarrollar un plan para inspeccionar los lotes que le llegan, para estar seguro de que se cumple con el estándar de calidad. El propósito del procedimiento de inspección es separar los lotes aceptables de los
+inaceptables.
+• Zenith Electric compara tubos magnetrón de Bono Electronics para su nuevo horno de
+microondas. Los magnetrones se embarcan a Zenith en lotes de 10 000 unidades. Zenith
+permite que los lotes que recibe contengan hasta 5% de magnetrones defectuosos. Le
+gustaría elaborar un plan de muestreo para determinar los lotes que cumplen con el criterio y los que no lo hacen.
+A finales de la década de
+1980 se informó que una
+empresa canadiense ordenó algunas partes a una
+compañía japonesa con
+instrucciones de que no
+debería haber “más de
+tres partes defectuosas
+por millar”. Cuando las
+partes llegaron, había
+una nota que decía: “Sus
+tres partes defectuosas
+están envueltas por separado en el compartimento superior izquierdo del
+embarque”. Ha pasado
+mucho tiempo desde los
+días cuando “Hecho en
+Japón” significaba barato,
+mas no confiable.

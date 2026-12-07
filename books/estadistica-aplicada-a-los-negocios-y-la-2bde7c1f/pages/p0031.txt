@@ -1,0 +1,41 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+1.4 Tipos de estadística
+Por lo general, el estudio de la estadística se divide en dos categorías: la estadística descriptiva y la estadística inferencial.
+Estadística descriptiva
+Es la ciencia que “recoge, organiza, presenta, analiza… datos”. Esta parte de la estadística
+recibe el nombre de estadística descriptiva.
+OA2 Conocer las diferencias
+entre estadística descriptiva y
+estadística inferencial.
+ESTADÍSTICA DESCRIPTIVA Métodos para organizar, resumir y presentar datos de manera informativa.
+Por ejemplo, el gobierno de Estados Unidos informa que en 1960, la población de este
+país fue de 179 323 000 personas; en 1970, de 203 302 000; en 1980, de 226 542 000; en
+1990, de 248 709 000 y en 2000, de 265 000 000. Esta información representa una estadística descriptiva. Se trata de estadística descriptiva si calcula el crecimiento porcentual de una
+década a otra. Sin embargo, no sería de naturaleza descriptiva si utilizara estos datos para
+calcular la población de Estados Unidos en el año 2020 o el crecimiento porcentual de 2010
+a 2020. ¿Por qué? Dichas estadísticas no se están utilizando para hacer un resumen de poblaciones del pasado, sino para calcular poblaciones en el futuro. Los siguientes son ejemplos de
+estadística descriptiva.
+• Hay un total de casi 68 859 kilómetros de carreteras interestatales en Estados Unidos. El
+sistema interestatal representa apenas 1% del total de carreteras de la nación, aunque
+alberga a más de 20% del tránsito. La más larga es la autopista I-90, que va de Boston a
+Seattle, una distancia de 4 957.32 kilómetros. La más corta es la I-878, localizada en
+Nueva York, cuya longitud es de 1.12 kilómetros. Alaska no cuenta con carreteras interestatales; Texas posee la mayor cantidad de kilómetros interestatales, 3 232, y Nueva York
+tiene la mayoría de las rutas interestatales, 28 en total.
+• Una persona promedio gastó 103.00 dólares en mercancía alusiva a San Valentín el 14 de
+febrero de 2010. Esto representa un aumento de 0.50 dólares con respecto a 2009. Como
+en años anteriores, los hombres gastaron el doble que las mujeres en esa fecha. El hombre promedio gastó 135.35 dólares para impresionar a sus seres queridos, mientras que las
+mujeres sólo gastaron 72.28. Las mascotas también sienten amor: una persona promedio
+gastó 3.27 dólares en su amigo peludo, en comparación con los 2.17 del año anterior.
+Una masa de datos desorganizados —como el censo de población, los salarios semanales de miles de programadores de computadoras y las respuestas de 2 000 votantes registrados para elegir presidente de Estados Unidos— resulta de poca utilidad. No obstante, las técnicas de la estadística descriptiva permiten organizar esta clase de datos y darles significado.
+Los datos se ordenan en una distribución de frecuencia (en el capítulo 2 se estudia este procedimiento). Se emplean diversas clases de gráficas para describir datos; en el capítulo 4
+también se incluyen diversas formas básicas de gráficas.
+Las medidas específicas de localización central, como la media, describen el valor central
+de un grupo de datos numéricos. Para describir la proximidad de un conjunto de datos en
+torno al promedio se emplean diversas medidas estadísticas. Estas medidas de tendencia
+central y dispersión se estudian en el capítulo 3.
+Estadística inferencial
+El segundo tipo es la estadística inferencial, también denominada inferencia estadística. El
+principal interés que despierta esta disciplina se relaciona con encontrar algo relacionado con
+una población a partir de una muestra de ella. Por ejemplo, una encuesta reciente mostró que
+sólo 46% de los estudiantes del último grado de secundaria podían resolver problemas
+que incluyeran fracciones, decimales y porcentajes. Además, sólo 77% de los alumnos de último año de secundaria pudo sumar correctamente el costo de una ensalada, una hamburguesa, unas papas fritas y un refresco de cola, que figuraban en el menú de un restaurante. Ya

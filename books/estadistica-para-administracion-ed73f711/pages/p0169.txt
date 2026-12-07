@@ -1,0 +1,46 @@
+Asignación de probabilidades
+B: Seleccionar a una mujer.
+B 5 {M}
+El número de repeticiones del experimento es: n 5 20.
+Seleccionamos la primer pareja y le realizamos la pregunta, si responde primero el hombre,
+tenemos que: f (A) 5 1/20; seleccionamos la segunda pareja y si responde otra vez el hombre,
+f (A) 5 1/20 1 1/20; si en la tercera, responde primero la mujer, f (B) 5 1/20. Así se continúa
+hasta completar las 20 parejas, obteniendo como resultado final:
+f (A) 5 1/20 1 1/20 1 ... 1 5 11/20
+f (B) 5 1/20 1 1/20 1 ... 1 5 9/20
+Si se repite el experimento con las mismas 20 parejas, se encontrará que los resultados de
+f (A) y f (B) serán diferentes de los obtenidos con anterioridad. Esto se debe a que el número
+de repeticiones del experimento es muy pequeño; pero si consideramos un número muy grande, (por ejemplo, un millón o cien millones), entonces los resultados de f (A) y f (B) serán casi
+iguales.
+Si el número de repeticiones es muy grande que tiende al infinito, esto lleva a considerar
+que el resultado de f (A) será igual al resultado de f (B).
+Entonces si n tiende a infinito, se obtiene como resultado que:
+f (A) 5 f (B) 5 1/2
+Como los sucesos A y B son mutuamente excluyentes, la frecuencia relativa del suceso
+A o B es:
+ƒ (A x B) 5 ƒ (A) 1 ƒ (B)
+ƒ (A x B) 5 1/2 1 1/2
+ƒ (A x B) 5 1
+2. La compañía telefónica Anatel pone a la venta su paquete de llamadas ilimitadas locales y de
+larga distancia: para las llamadas internacionales y a teléfono celular, 40 minutos al mes, también ofrece el servicios de internet, los servicios digitales (identificador de llamadas, llamada en
+espera, etc.) y servicios de ayuda (servicio médico, servicio de grúa para automóvil, etc.). La
+compañía pondrá a la venta el paquete haciendo que sus vendedores hablen por teléfono a los
+probables clientes. Cada vez que hablen para ofrecer el paquete solo se tendrán dos posibles
+resultados: compra (c) o no compra (d).
+Los resultados posibles del experimento son dos.
+S 5 {Compra, no compra}
+N 5 2
+Sucesos
+A: El cliente compra el paquete.
+A 5 {c}
+B: El cliente no compra el paquete. B 5 {d}
+Número de repeticiones del experimento 5 750 llamadas.
+Se realiza la primer llamada y el cliente compra el paquete, es decir, f (A) 5 1/750; al realizar la segunda también compran el paquete, entonces f (A) 5 1/750 1 1/750; en la tercera no
+compran el paquete,  f (B) 5 1/750; se continúa así con el experimento hasta completar las 750
+llamadas, obteniendo el siguiente resultado final:
+f (A) 5 1/750 1 1/750 1 ... 1 5 300/750 5 0.4
+f (B) 5 1/750 1 1/750 1 ... 1 5 450/750 5 0.6
+En este caso se utilizó la frecuencia relativa como una estimación de probabilidad de que
+un cliente realice la compra del paquete. De los resultados anteriores se asigna una probabilidad de compra del paquete de 0.4 o 40% y una de no compra del paquete de 0.6 o 60%. Debe
+tenerse presente que estos resultados son experimentales, porque al repetir el experimento con
+el mismo número de llamadas (750) se observará que los resultados de f (A) y f (B) son diferentes de los obtenidos con anterioridad.

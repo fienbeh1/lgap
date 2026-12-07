@@ -1,0 +1,47 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+5.3 Enfoques para asignar probabilidades
+Conviene analizar dos perspectivas para asignar probabilidades: los enfoques objetivo y subjetivo. La probabilidad objetiva se subdivide en a) probabilidad clásica y b) probabilidad empírica.
+Probabilidad clásica
+La probabilidad clásica parte del supuesto de que los resultados de un experimento son
+igualmente posibles. De acuerdo con el punto de vista clásico, la probabilidad de un evento
+que se está llevando a cabo se calcula dividiendo el número de resultados favorables entre el
+número de posibles resultados:
+OA2 Identificar y aplicar el
+enfoque adecuado para
+asignar probabilidades.
+=
+(5-1)
+Número de resultados favorables
+Número total de posibles resultados
+Probabilidad
+de un evento
+Ejemplo
+Considere el experimento de lanzar un dado. ¿Cuál es la probabilidad del evento “cae un
+número par de puntos”?
+Solución
+Los posibles resultados son:
+Un punto
+Dos puntos
+Tres puntos
+Cuatro puntos
+Cinco puntos
+Seis puntos
+Hay tres resultados favorables (un dos, un cuatro y un seis) en el conjunto de seis resultados
+igualmente posibles. Por consiguiente,
+Número de resultados favorables
+Número total de posibles resultados
+d
+d
+ 3
+Probabilidad de un número par
+ .5
+El concepto de conjuntos mutuamente excluyentes se presentó en el estudio de las distribuciones de frecuencias en el capítulo 2. Recordemos que creamos clases de tal manera que un
+evento particular se incluyera en una sola de las clases y que no hubiera superposición entre
+ellas. Por lo tanto, sólo uno de varios eventos puede presentarse en cierto momento.
+MUTUAMENTE EXCLUYENTE El hecho de que un evento se presente significa que ninguno de
+los demás eventos puede ocurrir al mismo tiempo.
+La variable género da origen a resultados mutuamente excluyentes: hombre y mujer. Un
+empleado seleccionado al azar es hombre o mujer, pero no puede tener ambos géneros. Una
+pieza fabricada es aceptable o no lo es. La pieza no puede ser aceptable e inaceptable al
+mismo tiempo. En una muestra de piezas fabricadas, el evento de seleccionar una pieza no
+aceptable y el evento de seleccionar una pieza aceptable son mutuamente excluyentes.

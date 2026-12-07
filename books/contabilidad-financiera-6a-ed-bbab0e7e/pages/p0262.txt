@@ -1,0 +1,45 @@
+Elaboración de la conciliación bancaria
+• A partir del saldo de los registros contables de la empresa se llega al saldo del estado de cuenta.
+• Con base en el saldo del estado de cuenta se llega al saldo en libros.
+• Por conciliación cuadrada, en la que se parte de ambos saldos para llegar a un saldo conciliado.
+Existen dos etapas en la preparación de una conciliación bancaria para determinar el saldo correcto
+a fi n de mes:
+1. Determinar las diferencias en el estado del banco.
+2. Precisar las diferencias en el saldo en libros.
+Procedimiento para conciliar el saldo en bancos
+1. Se anota el saldo que aparece en el estado de cuenta del banco.
+2. Con los comprobantes de depósito se verifi ca si los depósitos realizados por la compañía concuerdan con aquellos que aparecen en el estado del banco. Los depósitos que no aparezcan en el estado
+del banco se denominan depósitos en tránsito . Los que están en tránsito se añaden al saldo fi nal y
+se obtiene un subtotal.
+3. Se identifi can en orden numérico los cheques girados que hayan sido pagados por el banco, de
+acuerdo con el estado de cuenta. Después se toman los talones de los cheques y se pone una contraseña en todos los que hayan sido cancelados (pagados). A los cheques emitidos y no pagados por
+el banco se les llama cheques pendientes . Se ordena cada cheque pendiente, se anota su número,
+importe, el monto total de cheques pendientes y se deduce del subtotal anterior. Siempre debe conservarse una relación completa de los cheques pendientes con fi nes de referencia y seguimiento.
+4. Después de completar los puntos 2 y 3 se revisa si existe algún error. Si el banco ha cometido
+alguno, se anota en el estado de conciliación. Se suma o resta el importe necesario para corregir
+el subtotal anterior. A este total se le conoce como saldo de banco conciliado . Se traza doble línea
+debajo del saldo del banco conciliado.
+Procedimiento para conciliar el saldo en libros
+1. Se anota el saldo, tal como aparece en los libros de la empresa.
+2. Se revisa si existen algunos cobros de documentos e intereses realizados por el banco. Se añade
+estos importes al saldo de efectivo en libros para obtener el subtotal.
+3. Se verifi ca si se han efectuado deducciones por:
+• Cargos por servicios bancarios.
+• Cargos por cobro de documentos.
+• Pagos de documentos e intereses.
+• Depósito de cheques SF recibidos de clientes.
+• Posteriormente se elabora una relación de todas las deducciones, con sus importes y se restan
+del subtotal anterior.
+4. Se comprueba si existen errores cometidos por la compañía al registrar las entradas y salidas de
+efectivo. Si se descubre algún error, se anota en el estado de conciliación. Se añade o deduce el
+importe necesario para rectifi car los registros.
+5. Se obtiene un total fi nal, tomando en cuenta las adiciones o deducciones hechas por el saldo que
+aparece en los libros. Este total se denomina saldo en libros conciliado y debe ser igual que el saldo
+bancario conciliado. Se traza una doble raya debajo del saldo en libros conciliado.
+Primero se anotan todas las adiciones y luego las deducciones en las secciones de los estados en que
+se concilia el saldo del banco y el saldo en libros. Se revisan y agrupan las adiciones y deducciones al
+saldo del banco de la conciliación bancaria. Después de terminar la conciliación bancaria, el saldo bancario y el saldo en libros conciliados deben ser iguales si se han seguido todos los pasos en forma correcta.
+Registro contable para actualizar el saldo en bancos
+Si en la conciliación bancaria se hicieron adiciones o deducciones al saldo, debe hacerse un asiento para
+registrarlas en libros. Después de anotar el ajuste en el diario y pasarlo al mayor, la cuenta de bancos
+presentará el saldo conciliado, que es el saldo correcto.

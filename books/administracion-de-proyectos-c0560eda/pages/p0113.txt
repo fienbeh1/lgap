@@ -1,0 +1,60 @@
+Planifi cación
+del proyecto
+Procesos relativos al alcance,
+tiempo y costo
+4.1 Administración del alcance
+Caso Desayuno: alcance
+Una vez que la pareja anfi triona aprueba el proyecto, la señora —administradora del proyecto— emprende su planifi cación. Después de revisar el recetario familiar, hacer las consultas pertinentes mediante entrevistas telefónicas a amigos y familiares, observar desayunos similares exitosos y refl exionar a detalle, comienza a redactar la Documentación de
+requisitos, que contiene dos tablas. Una incluye los requisitos de los productos y la otra
+los requisitos del proyecto. A continuación se muestran dos fragmentos de estas tablas.
+Documentación de requisitos
+ID
+FUENTE
+C01
+El plato principal será omelet de jamón.
+Pareja invitada
+Alta
+C02
+Los huevos no deben quedar muy cocidos.
+Paul Bocuse
+Alta
+C03
+Al menos debe incluirse una salsa roja.
+Pareja invitada
+Alta
+C04
+Los huevos no deben cocinarse muy batidos.
+Paul Bocuse
+Alta
+C05
+De preferencia, se deben incorporar productos orgánicos e integrales.
+Familiares de la pareja invitada
+Media
+C06
+El desayuno debe incluir café americano gourmet y agua natural.
+Otros desayunos exitosos
+Alta
+C07
+Se recomienda que el desayuno incluya leche fresca y fría.
+Otros desayunos exitosos
+Media
+M01
+La música ambiental será grabada, no en vivo.
+Pareja invitada
+Media
+M02
+Se elegirá música de jazz, de preferencia.
+Pareja invitada
+Media
+F01
+La mesa tendrá un arreglo de fl ores y fruta al centro.
+Amigos de la pareja invitada
+Media
+V01
+Las servilletas y el mantel deben ser de tela.
+Otros desayunos exitosos
+Media
+…
+…….
+……
+…….

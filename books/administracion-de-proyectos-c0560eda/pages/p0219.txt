@@ -1,0 +1,32 @@
+Planifi cación del proyecto 195
+Plásticos decorativos, S. A. de C. V.
+Proyecto: Selección e implantación de un software
+1. Políticas de calidad
+Los estándares y normas seleccionados para este proyecto (inciso 3) se tomarán sólo como modelos de referencia
+para orientar su desarrollo; la manera concreta de adaptarlos se dialogará con el cliente para llegar a un acuerdo al
+respecto. No se pretenderá cumplirlos a cabalidad.
+2. Objetivos de calidad
+Seleccionar e implantar un software para la empresa que cumpla con los requisitos especifi cados por los futuros usuarios dentro del presupuesto de inversión previsto, y en un plazo no mayor a un año.
+3. Listado de estándares o normas aplicables
+Especifi cación de requisitos: IEEE Std. 830 Recommended Practice for Software Requirements Specifi cations.
+Proceso de adquisición de software; IEEE Std. 1062 Recommended Practice for Software Acquisition.
+Verifi cación y validación de procesos y productos del proyecto: IEEE Std. 1012 Standard for Software.
+Verifi cation and Validation.
+Pruebas de aceptación del software: IEEE Std. 1464 Information Technology Software Packages-Quality Requirements and Testing.
+4. Métricas del proyecto
+% de cumplimiento de los requisitos defi nidos.
+Desarrollo del proyecto dentro de tiempo y presupuesto
+5. Programa de calidad
+Equipo de calidad
+El administrador del proyecto desarrollará las actividades de calidad.
+Las pruebas de aceptación las llevará a cabo el usuario del proceso correspondiente contra los requisitos establecidos. Contempla las acciones siguientes:
+Capacitación del equipo de trabajo en los estándares listados.
+Adaptación al proyecto de los estándares seleccionados de manera conjunta con el cliente; documentación del
+acuerdo.
+Revisiones periódicas de control —de aseguramiento y propiamente control de la calidad— durante las etapas del
+proyecto. Éstas deberán pasarse a la EDT para determinar con precisión cuándo se llevarán a cabo.
+Evaluación al fi nal del cumplimiento de los estándares listados.
+•
+•
+•
+•

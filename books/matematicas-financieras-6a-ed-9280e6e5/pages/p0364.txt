@@ -1,0 +1,57 @@
+El interés que se paga por el financiamiento es de:
+⎠
+⎟⎟
+=
+I
+(12 000)
+0.36
+(6)
+$2160
+■
+⎞
+⎛
+⎝
+⎜⎜
+=
+La Ley Federal de Protección al Consumidor prohíbe el uso del interés global en
+todas las operaciones a crédito. El artículo 69 de dicha ley dice textualmente:
+Los intereses se causarán exclusivamente sobre los saldos insolutos del crédito
+concedido y su pago no podrá ser exigido por adelantado, sino únicamente por
+períodos vencidos.
+Son dos las razones principales por las cuales se prohíbe el uso del interés global:
+r Es una regla injusta, ya que no bonifica intereses por los abonos efectuados.
+r La tasa de interés en realidad es superior a la tasa mencionada. Para demostrarlo
+se utiliza el ejemplo 8.1.
+En el ejemplo, cada pago mensual de $2360 se divide en dos partes: $2000 para
+pagar la sexta parte del capital (el cual se obtiene al dividir $12 000 entre 6 meses) y
+$360 para el pago de los intereses devengados en el mes. Cada mes, después de realizado un pago, la deuda se reduce en $2000, pero el deudor sigue pagando los mismos
+intereses; esto hace que la tasa de interés no sea en realidad del 36%, sino que aumente cada mes. Por ejemplo, después de pagar 3 abonos, el capital de la deuda o capital
+amortizado se reduce en $6000, quedan $6000 de saldo y, sin embargo, el interés pagado sigue siendo de $360; por lo tanto, la tasa de interés aplicable para el cuarto mes es:
+=
+×
+×
+=
+i
+(6000)(1mes)
+72%anual
+Al momento del último pago, el deudor sigue pagando un interés de $360 sobre una
+deuda de $2000. La tasa de interés realmente aplicada es:
+=
+×
+×
+=
+i
+(2000)(1mes)
+216%anual
+Sólo en el primer mes se aplicó realmente la tasa de interés del 36% anual.
+Ejercicio 8.1
+1. El anuncio de una agencia automotriz publicado en un periódico local
+menciona que se puede comprar un automóvil nuevo pagando un enganche del 30%, y el resto, en 36 mensualidades con el 1.0% mensual de interés global. Si el automóvil cuesta $243 000 de contado, calcule:
+a) el abono mensual,
+b) el interés total que se paga por el financiamiento,
+c) la cantidad total que se paga por el automóvil al comprarlo a crédito y
+d) la tasa de interés anual realmente cobrada en los meses 10 y 20.
+2. En una tienda se vende un reloj de pulsera en $16 750, precio de contado.
+A crédito se requiere un pago inicial de $2010. Si se cobra una tasa de interés simple global del 20% anual y la deuda se liquida mediante 12 pagos
+quincenales, calcule:
+Amortización y fondos de amortización

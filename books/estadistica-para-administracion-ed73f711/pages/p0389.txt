@@ -1,0 +1,12 @@
+Solución del modelo de regresión lineal con Excel
+Solución del modelo de regresión lineal con Excel
+Para mostrar una solución del modelo de regresión lineal con la hoja electrónica de Excel (versión
+2010) se retoman los datos del ejemplo anterior y se capturan en una hoja electrónica los datos de
+las variables X y Y (figura 9.13).
+F   Figura 9.13  Datos de las variables X y Y.
+Con los datos capturados en Excel, determine mediante un diagrama de dispersión si existe o
+no una relación lineal entre las variables.
+Para construir el diagrama de dispersión, seleccione los datos de X y Y.
+Posteriormente, en el menú Insertar seleccione el submenú de Gráficos, y en él escoja la gráfica
+Dispersión solo con marcadores (figura 9.14).
+F   Figura 9.14  Selección del menú Dispersión solo con marcadores.

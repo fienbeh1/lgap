@@ -1,0 +1,77 @@
+Respuestas a las autoevaluaciones
+Comandos de software
+2. Los comandos de Minitab para la prueba t de una muestra
+de la página 353 son los siguientes:
+1. Los comandos de Minitab para el histograma y la estadística descriptiva de la página 349 son los siguientes:
+a)
+Escriba los datos de la muestra en la columna C1 y
+denomine Length a la variable.
+b)
+En la barra de menú, seleccione Stat, Basic Statistics,
+1-Simple t y presione Enter.
+c)
+Seleccione Length como variable, elija Test mean,
+introduzca el número 43 y haga clic en OK.
+a)
+Escriba las 26 observaciones de la muestra en la columna C1 y nombre Cost a la variable.
+b)
+En la barra de menú, seleccione Stat, Basic Statistics y
+Graphical Summary. En el cuadro de diálogo, seleccione Cost como variable y haga clic en OK.
+Capítulo 10
+Respuestas a las autoevaluaciones
+1n
+H0:  
+ 305; H1:  7 305.
+10-3 a)
+H0:   16.0; H1:   16.0
+10-1 a)
+b) .05
+b) gl  n 1  20 1  19
+La regla de decisión consiste en rechazar
+H0 si t 
+ 1.729.
+z  X 
+0.15150
+ 0.0170
+c)
+d) Se rechaza H0 si z  1.96 o z 
+ 1.96
+z  16.017 16.0
+0.0212  0.80
+e)
+Región
+de rechazo
+No se
+rechaza H0
+f ) No se rechaza H0.
+g) No es posible concluir que la cantidad media gastada
+α  .05
+sea distinta a 16 onzas.
+10-2 a)
+b) Se rechaza H0 si z 
+ 1.65
+0.15150
+ .0400
+1.729
+t
+Valor
+crítico
+H0:  
+ 16.0; H1:  7 16.0
+s1n  311 305
+12120
+ 2.236
+z  16.040 16.0
+.0212  1.89
+c)
+t  X 
+c)
+d) Se rechaza H0.
+e) La cantidad media gastada es superior a 16.0 onzas.
+f ) Valor p  0.5000 – 0.4706  0.0294. El valor p es
+Se rechaza H0 porque 2.236 
+ 1.729. La modificación
+incrementa la vida media de las baterías a más de 305
+días.
+menor que  (0.05), así que se rechaza H0. Es la
+misma conclusión que en la parte d).

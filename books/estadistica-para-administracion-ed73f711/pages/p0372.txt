@@ -1,0 +1,17 @@
+Capítulo 8 Pruebas de hipótesis
+30. a) n = γ + 1 = 19 + 1 = 20
+b) n = γ + 1 = 14 + 1 = 15
+c) n = γ + 1 = 29 + 1 = 30
+d) n = γ + 1 = 21 + 1 = 22
+31. a) α = 0.1 superior
+b) α = 0.05 superior
+c) α = 0.010superior
+d) α = 5% =0.95 inferior
+32. χ² = 32.625, se acepta H₀. Por lo queno existe un incremento significativo en la variabilidad
+de las producciones por hora, con una α = 0.05.
+33. χ² = 12.54, se acepta H0. Por lo que no existe un incremento significativo en la variabilidad de
+la llegada de los autobuses, con α = 0.1.
+34. χ² = 11.025, se acepta H0. Por lo que no existe un incremento significativo en la variabilidad
+a la resistencia, con una α = 0.01.
+35. χ² = 41.667, se acepta H0. Por lo que no existe un incremento significativo en la variabilidad
+a la estatura, con una α= 0.05.

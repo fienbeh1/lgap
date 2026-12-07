@@ -1,0 +1,85 @@
+CAPÍTULO 4 Elasticidad
+equivale a 5.1 por ciento de 19.50 dólares. El cambio
+de 2 pizzas en la cantidad es igual a 18.2 por ciento de
+11 pizzas, la cantidad original. Si utilizamos estas cifras,
+la elasticidad precio de la demanda es igual a 18.2
+entre 5.1, es decir, 3.6.
+Al usar los porcentajes del precio promedio y de la
+cantidad promedio, obtenemos el mismo valor para
+la elasticidad sin importar si el precio baja de 20.50
+a 19.50 dólares, o sube de 19.50 a 20.50 dólares.
+Porcentajes y proporciones La elasticidad es la razón
+matemática de dos cambios porcentuales. Así que, cuando dividimos un cambio porcentual entre otro, las
+centenas desaparecen. Un cambio porcentual es un
+cambio proporcional multiplicado por 100. El cambio
+proporcional en el precio es ΔP/Pprom, y el cambio proporcional en la cantidad demandada es ΔQ/Qprom. Por lo
+tanto, si dividimos ΔQ/Qprom entre ΔP/Pprom obtenemos
+la misma respuesta que la resultante de dividir los
+cambios porcentuales.
+Una medida carente de unidades Ahora que sabe cómo
+calcular la elasticidad precio de la demanda, puede ver por
+qué es una medida carente de unidades. La elasticidad es
+una medida sin unidades porque el cambio porcentual
+de cada variable es independiente de las unidades en que
+se mide dicha variable. Además, la razón matemática
+de los dos porcentajes es un número sin unidades.
+Signo negativo y elasticidad Cuando el precio de un
+bien sube, la cantidad demandada disminuye a lo largo de
+la curva de demanda. Debido a que un cambio positivo
+en el precio provoca un cambio negativo en la cantidad
+demandada, la elasticidad precio de la demanda es un
+FIGURA 4.3
+Demanda elástica e inelástica
+Precio
+Precio
+D1
+número negativo. No obstante, es la magnitud, o el
+valor absoluto, de la elasticidad precio de la demanda
+lo que nos indica qué tan sensible (tan elástica) es la
+cantidad demandada. Para comparar elasticidades precio
+de la demanda utilizamos la magnitud de la elasticidad
+e ignoramos el signo negativo.
+Demanda elástica e inelástica
+La figura 4.3 muestra tres curvas de demanda que cubren
+toda la variedad de posibles elasticidades de la demanda.
+En la gráfica (a) de la figura, la cantidad demandada es
+constante sin importar el precio. Si la cantidad demandada permanece constante cuando el precio cambia, la
+elasticidad precio de la demanda es igual a cero y se dice
+que el bien tiene una demanda perfectamente inelástica.
+Un bien cuya elasticidad precio de la demanda es muy
+baja (quizá cero en algún intervalo de precios) es la insulina. La insulina tiene tal importancia para algunos
+diabéticos que un aumento o disminución en su precio
+no provoca cambios en la cantidad que compran.
+Si el cambio porcentual en la cantidad demandada
+es igual al cambio porcentual en el precio, la elasticidad
+precio es igual a 1 y se dice que el bien tiene una demanda con elasticidad unitaria. La demanda en la gráfica (b)
+de la figura 4.3 es un ejemplo de este tipo de demanda.
+Entre los casos que se muestran en las gráficas (a) y (b)
+de la figura 4.3, se encuentra el caso general en que el
+cambio porcentual en la cantidad demandada es menor
+que el cambio porcentual en el precio. En este caso,
+la elasticidad precio de la demanda se ubica entre cero
+y 1 y se dice que el bien tiene una demanda inelástica.
+Los alimentos y la vivienda son ejemplos de bienes
+con demanda inelástica.
+Precio
+Elasticidad = 0
+Elasticidad = 1
+Elasticidad = `
+D3
+D2
+Cantidad
+Cantidad
+Cantidad
+(a) Demanda perfectamente inelástica
+(b) Demanda con elasticidad unitaria
+(c) Demanda perfectamente elástica
+Todas las demandas ilustradas aquí muestran una elasticidad
+constante. La curva de demanda de la gráfica (a) ilustra
+la demanda para un bien cuya elasticidad de demanda
+es igual a cero. La curva de demanda de la gráfica (b)
+muestra la demanda para un bien con una elasticidad
+unitaria de la demanda, y la curva de demanda de la
+gráfica (c) ilustra la demanda para un bien con una
+elasticidad infinita de la demanda.
+animación

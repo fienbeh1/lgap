@@ -1,0 +1,51 @@
+Ejercicios del capítulo
+C. La probabilidad de un éxito es la misma de un ensayo al siguiente.
+D. Cada ensayo es independiente.
+E. Una probabilidad binomial se determina de la siguiente manera:
+P(x)  nCx x(1  )nx
+F. La media se calcula de la siguiente manera:
+  n
+G. La varianza es
+2  n(1  )
+V. La distribución hipergeométrica posee las siguientes características:
+(6-3)
+(6-4)
+(6-5)
+A. Sólo hay dos posibles resultados.
+B. La probabilidad de un éxito no es la misma en cada ensayo.
+C. La distribución es resultado de contar el número de éxitos en una cantidad fija de ensayos.
+D. Se le utiliza cuando se toman muestras sin reemplazo de una población finita.
+E. Una probabilidad hipergeométrica se calcula a partir de la siguiente ecuación:
+(SCx)(NSCnx)
+P(x) 
+(6-6)
+(NCn)
+VI. La distribución de Poisson posee las siguientes características:
+A. Describe el número de veces que se presenta un evento en un intervalo específico.
+B. La probabilidad de un “éxito” es proporcional a la longitud del intervalo.
+C. Los intervalos que no se superponen son independientes.
+D. Es una forma restrictiva de la distribución binomial, en la que n es grande y  pequeña.
+E. La probabilidad de Poisson se determina a partir de la siguiente ecuación:
+P(x)  xe
+x!
+F. La media y la varianza son:
+  n
+2  n
+Ejercicios del capítulo
+(6-7)
+(6-8)
+37. ¿Cuál es la diferencia entre una variable aleatoria y una distribución de probabilidad?
+38. En cada uno de los siguientes enunciados, indique si la variable aleatoria es discreta o continua.
+a) El tiempo de espera para un corte de cabello.
+b) El número de automóviles que rebasa un corredor cada mañana.
+c) El número de hits de un equipo femenil de softbol de preparatoria.
+d ) El número de pacientes atendidos en el South Strand Medical Center entre las seis y diez de la
+noche, cada noche.
+e) La distancia que recorrió en su automóvil con el último tanque de gasolina.
+f) El número de clientes del Wendy’s de Oak Street que utilizaron las instalaciones.
+g) La distancia entre Gainesville, Florida, y todas las ciudades de Florida con una población de por
+lo menos 50 000 habitantes.
+39. Una inversión producirá $1 000, $2 000 y $5 000 a fin de año. Las probabilidades de estos valores son de 0.25, 0.60 y 0.15, respectivamente. Determine la media y la varianza del valor de la
+inversión.
+40. El gerente de personal de Cumberland Pig Iron Company estudia el número de accidentes laborales en un mes y elaboró la siguiente distribución de probabilidad. Calcule la media, la varianza y la
+desviación estándar del número de accidentes en un mes.

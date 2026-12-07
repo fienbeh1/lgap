@@ -1,0 +1,27 @@
+&QƥB@R
+Encabezado. Este contiene el número, el título y la nota de encabezado de una gráfica (los dos
+últimos por lo regular se colocan en la parte superior de la gráfica). El número de la gráfica la
+ubica dentro de una serie de gráficas; el título indica de manera breve el origen de los datos y sus
+características; y la nota del encabezado muestra, la forma específica de clasificar los datos.
+Cuerpo. Parte principal de la gráfica en donde se encuentran los datos y las partes que lo identifican, como son: la unidad de medida de los datos, la escala, los números de la escala, el eje horizontal, el eje vertical y la malla.
+Título. Es una barra en la que se utilizan palabras para identificar a la gráfica (Título: “Ingresos Nacionales de México”).
+Eje horizontal y vertical. Son las líneas que delimitan a la malla, y sobre estas se anotan los
+números de la escala.
+Escala. Esta especifica el nombre de las unidades de esta y los números identifican las unidades
+(las magnitudes) de la escala.
+Malla. Es el área donde se traza la gráfica y está limitada al lado derecho por el eje de las ordenadas y abajo por el eje de las abscisas.
+Notas de pie y fuente. Estas se colocan en el pie del cuerpo de la gráfica.
+Obsérvese aquí que varios de los elementos básicos que se usan para elaborar un cuadro estadístico (número de cuadro, título, fuente, etc.) son aplicables también en la elaboración de gráficas.
+Un ejemplo de una gráfica elaborada en Excel se muestra en la figura 1.11.
+F
+Figura 1.11 Gráfica de calificaciones de 27 estudiantes del examen
+propedéutico para la materia de Administración.
+Histogramas de frecuencias
+El histograma de frecuencias es un gráfico de rectángulos que tiene su base en el eje de las abscisas
+(eje horizontal o eje de las x). Los rectángulos del gráfico tienen la misma anchura cuando se representa el comportamiento de una variable cuantitativa (discreta o continua). La altura de los
+rectángulos se ubica en el eje de la ordenadas (eje vertical o de las y). La altura le corresponde a
+las frecuencias de los intervalos de clases, y el área de los rectángulos así formados es proporcional
+a las frecuencias de las clases.
+Los histogramas de frecuencias pueden construirse con frecuencias absolutas, frecuencias acumuladas y frecuencias relativas. Este último histograma recibe el nombre de histograma de frecuencias relativas, histograma de porcentajes o histograma de proporciones, según sea el caso.
+En los histogramas de frecuencia absoluta y frecuencia acumulada (figuras 1.12 y 1.13), se
+construyen considerando en el eje de las abscisas a los intervalos de clase, y en el eje de las ordenadas a la frecuencia absoluta o acumulada, respectivamente.

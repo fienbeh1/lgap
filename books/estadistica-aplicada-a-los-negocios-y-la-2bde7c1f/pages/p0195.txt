@@ -1,0 +1,77 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Probabilidad conjunta
+Probabilidad condicional
+Probabilidad a priori
+B1 = Defectuoso
+P (A1 y B1)
+= P (A1) P (B1| A1)
+= (.30) (.03)
+= .009
+P (B1| A1) = .03
+B2 = En buen estado
+P (A1 y B2)
+= P (A1) P (B2|A1)
+= (.30) (.97)
+= .291
+P (B2| A1) = .97
+A1 = Hall
+P (A1) = .30
+B1 = Defectuoso
+P (A2 y B1)
+= P (A2) P (B1|A2)
+= (.20) (.05)
+= .010
+P (B1| A2) = .05
+A2 = Schuller
+P (A2) = .20
+B2 = En buen estado
+P (A2 y B2)
+= P (A2) P (B2|A2)
+= (.20) (.95)
+= .190
+P (B2| A2) = .95
+B1 = Defectuoso
+P (A3 y B1)
+= P (A3) P (B1|A3)
+= (.50) (.04)
+= .020
+A3 = Crawford
+P (B1| A3) = .04
+P (A3) = .50
+B2 = En buen estado
+P (A3 y B2)
+= P (A3) P (B2|A3)
+= (.50) (.96)
+= .480
+P (B2| A3) = .96
+Total 1.000
+GRÁFICA 5-3 Diagrama de árbol del problema de la fabricación de reproductores de DVD
+La probabilidad de que el chip LS-24 defectuoso provenga de Schuller Sales puede determinarse formalmente mediante el teorema de Bayes. Calcule
+en la que A2 se refiere
+a Schuller Sales y B1 al hecho de que el chip LS-24 estaba defectuoso:
+P(A2 ƒ B1),
+P(A2 ƒ B1) 
+P(A2)P(B1 ƒ A2)
+P(A1)P(B1 ƒ A1)  P(A2)P(B1 ƒ A2)  P(A3)(B1 ƒ A3)
+
+(.20)(.05)
+(.30)(.03)  (.20)(.05)  (.50)(.04)  .010
+.039  .2564
+Es el mismo resultado que se obtuvo en la gráfica 5-3 y en la tabla de probabilidad condicional.
+Autoevaluación 5-9
+Considere el ejemplo anterior junto con la solución.
+a)
+Diseñe una fórmula para determinar la probabilidad de que la pieza seleccionada provenga de
+Crawford Components, dado que se trataba de un chip en buenas condiciones.
+b)
+Calcule la probabilidad con el teorema de Bayes.
+Ejercicios
+33. P(A1)  .60, P(A2)  .40, P(B1|A1)  .05 y
+Aplique el teorema de Bayes para deterP(B1 @ A2)  .10.
+minar
+34.
+P(A3)  .40, P(B1|A1)  .25, P(B1|A2)  .05 y
+Aplique el teoP(A1 @ B1).
+P(B1 @ A3)  .10.
+P(A1)  .20, P(A2)  .40,
+rema de Bayes para determinar P(A3 @ B1).

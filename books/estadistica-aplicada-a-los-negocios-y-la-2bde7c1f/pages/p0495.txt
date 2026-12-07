@@ -1,0 +1,41 @@
+CAPÍTULO 13 Regresión lineal y correlación
+En el caso de estos datos, r  0.262. Para evaluar la relación entre la edad del comprador
+y la ganancia que genera la venta de un auto:
+1.
+La relación es positiva o directa. ¿Por qué? Porque el signo del coeficiente de correlación
+es positivo. Esto confirma que a medida que aumenta la edad del comprador, se eleva
+también la ganancia que genera la venta del vehículo.
+2.
+La relación entre ambas variables es débil. En el caso de una relación positiva, los valores
+del coeficiente de correlación cercanos a uno indica relaciones más fuertes. En este caso,
+r  0.262. Es más cercana a cero, y se observa que la relación no es muy fuerte.
+No se recomienda que Applewood utilice esta información como parte de una campaña
+de publicidad para atraer a compradores mayores que dejen mayores ganancias.
+Autoevaluación 13-1
+Haverty’s Furniture es un negocio familiar que vende a clientes minoristas en el área de Chicago
+desde hace muchos años. Tanto en radio como en televisión e internet, la compañía destaca sus
+precios bajos y fáciles términos de crédito. El propietario desea analizar la relación entre las ventas
+y la suma de dinero que gastó en publicidad. A continuación se presenta la información de las ventas y de los gastos publicitarios durante los últimos cuatro meses.
+Gastos publicitarios
+Ingresos por ventas
+Mes
+(en millones de dólares)
+(en millones de dólares)
+Julio
+Agosto
+Septiembre
+Octubre
+a)
+El propietario desea pronosticar las ventas con base en los gastos publicitarios. ¿Cuál es la variable dependiente? ¿Cuál es la variable independiente?
+b)
+Trace un diagrama de dispersión.
+c)
+Determine el coeficiente de correlación.
+d)
+Interprete la fuerza del coeficiente de correlación.
+Ejercicios
+1.
+Las siguientes observaciones muestrales se seleccionaron de manera aleatoria.
+X
+y
+Determine el coeficiente de correlación e interprete la relación entre X y Y.

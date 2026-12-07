@@ -1,0 +1,55 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Ejercicios
+15. Recuerde el ejercicio 9 del capítulo 14 y la ecuación de regresión para predecir el desempeño en
+el trabajo. Vea la página 544.
+a) Trace los residuos en el orden en el cual se presentan los datos.
+b) Pruebe por autocorrelación con un nivel de significancia de 0.05.
+16. Considere los datos del ejercicio 10 del capítulo 14 y la ecuación de regresión para predecir las
+comisiones ganadas. Vea la página 545.
+a) Trace los residuos en el orden en el cual se presentan los datos.
+b) Pruebe la autocorrelación con un nivel de significancia de 0.01.
+Resumen del capítulo
+I. Una serie de tiempo es un conjunto de datos durante un periodo.
+A. La tendencia es la dirección de largo plazo de la serie de tiempo.
+B. El componente cíclico es la fluctuación por arriba y por debajo de la recta de tendencia de largo
+plazo durante un periodo mayor.
+C. La variación estacional es el patrón en una serie de tiempo en un año. Estos patrones tienden a
+repetirse año tras año en la mayoría de los negocios.
+D. La variación irregular se divide en dos componentes.
+1. Las variaciones episódicas son impredecibles, pero en general se pueden identificar. Un
+ejemplo es una inundación.
+2. Las variaciones residuales son de naturaleza aleatoria.
+II. Un promedio móvil se utiliza para suavizar la tendencia en una serie de tiempo.
+III. La ecuación de la tendencia lineal es
+donde a es la intersección con el eje Y, b es la
+pendiente de la recta y t es el tiempo codificado.
+A. La ecuación de la tendencia se determina mediante el principio de los mínimos cuadrados.
+B. Si la tendencia no es lineal, sino más bien los incrementos tienden a ser un porcentaje constanYˆ  a  bt,
+te, los valores Y se convierten en logaritmos y con éstos se determina la ecuación de mínimos
+cuadrados.
+IV. Se puede estimar un factor estacional con el método de la razón con el promedio móvil.
+A. El procedimiento de seis pasos produce el índice estacional de cada periodo.
+1. En general, los factores estacionales se calculan por mes o trimestre.
+2. El factor estacional se utiliza para ajustar las proyecciones, tomando en cuenta los efectos
+de la temporada.
+V. El estadístico de Durbin-Watson (16-4) se utiliza para probar si hay autocorrelación.
+n
+(et  et1)2
+a
+t2
+d 
+(16-4)
+n
+(et)2
+a
+t1
+Ejercicios del capítulo
+17. Consulte el siguiente diagrama.
+20 000
+18 000
+16 000
+Producción
+14 000
+12 000
+10 000
+0 1990

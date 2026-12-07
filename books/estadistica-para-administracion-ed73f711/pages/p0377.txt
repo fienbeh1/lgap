@@ -1,0 +1,17 @@
+Ejemplos de diagramas de dispersión
+C
+Cuadro 9.3 Número de personas con obesidad y número de
+artículos defectuosos
+Número de trabajadores con obesidad
+Artículos defectuosos
+Número de artículos defectuosos
+Número de personas con obesidad
+F Figura 9.3 Relación inexistente entre las variables número de trabajadores con obesidad y número de artículos defectuosos.
+d) Curvilínea directa.
+Al analizar cuidadosamente los datos de la variable años de servicio (X ) y puntuación de
+eficiencia (Y ) en el cuadro 9.4, y graficar los puntos (x, y), se observa un patrón de comportamiento de una línea curvilínea directa. Para observar el comportamiento, trace sobre un papel
+transparente esta línea.
+C
+Cuadro 9.4 Número de años de servicio y puntuación de eficiencia
+X (Años de servicio)
+Y (Puntuación de eficiencia)

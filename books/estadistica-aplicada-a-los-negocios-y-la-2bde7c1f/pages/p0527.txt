@@ -1,0 +1,85 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Persona
+Meses con el equipo Horas de uso
+Persona Meses con el equipo Horas de uso
+Rupple
+Massa
+Hall
+Sass
+Bennett
+Karl
+Longnecker
+Malrooney
+Phillips
+Veights
+a) Trace la información en un diagrama de dispersión. Suponga que las horas de uso son la variable dependiente. Comente la gráfica.
+b) Determine el coeficiente de correlación. Interprete el resultado.
+c) Con un nivel de significancia de 0.01, ¿existe una asociación negativa entre las variables?
+46. La siguiente ecuación de regresión se calculó a partir de una muestra de 20 observaciones:
+Yˆ  15  5X
+el resultado para SSE fue 100, y para SS Total, 400.
+a) Determine el error estándar de estimación.
+b) Encuentre el coeficiente de determinación.
+c) Determine el coeficiente de correlación. (Precaución: ¡cuidado con el signo!)
+47. Los planeadores urbanos piensan que las ciudades más grandes están pobladas por residentes
+de más edad. Para investigar la relación, colectaron datos sobre la población y la edad media en
+10 grandes ciudades.
+Población
+Ciudad
+(en millones)
+Edad media
+Chicago, IL
+2.833
+31.5
+Dallas, TX
+1.233
+30.5
+Houston, TX
+2.144
+30.9
+Los Ángeles, CA
+3.849
+31.6
+Nueva York, NY
+8.214
+34.2
+Philadelphia, PA
+1.448
+34.2
+Phoenix, AZ
+1.513
+30.7
+San Antonio, TX
+1.297
+31.7
+San Diego, CA
+1.257
+32.5
+San José, CA
+0.930
+32.6
+a) Trace estos datos en un diagrama de dispersión, con la edad media como la variable dependiente.
+b) Encuentre el coeficiente de correlación.
+c) Se realizó un análisis de regresión, y la ecuación de regresión resultante es Edad media  31.4
+ 0.272 Población. Interprete el significado de la pendiente.
+d) Estime la edad media en una ciudad de 2.5 millones de habitantes.
+e) La siguiente es una fracción de la captura de pantalla del software de la regresión. ¿Qué le dice
+esto?
+Predictor
+Coef
+SE Coef
+T
+P
+Constante 31.3672
+0.6158
+50.94
+0.000
+Población
+0.2722
+0.1901
+1.43
+0.190
+f) Utilizando un nivel de significancia de 0.10, pruebe la significancia de la pendiente. Interprete
+el resultado. ¿Existe una relación significativa entre ambas variables?
+48. Emily Smith decide comprar un auto que consuma poco combustible. Considera varios vehículos,
+con base en el costo estimado de compra y la edad del vehículo.

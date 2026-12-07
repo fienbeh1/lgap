@@ -1,0 +1,2612 @@
+{
+  "meta": {
+    "id": "contabilidad-de-costos-487e1943",
+    "title": "Contabilidad de costos",
+    "subtitle": null,
+    "authors": [
+      "Tobar Ruiz, M. G.",
+      "Ojeda Silva, V. R.",
+      "Haro Velastegui, F. A.",
+      "Logroño Alarcón, G. G."
+    ],
+    "publisher": "Ciladi",
+    "year": "2023",
+    "edition": null,
+    "isbn": "9789942707857",
+    "language": "es",
+    "source_path": "data/raw/books/Contabilidad_de_costos.pdf",
+    "sha256": "487e194396a9845e206dde66adf385cafd1d7d5ff42962b2438e2fad3542c615",
+    "page_count": 165,
+    "text_layer_ratio": 0.939,
+    "ocr_pages": 8,
+    "cover_path": null,
+    "source_kind": "book",
+    "notes": null,
+    "created_at": "2026-12-06T15:18:19+00:00"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "char_count": 73,
+      "quality": 0.579,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0001.txt"
+    },
+    {
+      "page_no": 2,
+      "char_count": 0,
+      "quality": 0.0,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0002.txt"
+    },
+    {
+      "page_no": 3,
+      "char_count": 765,
+      "quality": 0.701,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0003.txt"
+    },
+    {
+      "page_no": 4,
+      "char_count": 86,
+      "quality": 0.895,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0004.txt"
+    },
+    {
+      "page_no": 5,
+      "char_count": 1029,
+      "quality": 0.583,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0005.txt"
+    },
+    {
+      "page_no": 6,
+      "char_count": 766,
+      "quality": 0.769,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0006.txt"
+    },
+    {
+      "page_no": 7,
+      "char_count": 835,
+      "quality": 0.709,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0007.txt"
+    },
+    {
+      "page_no": 8,
+      "char_count": 717,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0008.txt"
+    },
+    {
+      "page_no": 9,
+      "char_count": 734,
+      "quality": 0.742,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0009.txt"
+    },
+    {
+      "page_no": 10,
+      "char_count": 1872,
+      "quality": 0.802,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0010.txt"
+    },
+    {
+      "page_no": 11,
+      "char_count": 2353,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0011.txt"
+    },
+    {
+      "page_no": 12,
+      "char_count": 1335,
+      "quality": 0.776,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0012.txt"
+    },
+    {
+      "page_no": 13,
+      "char_count": 1683,
+      "quality": 0.758,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0013.txt"
+    },
+    {
+      "page_no": 14,
+      "char_count": 2018,
+      "quality": 0.782,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0014.txt"
+    },
+    {
+      "page_no": 15,
+      "char_count": 1737,
+      "quality": 0.761,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0015.txt"
+    },
+    {
+      "page_no": 16,
+      "char_count": 1831,
+      "quality": 0.777,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0016.txt"
+    },
+    {
+      "page_no": 17,
+      "char_count": 2089,
+      "quality": 0.772,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0017.txt"
+    },
+    {
+      "page_no": 18,
+      "char_count": 2079,
+      "quality": 0.768,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0018.txt"
+    },
+    {
+      "page_no": 19,
+      "char_count": 1917,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0019.txt"
+    },
+    {
+      "page_no": 20,
+      "char_count": 674,
+      "quality": 0.784,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0020.txt"
+    },
+    {
+      "page_no": 21,
+      "char_count": 904,
+      "quality": 0.817,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0021.txt"
+    },
+    {
+      "page_no": 22,
+      "char_count": 2341,
+      "quality": 0.812,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0022.txt"
+    },
+    {
+      "page_no": 23,
+      "char_count": 1483,
+      "quality": 0.762,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0023.txt"
+    },
+    {
+      "page_no": 24,
+      "char_count": 2018,
+      "quality": 0.8,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0024.txt"
+    },
+    {
+      "page_no": 25,
+      "char_count": 1794,
+      "quality": 0.764,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0025.txt"
+    },
+    {
+      "page_no": 26,
+      "char_count": 1940,
+      "quality": 0.774,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0026.txt"
+    },
+    {
+      "page_no": 27,
+      "char_count": 1757,
+      "quality": 0.453,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0027.txt"
+    },
+    {
+      "page_no": 28,
+      "char_count": 1144,
+      "quality": 0.731,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0028.txt"
+    },
+    {
+      "page_no": 29,
+      "char_count": 344,
+      "quality": 0.723,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0029.txt"
+    },
+    {
+      "page_no": 30,
+      "char_count": 1373,
+      "quality": 0.682,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0030.txt"
+    },
+    {
+      "page_no": 31,
+      "char_count": 908,
+      "quality": 0.487,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0031.txt"
+    },
+    {
+      "page_no": 32,
+      "char_count": 539,
+      "quality": 0.727,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0032.txt"
+    },
+    {
+      "page_no": 33,
+      "char_count": 176,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0033.txt"
+    },
+    {
+      "page_no": 34,
+      "char_count": 1525,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0034.txt"
+    },
+    {
+      "page_no": 35,
+      "char_count": 1004,
+      "quality": 0.752,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0035.txt"
+    },
+    {
+      "page_no": 36,
+      "char_count": 2358,
+      "quality": 0.765,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0036.txt"
+    },
+    {
+      "page_no": 37,
+      "char_count": 957,
+      "quality": 0.658,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0037.txt"
+    },
+    {
+      "page_no": 38,
+      "char_count": 825,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0038.txt"
+    },
+    {
+      "page_no": 39,
+      "char_count": 1140,
+      "quality": 0.782,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0039.txt"
+    },
+    {
+      "page_no": 40,
+      "char_count": 785,
+      "quality": 0.528,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0040.txt"
+    },
+    {
+      "page_no": 41,
+      "char_count": 1559,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0041.txt"
+    },
+    {
+      "page_no": 42,
+      "char_count": 914,
+      "quality": 0.762,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0042.txt"
+    },
+    {
+      "page_no": 43,
+      "char_count": 2202,
+      "quality": 0.787,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0043.txt"
+    },
+    {
+      "page_no": 44,
+      "char_count": 2127,
+      "quality": 0.773,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0044.txt"
+    },
+    {
+      "page_no": 45,
+      "char_count": 1980,
+      "quality": 0.791,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0045.txt"
+    },
+    {
+      "page_no": 46,
+      "char_count": 1909,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0046.txt"
+    },
+    {
+      "page_no": 47,
+      "char_count": 1807,
+      "quality": 0.779,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0047.txt"
+    },
+    {
+      "page_no": 48,
+      "char_count": 2211,
+      "quality": 0.796,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0048.txt"
+    },
+    {
+      "page_no": 49,
+      "char_count": 1729,
+      "quality": 0.796,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0049.txt"
+    },
+    {
+      "page_no": 50,
+      "char_count": 1803,
+      "quality": 0.789,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0050.txt"
+    },
+    {
+      "page_no": 51,
+      "char_count": 1114,
+      "quality": 0.71,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0051.txt"
+    },
+    {
+      "page_no": 52,
+      "char_count": 1788,
+      "quality": 0.75,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0052.txt"
+    },
+    {
+      "page_no": 53,
+      "char_count": 755,
+      "quality": 0.475,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0053.txt"
+    },
+    {
+      "page_no": 54,
+      "char_count": 1199,
+      "quality": 0.407,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0054.txt"
+    },
+    {
+      "page_no": 55,
+      "char_count": 530,
+      "quality": 0.743,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0055.txt"
+    },
+    {
+      "page_no": 56,
+      "char_count": 836,
+      "quality": 0.512,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0056.txt"
+    },
+    {
+      "page_no": 57,
+      "char_count": 727,
+      "quality": 0.589,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0057.txt"
+    },
+    {
+      "page_no": 58,
+      "char_count": 736,
+      "quality": 0.733,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0058.txt"
+    },
+    {
+      "page_no": 59,
+      "char_count": 754,
+      "quality": 0.715,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0059.txt"
+    },
+    {
+      "page_no": 60,
+      "char_count": 310,
+      "quality": 0.736,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0060.txt"
+    },
+    {
+      "page_no": 61,
+      "char_count": 516,
+      "quality": 0.801,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0061.txt"
+    },
+    {
+      "page_no": 62,
+      "char_count": 2239,
+      "quality": 0.797,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0062.txt"
+    },
+    {
+      "page_no": 63,
+      "char_count": 460,
+      "quality": 0.8,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0063.txt"
+    },
+    {
+      "page_no": 64,
+      "char_count": 1759,
+      "quality": 0.759,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0064.txt"
+    },
+    {
+      "page_no": 65,
+      "char_count": 812,
+      "quality": 0.584,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0065.txt"
+    },
+    {
+      "page_no": 66,
+      "char_count": 300,
+      "quality": 0.441,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0066.txt"
+    },
+    {
+      "page_no": 67,
+      "char_count": 2101,
+      "quality": 0.797,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0067.txt"
+    },
+    {
+      "page_no": 68,
+      "char_count": 2218,
+      "quality": 0.81,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0068.txt"
+    },
+    {
+      "page_no": 69,
+      "char_count": 1655,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0069.txt"
+    },
+    {
+      "page_no": 70,
+      "char_count": 953,
+      "quality": 0.636,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0070.txt"
+    },
+    {
+      "page_no": 71,
+      "char_count": 2283,
+      "quality": 0.809,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0071.txt"
+    },
+    {
+      "page_no": 72,
+      "char_count": 1962,
+      "quality": 0.81,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0072.txt"
+    },
+    {
+      "page_no": 73,
+      "char_count": 1406,
+      "quality": 0.777,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0073.txt"
+    },
+    {
+      "page_no": 74,
+      "char_count": 1057,
+      "quality": 0.723,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0074.txt"
+    },
+    {
+      "page_no": 75,
+      "char_count": 780,
+      "quality": 0.654,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0075.txt"
+    },
+    {
+      "page_no": 76,
+      "char_count": 1985,
+      "quality": 0.802,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0076.txt"
+    },
+    {
+      "page_no": 77,
+      "char_count": 2391,
+      "quality": 0.797,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0077.txt"
+    },
+    {
+      "page_no": 78,
+      "char_count": 1455,
+      "quality": 0.764,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0078.txt"
+    },
+    {
+      "page_no": 79,
+      "char_count": 1788,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0079.txt"
+    },
+    {
+      "page_no": 80,
+      "char_count": 1301,
+      "quality": 0.763,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0080.txt"
+    },
+    {
+      "page_no": 81,
+      "char_count": 1548,
+      "quality": 0.732,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0081.txt"
+    },
+    {
+      "page_no": 82,
+      "char_count": 1130,
+      "quality": 0.718,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0082.txt"
+    },
+    {
+      "page_no": 83,
+      "char_count": 590,
+      "quality": 0.815,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0083.txt"
+    },
+    {
+      "page_no": 84,
+      "char_count": 1918,
+      "quality": 0.808,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0084.txt"
+    },
+    {
+      "page_no": 85,
+      "char_count": 1837,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0085.txt"
+    },
+    {
+      "page_no": 86,
+      "char_count": 1453,
+      "quality": 0.8,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0086.txt"
+    },
+    {
+      "page_no": 87,
+      "char_count": 2646,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0087.txt"
+    },
+    {
+      "page_no": 88,
+      "char_count": 1889,
+      "quality": 0.812,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0088.txt"
+    },
+    {
+      "page_no": 89,
+      "char_count": 1942,
+      "quality": 0.771,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0089.txt"
+    },
+    {
+      "page_no": 90,
+      "char_count": 1120,
+      "quality": 0.699,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0090.txt"
+    },
+    {
+      "page_no": 91,
+      "char_count": 1584,
+      "quality": 0.603,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0091.txt"
+    },
+    {
+      "page_no": 92,
+      "char_count": 1888,
+      "quality": 0.718,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0092.txt"
+    },
+    {
+      "page_no": 93,
+      "char_count": 2088,
+      "quality": 0.759,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0093.txt"
+    },
+    {
+      "page_no": 94,
+      "char_count": 1593,
+      "quality": 0.687,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0094.txt"
+    },
+    {
+      "page_no": 95,
+      "char_count": 2262,
+      "quality": 0.814,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0095.txt"
+    },
+    {
+      "page_no": 96,
+      "char_count": 2239,
+      "quality": 0.792,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0096.txt"
+    },
+    {
+      "page_no": 97,
+      "char_count": 1988,
+      "quality": 0.678,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0097.txt"
+    },
+    {
+      "page_no": 98,
+      "char_count": 1663,
+      "quality": 0.687,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0098.txt"
+    },
+    {
+      "page_no": 99,
+      "char_count": 1720,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0099.txt"
+    },
+    {
+      "page_no": 100,
+      "char_count": 2224,
+      "quality": 0.804,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0100.txt"
+    },
+    {
+      "page_no": 101,
+      "char_count": 2105,
+      "quality": 0.769,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0101.txt"
+    },
+    {
+      "page_no": 102,
+      "char_count": 1355,
+      "quality": 0.738,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0102.txt"
+    },
+    {
+      "page_no": 103,
+      "char_count": 886,
+      "quality": 0.734,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0103.txt"
+    },
+    {
+      "page_no": 104,
+      "char_count": 1207,
+      "quality": 0.522,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0104.txt"
+    },
+    {
+      "page_no": 105,
+      "char_count": 142,
+      "quality": 0.505,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0105.txt"
+    },
+    {
+      "page_no": 106,
+      "char_count": 801,
+      "quality": 0.585,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0106.txt"
+    },
+    {
+      "page_no": 107,
+      "char_count": 186,
+      "quality": 0.68,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0107.txt"
+    },
+    {
+      "page_no": 108,
+      "char_count": 1991,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0108.txt"
+    },
+    {
+      "page_no": 109,
+      "char_count": 779,
+      "quality": 0.683,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0109.txt"
+    },
+    {
+      "page_no": 110,
+      "char_count": 0,
+      "quality": 0.0,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0110.txt"
+    },
+    {
+      "page_no": 111,
+      "char_count": 904,
+      "quality": 0.569,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0111.txt"
+    },
+    {
+      "page_no": 112,
+      "char_count": 1486,
+      "quality": 0.677,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0112.txt"
+    },
+    {
+      "page_no": 113,
+      "char_count": 1914,
+      "quality": 0.716,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0113.txt"
+    },
+    {
+      "page_no": 114,
+      "char_count": 1342,
+      "quality": 0.559,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0114.txt"
+    },
+    {
+      "page_no": 115,
+      "char_count": 1338,
+      "quality": 0.813,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0115.txt"
+    },
+    {
+      "page_no": 116,
+      "char_count": 2326,
+      "quality": 0.798,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0116.txt"
+    },
+    {
+      "page_no": 117,
+      "char_count": 2048,
+      "quality": 0.794,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0117.txt"
+    },
+    {
+      "page_no": 118,
+      "char_count": 2255,
+      "quality": 0.792,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0118.txt"
+    },
+    {
+      "page_no": 119,
+      "char_count": 2381,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0119.txt"
+    },
+    {
+      "page_no": 120,
+      "char_count": 2301,
+      "quality": 0.81,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0120.txt"
+    },
+    {
+      "page_no": 121,
+      "char_count": 2468,
+      "quality": 0.801,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0121.txt"
+    },
+    {
+      "page_no": 122,
+      "char_count": 1784,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0122.txt"
+    },
+    {
+      "page_no": 123,
+      "char_count": 522,
+      "quality": 0.649,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0123.txt"
+    },
+    {
+      "page_no": 124,
+      "char_count": 1580,
+      "quality": 0.767,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0124.txt"
+    },
+    {
+      "page_no": 125,
+      "char_count": 743,
+      "quality": 0.76,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0125.txt"
+    },
+    {
+      "page_no": 126,
+      "char_count": 282,
+      "quality": 0.794,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0126.txt"
+    },
+    {
+      "page_no": 127,
+      "char_count": 2203,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0127.txt"
+    },
+    {
+      "page_no": 128,
+      "char_count": 1420,
+      "quality": 0.701,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0128.txt"
+    },
+    {
+      "page_no": 129,
+      "char_count": 2019,
+      "quality": 0.751,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0129.txt"
+    },
+    {
+      "page_no": 130,
+      "char_count": 2112,
+      "quality": 0.791,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0130.txt"
+    },
+    {
+      "page_no": 131,
+      "char_count": 865,
+      "quality": 0.762,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0131.txt"
+    },
+    {
+      "page_no": 132,
+      "char_count": 1395,
+      "quality": 0.715,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0132.txt"
+    },
+    {
+      "page_no": 133,
+      "char_count": 2126,
+      "quality": 0.761,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0133.txt"
+    },
+    {
+      "page_no": 134,
+      "char_count": 2108,
+      "quality": 0.813,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0134.txt"
+    },
+    {
+      "page_no": 135,
+      "char_count": 809,
+      "quality": 0.751,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0135.txt"
+    },
+    {
+      "page_no": 136,
+      "char_count": 133,
+      "quality": 0.782,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0136.txt"
+    },
+    {
+      "page_no": 137,
+      "char_count": 873,
+      "quality": 0.773,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0137.txt"
+    },
+    {
+      "page_no": 138,
+      "char_count": 1894,
+      "quality": 0.7,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0138.txt"
+    },
+    {
+      "page_no": 139,
+      "char_count": 1746,
+      "quality": 0.66,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0139.txt"
+    },
+    {
+      "page_no": 140,
+      "char_count": 2081,
+      "quality": 0.709,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0140.txt"
+    },
+    {
+      "page_no": 141,
+      "char_count": 1562,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0141.txt"
+    },
+    {
+      "page_no": 142,
+      "char_count": 769,
+      "quality": 0.742,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0142.txt"
+    },
+    {
+      "page_no": 143,
+      "char_count": 734,
+      "quality": 0.705,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0143.txt"
+    },
+    {
+      "page_no": 144,
+      "char_count": 832,
+      "quality": 0.622,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0144.txt"
+    },
+    {
+      "page_no": 145,
+      "char_count": 1392,
+      "quality": 0.58,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0145.txt"
+    },
+    {
+      "page_no": 146,
+      "char_count": 343,
+      "quality": 0.802,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0146.txt"
+    },
+    {
+      "page_no": 147,
+      "char_count": 2076,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0147.txt"
+    },
+    {
+      "page_no": 148,
+      "char_count": 2281,
+      "quality": 0.806,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0148.txt"
+    },
+    {
+      "page_no": 149,
+      "char_count": 1877,
+      "quality": 0.802,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0149.txt"
+    },
+    {
+      "page_no": 150,
+      "char_count": 822,
+      "quality": 0.815,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0150.txt"
+    },
+    {
+      "page_no": 151,
+      "char_count": 716,
+      "quality": 0.799,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0151.txt"
+    },
+    {
+      "page_no": 152,
+      "char_count": 2124,
+      "quality": 0.787,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0152.txt"
+    },
+    {
+      "page_no": 153,
+      "char_count": 1530,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0153.txt"
+    },
+    {
+      "page_no": 154,
+      "char_count": 421,
+      "quality": 0.799,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0154.txt"
+    },
+    {
+      "page_no": 155,
+      "char_count": 2569,
+      "quality": 0.804,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0155.txt"
+    },
+    {
+      "page_no": 156,
+      "char_count": 2208,
+      "quality": 0.803,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0156.txt"
+    },
+    {
+      "page_no": 157,
+      "char_count": 2038,
+      "quality": 0.774,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0157.txt"
+    },
+    {
+      "page_no": 158,
+      "char_count": 464,
+      "quality": 0.741,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0158.txt"
+    },
+    {
+      "page_no": 159,
+      "char_count": 1091,
+      "quality": 0.775,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0159.txt"
+    },
+    {
+      "page_no": 160,
+      "char_count": 981,
+      "quality": 0.578,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0160.txt"
+    },
+    {
+      "page_no": 161,
+      "char_count": 1731,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0161.txt"
+    },
+    {
+      "page_no": 162,
+      "char_count": 457,
+      "quality": 0.626,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0162.txt"
+    },
+    {
+      "page_no": 163,
+      "char_count": 525,
+      "quality": 0.657,
+      "ocr": false,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0163.txt"
+    },
+    {
+      "page_no": 164,
+      "char_count": 88,
+      "quality": 0.836,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0164.txt"
+    },
+    {
+      "page_no": 165,
+      "char_count": 51,
+      "quality": -0.172,
+      "ocr": true,
+      "width": 595.4000244140625,
+      "height": 841.7999877929688,
+      "text_path": "data/derived/books/contabilidad-de-costos-487e1943/pages/p0165.txt"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "ordinal": 1,
+      "level": 1,
+      "title": "Capítulo 1: Contabilidad de Costos y Contabilidad Financiera",
+      "start_page": 20,
+      "end_page": 31,
+      "parent_id": null,
+      "topics": [
+        "costos",
+        "costo",
+        "gastos",
+        "contabilidad",
+        "producto",
+        "periodo",
+        "fabricación",
+        "productos",
+        "utilidad",
+        "estado"
+      ],
+      "sections": []
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "ordinal": 2,
+      "level": 1,
+      "title": "Capítulo 2: Costos Directos e Indirectos",
+      "start_page": 32,
+      "end_page": 59,
+      "parent_id": null,
+      "topics": [
+        "costos",
+        "costo",
+        "fabricación",
+        "gastos",
+        "producto",
+        "producción",
+        "total",
+        "fijos",
+        "variable",
+        "variables"
+      ],
+      "sections": []
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "ordinal": 3,
+      "level": 1,
+      "title": "Capítulo 3: Contabilidad de Materias Primas",
+      "start_page": 60,
+      "end_page": 82,
+      "parent_id": null,
+      "topics": [
+        "materiales",
+        "costos",
+        "obra",
+        "mano",
+        "control",
+        "costo",
+        "materias",
+        "primas",
+        "unidades",
+        "producción"
+      ],
+      "sections": []
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "ordinal": 4,
+      "level": 1,
+      "title": "Capítulo 4: Naturaleza y Clasificación de los Costos Indirectos de Fabricación",
+      "start_page": 83,
+      "end_page": 124,
+      "parent_id": null,
+      "topics": [
+        "costos",
+        "costo",
+        "proceso",
+        "indirectos",
+        "materiales",
+        "unidades",
+        "normas",
+        "producción",
+        "fabricación",
+        "procesos"
+      ],
+      "sections": [
+        {
+          "id": "contabilidad-de-costos-487e1943--ch04-608816--s01-6890f3",
+          "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+          "ordinal": 1,
+          "title": "Capítulo 4: Naturaleza y Clasificación de los Costos Indirectos de",
+          "start_page": 83,
+          "end_page": 124
+        }
+      ]
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "ordinal": 5,
+      "level": 1,
+      "title": "Capítulo 5: La Tarjeta del Costo Estandar",
+      "start_page": 125,
+      "end_page": 165,
+      "parent_id": null,
+      "topics": [
+        "costos",
+        "costo",
+        "estándar",
+        "mano",
+        "variación",
+        "obra",
+        "materiales",
+        "directa",
+        "producción",
+        "costeo"
+      ],
+      "sections": [
+        {
+          "id": "contabilidad-de-costos-487e1943--ch05-6111bb--s01-833e83",
+          "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+          "ordinal": 1,
+          "title": "1.1 kilos de material R. La merma normal durante el procesamiento es de 10% del peso",
+          "start_page": 135,
+          "end_page": 165
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "contabilidad-de-costos-487e1943--tab01-d435a6",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "page_no": 23,
+      "caption": null,
+      "n_rows": 3,
+      "n_cols": 2,
+      "data": [
+        [
+          "CONTABILIDAD DE COSTOS",
+          null
+        ],
+        [
+          "DEFINICION",
+          "―Es un sistema de información empleado para determinar, registrar, acumular, distribuir, analizar, interpretar e informar acerca de los costos de producción, así como la distribución, administración y financiamiento."
+        ],
+        [
+          "PROPOSITO",
+          "1. Clasificar, acumular, controlar y asignar los costos necesarios para producir y/o vender algo 2. Proporcionar informes relativos a costos para medir la utilidad y valorar los inventarios, o sea, informes que influyen en el Balance General y en el Estado de Resultados. 3. Entregar informes para el control administrativo de las operaciones y actividades de la empresa (informe de control) 4. Entregar informes sobre los cuales se base la administración para la toma de decisiones."
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab02-972a67",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "page_no": 35,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 4,
+      "data": [
+        [
+          null,
+          "Depto. de Producción X",
+          "Depto. de Producción Y",
+          "Depto. de Servicio Z"
+        ],
+        [
+          "Costos directos: Materias primas Mano de obra directa Gastos generales de Fabricación: Mano de obra indirecta Suministros Depreciación maquinaria Costos directos totales Costos indirectos: Gastos generales de fabricación ( asignados) Depreciación de planta, seguros, impuestos, etc. Mantenimiento del edificio Servicios públicos Servicios administrativos Departamento de servicio asignado Costos total de los departamentos de producción",
+          "$ 500 300 50 90 30 $ 970 25 80 150 165 80 $ 1470",
+          "$ 300 400 60 140 20 $ 920 31 100 19 200 120 $1390",
+          "$ - $ - 80 70 10 $ 160 9 2 50 80 20 200"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab03-cb7a1d",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "page_no": 37,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          "Costos totales incurridos",
+          "Costo por unidades"
+        ],
+        [
+          "Matérias primas: Articulo a $ 800 Articulo b 2 100 Total $ 2 900 Mano de obra directa: Operador 1 2 000 Operador 2 1 400 Total $ 3 400 Gastos generales de fabricación: Mano de obra indirecta 1 200 Suministros 800 Depreciación 600 Seguros 100 Impuestos 100 Servicios públicos 200",
+          "$ 800 2 100 $2 900 2 000 1 400 $ 3 400 1 200 800 600 100 100 200"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab04-92cfce",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "page_no": 42,
+      "caption": null,
+      "n_rows": 3,
+      "n_cols": 7,
+      "data": [
+        [
+          null,
+          "Este mes",
+          null,
+          "Este año hasta la fecha",
+          null,
+          "Año anterior hasta la fecha",
+          null
+        ],
+        [
+          null,
+          "Presu- puesto",
+          "Costo Real",
+          "Presu- puesto",
+          "Costo Real",
+          "Presu- puesto",
+          "Costo Real"
+        ],
+        [
+          "Materias primas Mano de obra directa Gastos generales Variables: Mano de obra indirecta Suministros Reparaciones Artículos defectuosos",
+          "$ 150 580 290 80 260 50 $1.410",
+          "138 610 307 150 255 80 $1.540",
+          "300 1160 600 220 530 100 $2.910",
+          "299 1217 710 400 394 190 $3.210",
+          "300 1040 570 120 480 100 $2.610",
+          "312 930 548 110 460 110 $2.470"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab05-31bd9b",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 98,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 4,
+      "data": [
+        [
+          null,
+          "REAL",
+          "Presupuesto ajustado a nivel real",
+          "Variación del presupuesto"
+        ],
+        [
+          "Suministros Mano de obra indirecta Reparaciones Cargas por servicios asignados Total",
+          "$ 2.800.000 4.900.000 1.500 000 2.100.000 $ 11.300.000",
+          "$ 2.700.000 4.500.000 1.800.000 2.000.000 $11.000.000",
+          "$(100.000) (400.000) 300.000 $(100 000) $(300 000)"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab06-9a79be",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 99,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 3,
+      "data": [
+        [
+          "Costo",
+          "Cantidad fija",
+          "Tasa variable por hora de mano de obra"
+        ],
+        [
+          "Suministros productivos Reparaciones de maquinaria Fuerza motriz Depreciación de maquinaria Supervisión Total",
+          "-0- $ 10 000 10 000 200 000 80 000 $300..000",
+          "$ 8 10 3 - 0- 5 $ 26"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab07-0ca927",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 125,
+      "caption": null,
+      "n_rows": 6,
+      "n_cols": 3,
+      "data": [
+        [
+          null,
+          "IGUAL",
+          "DIFERENTE"
+        ],
+        [
+          "96 Las normas y estándares de costo",
+          null,
+          null
+        ],
+        [
+          "97 Método UEPS y el método PEPS",
+          null,
+          null
+        ],
+        [
+          "98 Fijos y constantes",
+          null,
+          null
+        ],
+        [
+          "99 Materia prima y material",
+          null,
+          null
+        ],
+        [
+          "100 Administración y dirección",
+          null,
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab08-b4182b",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 128,
+      "caption": null,
+      "n_rows": 4,
+      "n_cols": 4,
+      "data": [
+        [
+          null,
+          "Costo normal anterior Costo normal anterior",
+          "Costo total 160000 unidades",
+          "Costo para 100 unidades"
+        ],
+        [
+          null,
+          null,
+          "$186 900",
+          "$117"
+        ],
+        [
+          null,
+          "Costo real vigente",
+          "179 200",
+          "112"
+        ],
+        [
+          "Variación entre el costo real y el costo planeado o presu- puestado (variación del presupuesto)",
+          "Estimado (costo presupuestado)",
+          "172 500 172 500",
+          "108 108"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--tab09-8b7471",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 129,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 4,
+      "data": [
+        [
+          "Variación entre el costo real y el costo estándar (variación del costo estándar)",
+          "Variación p resupuestada de la norma Norma elevada",
+          "160 000 160 000",
+          "100 100"
+        ],
+        [
+          "Deficiencias inevitables, averías normales de las máquinas, periodos de descanso de ' los empleados, etc.",
+          "Norma ideal Norma ideal",
+          "149 300 149 300",
+          "93 93"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    }
+  ],
+  "figures": [
+    {
+      "id": "contabilidad-de-costos-487e1943--fig01-356a19",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": null,
+      "page_no": 1,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0001_be3d505e7e.jpeg",
+      "width": 1682,
+      "height": 2522,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig02-1b6453",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": null,
+      "page_no": 4,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0004_8b54ea8cce.png",
+      "width": 325,
+      "height": 186,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig03-472b07",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "page_no": 21,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0021_95e1d1d6ae.png",
+      "width": 273,
+      "height": 156,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig04-7719a1",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "page_no": 29,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0029_4a014cabd5.png",
+      "width": 598,
+      "height": 485,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig05-b6692e",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "page_no": 33,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0033_579f11f18b.png",
+      "width": 531,
+      "height": 700,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig06-c5b76d",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "page_no": 53,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0053_4574b8b907.jpeg",
+      "width": 487,
+      "height": 362,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig07-6c1e67",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "page_no": 61,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0061_6f174e01a1.png",
+      "width": 588,
+      "height": 696,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig08-a17554",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "page_no": 63,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0063_afbf4fe91b.jpeg",
+      "width": 774,
+      "height": 818,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig09-59129a",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "page_no": 66,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0066_4f754a3378.png",
+      "width": 529,
+      "height": 212,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig10-7d7116",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 83,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0083_dffa45a9aa.png",
+      "width": 588,
+      "height": 688,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig11-3c26df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 86,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0086_1125e74ac7.png",
+      "width": 823,
+      "height": 373,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig12-934385",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 103,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0103_af53cb9c7e.jpeg",
+      "width": 818,
+      "height": 763,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig13-e114c4",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 105,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0105_50198ab46f.jpeg",
+      "width": 931,
+      "height": 1398,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig14-524e05",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 107,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0107_852b67c828.jpeg",
+      "width": 822,
+      "height": 1399,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig15-6216f8",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 111,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0111_9c6749dac8.jpeg",
+      "width": 820,
+      "height": 1058,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig16-efa6e4",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "page_no": 115,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0115_b4a6af9330.jpeg",
+      "width": 737,
+      "height": 257,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig17-9e071a",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 136,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0136_70e647e501.jpeg",
+      "width": 762,
+      "height": 854,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig18-e1a864",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 137,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0137_cfbb37c019.jpeg",
+      "width": 762,
+      "height": 598,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig19-2a2b47",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 142,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0142_64c6704fa7.jpeg",
+      "width": 755,
+      "height": 408,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig20-f47aea",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 143,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0143_b36054e12d.jpeg",
+      "width": 737,
+      "height": 326,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig21-732082",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 144,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0144_0f1fc9b21d.jpeg",
+      "width": 761,
+      "height": 412,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig22-3fcfb9",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 146,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0146_544e270b0a.jpeg",
+      "width": 759,
+      "height": 658,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig23-b16a45",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 151,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0151_bd9b07fbc0.jpeg",
+      "width": 807,
+      "height": 747,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig24-06349b",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 154,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0154_83ca7a9c42.jpeg",
+      "width": 762,
+      "height": 1093,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig25-a3d125",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 158,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0158_d5671627a7.jpeg",
+      "width": 844,
+      "height": 1292,
+      "kind": "figure"
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--fig26-74cbd2",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "page_no": 165,
+      "caption": null,
+      "image_path": "data/derived/books/contabilidad-de-costos-487e1943/figures/p0165_f1e070472f.jpeg",
+      "width": 540,
+      "height": 400,
+      "kind": "figure"
+    }
+  ],
+  "bibliography": [
+    {
+      "id": "contabilidad-de-costos-487e1943--bib01-6608a7",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "raw": "García Sánchez, I. (2015). Introducción a la Contabilidad. Universidad de Salamaca.",
+      "authors": "García Sánchez, I",
+      "year": "2015",
+      "title": "Introducción a la Contabilidad",
+      "source": "Universidad de Salamaca",
+      "doi": null,
+      "page_no": 163
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--bib02-cc830f",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "raw": "Instituto de Contabilidad y Auditoría de Cuentas. (2021). Plan General de contabilidad de Pequeñas y Grandes Empresas. ICAC.",
+      "authors": "Instituto de Contabilidad y Auditoría de Cuentas",
+      "year": "2021",
+      "title": "Plan General de contabilidad de Pequeñas y Grandes Empresas",
+      "source": "ICAC",
+      "doi": null,
+      "page_no": 163
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--bib03-483e77",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "raw": "Omeñaca García, J. (2016). Contabilidad General . Deusto. doi:https://www.marcialpons.es/media/pdf/9788423427574.pdf",
+      "authors": "Omeñaca García, J",
+      "year": "2016",
+      "title": "Contabilidad General",
+      "source": "Deusto. doi:https://www.marcialpons.es/media/pdf/9788423427574.pdf",
+      "doi": null,
+      "page_no": 163
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--bib04-72f256",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "raw": "Rajadell, M., Trullàs, O., & Simo, P. (2015). Contabilidad para todos: Introducción al registro contable. Omnia Science.",
+      "authors": "Rajadell, M., Trullàs, O., & Simo, P",
+      "year": "2015",
+      "title": "Contabilidad para todos: Introducción al registro contable",
+      "source": "Omnia Science",
+      "doi": null,
+      "page_no": 163
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--bib05-46e212",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "raw": "Universidad Autónoma del Estado de Hidalgo. (2011). Contabilidad Básica. ALfa. 163",
+      "authors": "Universidad Autónoma del Estado de Hidalgo",
+      "year": "2011",
+      "title": "Contabilidad Básica",
+      "source": "ALfa. 163",
+      "doi": null,
+      "page_no": 163
+    }
+  ],
+  "topics": [
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t01-9929ad",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t02-85d2df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t03-80dca1",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "gastos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t04-92a130",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "contabilidad",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t05-66fcf4",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "producto",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t06-2a575c",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "periodo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t07-aad0ab",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "fabricación",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t08-2d7e7d",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "productos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t09-6446bd",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "utilidad",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch01-facaec--t10-352004",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch01-facaec",
+      "name": "estado",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t11-9929ad",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t12-85d2df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t13-aad0ab",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "fabricación",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t14-80dca1",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "gastos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t15-66fcf4",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "producto",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t16-637468",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "producción",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t17-5a537e",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "total",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t18-01c20c",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "fijos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t19-b46d01",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "variable",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch02-5f3217--t20-bc5af2",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch02-5f3217",
+      "name": "variables",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t21-acc215",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "materiales",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t22-9929ad",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t23-034110",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "obra",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t24-abf1aa",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "mano",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t25-2aeede",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "control",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t26-85d2df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t27-ff461c",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "materias",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t28-30dcf6",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "primas",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t29-86edeb",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "unidades",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch03-e1c0a4--t30-637468",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch03-e1c0a4",
+      "name": "producción",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t31-9929ad",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t32-85d2df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t33-6a2850",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "proceso",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t34-4c69d5",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "indirectos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t35-acc215",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "materiales",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t36-86edeb",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "unidades",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t37-85ee40",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "normas",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t38-637468",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "producción",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t39-aad0ab",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "fabricación",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch04-608816--t40-d7b74f",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch04-608816",
+      "name": "procesos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t41-9929ad",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t42-85d2df",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t43-ca9bf5",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "estándar",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t44-abf1aa",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "mano",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t45-06b4e6",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "variación",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t46-034110",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "obra",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t47-acc215",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "materiales",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t48-931593",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "directa",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t49-637468",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "producción",
+      "weight": 1.0
+    },
+    {
+      "id": "contabilidad-de-costos-487e1943--ch05-6111bb--t50-d03087",
+      "book_id": "contabilidad-de-costos-487e1943",
+      "chapter_id": "contabilidad-de-costos-487e1943--ch05-6111bb",
+      "name": "costeo",
+      "weight": 1.0
+    }
+  ]
+}

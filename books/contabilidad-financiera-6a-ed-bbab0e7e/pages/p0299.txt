@@ -1,0 +1,67 @@
+Capítulo 8 Cuentas y documentos por cobrar
+Un pagaré fechado el 31 o el último día del mes vence el último día del mes, sin importar si este
+tiene 28, 29, 30 o 31 días. Por ejemplo, un pagaré a tres meses con fecha 31 de enero vence el último
+día de abril, tres meses después.
+Valor al vencimiento
+El valor al vencimiento es el capital o la suma que se tomó prestada, más el interés adeudado en la fecha
+de vencimiento del pagaré. A continuación se presenta el valor al vencimiento del pagaré de Evangelina
+Fernández por $125 000 a una tasa de 12% anual por un plazo de 60 días:
+$125 000 × 0.12 × 60 días = $2 500 de intereses
+360 días
+$125 000 de capital + $2 500 de intereses = valor de vencimiento de $127 500.
+Registro de los pagarés
+En algunas ocasiones, a los clientes les es imposible pagar una cuenta y piden que se les amplíe el plazo
+de pago, ofreciendo liquidarla con un pagaré al vendedor. En el ejemplo siguiente se muestra la contabilización de la aceptación de un documento, en pago de una cuenta.
+El 20 de agosto de 2014, la compañía Acme, S.A., vendió mercancías con un valor de $100 000
+a Omega, S.A., con condiciones 2/10, n/30. El 17 de septiembre Omega, S.A., notifi có que no le sería
+posible realizar el pago a los 30 días y ofreció entregar un pagaré a una tasa de 15% por 60 días y con
+fecha del 20 de septiembre para saldar la cuenta. Acme, S.A., aceptó el documento que fue cubierto en
+la fecha de su vencimiento.
+Los asientos de diario efectuados en los libros del vendedor son los siguientes:
+Fecha
+Detalle
+Debe
+Haber
+Agosto 20, 2014
+Clientes/Omega, S.A.
+$100 000
+Ventas
+$100 000
+Venta de mercancías con condiciones 2/10, n/30.
+Fecha
+Detalle
+Debe
+Haber
+Septiembre 20, 2014
+Documentos por cobrar
+$100 000
+Clientes/Omega, S.A.
+$100 000
+Aceptación de un pagaré a 15% por 60 días, con fecha del 20 de septiembre.
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 20, 2014
+Bancos
+$102 500
+Documentos por cobrar
+$100 000
+Ingreso por intereses
+2 500
+Omega, S.A., pagó su documento vencido.
+El cálculo de los intereses es el siguiente:
+$100 000
+0.15
+60 días
+360 días
+= $2 500
+×
+×
+Suponga que el 19 de noviembre (fecha de vencimiento) Omega, S.A., no puede pagar el documento. Si el suscriptor no paga en la fecha de vencimiento, se le considera un documento rechazado
+o no pagado y debe retirarse de los registros. Si un documento no es pagado a su vencimiento deja de
+ser negociable; sin embargo, Omega, S.A. (el cliente) no queda eximido de su responsabilidad por el
+hecho de no haber cubierto su pagaré. Por tanto, el importe del documento más los intereses se pueden
+protestar para hacer efectivo el pago por vía legal y como tal se debe registrar o, en su caso, cancelar el
+documento y reconocer la pérdida cuando el valor sea incobrable. El asiento para registrar esta nueva
+obligación, en los libros del vendedor, por el valor al vencimiento del pagaré, se muestra a continuación:

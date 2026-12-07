@@ -1,0 +1,200 @@
+Observe que el cero en el diagrama de tiempo corresponde al momento actual
+o presente y coincide con el inicio del mes 1. El número 1 marcado en el diagrama
+de tiempo corresponde al final del mes 1 y coincide con el inicio del mes 2, y así
+sucesivamente.
+A un diagrama de tiempo también se le conoce como diagrama de flujo de efectivo. Se denominan flujos de efectivo los ingresos y egresos de dinero que ocurren en
+una operación comercial o financiera. En este ejemplo se tiene un flujo de efectivo de
+$5000 mensuales durante 6 meses.
+Debido a que los depósitos se realizan al final de cada mes, los primeros $5000 ganarán intereses por sólo 5 meses, los segundos $5000 ganarán intereses por 4 meses,
+etc. El último depósito, realizado al final del mes 6, no gana intereses. El monto de la
+anualidad es la suma de todos los depósitos mensuales y su correspondiente interés
+compuesto, acumulado hasta el término del plazo. Si la fecha focal se localiza al final
+del sexto mes, el monto de la anualidad viene dado por la siguiente ecuación de valor:
+=
++
++
++
++
++
+F
+5000(1.015)
+5000(1.015)
+5000(1.015)
+5000(1.015)
+5000(1.015)
+Factorizando, se tiene que:
+F  5000 [ (1.015)5  (1.015)4  (1.015)3  (1.015)2  (1.015)  1 ]
+Por lo tanto,
+F  %31 147.75
+El interés compuesto ganado por la anualidad es la diferencia entre el monto y el
+capital total depositado; esto es,
+Interés ganado  31 147.75  (5000) (6)  $1147.75
+Cuando el número de pagos o depósitos es muy grande, el método anterior para
+obtener el monto de la anualidad resulta muy laborioso. A continuación se deduce la
+fórmula general para obtener el monto o valor futuro de una anualidad cierta, simple,
+vencida e inmediata.
+Considere una anualidad vencida en donde A es el pago o depósito hecho al final
+de cada uno de n períodos. Sea i la tasa de interés por período, expresada en forma
+decimal, y F el monto de la anualidad. El diagrama de tiempo es:
+A
+A
+A
+A
+A
+A
+A
+…
+(n – 3)
+(n – 2)
+(n – 1)
+n
+F
+Ya que el primer pago se realiza al final del primer período, ganará intereses por
+(n  1) períodos. El segundo pago ganará intereses por (n  2) períodos, etc. El pago
+final no genera intereses. Si la fecha focal se localiza al final del período n, entonces
+el monto o valor futuro de la anualidad viene dado por la siguiente ecuación de valor:
+=
++
++
++
++
++
++
++
++
++
++
++
++
++
+−
+−
+−
+F
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+A
+i
+A
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+Factorizando el lado derecho de la expresión anterior,
+F
+A
+i
+i
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+=
++
++
++
++
++
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥
+−
+−
+−
+O bien, escribiendo los términos en orden inverso,
+F
+A
+i
+i
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+n
+n
+n
+…
+=
++
++
++
++
++
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥
+−
+−
+−
+Los términos de la expresión entre corchetes forman una sucesión geométrica, donde
+a
+=
+r
+i
+(1
+)
+=
++
+Anualidades vencidas, anticipadas y diferidas

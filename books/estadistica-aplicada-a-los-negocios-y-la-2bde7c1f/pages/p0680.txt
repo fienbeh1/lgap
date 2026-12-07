@@ -1,0 +1,52 @@
+17.3 Prueba de bondad de ajuste: frecuencias esperadas desiguales
+8.
+El director de seguridad de Honda USA tomó muestras aleatorias de los registros de la compañía
+sobre accidentes menores relacionados con el trabajo, y los clasificó de acuerdo con la hora en
+que ocurrieron.
+Número de
+Número de
+Hora
+accidentes
+Hora
+accidentes
+8 a 9 a.m.
+1 a 2 p.m.
+9 a 10 a.m.
+2 a 3 p.m.
+10 a 11 a.m.
+3 a 4 p.m.
+11 a 12 p.m.
+4 a 5 p.m.
+Utilice la prueba de bondad de ajuste y el nivel de significancia 0.01, y determine si los accidentes están distribuidos de manera uniforme durante el día. Dé una explicación breve de su conclusión.
+17.3 Prueba de bondad de ajuste:
+frecuencias esperadas desiguales
+Las frecuencias esperadas (fe) del ejemplo anterior sobre los platillos preferidos eran iguales.
+De acuerdo con la hipótesis nula, se esperaba que de los 120 adultos que participaron en el
+estudio, un número igual seleccionara cada uno de los cuatro platillos. Así que se esperaba
+que 30 eligieran pollo, 30 eligieran pescados y así sucesivamente. La prueba ji cuadrada también es útil si las frecuencias esperadas no son iguales.
+OA3 Realizar una prueba de
+precisión bondad de ajuste
+para frecuencias desiguales
+esperadas.
+El siguiente ejemplo ilustra el caso de frecuencias desiguales y también presenta un uso
+práctico de la prueba de bondad de ajuste de ji cuadrada para determinar si una experiencia
+local difiere de una experiencia más amplia, la nacional, por ejemplo.
+En este problema, las frecuencias esperadas no son
+iguales.
+Ejemplo
+La American Hospital Administrators Association (AHAA) reporta la siguiente información respecto del número de veces que los adultos mayores son admitidos en un hospital durante un
+periodo de un año. Cuarenta por ciento no es admitido, 30% es admitido una vez, 20% son
+admitidos dos veces y 10% restante es admitido tres o más veces.
+Una encuesta que abarcó a 150 residentes de Bartow Estates, comunidad con una población predominante de adultos mayores activos en el centro de Florida, reveló que 55 residentes no ingresaron durante el año pasado, 50 fueron admitidos en un hospital una vez, 32 fueron
+admitidos dos veces, y el resto fueron admitidos tres o más veces. ¿Es posible concluir que la
+encuesta en Bartow Estates es consistente con la información sugerida por la AHAA? Utilice el
+nivel de significancia 0.05.
+Solución
+Primero organice la información anterior en la tabla 17-4. Es evidente que no puede comparar
+los porcentajes del estudio del Hospital Administrators con las frecuencias reportadas por
+Bartow Estates. Sin embargo, puede convertir estos porcentajes en frecuencias esperadas, fe.
+De acuerdo con Hospital Administrators, 40% de los residentes de Bartow en la encuesta no
+requirió hospitalización. Por lo tanto, si no hay una diferencia entre la experiencia nacional y la
+de Bartow Estates, 40% de los 150 adultos mayores encuestados (60 residentes) no habrían
+sido hospitalizados. Además, 30% de los encuestados fue admitido una vez (45 residentes),
+etc. Las frecuencias observadas en Bartow y las frecuencias esperadas con base en los porcentajes del estudio nacional se dan en la tabla 17-4.

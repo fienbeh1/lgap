@@ -1,0 +1,130 @@
+9.1 Anualidades generales
+Las anualidades estudiadas hasta este momento han sido anualidades simples; esto
+es, anualidades donde el período de capitalización coincide con el período de pago.
+En el capítulo 7 se mencionó que una anualidad general es aquella en la cual el período de capitalización no coincide con el período de pago. Por ejemplo, una persona
+deposita $600 cada quincena en una cuenta de ahorro cuyos intereses se capitalizan
+cada mes.
+En esta sección se estudian las anualidades ciertas y generales, las cuales pueden
+ser vencidas, anticipadas o diferidas. A este tipo de anualidades se les conoce con el
+nombre genérico de anualidades generales.
+Para resolver un problema de anualidad general es necesario modificarlo de tal
+manera que los períodos de pago y los períodos de capitalización coincidan. Es decir,
+es necesario modificar la anualidad general y convertirla en una anualidad simple
+equivalente. La forma más sencilla de llevar a cabo este cambio es convertir la tasa de
+interés dada en una tasa equivalente cuyo período de capitalización coincida con el
+período de pago. La tasa equivalente se obtiene mediante la ecuación (6.4).
+Otra forma de convertir una
+anualidad general a simple
+es reemplazando los pagos
+originales por pagos equivalentes que coincidan con los
+períodos de capitalización
+de los intereses.
+Ejemplo 9.1
+Calcule el monto y el valor presente de una anualidad vencida de $4000 quincenales
+por 2 años si la tasa de interés es del 13% capitalizable cada mes.
+Solución
+En este problema se tiene que el período de pago es de una quincena, mientras que el
+período de capitalización es de un mes; por lo tanto, se cambia la tasa de interés dada
+del 13% capitalizable cada mes a una tasa equivalente cuyo período de capitalización
+sea quincenal, a fin de que coincida con el período de pago.
+Utilizando la ecuación (6.4), se tiene
+⎡
+⎤
+⎠
+⎟⎟
+−
+⎡
+⎤
+m
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+⎞
+⎥⎥⎥⎥⎥
+i
+i
+m
+q
+0.13
+1 24
+=
++
+⎛
+⎢⎢⎢⎢⎢
+=
++
+⎛
+⎞
+q
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎝
+⎜⎜
+eq
+⎣
+⎦
+⎣
+⎦
+i
+12.9649811%
+eq
+anual capitalizable cada quincena
+Una vez obtenida la tasa equivalente, el problema se trata como una anualidad
+simple vencida. Por lo tanto, por las ecuaciones (7.1) y (7.2), se tiene que:
+0.129649811
+⎤
+⎡
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+$218 521.89
+F
+=
+=
+0.129649811
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎣
+⎦
+0.129649811
+⎡
+⎤
+−
++
+⎛
+⎞
+−
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+$168 727.40
+P
+4 000
+=
+=
+0.129649811
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+Matemáticas financieras

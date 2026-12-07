@@ -1,0 +1,28 @@
+Flujo y cuentas de materias primas
+El flujo de materias primas y las correspondientes cuentas que representan este flujo aparecen
+en los ejemplos.
+En el momento en que se reciben los materiales se prepara una guía de recepción, que indica
+los tipos y cantidades de materiales recibidos de cada; proveedor. Una copia de la guía de
+recepción se envía al departamento de' contabilidad, donde se compara con la factura del
+proveedor, la cual contiene cantidades y precios de cada artículo de materia prima despachado.
+Estos dos documentos proporcionan la base autorizada para registrar este v el pago
+correspondiente al proveedor. La factura del proveedor también sirve de base para registrar el
+costo de los materiales recibidos en la cuenta de materias primas.
+Después que se han recibido e inspeccionado las materias primas, éstas envían a los almacenes
+o depósitos hasta que se les necesita para la producción. En muchas compañías, el jefe de
+almacén puede estar encargado no solamente de almacenar y controlar las materias primas,
+sino también todos los materiales o algunos materiales seleccionados. En tales casos, la cuenta
+de inventario frecuentemente se denomina almacén o materiales y suministros en lugar de
+materias primas.
+Además del precio neto facturado de las materias primas, los costos conexos tales como fletes,
+recepción, inspección y almacenaje pueden agregarse con toda propiedad al costo de materias
+primas. Sin embargo, al anexar tales costos a los materiales, se tropieza con ciertas dificultades.
+Éstas y otras complejidades de la contabilidad de materias primas se examinarán en el capítulo
+3.
+A medida que se necesitan las materias primas para producción, el almacén las entrega sobre
+la base de un formulario de requisición de materiales. La requisición de materiales se prepara
+por producción y autoriza al almacén para que envíe las cantidades especificadas de materias
+primas en el momento estipulado. La requisición de materiales es la base para acreditar el valor
+de los materiales empleados a la cuenta materias primas y para cargarlos a la cuenta de trabajo
+en proceso. Desde el punto de vista control, este documento también releva al jefe de almacén
+de su responsabilidad con respecto a estos materiales.

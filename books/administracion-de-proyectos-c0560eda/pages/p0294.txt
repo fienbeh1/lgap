@@ -1,0 +1,34 @@
+270 Administración de proyectos
+5.4 Documentos de ejecución, seguimiento y control
+Ejecución,
+seguimiento y
+Plan del proyecto
+Documentación de los
+productos del proyecto
+Activos de la organización
+control
+Contratos
+Figura 5.4 Documentos de los procesos de ejecución, seguimiento y control
+La principal entrada de los procesos de ejecución, seguimiento y control es el plan del
+proyecto, y la salida más relevante es la documentación asociada con los productos entregables del esfuerzo. Hay que hacer notar que para efectuar estos procesos es necesaria
+una abundante documentación que no detallaremos aquí.
+Documentación de los productos
+Usualmente está constituida por los manuales técnicos y de usuario correspondientes.
+Errores u omisiones cometidos frecuentemente
+•
+No sigue un estándar en estructura,
+técnicas y redacción.
+La documentación está incompleta.
+Es de difícil lectura y comprensión.
+•
+•
+Criterios de terminación
+Se cuenta con un juego de manuales completos, claros y estandarizados.
+•
+Formatos de reportes
+Reporte de avance
+1. Nombre del proyecto y fecha de inicio.
+2. Autor y fecha del reporte.
+3. Estado de avance del alcance, tiempo, costo y calidad.
+4. Estado de los productos del proyecto.
+5. Sugerencias y medidas a tomar.

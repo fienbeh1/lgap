@@ -1,0 +1,30 @@
+4.3 Gráficas de tallo y hojas
+Tallo
+Hoja
+8 9
+3 4 4 5 6 6 7
+3 3 4 6 7 8
+1 2 2 3 3 7 7 8 9
+0 0 4 5 5 5 7 7
+2 4 5 6 8 9 9
+2 3 8
+5 5 6
+Es posible deducir algunas conclusiones del diagrama de tallo y hojas. Primero, la cantidad mínima de espacios publicitarios comprados es de 88 y la máxima de 156. Dos concesionarias compraron menos de 90 espacios, y tres compraron 150 o más. Observe, por ejemplo,
+que las tres concesionarias que compraron más de 150 espacios, en realidad compraron 155,
+155 y 156 espacios. La concentración de la cantidad de espacios se encuentra entre 110 y 130.
+Hubo nueve concesionarias que compraron entre 110 y 119 espacios y ocho compraron entre
+120 y 129 espacios. También note que en el grupo ubicado entre 120 y 129 el número real de
+espacios comprados se distribuyó uniformemente. Es decir, que dos concesionarias compraron 120 espacios, una compró 124 espacios, tres compraron 125 espacios y dos compraron
+127 espacios.
+Además, es posible generar esta información en el sistema de software Minitab. La variable se llama Spots. Abajo aparece la captura de pantalla de Minitab. Al final del capítulo usted
+puede encontrar los comandos de Minitab, que generan esta salida.
+La solución de Minitab proporciona información adicional relacionada con los totales acumulados. En la columna a la izquierda de los valores de tallo se encuentran números como 2, 9,
+15, y así sucesivamente. El número 9 indica que se presentaron 9 observaciones antes del valor
+de 100. El 15 muestra que se presentaron 15 observaciones antes de 110. Más o menos a la
+mitad de la columna aparece el número 9 entre paréntesis, que indica que el valor de en medio
+o mediana aparece en dicha fila y que hay nueve valores en este grupo. En este caso, el valor
+medio es el valor debajo del cual se presenta la mitad de las observaciones. Hay un total de 45
+observaciones, así que el valor medio, en caso de que los datos se ordenen de menor a mayor,
+sería la observación vigésima tercera; este valor es 118. Después de la mediana, los valores
+comienzan a decrecer. Estos valores representan los totales acumulados más que. Hay 21
+observaciones de 120 o más, 13 de 130 o más, y así sucesivamente.

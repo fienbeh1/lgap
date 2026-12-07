@@ -1,0 +1,68 @@
+Capítulo 7 Estadística inferencial
+En los casos en que se conoce el tamaño de la población, es necesario utilizar el multiplicador de
+población finita.
+⎝⎜
+⎞
+⎠⎟
+n
+N es menor
+−1
+N
+n
+N
+no se usa cuando la fracción muestral ⎛
+El multiplicador de población finita
+−
+que 0.05, debido a que el valor del multiplicador tiende a un valor de 1, y cualquier cantidad multiplicada por la unidad es igual que esa cantidad.
+En este caso, la fracción muestral 16
+250 es igual que 0.06, y como es mayor que 0.05, sí se debe usar.
+N
+n
+N
+gl
+⎛
+⎝⎜
+⎞
+⎠⎟
+α
+(
+,
+)
+X
+t
+S
+n
+⎛
+⎝⎜
+⎞
+⎠⎟
+60.81
+1.7531 3.75
+$59.22 d $60.81 S $62.40
+$59.22 # m # $62.40
+P($59.22 # m # $62.40) 5 95%
+La empresa puede proponer un incremento al apoyo en transporte a $61.00, ya que está 90% segura de que el verdadero gasto de sus trabajadores se encuentra entre $59.22 y $62.40.
+La solución de este problema en Excel se muestra en la figura 7.16.
+F
+Figura 7.16
+Tamaño de la muestra para estimar la media poblacional ( m )
+Una de las aplicaciones más importantes de la estimación de los intervalos de confianza es poder
+determinar el tamaño requerido para una muestra que permita obtener un grado de precisión determinado. Esta precisión se definirá por el nivel de confianza y la amplitud del intervalo.
+Se retoma la ecuación del intervalo de confianza (7.2):
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+X
+Z
+n
+En ella,
+⎛
+⎝⎜
+⎞
+⎠⎟
+s
+Z
+n
+recibe el nombre de margen de error y, como su nombre lo indica, permite determinar el error de muestreo (E).

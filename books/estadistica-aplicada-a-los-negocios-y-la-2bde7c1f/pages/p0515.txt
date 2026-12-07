@@ -1,0 +1,55 @@
+CAPÍTULO 13 Regresión lineal y correlación
+La observación final que relaciona el coeficiente de relación, el coeficiente de determinación y el error estándar de estimación es mostrar la relación entre el error estándar de estimación y la SSE. Al sustituir [SSE Suma de los cuadrados de residuo o error  SSE 
+(13-9)
+sy # x  B
+] en la fórmula del error estándar de estimación, tenemos:
+(Y  Yˆ )2
+SSE
+n  2
+En suma, el análisis de regresión proporciona dos estadísticos para evaluar la capacidad de predicción de una ecuación de regresión: el error estándar de estimación y el coeficiente de determinación. Al reportar los resultados de un análisis de regresión, es necesario
+explicar claramente los hallazgos, en especial cuando se emplean los resultados para hacer predicciones de la variable dependiente. El reporte siempre debe incluir un enunciado con
+respecto al coeficiente de determinación, para que el lector del reporte pueda conocer la relativa precisión de la predicción. Se requiere un reporte objetivo del análisis estadístico para que
+los lectores puedan tomar sus propias decisiones.
+Ejercicios
+29. Con la siguiente tabla ANOVA:
+Fuente
+GL
+SS
+MS
+F
+Regresión
+1 000.0
+1 000.0
+26.00
+Error
+500.0
+38.46
+Total
+1 500.0
+a) Encuentre el coeficiente de determinación.
+b) Si hay una relación directa entre las variables, ¿cuál es el coeficiente de correlación?
+c) Determine el error estándar de estimación.
+30. En el primer examen de estadística, el coeficiente de determinación entre las horas estudiadas y
+la calificación obtenida fue de 80%. El error estándar de estimación fue de 10. Había 20 estudiantes en la clase. Elabore una tabla ANOVA para efectuar el análisis de regresión de horas estudiadas como un predictor de la calificación obtenida en el primer examen de estadísticas.
+13.8 Estimaciones de intervalo de predicción
+El error estándar y el coeficiente de determinación son dos estadísticos que proporcionan una
+evaluación general de la capacidad de una ecuación de regresión para predecir una variable
+dependiente. Otra forma de reportar tal capacidad es específica de un valor declarado de la
+variable independiente. Por ejemplo, podemos predecir el número de copiadoras vendidas (Y)
+en el caso de un valor seleccionado de número de llamadas de ventas realizadas (X). En realidad, es posible calcular el intervalo de confianza del valor pronosticado de la variable dependiente para un valor seleccionado de la variable independiente.
+Estadística en acción
+Suposiciones de la regresión lineal
+Antes de presentar los intervalos de confianza, deben revisarse las suposiciones para aplicar
+de forma apropiada la regresión lineal. La gráfica 13-13 ilustra dichas suposiciones.
+En ciertos estudios se
+reporta que, tanto en el
+caso de hombres como de
+mujeres, los considerados
+bien parecidos ganan
+salarios mayores que
+quienes no son considerados así. Además, en los
+hombres hay una correla1.
+Para cada valor de X, existen valores Y correspondientes. Estos valores Y siguen la distribución normal.
+2.
+Las medias de estas distribuciones normales se encuentran en la recta de regresión.
+(continúa)

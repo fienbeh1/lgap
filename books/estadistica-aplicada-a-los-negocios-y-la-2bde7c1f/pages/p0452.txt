@@ -1,0 +1,77 @@
+12.6 Tratamiento e inferencia sobre pares de medias
+tico, o MSE, y se determina mediante SSE/(n – k). Un intervalo de confianza de la diferencia
+entre dos poblaciones se obtiene mediante:
+(12-5)
+donde:
+(X1  X2) 
+ tBMSEa 1
+b
+ 1
+n1
+n2
+es la media de la primera muestra.
+es la media de la segunda muestra.
+t se obtiene del apéndice B.2. Los grados de libertad son iguales a n – k.
+MSE es el error medio cuadrático que se obtuvo de la tabla ANOVA [SSE/(n – k)].
+X1
+X2
+n1 es el número de observaciones en la primera muestra.
+n2 es el número de observaciones en la segunda muestra.
+¿Cómo se decide si hay una diferencia entre las medias de tratamiento? Si el intervalo de
+confianza incluye cero, no existe diferencia entre ellas. Por ejemplo, si el punto extremo
+izquierdo del intervalo de confianza tiene signo negativo y el punto extremo derecho tiene
+signo positivo, el intervalo incluye cero, y las dos medias no difieren. Por lo tanto, si se desarrolla un intervalo de confianza a partir de la fórmula (12-5) y se tiene que la diferencia entre las
+medias muestrales fue 5.00, es decir, si
+y
+, el intervalo de
+tBMSEa 1
+b  12
+X1  X2  5
+ 1
+n1
+n2
+confianza variará de 7.00 hasta 17.00. Expresado en símbolos:
+(X1  X2)  tBMSEa 1
+ 1
+b  5.00  12.00  7.00 hasta 17.00
+n1
+n2
+Observe que en este intervalo se incluye el cero. Por ello, se concluye que no hay una diferencia significativa entre las medias de tratamiento seleccionadas.
+Por otro lado, si los puntos extremos del intervalo de confianza tienen el mismo signo,
+esto indica que las medias de tratamiento difieren. Por ejemplo, si
+y
+tBMSEa 1
+X1  X2  0.35
+b  0.25,
+ 1
+el intervalo de confianza variará de 0.60 hasta 0.10. Como
+n1
+n2
+0.60 y 0.10 tienen el mismo signo, ambos negativos, cero no se encuentra en el intervalo
+y se concluye que estas medias de tratamiento difieren.
+Use el ejemplo anterior sobre las aerolíneas para calcular el intervalo de confianza de la
+diferencia entre las calificaciones medias de los pasajeros de las aerolíneas Northern y
+Branson. Con un nivel de confianza de 95%, los puntos extremos del intervalo de confianza
+son 10.46 y 26.04.
+(XA  XUS) 
+ tBMSEa 1
+b  (87.25  69.00) 
+ 2.101B33.0a1
+4  1
+6b
+ 1
+nA
+nUS
+ 18.25 
+ 7.79
+donde:
+XA
+es 87.25.
+es 69.00
+t es 2.101: del apéndice B.2 con (n – k)  22 – 4  18 grados de libertad.
+MSE es 33.0: de la tabla ANOVA con SSE/(n – k)  594.4/18.
+XUS
+nE es 4.
+nUS es 6.
+El intervalo de confianza de 95% varía de 10.46 hasta 26.04. Los dos puntos extremos son
+positivos; de aquí se puede concluir que estas medias de tratamiento difieren de manera sig-

@@ -1,0 +1,48 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Solución
+Primero observe que la población es finita. Es decir, existe un límite para el número de personas que hay en Scandia, en este caso, 250.
+1.
+No conoce la media poblacional, que es el valor que quiere calcular. El mejor estimador de
+la media poblacional es la media de la muestra, que es de $450.
+2.
+La fórmula para determinar el intervalo de confianza de una media de población es la
+siguiente:
+1n °C
+N  n
+N  1 ¢
+X  t s
+En este caso, sabe que
+, s  75, N  250 y que n  40. No conoce la desviación
+estándar de la población, así que utiliza la distribución t. Para hallar el valor apropiado de
+t recurra al apéndice B.2, recorra la parte superior del renglón hasta la columna con el
+encabezamiento de 90%. Los grados de libertad son: gl  n  1  40  1  39; así, vaya
+a la celda en la que el renglón de gl de 39 interseca la columna con el encabezamiento de
+90%. El valor es de 1.685. Al sustituir estos valores en la fórmula, se obtiene:
+X  450
+1n °C
+N  n
+N  1 ¢
+X  t s
+140 °C
+250  40
+250  1 ¢  $450  $19.981.8434  $450  $18.35
+ $450  1.685 $75
+Los puntos extremos del intervalo de confianza son $431.65 y $468.35.
+3.
+Es probable que la media poblacional sea de más de $431.65 e inferior a $468.35. En otras
+palabras, ¿la media de la población puede ser de $445? Sí, pero no es probable que sea
+de $425. ¿Por qué? Porque el valor de $445 se encuentra dentro del intervalo de confianza y $425 no pertenece al intervalo de confianza.
+Autoevaluación 9-5
+El mismo estudio relacionado con las contribuciones para la iglesia en Scandia reveló que 15 de las
+40 familias tomadas de la muestra asiste regularmente a la iglesia. Construya el intervalo de confianza de 95% de la población de familias que asiste a la iglesia con regularidad.
+Ejercicios
+27. Se seleccionan al azar 36 artículos de una población de 300. La media de la muestra es de 35, y
+la desviación estándar, de 5. Construya el intervalo de confianza de 95% de la media poblacional.
+28. Se seleccionan al azar 45 elementos de una población de 500. La media muestral es de 40 y la
+desviación estándar de la muestra es de 9. Construya el intervalo de confianza de 99% de la media
+poblacional.
+29. La asistencia al juego de béisbol de la liga menor de Savannah Colts de la noche anterior fue de
+400. Una muestra aleatoria de 50 asistentes reveló que la cantidad media de refrescos consumidos por persona fue de 1.86, con una desviación estándar de 0.50. Construya el intervalo de confianza de 99% de la cantidad media de refrescos consumidos por persona.
+30. Hay 300 soldadores en Maine Shipyards Corporation. Una muestra de 30 de ellos reveló que 18
+se graduaron en un curso de soldadura certificado. Construya el intervalo de confianza de 95% de
+la proporción de soldadores graduados en un curso de soldadura certificado.

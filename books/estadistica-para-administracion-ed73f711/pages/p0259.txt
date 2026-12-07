@@ -1,0 +1,13 @@
+Muestras probabilísticas
+F
+Figura 6.2 Pantalla Select Cases.
+En la opción Sample deberá indicarse el tamaño de la muestra con exactitud (Exactly). Para este
+ejemplo hay 15 empleados (figura 6.3).
+F
+Figura 6.3
+Con ello se obtiene la muestra de 15 empleados (figura 6.4).
+Case Summaries
+Número de empleado
+Total N
+F
+Figura 6.4 Ejemplo de tabla con una muestra de 15 empleados.

@@ -1,0 +1,37 @@
+Solución
+El diagrama de tiempo es:
+50 000
+108 bimestres
+F
+El problema se resuelve en 3 partes.
+1ª parte
+Obtener el monto F, de $50 000 durante 18 años (108 bimestres).
+50 000
+108 bimestres
+F1
+0.10
+F1 = 50 000
+1+
+= $298 028.05
+2ª parte
+Se obtiene el monto F2 de la anualidad anticipada durante 15 años (90 bimestres).
+90 bimestres
+F2
+0.10
+1+
+0.10
+F2 = 2000
+1+
+= $418 048.11
+0.10
+3ª parte
+Se obtiene el monto F3 de $418 048.11 invertidos de los 15 a los 18 años.
+418 048.11
+108 bimestres
+0.10
+F3 = 418 048.11
+1+
+= $562 912.36
+El monto total al final de los 18 años viene dado por la suma de F1 y F3:
+Monto total = F1 + F3 = 298 028.05 + 562 912.36 = $860 940.41
+Anualidades vencidas, anticipadas y diferidas 319

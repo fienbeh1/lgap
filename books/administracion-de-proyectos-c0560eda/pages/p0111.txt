@@ -1,0 +1,41 @@
+Iniciación del proyecto 87
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de un software
+1. Objetivo de negocios
+Una vez trabajados los procesos de negocio en un esfuerzo previo con énfasis en su integración, la empresa está preparada para realizar su automatización.
+Este proyecto trata sobre la selección de un software integral para informatizar los procesos siguientes:
+Compras–recepción–inventario de materia prima–cuentas por pagar.
+Ventas–facturación–entrega–cuentas por cobrar.
+Producción–inventario de producto terminado.
+Contabilidad y bancos.
+•
+•
+•
+•
+El objetivo del proyecto consiste en lograr una mejora relevante en la efi ciencia en general de la empresa, proceso a
+proceso, en un tiempo aproximado de un año. La efi ciencia se medirá a través de los indicadores de medición del
+desempeño de cada proceso.
+2. Descripción de los productos
+Al terminar el proyecto se habrán obtenido los productos siguientes:
+a) Reporte de la situación actual.
+b) Manual de requisitos de información y otros.
+c) Matriz de requisitos vs. paquetes de software a considerar.
+d) Reporte de selección del software.
+e) Contrato de compra del software.
+f) Manual de los procesos de producción actualizados.
+g) Reporte del entrenamiento del personal.
+h) El software instalado y operando.
+i) Manuales de usuario y técnico del software.
+j) Reporte de evaluación del proyecto.
+3. Líneas estratégicas de la empresa
+En el plan estratégico y tecnológico de la empresa realizado con anterioridad se especifi can las líneas de trabajo en
+el contexto de la preocupación por mejorar la efi ciencia en los procesos administrativos y el proceso de producción, lo
+que da pie a la defi nición de una cartera de proyectos en el sentido de:
+Mejorar los procesos de la empresa, en particular buscando su integración entre sí.
+Dotarla de un sistema de rendición de cuentas.
+Desarrollar la cultura organizacional de la empresa.
+Automatizar sus procesos.
+•
+•
+•
+•

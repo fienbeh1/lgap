@@ -1,0 +1,32 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Trazo de probabilidad de las lecturas
+Normal
+Media
+112.9
+7.730
+0.242
+0.746
+Desv. est.
+N
+AD
+Valor p
+Porcentaje
+Lectura
+llevado a su mesa. A continuación se presenta el tiempo, en minutos, de 25 mesas la noche del
+sábado pasado.
+¿Es razonable concluir que estas lecturas siguen una distribución normal? Utilice un nivel de significancia de 0.05. Mediante el siguiente análisis, pruebe la hipótesis nula de que la distribución de
+tiempos es normal. Cite dos razones que avalen su decisión.
+Trazo de probabilidad de los tiempos
+Normal
+Media
+40.88
+14.84
+0.874
+0.021
+Desv. est.
+N
+AD
+Valor p
+Porcentaje
+1 0
+Tiempo

@@ -1,0 +1,171 @@
+b)
+=
+(1
+2)
++
+=
++
+(1
+3)
++
++
+=
++
++
+(1
+4)
++
++
++
+=
++
++
++
+c)
+×
++
+=
+(1
+9)
+(12
+9)
+×
++
+=
+(123
+9)
+×
++
+=
+(1234
+9)
+11111
+×
++
+=
+14. Se compra un automóvil nuevo en $360 800. Si el automóvil se deprecia
+el 20% cada año, entonces su valor al final del año n viene dado por la
+fórmula recursiva
+=
+−
+a
+a
+0.80
+n
+n 1 , con
+a
+360 800
+. Encuentre el valor del
+automóvil al final de cada uno de los próximos cuatro años.
+15. Una población tiene actualmente 1 230 000 habitantes. Si la población
+crece a un ritmo del 2.3% anual, entonces el número de habitantes al final del año n viene dado por la fórmula recursiva
+=
+−
+a
+a
+1.023
+n
+n 1 , con
+a
+1 230 000
+. ¿Cuántos habitantes tendrá la población al cabo de 4 años?
+⎤
+16. La fórmula recursiva
+=
++
+⎡
+−
+x
+x
+a
+x
+n
+n
+⎥⎥⎥
+−
+⎢⎢⎢
+n
+, con
+x
+k
+, se utiliza para
+⎦
+⎣
+aproximar
+a , donde k es una suposición inicial del valor de la raíz cuadrada. Utilice la fórmula para estimar 5 , calculando 5 términos. Compare
+el resultado obtenido con el valor que proporciona una calculadora.
+Para
+saber
+más
+P
+s
+m
+Si desea profundizar
+en el tema de la
+sucesión de Fibonacci,
+visite las páginas:
+r www.arrakis.es/
+17. Una institución financiera contrató a un ingeniero financiero con un salario inicial de $343 200 al año y se le promete aumentos de $12 000 cada
+año. Si Sn representa el salario en el n-ésimo año de empleo,
+a) Encuentre una fórmula recursiva que permita calcular Sn;
+b) Utilizando la fórmula obtenida, calcule el salario del ingeniero financiero en su cuarto año de empleo.
+~mcj/fibonacc.htm
+r https://es.khan
+academy.org/
+math/recreationalmath/vi-hart/
+spirals-fibonacci
+18. Una agencia automotriz tiene varios planes de crédito, además del pago
+de contado. Por ejemplo, para un automóvil que cuesta $280 000 de contado, un plan de crédito consiste en pagar $1974 en la primera mensualidad
+e ir aumentando ésta en $250 cada mes, durante los 48 meses de plazo.
+La Asociación
+Fibonacci es una
+organización que se
+dedica al estudio de la
+sucesión de Fibonacci.
+The Fibonacci Quarterly
+es la publicación
+oficial de la asociación
+y su sitio en Internet
+es www.mscs.dal.ca/
+Fibonacci
+a) Encuentre una fórmula recursiva que permita calcular el valor del abono en el n-ésimo mes.
+b) Utilizando la fórmula obtenida, calcule el valor de los primeros cinco
+abonos mensuales.
+19. La sucesión definida como
+=
+=
+=
++
+−
+−
+a
+a
+a
+a
+a
+1,
+1,
+n
+n
+n
+1 , con n  3, 4, 5,…,
+se llama sucesión de Fibonacci, en honor del matemático italiano Leonardo
+de Pisa (11701250), mejor conocido como Fibonacci (que significa “hijo de
+Bonacci”). Esta sucesión presenta muchos patrones interesantes y tiene
+muchas aplicaciones, ya que existen infinidad de fenómenos naturales
+que se comportan como la sucesión de Fibonacci. Utilizando la fórmula
+de recurrencia dada, obtenga los primeros doce términos de la sucesión de Fibonacci.
+Algunas personas
+sostienen que es
+posible utilizar
+las sucesiones, en
+especial la sucesión
+de Fibonacci, para
+llevar a cabo un
+análisis técnico del
+mercado de valores.
+Para leer sobre este
+tema, visite la página
+www.arrakis.es/~mcj/
+gallego.htm
+Sucesiones y series

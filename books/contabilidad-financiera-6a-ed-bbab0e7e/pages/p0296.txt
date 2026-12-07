@@ -1,0 +1,77 @@
+Documentos por cobrar
+Nombre: estimación por cuentas incobrables
+Cuenta núm. 1030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 01, 2014
+Saldo
+$13 500
+4 D-1
+$8 500
+Saldo fi nal
+5 000
+Reapertura de cuentas de clientes
+En algunos casos, una cuenta que se había cancelado por incobrable puede cobrarse en forma total o
+parcial en una fecha posterior; cuando se recibe el pago debe invertirse el asiento de cancelación y se
+lleva la cuenta a los registros para hacer asientos en la cuenta del cliente. Una vez registrado el asiento
+invertido y el cobro recibido a cuenta, los libros mostrarán que la cuenta fue cancelada y recuperada más
+tarde. En el caso de que el cliente haga una compra a crédito en el futuro, toda la información necesaria
+para aprobar o rechazar su pedido se encontrará en los registros.
+Para mostrar la reapertura de cuentas obsérvese el ejemplo de la empresa Pisos Modernos, S.A. El
+asiento realizado para cancelar su cuenta fue el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Mayo 03, 2014
+Estimación por cuentas incobrables
+$8 500
+Clientes/Pisos Modernos, S.A.
+$8 500
+Cancelación de la cuenta Pisos Modernos, S.A., por incobrable.
+En julio 20 se recibió un cheque de esa compañía por $4 000 como pago parcial de su cuenta atrasada. La operación para registrar esta operación se hará como sigue:
+Fecha
+Detalle
+Debe
+Haber
+Julio 20, 2014
+Clientes/Pisos Modernos, S.A.
+$4 000
+Estimación por cuentas incobrables
+$4 000
+Para reabrir con $4 000 la cuenta cancelada el 3 de mayo.
+Fecha
+Detalle
+Debe
+Haber
+Julio 20, 2014
+Bancos
+$4 000
+Clientes/Pisos Modernos, S.A.
+$4 000
+Para registrar el efectivo recibido de la cuenta pendiente.
+Para cualquier pago adicional que se reciba del cliente es necesario preparar los dos asientos.
+Documentos por cobrar
+Al obtener un préstamo de una institución fi nanciera o alguna otra entidad, en general
+se requiere que el prestatario pague ciertos honorarios, llamados intereses , por el uso
+del dinero. Cuando el prestatario recibe el dinero, fi rma una promesa por escrito de que
+pagará al prestamista en una fecha futura el monto del préstamo más los intereses. Esta
+promesa por escrito fi rmada por el prestatario se llama pagaré .
+Intereses
+Honorarios que se pagan a un prestatario, institución financiera u otra entidad,
+por el uso del dinero.
+Una compañía puede aceptar documentos de un cliente como pago de un adeudo
+(documentos por cobrar ); casi siempre los documentos que se reciben de clientes o
+los que se entregan a proveedores son pagarés. El interés que se recibe de un cliente,
+cuando efectúa el pago del documento, se acredita a ingreso por interés; por su parte,
+el interés pagado sobre un documento dado a un acreedor se carga a la cuenta gastos
+de intereses .
+Pagaré
+Promesa por escrito, firmada por el prestatario, de que pagará al prestamista en
+una fecha futura el monto del préstamo
+más los intereses.
+Por ejemplo, el 2 de junio de 2014, la empresa Mármoles Italianos, S.A., recibió de un cliente un
+documento por un año con un valor de $350 000, con un interés de 12% anual; al vencimiento del docu-

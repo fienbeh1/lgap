@@ -1,0 +1,58 @@
+Capítulo 9 Inventarios
+el valor del inventario fi nal por el método del precio al menudeo, se debe incorporar una columna para
+costo y otra para precio al menudeo; además, salvo cuando se trate de algo diferente, se debe anotar la
+siguiente información en ambas columnas:
+a ) Inventario inicial.
+b ) Suma de las compras del año.
+c ) Gastos de fl etes, sólo en la columna del costo, y es necesario sacar un subtotal de las dos columnas.
+d ) Devoluciones sobre compras del subtotal, para obtener las mercancías disponibles estimadas.
+e ) Rebajar las ventas netas reales del periodo, de las mercancías disponibles, a precio de menudeo,
+para obtener el inventario fi nal estimado a precios de menudeo.
+f ) División del costo de las mercancías disponibles por el precio al menudeo, para obtener la relación
+de costo a menudeo.
+g ) Multiplicación del inventario fi nal estimado a precio de menudeo por la proporción obtenida en el
+punto anterior.
+La información que se ofrece a continuación muestra el inventario fi nal estimado al 31 de diciembre
+de 2014 de Electrodomésticos, S. A., según el método del precio al menudeo:
+Precio
+al menudeo
+Costo
+1. Inventario 1 de enero de 2014
+$79 000
+$125 266
+2. Más: compras
+61 000
+121 000
+3. Más: fl etes sobre compras
+10 000
+Total
+$150 000
+$246 266
+4. Menos: devoluciones sobre compras
+(8 000)
+(9 600)
+Mercancía disponible para la venta, estimada
+$142 000
+$236 666
+5. Menos: ventas netas
+(126 400)
+Inventario fi nal a precio de menudeo, estimado al
+31 de diciembre de 2014
+$110 266
+6. Relación costo a precio, al menudeo
+60%
+7. Inventario al costo, estimado
+$66 160
+2. Método de la utilidad bruta
+Para obtener una estimación razonable del costo del inventario fi nal, de acuerdo con el método de la
+utilidad bruta, es necesario que el porcentaje de utilidades brutas sobre ventas haya mantenido cierta
+estabilidad durante los años más recientes. En los siguientes seis pasos se describe este método:
+1. Añada el costo del inventario inicial al costo de compras, más los cargos por fl etes, y obtenga un
+subtotal.
+2. Rebaje las devoluciones sobre compras del subtotal del paso anterior, a fi n de obtener el costo de
+las mercancías disponibles para la venta.
+3. Deduzca las devoluciones sobre ventas de las ventas brutas, para determinar las ventas netas.
+4. Multiplique las ventas netas por el porcentaje de utilidad bruta, para llegar a la utilidad bruta estimada.
+5. Rebaje la utilidad bruta estimada de las ventas netas, para obtener el costo de las mercancías vendidas.
+6. Rebaje el costo de la mercancía vendida, calculada en el paso anterior, de las mercancías disponibles para la venta, a fi n de determinar el inventario fi nal estimado, a precios de costo.
+En el siguiente ejemplo de la empresa Electrodomésticos, S. A., se muestra el inventario fi nal estimado mediante el método de la utilidad bruta, suponiendo una tasa promedio de utilidad bruta de 30%.

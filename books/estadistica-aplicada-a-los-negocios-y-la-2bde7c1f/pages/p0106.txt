@@ -1,0 +1,57 @@
+3.12 Medidas de dispersión
+Multas
+Mes
+(X)
+X  
+(X  )2
+Enero
+10
+Febrero
+12
+Marzo
+7
+Abril
+11
+Mayo
+1
+Junio
+Julio
+Agosto
+Septiembre
+Octubre
+Noviembre
+Diciembre
+19
+Total
+1 488
+1.
+Para comenzar, es necesario determinar la media aritmética de la población. El número
+total de multas aplicadas en el año es de 348, así que la media aritmética por mes es 29.
+N  19  17  . . .  10
+  X
+ 348
+12  29
+2.
+En seguida se calcula la diferencia entre la media y cada observación. Ésta se muestra en
+la tercera columna de la tabla. Recuerde que previamente en este capítulo (página 61), se
+indicó que la suma de las diferencias entre cada valor y la media es 0. En la hoja de cálculo, la suma de las diferencias entre la media y el número de multas de cada mes es 0.
+3.
+El siguiente paso es elevar al cuadrado la diferencia entre cada valor mensual, operación
+que se muestra en la cuarta columna de la tabla. Al elevar las diferencias al cuadrado, convertimos tanto los valores positivos como negativos a un signo de más. Por lo tanto, cada
+diferencia será positiva.
+4.
+Se suman las diferencias elevadas al cuadrado. El total de la cuarta columna es 1 488. A
+esto se refiere la ecuación (X  )2.
+5.
+Finalmente, dividimos las diferencias elevadas al cuadrado por N, el número de observaciones que se realizaron.
+©(X
+)2
+1 488
+N
+Así, la variación de la población con respecto al número de multas es de 124.
+Como en el caso del rango y la desviación media, la varianza se emplea para comparar la
+dispersión entre dos o más conjuntos de observaciones. Por ejemplo, se calculó que la varianza del número de multas levantadas en Beaufort County fue de 124. Si la varianza del número
+de multas aplicadas en Marlboro County, Carolina del Sur, es de 342.9, se concluye que: 1) hay
+menos dispersión en la distribución del número de multas levantadas en Beaufort (ya que 124
+es menor que 342.9); 2) el número de infracciones en Beaufort County se encuentra más apiñado en torno a la media de 29 que el número de multas levantadas en Marlboro County. Por
+consiguiente, la media de multas aplicadas en Beaufort County constituye una medida de ubicación más representativa que la media de multas en Marlboro County.

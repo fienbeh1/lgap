@@ -1,0 +1,54 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+La gráfica anterior de la media es un ejemplo de una gráfica de control que ofrece cierta
+información adicional. Observe la dirección de las últimas cinco observaciones de la media.
+Todas están arriba de
+, y, de hecho, las últimas dos observaciones están fuera de control. Es
+poco probable que las medias de la muestra aumentaran durante seis observaciones consecutivas, lo cual es otra indicación de que el proceso está fuera de control.
+X
+Autoevaluación 19-2
+La gerente de River City McDonald’s selecciona al azar cuatro clientes por hora. Luego, mide el
+tiempo, en minutos, entre la entrada de la orden que ellos solicitan y su entrega. Los resultados son
+los siguientes.
+Tiempos de la muestra
+Hora
+9 a.m.
+10 a.m.
+11 a.m.
+a)
+Calcule el tiempo medio de espera, el rango medio y determine los límites de control de la media
+y el rango, y trace con ellos un diagrama.
+b)
+¿Las mediciones están dentro de los límites de control? Interprete la gráfica.
+Ejercicios
+3.
+Describa la diferencia entre variación asignable y variación aleatoria.
+4.
+Describa la diferencia entre una gráfica de control de atributos y una gráfica de control de variables.
+5.
+De una línea de producción se toman muestras de tamaño n  4.
+a) ¿Cuál es el valor del factor A2 para determinar los límites de control superior e inferior de la
+media?
+b) ¿Cuáles son los valores de los factores D3 y D4 para determinar los límites de control superior
+e inferior de la media?
+6.
+De un proceso de manufactura se seleccionan muestras de 5. La media de los rangos de la muestra es 0.50. Estime la desviación estándar de la población.
+7.
+En Piatt Bakery se acaba de instalar un nuevo horno industrial. Para conocer la temperatura del
+horno, un inspector lee la temperatura en cuatro lugares distintos dentro del horno cada media
+hora. La primera lectura, a las 8:00 a.m., fue de 340 grados Fahrenheit. (Para facilitar los cálculos
+en la siguiente tabla sólo se dan los primeros dos dígitos.)
+Lectura
+Hora
+8:00 a.m.
+8:30 a.m.
+9:00 a.m.
+9:30 a.m.
+10:00 a.m.
+10:30 a.m.
+a) Con base en esta experiencia inicial, determine los límites de control de la temperatura media.
+Determine la media total. Trace la experiencia en una gráfica.
+b) Interprete la gráfica. ¿Parece haber una hora en que la temperatura está fuera de control?
+8.
+Consulte el ejercicio 7.
+a) Con base en esta experiencia inicial, determine los límites de control del rango. Trace la experiencia en una gráfica.
+b) ¿Parece haber una hora en la que hay demasiada variación de temperatura?

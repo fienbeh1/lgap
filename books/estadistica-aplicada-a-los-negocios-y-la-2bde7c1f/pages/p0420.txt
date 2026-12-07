@@ -1,0 +1,26 @@
+11.6 Comparación de muestras dependientes e independientes
+Excel tiene un procedimiento denominado “Prueba t: Dos muestras apareadas para
+medias” que realiza los cálculos de la fórmula (11-9). La captura de pantalla de este procedimiento aparece a continuación.
+El valor calculado de t es 3.305, y el valor p de dos colas, 0.009. Como el valor p es menor
+que 0.05, se rechaza la hipótesis de que la media de la distribución de las diferencias entre los
+avalúos es cero. De hecho, este valor p se encuentra entre 0.01 y 0.001. Hay una pequeña
+posibilidad de que la hipótesis nula sea verdadera.
+11.6 Comparación de muestras
+dependientes e independientes
+Con frecuencia, los estudiantes principiantes confunden la diferencia entre las pruebas de
+muestras independientes [fórmula (11-6)] con las pruebas de muestras dependientes [fórmula
+(11-9)]. ¿Cómo distinguir la diferencia entre muestras dependientes e independientes? Hay
+dos tipos de muestras dependientes: 1) las que se caracterizan por una medición, una intervención de algún tipo y después otra medición, y 2) una relación o agrupación de las observaciones. Para explicarlo con más detalle:
+1.
+El primer tipo de muestra dependiente se caracteriza por una medición seguida de una
+intervención de alguna clase y después otra medición. Esto se puede denominar un estudio de “antes” y “después”. Dos ejemplos ayudarán a explicarlo mejor. Suponga que
+desea demostrar que, al colocar bocinas en el área de producción y tocar música relajante, aumenta la producción. Comienza con la selección de una muestra de trabajadores y
+una medición de sus resultados en las condiciones actuales. Después instala las bocinas
+en el área de producción y vuelve a medir la producción de los mismos trabajadores. Hay
+dos mediciones: antes de colocar las bocinas en el área de producción y después. La
+intervención es la colocación de las bocinas en el área de producción.
+Un segundo ejemplo comprende una empresa educativa que ofrece cursos diseñados
+para incrementar las calificaciones en los exámenes y la capacidad para leer (SAT).
+Suponga que la empresa quiere ofrecer un curso que ayudará a los alumnos de primer año
+de preparatoria a aumentar sus puntajes en el SAT. Para iniciar, cada estudiante presenta
+el SAT en el primer año de preparatoria. Durante el verano, entre los años primero y último, participan en el curso que les proporciona consejos para presentar exámenes. Para

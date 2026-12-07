@@ -1,0 +1,90 @@
+Relación de proveedores
+Harinera La Providencia, S. A.
+Av. Las Américas 550
+Col. Cuauhtémoc, Monterrey, N. L.
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 01, 2014
+Saldo
+$40 000
+$40 000
+1 D-1
+$40 000
+18 000
+18 000
+10 000
+8 000
+Chocolates y Caramelos, S. A.
+Valencia 5600
+Col. Valle Verde, México, D. F.
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 01
+Saldo
+$5 000
+$5 000
+6 000
+11 000
+$4 000
+7 000
+1 000
+8 000
+Abastecedora del Pastelero, S. A.
+5 de Febrero 890
+Col. Centro, Guadalajara, Jal.
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 01
+Saldo
+$0
+6 D-2
+$30 000
+30 000
+Confi tes y Coberturas, S. A.
+Centenario 1979
+Col. República, Veracruz, Ver.
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 01
+Saldo
+$0
+3 D-1
+$7 000
+7 000
+5 D-2
+$2 000
+5 000
+8 D-2
+5 000
+11 D-3
+10 000
+10 000
+Figura 12.6 Mayor auxiliar de proveedores.
+Las cuentas por cobrar y pagar se clasifi can en orden alfabético, de acuerdo con el nombre del cliente o acreedor. El modelo más usual de hoja de mayor auxiliar está formado por tres columnas, de saldo
+continuo, con columnas para el debe, haber y saldo, como se muestra a continuación:
+Modelo de mayor auxiliar
+Nombre: Harinera La Providencia
+Dirección: Ave. Las Américas 550, Col. Cuauhtémoc
+Ciudad y Estado: Monterrey, N. L.
+Condiciones: 2/10 n/30
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Marzo 04, 2014
+1 D-1
+$40 000
+$40 000

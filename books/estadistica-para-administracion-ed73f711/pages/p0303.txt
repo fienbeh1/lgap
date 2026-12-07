@@ -1,0 +1,41 @@
+Inferencia estadística con una muestra pequeña
+1. La distribución t es simétrica con respecto a la media (m 5 0) y toma valores entre 2` y 1 `.
+Es más aplanada en el centro y más dispersa en los extremos (debido a que presenta mayor
+variabilidad), como se muestra en la figura 7.12.
+Z $ 30
+Distribución t
+n = 15
+m = 0
+2`
+1`
+F
+Figura 7.12
+2. Su distribución es mayor que 1, a diferencia de la distribución normal estandarizada, donde el
+valor es igual que 1 (s2 5 1). En la distribución t, su varianza se define como:
+n
+n
+(7.4)
+s 5
+3. La distribución t es una familia de curvas diferentes, cada una de ellas con su propia varianza.
+Si se toma una muestra aleatoria de una población que tiene una distribución normal, el estadístico t quedaría definido como:
+2m
+t
+X
+(7.5)
+S
+n
+con n 2 1 grados de libertad (gl 5 n 2 1)
+donde:
+X 5 media aritmética de la muestra (media muestral).
+m 5 media aritmética de la población (media poblacional).
+S
+n 5 error estándar de la media muestral.
+En esta relación (7.5) se observa que a medida que n se incrementa (es decir, los grados de libertad
+aumentan), la distribución t se aproxima a la distribución normal estandarizada (Z).
+Los grados de libertad (gl) representan el número de valores que pueden elegirse libremente en
+una muestra y que permiten encontrar el valor de un parámetro.
+Por ejemplo, supóngase que se tiene una muestra de tres datos cuyo promedio es 18, es decir,
+(a 1 b 1 c) / 3 5 18. Si se elige que a toma un valor de 10 y b de 4, entonces c ya no es libre de tomar
+cualquier valor, ya que solo le queda 40; o bien, si a 5 6 y b 5 7, entonces c solo puede tomar el
+valor 41, realizando la operación (6 1 7 1 41)/3 5 18 se comprueba el valor de c. Entonces se
+tiene que:

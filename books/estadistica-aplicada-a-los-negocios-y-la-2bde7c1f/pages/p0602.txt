@@ -1,0 +1,48 @@
+15.4 Elaboración de números índice
+15.3 ¿Por qué convertir datos en índices?
+La recopilación de números índice no es una innovación reciente. A un italiano, G.R. Carli, se
+le acredita la creación de los números índice en 1764. Los incorporó en un reporte que hizo
+respecto de las fluctuaciones de precios en Europa de 1500 a 1750. En Estados Unidos no
+hubo un enfoque sistemático evidente para recopilar y reportar datos en forma de índice hasta
+alrededor de 1900. El índice del costo de la vida (que en la actualidad se denomina Índice
+de Precios al Consumidor) se introdujo en 1913, y desde entonces se compila una larga lista de índices.
+Los índices permiten expresar
+un cambio de precio,
+cantidad o valor como
+porcentaje.
+¿Por qué convertir los datos en índices? Un índice es una forma conveniente para expresar un cambio en un grupo diverso de artículos. El Índice de Precios al Consumidor (IPC), por
+ejemplo, abarca cerca de 400 artículos, entre ellos pelotas de golf, podadoras de césped,
+hamburguesas, servicios funerarios y tarifas de dentistas. Los precios se expresan en dólares
+por libra, caja, yarda y muchas otras unidades distintas. Sólo mediante la conversión de los
+precios de estos diversos bienes y servicios en un número índice, el gobierno federal estadounidense y otros organismos preocupados con la inflación se mantienen informados del movimiento general de los precios al consumidor.
+La conversión de datos en índices también facilita la evaluación de la tendencia en una
+serie compuesta de números muy grandes. Por ejemplo, la estimación de las ventas al menudeo por internet (e-commerce) del cuarto semestre de 2010, ajustado a la variación estacional, fue de $36 200 000. Las ventas de e-commerce del cuarto trimestre de 2009 sumaron de
+$30 700 000. Esta cifra representa un incremento de $5 500 000. Si las ventas de e-commerce del cuarto trimestre de 2010 se expresan como un índice basado en el cuarto trimestre de
+2009, el aumento es de 17.9%.
+Ventas de e-commerce, 4o. trim. 2010
+Ventas de e-commerce, 4o. trim. 2009 (100)
+$36 200 000
+$30 700 000 (100)
+117.9
+15.4 Elaboración de números índice
+Ya hemos visto cómo se elabora un índice de precios simple. El precio de un año seleccionado (como 2010) se divide entre el precio del año base. El precio en el periodo base se designa p0, y un precio que no sea el periodo base se conoce como periodo dado o seleccionado,
+y se designa pt. Para calcular este índice de precios simple P con 100 como valor base de un
+periodo dado, utilice la fórmula:
+(15-1)
+P  pt
+ 100
+p0
+Suponga que el precio de un paquete de vacaciones de fin de semana durante el otoño
+(con alojamiento y todos los alimentos) en Tryon Mountain Lodge, en el oeste de Carolina del
+Norte en 2000, fue de $450. El precio aumentó a $795 en 2010. ¿Cuál es el índice de precios
+de 2010 con el año 2000 como periodo base y 100 como valor base? Es 176.7, determinado
+por:
+(100)  $795
+P  pt
+$450 (100)  176.7
+p0
+La interpretación de este resultado es que el precio del paquete de fin de semana durante el
+otoño aumentó 76.7% de 2000 a 2010.
+El periodo base no necesita ser un año individual. Observe en la tabla 15-1 que si se
+emplea 2000-2001  100, el precio base de la engrapadora sería de $21 [determinado al calcular el precio medio de 2000 y 2001: ($20  $22)/2  $21]. Los precios $20, $22 y $23 se
+promedian si se selecciona 2000-2002 como base. El precio medio sería de $21.67. Los índices elaborados con los tres periodos bases distintos se reportan en la tabla 15-1. (Observe

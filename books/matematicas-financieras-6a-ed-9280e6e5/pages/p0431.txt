@@ -1,0 +1,110 @@
+Solución
+A(1.02)59
+A
+A(1.02)
+A(1.02)2
+A(1.02)3
+…
+560 000
+60 meses
+Se despeja A de la ecuación (9.6):
+(560 000) 0.02
+0.21
+−
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+P j
+i
+j
+i
+(
+)
+(1
+) (1
+)
+=
+−
++
++
+−
+=
+n
+n
+−
+−
+(1
+0.02)
+0.21
+⎞
++
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+A
+$8825.50
+Mes
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+560 000.00
+974.50
+9800.00
+8825.50
+560 974.50
+815.04
+9817.05
+9002.01
+561 789.54
+649.27
+9831.32
+9182.05
+562 438.81
+476.99
+9842.68
+9365.69
+562 915.80
+298.02
+9851.03
+9553.01
+563 213.82
+112.17
+9856.24
+9744.07
+563 325.99
+80.75
+9858.20
+9938.95
+563 245.24
+280.94
+9856.79
+10 137.73
+562 964.30
+Observe que las primeras seis amortizaciones son negativas; es decir, la deuda
+crece debido a que los intereses mensuales son mayores que el abono. A partir del
+séptimo mes comienza a reducirse la deuda.
+■
+Ejemplo 9.22
+El señor Santoyo es el beneficiario de una herencia por $1 780 000, la cual le será entregada en pagos semestrales vencidos que estarán aumentando al 5% semestral. Si
+al final del primer semestre recibe $60 027.32 y la herencia está invertida en un fondo
+que paga el 9.5% capitalizable cada semestre, calcule cuántos pagos recibirá en total
+el señor Santoyo y de cuánto será el último pago.
+Solución
+El diagrama de tiempo es el siguiente:
+x
+…
+60 027.32
+63 028.69
+66 180.12
+1 780 000
+n semestres
+Matemáticas financieras

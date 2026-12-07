@@ -1,0 +1,49 @@
+Determinación de la Variabilidad de los Costos Indirectos de
+Fabricación
+Después de haber establecido el nivel de actividad sobre el cual se basarán los costos indirectos
+de fabricación, es necesario estimar cuáles costos indirectos de fabricación estarán a este nivel.
+Con el fin de lograr esto, se requiere tener un conocimiento de la naturaleza de la variabilidad
+de cada costo indirecto de fabricación.
+Al elaborar las tasas de costos indirectos predeterminados, la experiencia pasada modificada
+por las expectativas futuras en lo que respecta a los tos indirectos de fabricación. Los ajustes
+de las cantidades de pesos estimadas de los costos indirectos de fabricación se hacen debido a
+factores tales como la inflación en los costos de reemplazo de activo fijo, los cambios previos
+en las tasas salariales de la mano de obra indirecta, los aumentos previstos en el precio de
+compra de materiales indirectos y una mayor actividad de mantenimiento. Tales cambios, que
+posiblemente no se previeron a principios de año cuando se elaboraron las tasas, también
+pueden ocasionalmente necesitar de un nuevo cambio en las tasas durante el año.
+Una de las técnicas para determinar la variabilidad de los costos es el diagrama de dispersión.
+El diagrama de dispersión descubre la línea de tendencia, es decir, la línea de regresión de dos
+series de datos. En el anexo 6-2 aparece un diagrama de dispersión basado sobre los costos de
+suministros empleados y de la mano de obra directa que se da a continuación. Con el fin de que
+los datos sean válidos, éstos deben ser comparables. Por ejemplo, los precios de suministros y
+las tasas salariales de la mano de obra directa deben haber sido constantes durante el periodo
+estudiado o haberse ajustado a los cambios que hubiesen tenido lugar.
+Período
+Costo promedio de
+Costo promedio de mano
+de obra directa por mes
+suministros
+empleados
+por
+mes
+Trimestre de 2005
+Cuarto
+$1.065.000
+$25.000.000
+Tercero
+875.000
+20.000.000
+Segundo
+990. 000
+22. 500. 000
+Primero
+865.000
+18.000.000
+Trimestre de 2004
+Cuarto
+650.000
+10.000.000
+Tercero
+720.000
+15.000.000

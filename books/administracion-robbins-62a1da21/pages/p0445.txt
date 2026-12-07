@@ -1,0 +1,41 @@
+El dilema de un gerente
+En Almere, Holanda, encontrará una tienda que ha dado un gran
+salto hacia el siglo XXI para vender un producto que ha existido por
+miles de años.1 La librería Selexyz utiliza un sistema de administración de inventario, RFID (identificación por radiofrecuencia),
+que coloca etiquetas en cada artículo de sus repisas. Gracias
+a la tecnología inalámbrica RFID, los empleados ya no tienen
+que hacer el inventario a mano, ya no se pierden los libros,
+y los clientes pueden identificar fácilmente en segundos la
+ubicación exacta de cualquier libro de la tienda. Desde que
+se implementó el sistema, las ventas de la tienda han sido 25
+por ciento más elevadas que las ventas promedio de la librería
+Selexyz, y la tienda es más eficiente. Se esperaba que las utilidades crecieran 40 por ciento. El director de IT de la compañía
+mencionó que antes de utilizar la RFID, “la gente tenía que
+buscar manualmente en cada caja, y cada búsqueda se llevaba
+de cinco a seis minutos por caja. Hoy en día, por medio de
+esta tecnología, el tiempo de búsqueda se redujo a menos
+de 10 segundos”. Ahora, Boekhandels Groep Nederland, el
+minorista holandés que abrió las tiendas Selexyz, quiere
+implementar el sistema en los 42 puntos de venta Selexyz.
+Suponga que estuviera a cargo de hacer esto.
+¿Usted qué haría?
+Es probable que nunca haya pensado mucho en cómo las organizaciones “producen” los
+bienes y servicios que compra o utiliza. Pero éste es un proceso importante. Sin él, no
+tendría un automóvil, bocadillos de McDonald’s, o incluso un camino de montaña en un
+parque local para disfrutar. Las organizaciones deben tener sistemas de operación bien
+estudiados y bien diseñados, sistemas de control organizacional y programas de calidad
+para sobrevivir en el entorno global actual que es cada vez más competitivo, y es responsabilidad de los gerentes manejar esos asuntos.
+APRENDIZAJE 18.1 
+Dentro de la fábrica de Intel de Nuevo México, la empleada Trish Roughgarden es conocida como una “semilla”; un título no oficial para los técnicos que transfieren el know-how
+de manufactura de una planta de Intel a otra.2 Su trabajo es garantizar que esta fábrica
+funcione exactamente igual que una que se instaló anteriormente en Oregon. Cuando se
+inauguró otra planta en Irlanda, otras cientos de semillas copiaron las mismas técnicas.
+Las instalaciones de la compañía en Arizona también se beneficiaron de la “siembra”. Lo
+que hacen las semillas es parte de una estrategia conocida como “Copiar exactamente”,
+la cual implementó Intel después de que algunas variaciones frustrantes entre las fábricas
+afectaron la productividad y la calidad de los productos. Por la intensa competencia que
+existe en la industria de los fabricantes de chips, Intel sabe que la forma de manejar las
+operaciones es determinante para su éxito.
+¿Qué es la administración de operaciones? El término se refiere al proceso de transformación que convierte los insumos en productos y servicios terminados. La figura 18-1 muestra
+este proceso de manera muy simplificada. El sistema toma los insumos (personal, tecnología, capital, equipo, materiales e información) y los transforma a través de diversos procesos,
+procedimientos, actividades laborales, etcétera, en productos y servicios terminados. Debido

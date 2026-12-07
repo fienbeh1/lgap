@@ -1,0 +1,70 @@
+LANZAMIENTO DE NUEVAS OFERTAS DE MERCADO | CAPÍTULO 15
+ESTIMACIÓN DE LAS VENTAS TOTALES Las ventas totales estimadas corresponden a la suma
+de la estimación de las ventas de primera vez, las ventas de reemplazo y las ventas repetidas. Los métodos de
+estimación de ventas dependen de si el producto se compra una sola vez (por ejemplo, un anillo
+de compromiso o una residencia para la jubilación), con poca frecuencia o a menudo. En el caso de los
+productos que se compran una sola vez, las ventas son altas al principio, alcanzan un punto máximo y
+luego van acercándose a cero conforme se agota el número de compradores potenciales [vea la figura
+15.6(a)]. La curva no llegará a cero mientras nuevos compradores sigan entrando en el mercado.
+Los productos de compra poco frecuente, como automóviles, hornos de microondas y maquinaria industrial, presentan ciclos de sustitución determinados por el desgaste físico o la obsolescencia
+asociada con cambios de estilo, características y desempeño. Para proyectar las ventas de esta categoría de productos es necesario calcular por separado las ventas de primera vez y las ventas de
+reemplazo [vea la figura 15.6(b)].
+(a) Producto que se
+compra una sola vez
+Ventas
+Tiempo
+Los productos de compra frecuente, como los bienes perecederos industriales o de consumo, registran ventas con un ciclo de vida similar al de la figura 15.6(c). El número de compradores primerizos
+aumenta al principio y después va disminuyendo conforme se reduce el número de consumidores (suponiendo que la población permanece constante). Las compras repetidas se realizan al poco tiempo,
+siempre y cuando el producto satisfaga a algunos compradores. Con el tiempo, la curva de ventas se estanca en un volumen de ventas repetidas constantes; para ese momento, el producto deja de ser nuevo.
+(b) Producto de compra
+poco frecuente
+Para estimar las ventas, la primera tarea del gerente consiste en obtener una estimación de las compras de primera vez del producto en cada periodo. Para estimar las ventas de reemplazo, la gerencia
+debe investigar la distribución anual de supervivencia del producto, es decir, el número de unidades que
+fracasan el primer año, el segundo año, el tercer año, etc. El extremo inferior de la distribución indica
+el momento en que comenzarán a producirse las primeras ventas de reemplazo. Puesto que las ventas
+de reemplazo son difíciles de calcular antes de que el producto esté en uso, algunos fabricantes basan su
+decisión de lanzar un producto nuevo exclusivamente en las estimaciones de las ventas de primera vez.
+Ventas de
+reemplazo
+Ventas
+Tiempo
+En el caso de un producto nuevo de compra frecuente, el vendedor debe estimar las ventas repetidas
+tanto como las ventas de primera vez. Un índice elevado de compras repetidas indica que los consumidores están satisfechos; es probable que las ventas permanezcan en un nivel elevado incluso cuando
+terminen todas las ventas de primera vez. Algunos productos y marcas se adquieren unas cuantas veces
+y después se abandonan. El cepillo de dientes desechable Wisp de Colgate fue bien recibido durante sus
+numerosas pruebas, pero las ventas de repetición se redujeron considerablemente después de eso.89
+(c) Producto de compra
+frecuente
+Ventas
+repetidas
+Ventas
+ESTIMACIÓN DE COSTOS Y UTILIDADES Los departamentos de investigación y desarrollo, producción, marketing y finanzas se encargan de estimar los costos. La tabla 15.3 ilustra una
+proyección a cinco años de ventas, costos y utilidades para la bebida instantánea para el desayuno.
+El renglón 1 muestra los ingresos de ventas proyectadas para los cinco primeros años. La empresa
+espera vender $11 889 000 (aproximadamente 500 mil cajas a $24 cada una) durante el primer año. Estas
+proyecciones están respaldadas por una serie de supuestos sobre la tasa de crecimiento del mercado, la
+participación de mercado de la empresa y el precio del producto. El renglón 2 muestra el costo de los bienes
+vendidos, que es de alrededor del 33 por ciento de los ingresos de ventas. Para calcular este costo se estima
+el costo promedio de la mano de obra, de los ingredientes y del empaque por caja. El renglón 3 muestra el
+margen bruto esperado, que es la diferencia entre los ingresos por ventas y el costo de los bienes vendidos.
+Tiempo
+| Fig. 15.6 |
+En el renglón 4 se observan los costos anticipados de desarrollo, estimados en $3.5 millones, incluyendo los costos de desarrollo del producto, de investigación de mercados y los costos de fabricación.
+El renglón 5 lista una estimación de los costos de marketing para los primeros cinco años destinados a
+cubrir la publicidad, la promoción de ventas, la investigación de mercados y una partida especial para
+la fuerza de ventas y la administración de marketing. El renglón 6 representa los costos fijos asociados con el nuevo producto destinados a cubrir la proporción correspondiente a los salarios ejecutivos, la calefacción, la electricidad, etcétera.
+Ventas durante el
+ciclo de vida de tres
+tipos diferentes de
+productos
+En el renglón 7 aparece la contribución bruta que se obtiene al restar los tres costos anteriores del margen bruto. En
+el renglón 8 se observa la contribución complementaria, esto es, cualquier cambio en los ingresos de otros productos de
+la empresa provocado por el lanzamiento del nuevo producto; los ingresos por arrastre, que son utilidades adicionales, y
+los ingresos por canibalismo, es decir, la reducción de ingresos.90 La tabla 15.3 supone que no habrá ingresos suplementarios. El renglón 9 refleja la contribución neta, que en este caso es igual a la contribución bruta. El renglón 10 indica la
+contribución descontada —es decir, el valor presente de cada contribución futura descontada al 15 por ciento anual—.
+Por ejemplo, la empresa sólo recibirá $4 716 000 hasta el quinto año. En la actualidad, esta cantidad únicamente vale
+$2 346 000 si la empresa puede obtener el 15 por ciento de este dinero a través de otras inversiones.91
+Por último, el renglón 11 refleja el flujo de efectivo acumulado descontado, que es el valor acumulado de las contribuciones anuales del renglón 10. Dos aspectos son especialmente interesantes. El primero es el riesgo máximo para la inversión,
+es decir, la mayor pérdida que puede generar el proyecto. La empresa enfrentará una situación de máxima pérdida de
+$4 613 000 el primer año. El segundo aspecto es el periodo de recuperación de la inversión, es decir, el tiempo que la empresa
+tarda en recuperar toda su inversión, incluyendo el rendimiento integrado del 15 por ciento. En este caso, el periodo de

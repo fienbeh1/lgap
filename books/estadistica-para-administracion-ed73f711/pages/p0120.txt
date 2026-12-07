@@ -1,0 +1,73 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Encontrar el promedio:
+Promedio
+(
+)
+x
+X
+n
+i
+Como se muestra, las desviaciones promedian cero. La única manera de solucionar este problema es tratar todas las desviaciones negativas y positivas como si no tuvieran signo (se tratan
+igual); esto es, obtener los valores absolutos de cada desviación como se muestra a continuación:
+i
+Promedio
+(
+)
+1.66
+x
+X
+n
+Desviación absoluta promedio
+Es una medida de dispersión promedio o desviación promedio, y es igual a la sumatoria de los
+valores absolutos de las desviaciones entre el total de datos. Las desviaciones se definen como la
+diferencia entre cada uno de los datos en el conjunto de estudio y el estadístico de tendencia central usado (media aritmética o mediana).
+Cuando el estadístico de posición es la media aritmética, la desviación absoluta promedio se
+define matemáticamente como:
+n
+∑
+∑
+n
+x
+X
+d
+i
+i
+i
+i
+(2.22)
+DAP
+n
+n
+donde:
+DAP 5 desviación absoluta promedio.
+d
+x
+X
+i
+i
+valores absolutos de las desviaciones de cada dato x1 con respecto a la media aritmética.
+n 5 número de datos en el conjunto.
+Para el cálculo de la desviación absoluta promedio, cuando la mediana es preferida sobre la
+media, se puede demostrar que la suma de los valores absolutos de las desviaciones en relación
+con esta es menor que la suma de las desviaciones con respecto de cualquier otro valor. En la
+práctica, las desviaciones se toman con respecto a la media aritmética. Si la distribución de la serie
+de datos (2, 3, 4, 5, 6) que se analiza es simétrica, entonces la media (4) es igual a la mediana (4),
+y se obtiene la misma desviación absoluta promedio (1.2).
+A continuación se muestra el procedimiento de cálculo de este estadístico.
+Calcular la desviación absoluta promedio del conjunto de datos: 3, 4, 5, 6, 6, 7, 8, 9, 9, 10.
+EJEMPLO 35
+1. Determinar la media aritmética del conjunto de datos: X 5 6.7.
+2. Encontrar el valor absoluto de las desviaciones x
+X
+i 2
+.
+) 3 2 6.7 ) 5 3.7
+) 7 2 6.7 ) 5 0.3
+) 4 2 6.7 ) 5 2.7
+) 8 2 6.7 ) 5 1.3
+) 5 2 6.7 ) 5 1.7
+) 9 2 6.7 ) 5 2.3
+) 6 2 6.7 ) 5 0.7
+) 9 2 6.7 ) 5 2.3
+) 6 2 6.7 ) 5 0.7
+) 10 2 6.7 ) 5 3.3

@@ -1,0 +1,35 @@
+Pruebas con dos muestras
+La distribución x2 es continua y unimodal, nunca es negativa (es cero o positiva).
+La distribución x2 presenta un sesgo a la derecha o positivo, el sesgo es más marcado cuando
+el número de grados de libertad es pequeño, conforme aumentan los grados de libertad, la
+distribución tiene menos sesgo y empieza a tender a la simetría, por ejemplo si: g 5 15 es casi
+simétrica y cuando g 5 1 el sesgo es a la derecha (positivo) ver figura 8.17.
+La forma de la distribución cambia con respecto al tamaño de la muestra y por consecuencia
+a los grados de libertad (g) asociados a la varianza (S2).
+El área bajo la curva de distribución ji-cuadrada representa probabilidades P(x2)
+Para conocer el valor de x2 se utilizan las tablas (ver tabla E-4), cada valor en la tabla está
+asociando con los grados de libertad (g) y la probabilidad (a), que corta la cola superior (del
+lado derecho) de la curva de distribución.
+(g,a), en donde el subíndice está compuesto de dos datos:
+el primero indica los grados de libertad y el segundo el porcentaje cortado bajo la cola superior de la distribución.
+El Valor crítico se representa como x2
+Los valores de x2 nunca son negativos (x2 $ 0).
+La distribución x2 tiene diferentes aplicaciones, entre ellas la prueba de hipótesis para la una
+sola varianza poblacional (la población se distribuye normalmente), la prueba x2 puede ser de
+una o dos colas.
+f (x 2)
+n 5 1
+n 5 5
+n 5 10
+n 5 15
+x 2
+F
+Figura 8.17 Distribución x2
+a) Encontrar el valor de x2, cuando corta el 5% de la cola superior de la distribución con 10 graEJEMPLO 18
+dos de libertad.
+Datos
+g 5 10
+a 5 5% 5 0.05
+Incógnita x2
+Valor crítico de x2
+(10,0.05) 5 18.307

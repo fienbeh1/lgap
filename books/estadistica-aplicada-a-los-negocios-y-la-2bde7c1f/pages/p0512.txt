@@ -1,0 +1,45 @@
+13.7 Evaluación de la capacidad predictora de una ecuación de regresión
+(13-7)
+sy # x  B
+El error estándar de estimación se determina con la fórmula (13-7).
+(Y  Yˆ )2
+n  2
+El cálculo del error estándar de estimación requiere de la suma de las diferencias al cuadrado entre cada valor observado de Y y el valor predicho de Y, que se identifica como
+en
+el numerador. Este cálculo se ilustra en la hoja de cálculo de la página 484. Observe la celda
+G13 de la hoja de cálculo. Es un valor muy importante. Es el numerador en el cálculo del error
+estándar de estimación.
+Yˆ
+n  2
+ B
+sy # x  B
+©(Y  Yˆ )2
+784.211
+10  2  9.901
+Este cálculo puede ser eliminado utilizando un software estadístico como Excel. El error estándar de estimación se incluye en el análisis de regresión de Excel y está resaltado en amarillo
+en la página 484. Su valor es 9.901.
+Si el error estándar de estimación es pequeño, significa que los datos están relativamente cercanos a la recta de regresión, y la ecuación de regresión sirve para predecir
+con poco
+error. Si el error estándar de estimación es grande, significa que los datos están muy dispersos respecto de la recta de regresión, y la ecuación de regresión no proporcionará una estimación precisa de Y.
+Yˆ
+El coeficiente de determinación
+El error estándar de estimación proporciona una medida relativa de la capacidad de predicción de una ecuación de regresión. En la próxima sección lo utilizaremos para proporcionar
+información más específica con respecto a una predicción. En esta sección se explica otro
+estadístico que brindará una medida más interpretable de la capacidad de predicción de una
+ecuación de regresión. Se llama coeficiente de determinación, o R cuadrada.
+COEFICIENTE DE DETERMINACIÓN Proporción de la variación total de la variable dependiente Y
+que se explica, o contabiliza, por la variación de la variable dependiente X.
+El coeficiente de determinación es fácil de calcular. Es el coeficiente de correlación al cuadrado. Por lo tanto, también se usa el término R al cuadrado. En el caso de Copier Sales of
+America, el coeficiente de correlación de la relación entre el número de copiadoras vendidas
+y el número de llamadas de ventas es 0.759. Si calculamos (0.759)2, el coeficiente de determinación es 0.576. Observe las celdas azul (Multiple R) y verde (R-square) resaltadas en la hoja
+de cálculo de la página 484. Para interpretar mejor el coeficiente de determinación, conviértalo a porcentajes. Así, se dice que 57.6% de la variación del número de copiadoras vendidas
+se explica, o está representado por la variación del número de llamadas de ventas.
+OA7 Calcular e interpretar
+el coeficiente de
+determinación.
+¿Con cuánta exactitud predice la ecuación de regresión el número de copiadoras vendidas mediante el número de llamadas de ventas realizadas? Si fuera posible hacer predicciones perfectas, el coeficiente de determinación sería de 100%. Esto significaría que la variable
+independiente, el número de llamadas de ventas, explica, o representa, toda la variación del
+número de copiadoras vendidas. Un coeficiente de determinación de 100% se asocia con un
+coeficiente de correlación de 1.0 o 1.0. Consulte la gráfica 13-2, que muestra que una predicción perfecta se asocia con una perfecta relación lineal, donde todos los puntos de los
+datos forman una recta perfecta en un diagrama de dispersión. Nuestro análisis muestra que
+sólo 57.6% de la variación del número de copiadoras vendidas se explica por la variación del

@@ -1,0 +1,50 @@
+Casos
+4. La compañía de seguros Daniel-James asegurará una plataforma marítima de producción de Mobil
+Oil contra pérdidas ocasionadas por el clima durante un año. El presidente de la aseguradora
+calcula las siguientes pérdidas (en millones de dólares) con las probabilidades correspondientes.
+Monto de las pérdidas
+Probabilidad
+(millones de dólares)
+de pérdida
+.98
+.016
+.004
+a) ¿Cuál es el monto esperado que deberá pagar Daniel-James a Mobil por concepto de demandas?
+b) ¿Cuál es la probabilidad de que Daniel-James pierda menos del monto esperado?
+c) En caso de que Daniel-James sufra una pérdida, ¿cuál es la probabilidad de que sea de $300
+millones?
+d) Daniel-James fijó la prima anual en $2.0 millones. ¿Es una prima justa? ¿Cubrirá su riesgo?
+5. La distribución de la cantidad de niños de edad escolar por familia en el área de Whitehall Estates,
+de Boise, Idaho, es la siguiente:
+Número de niños
+Porcentaje de familias
+a) Determine la media y la desviación estándar del número de niños en edad escolar por familia
+en la región de Whitehall Estates.
+b) Se planea una nueva escuela en la región de Whitehall Estates. Es necesario realizar un cálculo
+del número de niños en edad escolar. Hay 500 unidades familiares. ¿Cuántos niños calcularía
+que hay?
+c) Se necesita información adicional de las familias que tienen niños exclusivamente. Convierta la
+información anterior de familias con niños. ¿Cuál es la media del número de niños en las familias con niños?
+6. En la siguiente tabla se desglosan los miembros del 110o. Congreso de Estados Unidos por afiliación política.
+Partido
+Demócratas
+Republicanos
+Total
+Cámara
+Senado
+Total
+a) Se elige al azar a un miembro del Congreso. ¿Cuál es la probabilidad de elegir a un republicano?
+b) Si la persona elegida es miembro de la Cámara de Representantes, ¿cuál es la probabilidad de
+que sea un republicano?
+c) ¿Cuál es la probabilidad de elegir a un miembro de la Cámara de Representantes o a un demócrata?
+Casos
+A. Century Nacional Bank
+Consulte los datos relativos a Century National Bank. ¿Es razonable que la distribución para verificar los saldos de las cuentas
+se aproxime a una distribución de probabilidad normal? Determine la media y la desviación estándar de una muestra de 60
+clientes. Compare la distribución real con la teórica. Mencione
+algunos ejemplos específicos y haga comentarios sobre sus conclusiones.
+Divida los saldos de las cuentas en tres grupos de 20 cada
+uno, y coloque la tercera parte más pequeña en el primer grupo;
+la tercera parte de en medio en el segundo grupo y las que tienen el saldo más considerable en el tercer grupo. Luego, elabore una tabla que contenga el número de cada una de las categorías de los saldos de las cuentas por sucursal. ¿Parece que las
+cuentas se relacionan con la sucursal correspondiente? Cite
+ejemplos o haga comentarios sobre sus conclusiones.

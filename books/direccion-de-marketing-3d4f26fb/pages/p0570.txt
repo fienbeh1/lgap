@@ -1,0 +1,57 @@
+PARTE 6 | ENTREGA DE VALOR
+La perspectiva de la cadena de suministro ayuda a una empresa a seleccionar los mejores proveedores y distribuidores y a apoyarlos para que mejoren su productividad y reduzcan sus costos. Empresas con excelentes cadenas de suministro son Apple, McDonald’s, Amazon.com, Unilever, Intel, Procter & Gamble, Cisco Systems y Samsung Electronics.65
+Algunas empresas deciden asociarse y subcontratar especialistas en logística para obtener asesoría en planeación del
+transporte, administración de los centros de distribución y otros servicios de valor agregado que van más allá del envío
+y del almacenamiento.66
+El hecho de contar con una cadena de suministro adecuada puede brindar altos beneficios. En 2005, Whirlpool
+descubrió un gran desorden en sus almacenes, depósitos de transporte y centros de distribución de fábrica. Después de
+cuatro años y una inversión de $600 millones en un moderno sistema de distribución completamente nuevo, la empresa
+redujo su inventario anual en alrededor de $250 millones al año y en la actualidad obtiene un ahorro de $100 millones
+anuales gracias a una mayor eficiencia, además de que entrega los productos en un lapso de 48 a 72 horas.67
+La logística de mercado consiste en planificar la infraestructura necesaria para satisfacer la demanda, implementarla y
+controlar los flujos físicos de materiales y bienes finales, desde sus puntos de origen hasta sus puntos de uso final, con el fin de
+satisfacer las exigencias del cliente obteniendo un beneficio. La planificación de la logística de mercado incluye cuatro pasos:68
+1.
+Decidir la propuesta de valor que ofrece la empresa a sus clientes. (¿Qué estándar de puntualidad de entrega se
+debe ofrecer? ¿Qué niveles de precisión se deben alcanzar en la realización de pedidos y en la facturación?).
+2.
+Decidir el mejor diseño de canal y la mejor estrategia de red para llegar a los clientes. (¿Debe la empresa atender a
+los clientes directamente o a través de intermediarios? ¿Qué productos es necesario adquirir y de qué fabricantes?
+¿Cuántos almacenes es conveniente mantener y dónde deben ubicarse?).
+3.
+Desarrollar excelencia operativa en el pronóstico de ventas y la administración de almacenes, transporte y materiales.
+4.
+Implementar la solución que incluya los mejores sistemas de información y el mejor equipo tanto como las mejores
+políticas y los mejores procedimientos.
+El estudio de la logística de mercado conduce a los gerentes a encontrar el modo más eficaz de generar valor. Por
+ejemplo, tradicionalmente una empresa de software producía y empaquetaba discos y manuales de software y los enviaba
+a los mayoristas, éstos a su vez los enviaban a los detallistas, quienes los vendían a los clientes que los llevaban a casa para
+descargarlos en su computadora personal. La logística de mercado ofrece dos sistemas de entrega superiores. El primero
+permite al cliente descargar el software directamente en su computadora. El segundo permite al fabricante de la computadora descargar el software en sus productos. Ambas soluciones eliminan la necesidad de imprimir, empaquetar, enviar y
+almacenar millones de discos y manuales, por lo que se ha convertido rápidamente en la norma de las industrias.
+Las funciones de logística requieren sistemas integrados de logística (ILS, por sus siglas en inglés) que consisten en
+la administración de materiales, sistemas de flujo de materiales y distribución física mediante el uso de tecnologías de
+información. Los sistemas de información desempeñan una función esencial en la administración de la logística
+de mercado, especialmente a través de las computadoras, las terminales en los puntos de venta, los códigos de barras
+universales de los productos, el seguimiento por satélite, el intercambio electrónico de datos (EDI, por sus siglas en
+inglés) y la transferencia electrónica de fondos (EFT, por sus siglas en inglés). Estos avances han acortado el tiempo del
+ciclo de pedido, reducido el trabajo y los errores administrativos y proporcionado mejor control de las operaciones. Han
+permitido a las empresas prometer que “el producto estará en el muelle 25 a las 10:00 am de mañana” y cumplirlo.
+La logística de mercado implica diversas actividades. La primera es el pronóstico de ventas, a partir del cual la empresa
+planea la distribución, la producción y los niveles de inventario. Los planes de producción indican el volumen de materiales
+que el departamento de compras debe adquirir. Estos materiales llegan a la empresa gracias al transporte de entrada, llegan a
+un área de recepción y se almacenan y registran en un inventario de materias primas. A continuación, las materias primas se
+convierten en productos terminados. El inventario de productos terminados es el vínculo entre los pedidos de los clientes y la
+actividad manufacturera. Los pedidos de los clientes disminuyen el nivel de inventario de productos terminados y la actividad
+de fabricación lo incrementa. Los bienes terminados abandonan la línea de montaje y pasan al proceso de envasado, almacenaje
+en la planta, procesamiento en la sala de envíos, transporte de salida, almacenamiento en campo y entrega y servicio al cliente.
+Algo que suele preocupar a la dirección de una empresa es el costo total de la logística de mercado, que puede constituir entre el 30 y el 40 por ciento del costo del producto. En el sector alimentario de Estados Unidos, los desperdicios
+o “desechos” llegan a totalizar entre el 8 y el 10 por ciento en los productos perecederos, con un costo de alrededor
+de $20 mil millones al año. Stop & Shop, una cadena de productos comestibles valorada en $16 000 millones, descubrió
+que las exhibiciones de enormes cantidades de frutas y vegetales, y de otros productos perecederos, no necesariamente
+se traducen en mayores ventas. En vez de eso, muchas veces se descomponen en el anaquel, produciendo desagrado en
+los clientes y requiriendo un mayor número de empleados para seleccionar los productos descompuestos. Después de
+realizar un análisis de los departamentos de productos perecederos, Stop & Shop redujo el número de alimentos exhibidos —por ejemplo, ocho aguacates en lugar de 24, cuatro filetes de salmón en lugar de 12—, ahorrando una cantidad
+anual estimada en $100 millones al reducir la descomposición y aumentar la satisfacción de los clientes.69
+Muchos expertos llaman a la logística de mercado “la última frontera para las economías de costos” y las empresas
+están decididas a sacar del sistema todos los costos innecesarios: en 1982, la logística representó el 14.5 por ciento del

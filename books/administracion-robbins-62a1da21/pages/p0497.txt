@@ -1,0 +1,58 @@
+478 Apéndice B
+Figura B–9
+Una red PERT para la
+construcción de un edificio de
+oficinas
+I
+D
+K
+J
+H
+G
+E
+C
+B
+A
+Inicio
+F
+cuánto tiempo le llevará terminar el edificio. Ya determinó las actividades y eventos específicos. La figura B-8 esquematiza los eventos más importantes del proyecto de construcción
+y su estimación de tiempo para cada una de ellas. En la figura B-9 aparece la red PERT real
+basada en los datos de la figura B-8. Calculó también el tiempo de cada ruta de actividades:
+A-B-C-D-I-J-K (44 semanas)
+A-B-C-D-G-H-J-K (50 semanas)
+A-B-C-E-G-H-J-K (47 semanas)
+A-B-C-F-G-H-J-K (47 semanas)
+Su red PERT muestra que si todo va según lo planeado, la conclusión total del proyecto
+será de 50 semanas. Esto se calcula mediante el seguimiento de la ruta crítica del proyecto (la secuencia más larga de actividades), A-B-C-D-H-J-K, y la suma de sus tiempos. Sabe
+que cada retraso en la conclusión de los eventos en esta ruta retrasará la conclusión de todo
+el proyecto. Tomar seis semanas en lugar de cuatro para colocar el revestimiento y el recubrimiento del piso (evento 1) no tendría efecto sobre la fecha final de conclusión del proyecto.
+¿Por qué? Porque ese evento no se encuentra en la ruta crítica. Sin embargo, tomar siete
+semanas en lugar de seis para cavar el estacionamiento subterráneo (evento B) retrasaría
+al proyecto total. Un gerente que necesitara volver a ajustarse al calendario o recortar el
+tiempo de 50 semanas, tiene que concentrarse en las actividades a lo largo de la ruta crítica
+que se pudieran concluir con mayor rapidez. ¿Cómo podría el gerente hacer esto? Podría
+determinar si cualquiera de las otras actividades, que no están en la ruta crítica, tiene tiempos
+de holgura cuyos recursos pudieran transferirse hacia actividades sobre la ruta crítica.
+Análisis de rentabilidad
+Los gerentes de Glory Foods quieren saber cuántas unidades de sus vegetales sazonados en
+lata se deben vender para que sean rentables, esto es, el punto en el cual el ingreso total
+es suficiente para cubrir el total de los costos. El análisis de rentabilidad es una técnica de
+asignación de recursos ampliamente utilizada que permite a los gerentes determinar el
+punto de equilibrio.24
+El análisis de rentabilidad es un cálculo sencillo pero muy importante para los gerentes,
+debido a que establece la relación entre los ingresos, los costos y las utilidades. Para calcular el punto de equilibrio (BE), un gerente necesita saber el precio unitario del producto a
+vender (P), el costo variable por unidad (VC), y los costos fijos totales (TFC). La rentabilidad de una organización se presenta cuando sus ingresos totales son suficientes para igualar a sus costos totales. Pero el costo total tiene dos partes: fijo y variable. Los costos fijos son
+gastos que no se modifican sin importar el volumen. Ejemplos incluyen primas de seguro,
+rentas e impuestos sobre propiedades. Los costos variables cambian en proporción con la
+producción e incluyen la materia prima, los costos de fabricación y los costos de energía.
+El punto de equilibrio se puede calcular gráficamente o con la siguiente fórmula:
+BE = TFC
+P – VC
+Esta fórmula indica que (1) el ingreso total será igual al costo total cuando vendemos
+unidades suficientes a un precio que cubre todos los costos unitarios variables, y (2) la
+diferencia entre el precio y los costos variables, al multiplicarse por el número de unidades
+vendidas, es igual a los costos fijos. Veamos un ejemplo.
+Supongamos que el servicio de fotocopiado de Randy cobra 0.10 dólares por fotocopia.
+Si los costos fijos son de 27,000 dólares por año y los costos variables son de 0.04 dólares por copia, Randy puede calcular su punto de equilibrio como sigue: 27,000 ÷ 4 (0.10
+- 0.04) = 450,000 copias, o cuando los ingresos anuales son de 45,000 dólares (450,000
+copias × 0.10). En la figura B-10 aparece gráficamente esta misma relación.

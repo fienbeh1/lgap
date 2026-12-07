@@ -1,0 +1,68 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+que en el cuerpo de la tabla z (apéndice B.1) el valor más cercano, que es 1.96.
+Los valores críticos son 1.96 y 1.96. Como antes, si el valor calculado de z se
+encuentra en la región entre 1.96 y 1.96, no se rechaza la hipótesis nula. En
+tal caso, se supone que cualquier diferencia entre las proporciones de las dos
+muestras se debe a la variación casual. Esta información aparece en la gráfica
+11-2.
+H0: π1  π2
+H1: π1 ≠ π2
+H0 se
+acepta
+H0 se
+rechaza
+H0 se
+rechaza
+.025
+.025
+.95
+1.96
+Escala de z
+–1.96
+GRÁFICA 11-2 Reglas de decisión de la prueba de la fragancia Heavenly, nivel de
+significancia 0.05
+Paso 5: Seleccione una muestra y tome una decisión. Una muestra aleatoria de 100
+mujeres jóvenes reveló que a 19 les gustó la fragancia Heavenly lo suficiente para
+comprarla. De manera similar, una muestra de 200 mujeres mayores reveló que a
+62 les gustó la fragancia lo suficiente para comprarla. Se designa p1 como el
+número de mujeres jóvenes y p2 como el de las mujeres mayores.
+p1  X1
+100  .19 p2  X2
+n2
+ 19
+ 62
+200  .31
+n1
+La pregunta de investigación es si la diferencia de 0.12 en las dos proporciones
+de las dos muestras se debe a la casualidad o si hay alguna diferencia entre las
+proporciones de mujeres jóvenes y mayores a quienes les gusta la fragancia
+Heavenly.
+Después, se combinan o se conjuntan las proporciones de las muestras. Se
+emplea la fórmula (11-4).
+pc  X1  X2
+
+19  62
+100  200  81
+300  0.27
+n1  n2
+Observe que la proporción conjunta se aproxima más a 0.31 que a 0.19 debido a
+que se muestrearon más mujeres mayores que jóvenes.
+A
+A
+Con la fórmula (11-3) se determina el valor del estadístico de prueba.
+z 
+p1  p2
+ 2.21
+
+.19  .31
+pc(1  pc)
+ pc(1  pc)
+.27(1  .27)
+ .27(1  .27)
+n1
+n2
+El valor calculado de 2.21 se encuentra en el área de rechazo; es decir, está a la izquierda de
+1.96. Por lo tanto, rechace la hipótesis nula en el nivel de significancia 0.05. En otras palabras, se rechaza la hipótesis nula de que la proporción de mujeres jóvenes que comprarían la
+fragancia es igual a la proporción de mujeres mayores que también la comprarían. Es improbable que la diferencia entre las dos proporciones de las muestras se deba a la casualidad. Para
+determinar el valor p, consulte el apéndice B.1 y encuentre la probabilidad de un valor z menor
+que 2.21 o mayor que 2.21. El valor z que corresponde a 2.21 es 0.4864. Por ello, la proba-

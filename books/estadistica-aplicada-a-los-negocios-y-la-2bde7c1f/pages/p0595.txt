@@ -1,0 +1,104 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+a) Calcule el coeficiente de determinación.
+b) Calcule el error de estimación múltiple.
+c) Realice una prueba de hipótesis para determinar si algunos de los coeficientes de regresión son
+diferentes de cero.
+d) Realice una prueba de hipótesis de los coeficientes de regresión individuales. ¿Se puede eliminar alguna de las variables?
+Casos
+A.
+El Century National Bank
+Consulte los datos del Century National Bank. Utilice el saldo de
+cuentas de cheques como variable dependiente y, como variables independientes, el número de transacciones en cajeros
+automáticos, el número de otros servicios empleados, si el individuo tiene tarjeta de crédito y si se paga interés en la cuenta en
+particular; indique en un reporte qué variables parecen relacionarse con el saldo de la cuenta y si explican bien la variación de
+los saldos de las cuentas. ¿Se deben emplear todas las variables
+propuestas en el análisis, o se pueden eliminar algunas?
+Número de
+muestra
+Costo
+Preparación
+Entrega
+Millas
+$20.42
+21.53
+27.55
+23.37
+17.10
+27.06
+15.99
+17.96
+25.22
+24.29
+22.76
+28.17
+19.68
+25.15
+20.36
+21.16
+25.95
+18.76
+18.76
+24.29
+19.56
+22.63
+21.16
+21.16
+19.68
+18.76
+17.96
+23.37
+25.22
+27.06
+21.96
+22.63
+19.68
+22.76
+21.96
+25.95
+26.14
+24.29
+24.35
+B.
+Terry and Associates:
+Tiempo para entregar equipos médicos
+Terry and Associates es un centro especializado en pruebas
+médicas de Denver, Colorado. Una de las fuentes principales de
+ingresos de la compañía es un equipo para detectar cantidades
+elevadas de plomo en la sangre. Los trabajadores en talleres de
+hojalatería de autos, en la industria de jardinería y los pintores
+comerciales de casas están expuestos a grandes cantidades de
+plomo y, por lo tanto, se deben someter a una prueba de forma
+aleatoria. Es muy costoso realizar la prueba, por lo que los equipos se suministran por pedido a diversos lugares del área de
+Denver.
+Kathleen Terry, la propietaria, tiene interés en determinar los
+costos adecuados por entrega. Para investigar esto, Terry reunió
+información sobre una muestra aleatoria de 50 entregas recientes. Los factores que se consideran relacionados con el costo de
+entrega de un equipo son:
+Preparación
+El tiempo en minutos desde la recepción del pedido por teléfono y cuando el equipo está listo
+para su entrega.
+Entrega
+El tiempo de recorrido real en minutos desde la
+planta de Terry hasta el cliente.
+Millas
+La distancia en millas desde la planta de Terry
+hasta el cliente.
+Número de
+muestra
+Costo
+Preparación
+Entrega
+Millas
+$32.60
+23.37
+31.49
+19.31
+28.35
+22.63
+22.63
+21.53
+21.16
+21.53
+28.17
+1.
+Formule la ecuación de regresión lineal múltiple que describa la relación entre el costo de entrega y las demás variables. ¿Estas tres variables explican una cantidad razonable

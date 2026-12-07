@@ -1,0 +1,63 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+mico. Debe presentar un informe a varias compañías que piensan ubicarse en el noroeste de Ohio.
+¿Cuál sería el índice de desempleo adecuado en toda la región?
+Condado
+Porcentaje de desempleo
+Tamaño de la fuerza laboral
+Wood
+4.5
+15 300
+Ottawa
+3.0
+10 400
+Lucas
+10.2
+150 600
+72. La Asociación Americana de Diabetes recomienda una lectura de valores de glucosa sanguínea
+menor a 130 para quienes tienen diabetes tipo 2. La glucosa sanguínea mide la cantidad de azúcar en la sangre. A continuación se presentan las lecturas de febrero de una persona que fue
+recientemente diagnosticada con este tipo de diabetes.
+a) ¿Cuál es la media aritmética de la lectura de glucosa sanguínea?
+b) ¿Cuál es la mediana de la lectura de glucosa sanguínea?
+c) ¿Cuál es la moda de la lectura de glucosa sanguínea?
+73. El área metropolitana de Los Angeles-Long Beach, California, es el área que se espera que muestre el mayor incremento del número de puestos de trabajo de 1989 a 2010. Se espera que el número de trabajos se incremente de 5 164 900 a 6 286 800. ¿Cuál es la media geométrica de la tasa
+de incremento anual esperada?
+74. Un artículo reciente sugirió que, si en la actualidad usted gana $25 000 anuales y la tasa de inflación se mantiene en 3% anual, usted necesitará ganar $33 598 en 10 años para tener el mismo
+poder adquisitivo. ¿Qué necesitaría hacer para percibir $44 771 si la tasa de inflación se elevara a
+6%? Confirme si estas afirmaciones son exactas determinando la tasa media geométrica de incremento.
+75. Las edades de una muestra que se tomó de turistas canadienses que vuelan de Toronto a HongKong fueron las siguientes: 32, 21, 60, 47, 54, 17, 72, 55, 33 y 41.
+a) Calcule el rango.
+b) Estime la desviación media.
+c) Calcule la desviación estándar.
+76. Los pesos (en libras) de una muestra de cinco cajas enviadas por UPS son: 12, 6, 7, 3 y 10.
+a) Calcule el rango.
+b) Aproxime la desviación media.
+c) Calcule la desviación estándar.
+77. La siguiente tabla presenta las inscripciones a 13 universidades públicas del estado de Ohio.
+Universidad
+Inscripciones
+University of Akron
+25 942
+Bowling Green State University
+18 989
+Central State University
+1 820
+University of Cincinnati
+36 415
+Cleveland State University
+15 664
+Kent State University
+34 056
+Miami University
+17 161
+Ohio State University
+59 091
+Ohio University
+20 437
+Shawnee State University
+4 300
+University of Toledo
+20 775
+Wright State University
+18 786
+Youngstown State University
+14 682

@@ -1,0 +1,46 @@
+19.7 Diagramas de control de atributos
+19.7 Diagramas de control de atributos
+Con frecuencia, los datos que se recopilan son el resultado de contar en vez de medir. Es decir,
+se observa la presencia o ausencia de algún atributo. Por ejemplo, la tapa roscada de un frasco de champú se ajusta sin dejar salir líquido (una condición “aceptable”) o bien no sella y deja
+salir líquido (una condición “inaceptable”), o un banco otorga un préstamo a un cliente, quien
+le paga o no le paga. En otros casos, interesa el número de defectos de una muestra. La British
+Airways puede contar el número de sus vuelos demorados por día en Gatwick Airport, en
+Londres. En esta sección se estudian dos tipos de diagramas de atributos: la tabla p (porcentaje defectuoso) y la gráfica de barras c (número de defectos).
+OA8 Construir e interpretar
+un porcentaje defectuoso y
+una gráfica de barras c.
+Diagrama de porcentaje defectuoso
+Si el artículo registrado es la fracción de partes inaceptables existentes en un lote grande, el
+diagrama de control apropiado es el diagrama de porcentaje defectuoso, cuya base es
+la distribución binomial, que se analizó en el capítulo 6, y las proporciones, en el capítulo 9. La
+línea central está en p, la proporción media de defectos. La p reemplaza a la
+del diagrama
+de control de variables. La proporción media de defectos se obtiene mediante:
+X
+(19-6)
+p
+Número total de defectos
+Número total de artículos de la muestra
+La variación en la proporción de la muestra se describe por medio del error estándar de una
+proporción. Se determina por medio de:
+(19-7)
+sp  B
+p(1  p)
+n
+Por lo tanto, el límite de control superior (LCS) y el límite de control inferior (LCI) se calculan como el porcentaje medio más o menos tres veces el error estándar de los porcentajes
+(proporciones). La fórmula de los límites de control es:
+(19-8)
+LCI, LCS
+p
+3B
+p(1
+p)
+n
+Un ejemplo ilustrará los detalles de los cálculos y las conclusiones.
+Ejemplo
+Jersey Glass Company, Inc., produce espejos pequeños de mano. La compañía opera un turno
+diurno y uno vespertino cada día laboral de la semana. El departamento de aseguramiento de
+calidad (QA) supervisa la calidad de los espejos dos veces durante el turno diurno y dos veces
+durante el vespertino. El departamento de calidad selecciona e inspecciona minuciosamente
+una muestra aleatoria de 50 espejos cada 4 horas. Cada espejo se clasifica como aceptable o
+inaceptable. Por último, se cuenta el número de espejos incluidos en la muestra que no cumplen con las especificaciones de calidad. Los siguientes son los resultados de estas verificaciones durante los últimos 10 días laborables.

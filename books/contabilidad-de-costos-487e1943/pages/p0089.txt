@@ -1,0 +1,29 @@
+3o. Se obtiene una tasa de aplicación dividiendo el costo del departamento de servicio por la
+base elegida de los departamentos en que va a ser asignado el costo del mismo. Tasa de
+distribución = Costos presupuestados del departamento
+Base elegida
+4o. Se lleva a cabo la distribución propuesta entre los departamentos que utilizaron el servicio.
+Algunas recomendaciones que pueden ser útiles cuando una empresa está pensando cómo
+distribuir los costos de los departamentos de servicios, son los siguientes:
+A
+Siempre la tasa de aplicación o distribución debe ser aplicada sobre los costos
+presupuestados del departamento de servicio; en ningún caso se justifica que el departamento
+de servicio distribuya sus costos reales, es decir no tiene porqué transferir sus ineficiencias a
+los demás departamentos.
+B
+Nunca la asignación a un departamento de operación debe estar establecida en función
+de la cantidad de servicio que ha sido solicitado por los demás departamentos o áreas, ya que
+ello puede llevar a confusiones.
+C De ser posible, se debe controlar el comportamiento de los costos en cada área de servicio
+por separado, asignada a las áreas de operación, en diferente forma a la de los costos variable
+y fijos que originó el servicio prestado a cada área, es decir aplicando la técnica de presupuesto
+flexible lo cual traería grandes ventajas de información para los responsables de las áreas y
+sería más equitativa la distribución de los departamentos de servicio.
+Energéticos: en lo referente a la cuota fija se asignará por partes iguales entre los departamentos
+y la variable de acuerdo a la base ya estipulada.
+Base para energéticos parte fija:
+= $ 3 600 000 = 450 000 por departamento
+8 dpto.
+De donde la ecuación que se aplicará será: Y= 450.000 + 50 (Kw)
+Servicios públicos: la cuota fija se asignará por partes iguales a los departamentos y la variable
+en función de la base establecida. Base para servicios públicos parte fija

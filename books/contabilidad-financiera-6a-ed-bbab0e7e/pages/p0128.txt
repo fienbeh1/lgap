@@ -1,0 +1,65 @@
+Ajustes a las cuentas de gastos
+Clasifi cación en el mayor general
+Offi ce Clean, S.A.
+Nombre: seguro pagado por anticipado
+Cuenta núm. 1060-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$54 000
+Junio 30, 2014
+4 D-3
+$4 500
+49 500
+Saldo ajustado
+49 500
+Offi ce Clean, S.A.
+Nombre: gasto por seguro
+Cuenta núm. 5030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$0
+Junio 30, 2014
+4 D-3
+$4 500
+4 500
+Saldo ajustado
+4 500
+Depreciación
+El gasto por depreciación constituye una partida virtual porque no representa un desembolso real de
+dinero; sin embargo, tiene que considerarse, pues de no hacerlo el estado de resultados no refl ejaría la
+utilidad correcta. Cada fi nal de mes las empresas deben registrar la depreciación de sus activos fi jos, sin
+considerar los terrenos porque estos, a través del tiempo, no pierden valor.
+Ejemplo 3
+El 10 de abril del 2014, Offi ce Clean, S.A., compró a una agencia de automóviles una camioneta
+pick-up para integrarla a su equipo de transporte. La camioneta tuvo un costo de $180 000 y para ello
+se expidió el cheque número 2610 de BBVA Bancomer. Dicha camioneta tiene una vida útil de tres años
+sin valor de rescate. También se debe calcular la depreciación del mobiliario de ofi cina cuyo valor es de
+$150 000 y tiene una vida útil de dos años sin valor de rescate. Considerar solo los registros contables
+de junio de 2014.
+Análisis de la información
+Antes de proceder al registro contable es importante aclarar algunos conceptos relacionados con el cálculo del gasto por depreciación , por un periodo determinado.
+La depreciación consiste en reconocer que con el paso del tiempo y el uso que se
+le da a determinado tipo de activos, van perdiendo o disminuyendo su valor. Por ello
+debe registrarse en la contabilidad de las organizaciones económicas este ajuste para
+reconocer el desgaste que sufren los activos fi jos. Cada activo fi jo tiene su contracuenta llamada depreciación acumulada , en la cual se va registrando el desgaste que estos
+activos presenten. Por ser una contracuenta de activo recuerda que el registro es contrario al de las cuentas de activo (se carga para disminuir y se abona para aumentar);
+los terrenos son un activo fi jo que nunca debe depreciarse.
+Depreciación
+Reconocer que con el paso del tiempo y
+el uso que se le da a determinado tipo
+de activos, van perdiendo o disminuyendo su valor.
+La fórmula para calcular el gasto por depreciación de un periodo es:
+Gasto por depreciación = (Costo de adquisición − Valor de rescate)
+Vida útil
+En relación con los elementos que forman parte de esta fórmula, es importante mencionar que el
+costo de adquisición no incluye IVA, que el valor de rescate es la cantidad estimada que se podría obtener al vender un activo al fi nal de su vida útil y que esta última es una estimación del tiempo durante
+el cual se piensa utilizar un activo en una organización. Ahora se detalla un ejemplo del registro de este
+tipo de asientos de ajuste:

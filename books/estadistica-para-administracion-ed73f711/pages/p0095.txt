@@ -1,0 +1,59 @@
+Medidas de tendencia central y de posición
+La media es de 120 pesos y la dispersión es mayor, al tener la serie de datos un valor en el extremo inferior de 90 y otro en el extremo superior de 180 pesos, y siendo los valores intermedios
+uno de 100, dos de 110, uno de 120 y uno de 130 pesos. La influencia de los valores extremos es
+muy importante, debido a que alcanza una dispersión muy grande; por consiguiente, se puede
+apreciar claramente la manera en que la media actúa como punto de equilibrio entre los valores
+bajos y los altos.
+Como se mencionó, la media aritmética es un número individual único que se obtiene de un
+conjunto de observaciones de una variable cuantitativa; sin embargo, este número que trata de
+representar a ese conjunto de datos, puede proporcionar al investigador información estadística
+falsa, cuando entre estos datos se encuentran los llamados valores extremos. Un dato extremo es
+aquél que sale fuera del ámbito normal del conjunto de datos que se analiza.
+Un profesor de estadística pregunta a seis estudiantes, ¿cuánto gasta cada uno en transporte diariamente? Se obtuvo la siguiente respuesta:
+EJEMPLO 4
+$16.00, $17.50, $20.00, $26.50, $34.00, $63.00
+El último dato de la serie es $ 63.00. Este valor se sale del ámbito de los demás datos; por tanto, es un dato extremo.
+Con los datos del ejemplo 2, se describe cómo afectan los datos extremos el cálculo de una
+media aritmética.
+a) Media que incluye el dato extremo:
+16.00
+17.50
+20.00
+26.50
+34.00
+63.00
+X 5
+X 5 $29.50
+b) Media que no incluye el dato extremo:
+16.00
+17.50
+20.00
+26.50
+34.00
+X 5
+X 5 $22.80
+En el primer caso, el valor extremo genera una media de gasto de $29.50 que no es representativa del conjunto de datos, es decir, sesga el resultado hacia el dato extremo, mientras que en el
+segundo, la media es de $22.80, valor que sí es representativo del conjunto (el dato extremo quedó
+excluido); es decir, los estudiantes gastan en transporte diariamente un promedio de $22.80.
+De estos dos casos puede concluirse que los valores extremos sesgan el valor de la media, esto
+es, la media es sensible a los datos extremos en un conjunto de observaciones. Es muy importante
+que el investigador o estudiante o profesionista tenga conciencia de ello al utilizar este estadístico.
+No se debe olvidar que la media aritmética presenta esta característica.
+La media aritmética tiene cuatro propiedades:
+1. La suma de las desviaciones de cada valor con respecto a la media es cero:
+n
+∑
+(
+)
+X
+X
+i
+i
+C
+Cuadro 2.2 Primera y segunda propiedad de la media
+Núm.
+Dato
+(xi – X )
+(xi – X )2
+100 2 120 5 220
+110 2 120 5 210

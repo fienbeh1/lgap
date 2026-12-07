@@ -1,0 +1,47 @@
+186 Administración de proyectos
+4.4.5 Herramientas de software
+Existen productos de software especializados en áreas de proyectos, como los que incluyen
+facilidades para defi nir requisitos, casos de prueba, control de defectos y ejecución automática de pruebas, entre otros.
+TIPO DE
+PRODUCTO/REFERENCIA
+LICENCIA
+KPlato
+www.koffi ce.org/kplato
+Open Workbench
+www.openworkbench.org
+De
+escritorio
+No contienen características específi cas para administrar la calidad.
+TaskJuggler
+www.taskjuggler.org
+GANTT Project
+www.ganttproject.biz
+dotProject
+www.dotproject.net
+Ofrecen facilidades de trabajo colaborativo que contribuyen a mejorar la
+calidad, a la vez que permiten notifi car, comentar y hacer seguimiento de
+defectos y problemas.
+Project.net
+Web
+www.project.net
+ProjectPier
+www.projectpier.org
+Primavera
+Ayuda a modelar fl ujos de procesos que cada vez se ejecuten igual, lo que
+reduce el error humano. Propicia facilidades de trabajo colaborativo que contribuyen a mejorar la calidad, y a la vez permiten notifi car, comentar y hacer
+seguimiento de defectos y problemas.
+www.primavera.com
+De
+escritorio
+Microsoft Project
+Sus características de trabajo colaborativo ayudan a mejorar la calidad, y
+permiten notifi car, comentar y hacer seguimiento de defectos y problemas.
+Requiere conectarse al Project Server.
+www.offi ce.microsoft.com
+@task
+Favorece la modelación de procesos.
+Web
+www.attask.com
+4.4.6 Ejercicios sugeridos
+1) Con base en el siguiente fragmento de un email enviado por el vicerrector primero
+al administrador del proyecto de la Feria Estudiantil de Nuevos Productos, identifique:

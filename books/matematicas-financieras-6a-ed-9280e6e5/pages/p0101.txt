@@ -1,0 +1,155 @@
+Si n es un entero positivo, entonces Sn simboliza la suma de los primeros n términos
+de una sucesión. Así, para la sucesión a
+a
+a
+a
+a
+,
+,
+,
+, …,
+, …
+n
+, se tiene:
+S
+a
+=
+S
+a
+a
+=
++
+S
+a
+a
+a
+=
++
++
+En general, se tiene que
+=
++
++
++
++
+S
+a
+a
+a
+a
+n
+n
+…
+S1 se llama primera suma parcial, S2 es la segunda suma parcial, etc. Sn es la
+n-ésima suma parcial. La sucesión
+}
+S ,S ,S ,S , …,S ,
+n
+se llama sucesión de sumas
+parciales.
+Ejemplo 4.3
+Calcule las primeras cuatro sumas parciales de la sucesión definida por
+= −
++
+a
+( 1)
+n
+n
+n
+.
+Solución
+Para
+saber
+más
+P
+Los primeros cuatro términos de la sucesión son:
+s
+= −
+=
+a
+(
+1) 3
+m
+= −
+= −
+a
+(
+1) 3
+En las siguientes
+páginas de Internet
+encontrará más
+información sobre las
+sucesiones y series:
+r http://www.disfruta
+= −
+=
+a
+(
+1) 3
+= −
+= −
+a
+(
+1) 3
+Por lo tanto, las primeras cuatro sumas parciales son:
+lasmatematicas.
+com/algebra/
+sucesiones-series.
+html
+r https://es.khan
+S
+a
+=
++
+=
+−
+= −
+S
+a
+a
+academy.org/math/
+integral-calculus/
+sequences_series_
+approx_calc
+=
++
++
+=
+−
++
+=
+S
+a
+a
+a
+=
++
++
++
+=
+−
++
+−
+= −
+S
+a
+a
+a
+a
+La sucesión de sumas parciales es
+
+
+3,
+6,21,
+60,…
+■
+Ejercicios 4.1
+1. En las siguientes sucesiones el patrón dado continúa. Escriba los siguientes tres términos.
+a) 35, 43, 51, 59, …
+b) 100, 85, 70, 55, …
+c) 1
+4 , 2
+4 , 3
+4 , 4
+4 , …
+Matemáticas financieras

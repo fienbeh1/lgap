@@ -1,0 +1,97 @@
+Ejercicios del capítulo
+D. El estadístico F de la variable de tratamiento y de la variable de bloqueo se determina en la
+siguiente tabla:
+Fuente de
+Suma
+variación
+de cuadrados
+Grados de libertad
+Media cuadrática
+F
+Tratamientos
+SST
+k  1
+SST(k  1)  MST
+MSTMSE
+Bloques
+SSB
+b  1
+SSB(b  1)  MSB
+MSBMSE
+Error
+SSE
+[(k  1)(b  1)]
+SSE[(k  1)(b  1)]  MSE
+Total
+SS total
+n  1
+VI. En una ANOVA de dos vías con observaciones repetidas se consideran dos variables de tratamiento y la interacción posible entre las variables.
+A. La suma de cuadrados debida a interacciones posibles se determina mediante:
+SSI  nbk[©© (Xij  Xi.  X.j  XG)2]
+(12-8)
+B. El término SSE se determina mediante la resta:
+(12-9)
+SSE
+SS total
+SSA
+SSB
+SSI
+C. La tabla ANOVA completa, con interacciones, es:
+Suma de
+Fuente
+cuadrados
+gl
+Media cuadrática
+F
+Factor A
+SSA
+k  1
+SSA(k  1)  MSA
+MSAMSE
+Factor B
+SSB
+b  1
+SSB(b  1)  MSB
+MSBMSE
+Interacción
+SSI
+(k  1)(b  1)
+SSI[(k  1)(b  1)]  MSI
+MSIMSE
+Error
+SSE
+n  kb
+SSE(n  kb)  MSE
+Total
+SS total
+n  1
+Clave de pronunciación
+SÍMBOLO
+SS total
+Suma del total de cuadrados
+Total de S S
+SST
+Suma del tratamiento de cuadrados
+S S T
+SSE
+Suma de los errores al cuadrado
+S S E
+MSE
+Error medio cuadrático
+M S E
+SSB
+Suma de los cuadrados debida al bloque
+S S B
+SSI
+Suma de interacción de cuadrados
+S S I
+Ejercicios del capítulo
+23. Un agente de bienes raíces del área costera de Georgia desea comparar la variación entre el precio de venta de casas con vista al mar y el de las ubicadas a tres cuadras del mar. Una muestra
+de 21 casas con vista al mar que se vendieron el año pasado reveló que la desviación estándar de
+los precios de venta fue de $45 600. Una muestra de 18 casas, también vendidas el año pasado,
+ubicadas de una a tres cuadras del mar, reveló que la desviación estándar fue de $21 330. A un
+nivel de significancia de 0.01, ¿puede concluir que hay más variación entre los precios de venta
+de las casas con vista al mar?
+24. Considere un fabricante de computadoras a punto de lanzar al mercado una computadora personal nueva, más rápida. Es evidente que la máquina nueva es más rápida que sus modelos anteriores, pero las pruebas iniciales indican que hay más variación en el tiempo de procesamiento.
+Este tiempo de procesamiento depende del programa que se ejecute, de la cantidad de datos de
+entrada y de la cantidad de salida. Una muestra de 16 corridas en computadora, con diversos trabajos de producción, reveló que la desviación estándar del tiempo de procesamiento fue de 22

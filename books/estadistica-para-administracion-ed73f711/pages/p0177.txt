@@ -1,0 +1,63 @@
+Leyes de la probabilidad
+Las personas entrevistadas en ese momento solamente pueden pertenecer al suceso A (grupo de
+edad de 18-29) y nunca al suceso B (grupo de edad de 30-44).
+C
+Cuadro 3.12 Resumen de sucesos aleatorios
+Sucesos
+Ejemplos
+Diagramas
+Sucesos:
+A: precio del dólar en ventanilla
+B: precio del euro en ventanilla
+Mutuamente
+excluyentes
+Sucesos:
+A: facturas y su cobro en el mes de enero
+B: facturas y su cobro en el mes de febrero
+C: facturas y su cobro en el mes de marzo
+Mutuamente
+no excluyentes
+Sucesos:
+A: pago de aguinaldo en el mes de diciembre (30 días)
+B: pago de aguinaldo en el mes de enero (10 días)
+Complemento
+Sucesos:
+A: inflación en el primer bimestre del año
+B: inflación en el segundo bimestre del año
+Unión
+Sucesos:
+A: pago de aguinaldo (30 días) y pago del mes de diciembre
+B: pago de prima vacacional y pago del mes de diciembre
+Intersección
+Leyes de la probabilidad
+Probabilidad clásica
+de Venn
+S
+A
+B
+S
+B
+A
+C
+S
+A
+A9
+S
+A
+B
+S
+A
+B
+El método clásico de asignar probabilidades se basa en leyes y reglas. La probabilidad clásica incluye un experimento, del cual se obtienen los resultados posibles; de estos se seleccionan los que
+le corresponden al suceso en estudio.
+Para encontrar el valor de la probabilidad por el método clásico es indispensable conocer el
+tamaño del espacio muestral. Este espacio debe ser finito, es decir, se conoce el último de sus elementos:
+S 5 {S1, S2,... Sj}, en donde i 5 1, 2, 3,... j.
+En el espacio muestral se considera a los i resultados posibles del experimento (e) como igualmente probables (todos tienen la misma probabilidad de ocurrencia) así, cada punto muestral
+tiene un valor de probabilidad p1 5 1/n.
+Si cada punto muestral es mutuamente excluyente con respecto a los demás, pueden sumarse
+cada una de las probabilidades de los puntos muestrales que conforman el espacio muestral, lo
+que da como resultado una probabilidad con valor de 1.
+Probabilidad del espacio muestral:
+P(S) 5 1
+pi 5 p1 1 p2 1 ... 1 pj 5 1

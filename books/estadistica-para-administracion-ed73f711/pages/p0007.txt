@@ -1,0 +1,47 @@
+Contenido
+XV
+Técnicas de muestreo no probabilísticas ..
+Muestras probabilísticas....
+Muestreo aleatorio simple (MAS)..
+Urna..
+Tabla de números aleatorios
+Muestreo con sustitución o con reemplazo
+Muestreo sin sustitución o sin reemplazo...
+Muestreo sistemático .
+Muestreo estratificado
+Muestreo por conglomerados .
+Distribución muestral de la media aritmética (x).
+Distribución muestral de la proporción (p)
+Elección del tamaño de la muestra..
+Selección del tamaño de la muestra para la estimación de medias...
+Selección del tamaño de muestra para la estimación
+de una proporción poblacional ...
+Cálculo del tamaño de muestra cuando se desconoce
+el tamaño de la población (N).
+Tamaño de muestra para estimar una media poblacional..
+Tamaño de muestra para estimar una proporción poblacional.
+Elementos para el diseño de cuestionarios....
+Problemas
+Respuestas.
+Capítulo 7 Estadística inferencial
+Introducción...
+Estadística inferencial.
+Estimación..
+Estimación puntual ..
+Estimación por intervalos.
+Estimación del intervalo de confianza para la media aritmética
+cuando se conoce la desviación estándar de la población (σ) ....
+Solución en Excel ...
+Inferencia estadística con una muestra pequeña ..
+Distribución t de Student ..
+Inferencia para la media de una población con muestras pequeñas
+Tamaño de la muestra para estimar la media poblacional (μ).
+Estimación de intervalos de confianza mediante la diferencia
+entre dos medias ...
+Inferencia estadística para muestras grandes..
+Estimación del intervalo de una proporción de la población...
+Tamaño de la muestra para estimar la proporción poblacional (p)
+Estimación de la media de una población cuando
+la muestra es grande...
+Estimación de la diferencia entre dos medias (muestras grandes)...
+Estimación del parámetro de una población binomial ..

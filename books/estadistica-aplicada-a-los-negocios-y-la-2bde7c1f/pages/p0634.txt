@@ -1,0 +1,40 @@
+16.3 Promedio móvil
+TABLA 16-1 Cálculos para determinar el promedio móvil de siete años
+Ventas
+Total móvil
+Promedio
+(en millones
+de siete
+móvil de
+Año
+de dólares)
+años
+siete años
+$1
+3.143
+3.286
+3.429
+3.571
+3.714
+3.857
+4.000
+4.143
+4.286
+4.429
+4.571
+4.714
+4.857
+5.000
+5.143
+5.286
+5.429
+5.571
+5.714
+5.857
+medio de ese grupo de siete, es decir, 1987, como indica la tabla 16-1. Luego se determinan
+las ventas totales de los siguientes siete años (1985-1991 inclusive). (Una forma conveniente
+para hacer este cálculo es restar las ventas de 1984 [$1 millón] al primer total de siete años
+[$22 millones] y sumar las ventas de 1991 [$2 millones], para obtener el nuevo total de $23
+millones.) La media de este total, $3.286 millones, se coloca opuesta al año medio, 1988. Los
+datos de las ventas y el promedio móvil de siete años aparecen en la gráfica 16-3.
+GRÁFICA 16-3 Ventas y promedio móvil de siete años

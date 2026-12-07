@@ -1,0 +1,86 @@
+Sección B: Casos corporativos: Nacionales y globales
+C402
+mentalidad corporativa basada en la creencia de que las
+“mainframe reinaban en la industria”.
+de 370, como el caso de empresas grandes como Amdahl
+(que tenía un procesador 370 más rápido que el de
+IBM) y Hitachi Data Systems (cuya máquina de precio
+bajo generó ventas históricas durante toda la década de
+1980). Los clientes de IBM comenzaron a sentirse más
+cómodos comprando clones de 370 de empresas que
+también ofrecían suporte y servicio al cliente de calidad y
+a precio bajo. El aumento en las ventas de la mainframe
+más grande de IBM disminuyó de 12% anual en 1984 a
+5% anual en 1990, como consecuencia de la mayor competencia. Esta situación en el campo de las mainframe
+contra Amdahl y Hitachi Data Systems también generó
+descuentos de precios, a pesar de que IBM intentara ofrecer a sus clientes un paquete único que incluía software
+y servicios con la adición de hardware. Los días en que
+IBM podía demandar cualquier precio que quisiera por
+sus máquinas habían llegado a su in.
+El mercado de las
+minicomputadoras
+Uno de los nuevos mercados de computadoras que surgieron en la década de 1970 fue el de las minicomputadoras. Éstas eran más pequeñas y tenían un precio que
+variaba entre los $12 000 y $700 000, un precio mucho
+más bajo que el de las mainframe. La disminución constante de los circuitos integrados durante las décadas de
+1960 y 1970, hizo posible fabricar una minicomputadora que fuera asequible para la pequeña empresa y
+que se pudiera usar en aplicaciones cientíicas o técnicas
+especializadas. IBM había ignorado este nuevo segmento
+del mercado, pues prefería enfocar sus recursos al desarrollo y mejora de sus rentables series 360 y 370.
+El cese de su programa de arrendamiento también
+generó más competencia de las compañías independientes arrendadoras de computadoras que compraban mainframe viejas y después vendían sus procesadores al precio
+que solía ser de sólo 10% el costo de la máquina más
+nueva de IBM. Estas empresas también desensamblaban
+mainframe para fabricar computadoras más pequeñas;
+por ejemplo, podían fabricar dos máquinas más chicas a
+partir de una máquina grande. En respuesta, IBM se vio
+obligada a reducir el precio de sus máquinas.
+Dos investigadores del Massachusetts Institute of
+Technology fueron pioneros en el desarrollo de una
+nueva computadora más pequeña y poderosa. Fundaron
+la Digital Equipment Corporation (DEC) que, en 1965,
+lanzó la PDP-8, una computadora que podía manejar
+necesidades menores de procesamiento de información
+y ciertas tareas de negocios como pequeñas empresas,
+oicinas, fábricas y laboratorios. Esta iniciativa tuvo
+mucho éxito, y para 1968 las ventas de DEC alcanzaron
+los $57 millones y sus utilidades eran de $6 800 millones. La computadora DEC competía con el segmento
+más barato del mercado de la 360. La computadora se
+vendía bien en el sector de la investigación, pero no en el
+de los negocios, pues IBM dominaba este mercado gracias a su excelente fuerza de ventas. Sin embargo, DEC
+tenía planes de desarrollar una máquina más poderosa.
+A medida que crecía, expandió con rapidez su red nacional de servicio, con la intención de imitar a la de IBM.
+La conclusión de sus prácticas de arrendamiento,
+combinada con el crecimiento en la competencia de bajo
+costo, cambió la naturaleza de la industria de formas
+que la empresa ni siquiera había pensado. La estrategia
+de IBM ahora consistía en proteger su mercado de mainframe de los competidores y conservar a sus clientes a
+toda costa. Dedicó gran parte de sus cuantiosos recursos
+a desarrollar mainframe superiores, desde el punto de
+vista técnico, con lo que redujo el costo de la producción
+y apoyó su muy costosa, pero también exitosa fuerza de
+ventas.
+Para enfrentar el desafío que le planteaba DEC,
+que aún consideraba un asunto de importancia menor,
+Cary formó la división General Systems en 1969. Su
+meta era producir la System/3, que se suponía debía ser
+la minicomputadora de IBM más pequeña y poderosa.
+Sin embargo, IBM no replanteó su tecnología o invirtió recursos para desarrollar una nueva tecnología para
+la minicomputadora que generara un producto idóneo
+para el nuevo segmento de mercado. En lugar de ello,
+intentó adaptar su tecnología existente de las mainframe
+al mercado de las minicomputadoras.
+La concentración de IBM en proteger su mercado de
+mainframe, la hizo ignorar las amenazas que suponía el
+surgimiento de nuevos tipos de computadoras. Incluso
+cuando se percató de esta nueva amenaza competitiva, la
+estructura operativa y la cultura de IBM que la convirtieron en el fabricante de mainframe líder en el mundo,
+también impidieron a sus directivos ver los problemas que
+estaban surgiendo en el entorno y reaccionar con rapidez
+ante los cambios que la tecnología estaba produciendo
+en la industria de la computación. La forma en que IBM
+manejó esta amenaza emergente de nuevos tipos de computadoras, como microcomputadoras, computadoras personales (PC) y estaciones de trabajo, ilustra muchos de
+los problemas que experimentó como consecuencia de la
+Los altos directivos de IBM habían escalado todas las
+posiciones desde la división de mainframe de la empresa
+y estaban condicionados por la idea de que el máximo
+poder de cómputo lo era todo. “Cuanto más grande,

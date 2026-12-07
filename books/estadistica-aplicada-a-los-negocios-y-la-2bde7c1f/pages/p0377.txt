@@ -1,0 +1,76 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Se calcula la desviación estándar de la muestra con la fórmula (3-11). La media, , es de
+41.5 milímetros, y la desviación estándar, s, 1.784 milímetros. Los detalles aparecen en la tabla
+10-2.
+X
+TABLA 10-2 Cálculos de la desviación estándar de la muestra
+X
+(mm)
+X 
+(X 
+)2
+X
+X
+s  B
+n 1
+ B
+0.5
+0.25
+2.5
+6.25
+0.5
+0.25
+3.5
+12.25
+1.5
+2.25
+1.5
+2.25
+2.5
+6.25
+0.5
+0.25
+1.5
+2.25
+0.5
+0.25
+1.5
+2.25
+0.5
+0.25
+X  498
+12  41.5 mm
+(X X )2
+12 1  1.784
+35.00
+s1n  41.5 43.0
+1.784112  2.913
+Ahora puede calcular el valor de t con la fórmula (10-2).
+t  X 
+La hipótesis nula que afirma que la media poblacional es de 43 milímetros se rechaza porque el valor calculado de t de 2.913 se encuentra en el área a la izquierda de 2.718. Se
+acepta la hipótesis alternativa y se concluye que la media poblacional no es de 43 milímetros.
+La máquina está fuera de control y necesita algunos ajustes.
+Autoevaluación 10-3
+La vida media de una batería de un reloj digital es de 305 días. Las vidas medias de las baterías se
+rigen por la distribución normal. Hace poco se modificó la batería para que tuviera mayor duración.
+Una muestra de 20 baterías modificadas exhibió una vida media de 311 días con una desviación
+estándar de 12 días. ¿La modificación incrementó la vida media de la batería?
+a)
+Formule la hipótesis nula y la hipótesis alternativa.
+b)
+Muestre la gráfica de la regla de decisión. Utilice el nivel de significancia 0.05.
+c)
+Calcule el valor de t. ¿Cuál es su decisión respecto de la hipótesis nula? Resuma sus resultados.
+Ejercicios
+9.
+Sean las siguientes hipótesis:
+H0:  
+H1:  7 10
+En el caso de una muestra aleatoria de 10 observaciones seleccionada de una población normal,
+la media muestral fue de 12, y la desviación estándar de la muestra, de 3. Utilice el nivel de significancia 0.05:
+a) Formule la regla de decisión.
+b) Calcule el valor del estadístico de prueba.
+c) ¿Cuál es su decisión respecto de la hipótesis nula?
+10. Sean las siguientes hipótesis:
+H0:   400
+H1:   400

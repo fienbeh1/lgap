@@ -1,0 +1,38 @@
+PARTE 1 Introducción
+de que muchos inversionistas de Wall Street enfrentaban el mismo problema.
+“Podía ver que yo no era el único afectado”, comentó Katsuyama, “y que el
+mercado estaba tan frustrado como yo, y pensé ‘caray esto es grave’”.
+Katsuyama sabía que Carlin no ofrecería ayuda, ya que su personal no tenía los conocimientos necesarios. Al ser nombrado nuevo director de comercio
+electrónico del RBC, hizo lo que había hecho antes: se rodeó de personas inteligentes y con la filosofía “RBC nice”; formó un equipo para descubrir por qué
+algunos comerciantes obtenían jugosas ganancias con el sistema de comercio
+electrónico mientras que otros perdían. El equipo descubrió que cuanto más
+se utilizaba el intercambio de acciones para hacer pedidos, menos pedidos se
+completaban debido al “mercado en desaparición”. ¿Por qué? El tecnólogo Rob
+Park encontró que todo se reducía a milisegundos. Un milisegundo puede ser
+igual a 500 cambios de cotización y a alrededor de 150 transacciones, pero
+sólo en las empresas que tienen excelentes conexiones de redes físicas. El
+programador Allen Zhang confirmó el diagnóstico al desarrollar un programa que
+retrasaba las transmisiones de los pedidos en los intercambios más rápidos, de
+manera que los pedidos de todos los intercambios llegaran al mismo tiempo.
+Katsuyama concluyó: “No es posible que sea yo el primero en descubrir
+esto. ¿Qué sucedió con los demás?” La respuesta era la siguiente: Cualquier
+empresa que descubría la discrepancia de sincronización la mantenía en secreto y lucraba con ella. Katsuyama no pudo soportar la injusticia y, con su equipo,
+se dispuso a cazar a los abusadores. Encontró una profunda apatía moral entre
+ellos —quienes obtenían ganancias no buscaban un cambio, sin importar lo
+corrupto y siniestro que se tornara el juego.
+Katsuyama le confesó lo siguiente a su esposa: “Creo que hay unas cuantas personas en el mundo que pueden resolver esto. Si no hago algo de inmediato —yo, Brad Katsuyama—, nadie más lo hará”. Renunció a su trabajo
+y, con sus compañeros guerreros Park y el estratega comercial Ronan Ryan,
+creó una nueva empresa independiente de intercambio para proteger a los
+inversionistas de los depredadores de Wall Street, y surgió su nueva compañía
+IEX, Investors Exchange. En diciembre de 2013 su tasa de cambio era mayor
+que la de AMEX. En la actualidad, ya superó a cuatro de las 13 empresas de
+intercambio estadounidenses: NYSE MKT, Chicago Stock Exchange, National
+Stock Exchange y CBOE Stock Exchange. En la actualidad, Katsuyama y sus
+guerreros buscan que se tomen medidas para reformar todos los intercambios
+de acciones.
+Fuentes: H. Lash, “Trading Venue IEX Urges Reform of Stock Exchange Governance”, Reuters
+(11 de diciembre de 2014), http://www.reuters.com/article/2014/12/11/markets-iexgovernance-idUSL1NOTV1XK20141211; M. Lewis, “The Wolf Hunters of Wall Street”, The
+New York Times Magazine (31 de marzo de 2014), http://www.nytimes.com/2014/04/06/
+magazine/flas-boys-michael-lewis.html?emc=eta1; y E. Picardo, “How IEX Is Combating
+Predatory Types of High-Frequency Traders”, Forbes (23 de abril de 2014), http://www.forbes.
+com/sites/investopedia/2014/04/23/how-iex-is-combating-predatory-types-of-highfrequency-traders/ .

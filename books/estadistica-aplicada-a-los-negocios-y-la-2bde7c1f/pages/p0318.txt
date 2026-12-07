@@ -1,0 +1,57 @@
+Ejercicios del capítulo
+a) ¿Cuántas muestras de tamaño 2 se pueden tomar?
+b) Seleccione todas las muestras posibles de tamaño 2 y calcule la cantidad media de refrigeradores vendidos.
+c) Organice las medias de las muestras en una distribución de frecuencias.
+d) ¿Cuál es la media de la población? ¿Cuál es la media de las medias de la muestra?
+e) ¿Cuál es la forma de la distribución de la población?
+f) ¿Cuál es la forma de la distribución muestral de la media?
+31. Mattel Corporation produce autos de control remoto que funcionan con baterías AA. La vida media
+de las baterías para este producto es de 35.0 horas. La distribución de las vidas de las baterías se
+aproxima a una distribución de probabilidad normal con una desviación estándar de 5.5 horas.
+Como parte de su programa, Sony prueba muestras de 25 baterías.
+a) ¿Qué se puede decir sobre la forma de la distribución muestral de la media?
+b) ¿Cuál es el error estándar de la distribución muestral de la media?
+c) ¿Qué proporción de las muestras tendrá una media de vida útil de más de 36 horas?
+d ) ¿Qué proporción de la muestra tendrá una media de vida útil mayor que 34.5 horas?
+e) ¿Qué proporción de la muestra tendrá una media de vida útil entre 34.5 y 36 horas?
+32. CRA CDs, Inc., desea que las extensiones medias de los “cortes” de un CD sean de 135 segundos (2 minutos y 15 segundos). Esto permitirá a los disc jockeys contar con tiempo de sobra para
+“meter” comerciales entre cada segmento de 10 minutos. Suponga que la distribución de la extensión de los cortes sigue una distribución normal con una desviación estándar de la población de
+8 segundos, y también que selecciona una muestra de 16 cortes de varios CD vendidos por CRA
+CDs, Inc.
+a) ¿Qué puede decir sobre la forma de la distribución muestral de la media?
+b) ¿Cuál es el error estándar de la media?
+c) ¿Qué porcentaje de las medias muestrales será superior a 140 segundos?
+d ) ¿Qué porcentaje de las medias muestrales será superior a 128 segundos?
+e) ¿Qué porcentaje de las medias muestrales será superior a 128 segundos e inferior a 140?
+33. Estudios recientes indican que la mujer común de 50 años de edad gasta $350 anuales en productos de cuidado personal. La distribución de las sumas que se gastan se rige por una distribución normal con una desviación estándar de $45 anuales. Se selecciona una muestra aleatoria de
+40 mujeres. La cantidad media que gasta dicha muestra es de $335. ¿Cuál es la probabilidad
+de hallar una media muestral igual o superior a la de la población indicada?
+34. Información en poder del American Institute of Insurance indica que la cantidad media de seguros
+de vida por familia en Estados Unidos asciende a $110 000. Esta distribución sigue la distribución
+normal con una desviación estándar de $40 000.
+a) Si selecciona una muestra aleatoria de 50 familias, ¿cuál es el error estándar de la media?
+b) ¿Cuál es la forma que se espera que tenga la distribución muestral de la media?
+c) ¿Cuál es la probabilidad de seleccionar una muestra con una media de por lo menos $112 000?
+d ) ¿Cuál es la probabilidad de seleccionar una muestra con una media de más de $100 000?
+e) Determine la probabilidad de seleccionar una muestra con una media de más de $100 000 e
+inferior a $112 000.
+35. La edad media a la que los hombres se casan en Estados Unidos por primera vez se rige por la
+distribución normal con una media de 24.8 años. La desviación estándar de la distribución es de
+2.5 años. En el caso de una muestra aleatoria de 60 hombres, ¿cuál es la probabilidad de que la
+edad a la que se casaran por primera vez sea menor de 25.1 años?
+36. Un estudio reciente que llevó a cabo la Greater Los Angeles Taxi Drivers Association mostró que
+la tarifa media por servicio de Hermosa Beach al aeropuerto internacional de Los Ángeles es de
+$21.00, y la desviación estándar, de $3.50. Seleccione una muestra de 15 tarifas.
+a) ¿Cuál es la probabilidad de que la media de la muestra se encuentre entre $20.00 y $23.00?
+b) ¿Qué debe suponer para llevar a cabo el cálculo anterior?
+37. Crosset Trucking Company afirma que el peso medio de sus camiones cuando se encuentran
+completamente cargados es de 6 000 libras, y la desviación estándar, de 150 libras. Suponga que
+la población se rige por la distribución normal. Se seleccionan al azar 40 camiones y se pesan.
+¿Dentro de qué límites se presentará 95% de las medias de la muestra?
+38. La cantidad media de abarrotes que compra cada cliente en Churchill Grocery Store es de $23.50,
+con una desviación estándar de $5.00. Suponga que la distribución de cantidades compradas
+sigue la distribución normal. En el caso de una muestra de 50 clientes, conteste las siguientes preguntas.
+a) ¿Cuál es la probabilidad de que la media de la muestra sea de por lo menos $25.00?
+b) ¿Cuál es la probabilidad de que la media de la muestra sea superior a $22.50 e inferior a
+$25.00?
+c) ¿Dentro de qué límites se presentará 90% de las medias muestrales?

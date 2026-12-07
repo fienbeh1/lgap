@@ -1,0 +1,32 @@
+Distribución de probabilidad binomial
+En la figura 4.5 se muestran los ejemplos anteriores (1 a 4) mediante el uso de la función de
+distribución binomial de la hoja electrónica de cálculo Excel.
+F
+Figura 4.5 Distribución binomial en Excel.
+Media y desviación estándar de una distribución binomial
+Como ya se indicó en el tema anterior, se cuenta con las fórmulas de cálculo de la media y la desviación estándar de la distribución de probabilidad de una variable aleatoria, por lo que en el caso
+de una distribución binomial este cálculo se simplifica de manera considerable, dado que solo se
+tienen dos resultados posibles.
+La media de una distribución binomial se calcula mediante la ecuación (4.2):
+m 5 VE(X) 5 E(X) 5 np
+(4.2)
+donde:
+n 5 número total de ensayos o intentos utilizados en el experimento.
+p 5 probabilidad de tener un éxito.
+y la desviación estándar de una distribución binomial (ecuación 4.3) se calcula como
+(1
+)
+s5
+np
+p
+s5
+npq
+(4.3)
+donde:
+n 5 número total de ensayos o intentos utilizados en el experimento.
+p 5 probabilidad de tener un éxito.
+q 5 probabilidad de tener un fracaso.
+En la zona norte de la Ciudad de Puebla se ha realizado un estudio que muestra que 70% de los
+hogares en la zona tienen servicio de internet. Si se selecciona de forma aleatoria 50 hogares, ¿qué
+promedio de hogares contará con el servicio de internet en la muestra?
+EJEMPLO 11

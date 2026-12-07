@@ -1,0 +1,46 @@
+Parte 3 &TUSBUFHJBT
+Las batallas por establecer y controlar los estándares técnicos en un mercado reciben
+el nombre de guerras de formato, en esencia son batallas para controlar la fuente de
+diferenciación y por tanto, el valor que tal diferenciación puede crear para el cliente.
+Debido a que los productos diferenciados suelen tener precios más altos y su desarrollo
+es costoso, los intereses en juego son enormes. La rentabilidad y la misma supervivencia
+de una empresa puede depender del resultado de la batalla. Por ejemplo, el resultado de
+la batalla que ahora se está librando sobre el establecimiento y propiedad de los sistemas
+operativos del teléfono inteligente ayudará a determinar qué empresas serán las líderes
+en la siguiente década en ese mercado (vea el Caso de apertura).
+Ejemplos de estándares
+Un ejemplo familiar de un estándar es la distribución de los teclados de computadora.
+No importa cuál teclado compre, las letras seguirán siempre el mismo patrón.4 La razón
+es obvia. Imagine si cada fabricante de computadoras cambiara la forma en que están
+distribuidas las teclas, si algunas comenzaran con QWERTY en la línea superior de teclas
+(el cual de hecho es el formato usado y se conoce como formato QWERTY), algunas
+con YUHGFD y algunas con ACFRDS. Si usted aprendió a teclear en una distribución,
+sería irritante y lento tener que reaprender otra. El formato estándar (QWERTY) facilita
+a las personas moverse de una computadora a otra debido a que el medio de ingreso, el
+teclado, está diseñado en forma estándar.
+Otro ejemplo de estándar técnico se reiere a las dimensiones usadas para enviar
+bienes en camiones, vagones y barcos. Todos tienen las mismas dimensiones básicas, la
+misma altura, longitud y ancho, y todos usan los mismos mecanismos de bloqueo para
+mantenerlos en la supericie o para unirlos entre sí. Tener un estándar asegura que los
+contenedores puedan moverse con facilidad de un modo de transportación a otro, de
+camiones, a ferrocarriles, a barcos o atrás de los trenes. Si los contenedores carecen de las
+dimensiones estándares y los mecanismos establecidos de enganchado, sería mucho más
+difícil enviar contenedores por todo el mundo. Los transportistas tendrían que asegurarse
+de que tienen el contenedor correcto en los barcos, camiones y ferrocarriles programados
+para transportar un contenedor en especial alrededor del mundo, algo muy complicado.
+Piense, por último, en la PC. La mayoría comparte un conjunto común de características: un microprocesador Intel o compatible, memoria de acceso aleatorio (RAM),
+un sistema operativo Microsoft, un disco duro interno, una unidad de CD o DVD, un
+teclado, un monitor, un mouse, un módem, y más. Llamamos a este conjunto de características el diseño dominante para las computadoras personales (diseño dominante
+signiica un conjunto común de características de diseño). Incluidos en este diseño se
+encuentran varios estándares técnicos (igura 7.1). Por ejemplo, hay estándar técnico,
+Wintel, basado en un microprocesador Intel y un sistema operativo Microsoft. Microsoft e Intel “poseen” ese estándar, que es central para la PC. Los desarrolladores de
+aplicaciones de software, partes componentes y periféricos como las impresoras, se
+adhieren a este estándar cuando desarrollan sus productos debido a que esto garantiza
+que funcionen bien con una PC basada en el estándar Wintel. Otro estándar técnico para
+conectar periféricos a la PC es el bus de conexión en serie universal (USB, por sus siglas en
+inglés), establecido por un consejo que establece los parámetros de una industria. Nadie
+es dueño de él; el estándar es del dominio público. Un tercer estándar técnico es para la
+comunicación entre una PC e internet por medio de un módem. Conocido como TCP/
+IP, este estándar también lo establece una asociación industrial y es del dominio público.
+De esta forma, así como con muchos otros productos, la PC en realidad se basa en varios
+estándares tecnológicos. Es importante observar que cuando una empresa es propietaria

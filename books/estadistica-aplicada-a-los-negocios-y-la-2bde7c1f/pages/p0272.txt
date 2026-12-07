@@ -1,0 +1,59 @@
+7.6 La familia de distribuciones exponenciales
+Otra característica de la distribución exponencial es su estrecha relación
+con la distribución de Poisson, una distribución de probabilidad discreta que
+tiene también un solo parámetro, . Describimos la distribución de Poisson en
+la sección 6.7 del capítulo 6. También se trata de una distribución con sesgo
+positivo. Para explicar la relación entre la distribución de Poisson y las distribuciones exponenciales, suponga que el ritmo al que los clientes llegan a un
+restaurant familiar durante la hora de la cena es de 6 por hora. Utilizamos la
+distribución de Poisson para determinar la probabilidad de que, en cualquier
+hora de la cena, lleguen 2 clientes, o 7, y así sucesivamente. Así que tenemos
+una distribución de Poisson con una media de 6. Pero suponga que en vez de
+estudiar el número de clientes que llegan en una hora, desea estudiar el tiempo que transcurre entre cada llegada. El tiempo entre llegadas es una distribución continua,
+porque el tiempo se mide como una variable aleatoria continua. Si los clientes llegan a un ritmo
+de 6 por hora, entonces es lógico que el tiempo medio o típico entre llegadas sea de 1/6 de
+hora, o 10 minutos. Es necesario tener cuidado aquí en ser consistentes con nuestras unidades, de manera que quedémonos con 1/6 de hora. Así que en general, si sabemos que los
+clientes llegan a cierto ritmo por hora, al que llamamos , podemos esperar que el tiempo
+medio entre llegadas será 1/. El parámetro de ritmo 
+ es igual a 1/. Por lo tanto, en este
+ejemplo, 
+  1/6.
+La gráfica de la distribución exponencial comienza con el valor de 
+ cuando el valor de la
+variable aleatoria (X) es 0. La distribución desciende de manera uniforme a medida que nos
+desplazamos a la derecha, con valores crecientes de X. La fórmula (7-6) describe la distribución de probabilidad exponencial con 
+ como parámetro de ritmo. Como ya se describió en la
+distribución de Poisson en la sección 6.7 en la página 207, e es una constante matemática
+igual a 2.71828. Ésta es la base del sistema logarítmico napieriano. Es una agradable sorpresa que tanto la media como la desviación estándar de la distribución de probabilidad exponencial sean iguales a 1/
+.
+(7-6)
+P( x )  lel x
+En el caso de las distribuciones continuas, no consideramos la probabilidad de que se
+presente un valor distinto. En vez de eso, las áreas o regiones debajo de la gráfica de la distribución de probabilidades entre dos valores especificados dan la probabilidad de que la
+variable aleatoria esté en ese intervalo. No se necesita una tabla de la distribución exponencial, como la que está en el apéndice B.1, para la distribución normal. El área bajo la función
+de densidad exponencial se determina mediante una fórmula simple, y los cálculos que se
+requieren pueden realizarse con una calculadora de mano que tenga una tecla ex. La mayoría
+de los paquetes de software estadístico también calcula las probabilidades exponenciales con
+sólo ingresar 
+, el parámetro de ritmo. La probabilidad de obtener un valor de llegada menor
+a un valor particular de x es:
+La media y la desviación
+estándar de la distribución
+exponencial son iguales a
+1/
+.
+P(Tiempo de llegada < x)  1  e
+x
+(7-7)
+Las órdenes para pedidos de medicamentos por receta llegan a una farmacia virtual de acuerdo con una distribución de probabilidad exponencial, a una media de una cada 20 segundos.
+Encuentre la probabilidad de que la siguiente orden llegue en menos de 5 segundos, en más
+de 40 segundos, o entre 5 y 40 segundos.
+Ejemplo
+Para comenzar, se determina el parámetro de ritmo 
+, que en este caso es 1/20. Para encontrar la probabilidad, se inserta 1/20 en lugar de 
+ y 5 por x en la fórmula (7-7).
+Solución
+ 1
+20 (5)
+ 1  e0.25  1  .7788  .2212
+P ( Arrival time 6 5)  1  e
+P(Tiempo de llegada

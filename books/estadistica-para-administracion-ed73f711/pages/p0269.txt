@@ -1,0 +1,23 @@
+Distribución muestral de la media aritmética (x)
+F
+Figura 6.9 Procedimiento para hallar la probabilidad de
+la media muestral de las cuentas individuales
+de Bancomer usando Excel.
+Los salarios semanales de los vendedores de una librería tienen una media de $700.00 y una varianza de $15 129.00. El patrón de distribución de los salarios se desconoce, pero se sospecha que
+no es normal. Se selecciona una muestra de 64 vendedores, con lo que se asegura que la distribución muestral tendrá forma de campana.
+EJEMPLO 6
+a) ¿Cuál es la probabilidad de que la media muestral sea menor de $645.00?
+b) ¿De que sea mayor de $730.00?
+c) ¿De que sea menor de $735.00?
+Datos
+mx 5 $700
+x
+s 5
+15129
+123 n 5 64
+s 5 s 5
+15.375
+n
+x
+x
+En la figura 6.10 se muestra el procedimiento con Excel.

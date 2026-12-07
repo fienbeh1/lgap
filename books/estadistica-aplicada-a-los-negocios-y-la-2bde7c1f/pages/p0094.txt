@@ -1,0 +1,27 @@
+3.9 Posiciones relativas de la media, la mediana y la moda
+3.8 Solución con software
+Con un paquete de software de estadística determine varias medidas de ubicación.
+Ejemplo
+La tabla 2-4 de la página 30 muestra la ganancia que obtuvo Applewood Auto Group el mes
+pasado por la venta de 180 vehículos. Determine los precios de venta medio y mediano.
+Solución
+Los montos medio, mediano y modal de las ganancias se presentan en el informe de la siguiente captura de pantalla de Excel (los cuales aparecen resaltados). (Recuerde que las instrucciones para crear la salida aparecen en la sección de Comandos de software localizada al final
+del capítulo.) En el estudio se incluyen 180 vehículos, así que los cálculos con una calculadora
+resultarían tediosos y propensos a error.
+La ganancia promedio es de $1 843.17 y la mediana de $1 882.50. La diferencia entre estos
+valores es menor a $40, así que cualquiera de estos dos valores es razonable. También es posible ver en la captura de pantalla de Excel que se vendieron 180 vehículos, y que la ganancia
+total fue de $331 700.00. Más adelante se explicará el significado de error estándar, desviación
+estándar y otras medidas reportadas en esta salida, en éste y en otros capítulos.
+¿Qué podemos concluir? La ganancia típica de un vehículo es de aproximadamente
+$1 850. La gerencia de Applewood puede usar este valor para realizar la proyección de sus
+ingresos. Por ejemplo, si la distribuidora puede incrementar el número de ventas en un mes, de
+180 a 200, puede obtener una estimación adicional de $37 000 de ganancia, calculada mediante 20($1 850).
+3.9 Posiciones relativas de la media,
+la mediana y la moda
+Observe el histograma de la gráfica 3-2. Se trata de una distribución simétrica que también
+tiene forma de campana. Esta distribución posee la misma forma a cualquier lado del centro.
+Si el polígono estuviera doblado a la mitad, las dos mitades serían idénticas. En cualquier distribución simétrica, la moda, la mediana y la media siempre son iguales. Son equivalentes a 20
+años en la gráfica 3-2. Hay distribuciones simétricas que no tienen forma de campana.
+En una distribución en forma
+de campana la media, la
+mediana y la moda son iguales.

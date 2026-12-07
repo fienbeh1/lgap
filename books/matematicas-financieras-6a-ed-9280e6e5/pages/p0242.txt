@@ -1,0 +1,16 @@
+Otra forma de resolver el problema es la siguiente: al activar la celda donde se
+desea que se muestre el resultado se escribe INT.EFECTIVO y se abre un paréntesis. Al abrir el paréntesis aparecen los argumentos (o variables) de la función, como
+se muestra en la figura 6.21. Al introducir los valores numéricos, separados por una
+coma, y presionar ENTER, se obtiene el resultado.
+Figura 6.21
+■
+Ejemplo 2
+Calcule la tasa nominal capitalizable cada quincena correspondiente a la tasa efectiva del 17.288793% anual.
+Solución
+Ahora se utiliza la función TASA.NOMINAL del cuadro de dialogo Insertar función.
+Véase la figura 6.22.
+Figura 6.22
+Se introducen los datos, 17.288793% y 24, y el resultado se muestra en la parte
+inferior: 0.159999999; es decir, 16% anual. Véase la figura 6.23.
+Interés compuesto e inflación
+Interés compuesto e inflación

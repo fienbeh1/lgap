@@ -1,0 +1,73 @@
+Curva de oferta de la empresa
+La curva de oferta de una empresa perfectamente competitiva muestra cómo la producción que maximiza las
+ganancias varía conforme el precio de mercado cambia,
+siempre que los demás factores permanezcan constantes. La curva de oferta se obtiene de la curva de costo
+marginal y las curvas de costo variable medio de la empresa. La figura 12.5 muestra la manera de obtener la
+curva de oferta.
+Cuando el precio excede el costo variable medio mínimo (más de 17 dólares), la empresa maximiza sus
+ganancias al generar la producción a la cual el costo
+marginal es igual al precio. Si el precio aumenta, la
+empresa aumenta su producción; se mueve a lo largo
+de su curva de costo marginal.
+Cuando el precio es menor que el costo variable medio mínimo (menos de 17 dólares por camisa), la empresa maximiza sus ganancias al cerrar temporalmente
+y no generar producción. La empresa no genera producción a ningún precio por debajo del costo variable
+medio mínimo.
+Cuando el precio es igual al costo variable medio mínimo, la empresa maximiza sus ganancias ya sea cerrando
+temporalmente y no generando producción o generando la producción a la que el costo variable medio está
+en su mínimo; es decir, en el punto de cierre C. La empresa nunca produce una cantidad entre cero y la producción generada en el punto de cierre C (una cantidad
+mayor que cero y menor que 7 camisas diarias).
+La curva de oferta de la empresa, ilustrada en la gráfica (b) de la figura 12.5, corre a lo largo del eje de las y,
+desde un precio de cero hasta un precio igual al costo
+variable medio mínimo, salta al punto C, y después, a
+medida que el precio aumenta por encima del costo
+variable medio mínimo, sigue el mismo trayecto que
+la curva de costo marginal.
+Preguntas de repaso ◆
+1 ¿Por qué una empresa en una competencia
+perfecta produce la cantidad a la que el costo
+marginal es igual al precio?
+2 ¿Cuál es el precio más bajo al que una empresa
+está dispuesta a producir? Explique por qué.
+3 ¿Cuál es la relación entre la curva de oferta de
+una empresa, su curva de costo marginal y su
+curva de costo variable medio?
+Trabaje en el plan de estudio 12.2 y
+obtenga retroalimentación al instante.
+Hasta ahora hemos analizado de manera aislada una
+sola empresa. Hemos visto que las decisiones tomadas
+por la empresa para maximizar sus ganancias dependen
+del precio de mercado, lo cual la empresa da por sentado. Pero ¿cómo se determina el precio de mercado?
+Averigüémoslo.
+La decisión de producción de la empresa
+FIGURA 12.5
+Curva de oferta de una
+empresa
+Precio y costo (dólares por camisa)
+CMg
+IMg2
+IMg1
+CVM
+Punto de
+cierre
+C
+IMg0
+Cantidad (camisas por día)
+(a) Costo marginal y costo variable medio
+Precio (dólares por camisa)
+O
+C
+Cantidad (camisas por día)
+(b) Curva de oferta a corto plazo de Camisas Don Carlos
+La gráfica (a) muestra la producción de Camisas Don Carlos
+que maximiza las ganancias a varios precios de mercado.
+A 25 dólares por camisa, la empresa produce 9 camisas.
+A 17 dólares por camisa, Camisas Don Carlos produce
+7 camisas. A cualquier precio por debajo de 17 dólares
+por camisa, la empresa no genera producción. El punto
+de cierre de Camisas Don Carlos es C. La gráfica (b) muestra la curva de oferta de Camisas Don Carlos, es decir, el
+número de camisas que la empresa producirá a cada precio.
+La curva de oferta está compuesta por la curva de costo
+marginal en todos los precios por arriba del costo variable
+medio mínimo y el eje vertical en todos los precios por
+debajo del costo variable medio mínimo.
+animación

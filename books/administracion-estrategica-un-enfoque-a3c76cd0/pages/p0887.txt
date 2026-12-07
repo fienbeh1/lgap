@@ -1,0 +1,80 @@
+C407
+Caso 29 La caída de IBM
+El hecho de que IBM haya ignorado el segmento del
+mercado en desarrollo para la integración de sistemas y
+el outsourcing, no pasó desapercibido para uno de los
+vendedores estrella de IBM, Ross Perot. Cuando IBM
+limitó la cantidad de dinero que Perot podía ganar de
+las comisiones por la venta de computadoras, e ignoró
+su plan para abrir una división cuya función fuera ofrecer servicios de administración de datos a los clientes,
+para asesorarlos acerca de las formas de administrar
+sus archivos de datos y sistemas, Perot renunció y abrió
+Electronic Data Services (EDS).
+IBM fue la de rejuvenecer las ventas de sus mainframe al
+alentar a las compañías de software a editar programas
+que hicieran de las mainframe una parte clave dentro
+de una red de cómputo y que uniera a las computadoras personales y a las estaciones de trabajo. IBM gastó
+$100 millones en 1989 para adquirir participaciones
+accionarias en 12 desarrolladores de software, como
+Interactive Images for Graphics, Inc.; Polygen Corporation para software cientíico; y American Management
+Systems, Inc., para software de mainframe. También se
+suscribieron convenios de marketing con varias empresas. IBM prestó a los desarrolladores de software hasta
+$50 000 para solventar los costos iniciales y ocupar un
+lugar en el consejo de administración del desarrollador.
+Por ejemplo, IBM trabajó en un proyecto llamado Systems Application Architecture (SAA), que es un conjunto
+de reglas para los vínculos entre programas y computadoras. SAA facilitaría la creación de redes con todo
+tipo de máquinas, incluidas las mainframe y las PC.
+El mercado de integración de sistemas y el de outsourcing ahora tenían un crecimiento anual de 19%. La abstención de IBM de incursionar en este mercado a tiempo
+permitió a sus competidores, sobre todo a EDS y Andersen
+Consulting, la irma contable que desde el principio estableció una división de consultoría computacional, lograr
+la ventaja del primero en actuar y dominar el mercado.
+En esa época, EDS tenía 50% del negocio del outsourcing
+de almacenamiento de datos de una empresa y sus necesidades de administración, en comparación con el 6% de
+IBM. Andersen dominaba el mercado de la consultoría
+a empresas para satisfacer sus necesidades de software y
+hardware. IBM era líder en el mercado, sobre todo en el
+área de contratos gubernamentales.
+En 1988, IBM creó una nueva unidad para lanzar
+aplicaciones de software y estableció un puesto llamado
+“gerente de marketing de recursos complementarios”,
+responsable de conectar a los socios de negocios proveedores de software con los clientes de IBM. Se esperaba
+que la fuerza de ventas vendiera los productos de estos
+socios de software, así como los productos de IBM. Aunque la mayoría de los programas era para mainframe,
+muchos podían adaptarse al trabajo con redes basadas
+en PC. El software y los servicios representaban 40% de
+los ingresos de IBM en 1992. IBM quería lograr 50%
+de los ingresos mediante la venta del software y los servicios para el año 2000.
+Para desarrollar con rapidez una presencia en este
+mercado rentable, IBM comenzó a desarrollar alianzas
+con varias organizaciones. Formó una joint venture con
+Coopers & Lybrand para ofrecer consultoría de negocios
+en determinadas industrias. IBM también se asoció con
+AT&T para hacer que sus mainframe funcionaran mejor
+con los sistemas de administración de redes de AT&T.
+IBM estableció la subsidiaria Integrated Systems Solutions Corporation en 1991 para ofrecer una plataforma
+a la empresa para ingresar en el mercado del outsourcing del procesamiento de datos. Su negocio estaba en
+aumento; por ejemplo, en 1992 recibió un contrato por
+10 años y $3 000 millones para manejar los sistemas de
+cómputo de McDonnell Douglas Corporation. La subsidiaria tenía actividades de outsourcing para 30 empresas, incluido el Continental Bank. IBM manejaría todos
+los sistemas de una empresa cliente, desde mainframe y
+estaciones de trabajo hasta telecomunicaciones de voz
+y datos. También realizó una publicidad agresiva en la
+que anunciaba sus fortalezas y servicios en esta área.
+Integración de sistemas
+y outsourcing
+Por tradición, IBM limitó sus actividades de servicio al
+ofrecer soporte para su software y hardware comerciales. No usó sus habilidades para analizar los diferentes
+aspectos del negocio de un cliente, como el control de
+inventarios o las operaciones de almacenamiento, y
+después diseñar e instalar a la medida una mezcla adecuada de hardware y software para satisfacer las necesidades del cliente, un servicio llamado integración de sistemas.
+Además, no reconoció el mercado en desarrollo para el
+outsourcing de procesamiento de datos, en el que una
+empresa acepta encargarse y administrar todos los aspectos de la función de procesamiento de datos para otra
+empresa a cambio de una cuota. Sin embargo, para 1992,
+la integración de sistemas y el mercado del outsourcing
+generaban más ingresos que el mercado de las mainframe.
+La nueva industria
+de la computación
+Para 1990, IBM obtenía alrededor de 50% de su
+utilidad bruta de la venta del hardware, software,
+periféricos y mantenimiento de sus mainframe; 6% de

@@ -1,0 +1,39 @@
+Distribuciones continuas de probabilidad
+Media y varianza en una distribución de probabilidad exponencial
+La media o valor esperado de esta distribución es igual a:
+E(x) 5 m
+y la varianza es igual a Var(X) 5 m2, de donde puede observarse que la desviación estándar para
+esta distribución es exactamente igual que su valor esperado.
+Desviación estándar 5
+X 5 m
+Var(
+)
+El rey de la hamburguesa atiende en promedio a un cliente cada cinco minutos. ¿Cuál es la probabilidad de atender a un cliente en un tiempo menor a tres minutos? ¿Cuál es su promedio de atención y cuál es la desviación estándar de esta en el restaurante?
+EJEMPLO 6
+Datos
+m 5 un cliente cada cinco minutos 5 1/5 5 0.20.
+e 5 2.71828.
+t 5 3 minutos.
+Solución
+P(X # 3) 5 1 2 e2(0.20)(3)
+P(X # 3) 5 1 20.5488
+P(X # 3) 5 0.4512
+En Excel: 5DISTR.EXP(3,0.20,1)
+P(X # 3) 5 0.4512
+La probabilidad de atender un cliente en menos de tres minutos es 0.4512 (45.12%).
+El valor esperado es:
+E(x) 5 m
+E(x) 5 0.20, es decir, un cliente cada cinco minutos
+Var(X) 5 m2
+Var(X) 5 (0.20)2 5 0.04
+Desviación estándar 5
+0.04
+0.20
+Distribución de probabilidad normal
+La distribución de probabilidad continua más importante es la distribución de probabilidad normal. Por un lado, esto se debe a que hay una gran variedad de fenómenos que se pueden modelar
+mediante esta distribución; por otro, a que esta distribución puede utilizarse para aproximar el
+comportamiento de las distribuciones de probabilidad discretas; y, finalmente, a que esta distribución de probabilidad es la base para la inferencia estadística clásica, debido a su relación con el
+teorema del límite central.
+Esta distribución de probabilidad es resultado del trabajo de investigación de varios matemáticos, entre los cuales figuran el astrónomo y matemático Karl Gauss (siglo XVIII). En honor a su
+trabajo, esta distribución de probabilidad también es conocida como distribución de probabilidad
+de Gauss, o curva de Gauss (figura 5.4).

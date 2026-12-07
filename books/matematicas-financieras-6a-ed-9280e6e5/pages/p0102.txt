@@ -1,0 +1,43 @@
+d) 3,7, 15, 31, 63, .…
+e) –5, 10,–20, 40, .…
+f) 9, 6, 4,
+g) x, (x + a), (x + 2a), (x + 3a), .
+2. Encuentre los primeros cinco términos y el trigésimo término de la sucesión definida por la fórmula.
+a) a = 5n−12
+b) a = n²−n
+3n-2
+c)
+an
+n+ 1
+3n²
+d)
+) an
+5n-2
+e) a = logn²
+f) a = 5+(−1)ⁿ+1
+g)
+an
+二
+2n
+(-1)n-1
+h)
+an
+n²
+i) an = 2.5
+3. Calcule los términos número cincuenta, setenta y cinco y cien de la suce2n
+sión an
+n-20
+4. Escriba los primeros cinco términos de las siguientes sucesiones recursivas.
+a) a₁ = 5,a = an−1 + 3
+b) a = 7−an−1,con a1 =−10
+c) a = 2a−₁ +1,con a₁ = 5
+d) a = n +an−1 , comenzando con a₁ = 13
+e) a = a−1an−2,con a₁ = 2 y a2 = 4
+f) an = 2an−1+ an−2,con a₁ = 3 y a₂ = 1
+an−1 + 1
+g)
+an
+,con a₁ = 3 y a₂ = 3
+an-2 −1
+5. Escriba los siguientes cinco términos de la sucesión a = (a-1)ⁿ , comenzando con a₁₂ = 84 .
+Sucesiones y series 89

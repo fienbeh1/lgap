@@ -1,0 +1,17 @@
+Ejercicios de la base de datos
+19. La siguiente gráfica representa las utilidades en millones de dólares de ExxonMobil en el periodo
+que va de 2003 a 2009. ¿Fueron más altas en un año que en los otros? ¿Las ganancias aumentaron, se redujeron o permanecieron sin cambios durante el periodo?
+Ejercicios de la base de datos
+20. Remítase a los datos sobre el sector inmobiliario que aparecen en el texto, que incluyen información sobre casas vendidas en la zona de Goodyear, Arizona, el año pasado. Considere las siguientes variables: precio de venta, número de recámaras, ubicación y distancia al centro de la ciudad.
+a) De las variables, ¿cuáles son cualitativas y cuáles cuantitativas?
+b) Determine el nivel de medición de cada una de las variables.
+21. Consulte los datos sobre Baseball 2009, que contienen información de los treinta equipos de las
+Ligas Mayores de Béisbol durante la temporada 2009. Considere las siguientes variables: número
+de victorias, salario del equipo, asistencia durante la temporada, si el equipo jugó los partidos
+como anfitrión sobre césped, pasto sintético o superficie artificial, así como el número de carreras
+anotadas.
+a) ¿Cuáles de estas variables son cuantitativas y cuáles cualitativas?
+b) Determine el nivel de medición de cada una de las variables.
+22. Remítase a los datos de Buena School District, que reportan información sobre la flota de autobuses en el distrito escolar.
+a) ¿Cuáles de las variables son cuantitativas y cuáles cualitativas?
+b) Determine el nivel de medición de cada una de ellas.

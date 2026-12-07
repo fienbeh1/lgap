@@ -1,0 +1,56 @@
+Ejercicios de la base de datos
+61. Una encuesta a 36 propietarios de iPhone seleccionados al azar mostró que el precio de compra
+tiene una media de $416, con una desviación estándar muestral de $180.
+a) Calcule el error estándar de la media muestral.
+b) Calcule el intervalo de confianza de 95% de la media.
+c) ¿De qué tamaño debe ser la muestra para estimar la media poblacional dentro de $10?
+62. Usted planea llevar a cabo una encuesta para hallar la proporción de fuerza laboral con dos o más
+trabajos. Decide con base en un nivel de confianza de 95%, y establece que la proporción estimada debe encontrarse en un margen de menos de 2% de la proporción poblacional. Una encuesta
+piloto revela que 5 de 50 de los entrevistados tenían dos o más trabajos. ¿A cuántos trabajadores
+debe entrevistar para satisfacer los requisitos?
+63. La proporción de contadores públicos que cambiaron de empresa en los últimos tres años se debe
+calcular con un margen de 3%. Es necesario utilizar el nivel de confianza de 95%. Un estudio que
+se realizó hace varios años reveló que el porcentaje de contadores públicos que cambió de compañía en tres años fue de 21.
+a) Para actualizar el estudio, ¿cuál es el número de expedientes de contadores públicos que se
+deben estudiar?
+b) ¿Con cuántos contadores públicos es necesario ponerse en contacto si no se cuenta con estimadores anteriores de la proporción poblacional?
+64. Como parte de una revisión anual de sus cuentas, un corredor selecciona una muestra aleatoria
+de 36 clientes. Al revisar sus cuentas, calculó una media de $32 000, con una desviación estándar
+muestral de $8 200. ¿Cuál es el intervalo de confianza de 90% del valor medio de las cuentas de
+la población de clientes?
+65. El Registro Nacional de Control de peso trata de obtener secretos de éxito de gente que ha perdido cuando menos 30 libras y mantuvo su peso por al menos un año. La dependencia reporta
+que de 2 700 registrados, 459 estuvieron en una dieta baja en carbohidratos (menos de 90 gramos
+al día).
+a) Construya el intervalo de confianza de 95% de esta fracción.
+b) ¿Es posible que el porcentaje de la población sea 18 por ciento?
+c) ¿Qué tan grande debe ser la muestra para estimar la proporción dentro de 0.5 por ciento?
+66. Cerca ya de las elecciones, un servicio de noticias por cable conduce una encuesta de opinión de
+1 000 probables votantes. El resultado muestra que el contendiente republicano tiene una ventaja
+de 52 a 48 por ciento.
+a) Construya el intervalo de confianza de 95% de la proporción que favorece al candidato republicano.
+b) Calcule la probabilidad de que el candidato demócrata sea el líder real.
+c) Repita el análisis anterior basándose en una muestra de 3 000 probables votantes.
+67. Una muestra de 352 suscriptores de la revista Wired indicó que el tiempo medio invertido en el uso
+de internet es de 13.4 horas a la semana, con una desviación estándar de 6.8 horas. Determine un
+intervalo de confianza de 95% del tiempo medio que pasan los suscriptores en la red.
+68. El Tennessee Tourism Institute (TTI) planea hacer un muestreo de la información que proporcione
+una muestra de los visitantes que ingresan al estado para saber cuántos de ellos van a acampar.
+Los cálculos actuales indican que acampa 35% de los visitantes. ¿De qué tamaño debe ser la
+muestra para calcular la proporción de la población con un nivel de confianza de 95% y un error
+admisible de 2 por ciento?
+Ejercicios de la base de datos
+69. Consulte los datos de Real State, con información sobre las casas vendidas en Goodyear, Arizona,
+el año pasado.
+a) Construya el intervalo de confianza de 95% del precio de venta medio de las casas.
+b) Construya el intervalo de confianza de 95% de la distancia media de la casa al centro de la ciudad.
+c) Construya el intervalo de confianza de 95% de la proporción de casas con garage.
+d) Para reportar sus hallazgos, redacte un memo de negocios a Gary Loftus, presidente de la
+Cámara de Comercio de Goodyear.
+70. Consulte los datos Baseball 2009, con información sobre los 30 equipos de la Liga Mayor de
+Béisbol de la temporada 2009.
+a) Construya el intervalo de confianza de 95% de la cantidad media de cuadrangulares por
+equipo.
+b) Construya el intervalo de confianza de 95% de la cantidad media de errores que cometió cada
+equipo.
+c) Construya el intervalo de confianza de 95% de la cantidad media de robos de base de cada
+equipo.

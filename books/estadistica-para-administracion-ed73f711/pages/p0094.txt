@@ -1,0 +1,35 @@
+Capítulo 2 Estadística descriptiva Parte 2
+El valor de la media es de $ 120.00, siendo igual para todos los mandos medios, y no hay dispersión en el salario. En este caso idealizado no fue necesario realizar el cálculo de la media aritmética.
+b) Se selecciona una muestra de siete trabajadores especializados. Al formularles la misma pregunta se obtienen los siguientes resultados:
+110, 110, 120, 120, 120, 130, 130 pesos
+El valor de la media es
+X 5
+x 5 120
+F
+Figura 2.2
+La media también es de 120 pesos, pero se encuentra una pequeña dispersión, ya que dos
+datos son de 110 y dos de 130. En la figura 2.2 se observa que existe equilibrio.
+c) Se selecciona una muestra de siete trabajadores (el rango de categorías de trabajadores se hace
+más amplia), a quienes se les hace la misma pregunta. Los resultados son los siguientes:
+100, 110, 110, 120, 120, 130, 150 pesos
+El valor de la media es
+X 5
+x
+x 5 120
+F
+Figura 2.3
+En este caso la media también es de 120 pesos, pero ahora se logra apreciar una dispersión
+mayor, al tener la serie de datos un valor en el extremo inferior de 100 pesos y otro en el extremo
+superior de 140 pesos, y siendo los valores intermedios, dos de 110, dos de 120 y uno de 130. En
+la figura 2.3, los valores extremos influyen de tal modo que alcanzan una dispersión mayor; por
+tanto, se puede apreciar con mayor claridad cómo la media actúa como punto de equilibrio (o
+valor de equilibrio).
+d) Se selecciona una muestra de siete trabajadores (desde obreros hasta directivos) y se les hace
+la misma pregunta, obteniéndose los siguientes resultados:
+90, 100, 110, 110, 120, 130, 180 pesos
+x
+x 5 120
+F
+Figura 2.4
+El valor de la media es:
+X 5

@@ -1,0 +1,14 @@
+Capítulo 9
+Análisis de correlación y
+regresión lineal simple
+Introducción
+El estudio de la teoría de la correlación y regresión fue realizado por primera vez por el médico
+inglés sir Francis Galton, quién en 1869 publicó Hereditary Genius, obra en que plantea el estudio
+del problema de la herencia y, por primera vez, el concepto de correlación. Galton asignó a un
+conjunto de variables un número que permitía obtener una medida del grado de relación existente
+entre las variables. Mediante la inferencia determinó que las personas muy altas tenían hijos de
+menor estatura que ellos, y las personas muy bajas tenían hijos más altos que sus padres.
+Galton expuso su principio de la mediocridad, que se aplica a las tallas de una generación respecto de las siguientes. Es cierta la observación de Galton, pero es falso el supuesto de la regresión de la mediocridad, que es considerado una de las falacias de la regresión.
+El hombre por lo general se enfrenta a problemas, y frente a estos comienza a preguntarse el
+porqué, cómo y para qué, a partir de lo cual inicia lo que se conoce como investigación. Si esta se
+aplica al campo de la actividad científica, constituye un procedimiento sistemático, controlado,

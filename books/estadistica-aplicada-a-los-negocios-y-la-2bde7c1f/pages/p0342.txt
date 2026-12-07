@@ -1,0 +1,47 @@
+9.5 Elección del tamaño adecuado de una muestra
+La primera variable es el margen de error. El máximo error admisible, designado E, es la
+magnitud que se suma y resta de la media muestral (o proporción muestral) para determinar los puntos extremos del intervalo de confianza. Por ejemplo, en un estudio de salarios,
+podemos decidir que deseamos estimar el salario promedio de la población con un margen
+de error de más o menos $1 000. O en una encuesta de opinión, podemos decidir que deseamos calcular la proporción de la población con un margen de error de más o menos 5%.
+El margen de error es la magnitud del error que se tolerará al estimar un parámetro poblacional. Quizás se pregunte por qué no elegir márgenes pequeños de error. Existe una compensación entre el margen de error y el tamaño de la muestra. Un margen de error pequeño
+requiere de una muestra más grande y de más tiempo y dinero para recolectarla. Un margen
+de error más grande permitirá tener una muestra más pequeña y un intervalo de confianza más
+amplio.
+La segunda elección es el nivel de confianza. Al trabajar con un intervalo de confianza,
+lógicamente se elegirán niveles de confianza relativamente altos como de 95 y 99%, que son
+los más comunes. Para calcular el tamaño de la muestra, se necesitará un estadístico z
+que corresponda al nivel de confianza elegido. El nivel de confianza de 95% corresponde al
+valor z de 1.96, y el nivel de confianza de 99%, a un valor z de 2.58. Note que las muestras
+más grandes (con su consecuente requerimiento de más tiempo y dinero para recolectarlas)
+corresponden a niveles de confianza más altos. Asimismo, observe que utilizamos un estadístico z.
+El tercer factor en la determinación del tamaño de una muestra es la desviación estándar
+de la población. Si la población se encuentra muy dispersa, se requiere una muestra grande.
+Por el contrario, si se encuentra concentrada (homogénea), el tamaño de muestra que se
+requiere será menor. No obstante, puede ser necesario utilizar un estimador de la desviación
+estándar de la población. He aquí algunas sugerencias para determinar dicho estimador.
+1.
+Realice un estudio piloto. Éste es el método más común. Suponga que desea un cálculo aproximado de la cantidad de horas que trabajan a la semana los estudiantes matriculados en la Facultad de Administración de la University of Texas. Para probar la validez del
+cuestionario, se aplica a una pequeña muestra de estudiantes. A partir de esta pequeña
+muestra se calcula la desviación estándar de la cantidad de horas que trabajan y se utiliza este valor como la desviación estándar de la población.
+2.
+Utilice un estudio comparativo. Aplique este enfoque cuando se encuentre disponible
+un estimador de la dispersión de otro estudio. Suponga que quiere calcular la cantidad de
+horas semanales que trabajan los recolectores de basura. La información de ciertas
+dependencias estatales o federales que normalmente estudian la fuerza de trabajo puede
+ser útil para obtener un cálculo aproximado de la desviación estándar.
+3.
+Emplee un enfoque basado en el intervalo. Para aplicar este enfoque necesita conocer
+o contar con un cálculo de los valores máximo y mínimo de la población. Recuerde, del
+capítulo 3, en el que se explicó la regla empírica, que se podía esperar que casi todas las
+observaciones se encontraran a más o menos 3 desviaciones estándares de la media, si
+la distribución seguía la distribución normal. Por consiguiente, la distancia entre los valores máximo y mínimo es de 6 desviaciones estándares. Puede calcular la desviación
+estándar como un sexto del rango. Por ejemplo, la directora de operaciones del University
+Bank desea un cálculo aproximado del número de cheques que expiden cada mes los
+estudiantes universitarios. Ella cree que la distribución del número de cheques es normal.
+La cantidad mínima de cheques expedidos cada mes es de 2, y la máxima, de 50. El rango
+de la cantidad de cheques que se expiden por mes es de 48, que se determina al restar
+50  2. El estimador de la desviación estándar es entonces de 8 cheques mensuales:
+48/6.
+Tamaño de la muestra para calcular
+una media poblacional
+Para calcular una media poblacional, se puede expresar la interacción entre estos tres factores y el tamaño de la muestra se expresa con la fórmula siguiente. Note que esta fórmula es

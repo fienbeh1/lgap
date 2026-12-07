@@ -1,0 +1,77 @@
+8.4 Distribución muestral de la media
+TABLA 8-4 Distribución muestral de la media con n  2
+Media muestral
+Número de medias
+Probabilidad
+$7.00
+.1429
+7.50
+.4285
+8.00
+.2857
+8.50
+.1429
+1.0000
+3.
+La media de la distribución muestral de la media se obtiene al sumar las medias muestrales y dividir la suma entre el número de muestras. La media de todas las medias muestrales se representa mediante
+. La  recuerda que se trata de un valor poblacional, pues
+X.
+tomó en cuenta todas las muestras posibles. El subíndice
+indica que se trata de la distribución muestral de la media.
+X
+$7.00
+$7.50
+# # #
+$8.50
+Suma de todas las medias muestrales
+La media de la población
+es igual a la media de las
+medias muestrales.
+X
+Total de muestras
+$162
+$7.71
+4.
+Consulte la gráfica 8-1, donde aparecen las dos distribuciones poblacionales y la distribución muestral de la media. Caben las siguientes observaciones:
+a) La media de la distribución muestral de la media ($7.71) es igual a la media de la población:
+.
+b) La dispersión de la distribución muestral de las medias es menor que la dispersión de
+  X
+los valores de población. La media de las muestras varía de $7.00 a $8.50, mientras
+que los valores de población varían de $7.00 a $9.00. Observe que, conforme se incrementa el tamaño de la muestra, se reduce la dispersión de la distribución muestral de
+las medias.
+c) La forma de la distribución muestral de la media y la forma de la distribución de frecuencias de los valores de población son diferentes. La distribución muestral de las
+medias tiende a adoptar más forma de campana y a aproximarse a la distribución de
+probabilidad normal.
+Distribución de población
+Distribución muestral de las medias
+Probabilidad
+Probabilidad
+.40
+.30
+.20
+.40
+.30
+.20
+.10
+.10
+Media de la muestra
+o ingresos por hora
+7.5
+8.5
+X
+X
+μ
+Ingresos por hora
+μ
+GRÁFICA 8-1 Distribución de los valores de población y distribución muestral de las medias
+En resumen, tome todas las posibles muestras aleatorias de una población y calcule un
+estadístico muestral (la media de los ingresos percibidos) de cada una. Este ejemplo ilustra las
+importantes relaciones entre la distribución poblacional y la distribución muestral de la media:
+1.
+La media de las medias de las muestras es exactamente igual a la media de la población.
+2.
+La dispersión de la distribución muestral de la media es más estrecha que la distribución
+poblacional.
+3.
+La distribución muestral de la media suele tener forma de campana y se aproxima a la distribución de probabilidad normal.

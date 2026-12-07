@@ -1,0 +1,38 @@
+Distribución de probabilidad de Poisson
+(1)
+1!
+P
+e
+(1)(148.4127)
+P(1) 5 0.03369
+La probabilidad de que ocurran exactamente dos accidentes escolares es:
+(5)
+2!
+P
+e
+(2)(148.4127)
+P(2) 5 0.8422
+La probabilidad de que ocurran exactamente tres accidentes escolares es:
+(3)
+3!
+P
+e
+(6)(148.4127)
+P(3) 5 0.14037
+La probabilidad de que ocurran exactamente cuatro accidentes escolares es:
+(4)
+4!
+P
+e
+(24)(148.4127)
+P(4) 5 0.17547
+La probabilidad de que ocurran exactamente cinco accidentes escolares es:
+(5)
+5!
+P
+e
+(120)(148.4127)
+P(5) 5 0.17547
+Estos cálculos pueden desarrollarse con la función de probabilidad de Poisson que tiene la hoja
+electrónica de Excel (figura 4.8), y cuya distribución de probabilidades se muestra en la figura
+4.9.

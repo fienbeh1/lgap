@@ -1,0 +1,43 @@
+ISO 9001:2015
+NMX-CC-9001-IMNC-2015
+i)
+el nivel de control del proceso de diseño y desarrollo esperado por los clientes y otras partes interesadas
+pertinentes;
+j)
+la información documentada necesaria para demostrar que se han cumplido los requisitos del diseño y
+desarrollo.
+8.3.3
+Entradas para el diseño y desarrollo
+La organización debe determinar los requisitos esenciales para los tipos específicos de productos y servicios a
+diseñar y desarrollar. La organización debe considerar:
+a) los requisitos funcionales y de desempeño;
+b) la información proveniente de actividades previas de diseño y desarrollo similares;
+c) los requisitos legales y reglamentarios;
+d) normas o códigos de prácticas que la organización se ha comprometido a implementar;
+e) las consecuencias potenciales de fallar debido a la naturaleza de los productos y servicios.
+Las entradas deben ser adecuadas para los fines del diseño y desarrollo, estar completas y sin ambigüedades.
+Las entradas del diseño y desarrollo contradictorias deben resolverse.
+La organización debe conservar la información documentada sobre las entradas del diseño y desarrollo.
+8.3.4
+Controles del diseño y desarrollo
+La organización debe aplicar controles al proceso de diseño y desarrollo para asegurarse de que:
+a) se definen los resultados a lograr;
+b) se realizan las revisiones para evaluar la capacidad de los resultados del diseño y desarrollo para cumplir los
+requisitos;
+c) se realizan actividades de verificación para asegurarse de que las salidas del diseño y desarrollo cumplen los
+requisitos de las entradas;
+d) se realizan actividades de validación para asegurarse de que los productos y servicios resultantes satisfacen
+los requisitos para su aplicación especificada o uso previsto;
+e) se toma cualquier acción necesaria sobre los problemas determinados durante las revisiones, o las
+actividades de verificación y validación;
+f)
+se conserva la información documentada de estas actividades.
+NOTA
+Las revisiones, la verificación y la validación del diseño y desarrollo tienen propósitos distintos. Pueden realizarse
+de forma separada o en cualquier combinación, según sea idóneo para los productos y servicios de la organización.
+8.3.5
+Salidas del diseño y desarrollo
+La organización debe asegurarse de que las salidas del diseño y desarrollo:
+a) cumplen los requisitos de las entradas;
+b) son adecuadas para los procesos posteriores para la provisión de productos y servicios;
+Derechos reservados © IMNC 2015

@@ -1,0 +1,61 @@
+Solución
+Sea x el capital inicial; por lo tanto, el valor futuro o monto compuesto será 2x. Si la
+capitalización de los intereses es semanal, en un año de inversión hay 52 capitalizaciones. Entonces,
+=
+−
+=
+−
+=
+−
+i
+F
+p
+x
+x
+n
+i
+0.01341899 por semana  1.341899% semanal  69.7788% anual
+■
+Ejemplo 6.15
+En el primer trimestre del 2015 la renta diaria de películas de estreno en Blu-ray era
+de $30 en el videoclub Arka. Durante el año, la renta se incrementó al final de cada
+trimestre, de la siguiente manera:
+Trimestre
+Porcentaje de incremento (%)
+10.00
+6.07
+5.71
+8.11
+Calcule
+a) la renta diaria de una película al iniciar el año 2016;
+b) el porcentaje total de aumento en el año y
+c) la tasa trimestral promedio de incremento en el precio de la renta.
+Solución
+a) Como los porcentajes de incremento son variables, se utiliza la ecuación (6.3).
+F
+30 (1 + 0.10)(1 + 0.0607)(1 + 0.0571)(1 + 0.0811)
+F
+$40.00
+Al iniciar el año 2016, la renta diaria de películas en Blu-ray costaba $40.00.
+El problema también se puede resolver en partes, trimestre a trimestre, como
+se muestra en la siguiente tabla.
+Trimestre
+Renta al inicio
+del trimestre ($)
+Incremento al final
+Renta al final
+del trimestre ($)
+del trimestre ($)
+30.00
+3.00
+33.00
+33.00
+2.00
+35.00
+35.00
+2.00
+37.00
+37.00
+3.00
+40.00
+Interés compuesto e inflación

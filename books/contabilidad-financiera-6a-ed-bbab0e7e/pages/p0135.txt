@@ -1,0 +1,104 @@
+Capítulo 4 Ajustes
+(continuación)
+Servi-Mant, S.A.
+Nombre: renta pagada por anticipado
+Cuenta núm. 1060-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 2, 2014
+2 D-2
+$50 000
+$50 000
+Saldo antes de ajustes
+50 000
+Mayo 31, 2014
+2 DA-4
+$10 000
+40 000
+Saldo ajustado
+40 000
+Servi-Mant, S.A.
+Nombre: depreciación acumulada de equipo de transporte
+Cuenta núm. 1070-5
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+6 DA-5
+$3 750
+$3 750
+Saldo ajustado
+3 750
+Servi-Mant, S.A.
+Nombre: depreciación acumulada de mobiliario y equipo de ofi cina
+Cuenta núm. 1070-9
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+7 DA-5
+$1 500
+$1 500
+Saldo ajustado
+1 500
+Servi-Mant, S.A.
+Nombre: intereses por pagar
+Cuenta núm. 2020-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+3 DA-4
+$200
+$200
+Saldo ajustado
+Servi-Mant, S.A.
+Nombre: anticipos de clientes
+Cuenta núm. 2040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 25, 2014
+12 D-2
+$40 000
+$40 000
+Saldo antes de ajustes
+40 000
+Mayo 31, 2014
+1 DA-4
+$4 000
+36 000
+Saldo ajustado
+36 000
+Servi-Mant, S.A.
+Nombre: ingreso por servicios
+Cuenta núm. 4010-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 20, 2014
+10 D-2
+$160 000
+$160 000
+Saldo antes de ajustes
+160 000
+Mayo 31, 2014
+1 D-4
+4 000
+164 000
+Saldo ajustado
+164 000
+(continúa)

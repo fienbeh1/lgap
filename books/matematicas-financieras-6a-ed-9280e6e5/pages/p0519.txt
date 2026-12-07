@@ -1,0 +1,77 @@
+37. $52 500
+2. a) Sn = 0.927333 Sn − 1, con S0 = 2100.
+38. 14% anual
+S₁ = $1947.40, S2 = $1805.89 , S3 = $1674.66
+b) Sn = 2100(0.927333)ⁿ. S1 = $1947.40,
+Ejercicios especiales
+S2 = $1805.89, S₃ = $1674.66
+1. $5400
+c) 29 meses, aproximadamente.
+2. $92 000
+Ejercicios 5.4
+3. a) St = 1.0217St−1 − 3000, con S。 = $41 125;
+b) S₅ = $30 119.68
+1. $3412.50; $71 587.50
+4. $73 400
+2. 304.33 dólares; 7995.67 dólares
+5. Conviene la inversión en pesos.
+3. a) $315 420.45; b) $341 000
+6. El deslizamiento tendría que ser mayor a
+4. a) No le alcanza, le faltan $5558.50;
+0.67 centavos/día
+b) $275 806.74
+7. Al señor Godínez le conviene pedir el préstamo,
+ya que el descuento es mayor al interés que se
+5. 36.5% anual
+pagará.
+6. 25% anual; 26.6667% anual
+Tema especial. Tarjeta de débito
+7. $50 000; $47 000
+8. 22 451.27 dólares
+1. $4491.94
+9. $11 198.13
+2. $6578.33; $27.41
+3. $1879.42
+10. a) 122 070 dólares; b) 7930 dólares;
+c) 19.1693% anual
+4. $8393.60
+11. 29 de mayo
+5. $16 244.77
+12. 32.2497% anual
+6. $6045.16; $26.03
+13. 25.3057% anual
+7. $8.78
+14. 25.6786% anual
+Tema especial. Tarjeta de crédito
+15. 28% anual
+1. Sí es posible. Basta con pagar el saldo total que se
+16. $86 547.69
+debe en la fecha límite de pago.
+17. $16 242.30; 35.6566% anual
+2. La diferencia radica en que en la tarjeta de crédito
+se dispone de un crédito revolvente, mientras que
+18. $111 810.75; 20.9498% anual
+en la tarjeta de débito se dispone del dinero propio.
+19. $58 846.16
+3. Se tienen diferentes respuestas.
+20. $58 862.14
+4. $293.52
+21. $88 655.64; 19.19% anual
+5. $32 155.15
+22. 35 días
+6. $134.64
+23. 22 de octubre
+7. $238.37
+24. $23 366.91; 25.3805% anual
+Tema especial. Pago mínimo en tarjeta de crédito
+25. $23 401.84
+1. a) Sn = 0.875 S n−1 , con S = 34 600, S1 = $30 275,
+26. $324 555.26
+S2 = $26 490.63 , S3 = $23 179.30
+27. $37 697.15
+b) Sn = 34 600 (0.875)n . S1 = $30 275 ,
+S2 = $26 490.63 , S₃ = $23 179.30
+28. 5142.58 dólares
+c) 32 meses, aproximadamente.
+29. a) $114 033.33, b) 21% anual
+506 Matemáticas financieras

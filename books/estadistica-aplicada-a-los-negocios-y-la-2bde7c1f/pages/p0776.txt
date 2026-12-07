@@ -1,0 +1,52 @@
+Comandos de software
+a) Con base en el plan de muestreo, ¿cuál es la probabilidad que se acepte un lote con 40% de
+defectos?
+b) Diseñe la curva CO de lotes de entrada que tenga 0, 10, 20, 30 y 40% de vástagos defectuosos.
+37. Automatic Screen Door Manufacturing compra picaportes a diversos proveedores. El departamento de compras es el responsable de inspeccionar los picaportes de entrada. La compañía compra
+10 000 picaportes por mes e inspecciona 20 al azar. Elabore una curva OC del plan de muestreo
+si tres picaportes son defectuosos y aún se acepta el lote de entrada.
+38. Al inicio de cada temporada de futbol, Team Sports, tienda local de artículos deportivos, compra
+5 000 balones. Se selecciona una muestra de 25 balones y se inflan, prueban y luego se desinflan.
+Si más de dos balones son defectuosos, todo el lote se regresa al fabricante. Elabore la curva OC
+de este plan de muestreo.
+a) ¿Cuáles son las probabilidades de aceptar lotes con 10, 20, 30% de unidades defectuosas?
+b) Estime la probabilidad de aceptar un lote con 15% de unidades defectuosas.
+c) John Brennen, propietario de Team Sports, quiere que la probabilidad de aceptar un lote con
+5% de defectos sea de 90%. ¿Parece ser el caso con este plan de muestreo?
+Comandos de software
+1. Los comandos en MINITAB del diagrama de Pareto de la
+página 727 son:
+a)
+Escriba las razones del consumo de agua en la columna
+C1 y los galones consumidos en C2. Dé nombres apropiados a las columnas.
+b)
+Haga clic en Stat, Quality Tools, Pareto Chart y luego
+oprima Enter.
+c)
+Seleccione Chart defects table, indique la ubicación de
+las clasificaciones y frecuencias, haga clic en Options y
+escriba un título de la gráfica; después haga clic en OK.
+2. Los comandos en Minitab de la barra X y las gráficas R de la
+página 734 son:
+a)
+Escriba la información de la tabla 19-1. Recupere los
+datos del sitio web del libro: www.mhhe.com/lind15e. El
+nombre del archivo es Table 19-1.
+b)
+Haga clic en Stat, Control Charts, Variables Charts for
+Subgroups, Xbar-R y oprima Enter.
+c)
+Seleccione All observations for a chart are in one
+column. En el cuadro inferior, seleccione la variable
+Minutes.
+3. Los comandos en Minitab de la gráfica del porcentaje defectuoso de la página 739 son:
+a)
+Escriba los datos sobre el número de defectos de la
+página 738.
+b)
+Haga clic en Stat, Control Charts, Attribute Charts, P
+y oprima Enter.
+c)
+En Variables, seleccione Defects, luego escriba 50 para
+Subgroup sizes. Haga clic en Labels, escriba el título y
+haga clic en OK dos veces.

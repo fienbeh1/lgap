@@ -1,0 +1,66 @@
+expresa de la siguiente manera:
+CV = ƒ (PT)
+∆ 𝑉𝑉
+CF = K * i
+∆𝑃𝑃𝑃 = > 0, Si PT ↑ → CV
+∆
+∆𝑃𝑃𝑃 = 0
+aumenta, o si PT ↓ → CF
+CF = ƒ (PT),
+disminuye.
+Si PT ↑ → CF constante, Si
+El costo total (CT) son los
+PT ↓ → CF constante.
+costos en que incurren los empresarios
+por
+la
+utilización
+de
+factores
+Los costos variables (CV) son
+productivos
+fijos
+y
+variables.
+los
+costos
+en
+que
+incurren
+los
+Matemáticamente se expresa de la
+empresarios
+por
+la
+utilización
+de
+siguiente manera:
+factores productivos variables. Estos
+costos
+dependen
+del
+nivel
+de
+CT = CF + CV
+producción,
+por
+ejemplo:
+los
+CT = K * i + L * w
+suministros, materias primas, mano de
+i = precio del dinero.
+obra directa. Para el caso de análisis
+w = precio del trabajo.
+se supone que la empresa utiliza un
+CT = ƒ (PT)
+(PT= producción total)
+∆
+factor variable que es el trabajo (L)
+∆𝑃𝑃𝑃 > 0
+Si PT ↑ → CT
+luego su costo se calcula multiplicando
+aumenta, o si PT ↓ → CT
+el número de trabajadores por el precio
+disminuye.
+correspondiente.
+CV = L * w

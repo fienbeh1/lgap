@@ -1,0 +1,117 @@
+Planifi cación del proyecto 135
+4.2 Administración del tiempo
+Caso Desayuno: desarrollar el cronograma del proyecto
+Utilizando la EDT (Estructura de desglose del proyecto) desarrollada anteriormente, la pareja de anfi -
+triones estima de manera conjunta la cantidad de horas-hombre que se necesitarán para efectuar cada
+tarea del proyecto. La señora —administradora del proyecto— invita a su esposo a calcular el esfuerzo o
+trabajo necesario para sacar adelante las tareas, ya que él participará en su ejecución. Para tal efecto,
+ambos aprovechan sus conocimientos en cocina y arreglos fl orales, así como su experiencia preparando
+eventos de este tipo, y consideran los utensilios y herramientas con que cuentan en su casa. A continuación se presenta el resultado obtenido en la fi gura 4.7.
+Desayuno
+16.4 h
+13/08/07
+15/08/07
+Administración del
+La mesa puesta
+El desayuno
+Lector y CD
+Arreglo de fruta y
+proyecto
+servido
+disponibles
+flores
+0.7 h
+13.6 h
+1.35 h
+0.15 h
+0.6 h
+14/08/07
+14/08/07
+13/08/07
+15/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+Poner mantel,
+platos y cubiertos
+Colocar la lectora
+Preparar el arreglo
+Iniciación
+Cocinar la omelet
+2 h
+0.1 h
+0.5 h
+0.25 h
+0.5 h
+13/08/07
+13/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+Elaborar la salsa
+Añadir vasos,
+tazas para café y
+servilletas de tela
+Insertar el CD
+Llevarlo a la mesa
+Planificación
+10 h
+0.25 h
+0.05 h
+0.1 h
+13/08/07
+13/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+0.25 h
+14/08/07
+14/08/07
+Preparar la
+Control
+ensalada
+0 h
+Disponer las jarras
+de leche fría y agua
+0.25 h
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+0.1 h
+Cierre
+14/08/07
+14/08/07
+Hacer el café
+1.6 h
+gourmet
+15/08/07
+15/08/07
+No olvidar el pan
+0.25 h
+integral
+14/08/07
+14/08/07
+0.1 h
+14/08/07
+14/08/07
+Llevar los platillos
+a la mesa
+0.1 h
+14/08/07
+14/08/07
+Figura 4.7 Estructura de desglose del trabajo (EDT)
+Luego, siguiendo la lógica del trabajo, los anfi triones decidirán la secuencia en que realizarán las tareas
+para preparar el desayuno. La fi gura 4.8, el Diagrama de red del proyecto, muestra las tareas y su
+secuencia de ejecución.

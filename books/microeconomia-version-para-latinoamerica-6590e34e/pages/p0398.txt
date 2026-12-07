@@ -1,0 +1,88 @@
+CAPÍTULO 15 Oligopolio
+dispuesta a pagar 80 dólares por un sitio Web y 20 dólares por un libro. Si los dos artículos se venden de
+manera separada, el editor puede cobrar 80 dólares por
+el libro y 80 dólares por el sitio Web. La mitad de los
+estudiantes compra el libro, pero no el sitio Web, y la
+otra mitad compra el sitio Web, pero no el libro. No
+obstante, si el libro y el sitio Web se venden en paquete
+por 100 dólares, todos se ven obligados a comprar el
+paquete y el editor obtiene 20 dólares adicionales por
+estudiante. En este caso, la venta en paquete permitió
+al editor practicar la discriminación de precios.
+No hay una manera sencilla de probar si una empresa practica la venta condicionada o si, al hacerlo,
+aumentó su poder de mercado y sus utilidades y generó
+ineficiencia.
+Fijación predatoria de precios El establecer un precio bajo para sacar del negocio a los competidores con
+la intención de establecer un precio de monopolio una
+vez que la competencia se ha ido, es en lo que consiste
+la fijación predatoria de precios. La Standard Oil
+Un caso antimonopolio reciente
+Estados Unidos contra Microsoft
+En 1998, la División Antimonopolio del Departamento de Justicia de Estados Unidos, junto con los Departamentos de Justicia de varios estados de la Unión Americana, acusaron a Microsoft, el productor de software
+para computadoras personales más grande del mundo,
+de violar ambas secciones de la Ley Sherman.
+Esto dio inicio a un juicio que duró 78 días y enfrentó a dos destacados profesores de economía del
+MIT, Franklin Fisher, por parte del gobierno, y Richard
+Schmalensee, por parte de Microsoft.
+El proceso contra Microsoft Las acusaciones contra
+Microsoft fueron que la empresa:
+■Poseía un poder monopolístico.
+■Usaba tanto la fijación predatoria de precios como la
+venta condicionada.
+■Realizaba otras prácticas anticompetitivas.
+Se argumentaba que al dominar 80 por ciento del
+mercado de los sistemas operativos para PC, Microsoft
+tenía un poder excesivo de monopolio. Este poder de
+monopolio surgió gracias a dos barreras a la entrada:
+las economías de escala y las economías de red. El costo
+total promedio de Microsoft disminuye a medida que
+su producción aumenta (economías de escala), debido
+a que sus costos fijos de desarrollo de un sistema operativo como Windows son muy elevados, en tanto que el
+costo marginal de cada copia de Windows es pequeño.
+Además, conforme crece el número de usuarios de
+Windows, la diversidad de aplicaciones para este sistema operativo aumenta (economías de red), por lo que
+un competidor potencial necesitaría producir no sólo
+Company, de John D. Rockefeller, fue la primera empresa en ser acusada de llevar a cabo esta práctica en la
+década de 1890 y ha sido citada con frecuencia desde
+entonces en casos antimonopolio. La fijación predatoria
+de precios es un intento de crear un monopolio y, por
+este motivo, es ilegal con base en la Sección 2 de la
+Ley Sherman.
+Es fácil ver que la fijación predatoria de precios es una
+idea, no una realidad. Los economistas incluso se muestran escépticos de que esta práctica pueda ocurrir, y al
+respecto señalan que una empresa que recorta su precio
+por debajo del nivel que maximiza sus utilidades sufre
+pérdidas durante todo el tiempo que mantenga el precio
+bajo. Aun si logra sacar a sus competidores del negocio,
+otros nuevos entrarán tan pronto como el precio aumente.
+Por lo tanto, cualquier posible ganancia que resulte de
+una posición monopolística será temporal. Una pérdida
+fuerte y segura es un riesgo demasiado grande con tal de
+lograr una ganancia temporal e incierta. No se ha encontrado hasta ahora de manera definitiva ningún caso de
+fijación predatoria de precios.
+un sistema operativo competitivo, sino también toda una
+gama de aplicaciones de apoyo.
+Cuando Microsoft entró al mercado de los navegadores Web con su Internet Explorer, ofrecía éste de manera gratuita, lo que se consideró una fijación predatoria
+de precios. En la actualidad, Microsoft ha integrado el
+Internet Explorer a Windows, lo cual significa que quien
+utilice este sistema operativo no necesita un navegador
+independiente como Mozilla Firefox. Los competidores
+de Microsoft afirmaban que esta práctica era un convenio de vinculación ilegal.
+La respuesta de Microsoft Microsoft negó todas las
+afirmaciones al sostener que Windows era vulnerable
+a la competencia de otros sistemas operativos, como
+Linux y el Mac OS de Apple, y que existía una amenaza
+permanente de competencia por parte de nuevos
+entrantes.
+Asimismo, afirmó que al integrar el Internet Explorer
+a Windows proporcionaba un solo producto unificado
+de mayor valor agregado al consumidor, como un refrigerador con un dispensador de agua fría o un automóvil
+con un reproductor de discos compactos.
+El resultado El fallo de la corte fue que Microsoft
+violaba la Ley Sherman y ordenó que se dividiera en
+dos empresas: un productor de sistemas operativos y
+un productor de aplicaciones. Microsoft apeló con
+éxito esta disposición. Sin embargo, en el juicio final,
+se le ordenó a Microsoft que revelara detalles del funcionamiento de su sistema operativo a otros desarrolladores
+de software para que pudieran competir eficazmente
+contra Microsoft. En el verano de 2002, Microsoft comenzó a cumplir con esta orden.

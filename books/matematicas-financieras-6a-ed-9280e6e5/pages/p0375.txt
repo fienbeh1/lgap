@@ -1,0 +1,27 @@
+Figura 8.1
+La siguiente tabla muestra las celdas y las fórmulas que deben insertarse en dichas celdas para poder elaborar la tabla de amortización.
+Celda
+Fórmula
+E8
+A4
+B9
+$D$4
+C9
+E8*$B$4/12*1
+D9
+B9C9
+E9
+E8-B9
+Una vez introducidas las fórmulas, éstas se copian a lo largo de las columnas
+utilizando el controlador de relleno. Observe que las fórmulas de las celdas B9 y C9
+contienen referencias de celda absoluta, la cual se indica utilizando el signo de $.
+Para obtener los totales, se utiliza la función suma.
+Los números de la columna Mes se colocan de la siguiente forma: se escribe el
+número 0 en la celda A8, se seleccionan las celdas A8 a A21 y posteriormente se
+rellenan las celdas como una serie. De esta forma se colocan automáticamente los
+números del 1 al 13.
+La tabla de amortización completa se muestra en la figura 8.2.
+Figura 8.2
+■
+Matemáticas financieras
+Matemáticas financieras

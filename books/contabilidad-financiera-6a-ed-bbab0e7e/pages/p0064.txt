@@ -1,0 +1,109 @@
+Estados fi nancieros básicos
+Según la Norma Internacional de Contabilidad núm. 1, referente a la Presentación de los estados
+fi nancieros:
+Los estados fi nancieros constituyen una representación estructurada de la situación fi nanciera y del desempeño fi nanciero de una entidad. El objetivo de los estados fi nancieros con propósitos de información general es
+suministrar información acerca de la situación fi nanciera, del desempeño fi nanciero y de los fl ujos de efectivo de la entidad, que sea útil a una amplia variedad de usuarios a la hora de tomar sus decisiones económicas.
+Los estados fi nancieros también muestran los resultados de la gestión realizada por los administradores con
+los recursos que se les han confi ado.
+Con base en las necesidades de información de los usuarios, la contabilidad considera que todo
+negocio debe presentar cuatro informes básicos :
+• El estado de resultados , que informa sobre la rentabilidad de la operación.
+• El estado de cambios en el capital contable , cuyo objetivo es mostrar los cambios en la inversión
+de los dueños de la empresa.
+• El estado de situación fi nanciera o balance general, cuyo fi n es presentar una relación de recursos
+(activos ) de la empresa con las fuentes de fi nanciamiento (pasivo y capital ) de dichos recursos.
+• El estado de fl ujos de efectivo , cuyo objetivo es informar sobre la liquidez del negocio; es decir,
+presentar una lista de las fuentes y desembolsos de efectivo, lo cual constituye una base para
+estimar las futuras necesidades de efectivo y sus probables fuentes.
+En el presente capítulo solo se pretende hacer hincapié en la necesidad de elaborar cada uno de los
+cuatro estados fi nancieros básicos, pues satisfacen diferentes necesidades de información; en capítulos
+posteriores se analizará con detalle el procedimiento para su elaboración.
+En la fi gura 2.7 se muestra esquemáticamente y en forma simplifi cada cómo están relacionados y la
+secuencia de elaboración de los cuatro estados fi nancieros básicos. Se puede observar que el dato fi nal
+del estado de resultados es un insumo para el estado de cambios en el capital contable, y el resultado
+fi nal de este, junto con el estado de fl ujos de efectivo, es a su vez un insumo para el estado de situación
+fi nanciera o balance general.
+Estado de resultados
+Ingresos
+$110 100
+(–) Gastos
+(57 500)
+(=) Utilidad neta
+$52 600
+Estado de fl ujo de efectivo
+(+/–) Efectivo generado/
+$15 750
+utilizado operación
+(+/–) Efectivo generado/
+(9 320)
+utilizado fi nanciamiento
+(+/–) Efectivo generado/
+3 050
+utilizado inversión
+(=)
+Aumento o disminución
+9 480
+en efectivo
+(+)
+Saldo de efectivo al
+20 120
+inicio del periodo
+(=)
+Saldo de efectivo al
+$29 600
+fi nal del periodo
+Figura 2.7 Estados fi nancieros básicos.
+Estado de cambio en el capital contable
+Capital
+contable
+Saldo inicial
+$86 000
+$49 000
+$135 000
+(+) Aumentos
+Capital
+Utilidades
+social
+retenidas
+Aportaciones de
+socios
+158 000
+—
+158 000
+Utilidad neta
+52 600
+52 600
+(+) Disminuciones
+Retiros de socios
+(43 000)
+—
+(43 000)
+Dividendos
+35 000
+35 000
+(=) Saldo fi nal
+$201 000
+$66 600
+$267 600
+Estado de situación fi nanciera
+Activo
+Efectivo
+$29 600
+Inversiones temporales
+121 500
+Inmuebles, planta y equipo neto
+315 200
+$466 300
+Pasivo
+Cuentas por pagar
+48 700
+Préstamo bancario
+150 000
+198 700
+Capital
+Capital contable
+267 600
+Total capital contable
+$267 600
+Total pasivo y capital contable
+$466 300

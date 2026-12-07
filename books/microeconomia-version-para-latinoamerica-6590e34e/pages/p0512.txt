@@ -1,0 +1,91 @@
+CAPÍTULO 20 Incertidumbre e información
+Crisis de crédito subprime
+Demasiada toma de riesgos
+Una hipoteca subprime es un préstamo que se otorga
+al comprador de una casa que tiene un alto riesgo de incumplimiento. La figura 1 muestra que entre 2001 y
+2005, el precio del riesgo era bajo. La figura 2 muestra
+por qué: la oferta de crédito, O0, era alta y también lo
+era la toma de riesgos. Después de 2005, la oferta de
+crédito disminuyó a O1. El precio del riesgo aumentó
+y, al enfrentarse a una tasa de interés más alta, muchos
+prestatarios subprime incumplieron sus pagos. Los incumplimientos de pago en el mercado de hipotecas subprime se diseminaron a otros mercados que suministraban los fondos para financiar las hipotecas.
+Precio del riesgo de crédito (porcentaje anual)
+1.5
+1.2
+Crisis subprime y
+crisis de crédito
+0.9
+0.6
+La Reserva Federal
+aumentó la oferta
+de crédito
+0.3
+Enero-00
+Enero-02
+Enero-04
+Enero-06
+Enero-08
+Mes/año
+Figura 1 El precio del riesgo de crédito comercial
+Precio del riesgo de crédito (porcentaje anual)
+O1
+O0
+2.0
+Crisis subprime:
+la oferta de préstamos
+riesgosos disminuyó
+1.2
+1.0
+La Reserva
+Federal mantuvo
+bajo el precio
+del crédito
+0.1
+D
+QB
+QA
+Cantidad del riesgo de crédito
+Figura 2 El mercado de préstamos riesgosos
+El mercado de seguros
+Las personas que compran seguros enfrentan un riesgo
+moral, mientras que las aseguradoras enfrentan la selección adversa. El riesgo moral surge debido a que una
+persona que tiene un seguro contra una pérdida tiene
+menos incentivos para evitar la pérdida que una persona
+no asegurada. Por ejemplo, una empresa con un seguro
+contra incendios tiene menos incentivos para instalar
+una alarma contra incendios o un sistema de rociadores
+de agua que una empresa que no está asegurada contra
+incendios. La selección adversa surge debido a que las
+personas con mayor riesgo son las que con más probabilidad comprarán un seguro. Por ejemplo, es más probable que una persona con antecedentes familiares
+de una enfermedad grave compre un seguro médico que
+una cuyos antecedentes familiares son de buena salud.
+Las compañías de seguros tienen un incentivo para encontrar formas de evitar los problemas del riesgo moral
+y la selección adversa. Al hacerlo, pueden reducir las
+primas para las personas de bajo riesgo y aumentarlas
+para las de alto riesgo. Veamos cómo las empresas de
+seguros usan señales para evitar estos problemas de información privada en el mercado de seguros para autos.
+Uno de los mecanismos utilizados es la bonificación “por
+no siniestralidad”. Un conductor acumula una bonificación por no siniestralidad si maneja con precaución y
+evita accidentes. Cuanto mayor sea la bonificación, mayor
+será el incentivo de manejar con precaución. Otro mecanismo es el deducible. Un deducible es el monto de la
+pérdida que la persona asegurada acepta pagar. La prima
+es menor cuanto mayor es el deducible y la disminución de la prima es más que proporcional al aumento
+del deducible. Al ofrecer un seguro de cobertura total
+(sin deducible) con condiciones atractivas sólo para las
+personas con riesgo alto, y ofrecer al mismo tiempo cobertura con un deducible en términos más favorables y
+atractivos para las personas con riesgo bajo, las empresas
+de seguros hacen negocios rentables con todas. Las personas con riesgo alto eligen pólizas de bajos deducibles
+y primas altas; las personas con riesgo bajo eligen pólizas
+de altos deducibles y primas bajas.
+Preguntas de repaso ◆
+1 ¿Cómo genera la información privada el riesgo
+moral y la selección adversa?
+2 ¿Cómo usan los mercados de autos las garantías
+para hacer frente a la información privada?
+3 ¿Cómo usan los mercados de préstamos las señales
+y el screening para hacer frente a la información
+privada?
+4 ¿Cómo usan los mercados de seguros las bonificaciones por no siniestralidad para hacer frente a la
+información privada?
+Trabaje en el plan de estudio 20.3 y
+obtenga retroalimentación al instante.

@@ -1,0 +1,73 @@
+Solución
+Los valores que deben ser sustituidos en la fórmula son:
+I = $12.50
+n = 6 trimestres
+F = $500
+PM = $483.80
+Por lo tanto,
++
+r
+2 (12.50)(6)
+483.80
+[
+]
+=
++
+−
+6 (500
+483.80)
+r
+0.030900589 por trimestre
+3.0900589% trimestral
+r
+12.36% anual
+■
+Ejemplo 10.18
+Un bono con valor nominal de $300 y vencimiento a la par paga un interés del 13%
+anual mediante cupones pagaderos cada semestre los días 15 de mayo y 15 de noviembre y vence el 15 de noviembre del 2018. Si el 10 de julio del 2015 el bono se compró en $288.38, ¿cuál fue la tasa de rendimiento aproximada?
+Solución
+El interés semestral del cupón fue:
+I
+(300)
+0.13
+(1)
+$19.50
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+En este ejemplo se presenta la situación de un bono que se compra en una fecha
+que no coincide con alguna fecha de pago de cupón, donde
+I = $19.50
+F = $300
+PM = $288.38
+19.50
+19.50
+19.50
+19.50
+19.50
+19.50
+19.50
+19.50
+15 mayo
+15 nov
+15 mayo
+15 nov
+15 mayo
+15 nov
+15 mayo
+15 nov
+288.38
+10 julio del 2015
+Para obtener el número de períodos semestrales se tiene que del 15 de noviembre
+del 2015 al 15 de noviembre del 2018 hay 6 semestres. Del 10 de julio del 2015 al 15 de
+noviembre del 2015, hay 128 días, es decir,
+23 semestres.
+Por lo tanto, el número total de períodos semestrales es
++
+=
+Bonos y obligaciones

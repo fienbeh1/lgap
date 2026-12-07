@@ -1,0 +1,86 @@
+Por ley, desde septiembre del 2006, los bancos, las sofom, las tiendas comerciales que otorgan crédito y, en general, todos los intermediarios financieros que proporcionen algún tipo de crédito están obligados a proporcionar el cat. El cat es un
+indicador que sirve sólo para comparar el costo total de diferentes créditos y elegir
+el que más convenga, es decir, el que tenga el valor más bajo. El cat no puede ser
+utilizado en cálculos. Sin embargo, el cat no toma en cuenta otros elementos que
+pudieran influir en la elección de un determinado crédito, como son:
+Para
+saber
+más
+P
+s
+m
+Para conocer cómo
+se calcula el cat y
+aprender más sobre
+este indicador, visite
+las siguientes páginas
+de Internet:
+r http://www.
+r
+FMTFSWJDJPQSFTUBEPBMDMJFOUF
+r
+MPTCFOFàDJPTPUPSHBEPTBMDMJFOUFQVOUVBM
+r
+MPTTFHVSPTEFBTJTUFODJBWJBMZ
+r
+PUSPT
+En el cálculo del cat se consideran los siguientes aspectos:
+r
+4FFYDMVZFFMiva, ya que este impuesto no se cobra en algunos créditos y, además, no es el mismo en todo el país. Si se incluyera, se dificultaría la comparación
+entre diversas opciones.
+r
+1BSBDBMDVMBSFMcat utilizado en publicidad, se emplea la tasa de interés promedio de los créditos que otorgan las instituciones financieras o las casas comerciales, y no la tasa de interés máxima que puede llegar a cobrarse.
+banxico.org.mx/
+ayuda/temas-masconsultados/cat--
+costo-anual-total-.
+html
+r http://www.
+r
+1BSBDBMDVMBSFMcat específico de un crédito, se utiliza la tasa de interés específica
+para el tipo de crédito otorgado y cliente particular.
+El cat se calcula mediante una fórmula elaborada por el Banco de México y puede interpretarse como una tasa efectiva. El cat es la tasa de interés anualizada que
+iguala a cero la suma del valor presente de los montos de una operación a crédito.
+banxico.org.mx/
+disposiciones/
+circulares/
+%7B4134902C4E2C-F81B-A909EBC94CDE3EEB%
+7D.pdf
+Tema especial
+Ganancia anual total (gat)
+P
+La ganancia anual total (gat) es un indicador, expresado en porcentaje anual, que
+permite comparar los rendimientos financieros que ofrecen las distintas cuentas de
+ahorro o de inversión, antes del pago de impuestos. La gat incorpora para su cálculo
+los intereses que generen los depósitos realizados por las personas, sustrayendo los
+costos relacionados con la operación, como las comisiones por apertura de la cuenta
+de ahorro o inversión.
+Para
+saber
+más
+s
+m
+En el cálculo de la gat se considera que el interés ganado se reinvierte durante un
+año y que no se realiza ningún retiro de dinero.
+Para conocer cómo
+se calcula el gat y
+aprender más sobre
+este indicador, visite
+las siguientes páginas
+de Internet.
+r http://www.banxico.
+Uso de la calculadora financiera HP 17bII
+El menú CNVI (Conversión de tasas de interés) permite la conversión de tasa nominal a tasa efectiva, y viceversa. Para entrar a este menú, comenzando desde el menú
+MAIN, presione
+org.mx/sistemafinanciero/servicios/
+ganancia-anual-totalgat/%7BB56579D7EC34-FAA0-E7BE9265F87E8EBA%7D.pdf
+r http://www.banxico.
+y después CNVI. Seleccione PER (periódica) y aparecerán las
+siguientes variables:
+org.mx/ayuda/temasmas-consultados/
+gat--ganancia-anualtotal-.html
+y
+%NOM: Almacena o calcula la tasa de interés nominal anual.
+%EFE: Almacena o calcula la tasa de interés efectiva anual.
+P: Almacena o calcula la frecuencia de capitalización.
+Matemáticas financieras
+Matemáticas financieras

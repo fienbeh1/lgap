@@ -1,0 +1,16 @@
+La relación entre los procesos 1 y 2 es paralela. La relación entre los procesos 1 y 3, y de los
+procesos 2 y 3 es secuencial. Los productos Semiterminados X, que emergen del proceso 1,
+son el material que pasa al proceso 3.
+Igualmente, la producción del proceso 2 (artículos Semiterminados Y) es el material que
+ingresa al proceso 3. Bajo un arreglo de proceso en secuencia, para poder trazar el flujo de
+costos por las cuentas de costos y determinar costos de productos, es necesario tratar las cuentas
+de costos según sus secuencias. En otras palabras, el costo de la producción del proceso 1 debe
+calcularse primero, porque éste se convierte en el costo del material que ingresa al proceso 3.
+Por otra parte, los costos de la producción de los procesos 1 y
+2 pueden computarse al mismo tiempo o cada uno por separado. Cualquier empresa puede tener
+algunos de sus procesos en arreglo paralelo y otros en arreglo secuencial. Es muy útil al estudiar
+los procesos de producción y los sistemas de costo por procesos, seguir el movimiento de la
+producción en un diagrama. Puesto que para los propósitos de costeo se asignan o aplican a la
+producción los costos de materiales, mano de obra y costos indirectos estos costos pasan por
+las cuentas de costos de la misma manera en que la producción pasa por los procesos, aparece
+un diagrama la compañía La Luna.

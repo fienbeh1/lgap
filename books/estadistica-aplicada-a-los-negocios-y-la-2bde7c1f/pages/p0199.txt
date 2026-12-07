@@ -1,0 +1,50 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+En el ejemplo anterior, seleccionamos y distribuimos todos los objetos, es decir que n  r. En
+muchos casos, sólo se seleccionan algunos objetos y se ordenan tomándolos de entre los n
+posibles objetos. En el siguiente ejemplo explicamos los detalles de este caso.
+Ejemplo
+Betts Machine Shop, Inc., cuenta con ocho tornos, aunque sólo hay tres espacios disponibles
+en el área de producción para las máquinas. ¿De cuántas maneras se pueden distribuir las
+ocho máquinas en los tres espacios disponibles?
+Solución
+Hay ocho posibilidades para el primer espacio disponible en el área de producción, siete para
+el segundo espacio (una se ha agotado) y seis para el tercer espacio. Por consiguiente:
+(8)(7)(6)  336,
+es decir, hay un total de 336 diferentes distribuciones posibles. Este resultado también podría
+obtenerse aplicando la fórmula (5-9). Si n  8 máquinas y r  3 espacios disponibles, la fórmula da como resultado
+n Pr 
+n!
+(n  r)! 
+8!
+(8  3)!  8!
+5!  (8)(7)(6)5!
+5!
+ 336
+Fórmula de las combinaciones
+Si el orden de los objetos seleccionados no es importante, cualquier selección se denomina
+combinación. La fórmula para contar el número de r combinaciones de objetos de un conjunto de n objetos es:
+(5-10)
+nCr 
+n!
+r!(n  r)!
+Por ejemplo, si los ejecutivos Able, Baker y Chauncy van a ser elegidos para formar un comité de negociación de una fusión, sólo existe una posible combinación con estos tres ejecutivos; el comité formado por Able, Baker y Chauncy es el mismo comité que el que forman
+Baker, Chauncy y Able. De acuerdo con la fórmula de las combinaciones:
+nCr 
+n!
+r!(n  r)! 
+3 # 2 # 1
+3 # 2 # 1(1)  1
+Ejemplo
+Se ha dado al departamento de marketing la tarea de designar códigos de colores a las 42 diferentes líneas de discos compactos que vende Goody Records. Tres colores se van a utilizar
+para cada CD; ahora bien, una combinación de tres colores para un CD no se puede reordenar para identificar un CD diferente. Esto significa que si se utilizaron el verde, amarillo y violeta para identificar una línea, entonces el amarillo, verde y violeta (o cualquier otra combinación
+de estos tres colores) no se puede emplear para identificar otra línea. ¿Serían adecuados siete
+colores tomados de tres en tres para codificar las 42 líneas?
+Solución
+De acuerdo con la fórmula (5-10), hay 35 combinaciones, que se determinan mediante
+7C3 
+n!
+r!(n  r)! 
+7!
+3!(7  3)!  7!
+3!4!  35
+Los siete colores tomados de tres en tres (es decir, tres colores para una línea) no serían adecuados para codificar las 42 líneas, ya que sólo proporcionarían 35 combinaciones. Ocho colores tomados de tres en tres darían 56 combinaciones. Esto sería más que suficiente para codificar las 42 diferentes líneas.

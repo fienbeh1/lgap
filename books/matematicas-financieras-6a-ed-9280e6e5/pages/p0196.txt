@@ -1,0 +1,45 @@
+r 1.45% mensual capitalizable cada mes
+r 12.3% trimestral con capitalización quincenal
+r 28% convertible cada mes2
+Si en un problema de interés compuesto la tasa de interés no especifica la forma
+de capitalización, se sobreentiende que ésta es anual.
+El período de capitalización es un dato indispensable en los problemas de interés
+compuesto. Al efectuar un cálculo de interés compuesto es necesario que la tasa de
+interés esté expresada en la misma unidad de tiempo que el período de capitalización;
+es decir, la tasa debe ser convertida a tasa de interés por período de capitalización.
+Por ejemplo, si en un determinado problema la tasa de interés es del 36% anual capitalizable cada mes, entonces, a fin de poder realizar los cálculos, ésta se deberá convertir
+a tasa de interés mensual:
+36%
+3% mensual capitalizable cada mes
+Otro ejemplo: si el problema establece una tasa de interés del 1.5% quincenal capitalizable cada bimestre, entonces la tasa deberá convertirse a tasa bimestral:
+(1.5)(4)  6% bimestral capitalizable cada bimestre3
+Ejemplo 6.1
+Tomás invierte $500 000 al 15% anual capitalizable cada mes, a un plazo de 6 meses.
+Calcule:
+a) el monto compuesto al final de los 6 meses y
+b) el interés compuesto ganado.
+Asimismo, compare el monto compuesto con el monto simple.
+Solución
+a) Como el período de capitalización es mensual, es necesario convertir la tasa de
+interés anual a tasa de interés mensual:
+i
+1.25% mensual  0.0125 por mes
+Capital original
+$500 000.00
+Interés del primer mes  (500 000) (0.0125) (1) 
+$6 250.00
+Monto al final del primer mes
+$506 250.00
+El monto obtenido en el primer mes se convierte en capital al inicio del segundo mes. Con este nuevo capital se calcula el interés del segundo mes:
+Capital
+$506 250.00
+Interés del segundo mes  (506 250) (0.0125) (1) 
+$6 328.13
+Monto al final del segundo mes
+$512 578.13
+El monto obtenido en el segundo mes se convierte en capital al inicio del tercer
+mes. Con este nuevo capital se calcula el interés del tercer mes:
+Esta es otra forma de indicar la capitalización de los intereses. El 28% es anual y los intereses
+se capitalizan cada mes.
+Se multiplica por cuatro porque un bimestre consta de 4 quincenas.
+Interés compuesto e inflación

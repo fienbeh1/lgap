@@ -1,0 +1,80 @@
+Por lo tanto,
+=
++
+=
+g
+j
+(1
+)
+1.1
+Entonces, al despejar j se tiene:
+j
+0.10
+10%
+Esto significa que cada pago es igual al anterior incrementado en 10%.
+Se tienen los siguientes datos:
+A  500
+j  10% mensual
+n  15
+i  16
+12 % mensual
+Al sustituir los datos en la ecuación (9.7), se tiene:
+(
+)
+⎤
+0.10
+0.16
+⎡
+⎞
++
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+F
+=
+0.10
+0.16
+−
+⎦
+⎣
+F
+$17 062.26
+■
+Ejemplo 9.20
+Encuentre el interés ganado en el ejemplo anterior.
+Solución
+Para obtener el interés ganado es necesario calcular la cantidad total depositada a lo
+largo de los 15 meses. Esto se lleva a cabo utilizando la ecuación (4.5).
+(
+)
+=
+500 1
+1.1
+−
+−
+=
+S
+1.1
+$15 886.24
+Se depositó un total de $15 886.24 y el monto fue de $17 062.26; por lo tanto, el
+interés ganado fue:
+=
+−
+=
+I
+17 062.26
+15 886.24
+$1176.02
+■
+Ejemplo 9.21
+Un banco le presta a un cliente $560 000 con una tasa de interés del 21% capitalizable
+cada mes. El deudor tiene un plazo de 5 años para liquidar la deuda en pagos mensuales. Si el primer pago vence dentro de un mes y de ahí en adelante cada pago aumenta
+en 2%, ¿cuál debe ser el valor del primer pago mensual? Elabore los primeros ocho
+renglones de la tabla de amortización.
+Otras anualidades

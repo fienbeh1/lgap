@@ -1,0 +1,74 @@
+Capítulo 12 Pasivos
+Documentos por pagar
+Una empresa puede tomar dinero prestado de un banco, mediante la emisión o fi rma de un pagaré ,
+prometiendo pagar el principal más una cantidad específi ca de intereses en una fecha determinada. Al
+conceder el préstamo, el banco puede optar por dos métodos para cargar los intereses:
+1. El interés puede pagarse al vencimiento del pagaré . El prestatario recibe el valor
+nominal del documento, para utilizarlo durante el periodo del préstamo, lo cual se
+conoce como documento con intereses .
+2. El interés puede descontarse del valor nominal del préstamo cuando este se conDocumento con intereses
+El prestatario recibe el valor nominal
+del documento para utilizarlo durante el
+periodo del préstamo.
+cede y el prestatario recibe el importe neto o la diferencia entre el valor nominal
+y los intereses. El prestatario recibe una cantidad menor del valor nominal para
+utilizarla durante la duración del préstamo, lo cual se conoce como documento
+con interés descontado .
+A pesar de que en ambos casos se paga la misma cantidad de intereses, cuando se aplica el segundo método se paga una tasa de interés más alta. Para presentar
+un ejemplo, suponga que el 1 de septiembre de 2014, la empresa Refacciones Originales, S. A., tomó un
+préstamo del Banco de la Nación, S. A., por la cantidad de $600 000, fi rmando un pagaré con un interés
+de 18% anual por 90 días. El documento se pagó el 30 de noviembre, su fecha de vencimiento.
+Documento con interés
+descontado
+El prestatario recibe una cantidad
+menor del valor nominal para utilizarla
+durante la duración del préstamo.
+Método 1. Intereses pagados al vencimiento
+En el momento del préstamo se realiza el siguiente asiento:
+Fecha
+Detalle
+Debe
+Haber
+Septiembre 1
+Bancos
+$600 000
+Documento por pagar
+$600 000
+Registro del pagaré a 90 días con tasa de 18% anual al Banco de la Nación, S. A.
+Al vencimiento del plazo del pagaré, los intereses por pagar son:
+$600 000 × 0.18 × 90 días
+×
+360 días = $27 000
+360 días
+El registro contable en el momento del pago de los intereses es:
+Fecha
+Detalle
+Debe
+Haber
+Noviembre 30
+Documento por pagar
+$600 000
+Gasto por intereses
+27 000
+Bancos
+$627 000
+Pago del documento a 90 días a favor del Banco de la Nación, S. A.
+Estos asientos se realizaron bajo el supuesto de que los asientos de ajuste no se realizaron mensualmente. Si los asientos de ajustes se realizaran al fi nal de cada mes, sería necesario registrar el gasto por
+interés correspondiente al mes con un cargo a la cuenta de gastos por intereses y un abono a intereses
+por pagar. Al fi nal del periodo se cancelaría esta última cuenta al realizar el pago correspondiente de los
+intereses acumulados.
+Método 2. Intereses pagados por anticipado
+En el momento de recibir el préstamo se registra la obligación de pagar el documento, así como los
+intereses pagados por adelantado.
+Fecha
+Detalle
+Debe
+Haber
+Septiembre 1
+Bancos
+$573 000
+Intereses pagados por adelantado
+27 000
+Documento por pagar
+$600 000
+Registro del pagaré a 90 días con intereses de 18% anual a favor del Banco de la Nación, S. A.

@@ -1,0 +1,68 @@
+Solución
+Como un semestre consta de 6 meses, y en 3 años y 9 meses hay 45 meses, entonces
+n
+7.5 semestres
+Sustituyendo los valores en la ecuación (6.2), se tiene
+7.5
+=
+F
+36 200 1 + 0.09
+= 50 359.42
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+■
+El procedimiento anterior recibe el nombre de método teórico, o método exacto,
+y es utilizado en muchos problemas reales, como el del ejemplo 6.4. Sin embargo, en
+algunas otras situaciones se acostumbra utilizar la llamada regla comercial, la cual
+consiste en obtener el monto compuesto para los períodos enteros de capitalización y
+utilizar el interés simple para la fracción de período.
+Ejemplo 6.19
+Resuelva el ejemplo anterior según la regla comercial.
+Solución
+Se obtiene el monto compuesto para los 7 períodos semestrales, que son los períodos
+completos.
+=
+F
+36 200 1 + 0.09
+= $49 263.20
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+Enseguida se calcula el monto simple para la fracción de período, utilizando como
+capital el monto compuesto obtenido previamente. La fracción de período son 3 meses.
+⎠
+⎟⎟
+⎡
+⎤
+F
+49 263.20 1 +
+0.09
+(3) = $50 371.62
+=
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+■
+⎝
+⎜⎜
+Como se observa, la regla comercial proporciona un monto mayor que el cálculo
+teórico. Sin embargo, el cálculo teórico es más justificable desde el punto de vista lógico, matemático y de justicia. En este libro, a menos que se indique lo contrario, se utilizará
+el método teórico.
+Así como existen dos formas de obtener el monto compuesto cuando se presentan
+períodos de capitalización fraccionarios, de igual manera existen dos formas de obtener el valor presente a partir de un valor futuro cuando hay fracciones de período: el
+método teórico y la regla comercial.
+Ejemplo 6.20
+Encuentre el valor presente de $71 644.95 que vencen dentro de un año y diez meses,
+si la tasa de interés es del 1.5% mensual capitalizable cada cuatrimestre. Utilice el
+método teórico y la regla comercial.
+Matemáticas financieras

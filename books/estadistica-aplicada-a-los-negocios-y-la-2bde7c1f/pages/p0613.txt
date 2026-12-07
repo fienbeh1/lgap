@@ -1,0 +1,46 @@
+CAPÍTULO 15 Números índice
+Después de revisar y consultar los datos, el director asignó ponderaciones de 40% a las ventas de tiendas departamentales, 30% al empleo, 10% a los embarques en transportes de carga
+y 20% a las exportaciones.
+Para elaborar el Índice General de Actividades de Negocios del Noroeste de 2009 con
+1999  100, cada valor de 2009 se expresa como porcentaje, con el valor del periodo base
+como denominador. Para ilustrar esta operación, las ventas de tiendas departamentales en
+2009 se convierten en porcentajes mediante ($44/$20)(100)  220. Esto significa que las ventas de tiendas departamentales aumentaron 120% en el periodo. Luego, este porcentaje se
+multiplica por la ponderación apropiada. En el caso de las ventas de tiendas departamentales
+es (220)(0.40)  88.0. Los detalles de los cálculos de 2004 y 2009 se muestran a continuación.
+Ventas de tiendas departamentales
+($41$20)(100)(.40) 
+82.0
+($44$20)(100)(.40) 
+88.0
+Empleo
+(110100)(100)(.30) 
+33.0
+(125100)(100)(.30) 
+37.5
+Embarques en transporte de carga
+(3050)(100)(.10) 
+6.0
+(1850)(100)(.10) 
+3.6
+Exportaciones
+(900500)(100)(.20) 
+36.0
+(700500)(100)(.20) 
+28.0
+Total
+157.0
+157.1
+El Índice General de Actividades de Negocios del Noroeste de 2004 es 157.0, mientras que
+el de 2009 es 157.1. La interpretación de estos índices es que la actividad de negocios aumentó 57.0% de 1999 a 2004, y 57.1% del periodo base de 1999 a 2009.
+Como ya se dijo al inicio de esta sección, hay muchos índices para propósitos especiales. Los siguientes son algunos ejemplos.
+Índice de Precios al Consumidor
+La U.S. Bureau of Labor Statistics reporta este índice cada mes. Describe los cambios de precios de un periodo a otro de una “canasta básica” de productos y servicios. En la siguiente
+sección se estudia su historia en detalle y se presentan algunas aplicaciones. Esta información
+está disponible en www.bls.gov, en Inflation and Consumer Spendig seleccione Consumer
+Price Index, luego haga clic en Get Detailed CPI Statistics, después seleccione All Urban
+Consumers (Current Series) y luego haga clic en U.S all items 1982-1984  100. Quizá
+desee incluir periodos diferentes. El siguiente es un resumen de un informe reciente.
+OA6 Explicar cómo se
+elabora y se interpreta el
+Índice de Precios al
+Consumidor.

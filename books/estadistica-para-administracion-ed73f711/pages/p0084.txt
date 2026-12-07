@@ -1,0 +1,75 @@
+Capítulo 1 Estadística descriptiva
+38. Se obtuvo una muestra de 20 niños en la delegación de
+Tláhuac, y se les preguntó qué tiempo diario (en horas)
+ven la televisión. Los resultados que se obtuvieron son:
+Construya un histograma, un histograma porcentual, un
+polígono de frecuencias y una ojiva.
+42. El número de hermanos que tienen los alumnos del grupo
+SC05 en el trimestre 07-O se muestra en el cuadro siguiente.
+2.5, 3.0, 1.5, 1.5, 1.5, 3.5, 1.0, 2.5, 1.5, 1.0,
+3.8, 1.5, 3.0, 3.5, 3.0, 2.0, 2.5, 2.0, 1.5, 3.0
+Con estos datos construya una tabla de distribución de
+frecuencias, un histograma y un polígono porcentual.
+Número de hermanos
+Frecuencia (fi )
+39. En una prueba de habilidad psicomotora aplicada a niños
+de primaria en la Ciudad de Puebla resultaron las puntuaciones siguientes:
+34, 28, 29, 22, 33, 30, 31, 32, 30, 24, 22, 25,
+29, 24, 28, 25, 34, 28, 28, 30, 32, 35, 33, 22,
+19, 24, 18, 23, 20, 20, 23, 21, 21, 30, 31, 32
+Con estos datos construya una tabla de distribución de
+frecuencias, un histograma, un histograma porcentual y
+un polígono de frecuencias.
+5 o más
+40. Las calificaciones en un examen de Estadística en la UAMX se muestran en el cuadro de frecuencias siguiente.
+Construya con estos datos una gráfica de barras simples
+y una de sectores.
+Clase
+Intervalo real de clase
+frecuencia (fi )
+43. Se entrevistó a alumnos de Ciencias Sociales, con el fin
+de conocer su opinión acerca del nivel académico de sus
+cursos de Matemáticas. Las respuestas a esta variable de
+investigación se clasificaron como: bueno (1), regular (2)
+y bajo (3). Los resultados obtenidos en la entrevista son:
+4.95 – 5.65
+5.65 – 6.35
+6.35 – 7.05
+1, 3, 2, 2, 1, 2, 2, 3, 4, 2, 2, 1, 3, 2, 2, 3, 1, 1, 3, 1,
+2, 1, 1, 3, 3, 3, 1, 2, 2, 3, 2, 1, 3, 2, 2, 2, 3, 2, 1, 3,
+2, 1, 1, 1, 3, 2, 2, 2, 3, 3, 3, 1, 1, 1, 2, 2
+7.05 – 7.75
+7.75 – 8.45
+8.45 – 9.15
+a) Elabore un cuadro de distribución de frecuencias para
+esta variable.
+Construya un histograma porcentual, un polígono de frecuencias y una ojiva.
+b) Trace un gráfico de sectores y uno de barra simple.
+44. Construir un cuadro de distribución de frecuencias de
+una variable continua utilizando las calificaciones de 32
+estudiantes de administración del grupo EA01 de la Facultad de Contaduría y Administración de la UNAM.
+41. Los ingresos anuales de las familias en una comunidad del
+estado de Oaxaca se muestran en el cuadro siguiente.
+No.
+Intervalos
+mi
+fi
+6.5, 7.4, 6.4, 7.9, 6.7, 7.3, 7.7, 8.7, 6.8, 7.1, 5.4, 7.5,
+8.1, 8.9, 6.6, 5.8, 7.1, 7.2, 5.7, 6.1, 8.0, 8.5, 5.0, 6.9,
+7.8, 9.7, 8.2, 7.5, 7.9, 8.2, 8.4, 8.9.
+4 500
+4 999
+4 750
+5 000
+5 499
+5 250
+5 500
+5 999
+5 750
+6 000
+6 499
+6 250
+6 500
+6 999
+6 750
+Total

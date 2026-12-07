@@ -1,0 +1,101 @@
+Inferencia estadística para muestras grandes
+⎛
+⎝⎜
+⎞
+⎠⎟
+X
+Z
+S
+(7.3)
+n
+donde:
+X 5 media aritmética de la muestra.
+Z 5 nivel de confianza (valor estandarizado a una distribución de probabilidad normal).
+S 5 desviación estándar muestral.
+n 5 número de observaciones (datos) que forman la muestra.
+La ecuación (7.3) permite estimar un intervalo de la media poblacional para el caso en el que se
+toma una muestra grande de la población (n $ 30), y la desviación estándar poblacional (s) se estima con la desviación estándar de la muestra (S ).
+Una compañía que vende helados cuenta con más de 3 000 distribuidores en la zona norte de la
+República Mexicana. Se toma una muestra aleatoria de las ventas semanales de 49 distribuidores
+en esa zona. Las ventas de la semana pasada en cada una de las distribuidoras de la muestra se
+resumen en el cuadro 7.2. La dirección general de la empresa quiere estimar un intervalo de ventas
+semanales para la zona norte de la República, con un nivel de confianza de 95%.
+EJEMPLO 17
+C
+Cuadro 7.2 Ventas semanales ($) de 49 distribuidores de helado en la zona norte de la
+República Mexicana
+13 081
+10 510
+13 253
+14 629
+15 202
+10 197
+10 491
+11 620
+11 583
+13 366
+12 865
+10 293
+15 774
+12 296
+11 022
+10 305
+12 476
+15 610
+10 943
+12 952
+14 733
+15 385
+11 140
+14 162
+12 790
+13 924
+10 036
+10 437
+13 045
+13 119
+12 583
+11 368
+12 763
+11 525
+15 786
+10 293
+14 037
+12 255
+10 681
+11 329
+11 436
+12 051
+11 950
+15 949
+10 535
+14 734
+11 872
+14 452
+15 570
+Solución
+Se calculan los estimadores de la muestra en la hoja electrónica de Excel (figura 7.18).
+X 5 $12 620.57; Z 5 1.96; S 5 $1 796.37; n 5 49 y N 5 3 000
+Dichos valores se sustituyen en la ecuación (7.3):
+X
+Z
+S
+⎤
+⎦⎥
+12 620.57
+(1.96) 1796.37
+n
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+⎣⎢
+12 620.57
+(1.96)(256.62)
+5 12 620.57 6 502.98
+El intervalo de ventas promedio semanales de helado en la zona norte es:
+$12 117.59 d $12 620.57 S $13 123.55
+$12 117.59 # m # $13 123.55
+La dirección general de la empresa puede estar 95% segura de que la verdadera media de ventas
+semanales en la zona norte de la República se encuentra entre $12 117.59 y $13 123.55.

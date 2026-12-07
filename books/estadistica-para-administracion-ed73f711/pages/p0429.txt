@@ -1,0 +1,54 @@
+n
+n
+∑
+( ˆ
+)
+y
+y
+i
+i
+SSR
+SST
+r
+∑
+(
+)
+y
+y
+i
+i
+Respuestas
+19. a) La raíz cuadrada del coeficiente de determinación de la muestra, y se denota con r.
+b) 5
+r
+r
+c) El signo del coeficiente de correlación determina la dirección de la relación entre las dos
+variables X y Y.
+d ) La relación directa, al aumentar el valor de X, debe de aumentar Y; entonces r tomará un
+valor entre 0 y 1.
+e) La relación inversa, al disminuir el valor de Y, aumentará el valor de X; entonces r tomará
+un valor en el intervalo de 0 a 21.
+20. a) Correlación positiva y fuerte.
+b) No hay correlación.
+c) Correlación negativa y fuerte.
+d ) Correlación positiva y débil.
+e) Correlación ideal.
+d) Correlación negativa moderada.
+21. La linealidad, independencia de errores, normalidad e igualdad de varianza.
+22. Se refiere a que los errores ei son independientes entre sí, sobre todo cuando los datos son
+recolectados dentro de un periodo.
+23. a) Establece que los errores ei se distribuyen normalmente en cada valor de X, al igual que en
+la prueba t y F con ANOVA.
+b) No se ven afectadas de manera significativa.
+24. a) Es la distancia vertical entre el valor observado de Yi y la línea de predicción Yi .
+b) ei 5 Yi 2 Yi
+25. a) No existe un patrón de comportamiento aparente; en la gráfica de residuos existirá una
+dispersión extendida.
+b) Siempre existirá una relación entre los valores de Xi y los residuos ei (curvilínea), y en la
+gráfica de residuos se apreciará una relación cuadrática, exponencial o alguna otra.
+26. a) De autocorrelación entre las observaciones consecutivas; para este caso existirá una relación entre residuos consecutivos.
+b) Durbin-Watson.
+c) Los residuos sucesivos están autocorrelacionados positivamente.
+d ) Los residuos no se correlacionan.
+e) Se encontrará una correlación negativa.
+27. Si el tamaño de la muestra es pequeña.

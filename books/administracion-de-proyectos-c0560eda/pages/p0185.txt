@@ -1,0 +1,59 @@
+Planifi cación del proyecto 161
+4.3 Administración del costo
+Caso Desayuno: estimar el presupuesto del proyecto
+Para determinar el presupuesto del desayuno, la señora, administradora del proyecto, necesita conocer sus
+costos directos e indirectos. Los primeros incluyen la fuerza de trabajo, su equipo —en este caso el de
+cocina— y los ingredientes a utilizar; los segundos corresponden a los costos de electricidad, gas, teléfono
+de la casa y gastos de automóvil.
+Para estimar cuánto costará la fuerza de trabajo, la señora necesita primero asignar un costo por
+hora a las personas participantes en el proyecto: ella y su esposo. A continuación se muestra la hoja de
+recursos que provee el MS Project, donde encontramos —entre otras— las columnas de los recursos, su
+tipo, y las tasas estándar y de horas extra.
+TASA
+ESTÁNDAR
+ACUMULAR
+RECURSO
+TIPO
+GRUPO
+Señora
+Trabajo
+Sra
+Administradores
+100%
+$500.00/hora
+Prorrateo
+Estándar
+Señor
+Trabajo
+Sr
+Cocineros
+100%
+$350.00/hora
+Prorrateo
+Estándar
+Equipo de cocina
+Material
+E
+Equipos
+$100.00
+Fin
+Ingredientes
+Material
+I
+Despensa
+$150.00
+Fin
+Auto
+Material
+A
+Vehículos
+$200.00
+Fin
+Figura 4.19 Hoja de recursos
+Entre los recursos mostrados en la hoja encontramos los de trabajo, o sea, el cocinero y la administradora del proyecto, así como los materiales o indirectos. A estos últimos los podemos asignar una sola
+vez en la primera tarea quedando a nivel de todo el proyecto, como podemos ver en el cronograma que
+se muestra en la fi gura 4.20.
+La señora asigna los recursos a cada actividad del proyecto utilizando el Diagrama de Gantt —de cuyas actividades ya se han estimado previamente las horas de trabajo necesarias para llevarlas a cabo—.
+El programa calcula los costos a partir de las tasas indicadas para cada recurso y la cantidad de trabajo
+por actividad. A continuación se muestra el diagrama de barras del proyecto con recursos y costos.
+Figura 4.20 Diagrama de Gantt

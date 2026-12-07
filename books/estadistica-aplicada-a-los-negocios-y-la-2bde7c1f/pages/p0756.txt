@@ -1,0 +1,70 @@
+19.5 Objetivo y tipos de diagramas de control de calidad
+Con base en esta información, elabore una tabla de control para determinar la duración
+media de la llamada. ¿Parece existir una tendencia en las horas de las llamadas? ¿Hay algún
+periodo donde parece que los clientes esperan más que en otros?
+Una tabla para el control de la media tiene dos límites: un límite de control superior (LCS) y un
+límite de control inferior (LCI). Estos límites de control superior e inferior se calculan mediante:
+Solución
+LÍMITES
+(19-3)
+LCS
+X
+3 s
+1n y LCI
+X
+3 s
+1n
+donde s es una estimación de la desviación estándar de la población, . Observe que en el
+cálculo de los límites de control superior e inferior aparece el número 3. Representa 99.74% de
+los límites de confianza. Con frecuencia, a los límites se les denomina 3-sigma. Sin embargo,
+se pueden utilizar otros límites de confianza (como 90% o 95%).
+Esta aplicación se desarrolló antes del extenso acceso a las computadoras y era difícil
+calcular las desviaciones estándares. En vez de calcular la desviación estándar de cada muestra como una medida de variación, es más fácil utilizar el rango. En el caso de muestras de
+tamaño fijo hay una relación constante entre el rango y la desviación estándar, por lo que es
+apropiado utilizar las fórmulas siguientes para determinar 99.74% de los límites de control de
+la media. Se puede demostrar que el término
+de la fórmula (19-3) equivale a
+en la
+siguiente fórmula.
+A2R
+3(s1n
+(19-4)
+LCS
+X
+A2R LCI
+X
+A2R
+donde:
+A2 es una constante al calcular los límites de control superior e inferior. Se basa en el rango
+promedio, . Los factores de varios tamaños de muestras aparecen en el apéndice B.8.
+(Nota: en esta tabla, n se refiere al número de elementos de la muestra.) A continuación
+se presenta una parte del apéndice B.8. Para ubicar el factor A2 de este problema,
+encuentre el tamaño de n en el margen izquierdo, que es 5. Luego continúe con un
+movimiento horizontal hasta la columna A2; el factor es 0.577.
+R
+D4
+D3
+A˛2
+n
+d2
+1.880
+1.128
+3.267
+1.023
+1.693
+2.575
+0.729
+2.059
+2.282
+0.577
+2.326
+2.115
+0.483
+2.534
+2.004
+es la media de las medias de las muestras, que se calcula mediante
+donde k es
+el número de muestras seleccionadas. En este problema se toma una muestra de 5
+observaciones cada hora durante 16 horas, por lo que k  16.
+©Xk,
+X

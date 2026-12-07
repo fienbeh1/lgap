@@ -1,0 +1,21 @@
+CAPÍTULO 13 Regresión lineal y correlación
+las calificaciones entre 70 y 72, las ganancias están debajo de la recta de regresión. Si la relación fuera lineal, se debería esperar que estos puntos estuvieran arriba y debajo de la recta.
+¿Qué hacer para explorar otras relaciones (no lineales)? Una posibilidad es transformar una
+variable. Por ejemplo, en lugar de emplear Y como variable dependiente, se puede emplear su
+logaritmo, recíproco, cuadrado o raíz cuadrada. Otra posibilidad es transformar la variable
+independiente de la misma manera. Existen otras transformaciones, pero las anteriores son las
+más comunes.
+En el ejemplo de las ganancias en el golf, el cambio de la escala de la variable dependiente es eficaz. Se determina el logaritmo de cada una de las ganancias de los golfistas, y luego,
+la correlación entre el logaritmo de las ganancias y la calificación. Es decir, se encuentra
+el logaritmo base 10 de las ganancias de $5 365 472 de Tiger Woods, que es 6.72961;
+luego, el logaritmo base 10 de cada una de las ganancias de los golfistas, y después se determina la correlación entre el logaritmo de las ganancias y la calificación. El coeficiente de correlación aumenta de 0.782 a 0.969, lo que significa que el coeficiente de determinación es
+0.939 [r2  (0.969)2  0.939]. Es decir, 93.9% de la variación del logaritmo de las ganancias
+se contabiliza por la calificación de la variable independiente.
+Se ha determinado una ecuación que ajusta los datos con más precisión que la recta. Es
+obvio que, a medida que aumenta la calificación media de un golfista, éste puede esperar que
+sus ganancias disminuyan. Ya no parece que algunos de los puntos de datos de la recta de
+regresión sean diferentes, como se determinó con las ganancias en lugar del logaritmo de las
+ganancias como variable dependiente. También observe que los puntos entre 70 y 72 ahora
+están distribuidos al azar arriba y debajo de la recta de regresión.
+También es posible estimar la cantidad de las ganancias con base en la calificación. A continuación se presenta la captura de pantalla de la regresión en Minitab con la calificación como
+variable independiente y el logaritmo de las ganancias como la dependiente.

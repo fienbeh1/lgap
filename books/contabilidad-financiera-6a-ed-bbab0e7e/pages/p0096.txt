@@ -1,0 +1,50 @@
+Caso demostrativo: registro de transacciones
+Bancos
+$300 000
+Capital social
+$300 000
+Transacción 2
+• Activo: disminuye la cuenta de bancos porque se realizó un pago, lo cual desciende el saldo de la
+cuenta de cheques, por lo que debe realizarse un abono por $50 000.
+• Activo: aumenta en la cuenta de renta pagada por anticipado , ya que la renta aún no se ha utilizado,
+lo cual representa un activo; por tanto, debe realizarse un cargo por $50 000.
+Renta pagada por anticipado
+$50 000
+Bancos
+$50 000
+Transacción 3
+• Activo: disminuye la cuenta de bancos porque se realizó un pago, lo cual desciende el saldo de la
+cuenta de cheques; por lo que debe realizarse un abono por la cantidad de $60 000.
+• Activo: aumenta la cuenta de mobiliario y equipo de ofi cina , que es una cuenta de activo que deberá
+cargarse por $120 000.
+• Pasivo: aumenta por tener el compromiso de pagar a Fabricantes Muebleros el resto de la factura.
+Este aumento debe registrarse en la cuenta acreedores diversos y por ello debe registrarse un abono
+por $60 000.
+Mobiliario y equipo de ofi cina
+$120 000
+Bancos
+$60 000
+Acreedores diversos
+60 000
+Transacción 4
+• Activo: disminuye la cuenta de bancos porque se realizó un pago, lo cual desciende el saldo de la
+cuenta de cheques, así que debe realizarse un abono por $20 000.
+• Gastos: la publicidad representa un gasto, por lo cual se debe aumentar la cuenta gasto por publicidad con un cargo por $20 000.
+Gasto por publicidad
+$20 000
+Bancos
+$20 000
+Transacción 5
+• Activo: aumenta debido a que el camión representa un activo para la empresa, por ello debe realizarse un cargo por $270 000 a la cuenta de equipo de transporte .
+• Activo: disminuye la cuenta de bancos porque una parte de esta compra se realizó con un pago de
+la cuenta de cheques, así que debe realizarse un abono por $108 000 ($270 000 × 0.4).
+• Pasivo: aumenta por la parte que se va a pagar a crédito y debe abonarse a la cuenta de acreedores
+diversos.
+Equipo de transporte
+$270 000
+Bancos
+$108 000
+Acreedores diversos
+162 000
+Transacción 6
+Esta operación no afecta ninguna cuenta contable, por ende no es necesario asiento contable alguno.

@@ -1,0 +1,39 @@
+44 Administración de proyectos
+tan pronto como sea posible. El proceso de conversión debe ser probado una vez que se
+cuente con el ambiente de test.
+El proceso de cambio del sistema consiste en poner en línea el nuevo sistema y en
+retirar el anterior. Puede realizarse de forma directa, en paralelo, mediante un piloteo o
+por etapas intercaladas, dependiendo del riesgo implícito y del tiempo disponible para
+realizar la tarea.
+La fase de evaluación, una vez instalado el sistema, debe permitir observar la calidad
+del nuevo sistema de información de forma integral. Se pone énfasis en determinar si el
+sistema efectivamente cumple ciertos requisitos, permite lograr los objetivos de los usuarios y produce los benefi cios para los cuales fue aprobado.
+Por último, se realiza un reporte fi nal que debe incluir las versiones defi nitivas de toda
+la documentación del sistema, las modifi caciones o mejoras a realizar a futuro que fueron
+detectadas, la recapitulación de los presupuestos y cronogramas utilizados durante la
+instalación, y los resultados de los test correspondientes a la evaluación fi nal.
+EJEMPLO
+Implantación del software de aplicación Agil 90 y Agil 180 (módulos de Agil 360®) en la Incubadora de Empresas de Base Tecnológica PROGINNT.
+Fase 1. Preparar un ambiente operacional y uno de prueba separados
+Ambiente operacional actual
+Una parte de los procesos se ejecutan de forma manual (los correspondientes a la actualización
+de las cuentas individuales de cada incubando-cobros y pagos).
+Los procesos de adquisición y pago de servicios se realizan a través del sistema e-Procurement,
+de Oracle.
+El mantenimiento de los archivos de incubandos, proyectos, consultores y otros proveedores
+están en un sistema de software en plataforma Web hecho a la medida, llamado Incuweb®.
+Se emplea la infraestructura de hardware y software de la universidad. Contamos con un servidor de datos propio.
+Ambiente de prueba. Servidor Intel Quad Core Duo de 6 Gb en RAM, arreglo de discos 1 + 0 Mac OS
+X Leopard, con sistema automático de respaldos. La plataforma de software del sistema es Apache
+2.x, PHP 5.x MySQL 5.x y máquina virtual de Java, y un certifi cado autofi rmado para transacciones
+seguras en SSL.
+Los clientes requieren las siguientes especifi caciones, tanto en el ambiente de pruebas como
+en el ambiente operacional fi nal.
+Comunicaciones
+Internet de banda ancha o WiFi.
+Para que el sistema notifi que eventos y alarmas a su celular, deberá contratar el servicio de
+mensajes con su proveedor de telefonía celular.
+Deberá contar con una cuenta de correo electrónico para la notifi cación de eventos y alarmas.
+•
+•
+•

@@ -1,0 +1,58 @@
+Capítulo 3 Registro contable
+Base acumulada: fundamento del registro contable
+La base acumulada o devengada es el fundamento de la contabilización de las transacciones que efectúa
+una organización económica; por tanto, es sumamente importante entender la diferencia entre ambos
+esquemas de contabilización.
+La contabilidad base efectivo reconoce los ingresos cuando se produce una entrada de efectivo y registra los gastos cuando hay una salida de efectivo; es decir, el
+registro se lleva a cabo al momento que se produce un cambio en el efectivo. Para
+ilustrar lo anterior, imagina una juguetería que ofrece una promoción para la venta de juguetes; su publicidad dice: “Compre juguetes durante el mes de diciembre y
+páguelos hasta enero”. Esto signifi ca que en el supuesto de contabilidad base efectivo, los ingresos se
+contabilizarán hasta enero. La utilidad en base efectivo se obtendría de la diferencia entre las entradas de
+efectivo y las salidas o desembolsos de este. Este esquema de contabilización no es consistente con los
+postulados básicos de la información fi nanciera; sin embargo, es útil para conocer los fl ujos de efectivo
+contabilidad base efectivo
+Reconoce los ingresos y registra los
+gastos al momento que se produce un
+cambio en el efectivo.
+de los negocios.
+La contabilidad base acumulada o devengada reconoce los ingresos cuando
+se genera la venta, ya sea que exista o no entrada de efectivo o de algún otro bien. De
+igual forma, los gastos se registran cuando se incurre en ellos, exista o no una salida
+de efectivo o algún otro bien. En síntesis, los ingresos y gastos se registran cuando se
+ganan o se incurren, no cuando se reciben o se pagan. Para ilustrar este concepto se
+retoma el ejemplo de la juguetería. En el supuesto de contabilidad base acumulada o
+devengada, los ingresos por la venta de juguetes realizada en diciembre se haría en ese mismo mes. Este
+esquema de contabilización facilita la comparación de los estados fi nancieros de un periodo a otro, es
+útil para conocer el desempeño de los negocios y, además, cumple con los postulados o principios de la
+contabilidad fi nanciera.
+Contabilidad base acumulada o
+devengada
+Reconoce los ingresos cuando se genera
+la venta, ya sea que exista o no entrada
+de efectivo o de algún otro bien.
+Cuenta: célula de la información contable
+Las transacciones de negocios se clasifi can en grupos de partidas similares llamadas
+cuentas. La cuenta es donde se registran los aumentos o las disminuciones de cada
+partida generados por una transacción de negocios, y todo sistema contable tiene una
+cuenta por separado para cada clase de activo, pasivo, capital, ingreso y gasto.
+Cada cuenta (también denominada cuenta de mayor ) tiene una sección para anotar
+los aumentos y otra para registrar las disminuciones. Mediante el registro contable
+se pretende clasifi car los efectos de las transacciones realizadas por un negocio en los lugares correspondientes, es decir, todas las actividades relacionadas con el efectivo en la cuenta de efectivo, los
+materiales de ofi cina en la cuenta materiales de ofi cina, las cuentas por pagar en cuentas por pagar y
+así sucesivamente. Si existe la necesidad de crear más partidas, se añaden más cuentas para cubrir esas
+necesidades.
+Cuentas
+Grupos de partidas similares en los
+que se clasifi can las transacciones de
+negocios.
+Para simplifi car el dominio del proceso de aumentar o disminuir una cuenta, se creó la cuenta T , que
+no necesariamente se usa en las empresas sino que es un método didáctico para facilitar el aprendizaje;
+sin embargo, la aplicación práctica tiene la misma base o lógica que la cuenta T.
+Partes de una cuenta
+La cuenta tiene dos columnas básicas que son importantes para registrar las operaciones de negocios.
+En estas columnas se registran los aumentos y las disminuciones, que se llaman movimientos . Las columnas se identifi can con el nombre de debe y haber , o bien, de cargo y abono . Según la naturaleza
+de la cuenta, el lado que se utilice para registrar los aumentos y las disminuciones será diferente. Para
+identifi car las partes de la cuenta se presenta la fi gura 3.1.
+¿Te has fi jado que en los estados fi nancieros de las empresas, las cifras de utilidad del periodo y saldo de efectivo
+al fi nal del periodo no coinciden? ¿Quieres saber por qué? Consulta una vez más la página electrónica del libro
+y encontrarás la respuesta a esta interesante pregunta.

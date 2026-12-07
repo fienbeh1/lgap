@@ -1,0 +1,41 @@
+2.2 Construcción de una tabla de frecuencias
+Número de vehículos vendidos
+Kane
+Olean
+Sheffield
+Tionesta
+Local
+GRÁFICA 2-1 Vehículos vendidos en cada local
+de Olean es 40. La variable “local” es de escala nominal, así que no importa el orden de los
+locales sobre el eje horizontal. También puede ser apropiado enlistar esta variable alfabéticamente o mediante algún otro tipo de categorización geográfica.
+Otro tipo de gráfica útil para describir información cualitativa es la gráfica de pastel.
+GRÁFICA DE PASTEL Gráfica que muestra la parte o porcentaje que representa cada clase del
+total de números de frecuencia.
+Se explican los detalles de construcción de una gráfica de pastel empleando la información de
+la tabla 2-3, la cual muestra una caída de los gastos de la lotería del estado de Ohio en 2009.
+TABLA 2-3 Gastos de la lotería del estado de Ohio en 2009
+Uso del dinero
+Cantidad
+Porcentaje
+de las ventas
+(millones de dólares)
+de ventas
+Premios
+1 460.0
+Educación
+702.3
+Bonos
+150.0
+Gastos
+124.3
+Total
+2 436.6
+El primer paso para elaborar una gráfica de pastel consiste en registrar los porcentajes 0,
+5, 10, 15, etc., de manera uniforme alrededor de la circunferencia de un círculo (vea gráfica
+2-2). Para indicar la parte de 60% destinada a premios, trace una línea del centro del círculo
+a 0, y otra línea del centro del círculo a 60%. El área de esta rebanada representa lo que se
+recaudó y se destinó a premios. En seguida sume 60% de gastos en premios a 29% de gastos en educación; el resultado es 89%. Trace una línea del centro del círculo a 89%; de esta
+manera el área entre 60 y 89% señala los gastos en educación. A continuación, sume 6% en
+bonos, lo cual da un total de 95%. Trace una línea del centro del círculo a 95%; así, la rebaOA3 Presentar un grupo de
+datos como una gráfica de
+pastel.

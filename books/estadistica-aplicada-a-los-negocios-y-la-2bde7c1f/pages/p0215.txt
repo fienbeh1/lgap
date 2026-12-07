@@ -1,0 +1,36 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Variable aleatoria discreta
+Una variable aleatoria discreta adopta sólo cierto número de valores separados. Si hay 100
+empleados, el recuento de la cantidad de ausentes el lunes sólo puede ser 0, 1, 2, 3, …, 100.
+Una variable discreta suele ser resultado de contar algo. Por definición:
+VARIABLE ALEATORIA DISCRETA Variable aleatoria que adopta sólo valores claramente separados.
+OA2 Distinguir entre una
+variable aleatoria discreta y
+una continua.
+A veces, una variable aleatoria discreta asume valores fraccionarios o decimales. Estos
+valores deben estar separados: debe haber cierta distancia entre ellos. Por ejemplo, las calificaciones de los jueces por destreza técnica y formas artísticas en una competencia de patinaje artístico son valores decimales, como 7.2, 8.9 y 9.7. Dichos valores son discretos, pues
+hay una distancia entre calificaciones de 8.3 y 8.4. Una calificación no puede tener un valor de
+8.34 o de 8.347, por ejemplo.
+Variable aleatoria continua
+Por otra parte, si la variable aleatoria es continua, es una distribución de probabilidad continua. Si mide algo, como la anchura de una recámara, la estatura de una persona o la presión
+de la llanta de un automóvil, se trata de una variable aleatoria continua. Se puede suponer una
+infinidad de valores, con ciertas limitaciones. Por ejemplo:
+• Los tiempos de los vuelos comerciales entre Atlanta y Los Ángeles son de 4.67 horas, 5.13
+horas, etc. La variable aleatoria es la cantidad de horas.
+• La presión, medida en libras por pulgada cuadrada (psi), de un nuevo neumático Chevy
+Trail-blazer puede ser de 32.78 psi, 31.62 psi, 33.07 psi, etc. En otras palabras, es razonable que se presente cualquier valor entre 28 y 35. La variable aleatoria es la presión de
+la llanta.
+Por lógica, si organiza un conjunto de posibles valores de una variable aleatoria en una
+distribución de probabilidad, el resultado es una distribución de probabilidad. Así, ¿cuál es
+la diferencia entre una distribución de probabilidad y una variable aleatoria? Una variable aleatoria representa el resultado particular de un experimento. Una distribución de probabilidad
+representa todos los posibles resultados, así como la correspondiente probabilidad.
+Las herramientas que se utilizan, así como las interpretaciones probabilísticas, son diferentes en el caso de distribuciones de probabilidades discretas y continuas. Este capítulo se
+limita al análisis e interpretación de distribuciones discretas. En el siguiente capítulo se estudiarán las distribuciones continuas. ¿Cuál diría que es la diferencia entre los dos tipos de distribuciones? Por lo general, una distribución discreta es el resultado de contar algo, como:
+• El número de caras que se presentan en tres lanzamientos de una moneda.
+• El número de estudiantes que obtienen A en clase.
+• El número de empleados de producción que se ausentaron hoy en el segundo turno.
+• El número de comerciales de 30 segundos que pasan en la NBC de las 8 a las 11 de la
+noche.
+Las distribuciones continuas son el resultado de algún tipo de medición, como:
+• La duración de cada canción en el último álbum de Linkin Park.
+• El peso de cada estudiante de esta clase.

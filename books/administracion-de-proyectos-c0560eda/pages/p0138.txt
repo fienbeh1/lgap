@@ -1,0 +1,70 @@
+114 Administración de proyectos
+Presentación de los casos de estudio
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos administrativos y comerciales
+Documentación de los requisitos del producto y del proyecto
+ID
+FUENTE
+B03.3
+Hacer más efi cientes los procesos administrativos y comerciales en un
+plazo de tres meses.
+Clientes. Plan estratégico y anual
+Alta
+B04
+Contar con procesos defi nidos, documentados y actualizados que
+faciliten su aprendizaje y administración, de preferencia bajo el estándar
+Clientes. Plan estratégico y anual
+Media
+ISO 9000.
+Los objetivos B03.3 y B04 se convierten en requisitos de alto nivel para el proyecto.
+ID
+REQUISITOS DE PRODUCTOS/SERVICIOS
+FUENTE
+F01
+La fi rma consultora, en acuerdo con los clientes, deberá estudiar a profundidad los procesos actuales objeto del proyecto:
+Clientes
+Alta
+1. Compras–recepción–inventario de materia prima–cuentas por pagar
+2. Ventas–facturación–entrega–cuentas por cobrar
+3. Contabilidad y bancos
+F02
+Para cada proceso objeto de estudio, la fi rma consultora deberá determinar problemas
+actuales empleando el método de su elección e involucrando a los clientes.
+Clientes
+Alta
+F03
+La fi rma consultora, en acuerdo con los clientes, deberá determinar, para cada proceso objeto de estudio, los indicadores a evaluar, así como su medición actual (línea base) para, una
+vez implantados los nuevos procesos, medir la mejora. Involucrará a los clientes para este fi n.
+Clientes
+Alta
+F04
+En colaboración con los clientes, la fi rma consultora deberá proponer mejoras a los
+procesos analizados.
+Clientes
+Alta
+F05
+La fi rma consultora deberá elaborar un informe de resultados para las fases de análisis,
+propuesta de mejoras e implantación.
+Clientes
+Alta
+E01
+La fi rma consultora deberá entregar el nuevo Manual de procesos, el cual contendrá los
+procesos administrativos y comerciales rediseñados.
+Clientes
+Alta
+E02
+La fi rma consultora deberá entregar el nuevo Manual organizacional.
+Clientes
+Alta
+E03
+Clientes y consultores evaluarán los logros de forma conjunta, de acuerdo con el cronograma del proyecto.
+Clientes
+Alta
+E04
+Los manuales seguirán los formatos sugeridos por ISO 9000.
+Clientes
+Media
+…
+…
+…
+…

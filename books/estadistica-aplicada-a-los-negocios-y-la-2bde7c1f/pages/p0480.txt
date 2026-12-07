@@ -1,0 +1,41 @@
+Repaso de los capítulos 10 al 12
+Repaso de los capítulos 10 al 12
+Esta sección es un repaso de los conceptos y términos importantes que se presentaron en los capítulos
+10, 11 y 12. En el capítulo 10 se inició el estudio de la prueba de hipótesis. Una hipótesis es una afirmación acerca del valor del parámetro de una población. Una prueba de hipótesis estadística comienza con
+una afirmación respecto del valor del parámetro de la población en la hipótesis nula. Se establece la hipótesis nula para realizar las pruebas. Al completar la prueba se debe rechazar o no la hipótesis nula. Si la
+hipótesis nula se rechaza, se concluye que la hipótesis alternativa es verdadera. La hipótesis alternativa se
+“acepta” sólo si se demuestra que la hipótesis nula es falsa. A la hipótesis alternativa también se le designa como hipótesis de investigación. La mayoría de las veces se desea probar la hipótesis alternativa.
+En el capítulo 10 se seleccionaron muestras aleatorias de una sola población y se probó si era razonable que el parámetro de la población en estudio igualara un valor en particular. Por ejemplo, para
+investigar si el tiempo medio de duración en el puesto de director ejecutivo en empresas importantes es
+de 12 años, se selecciona una muestra de directores ejecutivos, se calcula la media muestral y se compara con la población. La población individual en consideración es la duración de los directores ejecutivos de empresas importantes. Se describen métodos para conducir la prueba cuando la desviación
+estándar de la población estaba disponible y cuando no lo estaba. Asimismo, en este capítulo se realizaron pruebas de hipótesis respecto de la proporción de la población. Una proporción es la fracción de
+individuos u objetos que posee una característica determinada. Por ejemplo, los registros de la industria
+indican que 70% de las ventas de gasolina para automóviles es de gasolina regular. Una muestra de 100
+ventas durante el mes pasado en Pantry, Conway, reveló que 76 fueron de gasolina regular. ¿Pueden los
+dueños concluir que más de 70% de sus clientes compró gasolina regular?
+En el capítulo 11 se amplió la idea de prueba de hipótesis para verificar si dos muestras aleatorias independientes provenían de poblaciones con las mismas o iguales medias poblacionales. Por
+ejemplo, el St. Mathews Hospital opera una sala de urgencias en las zonas norte y sur de Knoxville,
+Tennessee. La pregunta de investigación es: ¿el tiempo de espera medio de los pacientes es igual
+en las dos salas? Para responder esta pregunta, se selecciona una muestra aleatoria de cada sala y
+se calculan las medias muestrales. Se prueba la hipótesis nula que el tiempo de espera medio es el
+mismo en las dos salas. La hipótesis alternativa es que el tiempo medio de espera no es el mismo en
+las dos salas. Si se conocen las desviaciones estándar de cada población, se utiliza la distribución z
+como la distribución del estadístico de prueba. Si no se conocen, el estadístico de prueba sigue la distribución t.
+El estudio del capítulo 11 también incluyó muestras dependientes, en cuyo caso se aplicó la prueba de la diferencia pareada. El estadístico de prueba es la distribución t. Un problema común de muestra pareada requiere el registro de la presión arterial de individuos antes de la administración de
+medicamento y después hacer de nuevo el registro para evaluar la eficacia de la medicina. También se
+consideró el caso de probar dos proporciones poblacionales. Por ejemplo, el gerente de producción
+desea comparar la proporción de defectos que se generan en el turno matutino con la del turno vespertino.
+El capítulo 11 trató sobre la diferencia entre dos medias poblacionales. En el capítulo 12 se presentaron pruebas para varianzas y un procedimiento denominado análisis de la varianza, o ANOVA. Con
+este procedimiento se determina de manera simultánea si varias poblaciones normales e independientes tienen la misma media. Este procedimiento se lleva a cabo mediante la comparación de las varianzas de las muestras aleatorias seleccionadas de estas poblaciones. Se aplica el procedimiento habitual
+de prueba de hipótesis, pero se utiliza la distribución F como el estadístico de prueba. Con frecuencia,
+los cálculos son tediosos, por lo que se recomienda el uso de un paquete de software estadístico.
+Como ejemplo del análisis de la varianza, se puede realizar una prueba para determinar si hay
+alguna diferencia entre las eficacias de cinco fertilizantes sobre el peso de mazorcas de maíz para hacer
+rosetas. A este tipo de análisis se le conoce como ANOVA de un factor, pues es posible obtener conclusiones acerca de sólo un factor, denominado tratamiento. Si se desea obtener conclusiones respecto de los efectos simultáneos de más de un factor o variable, se utiliza la técnica ANOVA de dos
+factores. En las dos pruebas, de un factor y de dos, se emplea la distribución F como la distribución
+del estadístico de prueba. La distribución F también es la distribución del estadístico de prueba para
+determinar si una población normal varía más que otra.
+El análisis de la varianza de dos factores se complica aún más por la posibilidad de que existan
+interacciones entre los factores. Hay una interacción si la respuesta a uno de los factores depende del
+nivel del otro factor. Por fortuna, la técnica ANOVA se amplía con facilidad para incluir una prueba de
+interacciones.

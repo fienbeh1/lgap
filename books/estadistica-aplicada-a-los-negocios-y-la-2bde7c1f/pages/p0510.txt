@@ -1,0 +1,49 @@
+13.6 Probar la significancia de la pendiente
+con n  2 grados de libertad
+(13-6)
+t  b  0
+sb
+donde:
+b es la estimación de la pendiente de la recta de regresión, calculada a partir de la información de la muestra.
+sb es el error estándar de la estimación de la pendiente, determinado también a partir de
+la información de la muestra.
+Nuestro primer paso es establecer las hipótesis nula y alternativa, que son:
+H1: 7 0
+H0:  0
+Observe que tenemos una prueba de una cola. Si no rechazamos la hipótesis nula, se concluye que la pendiente de la recta de regresión entre la población podría ser cero. Esto significa
+que la variable independiente no tiene valor para mejorar nuestra estimación de la variable
+dependiente. En este caso, esto quiere decir que conocer el número de llamadas de ventas
+que realizó un representante no nos ayuda a predecir las ventas.
+Si rechazamos la hipótesis nula y aceptamos la alternativa, se concluye que la pendiente
+de la recta es mayor a cero. Por lo tanto, la variable independiente es una ayuda para predecir la variable dependiente. Por ello, conocer el número de llamadas de ventas que realizó un
+representante nos ayudará a pronosticar las ventas que efectuó. También sabemos, porque
+hemos demostrado que la pendiente de la recta es mayor a cero —esto es, positiva—, que más
+llamadas de ventas se traducirán en la venta de más copiadoras.
+La distribución t es el estadístico de prueba; hay 8 grados de libertad, determinados por
+n  2  10  2. Utilizamos el nivel de significancia 0.05. Del apéndice B.2 obtenemos que el
+valor crítico es 1.860. Nuestra regla de decisión es rechazar la hipótesis nula si el valor calculado con la fórmula (13-6) es mayor a 1.860. Aplicamos la fórmula (13-6) para encontrar t.
+t  b  0
+ 1.18421  0
+0.35814
+ 3.297
+sb
+El valor calculado de 3.297 excede el valor crítico de 1.860, así que rechazamos la hipótesis
+nula y aceptamos la hipótesis alternativa. Concluimos que la pendiente de la recta es mayor a
+cero. La variable independiente, que se refiere al número de llamadas de venta, es útil para
+obtener una mejor estimación de las ventas.
+La tabla proporciona también información sobre el valor p de esta prueba. Esta celda está
+resaltada en color púrpura. Por ello, podemos seleccionar un nivel de significancia, digamos
+0.05, y comparar ese valor con el valor p. En este caso, el valor p calculado en la tabla es
+.01090, de modo que la decisión es rechazar la hipótesis nula. Una precaución importante
+es que los valores p que se reportan en el software estadístico suelen ser para una prueba de
+dos colas.
+Antes de continuar, una nota interesante. Observe que en la página 473, cuando realizamos una prueba de hipótesis con respecto al coeficiente de correlación con estos mismos
+datos utilizando la fórmula (13-2), obtuvimos el mismo valor del estadístico t, t  3.297. En realidad, las pruebas de dos colas son equivalentes y siempre arrojarán exactamente los mismos
+valores de t y los mismos valores p.
+Autoevaluación 13-4
+Consulte la autoevaluación 13-1, donde el propietario de Haverty’s Furniture estudió la relación
+entre las ventas y la cantidad que gastó en publicidad durante un mes. La cantidad de ventas es la
+variable dependiente, y el gasto en publicidad es la variable independiente. La ecuación de regresión en ese estudio fue
+. para una muestra de cinco meses. Realice una prueba de
+hipótesis para demostrar que existe una relación positiva entre la publicidad y las ventas. En el software estadístico, el error estándar del coeficiente de regresión es 0.42. Utilice el nivel de significancia 0.05.
+Yˆ  1.5  2.2X

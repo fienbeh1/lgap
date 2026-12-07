@@ -1,0 +1,72 @@
+Capítulo 8 Pruebas de hipótesis
+es decir,
+p2 5 826/1054 5 0.7837
+p
+n p
+n p
+n
+n
+0.6447
+0.7837
+0.7092
+(
+)(
+)
+(
+)(
+)
+p
+Paso 3: El valor del estadístico de prueba. Para aplicar el valor estadístico de prueba Z deberá
+cumplirse que:
+n1p1 $ 5, n1(1 2 p1) $ 5, n2p2 $ 5, n2(1 2 p2) $ 5; es decir,
+1 216(0.6447) $ 5, 1 216(0.3553) $ 5, 1 054(0.7837) $ 5 y 1 054(0.2163) $ 5
+Como todas las condiciones se cumplen, entonces el estadístico de prueba es:
+(
+)
+(
+)
+Z
+p
+p
+P
+P
+⎡
+⎤
+[ (1
+)]
+p
+p
+n
+n
+⎣⎢
+⎦⎥
+es decir,
+(0.6447
+0.7837)
+(0)
+Z
+[(0.7092)(1
+7092)]
+⎡
+⎣⎢
+⎤
+⎦⎥
+Z 5 27.273
+Paso 4: Establecer la regla de decisión. En las tablas de la distribución Z se debe buscar el valor
+correspondiente a 0.475 (Z 5 1.959), dado que a 5 0.05. Se calcula en Excel con:
+5DISTR.NORM.ESTAND.INV(0.5 1 0.475) (figura 8.15).
+La región de no aceptación es Z . 1.96 o Z , 21.96.
+0.95
+Zona de
+aceptación
+0.025
+0.025
+21.96
+1.96Zona de rechazo
+Zona de rechazo
+F
+Figura 8.15
+Paso 5: Tomar la decisión. Como el valor de prueba (27.273) se encuentra dentro de la zona
+de no aceptación, el director de la campaña debe rechazar la hipótesis nula, la cual
+indica que hay suficiente evidencia de que las proporciones acerca del conocimiento
+del producto son diferentes en estos mercados, tal vez producto de las diferentes campañas publicitarias.

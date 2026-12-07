@@ -1,0 +1,36 @@
+Conceptos de proyectos y otros términos útiles 5
+esperados. El proceso de ejecución interactúa con el de seguimiento y control que, a su
+vez, afecta al de planifi cación. Esto signifi ca que durante la ejecución del proyecto debemos replanifi car, modifi cando la línea base del plan previsto cuantas veces sea necesario.
+Al terminar la ejecución, pasamos al proceso de cierre formal. Estos procesos se estudiarán con detalle en los capítulos correspondientes del libro, y serán llamados de manera
+indistinta procesos o fases de la administración de proyectos.
+Al desglosar los grupos, encontraremos una amplia gama de procesos propios de la
+administración de proyectos, lo que nos permitirá realizar un manejo muy completo y
+meticuloso, mejorando así su probabilidad de éxito.
+En la fi gura 1.2 podemos apreciar el símbolo utilizado para representar un proceso
+de administración de proyectos. Las fl echas pueden indicar los fl ujos de datos entre los
+procesos o grupos de procesos, y el rectángulo, el proceso mismo, que utiliza técnicas y
+herramientas para su mejor desempeño. Estas herramientas pueden ser paquetes de software u otras disponibles. Los activos de la organización, que incluyen planes, políticas,
+procedimientos, plantillas y pautas, y que representan las bases de conocimiento de las
+organizaciones, se presentan igualmente como entradas al proceso.
+Técnicas y herramientas
+Entradas
+Salidas
+Figura 1.2 Proceso de administración de proyectos
+Áreas de conocimiento de la administración de proyectos
+Área identifi cada de la administración de proyectos defi nida por sus requisitos de conocimientos, y que se describe en términos de sus procesos, prácticas, datos iniciales, resultados, herramientas y técnicas.
+El método del Project Management Institute (PMI) considera las siguientes nueve áreas
+de conocimiento:
+1. Administración de la integración del proyecto.
+2. Administración de su alcance.
+3. Administración del tiempo del proyecto.
+4. Administración de su costo.
+5. Administración de la calidad del proyecto.
+6. Administración de los recursos humanos.
+7. Administración de las comunicaciones del proyecto.
+8. Administración de los riesgos del proyecto.
+9. Administración de las adquisiciones para el proyecto.
+Plan del proyecto o plan de administración del proyecto
+Documento formalmente aprobado que defi ne cómo se ejecuta, supervisa y controla un
+proyecto.
+Para propósitos prácticos, y de manera simplifi cada, en este libro consideraremos
+que el plan del proyecto está constituido por los documentos siguientes en la línea base.

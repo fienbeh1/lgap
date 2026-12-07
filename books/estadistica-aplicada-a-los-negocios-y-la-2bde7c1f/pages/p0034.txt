@@ -1,0 +1,54 @@
+1.6 Niveles de medición
+Tipos de variables
+Cualitativa
+Cuantitativa
+Continua
+Discreta
+• Marca de PC
+• Estado civil
+• Color de cabello
+• Hijos en una familia
+• Tiros en un hoyo
+de golf
+• Aparatos de televisión
+que se poseen
+• Monto del impuesto
+sobre la renta
+• Peso de un estudiante
+• Precipitación anual
+en Tampa, Florida
+GRÁFICA 1-2 Resumen de los tipos de variables
+Cuando la variable que se estudia aparece en forma numérica, se le denomina variable
+cuantitativa. Ejemplos de variables cuantitativas son el saldo en su cuenta de cheques, las
+edades de los presidentes de la compañía, la vida de la batería de un automóvil —aproximadamente 42 meses— y el número de hijos que hay en una familia.
+Variable cuantitativa.
+Las variables cuantitativas pueden ser discretas o continuas. Las variables discretas
+adoptan sólo ciertos valores y existen vacíos entre ellos. Ejemplos de variables discretas son
+el número de camas en una casa (1, 2, 3, 4, etc.); el número de automóviles que en una hora
+usan la salida 25, carretera I-4, en Florida, cerca del Walt Disney World (326, 421, etc.), y el
+número de estudiantes en cada sección de un curso de estadística (25 en la sección A, 42 en
+la sección B y 18 en la sección C). Aquí se cuenta, por ejemplo, el número de automóviles que
+arriban a la salida 25, carretera I-4, y el número de estudiantes de estadística en cada sección.
+Observe que en una casa hay 3 o 4 camas, pero no 3.56. Por consiguiente, existe un vacío
+entre los valores posibles. Las variables discretas son el resultado de una relación numérica.
+OA5 Describir la diferencia
+entre una variable discreta y
+una variable continua.
+Las observaciones de una variable continua toman cualquier valor dentro de un intervalo específico. Ejemplos de variables continuas son la presión del aire en una llanta y el peso
+de un cargamento de tomates. Otros ejemplos son la cantidad de cereal con pasas que contiene una caja y la duración de los vuelos de Orlando a San Diego. El promedio de puntos al
+graduarse (PPG) constituye una variable continua. Podría expresar el PPG de determinado
+estudiante como 3.2576952. Se acostumbra redondear a 3 lugares decimales (3.258). Por lo
+general las variables continuas son el resultado de mediciones.
+OA6 Distinguir entre los
+niveles de medición de datos.
+1.6 Niveles de medición
+Los datos se clasifican por niveles de medición. El nivel de medición de los
+datos rige los cálculos que se llevan a cabo con el fin de resumir y presentar
+los datos. También determina las pruebas estadísticas que se deben realizar.
+Por ejemplo, en una bolsa de M&M hay lunetas de seis diferentes colores.
+Suponga que asigna el 1 al café, el 2 al amarillo, el 3 al azul, el 4 al naranja, el
+5 al verde y el 6 al rojo. Sume la cantidad de lunetas que hay en una bolsa, la
+divide entre el número de lunetas e informa que el color promedio es 3.56.
+¿Significa que el color promedio es azul o anaranjado? Desde luego que no.
+Otro ejemplo: en la pista de una escuela secundaria hay ocho competidores
+para la carrera de 400 metros. Para indicar el orden en que llegan a la meta

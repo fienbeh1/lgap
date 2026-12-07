@@ -1,0 +1,93 @@
+CAPÍTULO 4 Elasticidad
+Ingreso total y elasticidad
+El ingreso total producto de la venta de un bien es igual
+al precio del bien multiplicado por la cantidad vendida.
+Cuando un precio cambia, también lo hace el ingreso
+total. Sin embargo, una disminución en el precio no
+siempre da por resultado una disminución en el ingreso
+total. El cambio en el ingreso total depende de la
+elasticidad de la demanda de la siguiente manera:
+■Si la demanda es elástica, un recorte de 1 por ciento
+en el precio aumenta la cantidad vendida en más de
+1 por ciento, y el ingreso total aumenta.
+■Si la demanda es inelástica, un recorte de 1 por ciento en el precio aumenta la cantidad vendida en menos
+de 1 por ciento, y el ingreso total disminuye.
+■Si la demanda tiene elasticidad unitaria, un recorte
+de 1 por ciento en el precio aumenta la cantidad
+vendida en 1 por ciento; por lo tanto, el ingreso
+total no cambia.
+En la gráfica (a) de la figura 4.5, la demanda es elástica en el intervalo de precio de 25 a 12.50 dólares.
+En el intervalo de precio de 12.50 a 0 dólares, la demanda es inelástica. A un precio de 12.50 dólares,
+la demanda tiene elasticidad unitaria.
+La gráfica (b) de la figura 4.5 muestra el ingreso total.
+A un precio de 25 dólares, la cantidad vendida es igual
+a cero, así que el ingreso total también es cero. A un precio de cero, la cantidad demandada es de 50 pizzas por
+hora y el ingreso total es, una vez más, cero. Un recorte
+de precio en el intervalo elástico provoca un aumento
+en el ingreso total: el aumento porcentual en la cantidad
+demandada es mayor que la disminución porcentual en
+el precio. Un recorte de precio en el intervalo inelástico
+ocasiona una disminución en el ingreso total: el aumento
+porcentual en la cantidad demandada es menor que la
+disminución porcentual en el precio. Cuando la elasticidad es unitaria, el ingreso total se encuentra en su punto
+máximo.
+La figura 4.5 muestra cómo podemos usar esta relación
+entre elasticidad e ingreso total para calcular la elasticidad mediante la prueba del ingreso total. La prueba del
+ingreso total es un método para calcular la elasticidad
+precio de la demanda a partir del cambio en el ingreso
+total que resulta de un cambio en el precio, cuando todos
+los demás factores que influyen en la cantidad vendida
+permanecen constantes.
+■Si una disminución en el precio aumenta el ingreso
+total, la demanda es elástica.
+■Si una disminución en el precio disminuye el ingreso
+total, la demanda es inelástica.
+■Si una disminución en el precio mantiene el ingreso
+total constante, la demanda tiene elasticidad
+unitaria.
+FIGURA 4.5
+Elasticidad e ingreso total
+Precio (dólares por pizza)
+25.00
+Demanda
+elástica
+20.00
+Elasticidad
+unitaria
+15.00
+12.50
+10.00
+Demanda
+inelástica
+5.00
+Cantidad (pizzas por hora)
+(a) Demanda
+Ingreso total (dólares)
+350.00
+Ingreso total
+máximo
+312.50
+250.00
+200.00
+150.00
+Cuando la demanda es elástica,
+una disminución
+en el precio ocasiona un aumento
+en el ingreso
+total
+Cuando la demanda es inelástica,
+una disminución
+en el precio ocasiona una reducción en el ingreso
+total
+100.00
+50.00
+Cantidad (pizzas por hora)
+(b) Ingreso total
+Cuando la demanda es elástica (en el intervalo de precio de 25 a 12.50 dólares), una disminución en el precio
+(gráfica a) provoca un aumento en el ingreso total (gráfica b). Cuando la demanda es inelástica (en el intervalo
+de precio de 12.50 a 0 dólares), una disminución en el
+precio (gráfica a) ocasiona una reducción en el ingreso
+total (gráfica b). Cuando la demanda tiene elasticidad
+unitaria, es decir, a un precio de 12.50 dólares (gráfica a),
+el ingreso total está en su punto máximo (gráfica b).
+animación

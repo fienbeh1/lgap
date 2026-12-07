@@ -1,0 +1,84 @@
+Otra forma de obtener la tasa efectiva para el período de 9 meses es mediante el
+cálculo de la tasa de interés necesaria para que un capital de $85 000 se convierta en
+$97 188.15 en 9 meses, es decir,
+=
+−
+=
+−
+=
+=
+i
+F
+P
+P t
+( )( )
+97 188.15
+85 000
+(85 000)(1 período)
+0.14339
+14.339% en el período de 9 meses
+■
+Ejemplo 6.27
+La tasa de interés que cobra un banco en los préstamos personales es del 23% capitalizable cada quincena. Calcule la tasa efectiva y la tasa efectiva por período semestral.
+Solución
+La tasa efectiva es la tasa efectiva anual, la cual se obtiene mediante la ecuación (6.5):
+⎠
+⎟⎟
+−
+=
+i
+0.23
+25.72225% anual
+e
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+La tasa efectiva para el período semestral se obtiene mediante la ecuación (6.7),
+donde n  12, ya que en un semestre hay 12 períodos de capitalización.
+en el período semestral
+■
+⎠
+⎟⎟
+−
+=
+i
+0.23
+12.12593%
+ep
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Tema especial
+Costo anual total (cat)
+Cuando se pide un crédito, sea personal, hipotecario, revolvente (a través de una tarjeta de crédito, por ejemplo), etc., se cobra al deudor una tasa de interés pactada en
+el contrato (tasa nominal), que puede ser fija o variable. Además de la tasa de interés
+cobrada, normalmente se aplican otros cargos como son:
+r
+HBTUPTBENJOJTUSBUJWPT
+r
+r
+QSJNBTEFTFHVSPT
+r
+BWBMÙPTZ
+r
+PUSPTNÃT
+Estos cargos elevan el monto de la deuda y, por lo tanto, el costo financiero es en
+realidad mayor que la tasa de interés pactada.
+El costo anual total (cat) es un indicador, expresado en porcentaje anual, que incorpora todos los costos y gastos inherentes a un crédito y sirve para que el deudor
+conozca cuál es el costo real de un financiamiento. Por ejemplo, un banco cobra una
+tasa de interés fija del 14% en los créditos hipotecarios, pero al sumar los cobros por
+comisiones, seguros y otros, la tasa del 14% anual en realidad se convierte en un
+17.16% anual; éste es el costo anual total del crédito.
+Con el cat es posible comparar el costo financiero entre créditos, aunque sean de
+plazos distintos e incluso de productos diferentes. El cat tiene como objetivo poder
+comparar el costo de los créditos bajo condiciones similares a fin de poder tomar
+una decisión sobre el crédito más barato.
+El equivalente al cat utilizado en Estados Unidos es la
+annual percentage rate (apr).
+Interés compuesto e inflación

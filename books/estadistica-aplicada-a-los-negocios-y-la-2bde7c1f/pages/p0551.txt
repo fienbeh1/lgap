@@ -1,0 +1,56 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Distribución F
+gl = (3, 16)
+Región
+de rechazo
+(nivel .05)
+Región
+donde H0
+no se
+rechaza
+3.24
+Escala de F
+Al aplicar la prueba global, la regla de decisión es: no rechace la hipótesis nula de que
+todos los coeficientes de regresión son 0 si el valor calculado de F es menor que o igual
+que 3.24. Si el valor calculado de F es mayor que 3.24, se rechaza H0 y se acepta la hipótesis
+alternativa, H1.
+El valor calculado de F es 21.90, que se encuentra en la región de rechazo. Por lo tanto,
+se descarta la hipótesis nula de que todos los coeficientes de regresión múltiple son cero. Esto
+significa que algunas variables independientes (cantidad de aislamiento, etc.) tienen la capacidad de explicar la variación de la variable dependiente (costo de calefacción). Se esperaba
+esta decisión. Es lógico que la temperatura externa, la cantidad de aislamiento y la antigüedad del calentador tengan un gran peso sobre el costo de calefacción. La prueba global lo
+demuestra.
+La prueba de la hipótesis nula también puede basarse en un valor p, que se reporta en la
+captura de pantalla de todas las pruebas de hipótesis. En el caso del estadístico F, el valor p
+se define como la probabilidad de observar un valor F tan o más grande que el estadístico de
+prueba F, asumiendo que la hipótesis nula es verdadera. Si el valor p es menor que el nivel
+de significancia elegido, se decide rechazar la hipótesis nula. La tabla ANOVA muestra que el
+valor p del estadístico F es igual a 0.000. Es claramente menor que el nivel de significancia de
+0.05. Por lo tanto, se decide rechazar la hipótesis global nula y se concluye que cuando menos
+uno de los coeficientes de regresión no es igual a cero.
+La decisión es la misma que cuando se utilizó el método del valor crítico. La ventaja de
+usar el procedimiento del valor p es que éste nos da la “esencia” de la decisión. El valor p calculado es mucho menor que nuestro nivel de significancia (.000 versus .05). Rechazamos la
+hipótesis nula de que todos los coeficientes de regresión son 0 y, con base en el valor p, concluimos que hay pocas probabilidades de que esta hipótesis sea verdadera.
+Evaluación de los coeficientes de regresión individuales
+Hasta este punto, al menos uno, no necesariamente todos, los coeficientes de regresión no
+son iguales a cero, y por ende son útiles para realizar predicciones. El siguiente paso es probar las variables independientes de manera individual para determinar qué coeficientes de
+regresión pueden ser 0 y cuáles no.
+OA5 Realizar una prueba de
+hipótesis en cada uno de los
+coeficientes de regresión.
+¿Por qué es importante saber si algunas de las j son iguales a 0? Si una i puede ser
+igual a 0, implica que esta variable independiente en particular no tiene valor para explicar
+alguna variación del valor dependiente. Si hay coeficientes con respecto a los cuales H0 no se
+puede rechazar, quizá sea prudente eliminarlos de la ecuación de regresión.
+Ahora se realizan tres pruebas de hipótesis separadas: para la temperatura, el aislamiento y la antigüedad del calentador.
+Para la
+Para el
+Para la antigüedad
+temperatura:
+aislamiento:
+del calentador:
+H0: 3  0
+H0: 2  0
+H0: 1  0
+H1: 3  0
+H1: 2  0
+H1: 1  0

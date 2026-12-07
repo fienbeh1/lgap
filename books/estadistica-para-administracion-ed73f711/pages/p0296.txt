@@ -1,0 +1,35 @@
+Capítulo 7 Estadística inferencial
+Para la muestra 2:
+246.72 # m # 263.28
+Para la muestra 3:
+251.72 # m # 268.28
+Para la muestra 4:
+249.72 # m # 266.28
+Si se supone que la media de la población (m) es de $253.00 (cabe recordar que este es el parámetro
+desconocido de la población, por lo que en realidad no se le conoce). Por tanto, los intervalos
+quedarían distribuidos como se muestra en la figura 7.5.
+$253.00
+$231.72
+$248.28
+$246.72
+$263.28
+$251.72
+$268.28
+$249.72
+$266.28
+F
+Figura 7.5
+Como puede observarse, el intervalo de la primera muestra no incluye al parámetro poblacional
+(m); sin embargo, las muestras 2, 3 y 4 sí lo incluyen. Entonces, ¿cuál muestra debe seleccionarse
+para establecer el intervalo de gasto en fotocopias? En la práctica solo se obtiene una muestra y se
+desconoce la media poblacional (m). Por tanto, nunca se sabrá con seguridad si el intervalo especificado en la muestra seleccionada incluya el parámetro (m); en cambio, sí puede afirmarse que se
+tiene una confianza de 95% de que se seleccionó una muestra cuyo intervalo incluye a la media de
+la población.
+Una estimación de un intervalo de 95% de confianza (como el del ejemplo anterior) se debe
+interpretar de la manera siguiente: si se toman todas las muestras posibles del mismo tamaño (n)
+y se calculan sus medias muestrales, 95% de ellas incluyen la media poblacional (m) en algún punto del intervalo de confianza que ha sido calculado para cada una de estas muestras, y solo 5% de
+ellas no la incluyen.
+Cuanto mayor sea un intervalo de confianza, más confianza habrá de que el intervalo contenga realmente el valor del parámetro. Por otra parte, cuanto mayor sea el intervalo, menor será la
+información que se obtenga para ese mismo parámetro.
+Como la longitud del intervalo de confianza mide la precisión de la estimación, se observa que
+esta precisión es inversamente proporcional al nivel de confianza, es decir:

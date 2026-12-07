@@ -1,0 +1,92 @@
+Planifi cación del proyecto 145
+Se recomienda usar las cantidades en días en lugar de las fechas, como se muestra en la
+tabla 4.7:
+LF
+EF
+H
+Inicio
+Actividad A
+Actividad B
+Actividad C
+Actividad D
+Actividad E
+Fin
+Tabla 4.7 Actividades con LF, EF y H calculados
+ES:05/02/09 EF:06/02/09
+ES:06/02/09 EF:06/02/09
+Actividad A
+ES:29/01/09 EF:29/01/09
+ES:29/01/09 EF:02/02/09
+Inicio
+Actividad E
+cierre
+Dur. 3 días
+Dur. 0 días H: 0 días
+H: 2 días
+Dur. 2 días
+H: 0 días
+Dur. 0 días
+H: 0 días
+LS:29/01/09 LF:29/01/09
+LS:02/02/09 LF:04/02/09
+LS:05/02/09 LF:06/02/09
+LS:06/02/09 LF:06/02/09
+ES:29/01/09 EF:30/01/09
+ES:02/02/09 EF:03/02/09
+ES:04/02/09 EF:04/02/09
+Actividad D
+Actividad B
+Actividad C
+Dur. 1 días
+Dur. 2 días
+Dur. 2 días
+H: 0 días
+H: 0 días
+H: 0 días
+LS:29/01/09 LF:30/01/09
+LS:02/02/09 LF:03/02/09
+LS:04/02/09 LF:04/02/09
+Figura 4.16 Diagrama de red con holguras calculadas
+Paso 5. Determinar las actividades críticas. Una actividad crítica es aquella que, si se
+retrasa, provoca un rezago de igual magnitud en la terminación del proyecto.
+Una condición necesaria para que una actividad sea crítica es que tenga holgura igual
+a cero. En la siguiente fi gura aparecen las actividades críticas resaltadas en rojo.
+ES:05/02/09 EF:06/02/09
+ES:06/02/09 EF:06/02/09
+Actividad A
+ES:29/01/09 EF:29/01/09
+ES:29/01/09 EF:02/02/09
+Inicio
+Actividad E
+cierre
+Dur. 3 días
+Dur. 0 días H: 0 días
+H: 2 días
+Dur. 2 días
+H: 0 días
+Dur. 0 días
+H: 0 días
+LS:02/02/09 LF:04/02/09
+LS:05/02/09 LF:06/02/09
+LS:06/02/09 LF:06/02/09
+LS:29/01/09 LF:29/01/09
+ES:29/01/09 EF:30/01/09
+ES:02/02/09 EF:03/02/09
+ES:04/02/09 EF:04/02/09
+Actividad D
+Actividad B
+Actividad C
+Dur. 1 días
+Dur. 2 días
+Dur. 2 días
+H: 0 días
+H: 0 días
+H: 0 días
+LS:29/01/09 LF:30/01/09
+LS:02/02/09 LF:03/02/09
+LS:04/02/09 LF:04/02/09
+Figura 4.17 Diagrama de red con actividades críticas resaltadas en rojo
+Paso 6. Determinar las rutas críticas. Se denominan rutas críticas los caminos entre el
+inicio y el fi n del proyecto cuyas actividades son todas críticas. Puede haber más de una,
+pero al menos habrá una. En la siguiente fi gura se muestra la única ruta crítica de este
+proyecto resaltada con fl echas en rojo entre las actividades críticas.

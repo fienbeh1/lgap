@@ -1,0 +1,90 @@
+4.1 Introducción
+El tema de sucesiones y series tiene una gran aplicación en áreas como ciencias de la
+computación, ingeniería, física, economía y finanzas, entre otras. Asimismo, este tema
+es la base para deducir varias fórmulas utilizadas en matemáticas financieras.
+Una sucesión es un conjunto ordenado de objetos o números formados de acuerdo
+con una regla. Cada objeto o número de la sucesión recibe el nombre de término. El conjunto 8, 13, 18, 23, 28,. . . es una sucesión de números cuya regla es que cada término,
+después del primero, se obtiene sumando 5 al término anterior. El conjunto 4, 8, 16, 32,
+64,. . . es una sucesión cuya regla es que cada término, después del primero, se obtiene
+multiplicando por 2 el término anterior. ¿Puede el lector decir cuál es la regla utilizada
+para formar la sucesión 12, 25, 51, 103, 207,. . . y cuál sería el término que sigue?
+A las sucesiones también
+se les llama progresiones o
+secuencias, del latín sequenti, “las cosas que siguen”.
+Los tres puntos al final de las sucesiones anteriores, o elipsis, indican que las sucesiones son infinitas. Sin embargo, en muchas ocasiones es necesario trabajar con sucesiones
+finitas. El siguiente es un ejemplo de una sucesión finita formada por 6 términos:
+20, 22, 24, 26, 28, 30
+Si se representa con a1al primer término de una sucesión, con a2 al segundo término, con a3 al tercer término, y así sucesivamente, entonces se puede escribir la sucesión como:
+a
+a
+a
+a
+a
+,
+,
+,
+, … ,
+, …
+n
+El término an se llama término n-ésimo y se encuentra en la posición número n.
+Como a cada número natural n le corresponde un número an, una sucesión se define de la siguiente forma:
+Una sucesión es una función cuyo dominio es el conjunto de los números enteros
+positivos.
+A menudo las sucesiones se designan mediante una fórmula que da el valor de an,
+para cualquier número entero n. Así, la fórmula an  3n  2 define una sucesión cuyos
+primeros seis términos son:
+=
+−
+=
+a
+3(1)
+=
+−
+=
+a
+3(2)
+=
+−
+=
+a
+3(3)
+=
+−
+=
+a
+3(4)
+=
+−
+=
+a
+3(5)
+=
+−
+=
+a
+3(6)
+Entonces, la sucesión definida por la fórmula
+=
+−
+a
+n
+n
+, es 1, 4, 7, 10, 13, 16, …
+Si se desea calcular el vigésimo sexto término de esta sucesión, entonces se usa
+n  26 y se obtiene:
+=
+−
+=
+a
+3(26)
+Ejemplo 4.1
+Enumere los primeros cinco términos y el vigésimo término de la sucesión definida
+mediante la fórmula
+=
+−
+a
+n
+n
+.
+n
+Matemáticas financieras

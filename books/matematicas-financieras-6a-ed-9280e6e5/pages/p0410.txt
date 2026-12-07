@@ -1,0 +1,39 @@
+Ejercicios 9.1
+1. Calcule el monto y el valor presente de 15 pagos trimestrales vencidos
+de $20 000 cada uno si la tasa de interés es del 26.4143% capitalizable
+cada mes.
+2. ¿Cuál son el valor futuro y el valor presente de 36 pagos mensuales anticipados de $6500 si la tasa de interés es del 17.7291% anual capitalizable
+cada bimestre?
+3. Una compañía deposita $25 000 al final de cada mes en un fondo de
+amortización que gana un interés del 10.5% capitalizable cada bimestre.
+¿Cuánto habrá en el fondo al término de 2 años y 6 meses?
+4. Resuelva el problema anterior si la compañía, en lugar de depositar
+$25 000 cada mes, deposita $150 000 al inicio de cada semestre.
+5. David desea ahorrar $300 000 en 2 años. Si hace depósitos semanales en
+un fondo de ahorro que gana el 12.4% anual efectivo, ¿cuánto debe depositar al inicio de cada semana?
+6. Estela pidió un préstamo por $175 000 a cuatro años de plazo a la empresa
+donde trabaja, para comprar un automóvil de contado. Si la empresa le
+cobra una tasa de interés del 25.13% capitalizable cada mes y Estela va a
+pagar mediante descuentos quincenales vía nómina, ¿cuánto se le descontará cada quincena?
+7. El seguro anual para un automóvil se cotiza en $11 350 de contado. Se
+puede pagar mediante dos pagos semestrales anticipados a una tasa de
+interés del 21.421% capitalizable cada mes. Calcule el valor del pago semestral y el interés total pagado.
+8. Una tienda de artículos electrónicos ofrece una calculadora graficadora a
+crédito a 6 meses de plazo, pagando $243.70 cada quincena. Si la tasa de
+interés es del 30.1875% capitalizable cada bimestre, encuentre el precio
+de contado.
+9. El comprador de un terreno deberá pagar $25 000 de enganche y $3850
+al principio de cada mes, durante 8 años. Si la tasa de interés es del 23%
+anual capitalizable cada año, ¿cuál es el valor de contado del terreno?
+10. Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero
+otorga un crédito simple a un grupo de campesinos bajo la siguiente forma de pago: $150 000 trimestrales durante 5 años, debiéndose dar el primer pago dentro de 2 años. Encuentre el valor del préstamo si la tasa de
+interés es del 11.882% con capitalización mensual.
+11. Una tienda departamental ofrece su tradicional plan anual de “Compre
+ahora y empiece a pagar hasta dentro de 4 meses”. Un cliente compra
+un equipo de cine en casa, el cual pagará mediante 13 abonos mensuales.
+Si el precio de contado del equipo es de $8730 y si la tasa de interés que
+cobra la tienda es del 37.9402% efectivo, ¿cuál es el abono mensual? ¿Cuál
+es el interés total pagado por el uso del crédito?
+12. ¿Qué pago quincenal es equivalente a uno mensual de $300 si la tasa de
+interés es del 28% capitalizable cada mes?
+Otras anualidades

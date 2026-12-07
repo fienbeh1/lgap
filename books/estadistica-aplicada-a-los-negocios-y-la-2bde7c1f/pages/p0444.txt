@@ -1,0 +1,36 @@
+12.5 La prueba ANOVA
+VARIACIÓN DE TRATAMIENTO Suma de las diferencias entre la media de cada tratamiento y la
+media total o global elevadas al cuadrado.
+En el ejemplo, la variación debida a los tratamientos es la suma de las diferencias al cuadrado entre la media de cada empleado y la media global. Este término es 992. Para calcularlo, primero se encuentra la media de cada uno de los tres tratamientos. La media de Wolfe es
+56, determinada por (55  54  59  56)/4. Las otras medias son 70 y 48, respectivamente.
+La suma de los cuadrados debida a los tratamientos es:
+(56  58)2  (56  58)2  . . .  (48  58)2  4(56 58)2  4(70  58)2  4(48  58)2
+ 992
+Si existe una variación considerable entre las medias de los tratamientos, es lógico que este
+término sea grande. Si las medias son similares, este término será un valor bajo. El valor más
+bajo posible es cero. Esto ocurrirá cuando todas las medias de los tratamientos sean iguales.
+A la otra fuente de variación se le conoce como componente aleatoria, o componente de
+error.
+VARIACIÓN ALEATORIA Suma de las diferencias entre cada observación y su media de tratamiento elevadas al cuadrado.
+En el ejemplo, este término es la suma de las diferencias al cuadrado entre cada valor y la
+media de ese empleado en particular. La variación de error es 90.
+(55  56)2  (54  56)2  . . .  (48  48)2  90
+El estadístico de prueba, que es la razón de las dos estimaciones de la varianza poblacional, se determina a partir de la siguiente ecuación:
+Estimación de la varianza poblacional basada
+en las diferencias entre las medias muestrales
+F 
+Estimación de la varianza poblacional basada
+en la variación dentro de la muestra
+La primera estimación de la varianza poblacional parte de los tratamientos, es decir, de la
+diferencia entre las medias. Éste es 992/2. ¿Por qué se dividió entre 2? Recuerde del capítulo 3 que, para encontrar una varianza muestral [vea la fórmula (3-11)], se divide entre el número de observaciones menos uno. En este caso hay tres tratamientos, por lo que se divide entre
+2. La primera estimación de la varianza poblacional es 992/2.
+La estimación de la varianza dentro de los tratamientos es la variación aleatoria dividia
+entre el número total de observaciones menos el número de tratamiento. Es decir 90/(12 – 3).
+De aquí, la segunda estimación de la varianza poblacional es 90/9. En realidad es una generalización de la fórmula (11-5), en la cual se agruparon las varianzas muestrales de dos poblaciones.
+El paso final es tomar la razón de estas dos estimaciones.
+F  9922
+909  49.6
+Como esta razón es muy distinta a 1, se concluye que las medias de los tratamientos no son
+iguales. Hay una diferencia entre los números medios de clientes atendidos por cada uno de
+los tres empleados.
+A continuación se presenta otro ejemplo, el cual trata de muestras de tamaños diferentes.

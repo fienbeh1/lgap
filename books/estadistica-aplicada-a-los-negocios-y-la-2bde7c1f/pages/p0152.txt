@@ -1,0 +1,35 @@
+4.6 Descripción de la relación entre dos variables
+Si se organiza la información en una tabla de contingencia, es posible comparar la ganancia de las cuatro distribuidoras. Se observa lo siguiente:
+• De la columna Total a la derecha, 90 de los 180 autos vendidos dieron una ganancia por
+encima de la mediana, y la otra mitad, por debajo. Esto era lo esperado, dada la definición
+de mediana.
+• En el caso de la distribuidora Kane, 25 de los 52 vehículos, o 48%, fueron vendidos con
+una ganancia mayor a la mediana.
+• El porcentaje de ganancias por encima de la mediana de las otras concesionarias es 50%
+en el caso de Olean, 42% en el de Sheffield y 60% en el de Tionesta.
+Volveremos al estudio de las tablas de contingencia en el capítulo 5 cuando veamos la
+probabilidad, y en el capítulo 17 cuando estudiemos los métodos no paramétricos de análisis.
+Autoevaluación 4-5
+El grupo de rock Blue String Beans está de gira por Estados Unidos. El siguiente diagrama muestra
+la relación entre el cupo para el concierto y el ingreso en miles de dólares en una muestra de conciertos.
+Cantidad (miles de dólares)
+5 800
+6 300
+6 800
+Cupo
+7 300
+a)
+¿Qué nombre recibe el diagrama?
+b)
+¿Cuántos conciertos se estudiaron?
+c)
+Calcule los ingresos de un concierto con lleno total.
+d)
+¿Cómo caracterizaría la relación entre ingresos y cupo? ¿Es fuerte o débil, directa o inversa?
+Ejercicios
+23. Elabore el diagrama de dispersión de los siguientes datos tomados de una muestra. ¿Cómo
+describiría la relación entre los valores?
+Valor X
+Valor Y
+Valor X
+Valor Y

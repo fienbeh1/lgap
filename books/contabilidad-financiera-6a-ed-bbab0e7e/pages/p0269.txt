@@ -1,0 +1,61 @@
+Capítulo 7 Efectivo e inversiones temporales
+Compañía Eme = 218 750 + comisión = 219 406.25
+Precio de compra por acción = 219 406.25/ 2 500 acciones = 87.76
+Compañía Sigma = 437 500 + comisión = 438 812.50
+Precio de compra por acción = 438 812.50/ 3 500 acciones = 125.38
+Por lo tanto, los intereses ganados en cada una de las acciones son:
+(Precio de venta – Precio de compra) × Número de acciones = Intereses ganados
+Compañía Beta
+(174.475 – 150.45) × 1 500
+$36 037.50
+Compañía Eme
+(91.724 – 87.76) × 1 800
+7 135.20
+Compañía Sigma
+(129.61 – 125.38) × 2 000
+8 460.00
+$51 632.70
+El asiento de diario correspondiente al retiro de la inversión (venta de acciones) es:
+Bancos
+$686 035.70
+Inversiones temporales
+$634 403.00
+Ingresos por intereses
+51 632.70
+Instrumentos gubernamentales
+Los gobiernos de los países generalmente emiten instrumentos de inversión para fi nanciar sus operaciones. Dichos instrumentos gubernamentales se caracterizan por ser seguros y libres de riesgo, ya que
+el pago de su valor nominal está garantizado por el gobierno federal. Asimismo, la mayoría de estos
+instrumentos es de fácil convertibilidad al efectivo.
+En Estados Unidos de América, dichos instrumentos se conocen como Treasury
+Bills (T-Bills); el monto mínimo de inversión son 1 000 dólares y sus múltiplos, además
+de que existen diferentes plazos. En el caso de México se conocen como Certifi cados
+de la Federación (Cetes) . Su valor nominal es de $10 y se negocian con base en una
+tasa de descuento, es decir, al valor nominal se le aplica un porcentaje que debe ser disminuido del valor nominal para conocer su precio de compra. La tasa de descuento la
+fi ja el mercado en relación con el rendimiento y la oferta y demanda existentes.
+Treasury Bills (T-Bills)
+Instrumentos de inversión que emite
+Estados Unidos para financiar sus
+operaciones cuyo monto de inversión es
+de 1 000 dólares.
+Por ejemplo, en una inversión en instrumentos gubernamentales X, cuyo valor
+nominal es de $10, a una tasa de descuento de 7.97% y cuyo plazo de vencimiento es
+de 28 días, su precio de compra se obtendría de la siguiente manera:
+Certificados de la Federación
+(Cetes)
+Instrumentos de inversión que emite
+México para financiar sus operaciones
+cuyo valor nominal es de $10.
+Precio de compra = Valor nominal –
+(Valor nominal × Tasa de descuento × Tiempo/360)
+Sustituyendo:
+Pc = 10.00 – (10.00 × 0.0797 × 28/360)
+Pc = 9.9380 pesos.
+Registro de inversiones en instrumentos
+gubernamentales
+El 29 de abril de 2014, el licenciado Jorge Arteaga decide invertir los excedentes temporales de efectivo
+de la empresa América Central, S. A., en instrumentos gubernamentales, ya que la compañía no requiere de ese dinero durante el próximo mes. La mejor opción de inversión a corto plazo en ese momento
+es el instrumento Y a 91 días con una tasa de descuento de 8.35% anual. La casa de bolsa cobra una comisión de 0.4% sobre el valor de la inversión. El efectivo disponible para la inversión es de $1 000 000.
+• Cálculo de la inversión:
+Pc = $10.00 – ($10.00 × 0.0835 × 91/360)
+Pc = 9.7889 pesos.
+• Costo de la inversión = $9.7889 × 1.004 = $9.8280 (valor unitario).

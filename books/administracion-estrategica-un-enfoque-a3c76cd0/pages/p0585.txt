@@ -1,0 +1,53 @@
+caso
+SGI frente a Dell: la competencia en
+la industria de los servidores y de la
+computación en nube
+El entorno de la industria
+de los servidores
+SGI, o Silicon Graphics International, fue resultado de la
+fusión de Rackable Systems y Silicon Graphics en mayo
+de 2009. Aunque Silicon Graphics es la empresa con
+la historia más larga y famosa (alguna vez fue líder de la
+industria de las soluciones gráicas y de supercómputo,
+y en su punto álgido alcanzó un valor de $7 000 millones), en la última década, perdió ventaja competitiva
+a manos de otras empresas de alta tecnología, como
+Hewlett-Packard (HP), Nvidia, Dell y Sun Mycrosystems. La empresa fue obligada a declararse en quiebra
+y a acogerse a la protección del Capítulo 11 en 2009.
+En marzo de 2009, el presidente ejecutivo (CEO) de
+Rackable Systems, Mark Barrenechea decidió comprar
+Silicon Graphics por $45 millones, y los directivos de
+ambas empresas estaban trabajando para combinar
+sus competencias tecnológicas para fortalecer el nuevo
+modelo de negocio de SGI. Barrenechea, ahora CEO de
+SGI, espera que los activos y las competencias de Silicon Graphics puedan ayudar a la nueva empresa a lidiar
+mejor con el entorno industrial de intensa competencia
+que surgió después de que Dell decidiera orientarse al
+mismo segmento de mercado que Rackable Systems.
+Ambas empresas están competiendo por vender servidores poderosos a las empresas de internet, en particular
+a aquellas que están desarrollando capacidades en computación en nube. En mayo de 2009, la tarea estratégica
+que enfrenta Barrenechea consistía en cómo emplear los
+activos globales de SGI a in de posicionar mejor a la
+empresa para la próxima batalla contra Dell, así como
+contra HP, IBM y Sun.
+Los servidores están diseñados para realizar operaciones
+computacionales potentes y ricas en información que en
+el pasado se podrían ejecutar sólo en costosas computadoras mainframe. Los servidores también están diseñados para vincular las computadoras personales (PC) de
+escritorio y laptop, de manera que todos los empleados
+de la empresa puedan tener acceso a la poderosa capacidad de cómputo y las aplicaciones de software para
+obtener información histórica y en tiempo real acerca
+de los acontecimientos actuales. A inales de la década de
+los noventa, el poder de los servidores aumentó en gran
+medida conforme Intel y AMD desarrollaban microprocesadores (chips) cada vez más avanzados, que ofrecían
+una creciente capacidad de cómputo, tendencia que ha
+continuado. Básicamente, un servidor es una PC con
+esteroides. Tan sólo las PC que se venden en la actualidad son mucho más poderosas que las que se vendían
+hace dos o tres años, así que los servidores de la actualidad suelen contener microprocesadores de Intel o AMD
+y otros componentes como poderosas unidades gráicas
+(GPU) de Nvidia, enormes dispositivos de almacenamiento de Samsung o EMC, y poderosos chips para la
+creación de redes de Cisco Systems. Todos estos componentes están vinculados por alguna marca de software
+que les permite trabajar en conjunto de manera fácil,
+para que puedan realizar la aplicación de cómputo especíica para la que fueron diseñados. Hoy, los servidores
+Copyright © 2009 por Gareth R. Jones. Todos los derechos reservados, no copiarse, reproducirse o distribuirse por ningún medio físico o mecánico, sin la autorización del autor.
+Para conocer los resultados inancieros más recientes de la empresa que se analiza en este caso, vaya a http://inance.yahoo.com, teclee ahí la
+abreviatura del ticker y descargue el último estado inanciero de la empresa desde su página principal.
+C105

@@ -1,0 +1,81 @@
+El 26 de noviembre del 2010 el gobierno federal anunció el programa Cetes Directo,
+el cual consiste en la posibilidad de invertir en instrumentos financieros gubernamentales de manera directa, a partir de un mínimo de $100 y sin pago de comisiones. Entre los instrumentos para invertir se encuentran, entre otros, cetes, bonos,
+bondes y udibonos. Para invertir en cetes Directo es necesario registrar una cuenta
+en la página http://www.cetesdirecto.com/servlet/cetes/inicio, o bien, acudir a una
+sucursal del Banco del Ahorro Nacional y Servicios Financieros (Bansefi).
+)BZUSFTDÃMDVMPTCÃTJDPTRVFTFMMFWBOBDBCPDPOMPTDFUFT
+r DÃMDVMPEFMQSFDJPEFDPNQSBEFVODFUF
+r DÃMDVMPEFMBUBTBEFSFOEJNJFOUPZ
+r DÃMDVMPEFMQSFDJPEFVODFUFDPOWFOUBBOUFTEFTVWFODJNJFOUP
+Ejemplo 1
+Se desea saber cuál es el precio de un cete de la emisión BI150702, realizada el jueves 4 de junio del 2015 y con fecha de vencimiento jueves 2 de julio del 2015. Vea la
+figura 5.10.
+La figura 5.10 muestra que el plazo es de 28 días y la tasa de descuento es del
+2.96% anual. Por lo tanto,
+⎠
+⎟⎟
+=
+(10)
+0.0296
+(28)
+$0.023022
+⎞
+Descuento =
+⎛
+⎝
+⎜⎜
+Precio del cete = Valor nominal – Descuento = 10 – 0.023022 = $9.976978
+Al comprar un cete de esta emisión específica, el precio que se paga por el certificado es de $9.976978. Si el comprador mantiene en su poder el certificado hasta la
+fecha de su vencimiento, recibirá $10 por él. Otra forma de obtener el precio del cete
+es por medio de la ecuación (5.6):
+⎠
+⎟⎟
+⎡
+⎤
+=
+10 1
+0.0296
+(28)
+$9.976978
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+Precio del cete =
+−
+Si se compran, por ejemplo, 80 000 cetes de esta emisión, se tendrá que pagar un
+total de
+(80 000) (9.976978) = 798 158.24
+y al cabo de 28 días el inversionista cobrará
+(80 000) (10) = $800 000
+La diferencia entre la cantidad cobrada al vencimiento y el precio de compra es
+la ganancia de capital.
+Ganancia de capital = 800 000 – 798 158.24 = $1841.76
+La tasa de rendimiento se obtiene por medio de las ecuaciones (5.7) o (5.8).
+Usando la ecuación (5.7), se tiene:
+=
+−
+=
+r
+9.976978
+(9.976978)(28)(100)(360)
+2.97% anual
+El lector puede verificar en el aviso de colocación que, efectivamente, la tasa de
+rendimiento es del 2.97% anual.
+■
+Por costumbre, en todos los
+cálculos de cetes se considera el año comercial. Sin
+embargo, el año en realidad
+consta de 365 días y, puesto
+que los cetes se negocian
+día a día, para obtener el
+rendimiento real éste debe
+obtenerse sobre el número
+real de días en el año.
+En algunas ocasiones el inversionista vende sus cetes antes de la fecha de vencimiento. Cuando esto sucede se utiliza una tasa de descuento que puede ser igual,
+menor o mayor a la tasa de descuento original. Si la tasa de descuento es igual a la
+Matemáticas financieras

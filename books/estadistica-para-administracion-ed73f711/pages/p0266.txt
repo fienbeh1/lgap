@@ -1,0 +1,126 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+A continuación, elabore la representación gráfica de la distribución de frecuencias de las medias
+muestrales, que se muestra en la figura 6.7.
+Frecuencia relativa
+Medias muestrales
+F
+Figura 6.7 Distribución de frecuencias de las medias muestrales.
+La media de la distribución muestral de medias se obtiene de la siguiente expresión:
+n
+m 5
+5∑
+( )
+( )
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+E x
+x P x
+x
+i
+i
+i
+d) La desviación estándar de la distribución muestral de medias es:
+5∑
+μ
+(
+)
+( )
+(
+)
+( )
+( )
+( )
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+⎦⎥
+2.5
+n
+x P x
+x
+i
+i
+x
+i
+s 5
+⎤
+⎣⎢
+s 5
+s 5
+∴
+2.5
+2.5
+2.336
+x
+x
+De lo anterior se deduce que la relación entre la desviación estándar poblacional y la desviación
+estándar muestral puede expresarse de la siguiente manera:
+n
+x
+s 5 s 5
+2.236
+1.5811
+Como cualquier variable aleatoria, la distribución muestral de medias tiene una media o valor
+esperado, una varianza y una desviación estándar.
+Después de realizar el ejercicio anterior puede afirmarse que el teorema central del límite proporciona información referente a las tres características de la distribución muestral de x. Si se extraen
+de la población todas las posibles muestras del mismo tamaño y se calcula su estadístico, se observará que:
+a) La media poblacional es igual a la media de las medias muestrales.
+mx 5 mx
+b) El error típico de x es igual a la relación entre la desviación estándar poblacional y la raíz
+cuadrada de n:
+s 5 s
+x
+n
+x

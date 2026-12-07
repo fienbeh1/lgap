@@ -1,0 +1,100 @@
+Por lo tanto,
+=
+−
++
+⎡
+⎤
+−
+P
+10 000
+(1
+0.035)
+0.035
+10 000
+0.5767059117
+0.035
+⎤
+=
+−
+⎡
+⎢⎢⎢
+⎥⎥⎥
+⎦
+⎥⎥
+⎣
+⎢⎢
+⎣
+⎦
+P
+$120 941.17
+El valor presente de la anualidad es $120 941.17, lo cual significa que al depositar
+esta cantidad de dinero en este momento se tendrá un monto, al final de 4 años, igual
+al que se obtendrá depositando $10 000 cada trimestre durante 4 años, a la tasa de
+interés del 14% capitalizable cada trimestre en ambos casos. La otra interpretación
+es esta: si se depositan $120 941.17 a una tasa de interés del 14% capitalizable cada
+trimestre, entonces se pueden retirar $10 000 cada trimestre durante 4 años.
+■
+Ejemplo 7.6
+Raquel desea jubilarse en este año y cree que una mensualidad de $18 000 durante
+los siguientes 20 años será suficiente para vivir bien.1 ¿Cuánto dinero debe tener en su
+fondo de retiro para poder retirar la cantidad deseada, sabiendo que éste le paga un
+9.5% anual capitalizable cada mes?
+Solución
+A
+18 000
+i
+9.5% anual
+9.5
+12 % mensual
+n
+240 meses
+−
+⎡
+⎤
+−
++
+⎛
+⎞
+0.095
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+=
+−
+⎡
+⎤
+18 000
+0.1506917942
+0.00791666666
+$1 931 058.66
+⎣
+⎢⎢
+⎦
+⎥⎥=
+P
+18 000
+=
+⎞
+⎛
+0.095
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+Los $1 931 058.66 depositados hoy al 9.5% capitalizable cada mes producirán 240 pagos mensuales de $18 000 cada uno. La diferencia entre la cantidad total recibida a lo
+largo de los 20 años y el valor presente es el interés compuesto ganado.
+Interés compuesto ganado  (18 000) (240)  1 931 058.66  4 320 000  1 931 058.66
+Interés compuesto ganado  $2 388 941.34
+■
+Ejemplo 7.7
+En una agencia automotriz se ofreció a un cliente un coche nuevo mediante un pago
+inicial o enganche de $79 500 y 96 pagos quincenales de $3192.62 cada uno. Si se carga una tasa de interés del 13% capitalizable quincenalmente, diga cuál es el valor de
+contado del automóvil.
+Podemos suponer que 20 años es su esperanza de vida. Además, no se está tomando en cuenta
+la inflación, ya que los $18 000 serían a pesos constantes.
+Anualidades vencidas, anticipadas y diferidas

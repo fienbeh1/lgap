@@ -1,0 +1,48 @@
+12.3 Comparación de dos varianzas poblacionales
+1 y s2
+2 son las varianzas muestrales respectivas. Si la hipótesis nula es verdadera, el estadístico de prueba sigue la distribución F con n1 – 1 y n2 – 1 grados de libertad. A fin
+de reducir el tamaño de la tabla de valores críticos, la varianza más grande de la muestra se
+coloca en el numerador; de aquí, la razón F que se indica en la tabla siempre es mayor que
+1.00. Así, el valor crítico de la cola derecha es el único que se requiere. El valor crítico de F de
+una prueba de dos colas se determina dividiendo el nivel de significancia entre dos
+y después se consultan los grados de libertad apropiados en el apéndice B.4. Un ejemplo servirá
+de ilustración.
+Los términos s2
+(2)
+Ejemplo
+Lammers Limos ofrece servicio de transporte en
+limusina del ayuntamiento de Toledo, Ohio, al
+aeropuerto metropolitano de Detroit. Sean Lammers, presidente de la compañía, considera dos
+rutas. Una por la carretera 25 y la otra por la autopista I-75. Lammers desea estudiar el tiempo que
+tardaría en conducir al aeropuerto por cada una
+de las rutas y luego comparar los resultados.
+Recopiló los siguientes datos muestrales, reportados en minutos. Usando el nivel de significancia
+de 0.10, ¿hay alguna diferencia entre las variaciones de los tiempos de manejo por las dos rutas?
+Carretera 25
+Autopista 1-75
+Solución
+Los tiempos de manejo medios por las dos rutas son casi iguales. El tiempo medio es de 58.29
+minutos por la carretera 25 y de 59.0 minutos por la autopista I-75. Sin embargo, al evaluar los
+tiempos de recorrido, Lammers también está interesado en la variación de ellos. El primer paso
+es calcular las dos varianzas muestrales. Se empleará la fórmula (3-11) para determinar la desviación estándar de cada muestra; para obtener la varianza muestral se eleva al cuadrado la
+desviación estándar.
+ 58.29 s  B
+n  1
+ B
+Carretera 25
+X  ©X
+©(X  X )2
+n  408
+485.43
+7  1  8.9947
+ 59.00 s  B
+n  1
+ B
+Autopista I-75
+X  ©X
+©(X  X)2
+n  472
+8  1  4.3753
+Según la medición de la desviación estándar, hay más variación en la carretera 25 que en la
+autopista I-75. Esto coincide con su conocimiento de las dos rutas; la ruta por la carretera 25
+tiene más semáforos, en tanto que la autopista I-75 es de acceso limitado. Sin embargo, la ruta

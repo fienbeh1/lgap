@@ -1,0 +1,321 @@
+Capítulo 2
+Estadística descriptiva
+Parte 2
+37.
+=)G
+Agrupados por frecuencia - Microsoft Excel
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+□ ×
+Calibri
+A
+=
+=
+Ajustar texto
+General
+∑ Autosuma
+a
+Rellenar
+Pegar
+NK
+s
+国
+Combinar y centrar
+$ % 000
+condicional como tabla celda
+Formato
+Darformato Estilos de
+Insertar Ellminar Formato
+2Borrar
+y filtrar seleccionar
+Jrdanar
+Buscar y
+Portapap.
+Fuente
+Alineación
+Número
+Estilos
+Celdas
+Modificar
+L30
+fx
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+7.00
+392.00
+56.00
+2744.00
+19208.00
+16.00%
+11 12 3 14 1.5 15 1 18 19 20 1 2 23 24 5 26 27 2 29 30 31
+12.00
+864.00
+72.00
+10368.00
+124416.00
+12.00%
+17.00
+1156.00
+68.00
+19652.00
+334084.00
+8.00%
+Suma
+5550.00
+432.00
+-20550.00
+1487850.00
+100.00%
+Medidas de tendencia central
+Medidas de DISPERSION
+Medidas de FORMA
+Media Aritmética
+78.00
+s²=
+111.00
+CS=
+-0.35
+Mediana
+80.00
+S=
+10.54
+CC=
+2.42
+PLATOCURTICA (< 3)
+Moda
+80.00
+DAP =
+8.64
+Rango =
+40.00
+Cuartil 1
+posición
+Q1 =
+12.5
+CV=
+13.51%
+Cuartil 2
+posición
+Q2 =
+Cuartil 3
+posición
+=ε0
+37.5
+I4
+Gráfico1
+EJERCICIO 1
+EJERCICIO 2
+EJERCICIO 3
+EJERCICI0 4
+日4
+II
+D
+isto
+100%
++
+à
+e
+W
+图
+P
+09:56 a. m.
+08/02/2016
+38.
+X
+=)G
+Agrupados por frecuencia - Microsoft Excel
+X
+Archivo
+Inicio
+Insertar
+Diseño de página
+Fórmulas
+Datos
+Revisar
+Vista
+a
+口
+Calibri
+A
+=
+=
+Ajustar texto
+General
+∑ Autosuma
+a
+Rellenar
+Pegar
+NK
+s
+田
+A
+m Ⅲ Ⅲ
+Combinar y centrar
+$ % 000
+condicional como tabla celda
+Formato
+Darformato Estilos de
+Insertar Ellminar Formato
+2Borrar
+y filtrar seleccionar
+Ordenar
+Buscary
+Portapap.
+Fuente
+Alineación
+Número
+Estilos
+Celdas
+Modificar
+B24
+fx
+B
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+2.0
+-0.98
+-1.965
+1.93
+1.97
+-1.90
+1.86
+5.00%
+2.3
+6.9
+-0.68
+-2.0475
+1.40
+2.05
+-0.95
+0.65
+7.50%
+2.6
+18.2
+-0.38
+-2.6775
+1.02
+2.68
+-0.39
+0.15
+17.50%
+2.9
+31.9
+-0.08
+-0.9075
+0.07
+0.91
+-0.01
+0.00
+27.50%
+3.2
+22.4
+0.22
+1.5225
+0.33
+1.52
+0.07
+0.02
+17.50%
+3.5
+24.5
+0.52
+3.6225
+1.87
+3.62
+0.97
+0.50
+17.50%
+3.8
+11.4
+0.82
+2.4525
+2.00
+2.45
+1.64
+1.34
+7.50%
+Suma
+-0.58
+0.00
+8.64
+15.20
+-0.57
+4.52
+100.00%
+Medidas de tendencia central
+Medidas de dispersión
+Medidas de FORMA
+Media Aritmética
+2.98
+5²=
+0.22
+CS = -0.14
+Asimetria Negativa
+Mediana
+2.90
+S=
+0.46
+CC = 2.42
+Platocurtica (<3)
+Moda
+2.90
+DAP =
+0.38
+Medidas de POSICIÓN
+Rango =
+1.80
+Cuartil 1
+2.6
+posición
+Q1 = 10
+CV =
+15.58%
+Cuartil 2
+2.9
+posición
+Q2 = 20
+Cuartil 3
+3.35
+posición
+Q3 = 30
+Gráfico1
+EJERCICIO 1
+EJERCICIO 2
+EJERCIC10 3
+EJERCICI0 4
+III
+isto
+130%
++
+e
+W
+P
+08/02/2016
+10:10 a. m.

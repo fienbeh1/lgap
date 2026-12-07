@@ -1,0 +1,82 @@
+De acuerdo al resultado anterior, ¡Tomás no volverá a trabajar nunca más!
+Si Tomás retira justamente $60 004.38 cada mes, el capital inicial permanece
+constante todo el tiempo. Si desea agotar el dinero, deberá retirar más de $60 004.38
+mensuales.
+■
+Ejemplo 7.15
+La camioneta modelo Dolby, de la compañía Laser Motors, tiene un precio de contado de
+$380 000. La agencia automotriz la vende a crédito mediante un pago inicial de $114 000 y
+el resto ($266 000) a 48 mensualidades de $7 538.50 cada una. Obtenga la tasa nominal
+de interés que está cobrando la agencia automotriz. Asimismo, obtenga el interés total
+que pagaría una persona que compre la camioneta a crédito.
+Solución
+El despeje de la tasa de interés de las ecuaciones (7.1) y (7.2) es imposible. La única forma de resolver un problema donde se pide calcular la tasa de interés de una anualidad
+es mediante el procedimiento conocido como prueba y error. Si se utiliza tecnología,
+por ejemplo una calculadora graficadora, una calculadora financiera o una hoja de
+cálculo como Excel, el problema se puede resolver fácilmente.
+El método de prueba y error consiste en probar valores relativamente arbitrarios de i
+en la fórmula correspondiente, bien sea la del monto o la del valor presente, hasta que
+se llegue a un valor aceptable para i. En este ejemplo se utiliza el método de prueba y
+error en la ecuación (7.2), ya que se trata de un problema cuyo valor presente se conoce.
+Los datos son:
+P  $266 000
+A  $7538.50
+n  48 meses
+Sustituyendo los datos en la fórmula (7.2) se tiene:
+=
+−
++
+⎡
+⎤
+−
+i
+i
+266 000
+7538.50
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+Al pasar 7538.50 al lado izquierdo de la igualdad y dividiendo, se tiene:
+i
+i
+35.28553426
+(1
+)
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+Ahora se propone un valor para i y con este valor se evalúa el lado derecho de la
+igualdad anterior. Si el resultado es igual al valor del lado izquierdo, el valor propuesto
+es el correcto, pero si el resultado no es igual al del lado izquierdo, entonces se deberá
+proponer otro valor para i, y así sucesivamente hasta que se tenga la igualdad.
+Suponga, para empezar, una tasa del 2% mensual:
+?
+=
+−
++
+⎡
+⎤
+35.28553426
+(1
+0.02)
+0.02
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+El signo de interrogación encima de la igualdad indica que no sabemos si estas cantidades son realmente iguales. Al resolver la expresión del lado derecho se tiene que:
+z
+35.28553426
+30.67311957
+Matemáticas financieras

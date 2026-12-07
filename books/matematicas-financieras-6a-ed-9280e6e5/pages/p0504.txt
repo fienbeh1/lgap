@@ -1,0 +1,65 @@
+La ecuación (11.8) es válida para un valor de desecho mayor que cero. Si en un caso
+dado el valor de desecho fuera cero, es necesario suponer un valor arbitrario de desecho; por ejemplo, se supone que el valor de desecho es de $1.00.
+■
+Ejemplo 11.12
+Verifique, usando las ecuaciones (11.7) y (11.8), para el ejemplo anterior, el valor en
+libros al término del tercer año y el valor de salvamento.
+Solución
+Por medio de la ecuación (11.7) se puede obtener el valor en libros al cabo de 3 años.
+(
+)
+=
+−
+=
+V
+60 000 1
+0.35
+16 477.50
+dólares
+El valor de salvamento se obtiene usando la ecuación (11.8).
+(
+)
+=
+−
+=
+S
+60 000 1
+0.35
+6961.74
+dólares
+■
+Ejemplo 11.13
+Una empresa compra un autobús para el transporte de su personal en $975 000. La
+vida útil del autobús es de 8 años y su valor de desecho será de $120 000. Calcule la
+tasa de depreciación que debe aplicarse para depreciar el activo por el método del
+porcentaje fijo.
+Solución
+Mediante la ecuación (11.8), se tiene que:
+(
+)
+=
+−d
+120 000
+975 000 1
+Por lo tanto,
+(
+)
+=
+−d
+120 000
+975 000
+Esto es,
+=
+−d
+120 000
+975 000
+Entonces,
+=
+−
+d
+120 000
+975 000
+d
+23.0388% anual
+■
+Depreciación

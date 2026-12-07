@@ -1,0 +1,56 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Con un nivel de significancia de 0.05, ¿es razonable concluir que los índices de recuperación son
+de 4.50%?
+45. Muchos supermercados y grandes tiendas de menudeo, como Wal-Mart y K-Mart, instalaron sistemas de autopago con el fin de que los clientes registren sus artículos y los paguen. ¿Les gusta
+este servicio a los clientes? ¿Con qué frecuencia lo utilizan? En seguida aparece la cantidad de
+clientes que utilizan el servicio en una muestra de 15 días en la tienda Wal-Mart en la carretera 544
+en Surfside, Carolina del Sur.
+¿Es razonable concluir que la cantidad media de clientes que utiliza el sistema de autopago supera los 100 diarios? Utilice el nivel de significancia 0.05.
+46. En un año reciente, la tarifa media para viajar en avión de Charlotte, Carolina del Norte, a Seattle,
+Washington, con un boleto de descuento fue de $267. El mes pasado, una muestra aleatoria de
+tarifas de descuento para viajes redondos en esta ruta arrojó los siguientes datos:
+$321
+$286
+$290
+$330
+$310
+$250
+$270
+$280
+$299
+$265
+$291
+$275
+$281
+A un nivel de significancia 0.01 ¿Puede concluir que la tarifa media se incrementó? ¿Cuál es el
+valor p?
+47. El editor de Celebrity Living afirma que las ventas medias de revistas de personalidad en las que
+aparecen personajes como Angelina Jolie o Paris Hilton venden 1.5 millones de ejemplares a la
+semana. Una muestra de 10 títulos comparables arroja ventas medias semanales de la semana
+pasada de 1.3 millones de ejemplares, con una desviación estándar de 0.9. ¿Estos datos contradicen lo que afirma el editor? Utilice un nivel de significancia 0.01.
+48. Un informe de Naciones Unidas muestra que el ingreso medio familiar de inmigrantes mexicanos
+en Estados Unidos es de $27 000 al año. Una evaluación del FLOC (Farm Labor Organizing
+Committee) de 25 familias mexicanas reveló una media de $30 000, con una desviación estándar
+de $10 000. ¿Esta información discrepa con el informe de Naciones Unidas? Aplique un nivel de
+significancia 0.01.
+49. En la mayoría de los deportes se acostumbra lanzar una moneda para decidir qué equipo obtiene
+la pelota primero. Esto requiere de poco esfuerzo y se cree que concede la misma oportunidad a
+ambos equipos. En los juegos del Súper Tazón 43, la National Football Conference ha ganado
+estos “volados” 29 veces, mientras que la American Football Conference sólo ha ganado 14 veces.
+Utilice el procedimiento de cinco pasos de prueba de la hipótesis y un nivel de significancia de
+0.01 para probar si estos datos sugieren que es justo lanzar la moneda.
+a) ¿Por qué es posible emplear z como el estadístico de prueba?
+b) Establezca las hipótesis nula y alternativa.
+c) Elabore un diagrama de la regla de decisión.
+e) ¿Cuál es el valor p y qué es lo que implica?
+50. De acuerdo con un estudio de la American Pet Food Dealers Association, 63% de las familias estadounidenses tiene mascotas. Se prepara un informe para una editorial del San Francisco Chronicle. Como parte del editorial, una muestra aleatoria de 300 familias mostró que poseía mascotas.
+¿Estos datos contradicen los de la Pet Food Dealers Association? Aplique un nivel de significancia 0.05.
+51. Tina Dennis es contralora de Meek Industries y cree que el problema actual de flujo de efectivo en
+Meek es consecuencia de la tardanza en el cobro de cuentas. Dennis cree que la liquidación de
+más de 60% de las cuentas tarda más de tres meses. Una muestra aleatoria de 200 cuentas reveló que 140 tenían más de tres meses de antigüedad. Con un nivel de significancia de 0.01 ¿puede
+concluir que más de 60% de las cuentas permanece sin cobrarse tres meses?
+52. La política de la Suburban Transit Authority consiste en añadir una ruta de autobús en caso de que
+más de 55% de los pasajeros potenciales indiquen que la utilizarán. Una muestra de 70 pasajeros
+reveló que 42 utilizarían una ruta propuesta que va de Bowman Park al área del centro de la ciudad. ¿La ruta de Bowman al centro cumple con el criterio de la STA? Aplique el nivel de significancia 0.05.
+53. La experiencia en Crowder Travel Agency indicó que 44% de las personas que le solicitaron planear sus vacaciones deseaba ir a Europa. Durante la temporada de vacaciones reciente, se eligió
+una muestra aleatoria de 1 000 planes vacacionales archivados. Se descubrió que 480 personas

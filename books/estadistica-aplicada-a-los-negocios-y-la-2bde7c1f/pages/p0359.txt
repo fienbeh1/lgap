@@ -1,0 +1,38 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+10.1 Introducción
+En el capítulo 8 dio inicio el estudio de la inferencia estadística. Se describió la forma de seleccionar una muestra aleatoria y, a partir de ella, calcular el valor de un parámetro poblacional.
+Por ejemplo, se seleccionó una muestra de 5 empleados de Spence Sprockets para determinar la cantidad de años de servicio de cada empleado entrevistado, se calculó la media de los
+años de servicio y se utilizó la media de la muestra para estimar la media de los años de servicio de todo el personal. En otras palabras, se estimó un parámetro poblacional a partir de un
+estadístico de la muestra.
+En el capítulo 9 se prosiguió con el estudio de la inferencia estadística mediante la construcción de un intervalo de confianza. Un intervalo de confianza es un conjunto de valores en
+el que se encuentra el parámetro de la población. En este capítulo, en lugar de crear un conjunto de valores en el que se espera que se presente el parámetro poblacional, se expone un
+procedimiento para probar la validez de un enunciado relativo a un parámetro poblacional.
+Algunos ejemplos de enunciados por probar son los siguientes:
+• La velocidad media de los automóviles que pasan por la
+señal de 150 millas de la carretera West Virginia Turnpike es
+de 68 millas por hora.
+• La cantidad media de millas que recorre una Chevy TrailBlazer rentada durante tres años es de 32 000 millas.
+• El tiempo medio que una familia estadounidense vive en una
+vivienda en particular es de 11.8 años.
+• En 2010, el salario inicial medio en ventas de un graduado de
+universidad fue de $47 673.
+• Treinta y cinco por ciento de los jubilados de la región norte
+de Estados Unidos vende su hogar y se muda a un clima
+más cálido después de un año de haberse retirado.
+• Ochenta por ciento de los jugadores asiduos a la lotería estadounidense jamás gana más de $100 en un juego.
+Este capítulo y algunos de los siguientes se relacionan con pruebas de hipótesis estadísticas. Primero hay que definir los términos de hipótesis estadística y pruebas de hipótesis
+estadísticas. Después se muestran los pasos para llevar a cabo una prueba de hipótesis estadística. A continuación se aplican pruebas de hipótesis para medias y proporciones. En la última sección del capítulo se describen los posibles errores que se deben al muestreo en las
+pruebas de hipótesis.
+10.2 ¿Qué es una hipótesis?
+Una hipótesis es una declaración relativa a una población. A continuación se utilizan los datos
+para verificar lo razonable del enunciado. Para comenzar, es necesario definir la palabra hipótesis. En el sistema legal estadounidense, una persona es inocente hasta que se prueba su
+culpabilidad. Un jurado plantea como hipótesis que una persona a la que se le imputa un crimen es inocente, y someten esta hipótesis a verificación, para lo cual revisan la evidencia y
+escuchan el testimonio antes de llegar a un veredicto. De forma similar, un paciente visita al
+médico y acusa varios síntomas. Con base en ellos, el médico indicará ciertos exámenes de
+diagnóstico; en seguida, de acuerdo con los síntomas y los resultados de los exámenes, determina el tratamiento.
+Una hipótesis es un enunciado acerca de un parámetro
+poblacional.
+En el análisis estadístico se establece una afirmación, una hipótesis, se recogen datos que
+posteriormente se utilizan para probar la aserción. Entonces, una hipótesis estadística es:
+HIPÓTESIS Afirmación relativa a un parámetro de la población sujeta a verificación.
+OA1 Definir una hipótesis.

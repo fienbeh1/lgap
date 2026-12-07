@@ -1,0 +1,14 @@
+Capítulo 8 Pruebas de hipótesis
+x2 # 18.509
+Valor crítico de x2
+(35,0.01) 5 18.509
+Se calcula x2 :
+x 5
+s
+(
+1)
+35(16)
+6.7469
+n
+S
+No se acepta H0. El gerente tiene razón, la nueva propuesta disminuye la variabilidad del tiempo de espera del pago.

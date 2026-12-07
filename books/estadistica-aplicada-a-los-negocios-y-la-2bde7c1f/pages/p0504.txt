@@ -1,0 +1,103 @@
+13.5 Análisis de regresión
+Después necesita encontrar el valor de a. Para hacerlo, utilice el valor de b que recién se calculó, así como las medias del número de llamadas de ventas y del número de copiadoras vendidas. Estas medias también se encuentran en la impresión de Excel de la página 468. De la
+fórmula (13-5):
+a  Y  bX  45  1.1842(22)  18.9476
+Así, la ecuación de regresión es
+Por lo tanto, si un vendedor hace 20 llamadas, debería vender 42.6316 copiadoras, número que se determina por
+Yˆ  18.9476  1.1842X.
+OA4 Interpretar un
+análisis de regresión.
+El valor b de 1.1842 significa que por cada
+llamada de ventas adicional, el vendedor debería aumentar el número de copiadoras vendidas
+en aproximadamente 1.2. En otras palabras, cinco llamadas de ventas adicionales en un mes
+generarán más o menos seis copiadoras más vendidas, número determinado por 1.1842(5) 
+5.921.
+El valor a de 18.9476 es el punto donde la ecuación cruza el eje Y. Una traducción literal
+es que si no se hacen llamadas de ventas, es decir, X  0, se venderán 18.9476 copiadoras.
+Observe que X  0 está fuera del rango de valores incluidos en la muestra y, por lo tanto, no
+se debe emplear para estimar el número de copiadoras vendidas. Las llamadas de ventas varían de 10 a 40, por lo que las estimaciones se deben hacer dentro de ese rango.
+Yˆ  18.9476  1.1842X  18.9476  1.1842(20).
+Trazo de la recta de regresión
+La ecuación de mínimos cuadrados,
+, se traza en el diagrama de dispersión. El primer representante de ventas de la muestra es Tom Keller, quien hizo 20 llamadas. Su número estimado de copiadoras vendidas es
+42.6316.
+Yˆ  18.9476  1.1842(20) 
+Yˆ  18.9476  1.1842X
+La gráfica X  20 y Y  42.6316 se encuentra al moverse hasta 20 en el eje X y después en
+el sentido vertical hasta 42.6316. Los demás puntos en la ecuación de regresión se determinan al sustituir el valor particular de X en la ecuación de regresión. Se conectan todos los
+demás puntos para formar la recta. Vea la gráfica 13-12.
+Estadística en acción
+Llamadas
+Ventas
+Llamadas
+Ventas
+Representante
+de ventas
+estimadas
+Representante
+de ventas
+estimadas
+de ventas
+(X )
+( )
+de ventas
+(X )
+( )
+Yˆ
+Yˆ
+Tom Keller
+42.6316
+Carlos Ramírez
+30.7896
+Jeff Hall
+66.3156
+Rich Niles
+42.6316
+Brian Virost
+42.6316
+Mike Kiel
+42.6316
+Greg Fish
+54.4736
+Mark Reynolds
+42.6316
+Susan Welch
+30.7896
+Soni Jones
+54.4736
+En finanzas, los inversionistas tienen interés en el
+intercambio entre ganancias y riesgo. Una técnica
+para cuantificar el riesgo
+es el análisis de regresión
+del precio accionario de
+una compañía (variable
+dependiente) y una
+medida promedio del
+mercado accionario
+(variable independiente).
+Con frecuencia se
+emplea el Índice 500 de
+Standard and Poor’s
+(S&P) para estimar el
+mercado. El coeficiente
+de regresión, denominado beta en finanzas,
+muestra el cambio del
+precio de las acciones de
+una compañía ante un
+cambio de una unidad
+en el índice de S&P. Por
+ejemplo, si una acción
+tiene una beta de 1.5,
+cuando el índice
+S&P aumenta 1%, su
+precio aumentará 1.5%.
+^
+(X = 40, Y = 66.3156)
+Copiadoras vendidas
+(X = 20,
+Y = 42.6316)
+^
+Llamadas
+de ventas
+(continúa)
+GRÁFICA 13-12 Recta de regresión en el diagrama de dispersión

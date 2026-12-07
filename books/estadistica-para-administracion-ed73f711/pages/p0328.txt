@@ -1,0 +1,44 @@
+Capítulo 7 Estadística inferencial
+minar la proporción real de mujeres que asisten a los
+conciertos de Luis Miguel, con una confianza de 95%.
+25. El director de personal de una compañía que tiene 2 500
+empleados quiere analizar el ausentismo entre los trabajadores del área de producción durante el presente año.
+¿Qué tamaño de muestra necesita el director si quiere
+una confianza de 95% de estar en lo correcto, con una
+aproximación de 62 días, y supone que la desviación
+estándar poblacional sea de 4.5 días?
+a) ¿Cuál debe ser el tamaño de muestra para un margen
+de error de 2%?
+29. La Federación Mexicana de Fútbol llevó a cabo una encuesta con una muestra de 850 futbolistas, para analizar
+cómo se les trata en el campo de fútbol. Se encontró que
+258 futbolistas están satisfechos con los arbitrajes, 325
+están de acuerdo con los reglamentos de la Federación y
+267 no están de acuerdo con el reglamento.
+26. Los sueldos de los egresados de la licenciatura en contaduría pueden llegar a tener una desviación estándar de
+aproximadamente $1 500.00. Se quiere un estimado
+de 90% de confianza para el promedio del sueldo real.
+¿De qué tamaño debe tomarse la muestra si el margen de
+error es de $150.00, y si el total de egresados de la licenciatura en contaduría es de 5 000?
+a) Determinar el intervalo de confianza de 90% de la
+proporción real de jugadores que están satisfechos
+con los arbitrajes.
+b) Determinar el intervalo de confianza de 90% de la
+27. Banamex quiere estimar la proporción de tarjetahabientes que tienen un saldo diferente de cero al final de cada
+mes, y por lo cual tienen que pagar intereses. El margen
+de error deseado es de 3%, con una confiabilidad de
+98%.
+proporción real de jugadores que están de acuerdo
+con el reglamento de la Federación.
+c) Determinar el intervalo de confianza de 90% de la
+proporción real de jugadores que no están de acuerdo
+con el reglamento de la Federación, con una confianza
+de 90%.
+a) ¿De qué tamaño se debe seleccionar una muestra si
+se cree que 65% de los tarjetahabientes tienen un
+saldo distinto de cero al final de mes?
+30. Un investigador de mercado de una compañía de electrodomésticos desea determinar la proporción real de la población que los adquiere. ¿Qué tamaño de muestra necesita si quiere una confianza de 90% de que está
+dentro de 62.5% de la proporción real de los que compran aparatos electrodomésticos, si no dispone de estimaciones anteriores?
+b) Si el número de tarjetahabientes es 10 000, ¿cuál
+será el tamaño de la muestra para estimar la proporción poblacional?
+28. Los datos acerca de la asistencia a los conciertos de Luis
+Miguel indicaron que 75% son mujeres. Se quiere deter-

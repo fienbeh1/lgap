@@ -1,0 +1,78 @@
+en 35.12 pesos por día. El 1 de enero del 2015 el salario mínimo general promedio se
+estableció en 68.33 pesos por día. Esto significa un aumento del:
+−
+=
+68.33
+35.12
+94.56%
+En cambio, entre esas dos fechas el inpc pasó de 59.016 a 116.059, lo cual indica
+una inflación acumulada de:
+−
+=
+116.059
+59.016
+96.66%
+Los resultados anteriores muestran que el aumento en los precios de los bienes y
+servicios fue mayor en 2.1 puntos porcentuales que el aumento en el salario mínimo.
+A fin de mantener el mismo poder de compra que se tenía a principios de enero del
+2000, el salario mínimo general promedio al 1 de enero del 2015 debió haber aumentado en el mismo porcentaje que aumentó la inflación, esto es
+En la época moderna ha
+habido dos grandes crisis
+económicas en México que
+han disparado la tasa de
+inflación: en 1986 y en 1994.
+La crisis de 1986 hizo que la
+inflación de ese año fuera
+del 105.75%, y del 159.17%
+en 1987. La crisis de 1994
+empezó en diciembre de ese
+año y se tradujo en una inflación del 51.97% para 1995.
++
+=
+=
+35.12
+96.66% de 35.12
+35.12(1.9666)
+69.07 pesos por día
+Ejemplo 6.50
+El señor Rizo le prestó a su hijo $100 000, sin intereses, a principios de septiembre del
+2012. Si el hijo le pagó a su padre a principios de junio del 2015, calcule la pérdida en el
+poder adquisitivo que tuvo el señor Rizo debido a la inflación ocurrida en ese período.
+Solución
+Al recuperar el señor Rizo sus $100 000, estos no tienen el mismo poder adquisitivo
+que tenían a principios de septiembre del 2012, debido a la inflación. A principios de
+septiembre del 2012, el inpc era de 105.279 y a principios de junio del 2015 era de
+115.764. La inflación ocurrida en ese período fue:
+O =
+−
+=
+115.764
+105.279
+9.96%
+Los $100 000 que recibe el señor Rizo a principios de junio del 2015 son pesos corrientes y, si a estos se les descuenta la inflación ocurrida en el período del préstamo,
+se obtienen los pesos constantes o valor real del dinero a septiembre del 2012. Los
+pesos constantes se obtienen mediante la ecuación (6.13):
+=
++
+=
+VR
+100 000
+(1
+0.0996)
+$90 942.16
+Observe que n se sustituye por 1, ya que la inflación del 9.96% es la inflación ocurrida en un período (de principios de septiembre del 2012 a principios de junio del 2015).
+El resultado obtenido se interpreta de la siguiente forma: Los $100 000 recibidos
+por el señor Rizo en junio del 2015 tienen el mismo poder adquisitivo que $90 942.16
+de septiembre del 2012. Es decir, lo que se podía comprar con $90 942.16 en septiembre
+del 2012, en junio de 2015 se compra con $100 000. Se dice que $90 942.16 son el valor
+deflactado de $100 000.
+El señor Rizo tuvo una pérdida en su poder adquisitivo, medida en pesos, de
+$100 000  $90 942.16  $9057.84. En términos de porcentaje esta pérdida es de:
+Deflactar es eliminar el efecto
+de la inflación.
+9 057.84
+100 000
+0.09058
+9.058%
+En este caso, la inflación benefició al deudor, ya que paga su deuda con dinero depreciado, el cual tiene un poder adquisitivo menor que el que recibió.
+Matemáticas financieras

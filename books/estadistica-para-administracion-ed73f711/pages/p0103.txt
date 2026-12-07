@@ -1,0 +1,63 @@
+Medidas de tendencia central y de posición
+El emisor de los CETES es el Gobierno Federal, por medio del Banco de México. La garantía
+la extiende el Gobierno Federal. El monto de la emisión es variable. El valor nominal del CETE
+es de 10 pesos. El plazo en que se emiten habitualmente es de 28, 91, 182 y 364 días o más. Su
+rendimiento se deriva de la colocación bajo par; esto es, debajo de su valor nominal, su rendimiento se da por el diferencial entre su precio de compra bajo par y su valor de rendimiento o precio
+de venta. La amortización es única al vencimiento, su colocación ocurre por medio de una subasta pública a tasa única y múltiple. El depósito en administración está a cargo del Banco de México. La intermediación es en bancos y casa de bolsa, y pueden adquirirlos personas físicas y morales de nacionalidad mexicana.
+Datos de los Cetes del mes de noviembre y diciembre de 2015:
+C
+Cuadro 2.4
+Cetes Noviembre 2015
+Cetes Diciembre 2015
+Fecha
+Cetes 28 días
+Fecha
+Cetes 28 días
+03/11/2015
+3.03%
+01/12/2015
+3.11%
+10/11/2015
+3.00%
+08/12/2015
+3.20%
+17/11/2015
+3.00%
+15/12/2015
+3.20%
+24/11/2015
+3.03%
+22/12/2015
+3.15%
+-------------
+--------------
+29/12/2015
+3.05%
+Fuente: Banco de México, www.banxico.gob.mx
+Media aritmética:
+3.11
+3.20
+3.15
+3.05
+15.71
+X 5
+X 5 3.1420%
+Media geométrica:
+3.11 3.20 3.20 3.15 3.05
+MG
+∗
+∗
+∗
+∗
+MG 5 3.1415%
+Como puede observarse, la tasa de rendimiento del mes de diciembre de 2015 para los Cetes a
+28 días fue de 3.1415%. Este valor es distinto del encontrado con error, cuando el cálculo de la
+tasa se obtuvo con la media aritmética (3.1420%)
+Cálculo de la media geométrica en Excel
+Este cálculo se realiza mediante la función
+5MEDIA.GEOM(dato1,dato2,dato3,...daton)
+Encontrar la media geométrica de los Cetes a 28 días la función para el mes diciembre de 2015. La
+función definida en una celda de la hoja de cálculo es:
+EJEMPLO 11
+5MEDIA.GEOM(3.11,3.20,3.20,3.15,3.05)
+El valor de la media geométrica que aparece en la celda es: 3.1415

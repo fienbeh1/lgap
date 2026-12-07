@@ -1,0 +1,175 @@
+El problema también se puede resolver planteando una ecuación de valor, cuya
+fecha focal se ubica en el bimestre 108:
+⎤
+⎡
++
+⎛
+⎞
+0.10
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+=
++
+⎛
++
+⎛
+⎞
+⎠
+⎟⎟
++
+⎛
+⎞
+⎞
+0.10
+0.10
+F
+50 000 1
+0.10
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+⎠
+⎟⎟
+⎞
+⎛
+0.10
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+F
+$860 940.41
+■
+Ejemplo 7.23
+Dentro de 6 años la compañía fabricante de armas de fuego Tiro Perfecto, S.A. necesitará $7 000 000 para reemplazar maquinaria depreciada. ¿Cuál será el importe del
+depósito trimestral que tendrá que hacer la compañía, a partir de este momento, en
+un fondo de depreciación que paga el 11.3% convertible cada trimestre, para acumular
+dicha cantidad de dinero?
+Solución
+Debido a que se conoce el monto de una anualidad anticipada, es necesario despejar
+A de la ecuación (7.5).
+n
+=
++
+−
+⎡
+⎤
+F
+A
+i
+i
+i
+(1
+)
+1 (1
+)
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+=
++
+−
++
+A
+Fi
+i
+i
+[(1
+)
+1](1
+)
+n
+⎛
+⎞
+(7 000 000)
+0.113
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+$202 119.21
+=
+=
+■
+⎠
+⎟⎟
+−
+⎡
+⎤
+⎞
++
+⎛
+⎞
+⎥⎥⎥
++
+⎛
+0.113
+0.113
+⎢⎢⎢
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+Ejemplo 7.24
+El beneficiario de una herencia puede optar por recibir $2 470 000 de inmediato o recibir 40 pagos iguales cada cuatro meses; el primero de ellos se recibe de inmediato.
+¿Cuál será el valor del pago cuatrimestral si el dinero está invertido al 11.55% anual?
+Solución
+Se despeja A de la ecuación (7.6), ya que se conoce el valor presente de una anualidad
+anticipada.
+n
+=
+−
++
+⎡
+⎤
+P
+A
+i
+i
+i
+(1
+)
+(1
+)
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+=
+−
++
++
+−
+A
+P i
+i
+i
+[1
+(1
+)
+](1
+)
+n
+Matemáticas financieras

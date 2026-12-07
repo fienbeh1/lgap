@@ -1,0 +1,12 @@
+símbolo fx) en el grupo Biblioteca de funciones, o bien, haga clic en el botón fx que
+se encuentra en la barra de fórmulas.
+Al hacer clic en Insertar función se escribe el signo de igualdad en la barra de
+fórmulas, y en la celda activa y se abre un cuadro de dialogo, como se muestra en la
+figura 6.1.
+Figura 6.1
+Al hacer clic en O seleccionar una categoría se despliega una lista con las funciones contenidas en Excel, como se muestra en la figura 6.2.
+Figura 6.2
+Al seleccionar Financieras de la lista desplegada, aparece la lista de funciones
+financieras que contiene Excel. Se hace clic sobre la función que se desea usar en
+Interés compuesto e inflación
+Interés compuesto e inflación

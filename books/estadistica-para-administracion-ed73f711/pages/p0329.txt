@@ -1,0 +1,88 @@
+Respuestas
+R
+Respuestas
+1. Media 5 4 055 hojas; mediana 5 3 889 hojas; y desviación estándar 5 640.55 hojas.
+17. Intervalo de proporción de directivos que consideran el
+flujo efectivo como la medida de salud financiera más
+importante: al (95%) 0.6033 # p # 0.6967; al (99%)
+0.5885 # p # 0.7115.
+2. Media 5 $201 887.10; mediana 5 $199 315.00; no
+hay moda; desviación estándar 5 $58 568.17; varianza
+5 $3 430 230 302 al cuadrado.
+18. Intervalo de ingreso medio semanal (90%):
+$ 1 063.38 # μ # $1 157.65.
+3. Media 5 11 559 asistentes; mediana 5 12 779 asistentes; no hay moda; desviación estándar 5 4 556 asistentes; varianza 5 20 761 348 asistentes al cuadrado.
+Intervalo de ingreso medio semanal (95%):
+$1 054.19 # μ # $1 166.85.
+4. Media 5 cuatro horas; mediana 5 cuatro horas; moda 5
+cinco horas; desviación estándar 5 1.4 horas; varianza 5
+1.9 horas al cuadrado. El número de horas promedio (4)
+casi igual al número de horas que los niños asisten a clase
+(4.5), por lo que la preocupación parece confirmarse.
+19. Intervalo de gasto promedio en comida (95%):
+$58.54 # μ # $60.46.
+Intervalo de gasto promedio en comida (99%):
+$58.24 # μ # $60.76.
+El precio del plato económico está fuera de los intervalos;
+parece que no conviene poner el comedor industrial.
+5. Media 5 $4 521.10; desviación estándar 5 $1 347.30.
+6. Intervalo de ingreso medio (90%):
+$11 579.67 # m # $12 020.33.
+20. La diferencia de medias de calificaciones tiene un intervalo de:
+0.24 puntos 0.6 puntos 0.68 puntos.
+7. Intervalo de endeudamiento promedio (95%):
+$5 801.92 # m # $6 098.08
+No parece haber diferencia en el aprendizaje al usar los
+dos métodos (A1 y B1).
+8. Intervalo de salario medio (90%):
+$4 130.50 # m # $4 911.70.
+21. Intervalo para la proporción de compradores potenciales
+(95%): 0.444 # p # 0.616.
+Intervalo de salario medio (95%):
+$4 054.28 # m # $4 987.92
+22. Intervalo para el gasto promedio de los clientes (90%):
+34.14 # μ # 36.76.
+9. Intervalo de ventas promedio de boletos (95%):
+2 332 # m # 2 884.
+Intervalo para la proporción poblacional de clientes (90%):
+0.248 # p # 0.472.
+Intervalo de ventas promedio de boletos (99%):
+2 245 # m # 2 971.
+23. Se debe tomar una muestra de 55 clientes.
+10. Intervalo de consumo medio de papel (90%):
+3 807 hojas # m # 4 303 hojas.
+24. Se debe tomar una muestra de 434 personas.
+Intervalo de consumo medio de papel (95%):
+3 755 hojas # m # 4 355 hojas.
+25. Se debe tomar una muestra de 19 empleados.
+26. Se debe tomar una muestra de 257 egresados de la licenciatura en contaduría.
+11. Intervalo de asistencia promedio (95%):
+9 131 # m # 13 987.
+27. a) Se debe tomar una muestra de 1 369 tarjetahabientes.
+Intervalo de asistencia promedio (99%):
+8 203 # m # 14 915.
+b) Se debe tomar una muestra de 1 204 tarjetahabien12. Intervalo de tiempo medio de capacitación (95%):
+50 horas # m # 58 horas.
+tes.
+28. Se debe tomar una muestra de 1 801 personas.
+13. Se debe tomar una muestra de 35 familias.
+29. Intervalo de la proporción real de jugadores que están
+satisfechos con el arbitraje (90%):
+0.2742 # p # 0.3258.
+14. Se debe tomar una muestra de 63 clientes que rentan
+automóvil.
+15. La diferencia de medias de consumo tiene un intervalo
+de:
+215.3 kW/h 31.12 kW/h 77.5 kW/h.
+Intervalo de la proporción real de jugadores que están de
+acuerdo con el reglamento de la Federación:
+0.354 # p # 0.409.
+Demasiado amplio, se requiere muestrear más días.
+Intervalo de la proporción real de jugadores que no están
+de acuerdo con el reglamento de la Federación:
+0.288 # p # 0.340.
+16. Intervalo de la proporción de clientes satisfechos (90%):
+0.4118 # p # 0.466.
+Intervalo de la proporción de clientes satisfechos (95%):
+0.4065 # p # 0.4713.
+30. Se debe tomar una muestra de 1 082 personas.

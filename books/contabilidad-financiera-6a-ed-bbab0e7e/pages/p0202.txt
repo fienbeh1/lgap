@@ -1,0 +1,121 @@
+Apéndice 5.1
+Compunet, S.A.
+5010-8 Gastos por depreciación equipo de cómputo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+6 A-3
+$625
+$625
+Saldo ajustado
+Balanza de comprobación ajustada
+Compunet, S.A.
+Balanza de comprobación ajustada
+Al 31 de octubre de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$239 800.00
+1030-1
+Clientes
+100 000.00
+1030-4
+Deudores diversos
+5 000.00
+1040-1
+Accesorios de ofi cina
+7 250.00
+1060-2
+Seguro pagado por anticipado
+25 000.00
+1070-4
+Equipo de transporte
+80 000.00
+1070-5
+Depreciación acumulada equipo transporte
+$916.66
+1070-6
+Mobiliario y equipo de ofi cina
+21 000.00
+1070-7
+Depreciación acumulada mobiliario de ofi cina
+175.00
+1070-8
+Equipo de cómputo
+41 500.00
+1070-9
+Depreciación acumulada equipo cómputo
+625.00
+2010-1
+Proveedores
+18 500.00
+2010-3
+Acreedores diversos
+52 000.00
+2030-1
+Impuestos por pagar
+15 000.00
+2040-1
+Intereses por pagar
+156.25
+2050-3
+Anticipos de clientes
+26 750.00
+2060-2
+Documentos bancarios por pagar L.P.
+25 000.00
+3010-1
+Capital social
+300 000.00
+3030-2
+Dividendos
+12 000.00
+4010-2
+Ingreso por servicios
+225 250.00
+5010-1
+Gastos por sueldos y salarios
+85 500.00
+5010-4
+Gasto por publicidad
+13 000.00
+5010-7
+Gasto por reparación equipo cómputo
+2 000.00
+5010-8
+Gasto por depreciación equipo cómputo
+625.00
+5010-9
+Gasto por depreciación equipo transporte
+916.66
+5020-2
+Gasto por seguro
+5 000.00
+5020-3
+Gasto por accesorios de ofi cina
+1 450.00
+5020-7
+Gasto por servicios públicos
+2 200.00
+5020-8
+Gasto por depreciación mobiliario ofi cina
+175.00
+5020-9
+Otros gastos
+6 800.00
+5030-1
+Resultado integral de fi nanciamiento
+156.25
+5050-1
+Impuesto sobre la renta
+15 000.00
+Totales
+$664 372.91
+$664 372.91
+A manera de complemento se presenta la hoja de trabajo que contiene las columnas correspondientes a la balanza de comprobación antes de ajustes, ajustes, balanza de comprobación ajustada, estado de
+resultados y balance general (véase página siguiente).

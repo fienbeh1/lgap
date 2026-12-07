@@ -1,0 +1,57 @@
+&KFNQMP
+La tasa de interés aplicable a una tarjeta de crédito bajó del 34.16% al 31.28%. ¿En
+cuántos puntos porcentuales bajó?
+4PMVDJÓO
+La tasa de interés tuvo una disminución de:
+−
+=
+34.16
+31.28
+2.88 puntos porcentuales
+■
+Un QVOUPCBTF es la centésima parte de un punto porcentual; por lo tanto, un
+punto porcentual consta de 100 puntos base. Así, por ejemplo, si la tasa de interés de
+una inversión subió del 9% anual al 9.75% anual, se dice que aumentó 0.75 puntos
+porcentuales, o 75 puntos base.
+Existen dos tipos de interés: TJNQMF o DPNQVFTUP. El interés simple se estudia en el
+presente capítulo; el interés compuesto se estudiará en el capítulo seis.
+El interés es simple cuando se paga al final de un periodo previamente definido,
+sin que el capital original varíe. Lo anterior significa que el interés no forma parte del
+capital originalmente prestado o invertido en ningún momento; es decir, los intereses
+no ganan intereses. El interés simple se usa principalmente en inversiones y créditos
+a corto plazo, de un año o menos. El interés por pagar por una deuda, o el que se va a
+cobrar de una inversión, depende de la cantidad de dinero tomada en préstamo o de la
+cantidad invertida y del tiempo que dure el préstamo o la inversión. En otras palabras,
+el interés simple varía en forma directamente proporcional al capital y al tiempo.
+Suponga que se van a invertir $100 000 en una institución financiera a un plazo de
+6 meses y una tasa de interés simple del 1.2% mensual. De acuerdo con el significado
+de tasa de interés visto en el ejemplo 5.3, el interés que se ganará por esta inversión
+será el 1.2% de $100 000 por cada mes que transcurra, es decir
+Interés simple: Aquel en
+el que sólo el capital gana
+intereses.
+1.2% de 100 000 = (0.012) (100 000) = $1200 cada mes
+Si en lugar de retirar el interés cada mes se conviene en que éste se pagará al final
+del plazo establecido, entonces el interés total que cobrará el inversionista al final de
+los 6 meses será:
+I = (1200) (6) = $7200
+Del ejemplo anterior, se deduce que el interés simple se calcula por medio de la
+siguiente fórmula:
+I  Pit
+
+en donde I es el interés simple que se paga o se recibe por un capital P, i es la tasa
+de interés aplicable y t es el tiempo o plazo transcurrido durante el cual se usa o se
+invierte el capital.
+Al utilizar la ecuación (5.2) se debe tener en cuenta lo siguiente:
+1.
+La tasa de interés se debe utilizar en forma decimal; es decir, sin el símbolo de
+porcentaje. Recuerde que para convertir un porcentaje a forma decimal, éste se
+divide entre 100. Véase el capítulo 2, sección 2.1.
+2.
+La tasa de interés y el plazo deben estar expresados en las mismas unidades de
+tiempo. Si en un problema determinado la unidad de tiempo asociada a la tasa
+de interés no coincide con la unidad de tiempo utilizada en el plazo, entonces la
+tasa de interés, o el plazo, tiene que ser convertido para que su unidad de tiempo coincida con la del otro. Así, por ejemplo, si en un problema dado el plazo se
+expresa en meses, la tasa de interés deberá usarse en forma mensual. Asimismo,
+es importante repetir lo mencionado anteriormente: si la tasa de interés se da sin
+Interés simple y descuento simple

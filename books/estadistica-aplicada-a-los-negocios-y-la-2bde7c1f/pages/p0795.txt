@@ -1,0 +1,97 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+Capítulo 20
+Respuestas a las autoevaluaciones
+20-4 a)
+20-1
+Probabilidad
+Valor
+Suceso
+Pago
+del suceso
+esperado
+Probabilidad
+Valor
+Suceso
+Pago
+del suceso
+esperado
+Mercado al alza
+$1 900
+.40
+$ 760
+Mercado a la baja
+1 150
+.60
+Mercado al alza
+$2 200
+.60
+$1 320
+Mercado a la baja
+1 100
+.40
+$1 450
+$1 760
+20-2 a) Suponga que el inversionista compró acciones de Rim
+Homes y su valor en un mercado a la baja disminuyó a
+$1 100, como se anticipó (tabla 20-1). En lugar de eso,
+si el inversionista hubiera comprado acciones de Texas
+Electronics y el mercado fuera a la baja, el valor de las
+acciones de Texas Electronics sería $1 150. La diferencia de $50, determinada mediante $1 150  $1 100,
+representa el arrepentimiento del inversionista por
+comprar acciones de Rim Homes.
+b) Suponga que el inversionista compró acciones de
+b)
+Probabilidad
+Valor
+Suceso
+Pago
+del suceso
+esperado
+Mercado al alza
+$2 400
+.50
+$1 200
+Mercado a la baja
+1 000
+.50
+$1 700
+20-5 Con probabilidades de un mercado al alza (o a la baja) a
+0.333, las acciones de Kayser Chemicals proporcionarían
+el mayor pago esperado. Con probabilidades de 0.333 a
+0.143, las acciones de Rim Homes sería la mejor compra.
+Con probabilidades de 0.143 y menores, las acciones de
+Texas Electronics darían el mayor pago esperado. Las
+soluciones algebraicas son:
+Texas Electronics y después sube el mercado. Las
+acciones subieron a $1 900, como se anticipó (tabla
+20-1). Sin embargo, si el inversionista hubiera comprado acciones de Kayser Chemicals y el valor del mercado aumentara a $2 400 como se anticipó, la diferencia
+de $500 representa la ganancia adicional que el inversionista hubiera obtenido al comprar acciones de
+Kayser Chemicals.
+20-3
+Kayser:
+2 400p  (1  p)1 000
+Rim:
+2 200p  (1  p)1 100
+1 400p  1 000  1 100p  1 100
+p  .333
+Valor
+esperado
+Probabilidad
+de la
+Suceso
+Pago
+del suceso
+oportunidad
+Rim:
+2 200p  (1  p)1 100
+Texas:
+1 900p  (1  p)1 150
+1 100p  1 100  750p  1 150
+p  .143
+Mercado al alza
+$500
+.60
+$300
+Mercado a la baja
+.40
+$300

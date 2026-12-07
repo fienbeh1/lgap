@@ -1,0 +1,84 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+El primer paso en la prueba de hipótesis es formular las hipótesis nula y alternativa.
+: Las distribuciones de las poblaciones de los tiempos de espera son iguales para los
+H0
+tres hospitales.
+: No todas las distribuciones de las poblaciones son iguales.
+H1
+El director de administración seleccionó un nivel de significancia de 0.05.
+El estadístico de prueba de la prueba de Kruskal-Wallis se designa como H, y su fórmula
+es:
+(18-5)
+H 
+n(n  1) c (©R1)2
+ (©R2)2
+ . . .  (©Rk)2
+d  3(n  1)
+n1
+n2
+nk
+con k  1 grados de libertad (k es el número de poblaciones), donde:
+©R1, ©R2, . . . , ©Rk
+son las sumas de los rangos de las muestras 1, 2, . . . , k, respectivamente.
+,
+, . . . ,
+son los tamaños de las muestras 1, 2, . . . k, respectivamente.
+n es el número combinado de observaciones de todas las muestras.
+nk
+n2
+n1
+La distribución del estadístico de prueba H es muy similar a la distribución ji cuadrada con
+k  1 grados de libertad. Es preferible que cada muestra incluya al menos 5 observaciones.
+Utilice ji cuadrada para formular la regla de decisión. En este ejemplo hay tres poblaciones: una
+población de tiempos de espera de pacientes en St. Luke’s Memorial, otra de pacientes del
+Swedish Medical Center, y una tercera de los pacientes de Piedmont Hospital. Por lo tanto, hay
+k  1, es decir, 3  1  2 grados de libertad. Consulte la tabla de ji cuadrada de los valores
+críticos en el apéndice B.3. El valor crítico de 2 grados de libertad y el nivel de significancia de
+0.05 es 5.991. No rechace H0 si el valor calculado del estadístico de prueba H es menor o igual
+a 5.991. Rechace H0 si el valor calculado de H es mayor que 5.991 y acepte H1.
+El paso siguiente es determinar el valor del estadístico de prueba. Remplazamos los tiempos de espera en los tres hospitales por sus rangos correspondientes. Considerando los
+tiempos de espera como una sola población, el paciente de Piedmont con un tiempo de espera de 35 minutos aguardó el tiempo más corto y, por lo tanto, se le otorga el rango más bajo,
+1. Hay dos pacientes que esperaron 38 minutos, uno en St. Luke’s y el otro en Piedmont. Para
+resolver este empate, se otorga a cada paciente un rango de 2.5, calculado mediante (2  3)/2.
+El proceso continúa con todos los tiempos de espera. El más largo es de 107 minutos, y ese
+paciente del Swedish Medical Center recibe un rango de 21. La tabla 18-7 muestra las calificaciones, los rangos y la suma de los rangos en cada uno de los tres hospitales.
+TABLA 18-7 Tiempos de espera, rangos y suma de rangos en el Hospital System of the Carolinas
+St. Luke’s Memorial
+Swedish Medical Center
+Piedmont Hospital
+Tiempo
+Rango del
+Tiempo
+Rango del
+Tiempo
+Rango del
+de espera
+tiempo de espera
+de espera
+tiempo de espera
+de espera
+tiempo de espera
+9.0
+20.0
+5.5
+4.0
+16.0
+2.5
+7.0
+8.0
+17.5
+2.5
+19.0
+15.0
+14.0
+13.0
+1.0
+10.0
+5.5
+11.0
+12.0
+21.0
+17.5
+©R1  58.5
+©R2  120.0
+©R3  52.5

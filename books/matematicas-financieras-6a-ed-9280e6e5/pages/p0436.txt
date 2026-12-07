@@ -1,0 +1,43 @@
+24. Encuentre el valor de los abonos mensuales que amortizan un préstamo
+de $70 000 a 6 meses de plazo si la tasa de interés es del 25% capitalizable
+cada mes y los abonos se incrementan en $1000 cada mes. Elabore la tabla
+de amortización.
+25. ¿Por qué cantidad fue un crédito para la compra de una computadora si
+ésta se amortiza mediante 10 abonos quincenales a una tasa de interés
+del 13% capitalizable cada quincena? El primer abono es de 2 dólares, el
+segundo es de 4 dólares, el tercero es de 8 dólares, el cuarto es de 16 dólares, y así sucesivamente. ¿Cuál es el interés pagado por el uso del crédito?
+26. Suponiendo una tasa de interés del 30% compuesto cada semestre, encuentre el valor del primer pago en el siguiente diagrama de flujo de efectivo.
+1.090616564 A
+A
+1.0175 A
+1.03530625 A
+6 semestres
+…
+$200 000
+27. Guillermo planea jubilarse el próximo año y, por tal motivo, está revisando su fondo de retiro personal. Con objeto de compensar los efectos de
+la inflación piensa retirar $20 000 al final del primer mes de su retiro y
+aumentar la cantidad que retira en 0.5% cada uno de los siguientes meses, durante 20 años. ¿Cuánto dinero deberá tener en el fondo de retiro al
+principio de su jubilación si el dinero está invertido al 12% capitalizable
+cada mes?
+28. Daniel compra a crédito un equipo de aire acondicionado que vale $7800
+de contado. El pago del equipo se realiza mediante 16 abonos mensuales
+vencidos que crecen el 10% sucesivamente. Si la tasa de interés es del 28%
+capitalizable mensualmente,
+a) ¿de cuánto será el primero y el último abono? y
+b) ¿cuál es el interés por pagar por el uso del crédito?
+29. Un reproductor de audio se puede comprar a crédito a 13 meses de plazo
+y sin enganche. Si el primer abono es de $100 y los siguientes abonos se
+incrementan en 15% sucesivamente,
+a) calcule el precio de contado del reproductor, sabiendo que la tasa de
+interés es del 35% anual capitalizable cada mes,
+b) calcule el valor del último abono,
+c) calcule el interés total que se paga por el uso del crédito y
+d) elabore la tabla de amortización.
+30. Elabore la tabla de amortización para una deuda de $250 000 que se va a
+liquidar mediante 8 pagos mensuales y una tasa de interés del 28% capitalizable cada mes si los pagos se incrementan en 8.5% mensual.
+31. ¿Cuál es el valor futuro o monto de 36 depósitos mensuales vencidos si el
+primer depósito es de $100 y cada depósito siguiente será el 10% mayor
+que el anterior? La tasa de interés es del 25% anual capitalizable cada mes.
+32. ¿Cuánto se acumula en un fondo de ahorro con 24 depósitos bimestrales
+vencidos que crecen a una tasa del 15% si el primer depósito es de $1000
+Otras anualidades

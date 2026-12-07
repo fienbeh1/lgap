@@ -1,0 +1,39 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+se denota como . Utilice k para indicar el número de medias de la muestra. La media general o media total se determina mediante:
+OA6 Calcular los límites de
+control superior e inferior
+para los gráficos de media y
+rango.
+X
+(19-1)
+©X
+X
+© de las medias de las muestras
+Número de medias muestrales
+k
+El error estándar de la distribución de las medias de las muestras se designa mediante
+. Se
+determina por:
+sX
+(19-2)
+sX 
+s
+1n
+Estas relaciones permiten establecer límites respecto de las medias de las muestras para
+mostrar cuánta variación se espera en un tamaño determinado de la muestra. Estos límites
+esperados se denominan límite de control superior (LCS) y límite de control inferior (LCI).
+Un ejemplo ilustrará el uso de los límites de control y la forma de determinarlos.
+Ejemplo
+Statistical Software, Inc., ofrece un número telefónico de larga distancia sin costo al cual los
+clientes pueden llamar todos los días, de 7 a.m. a 11 p.m., para resolver problemas con sus
+productos. Es imposible que un representante técnico conteste de inmediato, pero es importante que los clientes no esperen demasiado en línea para que les respondan. Los clientes se
+molestan cuando escuchan demasiadas veces el mensaje: “Su llamada es importante para
+nosotros. En breve le contestará un representante”. Para comprender el proceso, Statistical
+Software decidió elaborar una tabla de control con el tiempo total desde el momento en que se
+recibe una llamada hasta que el representante la responde y soluciona el problema. El día de
+ayer se tomó una muestra de cinco llamadas cada hora durante las 16 horas de operación del
+servicio de atención al cliente.
+Número de muestra
+Hora
+a.m.
+p.m. 12

@@ -1,0 +1,48 @@
+Planifi cación del proyecto 243
+4.8.6 Ejercicios sugeridos
+1) A continuación se muestra una tabla con la lista de productos y servicios que se
+requiere adquirir para el desarrollo de un sistema de software destinado a la nivelación de terrenos. El proyecto ha sido encargado al grupo de desarrollo del Departamento de Sistemas e Informática de la universidad. Se especifica en la columna
+del centro para qué se necesita cada elemento.
+a) Anote en la tercera columna qué acción realizaría para adquirir el producto o
+servicio (comprar, pedir prestado, arrendar, solicitar muestra de proveedores
+para prueba, hacerlo usted mismo, encargarlo a otra área de la organización, subcontratar servicio, u otro).
+b) ¿Es conveniente considerar más de una estrategia de adquisición? Especifique
+en su caso en qué condiciones se optaría por cada una. ¿Conviene asignarle
+prioridad a cada una?
+El objetivo del Plan de adquisiciones de este proyecto es garantizar de manera oportuna, y dentro de presupuesto, todos los productos y servicios necesarios para entregar
+al destinatario un sistema de software que se incluirá como producto complementario al
+paquete de equipos de nivelación de terrenos que éste distribuye.
+El Alcance del proyecto no incluye la realización de cada copia del software que posteriormente recibirá el destinatario.
+El equipo de desarrollo está integrado por cuatro alumnos del último semestre de ingeniería en computación (con disponibilidad de medio tiempo) que realizan una práctica
+profesional, un ingeniero en sistemas de tiempo completo y un ingeniero en sistemas
+(disponibilidad de un cuarto de tiempo) que administrará el proyecto y realizará tareas de
+control de calidad.
+PRODUCTO/SERVICIO
+ACCIÓN
+Papel y carpetas
+Para documentos del proyecto.
+cd
+Para respaldos y entrega fi nal del proyecto.
+Grabadora y casetes
+de audio
+Para entrevistas durante la defi nición de requerimientos del cliente y de los destinatarios fi nales.
+Ofi cina de trabajo
+Para el desarrollo. Debe estar acondicionada
+con un escritorio y tres mesas para computadora
+durante seis meses.
+Mueble para documentos
+Para el desarrollo durante seis meses.
+Tres computadoras
+Para el desarrollo durante seis meses.
+Una impresora
+Para impresión de documentos técnicos y de
+administración del proyecto durante seis meses.
+Licencia de software
+para desarrollo
+El software será vendido. No es un proyecto
+académico.
+Asesoría especializada
+Se requiere contar con un asesor en topografía
+para garantizar la calidad de los procedimientos
+técnicos relativos a esta área que serán incluidos
+en el producto de software.

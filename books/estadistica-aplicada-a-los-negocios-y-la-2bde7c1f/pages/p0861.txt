@@ -1,0 +1,260 @@
+31.
+w  0.20
+s  0.35,
+m  0.24,
+n  0.21,
+H0:
+25.
+H1: La distribución no es como se dio.
+Rechace H0 si
+Trazo de probabilidad de inscripción
+Normal
+Media
+22 163
+Desv. est. 14 734
+N
+AD
+0.594
+Valor p
+0.097
+2 7 11.345.
+Región
+fo
+fe
+fo  fe
+(fo  fe)2fe
+Noreste
+16
+3.0476
+Oeste medio
+0.6667
+Sur
+1.6071
+Oeste
+7
+0.6125
+Porcentaje
+Total
+5.9339
+20 000
+40 000
+60 000
+Inscripción
+No se rechaza H0. La distribución del orden de los destinos refleja
+la población.
+27.
+H0: Las proporciones son las mismas.
+H1: Las proporciones no son las mismas.
+Rechace H0 si
+.
+El valor p (0.097) es mayor a 0.05. No rechace la hipótesis nula. Los
+datos podrían seguir una distribución normal.
+33.
+H0: El género y la actitud hacia el déficit no están relacionados.
+H1: El género y la actitud hacia el déficit están relacionados.
+Rechace H0 si
+2 7 16.919
+2 7 5.991.
+fo
+fe
+fo – fe
+(fo – fe)2
+(fo  fe)2fe
+9.143
+0.571
+5
+0.893
+1
+0.036
+5
+0.893
+4
+0.571
+0.321
+1
+0.036
+0.000
+7
+1.750
+2  (244  292.41)2
+292.41
+ (194  164.05)2
+164.05
+ (68  49.53)2
+49.53
+ (305  256.59)2
+256.59
+ (114  143.95)2
+143.95
+ (25  43.47)2
+43.47
+ 43.578
+Como 43.578 > 5.991, rechace H0. La posición de una persona
+respecto al déficit está influenciada por su género.
+35.
+H0: Si se hace un reclamo y la edad no están relacionados.
+H1: Si se hace un reclamo y la edad están relacionados.
+Rechace H0 si
+2 7 7.815.
+14.214
+2  (170  203.33)2
+203.33
+ . . .  (24  35.67)2
+No rechace H0. Los dígitos siguen una distribución uniforme.
+29.
+35.67
+ 53.639
+Rechace H0. La edad está relacionada a si se hace un reclamo.
+37.
+.
+Las proporciones no son como se dieron. Rechace H0 si
+Salario por hora
+f
+M
+fM
+M  x
+(M  x)2
+f(M  x)2
+H1:
+BR  R  .12
+Y  G  .15,
+BL  O  .23,
+H0:
+$5.50 hasta 6.50
+2.222
+4.938
+98.8
+6.50 hasta 7.50
+1.222
+1.494
+35.9
+7.50 hasta 8.50
+1 040
+0.222
+0.049
+6.4
+8.50 hasta 9.50
+0.778
+0.605
+41.1
+9.50 hasta 10.50
+1.778
+3.161
+88.5
+2 7 15.086
+.
+Color
+fo
+fe
+(fo  fe)2fe
+Azul
+16.56
+1.256
+Café
+8.64
+3.325
+Amarillo
+10.80
+0.448
+Rojo
+8.64
+3.325
+Naranja
+16.56
+5.519
+Verde
+10.80
+0.133
+Total
+2 220
+270.7
+La media muestral es 8.222, calculada por 2 220/270. La desviación estándar de la muestra es 1.003, calculada como la raíz
+cuadrada de 270.7/269.
+H0: La población de salarios sigue una distribución normal.
+H1: La población de salarios no sigue una distribución normal.
+Rechace la nula si ji cuadrada es mayor a 7.779.
+Total
+14.006
+No rechace H0. La distribución del color concuerda con la
+información del fabricante.
+39.
+a) H0: El salario y las victorias no están relacionados.
+Calculada
+Salario
+Valores z
+Área
+por
+fe
+fo
+fe  fo
+(fo  fe)2 [(fo  fe)2]fe
+H1: El salario y las victorias están relacionados.
+Rechace H0 si
+.
+Menor a Menor a
+0.5000 
+$6.50
+1.72
+0.0427 0.4573
+11.529
+8.471
+71.7578
+6.2241
+2 7 3.84
+6.50 a
+1.72 a
+0.4573 
+7.50
+0.72
+0.1931 0.2642
+52.137
+28.137 791.6908
+15.1848
+Salario
+7.50 a
+0.72 a
+0.2642 
+8.50
+0.28
+0.3745 0.1103
+101.115 130 28.885 834.3432
+8.2514
+Victoria
+Mitad baja
+Mitad alta
+Total
+No
+Si
+8.50 a
+0.28 a
+0.3980 
+9.50
+1.27
+0.2877 0.1103
+77.679
+9.679
+93.6830
+1.2060
+9.50
+1.27
+0.5000 
+o más
+o más
+0.1020 0.3980
+27.54
+0.46
+0.2116
+0.0077
+Total
+Total
+1.0000
+30.874
+2  (9  7)2
+ (5  7)2
+ (6  8)2
+ (10  8)2
+ 2.14
+Como 30.874 es mayor a 7.779, se rechaza la hipótesis nula, es
+decir, no hay una distribución normal.
+No rechace H0. Concluya que el salario y las victorias pueden
+no estar relacionados.

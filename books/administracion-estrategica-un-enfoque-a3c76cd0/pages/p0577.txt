@@ -1,0 +1,83 @@
+C97
+Caso 6 Intel Corporation: 1968-2008
+neses. Además, las empresas japonesas se apoderaron
+de la ventaja que representaba desarrollar chips DRAM
+más poderosos. Si bien Intel había creado el mercado
+para los DRAM y dominado el mercado de los chips
+1K, en cada generación siguiente se quedaba cada vez
+más atrás. Para 1983, cuando la quinta generación de
+los DRAM de 256K comenzó a aparecer, Intel estaba
+un año atrás en el ciclo de desarrollo. En consecuencia,
+tenía una desventaja distinta de los costos cuando lanzó
+su producto. De alguna manera, a pesar del liderazgo
+agresivo de Grove, la participación de Intel se había desplomado a sólo 1% del mercado total de DRAM. Para
+recuperar su participación de mercado, la gerencia comprendió que Intel tendría que desarrollar nuevas instalaciones de manufactura a un costo de $600 millones e
+invertir los recursos de investigación y desarrollo de la
+empresa en un esfuerzo por llevar el chip DRAM de 1
+megabyte al mercado. Para empeorar las cosas, el mercado DRAM estaba pasando por una profunda recesión
+por el exceso de capacidad ocasionado por las agresivas
+inversiones de los fabricantes asiáticos e Intel estaba perdiendo dinero en el negocio de los DRAM.
+Pronto ingresó al mercado una multitud de fabricantes
+de clones de computadoras IBM, como Tandy, Zenith,
+Leading Edge y Dell Computer. Esta entrada ocasionó
+la fragmentación de la participación de mercado en la
+industria de las PC.
+Para 1982 Intel tenía un chip de reemplazo listo para
+la IBM PC, el microprocesador 80286. Este chip se necesitaba con urgencia, pues el 8088 era demasiado lento
+para ejecutar algunas de las aplicaciones más nuevas.
+IBM lanzó una nueva PC llamada AT que utilizaba el
+chip 80286 y le ijó un precio más alto. La demanda fue
+tanta que IBM tuvo que racionar la venta de AT, lo cual
+abrió la puerta a los fabricantes de clones, en particular
+de Compaq. Para esta época, 70% de los microprocesadores que se vendía a los fabricantes de PC los fabricaba Intel y AMD representaba una parte signiicativa
+del resto. Para el 80286, Intel había reducido el número
+de licencias a cuatro. También lanzó una campaña intensiva de marketing y ventas llamada Checkmate, que tuvo
+éxito en lograr que muchos fabricantes de equipo original (OEM, por sus siglas en inglés) utilizaran la versión
+de Intel del 80286 en sus máquinas.
+Frente a este panorama tan diicil, la alta gerencia
+de Intel tuvo que decidir si debía continuar compitiendo
+en el negocio de los DRAM, el mercado que habían
+creado, o enfocar sus recursos en el mercado más rentable de los microprocesadores. No era una decisión fácil.
+Independientemente de la economía, había un enorme
+apego emocional dentro de la empresa al negocio de los
+DRAM. Muchos en Intel querían construir uno de 1MB.
+Había también argumentos válidos para permanecer en
+el negocio de los DRAM. Algunos pensaban que eran el
+impulsor tecnológico de la fabricación de los semiconductores y que sin el conocimiento que habían obtenido
+de su producción, el negocio de los microprocesadores
+de Intel se vería afectado. Además, existía el argumento
+de que los clientes preferirían comprarle a una empresa
+que ofrecía una gama completa de productos. Si salía del
+negocio de los DRAM, Intel no podría ofrecer tal cosa.
+La debacle del DRAM
+En 1984 Intel registró ingresos por $1.6 millones y obtuvo
+una utilidad neta de $200 millones, en comparación con
+$134 millones en ingresos y $20 millones en utilidad neta
+una década antes. El crecimiento había sido sorprendente.
+Sin embargo, la participación de Intel en el mercado
+DRAM había decaído por años. Las nuevas empresas, en
+particular de Japón, se habían apoderado de las ventas
+del DRAM, gracias a una inversión en gran escala para
+construir instalaciones de manufactura eicientes (fabs), a
+poner una meticulosa atención a los costos y la calidad,
+y a hacer todo lo posible por aumentar los rendimientos.
+Una fuente sugirió que, si bien los rendimientos máximos
+en las plantas estadounidenses productoras de DRAM
+como la de Intel eran de alrededor de 50%, en Japón eran
+de casi 80%. Esto se tradujo en una enorme ventaja en
+costos para los productores japoneses.
+Como Andy Grove lo describe, un punto crucial
+se alcanzó cuando él y Gordon Moore estaban analizando cuál debería ser la estrategia de Intel. Grove le
+preguntó a Moore, “Si nos sacan y el consejo trae a un
+nuevo CEO, ¿qué haría él?” Moore le contestó, “Nos
+sacaría del negocio de las memorias”. Groove entonces
+dijo, “¿Por qué no sólo salimos de la puerta y regresamos y lo hacemos nosotros mismos?” Una cosa era
+tomar la decisión y otra implementarla. Grove, al darse
+cuenta de que no era el hombre adecuado para ejercer el
+poder, retiró al director de la división DRAM y lo reemLos fabricantes estadounidenses, como Intel, habían
+cometido el gravísimo error de subestimar la amenaza
+japonesa. La necesidad que tenían las empresas de
+cómputo de proveedores alternos había ayudado a facilitar la difusión de la tecnología en que se basaban
+los DRAM y a convertirlos en un producto de consumo
+masivo. En un mercado como éste, la ventaja estaba de
+parte del fabricante más eiciente, y éstos eran los japo-

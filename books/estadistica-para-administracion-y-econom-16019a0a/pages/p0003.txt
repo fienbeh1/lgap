@@ -1,0 +1,71 @@
+XIII
+Capítulo 7
+7.1
+La necesidad de distribuciones en el muestreo
+7.2
+Distribución en el muestreo . .
+7.3
+Distribución en el muestreo de la proporción
+7.4
+Muestreo de poblaciones finitas
+7.5
+Resumen y repaso
+Capítulo 8
+8.1
+Estimaciones puntales e intervalos de confianza
+8.2
+Estimación del intervalo de confianza de la media (σ conocida)
+8.3
+Estimación del intervalo de la confianza de la media (σ desconocida)
+8.4
+Estimación del intervalo de confianza para la proporción . . ..
+8.5
+Determinación del tamaño de la muestra para la media .
+8.6
+Determinación del tamaño de la muestra para una proporción . . . .
+8.7
+Estimación y determinación del tamaño de la muestra para
+poblaciones finitas
+Capítulo 9
+PRUEBAS DE HIPOTESIS I: INTRODUCCION Y CONCEPTOS
+9.1
+Introducción
+9.2
+El procedimiento para pruebas de hipótesis .
+9.3
+Errores tipos I y II . . .
+9.4
+Pasos de la prueba de hipótesis
+9.5
+Resultados de los estudios de casos: La fábrica de llantas
+y la encuesta del director. .
+9.6
+Prueba de hipótesis para la media (una muestra)
+9.7
+Pruebas de una cola . .
+9.8
+Prueba de hipótesis para una porción (muestra)
+9.9
+Una conexión entre los intervalos de confianza y pruebas de hipótesis
+9.10 Potencia de una prueba
+Capítulo 10
+PRUEBAS DE HIPOTESIS II: PROCEDIMIENTOS ADICIONALES
+10.1
+Introducción
+10.2
+Prueba para la diferencia entre las medias de dos poblaciones:
+Muestras independientes
+10.3
+Prueba t de diferencia apareada
+10.4
+Prueba para la diferencia entre dos proporciones con el uso
+de la aproximación normal ..
+10.5
+La prueba ji cuadrada para la diferencia entre dos proporciones
+10.6
+Prueba para la diferencia entre las proporciones de c poblaciones
+10.7
+Pruebas ji cuadrada de independencia de la tabla R × c ....
+10.8
+Prueba ji cuadrada para la bondad del ajuste para distribuciones
+de probabilidad ..

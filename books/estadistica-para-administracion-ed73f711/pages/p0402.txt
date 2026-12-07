@@ -1,0 +1,78 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Coeficiente de correlación múltiple 5 0.9300
+Coeficiente de determinación R^2 5 0.8649
+F Figura 9.28 Cálculo de coeficientes de correlación y determinación en Excel.
+En SPSS estos coeficientes se encuentran en el cuadro Resumen del modelo (figura 9.29).
+R 5 0.930 (r)
+R cuadrado 5 0.865 (r2)
+Regresión
+[Conjunto_de_datos0]
+Variables introducidas/eliminadasa
+Resumen del modelo
+Modelo
+R
+R cuadrado
+R cuadrado
+Error típ. de la
+Modelo
+Variables
+introducidas
+Variables
+eliminadas
+Método
+corregida
+estimación
+.930a
+.865
+.842
+879.19769
+Años_Antb
+.
+Introducir
+a. Variables predictoras: (Constante), Años_Ant
+a. Variable dependiente: Gasto
+b. Todas las variables solicitadas introducidas.
+ANOVAa
+Modelo
+Suma de
+cuadrados
+gl
+Media
+cuadrática
+F
+Sig.
+Regresión
+29691948.000
+29691948.000
+38.412
+.001b
+Residual
+4637931.500
+772988.583
+Total
+34329879.500
+a. Variable dependiente: Gasto
+b. Variables predictoras: (Constante), Años_Ant
+Coeficientesa
+Coeficientes no estandarizados
+Coeficientes
+tipificados
+t
+Sig.
+B
+Error típ.
+Beta
+Modelo
+(Constante)
+1453.250
+1061.732
+1.369
+.220
+Años_Ant
+1573.000
+253.803
+.930
+6.198
+.001
+a. Variable dependiente: Gasto
+F Figura 9.29 Cálculo de coeficientes de correlación en SPSS.

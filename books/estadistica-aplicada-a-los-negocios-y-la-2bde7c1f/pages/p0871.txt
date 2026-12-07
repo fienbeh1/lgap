@@ -1,0 +1,49 @@
+PARTE 2
+8:00 a.m. Rangos
+10:00 a.m. Rangos
+1:30 p.m. Rangos
+1.
+H0: Las proporciones son como se estableció.
+H1: Las proporciones no son como se estableció.
+Usando un nivel de significancia de 0.05, rechace H0 si
+ 7.815.
+1.5
+1.5
+10.5
+10.5
+15.5
+12.5
+15.5
+12.5
+21.5
+21.5
+2
+2  (120  130)2
+ (40  40)2
+ (30  20)2
+ (10  10)2
+ 5.769
+No rechace H0: Las proporciones podrían ser como se estableció.
+2.
+H0: No hay relación entre el género y el tipo de libro.
+H1: Hay relación entre el género y el tipo de libro.
+Usando un nivel de significancia de 0.01, rechace H0 si
+2 7 9.21.
+Sumas
+Conteo
+2  (250  197.3)2
+197.3
+ . . .  (200  187.5)2
+187.5
+ 54.84
+Rechace H0: Hay una relación entre el género y el tipo de libro.
+3.
+H0: Las distribuciones son iguales.
+H1: Las distribuciones no son iguales.
+Rechace H0 si H > 5.99
+H 
+24(25) c 1072
+ 562
+ 1372
+d  3(25)  4.29
+No rechace H0. No hay diferencia en las tres distribuciones.

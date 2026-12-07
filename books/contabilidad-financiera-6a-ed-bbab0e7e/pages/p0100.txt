@@ -1,0 +1,113 @@
+Caso demostrativo: registro de transacciones
+(continuación)
+Mayo 25, 2014
+Bancos
+1010-3
+40 000
+Anticipo de
+2040-1
+40 000
+clientes
+Anticipo del cliente Gaseoductos, S.A. por servicios a realizarse los próximos 60 días.
+Mayo 25, 2014
+Gasto por servicios
+públicos
+5030-7
+2 900
+Bancos
+1010-3
+2 900
+Pago de servicio telefónico con cheque número 0007 y pago de luz con cheque número 0008.
+Mayo 31, 2014
+Gasto por sueldos y
+salarios
+5030-1
+55 000
+Bancos
+1010-3
+55 000
+Pago de sueldos y salarios con el cheque número 0009.
+Mayo 31, 2014
+Dividendos
+3030-1
+8 000
+Bancos
+1010-3
+8 000
+Pago de dividendos a los socios.
+Mayo 31, 2014
+ISR
+5050-1
+10 500
+ISR por pagar
+2030-1
+10 500
+Registro del ISR por pagar en el siguiente mes.
+Clasifi cación en el mayor general
+Una vez que las transacciones se registran en el diario general, los movimientos deben trasladarse o
+copiarse a cada cuenta del mayor.
+Servi-Mant, S.A.
+Nombre: bancos
+Cuenta núm. 1010-3
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 1, 2014
+1 D-1
+$300 000
+$300 000
+2 D-1
+$50 000
+250 000
+3 D-1
+60 000
+190 000
+4 D-1
+20 000
+170 000
+5 D-2
+108 000
+62 000
+8 D-2
+40 000
+102 000
+9 D-2
+60 000
+42 000
+10 D-2
+60 000
+102 000
+11 D-2
+1 300
+100 700
+12 D-2
+40 000
+140 700
+13 D-2
+2 900
+137 800
+14 D-3
+55 000
+82 800
+15 D-3
+8 000
+74 800
+Saldo antes de ajustes.
+74 800
+Servi-Mant, S.A.
+Nombre: clientes
+Cuenta núm. 1030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 20, 2014
+10 D-2
+$100 000
+$100 000
+Saldo antes de ajustes.
+100 000
+(continúa)

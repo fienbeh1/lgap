@@ -1,0 +1,140 @@
+Respuestas a las autoevaluaciones
+b)
+c) No son complementarios, pero son mutuamente
+Probabilidades conjuntas
+excluyentes.
+60/90
+.31
+5-4
+a) El evento A se refiere a la necesidad de zapatos ortoCon frecuencia
+pédicos. El evento B se refiere a la necesidad de un
+tratamiento dental.
+25/90
+90/195
+.13
+.20
+.08
+.15
+.03
+P(A o B)
+P(A)
+P(B)
+P(A y B)
+Ocasionalmente
+Visitas
+sí
+5/90
+.03
+Nunca
+b) Una posibilidad es:
+20/105
+.10
+Conveniente
+no
+Con frecuencia
+105/195
+35/105
+A
+.08
+Ambas
+B
+.15
+.18
+.03
+Visitas
+Ocasionalmente
+50/105
+.25
+Nunca
+5-5
+(.95)(.95)(.95)(.95)  .8145
+P(A3)P(B2 ƒ A3)
+P(A1)P(B2 ƒ A1)  P(A2)P(B2 ƒ A2)  P(A3)P(B2 ƒ A3)
+
+P(A3 ƒ B2)
+5-9
+a)
+5-6
+a) 0.002, que se determina por:
+
+(.50)(.96)
+(.30)(.97)  (.20)(.95)  (.50)(.96)
+a 4
+12b a 3
+11 b a 2
+10 b a 1
+9 b
+11 880
+.002
+b)
+ .480
+.961  .499
+b) 0.14, que se determina por:
+(3)(2)(4)(3)  72
+(5)(4)  20
+5-10 1.
+2.
+5-11 1. a) 60, que se calcula multiplicando (5)(4)(3).
+b) 60, que se calcula:
+12b a 7
+11 b a 6
+10 b a 5
+9 b
+1 680
+11 880
+.1414
+a 8
+c) No, porque existen otras posibilidades, como tres
+mujeres y un hombre.
+5!
+(5  3)!  5 # 4 # 3 # 2 # 1
+P(B4)  105
+2 # 1
+200  .525
+5-7
+a)
+P(A2 @ B4)  30
+2. 5 040 que se calcula:
+105  .286
+b)
+10!
+(10  4)!  10 # 9 # 8 # 7 # 6 # 5 # 4 # 3 # 2 # 1
+6 # 5 # 4 # 3 # 2 # 1
+P(A2 o B4)
+.775
+c)
+3. a) 56 es correcto, el cual se calcula:
+P(A @ B)  P(A).
+5-8
+a) La independencia requiere que
+Una
+posibilidad es:
+8C3 
+n!
+r!(n  r)! 
+8!
+3!(8  3)!  56
+P(visitas frecuentes|sí, ubicación conveniente) 
+b) Sí. Hay 45 combinaciones, que se calculan:
+P(visitas frecuentes)
+10C2 
+n!
+r!(n  r)! 
+10!
+2!(10  2)!  45
+¿60/90  80/195? No, las dos variables no son independientes.
+Por consiguiente, cualquier probabilidad conjunta en
+la tabla debe calcularse aplicando la regla general
+de la multiplicación.
+50P3
+50!
+(50
+3)!
+117 600
+4. a)
+50C3
+50!
+3! (50
+3)!
+19 600
+b)

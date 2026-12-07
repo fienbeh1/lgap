@@ -1,0 +1,49 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+d) Dibuje un polígono de frecuencias. ¿Cuáles son las coordenadas de la marca correspondientes a la primera clase?
+e) Construya un polígono de frecuencias.
+f ) Interprete las millas de viajero frecuente acumuladas utilizando las dos gráficas.
+18. Ecommerce.com, un minorista grande de internet, estudia el tiempo de entrega (el tiempo que
+transcurre desde que se hace un pedido hasta que se entrega) en una muestra de pedidos recientes. Los tiempos de espera se expresan en días.
+Tiempo de espera (días)
+Frecuencia
+0 a 5
+5 a 10
+10 a 15
+15 a 20
+20 a 25
+Total
+a) ¿Cuántos pedidos se estudiaron?
+b) ¿Cuál es el punto medio de la primera clase?
+c) ¿Cuáles son las coordenadas de la primera clase en un polígono de frecuencias?
+d) Trace un histograma.
+e) Dibuje un polígono de frecuencias.
+f ) Interprete los tiempos de espera mediante las dos gráficas.
+Distribuciones de frecuencia acumulativas
+Considere de nuevo la distribución de las ganancias sobre vehículos que vendió Applewood
+Auto Group. Suponga que el interés radica en la cantidad de vehículos que se vendieron con
+una ganancia de menos de $1 400, o la ganancia que se obtuvo en el valor debajo del cual se
+vendió 40% de los vehículos. Estas cantidades se aproximan mediante una distribución de
+frecuencias acumulativas con representación gráfica de un polígono de frecuencias acumulativas.
+OA7 Construir e interpretar
+una distribución de
+frecuencia acumulativa.
+Ejemplo
+La distribución de frecuencias de las ganancias que obtuvo Applewood Auto Group se toma de
+la tabla 2-7.
+Ganancia
+Frecuencia
+$ 200 a $ 600
+600 a 1 000
+1 000 a 1 400
+1 400 a 1 800
+1 800 a 2 200
+2 200 a 2 600
+2 600 a 3 000
+3 000 a 3 400
+Total
+Construya un polígono de frecuencias acumulativas. ¿En menos de qué cantidad se sitúa la
+ganancia que se obtuvo por 75% de los vehículos? ¿En menos de qué cantidad se sitúa
+la ganancia que se obtuvo por sesenta vehículos?
+Como su nombre lo indica, una distribución de frecuencias acumulativas y un polígono de frecuencias acumulativas implican frecuencias acumulativas. Para construir una distribución de
+frecuencias acumulativas, consulte la tabla anterior y observe que 8 vehículos se vendieron con
+Solución

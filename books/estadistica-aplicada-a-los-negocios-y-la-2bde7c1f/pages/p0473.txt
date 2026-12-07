@@ -1,0 +1,88 @@
+CAPÍTULO 12 Análisis de la varianza
+38. Usted emplea un filtro para bloquear el correo no deseado en su bandeja de entrada. Registra el
+número de mensajes bloqueados por día de la semana y utiliza un software estadístico para efectuar el análisis. Los resultados son los siguientes:
+Fuente
+DF
+SS
+MS
+F
+P
+Factor
+1367.8
+228.0
+5.72
+0.000
+Error
+1913.2
+39.9
+Total
+3281.0
+S = 6.313 R-Sq = 41.69% R-Sq(adj) = 34.40%
+Intervalo de confianza individual al 95%
+para la media basada en la desviación
+Desv.
+estándar conjunta.
+Nivel
+N
+Media
+Est.
+----+---------+---------+---------+-----
+Lunes
+74.000
+6.164
+(-----*------)
+Martes
+66.111
+7.288
+(------*------)
+Miércoles
+74.143
+2.268
+(-------*-------)
+Jueves
+62.375
+5.041
+(-------*------)
+Viernes
+75.125
+4.454
+(------*-------)
+Sábado
+63.200
+7.259
+(--------*---------)
+Domingo
+72.375
+9.164
+(-------*------)
+----+---------+---------+---------+-----
+60.0
+66.0
+72.0
+78.0
+Aplique un nivel de significancia de 0.05 para comprobar si esta evidencia sugiere que hay diferencias entre las medias de los distintos días de la semana.
+39. En Shank’s, Inc., empresa publicitaria, desea saber si el tamaño y el color de un anuncio publicitario generan respuestas diferentes de los lectores de revistas. A un grupo de lectores se le muestran anuncios con cuatro colores distintos y de tres tamaños diferentes. A cada lector se le pide
+dar a cada combinación de tamaño y color una calificación entre 1 y 10. Suponga que las calificaciones siguen la distribución normal. La calificación de cada combinación se muestra en la siguiente tabla (por ejemplo, la calificación de un anuncio pequeño en color rojo es 2).
+Tamaño
+Color del anuncio
+del anuncio
+Rojo
+Azul
+Naranja
+Verde
+Pequeño
+Mediano
+Grande
+¿Hay alguna diferencia en la eficacia de un anuncio con base en su color y su tamaño? Utilice el
+nivel de significancia de 0.05.
+40. En el área de Columbus, Georgia, hay cuatro restaurantes McBurger. En la siguiente tabla se muestran los números de hamburguesas que vendió cada uno de ellos en cada una de las últimas seis
+semanas. A un nivel de significancia de 0.05 y cuando se considera el factor de la semana, ¿hay
+alguna diferencia entre los números medios que vendieron los cuatro restaurantes?
+Restaurante
+Semana
+Metro
+Interestatal
+Universidad
+Río
+a) ¿Hay alguna diferencia entre las medias de tratamiento?
+b) ¿Hay alguna diferencia entre las medias de bloqueo?

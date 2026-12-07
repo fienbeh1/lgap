@@ -1,0 +1,33 @@
+De los 16 tipos de anualidades que se pueden formar, las tres más usuales, que
+serán estudiadas en este capítulo, son:
+r las anualidades ciertas, simples, vencidas e inmediatas, conocidas simplemente
+como anualidades vencidas;
+r las anualidades ciertas, simples, anticipadas e inmediatas, conocidas simplemente
+como anualidades anticipadas y
+r las anualidades ciertas, simples, vencidas y diferidas, conocidas simplemente
+como anualidades diferidas.
+Ejercicios 7.1
+1. ¿Qué es una anualidad?
+2. ¿Cuáles son los cuatro criterios de clasificación de las anualidades?
+3. ¿Cuáles son los tres tipos más comunes de anualidades?
+4. Una persona compra una bicicleta a crédito mediante 18 pagos quincenales de $384.50 cada uno. Identifique la anualidad, el período de pago y el
+plazo de la anualidad.
+5. Dé un ejemplo de anualidad…
+a) vencida.
+b) anticipada.
+c) vencida, diferida.
+d) anticipada, diferida.
+7.2 Anualidades vencidas
+Como se mencionó anteriormente, de los 16 tipos de anualidades que se pueden formar, las anualidades ciertas, simples, vencidas e inmediatas son de las más utilizadas
+en el mundo de las finanzas. Es común referirse a este tipo de anualidades como
+anualidades vencidas o anualidades ordinarias.
+El monto de una anualidad vencida es el valor acumulado de una sucesión de pagos iguales efectuados al final de cada período de pago. A continuación se presenta un
+ejemplo de cálculo del monto de una anualidad vencida.
+Suponga que se depositan $5000 al final de cada mes en un banco que paga una
+tasa de interés del 1.5% mensual capitalizable cada mes. ¿Cuál será el monto al cabo
+de seis meses?
+El diagrama de tiempo es el siguiente:
+F
+meses
+donde F es el monto de la anualidad.
+Matemáticas financieras

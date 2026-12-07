@@ -1,0 +1,104 @@
+CAPÍTULO 1 ¿Qué es la economía?
+Gráficas de series de tiempo
+Una gráfica de series de tiempo mide periodos, por
+ejemplo, meses o años, en el eje x y coloca en el eje y la
+variable o variables en las que estamos interesados. La
+figura A1.2, la cual proporciona información sobre el
+precio de la gasolina, es un ejemplo de este tipo de
+gráfica. En esta figura medimos el tiempo en años,
+comenzando en 1973. El precio de la gasolina (la
+variable que nos interesa) se mide en el eje y.
+El propósito de una gráfica de series de tiempo es
+permitirnos visualizar cómo cambia una variable con el
+paso del tiempo y de qué manera se relaciona su valor
+en un periodo con su valor en otro.
+Una gráfica de series de tiempo comunica una
+enorme cantidad de información de manera rápida y
+sencilla, tal como se ilustra en este ejemplo. Esta gráfica
+nos indica:
+■El nivel del precio de la gasolina: cuándo es alto y
+cuándo es bajo. Cuando la línea está muy alejada del
+eje x, significa que el precio es alto, como sucedió en
+1981; cuando se encuentra cerca del eje x, el precio
+es bajo, como ocurrió en 1998.
+■Cómo cambia el precio, ya sea que suba o baje.
+Cuando la pendiente de la línea es ascendente, como
+en 1979, el precio está subiendo. Cuando la
+pendiente de la línea es descendente, como en 1986,
+el precio está bajando.
+■La velocidad a la que el precio cambia, ya sea que suba
+o baje rápida o lentamente. Si la pendiente de la línea
+es muy pronunciada, significa que el precio sube o
+baja rápidamente; si no lo es tanto, el precio sube
+o baja lentamente. Por ejemplo, el precio subió
+muy rápido entre 1978 y 1980, y con mayor lentitud
+entre 1994 y 1996. El precio bajó muy rápido entre
+1985 y 1986 y lentamente entre 1990 y 1994.
+Una gráfica de series de tiempo también revela la
+existencia o no de una tendencia. Una tendencia es el
+comportamiento general que muestra una variable en su
+movimiento hacia una dirección específica. La
+tendencia podría ser a la baja o a la alza. En la figura
+A1.2 podemos ver que el precio de la gasolina tuvo una
+tendencia general descendente durante las décadas de
+1980 y 1990. Es decir, aunque el precio subió y bajó, la
+tendencia general del precio fue a la baja. En lo que va
+del presente siglo, la tendencia ha sido a la alza.
+Una gráfica de series de tiempo también nos ayuda
+a detectar fluctuaciones de una variable alrededor de su
+tendencia. En la figura A1.2 podemos ver algunos picos
+y depresiones en el precio de la gasolina.
+Por último, una gráfica de series de tiempo nos
+permite comparar en un instante la misma variable en
+diferentes periodos. La figura A1.2 muestra que las
+décadas de 1970 y 1980 fueron distintas a la década de
+FIGURA A1.2
+Una gráfica de series
+de tiempo
+Precio de la gasolina (dólares de 2006 por galón)
+3.00
+Alto
+2.50
+Sube
+rápidamente
+2.00
+Baja
+rápidamente
+Sube
+lentamente
+1.50
+Baja
+lentamente
+Bajo
+1.00
+Año
+Las gráficas de series de tiempo trazan el nivel de una variable en el eje y, y lo contrastan con un tiempo específico
+(día, semana, mes o año) en el eje x. Esta gráfica muestra
+el precio de la gasolina (en dólares de 2006 por galón)
+cada año desde 1973 hasta 2006. Indica cuándo el
+precio de la gasolina era alto y cuándo era bajo; cuándo
+subió el precio y cuándo bajó, así como cuándo cambió
+muy rápido y cuando lo hizo lentamente.
+animación
+1990. El precio de la gasolina fluctuó más en aquellas
+dos décadas que en la de 1990.
+Es claro que una gráfica de series de tiempo
+comunica una enorme cantidad de información y lo
+hace en un espacio mucho menor que el que usamos
+para describir sólo algunas de sus características. Sin
+embargo, hay que “leer” la gráfica para obtener toda esta
+información.
+Gráficas de corte transversal
+Una gráfica de corte transversal muestra los valores de
+una variable económica para diferentes grupos o
+categorías en un momento dado. La figura A1.3, que se
+conoce como gráfica de barras, es un ejemplo de una
+gráfica de corte transversal.
+La gráfica de barras de la figura A1.3 muestra
+10 actividades recreativas y los porcentajes de la
+población estadounidense que participaron en ellas
+en 2005. La longitud de cada barra indica el
+porcentaje de la población. Esta figura nos permite
+comparar la popularidad de estas 10 actividades de
+manera más rápida y clara que si sólo viéramos una
+lista de cifras.

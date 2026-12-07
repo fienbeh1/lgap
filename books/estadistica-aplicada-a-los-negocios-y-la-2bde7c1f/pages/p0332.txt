@@ -1,0 +1,51 @@
+9.3 Intervalos de confianza de una media poblacional
+Por fortuna, se utiliza la desviación estándar de la muestra para estimar la desviación estándar poblacional. Es decir, se utiliza s, la desviación estándar de la muestra, para estimar ,
+la desviación estándar de la población. No obstante, al hacerlo no es posible utilizar la fórmula (9-1). Como no conoce , no puede utilizar la distribución z. Sin embargo, hay una solución:
+utilizar la desviación estándar de la media y sustituir la distribución z con la distribución t.
+La distribución t es una distribución de probabilidad continua, con muchas características
+similares a las de la distribución z. William Gosset, experto cervecero, fue el primero en estudiar la distribución t.
+Estadística en acción
+Estaba especialmente interesado en el comportamiento exacto de la distribución del
+siguiente estadístico:
+s1n
+t  X  
+Aquí, s es un estimador de . Le preocupaba en particular la discrepancia entre s y  cuando
+s se calculaba a partir de una muestra muy pequeña. La distribución t y la distribución normal
+estándar se muestran en la gráfica 9-1. Observe que la distribución t es más plana y que se
+extiende más que la distribución normal estándar. Esto se debe a que la desviación estándar
+de la distribución t es mayor que la distribución normal estándar.
+William Gosset nació en
+Inglaterra en 1876 y
+murió allí en 1937.
+Trabajó muchos años en
+Arthur Guinness, Sons
+and Company. En realidad, en sus últimos años
+estuvo a cargo de
+Guiness Brewery en
+Londres. Guinness prefería que sus empleados
+utilizaran seudónimos
+cuando publicaban trabajos, de modo que, en
+1908, cuando Gosset
+escribió “The Probable
+Error of a Mean”, utilizó
+el nombre de Student.
+En este artículo describió
+por primera vez las propiedades de la distribución t.
+Distribución z
+Distribución t
+GRÁFICA 9-1 Distribución normal estándar y distribución t de Student
+Las siguientes características de la distribución t se basan en el supuesto de que la población de interés es de naturaleza normal, o casi normal.
+• Como en el caso de la distribución z, es una distribución continua.
+• Como en el caso de la distribución z, tiene forma de campana y es simétrica.
+• No existe una distribución t, sino una familia de distribuciones t. Todas las distribuciones
+t tienen una media de 0, y sus desviaciones estándares difieren de acuerdo con el tamaño de la muestra, n. Existe una distribución t para un tamaño de muestra de 20, otro para
+un tamaño de muestra de 22, etc. La desviación estándar de una distribución t con 5
+observaciones es mayor que en el caso de una distribución t con 20 observaciones.
+• La distribución t se extiende más y es más plana por el centro que la distribución normal
+estándar (vea la gráfica 9-1). Sin embargo, conforme se incrementa el tamaño de la muestra, la distribución t se aproxima a la distribución normal estándar, pues los errores que se
+cometen al utilizar s para estimar  disminuyen con muestras más grandes.
+Como la distribución t de Student posee mayor dispersión que la distribución z, el valor de t
+en un nivel de confianza dado tiene una magnitud mayor que el valor z correspondiente. La
+gráfica 9-2 muestra los valores de z para un nivel de confianza de 95% y de t para el mismo
+nivel de confianza cuando el tamaño de la muestra es de n  5. En breve se explicará la forma
+como se obtuvo el valor real de t. Por el momento, observe que, con el mismo nivel de confianza, la distribución t es más plana o más amplia que la distribución normal estándar.

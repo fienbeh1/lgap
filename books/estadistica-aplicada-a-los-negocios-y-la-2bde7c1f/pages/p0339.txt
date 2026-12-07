@@ -1,0 +1,64 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+PROPORCIÓN Fracción, razón o porcentaje que indica la parte de la muestra de la población
+que posee un rasgo de interés particular.
+Como ejemplo de proporción, una encuesta reciente indicó que 92 de cada 100 entrevistados estaban de acuerdo con el horario de verano para ahorrar energía. La proporción de la
+muestra es de 92/100, o 0.92, o 92%. Si p representa la proporción de la muestra, X el número de éxitos y n el número de elementos de la muestra, se determina una proporción muestral
+de la siguiente manera:
+Estadística en acción
+(9-3)
+p  X
+n
+La proporción de la población se define por medio de . Por consiguiente,  se refiere al porcentaje de éxitos en la población. Recuerde, del capítulo 6, que  es la proporción
+de éxitos en una distribución binomial. Esto permite continuar la práctica de utilizar letras griegas para identificar parámetros de población y letras latinas para identificar estadísticas muestrales.
+Para crear el intervalo de confianza de una proporción, es necesario cumplir con los
+siguientes supuestos:
+1.
+Las condiciones binomiales, estudiadas en el capítulo 6, han quedado satisfechas. En
+resumen, estas condiciones son:
+a) Los datos de la muestra son resultado de conteos.
+b) Sólo hay dos posibles resultados (lo normal es referirse a uno de los resultados como
+Los resultados de muchas
+encuestas que aparecen
+en periódicos, revistas de
+noticias y televisión utilizan intervalos de confianza. Por ejemplo, una
+encuesta reciente de 800
+televidentes de Toledo,
+Ohio, reveló que 44%
+observaba las noticias de
+la noche en la estación
+local afiliada a CBS. El
+artículo también indicó
+que el margen de error
+fue de 3.4%. El margen
+de error es, en realidad,
+la cantidad que se suma y
+resta del estimador puntual para determinar los
+puntos extremos de un
+intervalo de confianza.
+De acuerdo con la fórmula (9-4) y el nivel de confianza de 95 por ciento:
+éxito y al otro como fracaso).
+c) La probabilidad de un éxito permanece igual de una prueba a la siguiente.
+d) Las pruebas son independientes. Esto significa que el resultado de la prueba no influzC
+p ( 1  p)
+n
+ye en el resultado de otra.
+2.
+Los valores n y n(1  ) deben ser mayores o iguales que 5. Esta condición permite recurrir al teorema central del límite y emplear la distribución normal estándar, es decir, z, para
+completar un intervalo de confianza.
+ 1.96C
+.44(1  .44)
+ 0.034
+El desarrollo del estimador puntual de la proporción de la población y el intervalo de confianza de una proporción de población es similar a hacerlo para una media. Para ilustrarlo,
+considere lo siguiente: John Gail es candidato para representar al tercer distrito de Nebraska
+ante el Congreso. De una muestra aleatoria de 100 electores en el distrito, 60 indican que planean votar por él en las próximas elecciones. La proporción de la muestra es de 0.60, pero no
+se conoce la proporción poblacional. Es decir, no se conoce qué proporción de electores de
+la población votará por Gail. El valor de la muestra, 0.60, es el mejor estimador del parámetro
+poblacional desconocido. Así, p, que es de 0.60, constituye un estimador de , que no se
+conoce.
+Para crear el intervalo de confianza de una proporción de población se aplica la fórmula:
+(9-4)
+p  z C
+p(1 p)
+n
+Un ejemplo ayudará a explicar los detalles para determinar un intervalo de confianza y el
+resultado.

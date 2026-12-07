@@ -1,0 +1,217 @@
+Capítulo 2 Estadística descriptiva Parte 2
+R
+Respuestas
+1.
+Número de horas que ven televisión las familias
+Frevuencia
+Gasto diario (S)
+10.00
+12.50
+Estadisticos
+12.00
+Media =
+12.56
+11.50
+Desviación Estándar =
+1.38
+13.00
+14.00
+Cuartil 3 =
+13.25
+15.00
+Percentil 35 =
+12.00
+14.50
+12.50
+Decil 3 =
+12.00
+=PERCENTIL(B32:B51.0.3)
+Horas
+12.00
+12.00
+14.00
+13.00
+Frecuencia
+Número de horas que ven televisión las famiias
+12.00
+15.00
+12.00
+u4
+12.40
+12.30
+11.00
+10.50
+2.
+0.5
+€5
+12.5
+15.5
+18.5
+Horas
+Estadisticos
+Resultados
+7. a) Promedio mensual = $10 766.67.
+Media
+26.69
+Mediana
+b) Varianza = 342380.95;
+Moda
+Desviación estándar
+5.01
+desviación estándar = $585.13.
+Varianza de la muestra
+25.125
+8. Media = 12.87; mediana = 12; y moda =12.
+Rango
+Sego cunril
+Varianza = 4.410;desviación estándar = 2.1.
+Percentil 45
+9. Media = 2.14; mediana = 2; y moda = 3
+3.
+Varianza = 0.81; desviación estándar = 0.89.
+Nüm
+Intervalos de clase
+x
+t
+f1{x}
+x₁-X
+{x₁-x²
+f,{x1-x}y
+F
+10. a) 10766.67;
+c) 10300, 11 250;
+4.96
+5:55
+37.1
+-1.21
+1.45
+10.17
+1V3
+5.65
+6.36
+6.35
+7:05
+0.19
+0.04
+0.38
+2.30
+b) 585.13;
+d) −1.55, –0.12.
+7.06
+7.75
+0.89
+0.80
+5.60
+7.75
+8.15
+B1
+1.59
+2.54
+11. a) X = 8.09, Me = 8.32, = M, 5.87,
+Total
+234 2
+26.08
+S = 1.51, S2 = 2.28;
+Enor = 0.5
+L = 0.7
+Varianza = 0.75
+Media = 6.51
+d2 = 3
+d=1
+Mediana = 6.49
+b) 68.6%;
+d) 60%;
+Desviación Estandlar 0.86
+Moda = 6.53
+c) 85.7%;
+e) Negativa
+Sesgo= negaivo o a la izquierda
+media < mediana < moda
+6.51< 6.49 <6.53
+12. El valor de la media muestral es de 13.8 y está dentro
+Soluciónen miles de pesos
+del intervalo(12.5 a 16.5 min); por tanto, su política
+es buena y eficiente, y debe seguirla; s² = 25.47 y s =
+4.
+5.05.
+Estadisticos
+Resultados
+13. a) X = 81.29, Me = 82.0, = M, = 86.
+Media
+7.83
+b) s =10.7, s² =114.68
+Mediana
+8.00
+moda
+8.00
+Desviación estándar
+0.66
+14. a) X = 13.9, Me = 12.0, = M, 12.0.
+Varianza de la muestra
+0.42
+b) s = 6.06, s2 = 36.8.
+5. Media = 20.24; varianza = 0.144;
+c) 0.59 platocúrtica.
+desviación estándar = 0.379.
+d) 43.64%.
+6.
+e) Cuartil: Q1 = 9.5; y Q3 = 16.5.
+Clase
+Intervalos de clase
+x
+t
+FI
+x0)
+xX
+(x-X)3
+t(x-Xj²
+f ) Asimetría positiva.
+g) 4.60.
+-0.6
+2.5
+0.5
+3.5
+3.5
+6.5
+4.02
+1.02
+16.1604
+1.0404
+226.25
+17.69
+15. Media ponderada = 7.19
+12.5
+9.5
+6.5
+12.5
+15.5
+9.5
+-1.98
+4.98
+.7.98
+63.6804
+24.8004
+3.9204
+124.00
+127.36
+43.12
+16. Media ponderada = $0.78
+15.5
+18.5
+-10.98
+120.5604
+120.56
+Total
+18.5
+21.5
+658.98
+17. Media ponderada = $11.50
+n= 50
+Varianza·13.45
+18. Media geométrica = 14.83%
+K= 6.61
+Desviación estándar 3.67
+5= 2.57
+Error = 0.5
+Media = 6.02
+19. Media geométrica = 3.464%

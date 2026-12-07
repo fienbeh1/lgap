@@ -1,0 +1,30 @@
+Cálculo de las Variaciones
+Variación del Precio de Materiales
+La diferencia entre el costo real y el costo estándar de los materiales empleados se refleja en
+dos variaciones: la variación del precio de los materiales y la variación del uso de los
+materiales.
+La variación del precio de los materiales representa la diferencia entre el costo estándar de las
+cantidades reales compradas y el costo real de estos materiales. Refiriéndose al anexo 10-1,
+supongamos que la compañía Nielsen compró
+80 000 000 metros de lino a $7.60 pesos el metro. La variación del precio de los materiales se
+calcularía de la siguiente manera:
+Costo real del lino comprado 80 000 000 m. a $7.60
+$608 000 000
+Costo estándar del lino comprado 80 000 000 m. a $ 7.50
+600 000 000
+Variación desfavorable del
+precio de
+los materiales $8 000 000
+O se podría calcular de esta manera:
+Costo real, por metro............ $7.60
+Costo estándar, por metro
+7.50
+Variación de precio, por metro
+Metros comprados
+80 000 000
+Variación desfavorable del precio
+$8 000 000
+La variación del precio de los materiales puede deberse a diversos factores entre los que se
+incluyen cambios de precio, tamaño antieconómico de las órdenes de compra, escasez de
+suministros, pedidos urgentes, procedimientos de compra deficientes, cargos de flete excesivos
+o a no aprovechar los descuentos permitidos. En la práctica es sumamente difícil separar los

@@ -1,0 +1,92 @@
+Problemas
+mayores de edad 1 056. La Secretaría de Salubridad y
+Asistencia del estado aplicará una campaña de vacunación contra el dengue y zika a la población.
+de todos los días son lluviosos y nublados P (A y B) 5
+0.10; y 30% que los días sean nublados P (B) 5 0.30.
+a) ¿Cuál es la probabilidad de seleccionar un día lluvioa) ¿Cuál es la probabilidad de que sea hombre y menor
+so, dado que el día está nublado?
+de 18 años?
+b) ¿Cuál es la probabilidad de que sea un día lluvioso y
+b) ¿Cuál es la probabilidad de que sea mujer, si es adulto?
+nublado?
+c) ¿Cuál es la probabilidad de que sea hombre o menor
+31. En una tienda se exhiben 15 chalecos para caballero en
+tres tallas diferentes (tres chicos, seis medianos y seis
+grandes). Si se seleccionan dos chalecos al azar, ¿cuál es
+la probabilidad de que ambos chalecos sean chicos?
+de 18 años?
+d) Demostrar que ser mujer o adulto son sucesos independientes.
+32. El minisúper, “Lo que necesita”, recibe un lote de 10 000
+latas de atún empacadas en doscientas cajas de 50 latas
+cada una. Por experiencias anteriores se sabe que 10%
+de las latas está golpeada o tiene desprendida la etiqueta
+y 90% está en buen estado. El encargado de recibir este
+lote selecciona dos cajas al azar y de cada caja seleccionada extrae una lata de manera aleatoria. ¿Cuál es la
+probabilidad de que ambas latas no estén defectuosas?
+36. El administrador de la boutique “Todo para su fiesta”
+desea conocer la relación del tipo de cliente y la forma de
+pago, para lo cual aplicó un cuestionario durante un mes
+a sus clientes, obteniendo los siguientes datos:
+Cuadro de contingencia.
+Pago
+33. Un laboratorio farmacéutico de la Ciudad de México tiene
+contratadas a 250 personas, a quienes les realizó una encuesta de hábitos. En la pregunta ¿fumas cigarrillo?, se
+obtuvo la información de que sí, en 130 empleados; por
+lo cual se les destinó a un área especial al aire libre. En el
+laboratorio trabajan 150 hombres, de los cuales 85 fuman.
+Cliente
+Crédito (C)
+Contado (A)
+Total
+Frecuente (F )
+Eventual (E )
+Total
+a) ¿Qué probabilidad existe de que sea cliente frecuena) Construir un cuadro de contingencias o valores.
+te?
+b) Construir un cuadro de probabilidad.
+b) ¿Qué probabilidad hay de que sea cliente frecuente y
+c) Calcular las probabilidades de los siguientes sucesos:
+pague a crédito?
+d) El empleado fume cigarrillos.
+c) ¿Qué probabilidad de que sea un cliente eventual o
+e) Que sea hombre y fume cigarrillos.
+pague a crédito?
+f ) Que sea hombre o fume cigarrillos.
+d) ¿Qué probabilidad hay de que sea cliente frecuente
+dado que paga a crédito?
+g) Si se encuentra con un empleado (hombre) caminando hacia el área de fumar, ¿cuál es la probabilidad de
+que fume?
+37. La señora Silvia Pineda vende en su tienda virtual (por
+internet) dos tipos de línea de ropa; la primera línea es
+económica y la otra es cara. La semana pasada recibió
+1 000 pedidos. En el siguiente cuadro de contingencia
+se muestra la línea de productos por el sexo de los compradores.
+h) Demostrar que el fumar y el sexo de los empleados, son
+sucesos independientes.
+34. En el Instituto de Política y Cultura hay 116 investigadores. Ochenta y cinco de ellos hablan inglés, 26 francés y
+15 ni inglés ni francés.
+Cuadro de contingencia.
+Cuadro de contingencia.
+Línea de productos
+a) ¿Cuál es la probabilidad de que el investigador hable
+Sexo
+Económica (E )
+Cara (C)
+Total
+inglés?
+b) ¿Cuál es la probabilidad de que hable inglés y franHombres (H )
+cés?
+Mujeres (M )
+c) ¿Cuál es la probabilidad de que hable inglés o francés?
+Total
+1 000
+d) ¿Cuál es la probabilidad de que hable francés dado
+que no hable inglés?
+a) ¿Cuál es la probabilidad de que el pedido sea de la
+línea económica y el comprador sea mujer?
+e) Demostrar que el suceso de hablar inglés es independiente de que hable francés.
+b) ¿Cuál es la probabilidad de que el pedido sea realizado por una mujer?
+35. En un pueblo del estado de Chiapas de 4 518 habitantes,
+1 723 son mujeres y el resto hombres. El número de mujeres menores de 18 años es 1 234, y el total de personas
+c) ¿Cuál es la probabilidad de que el pedido sea de la
+línea económica?

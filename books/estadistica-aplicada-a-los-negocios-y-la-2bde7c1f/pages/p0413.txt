@@ -1,0 +1,60 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+sión las parejas en que sólo trabaja uno de los cónyuges fue 61 minutos por día, con una desviación estándar de 15.5 minutos. Las parejas en que los dos trabajan, el número medio de minutos
+que ven televisión fue de 48.4 minutos, con una desviación estándar de 18.1 minutos. Con un nivel
+de significancia de 0.01, ¿se puede concluir que, en promedio, las parejas en que sólo trabaja
+uno de los cónyuges pasan más tiempo juntos viendo televisión? En el estudio había 15 parejas
+en que sólo uno trabaja y 12 en que trabajan los dos.
+17. Lisa Monnin es la directora de presupuestos de Nexos Media, Inc. Ella quiere comparar los gastos diarios en viáticos del personal de ventas con los gastos del personal de auditoría, para lo cual
+recopiló la información siguiente sobre las muestras.
+Ventas (dólares)
+Auditoría (dólares)
+Con un nivel de significancia de 0.10, ¿puede Monnin concluir que los gastos diarios medios del
+personal de ventas son mayores que los del personal de auditoría? ¿Cuál es el valor de p?
+18. La Area Chamber of Commerce de Tampa Bay (Florida) quería saber si el salario semanal medio
+de las enfermeras era mayor que el de los maestros de escuela. Para esta investigación recopiló
+la información siguiente sobre las cantidades que ganó la semana pasada una muestra de maestros y enfermeras.
+Maestros de escuela (dólares)
+Enfermeras (dólares)
+¿Es razonable concluir que es mayor el salario semanal medio de las enfermeras? Utilice un nivel
+de significancia de 0.01. ¿Cuál es el valor p?
+Medias poblacionales con desviaciones estándares desiguales
+En las secciones anteriores fue necesario suponer que las poblaciones tenían desviaciones
+estándares iguales. En otras palabras, no se conocían las desviaciones estándares de las
+poblaciones, sino que se suponían iguales. En muchos casos, ésta es una suposición razonable, pero ¿qué sucede si no son iguales? En el capítulo siguiente se presenta un método formal para probar esta suposición de varianzas iguales.
+Si no es razonable suponer que las desviaciones estándares poblacionales son iguales, se
+emplea un estadístico muy similar a la fórmula (11-2). Las desviaciones estándares de las
+muestras, s1 y s2, se emplean en lugar de las desviaciones estándares de las poblaciones respectivas. Además, los grados de libertad se ajustan hacia abajo mediante una fórmula de
+aproximación compleja. El efecto es reducir el número de grados de libertad de la prueba, lo
+cual requerirá un valor mayor del estadístico de prueba para rechazar la hipótesis nula.
+OA4 Ejecutar la prueba de
+hipótesis de que dos medias
+poblacionales independientes
+son iguales, bajo el supuesto
+de desviaciones estándares
+poblacionales desiguales
+pero desconocidas.
+La fórmula del estadístico t es:
+A
+t 
+X1  X2
+s2
+ s2
+n1
+n2
+Los grados de libertad estadística se determinan mediante:
+gl
+[(s2
+1/n1)
+(s2
+2/n2)]2
+(s2
+n1
+(s2
+1/n1)2
+2/n2)2
+n2
+(11-7)
+(11-8)
+donde n1 y n2 son los tamaños muestrales respectivos, y s1 y s2, las desviaciones estándares
+de las muestras respectivas. Si es necesario, esta fracción se redondea hacia abajo a un valor
+entero. En el ejemplo siguiente se ilustran los detalles.

@@ -1,0 +1,61 @@
+Ejercicios del capítulo
+a) ¿Qué nombre recibe el dibujo?
+b) ¿Qué regla de la probabilidad se ilustra?
+c) B representa el evento que se refiere a la selección de una familia que recibe prestaciones
+sociales. ¿A qué es igual P(B)  P(~B)?
+55. En un programa de empleados que realizan prácticas de gerencia en Claremont Enterprises, 80%
+de ellos son mujeres y 20% hombres. Noventa por ciento de las mujeres fue a la universidad, así
+como 78% de los hombres.
+a) Al azar se elige a un empleado que realiza prácticas de gerencia. ¿Cuál es la probabilidad de
+que la persona seleccionada sea una mujer que no asistió a la universidad?
+b) ¿El género y la asistencia a la universidad son independientes? ¿Por qué?
+c) Construya un diagrama de árbol que muestre las probabilidades condicionales y probabilidades conjuntas.
+d) ¿Las probabilidades conjuntas suman 1.00? ¿Por qué?
+56. Suponga que la probabilidad de que cualquier vuelo de Northwest Airlines llegue 15 minutos después de la hora programada es de 0.90. Seleccione cuatro vuelos de ayer para estudiarlos.
+a) ¿Cuál es la probabilidad de que los cuatro vuelos seleccionados lleguen 15 minutos después
+de la hora programada?
+b) ¿De que ninguno de los vuelos seleccionados llegue 15 minutos después de la hora programada?
+c) ¿De que por lo menos uno de los vuelos seleccionados no llegue 15 minutos después de la
+hora programada?
+57. Kiddie Carts International tiene 100 empleados. Cincuenta y siete de ellos son trabajadores de la
+producción, 40 son supervisores, 2 son secretarias y el empleado que queda es el presidente.
+Suponga que selecciona un empleado.
+a) ¿Cuál es la probabilidad de que el empleado seleccionado sea un trabajador de producción?
+b) ¿Cuál es la probabilidad de que el empleado seleccionado sea un trabajador de producción o
+un supervisor?
+c) Respecto del inciso b), ¿estos eventos son mutuamente excluyentes?
+d ) ¿Cuál es la probabilidad de que el empleado seleccionado no sea trabajador de la construcción ni supervisor?
+58. Joe Mauer, de los Gemelos de Minnesota, tuvo el promedio de bateo más alto en la temporada
+2009 de la liga mayor de béisbol. Su promedio fue de 0.365. Así que suponga que la probabilidad
+de conectar un hit es de 0.365 en cada turno al bate. En cierto juego en particular, suponga que
+bateó tres veces.
+a) ¿Qué tipo de probabilidad constituye este ejemplo?
+b) ¿Cuál es la probabilidad de conectar tres hits en un juego?
+c) ¿De que no conecte ningún hit en un juego?
+d ) ¿De conectar por lo menos un hit?
+59. Quedan cuatro equipos deportivos en una competencia de eliminatorias. Si un equipo resulta favorecido en el marcador de la semifinal por probabilidades de 2 a 1, y otro resulta favorecido en su
+partido por probabilidades de 3 a 1, ¿cuál es la probabilidad de que:
+a) ambos equipos ganen sus juegos?
+b) ninguno de los equipos gane su juego?
+c) cuando menos uno de los equipos gane su juego?
+60. Hay tres claves etiquetadas como “doble diario” en el programa de juegos Jeopardy. Si participan
+tres concursantes igualmente aptos, ¿cuál es la probabilidad de que:
+a) un solo concursante encuentre los tres “doble diario”?
+b) el retador se lleve todos los “doble diario”?
+c) cada uno de los concursantes elija precisamente un “doble diario”?
+61. Brooks Insurance, Inc., pretende ofrecer seguros de vida a hombres de 60 años por internet. Las
+tablas de mortalidad indican que la probabilidad de que un hombre de esa edad sobreviva otro
+año es de 0.98. Si el seguro se ofrece a cinco hombres de 60 años:
+a) ¿Cuál es la probabilidad de que los cinco hombres sobrevivan el año?
+b) ¿Cuál es la probabilidad de que por lo menos uno no sobreviva?
+62. Cuarenta por ciento de las casas construidas en el área de Quail Creek incluyen un sistema de
+seguridad. Se seleccionan 3 casas al azar.
+a) ¿Cuál es la probabilidad de que las tres casas seleccionadas cuenten con sistema de seguridad?
+b) ¿De que ninguna de las tres casas seleccionadas cuente con sistema de seguridad?
+c) ¿De que por lo menos una de las casas seleccionadas cuente con sistema de seguridad?
+d ) ¿Supone que los eventos son dependientes o independientes?
+63. Repase el ejercicio 62, pero suponga que hay 10 casas en el área de Quail Creek y cuatro de ellas
+cuentan con sistema de seguridad. Se eligen tres casas al azar.
+a) ¿Cuál es la probabilidad de que las tres casas seleccionadas cuenten con sistema de seguridad?
+b) ¿Cuál es la probabilidad de que ninguna de las tres casas seleccionadas cuente con sistema
+de seguridad?

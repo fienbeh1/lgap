@@ -1,0 +1,96 @@
+90 Administración de proyectos
+ID
+FUENTE
+A01
+No hay restricción de presupuesto con tal de que el desayuno sea de
+calidad.
+Anfi triones
+Alta
+T01
+La fecha del desayuno no debe tardar más de un mes.
+Pareja invitada
+Media
+Anfi triones
+R01
+Se deberá contar con botiquín de primeros auxilios para una indigestión u otra consecuencia imprevista, pero común en las comidas.
+Otros desayunos exitosos
+Media
+H01
+Se debe prever que pudieran asistir hasta dos personas más.
+Pareja invitada
+Media
+R02
+Se deben considerar imprevistos como falta de luz eléctrica.
+Esposo
+Media
+…
+…
+…
+…
+Discusión. ¿Cómo está constituido el documento? ¿Para qué sirve? ¿Permite tener claridad
+sobre los gustos de los invitados? ¿Quedan ambiguas las necesidades de los involucrados? ¿Se da pie a algún malentendido? ¿Qué acciones realizó la señora para redactarlos?
+¿Habría que añadir algo más?
+Además, la anfi triona elabora dos matrices de rastreo. La primera le permitirá identifi car los productos entregables asociados con cada requisito en las distintas etapas del
+desayuno. La segunda está en blanco y, durante la ejecución, le permitirá anotar el avance
+(estatus) de los requisitos. Ambas le ayudarán a asegurarse de que en todas las etapas se
+estará atendiendo el cumplimiento de los requisitos y, si hubiera cambios, se le facilitará
+administrarlos. A continuación se muestran fragmentos de dichas matrices.
+Preparar y
+cocinar alimentos
+Servir
+Comer
+y convivir
+Abastecer
+Poner la mesa
+El plato principal
+será omelet de
+jamón.
+Huevos comprados
+—
+Omelet cocida
+Omelet servida
+Omelet
+degustada
+Jamón comprado
+Huevos comprados
+—
+Omelet cocida
+Omelet servida
+Omelet
+degustada
+Los huevos no
+deben quedar
+muy cocidos.
+Ingredientes de
+salsa comprados
+—
+Salsa preparada
+Salsa servida
+Salsa
+degustada
+Al menos debe
+incluirse una
+salsa roja.
+Huevos comprados
+—
+Omelet cocida
+Omelet servida
+Omelet
+degustada
+Los huevos no
+deben cocinarse
+muy batidos.
+Vegetales de ensalada
+comprados
+De preferencia,
+se consumen
+productos
+orgánicos.
+—
+Ensalada
+preparada
+Ensalada servida
+Ensalada
+degustada
+Ingredientes de la salsa
+comprados

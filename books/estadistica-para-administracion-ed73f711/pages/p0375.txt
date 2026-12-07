@@ -1,0 +1,42 @@
+Ejemplos de diagramas de dispersión
+Estas relaciones se pueden expresar mediante una fórmula matemática e indicar si están perfectamente correlacionadas. Por ejemplo, en física, la presión de una masa gaseosa es directamente proporcional a su temperatura, y se expresa como P 5 kT, en donde P es la presión, T la temperatura y k la constante de proporcionalidad. En otro ejemplo, cuando las variables no tienen
+relación no pueden expresarse matemáticamente, porque si aumenta o disminuye una variable en
+nada afecta a la otra. Asimismo, no existe relación entre el coeficiente intelectual y la estatura de
+una persona, ni tampoco el que entre más empleados tenga una empresa mayores serán sus ventas.
+¿Cómo se puede determinar si existe una relación o no entre las variables?
+El primer paso es determinar las variables a estudiar, después recopilar los datos correspondientes a cada variable, y luego elaborar una gráfica. Las parejas de datos (x, y) forman una gráfica que se llama diagrama de dispersión, con la que puede determinarse, en cierta forma, la relación entre las variables estudiadas.
+Los diagramas de dispersión existentes son el de relación directa entre variables, el de relación
+inversa y el que carece de una relación. A su vez, estas relaciones pueden ser lineales o no lineales.
+Ejemplos de diagramas de dispersión
+a) Relación directa entre variables.
+Si en una empresa aumentan los gastos en publicidad, se espera que también aumenten las
+ventas (cuadro 9.1).
+C
+Cuadro 9.1 Gastos de publicidad y ventas
+Gastos en publicidad ($)
+Ventas ($)
+230 560
+302 056
+410 720
+530 750
+645 890
+789 456
+1 205 150
+1 357 856
+Como se observa en la figura 9.1, la relación que existe en las variables es directa, y si se
+trazara una línea recta entre los puntos, esta presentaría una pendiente positiva; para confirmar lo anterior, dibuje la línea recta sobre un papel transparente.
+1 600 000
+1 400 000
+1 200 000
+1 000 000
+Ventas ($)
+800 000
+600 000
+400 000
+200 000
+200 000
+400 000
+600 000
+800 000 1 000 000 1 200 000 1 400 000
+Gastos en publicidad ($)
+F Figura 9.1 Relación directa entre las variables gasto en publicidad y ventas.

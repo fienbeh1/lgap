@@ -1,0 +1,42 @@
+hacer frente a un competidor adicional, estime el valor de las ventas
+mensuales.
+13. Una fábrica de encendedores desechables encuentra que el precio de
+venta de cada encendedor que se produce varía directamente con el
+costo de producción e inversamente con la raíz cuadrada del número
+de encendedores producidos. El costo de producir 1 000 000 de encendedores cada mes es de $3 400 000, y el precio unitario de venta al mayorista es de $8.50. Si el precio unitario de venta se incrementa en $1,
+¿cuántos encendedores se deberán producir si el costo de producción
+aumenta a $4 000 000?
+14. La duración de un viaje por ferrocarril varía en forma directamente
+proporcional a la distancia recorrida e inversamente proporcional a la
+velocidad. A su vez, la velocidad es directamente proporcional a la raíz
+cuadrada de la cantidad de diesel consumido por kilómetro recorrido,
+e inversamente proporcional al número de vagones del tren. Para recorrer 60 km en una hora y llevando 20 vagones, una máquina requiere
+20 litros de diesel. ¿Cuánto diesel se consumirá en un viaje de 70 km
+recorrido en 90 minutos con 23 vagones?
+15. Tres copiadoras imprimen 19 800 hojas en blanco y negro en 2 horas.
+¿Cuánto tiempo tardarán 4 copiadoras iguales a las anteriores en imprimir 22 500 hojas?
+16. Cuatro llaves llenan un tanque de 16 m3 en 10 horas. ¿Cuántas llaves
+iguales a las anteriores serán necesarias para llenar un tanque de 48 m3
+en 20 horas?
+17. Si 8 bombas extraen 1 000 000 de litros de agua en 5 días, trabajando
+6 horas/día, ¿en cuántos días 10 bombas extraerán 1 500 000 litros de
+agua, trabajando 4 horas/día?
+18. Diez máquinas que fabrican latas de aluminio para envasar refresco,
+trabajando 8 horas diarias, han producido 72 000 latas en 5 días. Dos de
+las máquinas fallan cuando faltan por hacer 31 680 latas, que deben ser
+entregadas dentro de dos días. ¿Cuántas horas diarias deben trabajar
+las máquinas restantes para cumplir el pedido?
+19. Una empresa construye un barco empleando 40 trabajadores durante
+70 días, trabajando 8 horas diarias. ¿Cuántos días serán necesarios para
+construir otro barco igual si hay 32 trabajadores y trabajan 10 horas
+diarias?
+20. Una empresa fabrica 12 000 pares de calcetines con 4 trabajadores
+utilizando el 60% de la maquinaria, en 3 días a razón de 6 horas/día.
+¿Cuántos días serán necesarios para fabricar 100 000 pares de calcetines utilizando 8 trabajadores y ocupando la maquinaria al 100% a
+razón de 8 horas/día?
+21. Un campamento militar con 250 hombres tiene provisiones para
+30 días a razón de 3 comidas diarias cada hombre. Si se refuerza con
+100 hombres más, ¿cuántos días durarán las provisiones si cada hombre come sólo 2 veces al día?
+22. Se necesitan tres bobinas de papel de 500 kilogramos cada una para imprimir 5000 ejemplares del primer tomo de una enciclopedia. ¿Cuántas
+bobinas de 375 kilogramos de papel de igual calidad y ancho que el
+Variación proporcional

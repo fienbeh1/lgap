@@ -1,0 +1,61 @@
+PARTE 2 | IDENTIFICACIÓN DE LAS OPORTUNIDADES DE MERCADO
+Las empresas preparan, casi siempre, un pronóstico macroeconómico seguido de un pronóstico sectorial y luego de un
+pronóstico de ventas de la empresa. El pronóstico macroeconómico proyecta la inflación, el desempleo, las tasas de interés, el
+índice de consumo, la inversión empresarial, el gasto público, las exportaciones netas y otras variables. El resultado final es una
+estimación del producto interno bruto (PIB) que se utiliza, junto con otros indicadores del entorno, para prever las ventas de
+un sector industrial. La empresa obtiene su pronóstico de ventas suponiendo que obtendrá cierta participación de mercado.
+¿Cómo desarrollan las empresas sus pronósticos? Por sí mismas o contratando empresas externas, como firmas de
+investigación de mercados, que elaboran sus pronósticos entrevistando a consumidores, distribuidores y otros sectores
+de interés. Las empresas especializadas en la elaboración de pronósticos crean proyecciones de largo alcance sobre componentes específicos del macroentorno, como la población, los recursos naturales y la tecnología. Algunas de estas empresas son IHS Global Insight (la fusión de Data Resources y Wharton Econometric Forecasting Associates), Forrester
+Research y Gartner Group. Las empresas de investigación sobre el futuro definen escenarios hipotéticos. Algunas de
+éstas son Institute for the Future, Hudson Institute y Futures Group.
+Todos los pronósticos se desarrollan a partir de una de estas tres fuentes de información: lo que la gente dice, lo que
+la gente hace y lo que la gente ha hecho. Usar lo que la gente dice requiere un análisis de las intenciones del comprador y
+de las opiniones de la fuerza de ventas y los expertos. Realizar un pronóstico basado en lo que la gente hace consiste en
+colocar el producto en un mercado de prueba para medir la respuesta de los compradores. Para utilizar la base final (lo
+que la gente ha hecho), las empresas analizan los registros de antiguas conductas de compra o utilizan análisis de series
+de tiempo o análisis estadísticos de la demanda.
+ANÁLISIS DE LAS INTENCIONES DE LOS COMPRADORES Pronosticar es el arte de anticipar la posible
+respuesta de los compradores bajo una serie de condiciones. En el caso de bienes de consumo duraderos, como los electrodomésticos, las organizaciones de investigación realizan encuestas periódicas de intención de compra con preguntas
+como: ¿Tiene usted la intención de comprar un automóvil en los próximos seis meses?, y luego colocan las respuestas en
+una escala de probabilidad de compra:
+0.00
+0.20
+0.40
+0.60
+0.80
+1.00
+Definitivamente
+Muy poco
+Probable
+Bastante
+Sumamente
+Definitivamente
+no
+probable
+probable
+probable
+sí
+Las encuestas también preguntan a los consumidores sobre su situación financiera actual y futura y sobre sus expectativas respecto a la economía. Luego, la información recabada se combina para obtener una medición de la confianza
+de los consumidores (como hace Conference Board) o una medida del parecer de los consumidores (como en el caso del
+Survey Research Center de la University of Michigan).
+En el caso de la compra industrial, las organizaciones dedicadas a la investigación pueden realizar encuestas de intención de compra de plantas de producción, equipo o materiales. Sus cálculos suelen presentar un margen de error del
+10 por ciento. Estas encuestas son especialmente útiles para calcular la demanda de productos industriales, bienes de
+consumo duraderos, compras de productos para los que se necesita planificación previa y para productos nuevos. Su
+valor aumenta en la medida en que el número de compradores sea reducido ya que el costo de llegar a ellos es bajo y sus
+intenciones son claras y están dispuestos a revelarlas e implementarlas.
+COMPUESTO DE LAS OPINIONES DE LA FUERZA DE VENTAS Cuando no es práctico entrevistar a los
+compradores, la empresa podría pedir a sus vendedores que estimen las ventas futuras. Sin embargo, pocas empresas
+utilizan los cálculos de la fuerza de ventas sin hacer algunos ajustes previos. Los vendedores podrían mostrarse pesimistas u optimistas, podrían desconocer cómo influyen los planes de marketing de su empresa en las ventas futuras en su
+territorio y podrían subestimar deliberadamente la demanda para que la compañía establezca una cuota de ventas más
+baja. Para fomentar los buenos pronósticos, la empresa podría ofrecer ayuda o incentivos, como información sobre los
+planes de marketing o sobre pronósticos pasados en comparación con las ventas reales.
+Los pronósticos de la fuerza de ventas ofrecen varios beneficios. Es probable que los vendedores conozcan mejor
+las tendencias que cualquier otro grupo y que la elaboración de pronósticos les brinde más confianza en sus cuotas de
+venta y los motive más para conseguirlas. Asimismo, el procedimiento “básico” de elaboración de pronósticos permite
+obtener resultados detallados y desglosados por producto, territorio, cliente y vendedor.
+OPINIÓN DE LOS EXPERTOS Las empresas también pueden obtener pronósticos de expertos, como intermediarios, distribuidores, proveedores, consultores de marketing y asociaciones comerciales. Los pronósticos de los intermediarios están sujetos a las mismas fortalezas y debilidades que los de la fuerza de ventas. Muchas empresas compran
+los pronósticos económicos e industriales a grandes y reconocidas empresas que tienen más información a su disposición y cuentan con mayor experiencia.
+En ocasiones, las empresas pueden invitar a un grupo de expertos para que preparen un pronóstico de ventas. Los expertos intercambian opiniones y elaboran un pronóstico en grupo (método de discusión en grupo) o individualmente, en cuyo
+caso después podrían combinarse éstos para llegar a una proyección única (agrupación de pronósticos individuales). Para
+terminar, se realizarían otras rondas de discusión para formular estimaciones y refinar la información (método Delphi).61

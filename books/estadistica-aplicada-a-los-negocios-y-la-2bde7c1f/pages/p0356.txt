@@ -1,0 +1,41 @@
+Problemas
+Problemas
+1. Un estudio reciente indicó que las mujeres tomaron un promedio de 8.6 semanas sin goce de sueldo después del nacimiento de su hijo. Suponga que esta distribución sigue la distribución normal
+de probabilidad, con una desviación estándar de 2.0 semanas. Considere una muestra de 35 mujeres, quienes recién regresaron a trabajar después del nacimiento de su hijo. ¿Cuál es la probabilidad de que la media de esta muestra sea de por lo menos 8.8 semanas?
+2. El gerente de Tee Short Emporium informa que la cantidad media de camisas vendidas a la semana es de 1 210, con una desviación estándar de 325. La distribución de las ventas se rige por la
+distribución normal. ¿Cuál es la probabilidad de seleccionar una muestra de 25 semanas y encontrar que la media de la muestra es de 1 100 o menos?
+3. El dueño de Gulf Stream Café pretende calcular el número medio de clientes que almuerzan diariamente. Una muestra de 40 reveló una media de 160 al día, con una desviación estándar de 20
+al día. Construya el intervalo de confianza de 98% del número medio de clientes diarios.
+4. El gerente de la sucursal local de Hamburger Express desea calcular el tiempo medio que los clientes esperan en la ventanilla de servicio para el automóvil. Una muestra de 20 clientes esperó un
+tiempo medio de 2.65 minutos, con una desviación estándar de 0.45 minutos. Construya el intervalo de confianza de 90% del tiempo medio de espera.
+5. El gerente de una compañía grande estudia el uso que se da a sus copiadoras. Una muestra aleatoria de seis copiadoras reveló la siguiente cantidad de copias (en miles) que se sacaron el día de
+ayer.
+1 126
+1 011
+1 101
+Construya el intervalo de confianza de 95% de la cantidad media de copias por máquina.
+6. John Kleman es anfitrión del programa de noticias KXYZ Radio 55 AM de Chicago. Durante el programa matutino, John pide a los radioescuchas que se comuniquen y comenten sobre las noticias
+nacionales y locales. Esta mañana, John se quiso enterar de la cantidad de horas diarias que ven
+televisión los niños menores de 12 años. Las últimas cinco personas que se comunicaron informaron que, la noche anterior, sus hijos vieron la televisión la siguiente cantidad de horas:
+3.0
+3.5
+4.0
+4.5
+3.0
+¿Es razonable construir un intervalo de confianza a partir de estos datos para indicar la cantidad
+media de horas diarias que vieron televisión? Si la respuesta es afirmativa, ¿por qué no sería apropiado un intervalo de confianza?
+7. Desde siempre, Widgets Manufacturing, Inc., produce 250 partes al día. Hace poco, el nuevo propietario compró una máquina para fabricar más partes por día. Una muestra de la producción de
+16 días reveló una media de 240 unidades, con una desviación estándar de 35. Construya el intervalo de confianza de la cantidad media de partes producidas al día. ¿Parece razonable concluir
+que se incrementó la producción media diaria? Justifique sus conclusiones.
+8. Un fabricante de baterías para teléfono celular desea calcular la vida útil de su batería (en miles de
+horas). El estimador debe estar dentro de las 0.10 (100) horas. Asuma un nivel de confianza
+de 95% y que la desviación estándar de la vida útil de la batería es 0.90 (900) horas. Determine el
+tamaño de la muestra que se requiere.
+9. El gerente de una tienda de artículos para hacer mejoras domésticas desea calcular la cantidad
+media de dinero que se gasta en la tienda. El estimador debe tener un valor con un margen inferior a $4.00, con un nivel de confianza de 95%. El gerente no conoce el valor de la desviación
+estándar de las cantidades que se han gastado. No obstante, si calcula que el rango va de $5.00
+a $155.00, ¿de qué tamaño debe ser la muestra que necesita?
+10. En una muestra de 200 residentes de Georgetown County, 120 informaron que creen que el
+impuesto predial en el condado es muy alto. Construya el intervalo de confianza de 95% de la proporción de residentes que creen que el impuesto es muy elevado. ¿Es razonable concluir que la
+mayoría de los contribuyentes considera que el impuesto predial es muy alto?
+11. En los últimos tiempos, el porcentaje de consumidores que adquieren un vehículo nuevo por internet ha sido tan alto que a los distribuidores locales les preocupa el efecto de esta situación en su

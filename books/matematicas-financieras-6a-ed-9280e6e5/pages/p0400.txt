@@ -1,0 +1,32 @@
+amortización con depósitos bimestrales anticipados que gana una tasa de
+interés del 12.12% capitalizable cada bimestre. ¿De cuánto deberá ser cada
+uno de los depósitos si el precio de la máquina aumenta cada mes en un
+porcentaje aproximadamente igual a la inflación mensual? La inflación en
+los primeros 5 meses fue del 0.94% mensual y en los meses siguientes fue
+del 1.06% mensual.
+17. ¿A qué tasa de interés tendrían que hacerse 5 depósitos mensuales anticipados de $20 000 para acumular $103 415.75 al momento de realizar el
+quinto depósito? Elabore la tabla de capitalización.
+18. Resuelva el ejercicio anterior suponiendo que los depósitos mensuales
+son vencidos.
+19. Se establece un fondo de amortización realizando los depósitos mostrados en la siguiente tabla. Si la tasa de interés es del 2% bimestral capitalizable cada bimestre, diga cuál es el monto al cabo de un año utilizando
+una tabla de capitalización.
+Bimestre
+Depósito ($)
+16 000
+24 000
+30 000
+20. Con respecto al ejercicio anterior, ¿qué cantidad se debe depositar al final
+del quinto bimestre para lograr que el fondo de amortización tenga un
+monto de $100 000 al final del año? Resuelva mediante una ecuación de
+valor.
+Uso de Excel
+Al igual que en la amortización, Excel permite elaborar tablas de fondos de amortización de una manera fácil y rápida.
+Ejemplo 1
+Una persona debe pagar $115 000 dentro de 5 meses, que es el valor de vencimiento de un pagaré. Por tal motivo, decide realizar 5 depósitos mensuales vencidos en
+un fondo de ahorro que paga el 1% mensual. ¿De cuánto deben ser los depósitos?
+Elabore la tabla de capitalización.
+Solución
+En las celdas A4, B4 y C4 se escriben el monto deseado, la tasa de interés y el número
+de depósitos mensuales, respectivamente. En la celda D4 se calcula el valor del depósito mensual utilizando la función financiera PAGO. Las celdas A4 y D4 están en
+formato de moneda y la celda B4 en formato de porcentaje. Vea la figura 8.6.
+Amortización y fondos de amortización

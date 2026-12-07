@@ -1,0 +1,56 @@
+Planifi cación del proyecto 229
+RiskyProjects
+Permite implementar sistemas de administración y valoración de riesgos, incluida
+su identifi cación; usa la metodología de
+cadena de eventos que defi ne el cronograma con eventos de riesgo, relaciones entre
+riesgos, etcétera.
+www.intaver.com
+@task
+Cuenta con analizador de riesgos
+y benefi cios.
+Web
+www.attask.com
+4.7.6 Ejercicios sugeridos
+1) En el proyecto de la primera Feria Estudiantil de Nuevos Productos que se ha venido describiendo en capítulos anteriores, se han detectado una serie de eventos que
+podrían afectar el proyecto y que deben ser tomados en cuenta para realizar un
+plan realista.
+Adversidades ambientales, pues se realizará al aire libre
+Defi ciente estimación del presupuesto
+Cancelación de proyectos de alumnos participantes
+Falta de pago de alumnos participantes o de algunos departamentos
+Eventos estudiantiles o de otra índole que resten importancia a la feria y, por
+ende, participación de la comunidad
+•
+•
+•
+•
+•
+a) Identifique a qué subcategorías de riesgos pertenecen los mencionados anteriormente, empleando la siguiente Estructura de descomposición de riesgos
+del PMBOK.
+Proyecto
+Externo
+Organizacional
+Administración
+del proyecto
+Técnico
+Requerimiento
+Subcontrata
+Dependencia
+Estimación
+Tecnología
+Regulaciones
+Recursos
+Planificación
+Complejidad
+de interfaces
+Mercado
+Financiamiento
+Seguimiento
+y control
+Clima
+Prioridades
+Desempeño
+y fiabilidad
+Comunicación
+Calidad
+Figura 4.28 Estructura de descomposición de riesgos con algunas categorías y subcategorías típicas

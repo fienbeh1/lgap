@@ -1,0 +1,53 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+Ejercicios del capítulo
+11. Blackbeard’s Phantom Fireworks considera introducir dos nuevos cohetes de botella. La compañía puede agregar los dos a la línea actual, ninguno o sólo uno de ellos. El éxito de estos productos depende de los consumidores. Sus reacciones se resumen como “buena”, P (S1)  0.30;
+“regular”, P (S2)  0.50 o “mala”, P (S3) 0.20. Los ingresos de la compañía, en miles de dólares,
+se estiman en la siguiente tabla de pagos.
+Estado de la naturaleza
+Decisión
+S1
+S2
+S3
+Ninguno
+Sólo el producto 1
+Sólo el producto 2
+Los dos
+a) Calcule el valor monetario esperado de cada decisión.
+b) ¿Qué decisión recomendaría?
+c) Elabore una tabla de pérdida de oportunidad.
+d) Calcule la pérdida de oportunidad esperada de cada decisión.
+e) Calcule el valor esperado de la información perfecta.
+12. Una ejecutiva financiera de Fidelity Investments vive en Boston, pero con frecuencia debe viajar a
+Nueva York. Puede ir a Nueva York en automóvil, tren o avión. El costo de un boleto en avión de
+Boston a Nueva York es de $200, y se estima que el viaje dura 30 minutos con buen clima y 45
+con mal clima. El costo de un boleto de tren es de $100, y el viaje dura una hora con buen clima
+y dos horas con mal clima. El costo de conducir su propio automóvil es de $40, y su duración es
+de tres horas con buen clima y cuatro con mal clima. La ejecutiva asigna un valor de $60 por hora
+a su tiempo. El pronóstico del clima para mañana es 60% posibilidad de mal clima. ¿Qué decisión
+recomendaría? (Sugerencia: establezca una tabla de pagos y recuerde que quiere minimizar los
+costos.) ¿Cuál es el valor esperado de la información perfecta?
+13. Thomas Manufacturing Company dispone de $100 000 para invertir. John Thomas, presidente y
+director ejecutivo de la compañía, quiere ampliar la producción, invertir el dinero en acciones o
+comprar un certificado de depósito del banco. Por supuesto, la incógnita es si la economía continuará en un nivel alto o habrá una recesión. Estima la posibilidad de recesión en 0.20. Si hay recesión o no, el certificado de depósito generará una ganancia de 6%. Si hay una recesión, anticipa
+una pérdida de 10% si amplía su producción y una pérdida de 5% si invierte en acciones. Si no
+hay recesión, una ampliación de la producción generará una ganancia de 15%, y la inversión en
+acciones, una ganancia de 12 por ciento.
+a) ¿Qué decisión debe tomar con la estrategia maxi-min?
+b) ¿Qué decisión debe tomar John Thomas si utiliza la estrategia maxi-max?
+c) ¿Qué decisión tomaría si utiliza el criterio del valor monetario esperado?
+d) ¿Cuál es el valor esperado de la información perfecta?
+14. El departamento de calidad de Malcomb Products debe inspeccionar cada parte en un lote o no
+inspeccionar ninguna de ellas. Es decir, hay dos alternativas de decisión: inspeccionar todas las
+partes o no inspeccionar ninguna. La proporción de partes defectuosas en el lote, Sj, se conoce
+por datos históricos y asume la siguiente distribución de probabilidad.
+Estado de la
+naturaleza,
+Probabilidad
+Sj
+P(Sj)
+.02
+.70
+.04
+.20
+.06
+.10

@@ -1,0 +1,78 @@
+Equilibrio del mercado
+La oferta y la demanda determinan el equilibrio del
+mercado. La figura 3 muestra el precio de equilibrio
+(P*) y la cantidad de equilibrio (Q*) en la intersección
+de las curvas de oferta y de demanda.
+Podemos usar las ecuaciones para encontrar el precio
+de equilibrio y la cantidad de equilibrio. El precio de
+un bien se ajustará hasta que la cantidad demandada
+QD sea igual a la cantidad ofrecida QS. De modo que
+al precio de equilibrio (P*) y a la cantidad de
+equilibrio (Q*),
+QD = QS = Q*.
+Para hallar el precio de equilibrio y la cantidad de
+equilibrio, sustituya Q* por QD en la ecuación de
+demanda y Q* por QS en la ecuación de oferta.
+Entonces el precio es el precio de equilibrio (P*),
+que nos da
+P* = a - bQ*
+P* = c + dQ*.
+Observe que:
+a - bQ* = c + dQ*.
+Ahora despeje Q*:
+a - c = bQ* + dQ*
+a - c = 1b + d2Q*
+Q* = a - c
+b + d .
+Para encontrar el precio de equilibrio, (P*), sustituya
+Q* en la ecuación de demanda o en la ecuación de
+oferta.
+Precio
+Oferta
+Equilibrio
+de mercado
+P*
+Demanda
+Q*
+Cantidad
+Figura 3 Equilibrio de mercado
+Nota matemática
+Mediante la ecuación de demanda, tenemos que
+P* = a - b a a - c
+b + d b
+a1b + d2 - b1a - c2
+P* =
+b + d
+P* = ad + bc
+b + d .
+De manera alternativa, mediante la ecuación de
+oferta, tenemos que
+P* = c + d a a - c
+b + d b
+c1b + d2 + d1a - c2
+P* =
+b + d
+P* = ad + bc
+b + d .
+Ejemplo
+La demanda de barquillos de helado es
+P = 800 - 2QD.
+La oferta de barquillos de helado es
+P = 200 + 1QS.
+El precio de un barquillo se expresa en centavos y
+las cantidades en barquillos por día.
+Para encontrar el precio de equilibrio (P*) y la
+cantidad de equilibrio (Q*), sustituya Q* por
+QD y QS y P* por P. Es decir,
+P* = 800 - 2Q*
+P* = 200 + 1Q*.
+Despeje ahora Q*:
+800 - 2Q* = 200 + 1Q*
+600 = 3Q*
+Q* = 200.
+y
+P* = 800 - 212002
+= 400.
+El precio de equilibrio es 4 dólares (o 400 centavos)
+por barquillo y la cantidad de equilibrio es de 200
+barquillos por día.

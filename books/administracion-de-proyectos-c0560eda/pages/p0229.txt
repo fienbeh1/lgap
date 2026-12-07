@@ -1,0 +1,34 @@
+Planifi cación del proyecto 205
+5) A continuación se ofrece una lista de responsabilidades relativas a un proyecto
+denominado Concurso de fotografía “Educando al ciudadano”.
+a) Identifique las responsabilidades de cada rol y llene la tabla de roles y sus correspondientes responsabilidades. Puede agregar más roles y responsabilidades.
+1. Presentar documentación para participar en el concurso
+2. Revisar las propuestas de trabajos y seleccionar a los participantes
+3. Exponer el trabajo aceptado
+4. Escuchar las exposiciones de los participantes
+5. Proveer bebidas gratuitamente
+6. Donar dinero
+7. Determinar quiénes serán los ganadores
+8. Elaborar diplomas de participación y de ganadores
+9. Redactar la convocatoria
+10. Corregir cualquier falla en los equipos o en el funcionamiento del software
+11. Garantizar en tiempo y forma la instalación y el retiro del mobiliario y equipos requeridos para la exposición
+12. Garantizar la adecuada divulgación de la convocatoria
+13. Redactar el reporte fi nal de resultados y comunicarlo a los involucrados
+14. Mantener actualizada la documentación del proyecto
+15. Aprobar el plan del proyecto
+16. Revisar entregables y reportar defectos
+17. Publicar trabajos aceptados y ganadores
+18. Dirigir las juntas semanales de verifi cación del progreso del proyecto
+ROL
+Jurado
+Documentador
+Divulgador
+Responsable de logística
+Patrocinador
+Soporte técnico
+Control de calidad
+Administrador del proyecto
+6) Analice la siguiente matriz de asignación de responsabilidades.
+a) ¿Detecta problemas? Argumente su respuesta. Le recomendamos que haga una
+revisión por filas y columnas.

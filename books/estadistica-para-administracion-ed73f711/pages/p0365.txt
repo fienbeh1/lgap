@@ -1,0 +1,46 @@
+Pruebas con dos muestras
+s2 5 4 centímetros2
+a/2 5 0.1/2 5 0.05
+Incógnita x2
+Solución
+Plantean las hipótesis
+H0: s2 5 4
+H1: s2 Z 4
+Se rechaza H0 si
+15.5073 # x2 # 2.73264
+Valor crítico de x2
+(8,0.95) 5 2.73264
+Valor crítico de x2
+(8,0.05) 5 15.5073
+Se calcula x2
+x 5
+s
+(
+1)
+8(3)
+n
+S
+Se acepta H0. El proceso está funcionando bien.
+El gerente de la tienda de ropa Karina desea introducir una sola línea de espera para pago según
+el orden de llegada para pagar, esta nueva línea consiste en entregar un turno para no realizar la
+fila tradicional, también se colocarán sillones para esperar turno, el gerente piensa que los clientes
+en lo que esperan su turno de pago podrían llevar otra prenda. Esta nueva estructura no cambia
+el tiempo promedio que los clientes deben esperan para realizar su pago, el gerente defiende esta
+propuesta porque disminuye la variabilidad de espera. Los gerentes de otras sucursales piensan
+que esta variabilidad será tan grande como para varias líneas de espera, en años anteriores se tenía
+una varianza de por lo menos 83 por cliente. Esta controversia se soluciona utilizando una prueba
+de hipótesis con un nivel de significancia de 1%. Se toma una muestra aleatoria de 36 clientes de
+la nueva línea de espera, obteniendo una varianza muestral 16 minutos2.
+EJEMPLO 22
+Datos
+n 5 36
+g 5 36 2 1 5 35
+S2 5 16 minutos2
+s2 5 83 minutos2
+a 5 0.01
+Incógnita x2
+Solución
+Plantean las hipótesis
+H0: s2 $ 83
+H1: s2 # 83
+Se rechaza H0 si:

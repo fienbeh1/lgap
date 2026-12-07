@@ -1,0 +1,88 @@
+434 Parte Cinco Control
+También es importante que los gerentes expliquen las expectativas relacionadas con la
+aplicación de la administración de la cadena de valor en la organización. De forma ideal, esto
+comienza con una declaración de visión o misión que expresa el compromiso de la organización para identificar, captar y brindar el valor más alto posible a los clientes. Por ejemplo,
+cuando American Standard comenzó a utilizar la administración de la cadena de valor, su presidente sostuvo docenas de reuniones en todo Estados Unidos para explicar el nuevo entorno
+competitivo y por qué la compañía necesitaba crear mejores relaciones de trabajo con sus
+socios en la cadena de valor para satisfacer de mejor manera las necesidades de sus clientes.29
+¿Quiénes son?
+Entonces, los gerentes deben aclarar las expectativas relacionadas con el rol de cada
+empleado en la cadena de valor. Pero las expectativas claras no son importantes únicamente
+para los socios internos; ser claro con respecto a las expectativas también se extiende a los
+socios externos. Por ejemplo, los gerentes de American Standard establecieron condiciones
+claras para los proveedores y estaban preparados para cambiar a cualquiera que no pudiera
+cumplir con las condiciones, y así lo hicieron. Lo bueno del caso fue que los proveedores
+que cumplieron con las expectativas se beneficiaron de más negocios, y American Standard
+tuvo socios dispuestos a trabajar con ellos en la entrega de un mejor valor a los clientes.
+EN MI ORGANIZACIÓN:
+¡Tiene un impacto importante en
+mi organización! La tecnología
+es generalizada e integral para
+brindar servicios
+de cuidado de la
+salud.
+Empleados y Recursos humanos. A partir de las explicaciones sobre las teorías de la administración que hemos dado a lo largo de este libro, sabemos que los empleados son el recurso
+más importante de una organización. Sin empleados no se producirían bienes o se darían
+servicios; de hecho, no existirían esfuerzos organizados en busca de objetivos comunes. No
+es de sorprender que los empleados desempeñen un rol importante en la administración
+de la cadena de valor. Los tres requisitos principales de los recursos humanos para la administración de la cadena de valor son enfoques flexibles para el diseño de puestos, procesos
+eficaces de contratación y capacitación continua.
+Mundo Virtual
+Cómo dirigir en un Mundo Virtual
+El rol de la IT en la administración de la cadena de valor
+beneficio es que, a diferencia de los códigos de barras, las
+etiquetas RFID no tienen que estar en la línea de visión
+para ser leídas. (Piense en una tienda de comestibles
+donde los productos tienen que ser escaneados directa e
+individualmente por un láser.) Las etiquetas RFID pueden
+ser leídas a cierta distancia, incluso a través de cajas u
+otros materiales de empaque. Además, las etiquetas RFID
+pueden colocarse en cada elemento de un embarque
+para que los fabricantes, distribuidores, transportistas,
+minoristas y comercializadores puedan rastrear unidades
+individuales a través de cada etapa de la cadena de valor.
+Debido a que la administración de la cadena de valor
+necesita mucha colaboración entre los socios, resulta muy
+importante obtener y compartir información.30 Un tipo de IT
+que muchos socios de la cadena encuentran particularmente
+importante es RFID (identificación por radiofrecuencia). De
+hecho, Wal-Mart ha estado introduciendo paulatinamente
+un programa RFID para sus proveedores, quienes tienen
+que cumplir con los plazos de la compañía.
+¿Qué es RFID? Es un método de identificación automática
+en el que la información puede almacenarse y recuperarse
+remotamente. Es parecido al antiguo código de barras,
+aunque más sofisticado. La información se almacena y se
+recupera de las etiquetas RFID (algunas veces llamadas
+chips), las cuales son como “pequeñas torres de radio
+o transpondedores que envían la información hacia un
+lector”. Una etiqueta RFID activa tiene una pequeña
+batería que enciende los circuitos internos que almacenan
+y envían la información a una distancia considerable. Una
+etiqueta pasiva no tiene una fuente de energía interna y
+debe ser “activada” por un lector de etiquetas para enviar
+la información. Por lo general, un sistema RFID completo
+incluye etiquetas, lectores de etiquetas, servidores de
+computadoras y software.
+¿Cuáles son las desventajas de RFID? Las principales
+desventajas de la tecnología RFID son el costo de los chips,
+la falta de estandarización de los chips y las máquinas
+lectoras, el desafío de analizar las grandes cantidades de
+datos que produce RFID y las inquietudes de los clientes en
+cuanto a la privacidad.
+¿Cómo utilizan RFID las organizaciones? Muchos
+hospitales están en fase de experimentación con RFID en
+brazaletes para pacientes, los cuales contienen información
+médica, y en el rastreo de médicos y enfermeras para que
+puedan ser localizados rápidamente en una emergencia.
+Los despachos de abogados, bibliotecas y centros de
+investigación están utilizando la RFID para dar seguimiento
+al movimiento de documentos, archivos y libros. Quizás
+una de las aplicaciones más raras sea la de la Universidad
+de California, donde se han insertado etiquetas RFID en
+cadáveres utilizados en investigación para impedir su
+venta ilegal con propósitos de lucro.
+¿Cuáles son los beneficios de RFID? La tecnología RFID
+tiene diversos beneficios. Primero, tiene el potencial de
+racionalizar la cadena de abastecimiento, eliminar el hurto
+y el desperdicio, y de resolver problemas de logística. Otro

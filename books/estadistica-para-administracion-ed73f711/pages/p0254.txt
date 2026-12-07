@@ -1,0 +1,63 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+R
+Respuestas
+11. a) 58.27%
+1. a) h =
+= 0.1666
+b − a
+41-35
+b) 20.47%
+b) E(x) = 8, σ = 1.7321
+c) 15.87%
+c) P(38 ≤ x ≤ 39.5) = 0.25
+d) 99.01%
+d) P(x < 40.8) = 0.9666
+12. Es cierta su afirmación. El puntaje donde inicia el 3%
+e) P(x ≥ 36.2) = 0.8
+de los más eficientes es de 121.29, y el puntaje del se2. a) E(X) = 7.625, σ = 0.1588
+ñorPérez es mayor que este valor.
+b) P(x > 7.50) = 0.7272
+13. a) P(4.5 < x< 73) = 0.8364
+3.a) h=
+= 0.4348
+b) P(6 < x < 8.1)= 0.4821
+b − a
+250.3-248
+c) P(x > 6.5) = 0.3085
+b) P(x < 250) = 0.8696
+d) P(x < 5.4) = 0.2743
+c) P(248.5≤ x ≤ 250.1) = 0.6957
+14.36.89%
+4. a) σ = $2886.75
+15. 541.95 puntos
+b) Laproporción de personas que gasta más de
+$12 500.00 al año en el seguro es de 75 por ciento.
+16. 3253.27 dólares
+c) La proporción que gasta entre $13 800.00 y
+17. a) P(x > 60) = 0.3385
+$16 700.00 al año en el seguro esde 29 por ciento.
+b) P(x < 40)= 0.1056
+5. a) P(x ≥ 4.7) = 05454
+c) 70.38 minutos
+b) σ = 0.2223
+18. a) P(3 250 < x < 4100) = 0.7463
+6. a) 0.4615
+b) P(4000 <x < 4650) = 0.2763
+b) 0.3077
+19. a) P(x > 50 100) = 0.8928
+7. a) 0.6875
+b) P(65 000 < x <72 300) = 0.2285
+b) 4.619 minutos
+c) P(x < 68 070) = 0.6009
+8. a) 0.4634
+d) $71 292.80
+b) 0.2147
+e) $54900.55
+9. a) 0.3935
+b) 0.1889
+20. a) P(x < 23) = 0.0038
+10. a) Más de $233.52
+b) P(31 < x < 34.5) = 0.2687
+b) Más de $216.45
+c) x = zσ + µ = (0.524)(4.5) + 35 = 37.358 minutos
+c) Menos de $212.48

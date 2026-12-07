@@ -1,0 +1,64 @@
+4.3 Gráficas de tallo y hojas
+4.3 Gráficas de tallo y hojas
+En el capítulo 2 ilustramos la manera de organizar datos en una distribución de frecuencias de
+tal manera que permitiera resumir los datos brutos de forma significativa. La ventaja principal
+de organizar los datos en la distribución de frecuencias estriba en que nos permite visualizar de manera rápida la forma de la distribución sin necesidad de llevar a cabo ningún cálculo. En otras palabras, podemos ver dónde se concentran los datos y, asimismo, determinar si
+hay valores extremadamente grandes o pequeños. Sin embargo, hay dos desventajas que se
+presentan al organizar los datos en la distribución de frecuencias: 1) se pierde la identidad
+exacta de cada valor; 2) no es clara la forma en que los valores de cada clase se distribuyen.
+Para mayor precisión, la siguiente distribución de frecuencias muestra la cantidad de espacios
+publicitarios que compraron los 45 miembros de la Greater Buffalo Automobile Dealers
+Association durante el año 2010. Observe que 7 de las 45 concesionarias compraron de 90 a
+100 espacios. Sin embargo, ¿los espacios comprados en esta clase se acumulan en torno a
+90, se distribuyen uniformemente a lo largo de la clase o se acumulan cerca de 99? No es posible afirmar nada.
+OA2 Crear e interpretar una
+gráfica de tallo y hojas.
+Estadística en acción
+Cantidad de espacios comprados
+Frecuencia
+80 a 90
+90 a 100
+100 a 110
+110 a 120
+120 a 130
+130 a 140
+140 a 150
+150 a 160
+Total
+Otra técnica que se utiliza para representar información cuantitativa en forma condensada es el diagrama de tallo y hojas. Una ventaja de este diagrama sobre la distribución de frecuencias consiste en que no se pierde la identidad de cada observación. En el ejemplo anterior, no se conoce la identidad de los valores en la clase de 90 a 100. Para ilustrar la forma de
+construir un diagrama de tallo y hojas a partir de la cantidad de espacios publicitarios comprados, suponga que las siete observaciones en la clase del 90 a 100 son: 96, 94, 93, 94, 95,
+96 y 97. El valor de tallo es el dígito o dígitos principales, en este caso 9. Las hojas son los
+dígitos secundarios. El tallo se coloca a la izquierda de una línea vertical y los valores de las
+hojas a la derecha.
+Los valores en la clase de 90 a 100 se verían de la siguiente manera:
+@
+También es costumbre ordenar los valores en cada tallo de menor a mayor. Por consiguiente,
+la segunda fila del diagrama de tallo y hojas se vería de la siguiente manera:
+@
+Con un diagrama de tallo y hojas es más fácil observar que dos concesionarias compraron 94
+espacios y que el número de espacios comprados varía de 93 a 97. Este tipo de diagrama se
+parece a una distribución de frecuencias, pero con mayor información, es decir, que la identidad de las observaciones se conserva.
+DIAGRAMA DE TALLO Y HOJAS Técnica estadística para presentar un conjunto de datos. Cada
+valor numérico se divide en dos partes. El dígito principal se convierte en el tallo y los dígitos secundarios en las hojas. El tallo se localiza a lo largo del eje vertical y los valores de las
+En 1939 John W. Tukey
+(1915-2000) recibió un
+doctorado en matemáticas de Princeton. Sin
+embargo, cuando se unió
+a la Fire Control
+Research Office durante
+la Segunda Guerra
+Mundial, su interés en
+las matemáticas abstractas se desvió hacia la estadística aplicada. Ideó
+métodos numéricos y gráficos eficaces para estudiar los patrones que subyacían a los datos. Entre
+las gráficas que creó se
+encuentran el diagrama
+de tallo y hojas y el diagrama de caja y bigotes o
+diagrama de caja. De
+1960 a 1980, Tukey encabezó la división de estadística electoral del equipo de proyección nocturno de la NBC. En 1960
+se hizo famoso, ya que
+evitó el anuncio de la victoria anticipada de
+Richard Nixon en las
+elecciones presidenciales
+que ganó John F.
+Kennedy.
+hojas se apilan unos contra otros a lo largo del eje horizontal.

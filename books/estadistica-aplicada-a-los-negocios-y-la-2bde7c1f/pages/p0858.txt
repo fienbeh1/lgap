@@ -1,0 +1,211 @@
+0.60(320) + 0.90(110) + 1.00(230)
+P =
+(100) = 106.87
+35.
+0.50(320) + 1.20(110) + 0.85(230)
+P = √(106.87)(106.04) = 106.45
+37.
+0.05
+0.12
+Pc
+(100) = 83.33
+(100) = 120
+39.
+=
+0.06
+0.10
+.015
+0.18
+PE
+(100) = 100
+Pp
+(100) = 90
+=
+0.20
+0.15
+0.05(2 000) + 0.12(200) + 0.18(400) + 0.15(100)
+(100)
+P =
+41.
+0.06(2 000) + 0.10(200) + 0.20(400) + 0.15(100)
+= 89.79
+P = √(89.79)(91.25) = 90.52
+43.
+0.76
+2.50
+PA
+PN=
+(100) = 264.8
+(100) = 1 470.59
+45.
+0.287
+0.17
+26.00
+(100) = 817.61
+(100) = 368.42
+Pp =
+Pp =
+3.18
+0.76(1 000) + 2.50(5 000) + 26(60 000) + 490(500)
+47. P =
+0.287(1 000) + 0.17(5 000) + 3.18(60 000) + 133(500)
+(100) = 703.56
+P = √(703.56)(686.58) = 695.02
+49.
+1 971.0
+114.7
+(0.20) +
+(0.10) +
+(0.40)
+51. / = 100
+1159.0
+110.6
+(0.30)
+= 123.05
+十
+La economía aumentó 23.05% de 1996 a 2009.
+6.8
+(0.25)
+(0.40) +
+(0.35) +
+53. Febrero: / = 100
+8.0
+= 99.50
+6.4
+(0.25)
+(0.35) +
+Marzo
+/ = 100
+(0.40) +
+8.0
+= 93.5
+55.
+$1 876 466, calculado por $2 400 000/1.279
+En 1995:
+En 2009:
+$2 028 986, calculado por $3 500 000/1.725
+CAPÍTULO 16
+1. Los promedios móviles ponderados son: 31 584.3, 33 089.9,
+34 205.4, 34 899.8, 35 155.1,34 887.1.
+3. La ecuación de regresión es = 8 842 — 88.1273t
+En 2010, t = 12 y = 8 842 − 88.1273(12) = 7 784.47
+5. γ = 1.30 + 0.90t
+= 1.30 + 0.90 (7) = 7.6
+5.274318 - (1.390087)(15)/5
+7. a) b =
+55 - (15)2/5
+1.104057
+= 0.1104057
+1.390087
+= -0.0531997
+-0.1104057
+a =
+b)
+28.95%, determinado po 1.28945 – 1.0
+c) = −0.0531997 + 0.1104057t para 2010, t = 8
+= −0.0531997 + 0.1104057(8) = 0.8300459
+Antilogaritmo de 0.8300459 = 6.76
+9.
+Componente
+promedio
+Índice
+del índice
+estacional
+Trimestre
+estacional
+0.6859
+0.6911
+1.6557
+1.6682
+1.1616
+1.1704
+0.4732
+0.4768
+11.
+Índice
+Pares estimados
+Predicción trimestral
+t
+(millones)
+(millones)
+estacional
+40.05
+110.0
+44.055
+41.80
+120.0
+50.160
+43.55
+80.0
+34.840
+90.0
+45.30
+40.770
+= 5.1658 + .37805t. Los siguientes son estimaciones de ventas.
+13.
+Índice
+Estimación
+Ajustado estacional
+10.080
+6.966
+0.6911
+10.458
+1.6682
+17.446
+10.837
+1.1704
+12.684
+11.215
+0.4768
+5.343
+15. a)
+Los residuos ordenados son: 2.61, 2.83, -48.50, 15.50, -3.72,
+17.17, 6.39, 7.72, −0.41, −16.86, 3.81, 7.25, 8.03, −1.08 y
+-0.75.
+Gráfica de serie de tiempo de RESI1
+RESI1
+Índice
+b)
+Hay 2 variables independientes (k) y el tamaño de la muestra (n)
+es 15. Para un nivel de significancia de 0.05 el valor superior es
+1.54. Como el valor calculado del estadístico de Durbin-Watson
+es 2.48, que está arriba del límite superior, no se rechaza la
+hipótesis nula. No hay autocorrelación entre estos residuos.
+17. a)
+γ = 18 000 – 400t, asumiendo que la recta inicia en 18 000 en
+1990 y disminuye a 10 000 en 2010.
+b)
+8 000, calculado por 18 000 = 400(25)
+c)
+19. a)
+1.8
+1.6
+●
+1.4
+●
+●
+●
+1.2
+●
+●
+1.0
+0.8
+0.6
+0.4
+0.2
+= 1.00455 + 0.04409t, utilizando t = 1 para 2000
+b)
+c) En 2003, = 1.18091, y para 2004, = 1.40136
+En 2015, = 1.70999
+d)
+Cada activo cambió 0.044 veces.
+e)
+21. a)
+●
+●
+●
+●
+γ = 49.140 - 2.9829t
+b)
+En 2003, γ = 40.1913. Para 2005, = 34.2255.
+c)

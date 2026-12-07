@@ -1,0 +1,57 @@
+Solución
+El interés que se gana al tener el dinero depositado en una cuenta de ahorro se calcula por medio del método del TBMEPQSPNFEJPEJBSJP. El saldo promedio diario (spd)
+es el resultado de sumar cada uno de los saldos diarios registrados en el periodo (días
+entre la fecha de corte anterior y la fecha de corte señalada en el estado de cuenta)
+y de dividir dicha suma entre el total de días del periodo. El saldo diario se obtiene
+sumando al saldo del día anterior, los depósitos del día y restando los retiros realizados el mismo día.
+El saldo promedio diario para el ciclo de corte del 4 de junio al 3 de julio, inclusive,
+de la cuenta de ahorro de la señorita Palacios es:
+'FDIB
+%FQÓTJUPT	
+3FUJSPT	
+4BMEP	
+4 de junio
+5 de junio
+6 de junio
+10 000
+10 000
+7 de junio
+10 000
+8 de junio
+10 000
+9 de junio
+10 000
+10 de junio
+11 de junio
+12 de junio
+13 de junio
+14 de junio
+15 de junio
+16 de junio
+17 de junio
+11 200
+18 200
+18 de junio
+18 200
+19 de junio
+18 200
+20 de junio
+18 200
+21 de junio
+18 200
+22 de junio
+18 200
+23 de junio
+18 200
+24 de junio
+13 800
+32 000
+25 de junio
+32 000
+26 de junio
+32 000
+27 de junio
+32 000
+28 de junio
+32 000
+Interés simple y descuento simple

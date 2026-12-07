@@ -1,0 +1,147 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+B. Auditor de elecciones
+Un tema como el del incremento de los impuestos, la revocación
+de funcionarios electos o la expansión de los servicios públicos
+pueden someterse a un referéndum si se recaban suficientes firmas válidas para apoyar la petición. Desafortunadamente, muchas personas firmarán la petición aunque no estén registradas
+en el distrito correspondiente, o firmarán la petición más de una
+vez.
+geométrica, de Poisson, etc.) ¿Puede dar algunos consejos a
+Geoff sobre el tipo de distribución que debe emplear para adaptarse a estos datos lo mejor posible y decidir cuándo aceptar a
+un empleado que está a prueba, una vez que alcanza el mayor
+grado de productividad? Es importante, pues implica un incremento salarial para el empleado y, en el pasado, algunos trabajadores a prueba abandonaron el empleo debido a que se desalentaron porque no cumplieron con los requisitos.
+Las llamadas de ventas exitosas por hora durante la semana del 14 de agosto son las siguientes:
+Sara Ferguson, auditora de elecciones del condado de Venango, tiene que certificar la validez de las firmas antes de que
+se presente la petición de manera oficial. No es de sorprender
+que su personal se encuentre agobiado de trabajo; así, ella piensa aplicar métodos estadísticos para dar validez a los documentos, los cuales contienen 200 firmas, en lugar de dar validez a
+cada una de las firmas. En una reunión profesional reciente, descubrió que, en algunas comunidades del estado, los funcionarios
+electorales verificaban apenas cinco firmas de cada página y
+rechazaban toda la página en caso de que dos o más fueran
+inválidas. Algunas personas piensan que cinco firmas pueden no
+ser suficientes para tomar una buena decisión. Sugieren que
+usted verifique 10 firmas y rechace la página si tres o más son
+inválidas.
+Estadística descriptiva:
+N
+MEDIA
+MEDIANA
+MDIATR
+DESSTD
+MEDIASE
+3.229
+3.000
+3.194
+1.682
+0.284
+MÍN
+MÁX
+Q1
+Q3
+0.0
+8.000
+2.000
+5.000
+Con el fin de investigar estos métodos, Sara pide a su personal que extraiga los resultados de la última elección y tome una
+muestra de 30 páginas. Sucede que el personal escogió 14 páginas del distrito de Avondale, 9 del distrito de Midway y 7 de
+Kingston. Cada página contenía 200 firmas; los datos que aparecen a continuación muestran el número de firmas invalidadas en
+cada página.
+¿Qué distribución piensa que Geoff debe utilizar para su análisis?
+D. Tarjeta de crédito del banco CNP
+Por lo general, antes de que un banco emita una tarjeta de crédito clasifica o califica al cliente en función de la probabilidad de
+que resulte rentable. Una tabla habitual de calificaciones es la
+siguiente:
+Utilice los datos para evaluar las dos propuestas de Sara.
+Calcule la probabilidad de rechazar una página de acuerdo con
+los dos enfoques. ¿Obtendría aproximadamente los mismos resultados si analizara cada firma? Proponga su propio plan y
+explique por qué podría ser mejor o peor que los dos planes propuestos por Sara.
+Edad
+Menos de 25
+25-29
+30-34
+35
+(12 pts.)
+(5 pts.)
+(0 pts.)
+(18 pts.)
+Tiempo
+1 año
+1-2 años
+3-4 años
+5 años
+Viviendo en la
+(9 pts.)
+(0 pts.)
+(13 pts.)
+(20 pts.)
+misma dirección
+Avondale
+Midway
+Kingston
+Antigüedad
+Ninguna
+0-1 año
+2-4 años
+5 años
+con automóvil
+(18 pts.)
+(12 pts.)
+(13 pts.)
+(3 pts.)
+Pago
+Ninguno
+$1-$99
+$100-$299
+$300
+mensual del
+(15 pts.)
+(6 pts.)
+(4 pts.)
+(0 pts.)
+automóvil
+Costo de
+$1-$199
+$200-$399
+Propia
+Vive con
+vivienda
+(0 pts.)
+(10 pts.)
+(12 pts.)
+parientes
+(24 pts.)
+Cuenta de
+Ambas
+Sólo
+Sólo
+Ninguna
+cheques
+cheques
+ahorros
+o ahorros
+(15 pts.)
+(3 pts.)
+(2 pts.)
+(0 pts.)
+La calificación es la suma de los puntos de los seis rubros. Por
+ejemplo, Sushi Brown tiene menos de 25 años (12 puntos); ha
+vivido en el mismo domicilio durante dos años (0 puntos); desde
+hace cuatro años es dueño de un automóvil (13 puntos), por el
+que realiza pagos de $75 (6 puntos); realiza gastos domésticos
+de $200 (10 puntos) y posee una cuenta de cheques (3 puntos).
+La calificación que obtendría sería de 44.
+C. Geoff “aplica” su educación
+Geoff Brown es gerente de una pequeña empresa de telemarketing y evalúa la tasa de ventas de sus empleados con experiencia para establecer niveles mínimos con el fin de hacer nuevas
+contrataciones. Durante las últimas semanas registró el número
+de llamadas exitosas por hora del personal. Estos datos, que se
+presentan a continuación, incluyen estadísticas resumidas que
+formuló con ayuda de un software de estadística. Geoff estudió
+en la universidad de la comunidad y ha oído sobre los distintos
+tipos de distribuciones de probabilidad (binomial, normal, hiperDespués, con una segunda tabla, se convierten las calificaciones en probabilidades de rentabilidad del cliente. A continuación aparece una tabla de esta clase.
+Puntuación
+Probabilidad
+.70
+.78
+.85
+.90
+.94
+.95
+.96

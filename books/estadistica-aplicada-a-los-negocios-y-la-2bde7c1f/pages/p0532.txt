@@ -1,0 +1,59 @@
+Ejercicios del capítulo
+a) Calcule la correlación entre consumo en vatios y área de calefacción. ¿Existe una relación
+directa o indirecta?
+b) Realice una prueba de hipótesis para determinar si es razonable que el coeficiente sea mayor
+que 0. Utilice el nivel de significancia 0.05.
+c) Elabore la ecuación de regresión del calentamiento efectivo con base en el consumo en vatios.
+d) ¿Qué calentador parece la “mejor compra” con base en el tamaño del residuo?
+59. Un entrenador de perros investiga la relación entre el tamaño del can (peso en libras) y su consumo alimentario diario (medido en tazas estándar). El resultado de una muestra de 18 observaciones es el siguiente:
+Can
+Peso
+Consumo
+Can
+Peso
+Consumo
+a) Calcule el coeficiente de correlación. ¿Es razonable concluir que la correlación entre la población es mayor que 0? Utilice el nivel de significancia 0.05.
+b) Elabore la ecuación de regresión de las tazas con base en el peso del can. ¿Cuánto cambia el
+peso estimado del perro cada taza adicional de alimento?
+c) ¿Come demasiado o come menos uno de los perros?
+60. La Waterbury Insurance Company desea estudiar la relación entre la cantidad de daño por fuego,
+la distancia entre la casa ardiendo y la estación de bomberos más cercana. Esta información se
+empleará en el ajuste de la cobertura del seguro. Mediante una muestra de 30 demandas durante
+el año pasado, el director del departamento de actuarios determinó la distancia de la estación de
+bomberos (X) y la cantidad de daños, en miles de dólares (Y). A continuación se presenta la captura de pantalla de MegaStat.
+Tabla ANOVA
+Fuente
+SS
+df
+MS
+F
+Regresión
+1,864.5782
+1,864.5782
+38.83
+Residuo
+1,344.4934
+48.0176
+Total
+3,209.0716
+Salida de la regresión
+Variables
+Coefficients
+Std. Error
+t(df = 28)
+Intersección
+12.3601
+3.2915
+3.755
+Distancia–X
+4.7956
+0.7696
+6.231
+Responda las siguientes preguntas.
+a) Elabore la ecuación de regresión. ¿Hay una relación directa o indirecta entre la distancia de la
+estación de bomberos y la cantidad de daño?
+b) ¿Cuánto daño estimaría que provoca un incendio situado a 5 millas de la estación de bomberos más cercana?
+c) Encuentre e interprete el coeficiente de determinación.
+d) Determine el coeficiente de correlación. Interprete su valor. ¿Cómo determinó el signo del coeficiente de correlación?
+e) Realice una prueba de hipótesis para determinar si hay una relación significativa entre la distancia a la estación de bomberos y la cantidad de daño. Utilice el nivel de significancia de 0.01
+y una prueba de dos colas.

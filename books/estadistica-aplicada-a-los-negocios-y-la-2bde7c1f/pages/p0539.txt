@@ -1,0 +1,48 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Punto observado (Y )
+^
+Y
+Punto estimado (Y )
+Plano formado por los
+puntos muestrales
+X1
+^Y
+ a  b1 X1  b2 X2
+X 2
+GRÁFICA 14-1 Plano de regresión con diez puntos muestrales
+El valor de la intersección de 6.3 indica que la ecuación de regresión intersecta el eje Y en
+6.3 cuando X1 y X2 son ceros. Por supuesto, no tiene ningún sentido físico poseer un automóvil que no tenga peso (cero) y utilice gasolina sin octanaje. Es importante tener en cuenta que,
+en general, una ecuación de regresión no se utiliza fuera del rango de los valores muestrales.
+El valor b1 de 0.2 indica que, por cada aumento de 1 en el contenido de octanos de la
+gasolina, el automóvil recorrería 2/10 de una milla por galón, sin importar el peso del automóvil. El valor b2 de 0.001 revela que, por cada aumento de una libra en el peso del vehículo,
+el número de millas recorridas por galón disminuye en 0.001, sin importar el contenido de octanos de la gasolina.
+Como ejemplo, un automóvil con gasolina de 92 octanos en el depósito de combustible y
+con un peso de 2 000 libras recorrería un promedio de 22.7 millas por galón, calculado por:
+Yˆ
+a
+b1X1
+b2X2
+6.3
+0.2(92)
+0.001(2 000)
+22.7
+Los valores de los coeficientes de la ecuación lineal múltiple se determinan mediante el
+método de mínimos cuadrados. Recuerde del capítulo anterior, que el método de mínimos
+cuadrados suma las diferencias elevadas al cuadrado entre los valores ajustados y reales de
+Y tan pequeña como sea posible, con lo cual el término se minimiza. Los cálculos son muy
+tediosos, por lo que suelen realizarse mediante un paquete de software estadístico, como
+Excel o Minitab.
+En el siguiente ejemplo se muestra un análisis de regresión múltiple con tres variables
+independientes mediante Excel y Minitab. Los dos paquetes arrojan un conjunto estándar de
+estadísticas y reportes. Sin embargo, Minitab también incluye técnicas de análisis de regresión
+avanzadas que se utilizarán más adelante en este capítulo.
+Ejemplo
+Salsberry Realty vende casas en la costa este de Estados Unidos. Una de las preguntas más
+frecuentes de los compradores potenciales es: si compramos esta casa, ¿cuánto gastaremos
+en calefacción durante el invierno? Al departamento de investigación de Salsberry se le pidió
+desarrollar algunas directrices respecto de los costos de calefacción de casas unifamiliares. Se
+considera que tres variables se relacionan con dichos costos: 1) la temperatura externa diaria
+media, 2) el número de pulgadas de aislamiento en el ático y 3) los años de uso del calentador.
+Para el estudio, el departamento de investigación de Salsberry seleccionó una muestra aleatoria de 20 casas de venta reciente. Determinó el costo de calefacción de cada casa en enero
+pasado, así como la temperatura externa en enero en la región, el número de pulgadas de aislamiento del ático y los años de uso del calentador. La información muestral se reporta en la
+tabla 14-1.

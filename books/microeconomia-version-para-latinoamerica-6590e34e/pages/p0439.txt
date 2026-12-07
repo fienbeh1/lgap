@@ -1,0 +1,79 @@
+Captura total La captura total es la tasa sostenible de
+producción. Las cifras de las dos primeras columnas
+de la tabla 17.1 muestran la relación entre el número de
+barcos pesqueros y la captura total. La figura 17.6
+ilustra esta relación.
+Podemos ver cómo, a medida que el número de barcos aumenta de cero a 5 000, la captura sostenible se
+incrementa a un máximo de 250 000 toneladas por mes.
+Conforme el número de barcos crece por arriba de
+5 000, la captura sostenible empieza a disminuir. Para
+cuando los barcos llegan a 10 000, la población de peces
+se habrá agotado hasta el punto en que será imposible
+capturar un solo pez más.
+Con más de 5 000 barcos ocurre la pesca excesiva.
+Esta situación surge si el número de barcos aumenta
+hasta el punto en que la población de peces comienza
+a disminuir y resulta más difícil encontrar y capturar
+los peces restantes.
+Captura promedio La captura promedio es la captura
+por barco y es igual a la captura total dividida entre el
+número de barcos. Las cifras que se presentan en la tercera columna de la tabla 17.1 corresponden a la captura
+promedio.
+Con 1 000 barcos, la captura total es de 90 000 toneladas y la captura por barco es de 90 toneladas. Si hay
+FIGURA 17.6
+Producción sostenible de
+pescado
+Captura sostenible (miles de toneladas por mes)
+Pesca excesiva
+Captura
+máxima
+sostenible
+Barcos (miles)
+Conforme aumenta el número de barcos, la captura sostenible se incrementa hasta un nivel máximo. Más allá de ese
+número, la población de peces y la captura sostenible disminuyen. La pesca excesiva surge cuando la captura
+máxima sostenible disminuye.
+animación
+Recursos comunes
+2 000 barcos, la captura total asciende a 160 000 toneladas y la captura por barco a 80 toneladas. A medida
+que más barcos zarpan al océano, la captura por barco
+disminuye. Para cuando 8 000 barcos están pescando,
+cada barco captura sólo 20 toneladas por mes.
+La disminución de la captura promedio es un ejemplo del principio de los rendimientos decrecientes.
+Captura marginal La captura marginal es el cambio en
+la captura total que ocurre cuando al número existente
+de barcos se le agrega uno más. Se calcula como el cambio en la captura total dividido entre el aumento en el
+número de barcos. Las cifras que se presentan en la
+cuarta columna de la tabla 17.1 muestran la captura
+marginal.
+Por ejemplo, en las filas C y D de la tabla, cuando
+el número de barcos aumenta en 1 000, la captura se
+incrementa en 50 000 toneladas, por lo que el aumento
+en la captura por barco es igual a 50 toneladas. En la
+tabla, esta cantidad aparece entre una fila y otra porque
+corresponde a la captura marginal de 2 500 barcos, es
+decir, un nivel intermedio entre los dos niveles que
+usamos para calcularla.
+Observe que la captura marginal, al igual que la captura promedio, disminuye a medida que el número de
+barcos aumenta, y que la captura marginal es siempre
+menor que la captura promedio.
+Cuando el número de barcos llega al nivel en que la
+captura sostenible está en su punto máximo, la captura
+marginal es igual a cero. Si el número de barcos sigue
+aumentando, la captura marginal se vuelve negativa,
+ya que más barcos disminuyen la captura total.
+Un equilibrio en la pesca excesiva
+La tragedia de los comunes se refiere a la sobreexplotación de los recursos comunes. ¿Por qué es posible sobreexplotar las poblaciones de peces? ¿Por qué ocurre la
+pesca excesiva? ¿Por qué el número máximo de barcos
+pesqueros que zarpan al océano no es el mismo que
+maximiza la captura sostenible, 5 000 en este ejemplo?
+Para responder estas preguntas, debemos analizar el
+costo marginal y el beneficio marginal privado de un
+pescador individual.
+Suponga que el costo marginal de un barco pesquero
+es el equivalente a 20 toneladas de peces por mes. Es decir, para cubrir el costo de oportunidad de mantener y
+operar un barco, éste debe capturar 20 toneladas de peces mensualmente. Esta cantidad de peces también proporciona al propietario del barco una utilidad normal
+(parte del costo de operación del barco), por eso el
+propietario está dispuesto a salir de pesca.
+El beneficio marginal privado de operar un barco es
+la cantidad de peces que el barco puede capturar. Esta
+cantidad es la captura promedio que hemos calculado.

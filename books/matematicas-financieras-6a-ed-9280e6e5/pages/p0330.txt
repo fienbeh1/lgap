@@ -1,0 +1,175 @@
+Sustituyendo la expresión anterior por la expresión que se encuentra entre corchetes, se tiene:
+(
+)
+=
++
+−
+⎡
+⎤
+n
++
+F
+A
+i
+i
+i
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
+(7.5) ■
+⎣
+⎦
+La fórmula general para obtener el valor presente de una anualidad anticipada
+se puede obtener al calcular el valor presente del monto dado por la ecuación (7.5);
+esto es,
+n
+=
++
+=
++
+=
++
+−
+⎡
+⎤
+n
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+1 (1
+)(1
+)
+n
+i
+F
+i
+A
+i
+P
+F
+⎢⎢⎢
+⎥⎥⎥
+n
++
++
+−
+−
+⎣
+⎦
+n
+n
+n
+=
++
++
+−
++
+⎡
+⎤
+P
+A
+i
+i
+i
+i
+i
+(1
+) (1
+)
+(1
+)
+(1
+)
+−
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+Por lo tanto,
+=
+−
++
+⎡
+⎤
+n
+−
+P
+A
+i
+i
+i
+(1
+)
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
+(7.6) ■
++
+⎣
+⎦
+Ejemplo 7.19
+Al inicio de cada mes, Francisco deposita $5000 en una cuenta de inversión. Si la tasa
+de interés es del 1% mensual capitalizable cada mes, calcule
+a) el monto al cabo de 3 años,
+b) el interés ganado en los 3 años y
+c) el valor presente de la anualidad.
+Solución
+a)
+=
++
+−
+⎡
+⎤
++
+F
+(1
+0.01)
+0.01
+(1
+0.01)
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+F
+$217 538.24
+b)
+I  F  P  217 538.24  (5000)(36)
+I
+$37 538.24
+c)
+=
+−
++
+⎡
+⎤
+−
+P
+(1
+0.01)
+0.01
+(1
+0.01)
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+P
+$152 042.90
+■
+Ejemplo 7.20
+Durante los próximos 12 años, una compañía constructora debe invertir al inicio de
+cada mes $150 000 en un fondo para la depreciación de su maquinaria. ¿Cuál será el
+monto de este fondo de depreciación al cabo de los 12 años si ha estado produciendo
+Anualidades vencidas, anticipadas y diferidas

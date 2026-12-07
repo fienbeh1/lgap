@@ -1,0 +1,86 @@
+Tema especial
+¿Es cierto que le venden sin intereses?
+Recientemente apareció en un periódico local el siguiente anuncio de una tienda
+departamental:
+Toda la tienda con 20% de descuento en pagos de contado o 6 mensualidades
+iguales sin intereses al pagar con cualquier tarjeta de crédito bancaria.
+Este tipo de promociones se dan constantemente en todo tipo de tiendas comerciales. Y es que la propuesta atrae, ya que existe la posibilidad de comprar ropa,
+muebles, artículos electrónicos, etc., y pagarlos en abonos mensuales sin pagar un
+solo peso de intereses. Pero ¿es cierto que la promoción es “sin intereses”?
+Consideremos este ejemplo: la responsable del anuncio anterior es una tienda de
+productos electrónicos. Supongamos que usted compra en esa tienda un gps que vale
+$5490. Según el anuncio, usted tiene dos alternativas de pago: de contado, con 20% de
+descuento, o bien pagar el valor del gps en 6 mensualidades vencidas “sin intereses”.
+Si se pagara de contado, habría que pagar:
+−
+=
+−
+=
+20% de 5490
+$4392
+Por otro lado, si decide pagar en abonos, habría que pagar:
+$915 al final de cada mes, por seis meses
+Esta forma de pago tiene un costo, ya que al pagar en abonos, si bien no se tiene
+un interés sobre el precio del artículo comprado, sí se está dejando de recibir el beneficio de un descuento. En otras palabras, el diferir un pago de $4392 implica el tener
+que pagar $915 en seis pagos. Esto implica un costo financiero.
+En resumen: si usted paga de contado, paga $4392. Si paga en abonos, paga $915
+cada mes durante 6 meses. El costo de la operación se obtiene calculando la tasa de
+interés mediante la ecuación (7.2):
+−
+⎤
+⎡
+−
++
+⎛
+⎞
+i
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+i
+=
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎣
+⎦
+Al utilizar una calculadora financiera para resolver la ecuación, se obtiene que
+i
+81.2862% anual. Esta es la tasa de interés “oculta” o implícita que se está
+cobrando.
+Suponga que usted tiene $4392, con lo que podría pagar la compra de contado aprovechando el 20% de descuento. Ahora, suponga que decide comprar “sin intereses” y
+depositar el dinero en el banco y recibir una tasa de interés del 81.2862% anual. Por lo
+tanto, al final del primer mes recibirá $297.51 de interés, lo cual, sumado a su saldo inicial de $4392, implica un monto de $4689.51. Ahora, a partir de este monto usted paga
+$915, correspondientes a la primera mensualidad, y le queda un saldo de $3774.51.
+Si el proceso anterior se repite por 5 meses más, se tiene la siguiente tabla de
+amortización:
+Mes
+Saldo inicial ($)
+Intereses ($)
+Monto ($)
+Abono ($)
+Saldo final ($)
+4392.00
+297.51
+4689.51
+915.00
+3774.51
+3774.51
+255.68
+4030.19
+915.00
+3115.19
+3115.19
+211.02
+3326.21
+915.00
+2411.21
+(continúa)
+Matemáticas financieras
+Matemáticas financieras

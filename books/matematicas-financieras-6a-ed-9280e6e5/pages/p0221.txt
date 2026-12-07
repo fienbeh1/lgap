@@ -1,0 +1,11 @@
+el recuadro Seleccionar una función. Cada vez que se selecciona una función, Excel
+despliega una breve explicación sobre su uso en la parte inferior del cuadro de dialogo. Por ejemplo, en la figura 6.3 se muestra que se seleccionó la función VF, la cual,
+como se menciona en el mismo cuadro de dialogo, calcula el valor futuro o monto de
+una inversión a interés compuesto.
+Figura 6.3
+Al hacer clic en Aceptar, se despliega un cuadro de dialogo con los argumentos
+(o variables) de la función escogida, en este caso las variables para calcular un valor
+futuro, como se muestra en la figura 6.4. Para cada argumento se muestra una explicación del mismo.
+Figura 6.4
+Matemáticas financieras
+Matemáticas financieras

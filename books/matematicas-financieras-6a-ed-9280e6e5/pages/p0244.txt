@@ -1,0 +1,57 @@
+Para facilitar la solución de problemas financieros es conveniente utilizar lo que se
+conoce como diagramas de tiempo, o diagramas de tiempo-valor. Estos consisten en
+una línea horizontal con una escala de tiempo en años, meses, días, etc., dependiendo
+del problema, y en ella se indican los montos de las deudas, tanto originales como
+propuestas. Las obligaciones originales, por lo general, se colocan en la parte superior
+del diagrama de tiempo, y las obligaciones propuestas se colocan en la parte inferior.
+Una obligación es un documento en que se reconoce
+una deuda.
+Ejemplo 6.28
+Javier tiene una deuda que debe saldar de la siguiente forma: $12 200 en este momento
+y $16 400 dentro de dos meses. Si desea saldar completamente su deuda el día de hoy,
+¿cuánto tendrá que pagar si la tasa de interés es del 25.8% anual capitalizable cada mes?
+Solución
+En primer lugar se establece la fecha focal, ya que ésta es fundamental para la solución del problema. Si Javier desea saldar su deuda el día de hoy, no deberá pagar $28 600
+(que es la suma de $12 200 más $16 400), ya que $16 400 son un valor futuro, mientras
+que $12 200 vencen hoy. Recuerde: dos o más cantidades no se pueden sumar mientras no
+coincidan en el tiempo sus valores de vencimiento. Lo que se puede hacer es calcular el valor
+presente de $16 400 y, entonces sí, sumar esta cantidad a los $12 200. Por lo tanto, el
+día de hoy parece una fecha focal “natural” en este problema, aunque puede elegirse
+cualquier otro momento como fecha focal.
+El diagrama de tiempo sería el siguiente.
+Deuda original
+12 200
+16 400
+meses
+x
+Deuda propuesta
+El punto 0 representa el momento actual, o presente, y x representa la cantidad
+total a pagar el día de hoy para saldar la deuda; es decir, el pago propuesto. Observe
+cómo el conjunto original de obligaciones se coloca en la parte superior del diagrama y la obligación propuesta en la inferior. Esto es a fin de tener un orden y poder
+identificar fácilmente las obligaciones originales de las propuestas. La flecha superior
+indica que el valor futuro ($16 400) se traslada al momento actual, debido a que este
+momento se ha tomado como fecha focal. Trasladar un valor futuro al momento
+actual significa que se obtiene el valor presente de él, dos meses antes de su vencimiento. Esto es
+=
+P
+16 400
+$15 716.91
+=
+0.258
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+Una vez trasladados los 16 400 pesos, todas las cantidades (12 200, 15 716.91 y x) se
+encuentran ya en una fecha común en la que es posible su comparación y, por lo tanto,
+se puede plantear la ecuación de valor siguiente:
+Valor total de las deudas originales  Valor total de las deudas propuestas
+Esto es,
++
+= x
+12 200
+15 716.91
+Interés compuesto e inflación

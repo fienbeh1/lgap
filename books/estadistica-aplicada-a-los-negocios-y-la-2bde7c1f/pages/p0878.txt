@@ -1,0 +1,106 @@
+Índice
+Medidas de dispersión, 58, 74-92
+desviación estándar, 79-80
+desviación estándar de datos
+agrupados, 89-92
+desviación estándar de la muestra,
+83-84
+desviación estándar de la población,
+desviación media, 76-79, 82
+media aritmética, 88-89
+rango, 75-76, 82
+regla empírica, 86-87
+teorema de Chebyshev, 85-86
+varianza, 79-80
+varianza de la población, 80-81
+varianza muestral, 83
+Medidas de ubicación, 58-74
+cuartiles, 111-116
+deciles, 111-116
+diagramas de caja, 116-119
+media aritmética, 61-62, 70
+media de una muestra, 60
+media geométrica, 72-73
+media poblacional, 58-59
+media ponderada, 63
+mediana, 64-65, 70
+moda, 65-67, 70
+percentiles, 111, 116
+Método
+de selección hacia adelante, 544
+de eliminación hacia atrás, 544
+de la razón con el promedio móvil,
+621-622
+de los mínimos cuadrados, 616-618
+Métodos no paramétricos
+aproximación normal a la binomial,
+coeficiente de correlación por rangos
+de Spearman, 704-706, 717
+correlación por rangos, 706
+factor de corrección de continuidad,
+prueba de bondad de ajuste, 649-671
+prueba de hipótesis acerca de una
+mediana, 688
+prueba de la suma de los rangos de
+Wilcoxon, 695-698, 717
+prueba de los signos, 681-690, 717
+prueba de los rangos con signo de
+Wilcoxon, 690-695, 717
+prueba de significancia de la r de
+Pearson, 706-708
+prueba del análisis de la varianza por
+rangos de Kruskal-Wallis, 698704, 717
+pruebas no paramétricas o sin
+distribución, 716
+Moda, 65-67, 70, 138
+Muestra(s), 7-8, 138
+apareada, 392
+dependientes e independientes,
+395-399
+desviación estándar de la, 83-84
+desviación estándar de la población,
+82, 317
+tamaño de la, 316-320
+nivel de confianza, 317
+margen de error, 317
+probabilística, 330
+y media poblacional, 317-318
+y proporción de una población,
+319-320
+Muestreo, 266
+aleatorio estratificado, 270-271, 330
+aleatorio simple, 267, 330
+aleatorio sistemático, 270, 330
+de aceptación, 742-746
+error de, 274-275
+por conglomerados, 271-274, 330
+razones para el, 266-267
+Mutuamente excluyente, 138, 259
+N
+Nivel
+de confianza, 317
+de intervalo, 11-12
+de razón de la medición, 12-13
+de riesgo. Véase Nivel de significancia
+de significancia, 337
+nominal, 10
+ordinal, 11
+Niveles de medición de los datos
+de intervalo, 11-12
+de razón, 12-13
+nominal, 10, 716
+ordinal, 11
+Número crítico o de aceptación, 743
+Número(s) índice, 564
+elaboración de, 577
+Índice Compuesto de Precios
+Accionarios de Standard &
+Poor’s, 590
+Índice de la Bolsa de Valores de
+Nueva York, 589
+Índice de Precios al Consumidor, 577,
+592-598, 646
+Índice de Precios al Productor, 589
+índice de precios de Laspeyres, 581
+índice de precios de Paasche, 582
+índice de valores, 585-587

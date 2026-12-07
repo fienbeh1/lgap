@@ -1,0 +1,32 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Cuando el modelo lineal no es apropiado, existirá una relación entre los valores de Xi y los
+residuos ei.
+Gráfica de residuos
+Residuos
+0.5
+1.5
+<0.5
+<1
+<1.5
+<2
+<2.5
+X
+F Figura 9.30 En un modelo lineal no existirá
+un patrón de comportamiento
+aparente de los datos.
+Como se puede observar en la figura 9.30, los residuos presentan una dispersión extendida; por
+tanto, no existe un patrón aparente o relación entre los residuos y los valores de Xi, por lo que se
+concluye que el modelo lineal es el apropiado.
+En la figura 9.31 se observa una tendencia creciente en Y, conforme se incrementa X, siendo
+esta una relación curvilínea.
+Relación curvilínea
+Y
+X
+F Figura 9.31 Relación curvilínea.
+En la figura 9.32, cuando se grafican los residuos se aprecia una clara relación cuadrática entre
+Xi y ei. En este caso se observa la falta de ajuste en el modelo lineal, por lo que se recomienda
+utilizar el modelo cuadrático, ya que proporcionará un mejor ajuste.
+Efecto cuadrático
+e
+X
+F Figura 9.32 Relación cuadrática entre Xi y ei.

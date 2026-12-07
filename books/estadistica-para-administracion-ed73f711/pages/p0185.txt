@@ -1,0 +1,98 @@
+Leyes de la probabilidad
+y
+(
+)
+P D
+B 5
+a) Solución en forma deductiva. ¿Cuál es la probabilidad de que las dos caras sumen el número
+10 dado que la cara del dado uno es mayor que la cara del dado dos?
+El espacio muestral original (S ) se reduce al nuevo espacio muestral que es del tamaño del
+suceso que ya ocurrió (C ), el cual está compuesto de quince puntos muestrales. La probabilidad es:
+(
+/
+)
+P A C 5
+Utilizando la fórmula:
+y
+(
+/
+)
+(
+)
+(
+)
+1/ 36
+15 / 36
+P A C
+P A
+C
+P C
+b) En forma deductiva. ¿Cuál es la probabilidad de que las dos caras sumen un número par dado
+que la suma de las dos caras de los dados sea mayor que cinco?
+(
+/
+)
+P B D 5
+Con fórmula:
+y
+(
+/
+)
+(
+)
+(
+)
+4 / 36
+6 / 36
+0.666
+P B D
+P B
+D
+P D
+c) En forma deductiva. ¿Cuál es la probabilidad de que las dos caras sumen un número menor
+que cinco dado que la cara del dado uno es mayor que la cara del dado dos?
+(
+/
+)
+P D C 5
+Con fórmula:
+y
+(
+/
+)
+(
+)
+(
+)
+2 / 36
+15 / 36
+0.333
+P D C
+P D
+C
+P C
+d) En forma deductiva. ¿Cuál es la probabilidad cuando la cara del dado uno es mayor que la
+cara del dado dos dado que la suma las dos caras sea menor que cinco?
+(
+/
+)
+P C D 5
+Con fórmula:
+y
+(
+/
+)
+(
+)
+(
+)
+2 / 36
+6 / 36
+0.333
+P C D
+P C
+D
+P D
+2. Una cafetería desea conocer la opinión de sus clientes con respecto al servicio prestado y la
+calidad de sus productos. A cada cliente se le entrega un cuestionario para que lo conteste. De
+este cuestionario se seleccionó en forma aleatoria la pregunta de calidad del servicio. Los resultados obtenidos de la primera semana se muestran en el cuadro 3.17.

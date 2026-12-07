@@ -1,0 +1,46 @@
+Comandos de software
+•
+Cree una nueva variable para la asistencia, con tres categorías: una asistencia inferior a 2.0
+millones; una asistencia de 2.0 millones a 3.0 millones y una asistencia de 3.0 millones o más.
+•
+Cree una variable que muestre los equipos que jugaron en un estadio de menos de 15 años de
+antigüedad, contra uno que tiene 15 años o más.
+Responda las siguientes cuestiones:
+a) Elabore una tabla que muestre el número de equipos que ganaron en la temporada frente a los
+que perdieron de acuerdo con las tres categorías de asistencia. Si selecciona un equipo al azar,
+calcule las siguientes probabilidades:
+1. Tener una temporada de victorias.
+2. Tener una temporada de victorias o contar con una asistencia de más de 3.0 millones.
+3. Dada una asistencia de más de 3.0 millones, tener una temporada de victorias.
+4. Tener una temporada de derrotas y contar con una asistencia de menos de 2.0 millones.
+b) Elabore una tabla que muestre el número de equipos que tuvieron una temporada de victorias
+contra los que jugaron en estadios antiguos o nuevos. Si selecciona un equipo al azar, calcule
+las siguientes probabilidades:
+1. Seleccionar un equipo con una temporada de victorias.
+2. La probabilidad de seleccionar un equipo con un récord ganador que haya jugado en un
+estadio nuevo.
+3. El equipo tuvo un récord ganador o jugó en un estadio nuevo.
+94. Consulte los datos de los camiones escolares que operan en el Distrito Escolar Buena. Establezca
+una variable que divida la edad de las autobuses en tres grupos: nuevos (menos de 5 años de
+edad), medios (5 años pero menores a 10 años) y viejos (10 o más años). El costo mediano
+de mantenimiento es de $456. Basándose en este valor, cree una variable para aquellos que están
+por debajo de la mediana (bajo mantenimiento) y los que están por encima de la mediana (alto
+mantenimiento). Finalmente, desarrolle una tabla que muestre la relación entre el costo de mantenimiento y la edad del autobús.
+a) ¿Qué porcentaje de los autobuses es nuevo?
+b) ¿Qué porcentaje de los nuevos autobuses tiene un bajo mantenimiento?
+c) ¿Qué porcentaje de los viejos autobuses tiene alto mantenimiento?
+d) ¿El costo de mantenimiento parece estar relacionado con la edad del autobús? Sugerencia:
+Compare el costo de mantenimiento de los viejos autobuses con el costo de los nuevos.
+¿Concluiría usted que el costo de mantenimiento es independiente de la edad?
+Comandos de software
+1. En seguida se enumeran los comandos de Excel para determinar el número de permutaciones de la página 175.
+a)
+Haga clic en la pestaña Formulas en la barra de herramientas y seleccione Insert Function fx.
+b)
+En el cuadro Insert Function, seleccione Statistical
+como categoría; vaya al recuadro PERMUT en la lista
+Select a function. Haga clic en OK.
+c)
+En el cuadro PERMUT, introduzca 8 en Number y en el
+cuadro de Number_chosen, inserte 3. La respuesta
+correcta, 336, aparece dos veces en el cuadro.

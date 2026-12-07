@@ -1,0 +1,123 @@
+Mejoras a la 15a edición de Estadística aplicada
+a los negocios y la economía
+•
+Nueva descripción de la mediana utilizando la administración del tiempo en las cuentas de Facebook.
+Cambios en todos los capítulos y modificaciones
+importantes en algunos de ellos:
+•
+Ejemplo/solución actualizados sobre la población de Las
+Vegas.
+•
+Se cambiaron las metas de los objetivos de aprendizaje y
+se identificó la parte del capítulo donde se expone cada
+objetivo.
+•
+Actualización de “Estadística en acción” sobre el promedio
+de bateo más alto en las Ligas Mayores de Béisbol en
+2009. Fue de Joe Mauer, de los Gemelos de Minnesota,
+con un promedio de .365.
+•
+Se añadieron números a los encabezados principales.
+•
+Se revisó el grupo de datos de las Ligas Mayores de Béisbol para reflejar la temporada 2009.
+•
+Nuevos ejercicios: 22 (comisiones por ventas de bienes raíces), 67 (hábitos de lavado de ropa), 77 (universidades
+públicas en Ohio), 72 (valores de azúcar en sangre) y 82
+(ganancias en el Derby de Kentucky). Se revisaron los ejercicios 30 al 34 para incluir los datos más recientes.
+•
+Se revisaron los datos de bienes raíces para asegurar que
+los resultados fuesen más apegados a la economía actual.
+•
+Se añadió un nuevo grupo de datos con respecto a los
+autobuses escolares en un sistema de educación pública.
+•
+Se actualizaron las pantallas de Excel 2007, Minitab y
+MegaStat.
+Capítulo 4
+Descripción de datos: presentación y
+análisis de datos
+•
+Se revisó el ejemplo principal de los capítulos 1-4 para que
+reflejara las condiciones económicas actuales relativas a
+los distribuidores de automóviles. Este ejemplo se expone
+también en los capítulos 13 y 17.
+•
+Nuevo ejercicio: 22, con datos de los salarios de los Yankees de Nueva York en 2010.
+•
+Nuevo ejercicio: 36 (membresía de enfermeras de la American Society of Peri-Anesthesia.
+•
+Se añadió una nueva sección en el capítulo 13 que describe una prueba para determinar si el declive de la línea
+de regresión es distinta de cero.
+Capítulo 5
+Estudio de los conceptos de la
+probabilidad
+•
+Se añadieron actualizaciones y aclaraciones en todo el
+texto.
+•
+Nuevos ejercicios: 58 (número de hits en un juego de béisbol de Ligas Mayores), 59 (ganar un torneo) y 60 (ganar en
+Jeopardy).
+Capítulo 1
+¿Qué es la estadística?
+•
+Nueva fotografía y un ejercicio al inicio del capítulo sobre
+el “Nook” que vende Barnes and Noble.
+Capítulo 6
+Distribuciones de probabilidad discreta
+•
+Sin cambios.
+•
+Actualizaciones del censo de la población estadounidense,
+ventas de aviones Boeing y datos de Forbes en el recuadro de “Estadística en acción”.
+Capítulo 7
+Distribuciones de probabilidad continua
+•
+Nuevos ejercicios: 17 (datos sobre las ventas de vehículos
+en 2010) y 19 (ventas de ExxonMovil antes del derrame de
+petróleo en el Golfo).
+•
+Nuevas autoevaluaciones 7-4 y 7-5, con respecto a la temperatura del café.
+•
+Nuevo ejercicio: 26 (Prueba SAT de razonamiento).
+•
+Nuevo ejercicio: 29 (Rango de obstáculos para la inversión
+económica).
+Capítulo 2
+Descripción de datos: tablas de
+frecuencias, distribuciones de frecuencias y su
+representación gráfica
+•
+Nueva sección sobre la distribución de probabilidad exponencial, con sus problemas correspondientes.
+•
+Diversas actualizaciones y aclaraciones en el glosario.
+•
+Nuevos datos sobre los gastos de la Ohio State Lottery en
+2009, con una nueva captura de pantalla de Excel 2007.
+Capítulo 8
+Métodos de muestreo y teorema central
+del límite
+•
+Nuevos ejercicios: 45 (la elección de la novias de su lugar
+para casarse) y 46 (ingresos en el estado de Giorgia).
+•
+Sin cambios.
+Capítulo 3
+Descripción de datos: medidas numéricas
+Capítulo 9
+Estimación e intervalos de confianza
+•
+Nuevos datos sobre los promedios en la introducción:
+número promedio de televisores por hogar, gasto promedio
+de una boda y el precio promedio de un boleto de teatro.
+•
+Una nueva sección de Estadística en acción, que describe
+la economía de combustible del EPA.
+•
+Una nueva sección sobre estimación de puntos.
+•
+Nueva descripción del cálculo e interpretación de la media
+poblacional, usando la distancia entre las salidas de la I-75
+en Kentucky.
+•
+Integración y aplicación del teorema central del límite.
+xiv

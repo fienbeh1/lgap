@@ -1,0 +1,46 @@
+10. ¿Cuál será el pago por intereses semestrales que recibirá la señora
+Hernández al comprar 2500 bonos de $100 de valor nominal si la tasa de
+cupón es del 6.5% semestral?
+11. ¿A qué pagos tiene derecho una persona que compró bonos de cupón cero
+si los bonos vencen dentro de 10 años y su valor nominal es de 1000 dólares
+cada uno?
+12. ¿En cuánto se compra y cuál es el valor de vencimiento de un bono que se
+redime a 108; tiene valor nominal de $100 y se compra a 95?
+13. Calcule es el valor nominal y el interés semestral que recibirá el poseedor
+de un bono que se redime a 115 al cabo de 5 años, sabiendo que la tasa de
+cupón es del 14% anual y el valor de redención es de $287.50.
+10.2 Valor presente de los bonos
+Una característica importante de los bonos es que pueden negociarse en el mercado
+de valores; es decir, pueden ser comprados y vendidos en cualquier momento, antes de
+la fecha de vencimiento o redención, por personas diferentes al beneficiario original
+del bono.
+El precio que pagará un inversionista interesado en la compra de los títulos, llamado precio de mercado, podrá ser a la par, cuando el precio de mercado sea igual al
+valor de redención; sobre la par (con premio) si se paga un precio superior al valor de
+redención; bajo la par (con descuento) si se paga un precio menor al valor de redención.
+El precio que se fija para un bono depende, básicamente, de los siguientes factores:
+r tasa de interés del cupón,
+r frecuencia de pago de los intereses del cupón,
+r tasa de interés deseada por el inversionista,
+r tipo de garantía del bono,
+r valor de redención,
+r tiempo que debe transcurrir hasta la fecha de redención,
+r liquidez del bono,
+r calificación del riesgo de insolvencia del emisor y
+r condiciones económicas prevalecientes en el país.
+Con base en los factores anteriores, un inversionista interesado en la compra de
+bonos debe determinar cuánto está dispuesto a pagar por ellos.
+Si PM representa el precio de mercado o precio de compra de un bono, F es el valor
+de redención e I es el interés que recibe el inversionista en forma periódica (interés del
+cupón), entonces se tiene el siguiente diagrama de tiempo.
+I
+F
+I
+I
+I
+I
+I
+n
+…
+PM
+(n – 1)
+Bonos y obligaciones

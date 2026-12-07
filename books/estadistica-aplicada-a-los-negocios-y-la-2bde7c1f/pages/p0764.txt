@@ -1,0 +1,65 @@
+19.7 Diagramas de control de atributos
+Los límites de control superior e inferior se calculan con la fórmula (19-8)
+LCI, LCS
+p
+3 B
+p(1
+p)
+n
+.098
+3 B
+.098(1
+.098)
+.098
+.1261
+A partir de los cálculos anteriores, el límite de control superior es 0.2241, determinado por
+0.098  0.1261. El límite de control inferior es 0. ¿Por qué? El límite inferior calculado con la
+fórmula es 0.098  0.1261  0.0281. Sin embargo, no es posible una proporción negativa de
+defectos, por lo que el valor menor es 0. Entonces, los límites de control son 0 y 0.2241.
+Cualquier muestra fuera de estos límites indica que cambió el nivel de calidad del proceso.
+Esta información se resume en la gráfica 19-6, que es la captura de pantalla del software
+Minitab.
+GRÁFICA 19-6 Diagrama del porcentaje defectuoso de la proporción de espejos defectuosos
+de Jersey Glass
+Después de establecer los límites, el proceso se supervisa durante la siguiente semana,
+cinco días, dos turnos por día, con dos verificaciones de calidad por turno. Los resultados son
+los siguientes.
+Número
+Fracción
+Número
+Fracción
+Fecha
+muestreado
+Defectos
+defectuosa
+Fecha
+muestreado
+Defectos
+defectuosa
+24-Oct
+0.02
+27-Oct
+0.04
+0.26
+0.02
+0.20
+0.14
+0.14
+0.24
+25-Oct
+0.08
+28-Oct
+0.10
+0.10
+0.10
+0.12
+0.20
+0.20
+0.18
+26-Oct
+0.12
+0.02
+0.16
+0.08
+El proceso estuvo fuera de control en dos ocasiones, el 24 de octubre, cuando el número
+de defectos fue 13, y el 27 de octubre, cuando el número de defectos fue 12. El departamento de calidad debe reportar esta información al de producción para tomar las medidas pertinentes. La siguiente es la captura de pantalla de Minitab.

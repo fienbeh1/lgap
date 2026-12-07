@@ -1,0 +1,36 @@
+Capítulo 2 Estadística descriptiva Parte 2
+38. Del siguiente grupo de datos calcule:
+Xi
+fi
+a) La media, la mediana y la moda.
+b) El rango, la varianza, la desviación estándar y la desviación promedio.
+c) El coeficiente de curtosis y la asimetría.
+d) El primer y tercer cuartil.
+e) Coeficiente de variación.
+Xi
+fi
+2.0
+2.3
+2.6
+2.9
+3.2
+40. De la siguiente serie de datos construya un cuadro de
+distribución de frecuencia con intervalos de clase. Use la
+fórmula de Sturges.
+3.5
+3.8
+a) Encontrar la frecuencia absoluta en porcentaje.
+Suma
+b) Encontrar la frecuencia acumulada.
+39. Del siguiente grupo de datos calcule:
+c) Encontrar la frecuencia acumulada en porcentaje.
+a) La media, la mediana y la moda.
+d) Encontrar la frecuencia relativa.
+b) El rango, la varianza, la desviación estándar y la dese) Encontrar la frecuencia relativa en porcentaje.
+viación promedio.
+f ) La media, la mediana y la moda.
+c) El coeficiente de curtosis y la asimetría.
+g) El rango, la varianza, la desviación estándar y la desd) El primer y tercer cuartil.
+viación promedio.
+e) Coeficiente de variación.
+h) El coeficiente de curtosis y la asimetría.

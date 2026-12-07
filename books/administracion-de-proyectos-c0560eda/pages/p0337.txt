@@ -1,0 +1,36 @@
+Procedimientos de planifi cación del proyecto 313
+Preguntas guía. ¿El proyecto cumple sufi cientemente con los criterios de operación de proyectos en la empresa? ¿Se justifi ca también ante el cliente?
+¿Cómo? La metodología defi nida, ¿realmente permitirá sacar adelante el
+proyecto? ¿Por qué? ¿Están claramente defi nidos y son medibles los objetivos o criterios de éxito del proyecto, técnicos y de negocios? ¿Hay evidencias de que el alcance enunciado del proyecto satisface las necesidades del
+destinatario? ¿Y las expectativas del director del proyecto sobre el servicio
+a prestar y sobre el desempeño de su equipo? ¿Se han identifi cado qué factores —del equipo de trabajo y del cliente— ayudarán y cuáles estorbarán
+para sacar adelante el proyecto? El Enunciado del alcance puede contener
+otros elementos del proyecto si así se juzga necesario, como son estimaciones
+preliminares de tiempo, costo, riesgos, etcétera.
+•
+Errores u omisiones cometidos frecuentemente
+Se olvida analizar las diferentes alternativas metodológicas y verificar que la
+estrategia de trabajo, los métodos y las técnicas realmente sean eficaces, siendo que constituyen un elemento crítico para el éxito del proyecto. Lo anterior
+tanto para el aspecto del proyecto mismo como de los aprendizajes.
+El proyecto no está bien delimitado, los productos a entregar no han sido correctamente definidos, y los criterios de éxito están incompletos o no son medibles.
+Salida
+Enunciado del alcance del proyecto
+•
+c) Creación de la EDT (Estructura de desglose del trabajo)
+La EDT es un gráfico que nos permite modelar todo el trabajo necesario para realizar el proyecto y lograr los productos esperados. Se realiza utilizando principalmente la metodología y los productos del proyecto definidos en el Enunciado del
+alcance. Este gráfico es básico para luego realizar el Cronograma del proyecto de
+forma confiable.
+Objetivos
+El objetivo atiende por una parte a la claridad en cuanto al trabajo a realizar para
+lograr producir los entregables del proyecto; y por la otra, se pretende que el director
+y los miembros del equipo desarrollen la competencia de plasmar la metodología
+del proyecto en una gráfica, lo cual les debe permitir, al desglosar el proyecto en
+subtareas, una mejor comprensión del problema y su solución. Es necesario, por
+otro lado, que el director ponga a consideración del cliente —para su aprobación—
+el borrador de la EDT del proyecto antes de continuar con el proceso.
+Para desarrollar la EDT, a continuación se muestra la entrada, o insumo para
+esta fase; el proceso, o acciones a seguir para lograr el resultado, y la salida, o
+producto de la fase.
+Entrada
+Enunciado del alcance del proyecto
+•

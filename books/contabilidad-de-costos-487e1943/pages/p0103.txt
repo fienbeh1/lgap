@@ -1,0 +1,10 @@
+Aplicando el plan de costos por procesos de la compañía La Luna Supongamos que han
+desarrollado las siguientes actividades durante el mes de enero: no había inventarios de trabajos
+en proceso durante o entre los procesos al comienzo del mes; los materiales A y B se agregan
+al comienzo del procesamiento en el proceso 1; los materiales C y D se agregan al comienzo d
+procesamiento en el proceso 2. Como se ha mencionado anteriormente supone que los servicios
+y por lo tanto los costos de la mano de obra y rubros de costos indirectos en todos los procesos
+se agregan uniformemente durante el procesamiento.
+Debido al arreglo secuencia! de los procesos 1 y 2 con respecto al proceso 3, la producción de
+estos dos procesos (productos semiterminados X y Y) es el material que ingresa al proceso 3,
+y se supone que se agrega al comenzar la etapa de procesamiento en el proceso 3. Una unidad

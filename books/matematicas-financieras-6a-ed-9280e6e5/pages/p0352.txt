@@ -1,0 +1,84 @@
+Tomando como fecha focal el inicio del plazo de la anualidad, se tiene la siguiente
+ecuación de valor:
+(
+) =
+−
+⎡
+⎤
+n
+−
+1 050 000 1.011
+12 750
+(1.011)
+0.011
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+12 750
+(1.011) n
+=
+−
+−
+(1 050 000)(1.011) (0.011)
+=
+−
+−
+0.9361065116
+(1.011) n
+=
+−
+−
+(1.011)
+0.9361065116
+n
+=
+−
+(1.011)
+0.06389348839
+n
+−
+=
+n log1.011
+log 0.06389348839
+Por lo tanto,
+n
+251.42165 pagos mensuales
+Debido a la imposibilidad de pagar 251.42165 pagos mensuales, se ajusta la mensualidad tomando la parte entera del resultado; esto es, si n  251, entonces:
+(
+) =
+−
+⎡
+⎤
+−
+A
+1 050 000 1.011
+(1.011)
+⎢⎢⎢
+⎥⎥⎥
+0.011
+⎣
+⎦
+Entonces,
+A  $12 754
+La casa se paga mediante 251 abonos mensuales de $12 754.
+■
+Ejemplo 7.36
+El señor González tiene actualmente 50 años de edad y una compañía de seguros le
+presenta un plan de jubilación personal, el cual consiste en que, mediante un pago
+inmediato de $87 690, la compañía ofrece pagar, transcurridos 15 años, una renta vencida de $10 000 al final de cada mes,2 durante 15 años. Determine la tasa de interés
+anual capitalizable cada mes que paga la compañía de seguros.
+Solución
+El diagrama de tiempo es:
+10 000
+10 000
+10 000
+10 000
+…
+…
+meses
+meses
+87 690
+En la práctica, esta cantidad sería ajustada de conformidad con la inflación, con el fin de que
+se mantenga el poder adquisitivo de la renta mensual.
+Anualidades vencidas, anticipadas y diferidas

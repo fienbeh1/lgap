@@ -1,0 +1,57 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+de cantidades que gastan por semana tendía a seguir una distribución normal, con una desviación
+estándar de $5. Una muestra de 49 fumadores reveló que
+.
+a) ¿Cuál es el estimador puntual de la media de la población? Explique lo que indica.
+b) Con el nivel de confianza de 95%, determine el intervalo de confianza de . Explique lo que
+X  $20
+significa.
+6.
+Repase el ejercicio anterior. Suponga que se tomó una muestra de 64 fumadores (en lugar de 49).
+Suponga que la media muestral es la misma.
+a) ¿Cuál es el estimador del intervalo de confianza de 95% de ?
+b) Explique por qué este intervalo de confianza es más reducido que el que se determinó en el
+ejercicio anterior.
+7.
+Bob Nale es propietario de Nale’s Quick Fill. A Bob le gustaría estimar la cantidad de galones de
+gasolina que vendió. Suponga que la cantidad de galones vendidos tiende a seguir una distribución normal, con una desviación estándar de 2.30 galones. De acuerdo con sus registros, selecciona una muestra aleatoria de 60 ventas y descubre que la cantidad media de galones vendidos
+es de 8.60.
+a) ¿Cuál es el estimador puntual de la media poblacional?
+b) Establezca un intervalo de confianza de 99% de la media poblacional.
+c) Interprete el significado del inciso b).
+8.
+La doctora Patton es profesora de inglés. Hace poco contó el número de faltas de ortografía que
+cometió un grupo de estudiantes en sus ensayos. Observó que la distribución de las faltas de ortografía por ensayo se regía por la distribución normal con una desviación estándar de 2.44 palabras
+por ensayo. En su clase de 40 alumnos de las 10 de la mañana, el número medio de palabras con
+faltas de ortografía fue de 6.05. Construya un intervalo de confianza de 95% del número medio de
+palabras con faltas de ortografía en la población de ensayos.
+Desviación estándar poblacional  desconocida
+En la sección anterior se supuso que se conocía la desviación estándar de la población. En el
+caso de las latas de duraznos de 4 onzas de Del Monte, quizá había una gran cantidad de
+mediciones del proceso de llenado. Por consiguiente, resulta razonable suponer que se dispone de la desviación estándar de la población. Sin embargo, en la mayoría de los casos de
+muestreo, no se conoce la desviación estándar de la población (). He aquí algunos ejemplos
+en los que se pretende estimar las medias poblacionales y es poco probable que se conozcan
+las desviaciones estándares. Suponga que cada uno de los siguientes estudios se relaciona
+con estudiantes de la West Virginia University.
+OA4 Construir el intervalo
+de confianza de una media
+poblacional cuando no se
+conoce la desviación
+estándar de la población.
+• El decano de la Facultad de Administración desea estimar la cantidad media de horas de
+estudiantes de tiempo completo con trabajos remunerativos cada semana. Selecciona
+una muestra de 30 estudiantes; se pone en contacto con cada uno de ellos y les pregunta cuántas horas laboraron la semana pasada. De acuerdo con la información de la muestra, puede calcular la media muestral, pero no es probable que conozca o pueda determinar la desviación estándar poblacional () que se requiere en la fórmula (9-1). Puede
+calcular la desviación estándar de la muestra y utilizarla como estimador, pero quizá no
+conocería la desviación estándar de la población.
+• La docente a cargo del asesoramiento de los estudiantes desea estimar la distancia que
+el estudiante común viaja cada día de su casa a clases. Ella selecciona una muestra de
+40 estudiantes, se pone en contacto con ellos y determina la distancia que recorre cada
+uno, de su casa al centro universitario. De acuerdo con los datos de la muestra, calcula la
+distancia media de viaje, es decir . No es probable que se conozca o se encuentre disponible la desviación estándar de la población, lo cual, nuevamente, torna obsoleta la
+fórmula (9-1).
+• El director de créditos estudiantiles desea conocer el monto medio de créditos estudiantiles en el momento de la graduación. El director selecciona una muestra de 20 estudiantes graduados y se pone en contacto con cada uno para obtener la información. De
+acuerdo con la información con la que cuenta, puede estimar la cantidad media. Sin
+embargo, para establecer un intervalo de confianza con la fórmula (9-1), es necesaria la
+desviación estándar de la población. No es probable que esta información se encuentre
+disponible.
+X

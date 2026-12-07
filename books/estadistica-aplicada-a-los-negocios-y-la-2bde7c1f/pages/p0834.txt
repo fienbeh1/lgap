@@ -1,0 +1,193 @@
+37. P(efectivo o cheque | > $50)
+.10(.20)
+71. P(pobre | ganancia) =
+P(efectivo o cheque P(> $50|efectivo o cheque)
+(0) + (0) + 0.)60)
+P(efectivo o cheque P(> $50|efectivo o cheque)
+=.0294
++ P(crédito) P(> $50| crédito)
+73. a) P(P o D) = (1/50)(9/10) + (49/50)(1/10) = 0.116
+b) P(No) = (49/50)(9/10) = 0.882
++ P(débito) P(> $50|débito)
+c) P(no sobre 3) = (0.882)3 = 0.686
+(3)() + (0)(() + (()(.0)
+(.30)(.20)
+=.1053
+75. Sí; 256 se calcula mediante 2⁸.
+d) P(por lo menos un premio = 1 – 0.686 = 0.314
+39.
+a)
+78 960 960
+77. 0.9744, calculado mediante 1 – (.40)4
+b)
+840, calculado según (7)(6)(5)(4). Es decir, 7!/3!
+79. a) 0.185, calculado mediante (.15)(.95) + (.05)(.85)
+c)
+10, calculado según 5!/3!2!
+b) 0.0075, calculado mediante (.15)(.05)
+41.
+210, calculado con (10)(9)(8)(7)/(4)(3)(2)
+81.
+a) P(F y >60) = .25 y, determinado con la regla general de la
+43.
+120, calculado mediante 5!
+multiplicación:
+45. 10 879 286 400, determinado con
+P(F)· P(>60|F) = (.5)(.5)
+15P10 = (15)(14)(13)(12)(11)(10)(9)(8)(7)(6)
+b)
+47.
+a) Pedir a los adolescentes que comparen sus reacciones ante un
+c)0.3333, calculado con 1/3
+refresco recién creado.
+83.
+264 = 456 976
+b)
+Las respuestas variarán. Una posibilidad consiste en que a
+85.
+1/3,628 800
+más de la mitad de los entrevistados les guste.
+87. a) P(D) = .20(.03) + .30(.04) + .25(.07) + .25(.065)
+49.
+Subjetivo.
+=.05175
+51.
+a)
+4/9, calculado por (2/3) · (2/3).
+b) P(Tyson|defectuoso) =
+.20(.03)
+=.1159
+b)
+3/4, porque (3/4) · (2/3) = 0.5.
+.20(.03) + .30(.04)
++ .25(.07) + .25(.065)
+53.
+a)
+0.8145, calculado mediante (.95)4
+b)
+Regla especial de la multiplicación.
+c)
+P(A y B y C y D) = P(A) × P(B) × P(C) × P(D)
+Proveedor
+Conjunta
+Revisada
+55.
+a)
+0.08, calculado mediante .80 × .10
+b)
+No; 90% de las mujeres asistió a la universidad; 78% de los
+Tyson
+.00600
+.1159
+.01200
+.2319
+hombres.
+c)
+Kirkpatricks
+.01750
+.3382
+Género
+Asistió a la
+En conjunto
+Parts
+.01625
+.3140
+.90
+universidad.80×.90= .720
+.05175
+1.0000
+Mujer
+.80
+.10
+No
+89. 0.512, calculado por (0.8)³
+asistió .80 × .10 = .080
+91. 0.525, calculado por 1 – (0.78)3
+.20
+Asistió .20 × .78 = .156
+(e
+.78
+Hombre
+Temporada
+Asistencia
+de victorias
+Baja
+Media
+Alta
+Total
+.22
+No
+asistió .20 × .22 = .044
+No
+Sí
+Total
+1.000
+Total
+d)
+Sí, ya que todos los resultados posibles aparecen en el
+diagrama de árbol.
+1. 0.5333, calculado por 16/30
+57.
+a)
+0.57, calculado con 57/100
+2.0.6000, calculado por 16/30 + 9/30 – 7/30 = 18/30
+b)
+0.97, calculado con (57/100) + (40/100)
+3. 0.7778, calculado por 7/9
+c)
+Sí, ya que un empleado no puede ser las dos cosas.
+4. 0.0667, calculado por 2/30
+d)
+0.03, calculado con 1 – 0.97
+b)
+59.
+a)
+1/2, calculado por (2/3)(3/4)
+b)
+1/12, calculado por (1/3)(1/4)
+Temporada Temporada
+c)
+11/12, calculado por 1 - 1/12
+de derrotas de victorias
+Total
+61.
+a)
+0.9039, calculado con (0.98)⁵
+Nueva
+b)
+0.0961, calculado con 1 – 0.9039
+Antigua
+63.
+a)
+0.0333, calculado con (4/10)(3/9)(2/8)
+Total
+b)
+0.1667, calculado con (6/10)(5/9)(4/8)
+c)
+0,8333, calculado con 1 – 0.1667
+d)
+Dependiente
+65.
+a)
+0.3818, calculado mediante (9/12)(8/11)(7/10)
+1. 0.53330, calculado por 16/30
+b)
+0.6182, calculado mediante 1 – 0.3818
+2. 0.2667, calculado por 8/30
+67.
+a)
+P(S) · P(R|S) = .60(.85) = 0.51
+3. 0.8000, calculado por 16/30 + 16/30 – 8/30
+b)
+P(S) · P(PR|S) = .60(1 − .85) = 0.09
+69.
+a)
+P(no perfecto) = P(sector malo) + P(defectuoso)
+十
+= .143
+1 000
+1 000
+.031
+b) P(defectuoso/no perfecto)
+= .217
+.143

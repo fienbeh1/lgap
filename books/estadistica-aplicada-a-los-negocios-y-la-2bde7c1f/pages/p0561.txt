@@ -1,0 +1,111 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Solución
+Primero emplee el sistema Minitab para determinar la matriz de correlación de la variable
+dependiente y las cuatro variables independientes. Una parte de esa captura de pantalla es la
+siguiente:
+Costo
+Temp
+Insul
+Temperatura
+0.812
+Aislamiento
+0.257
+0.103
+Antigüedad
+0.537
+0.486
+0.064
+Contenido de la celda: Correlación de Pearson
+El área resaltada indica la correlación entre las variables independientes. Ninguna de las correlaciones entre ellas sobrepasa 0.70 ni 0.70, por lo que no se sospechan problemas con multicolinealidad. La correlación mayor entre las variables independientes es 0.486 entre antigüedad y temperatura.
+Para confirmar esta conclusión calcule el VIF de cada una de las tres variables independientes. Primero se considera la variable independiente, temperatura. Emplee Minitab para
+determinar el coeficiente de determinación múltiple con la temperatura como variable dependiente, y la cantidad de aislamiento y antigüedad del calentador como variables independientes. La captura de pantalla de Minitab es la siguiente.
+Análisis de regresión: Temperatura vs Aislamiento, Antigüedad
+La ecuación de regresión es
+Temp  58.0  0.51 Aislamiento  2.51 Antigüedad
+Factor de
+Predicción
+Coef
+SE Coef
+T
+P
+Constante
+57.99
+12.35
+4.70
+0.000
+Aislamiento
+0.509
+1.488
+0.34
+0.737
+Antigüedad
+2.509
+1.103
+2.27
+0.036
+S 
+16.0311 R al cuadrado 
+24.1% R al cuadrado(ajust.) 
+15.2%
+Análisis de la varianza
+Fuente
+GL
+SS
+MS
+F
+P
+Regresión
+1390.3
+695.1
+2.70
+0.096
+Error residual
+4368.9
+257.0
+Total
+5759.2
+El coeficiente de determinación es 0.241, por lo que al sustituir este valor en la fórmula del VIF:
+VIF 
+1  R2
+
+1  .241  1.32
+El valor del VIF de 1.32 es menor que el límite superior de 10, lo que indica que la variable independiente, temperatura, no está muy correlacionada con las demás variables independientes.
+Una vez más, para determinar el VIF del aislamiento se debe desarrollar una ecuación de
+regresión con el aislamiento como variable dependiente, y la temperatura y antigüedad del
+calentador como variables independientes. Establezca el coeficiente de determinación de esta
+ecuación. Éste sería el valor de
+. Este valor se sustituiría en la ecuación 14-7, y se despejaría para el VIF.
+R2
+Por fortuna, Minitab genera los valores del VIF de cada una de las variables independientes, los cuales se reportan en la columna derecha con el encabezado “VIF” de la captura de
+pantalla de Minitab. Los dos valores son 1.0, de aquí que se concluya que no hay problema
+de multicolinealidad en este ejemplo.
+La ecuación de regresión es
+Costo  427  4.58 Temp  14.8 Aisl  6.10 Antig
+Factor de
+predicción
+Coef
+SE Coef
+T
+P
+VIF
+Constante
+427.19
+59.60
+7.17
+0.000
+Temperatura 4.5827
+0.7723
+5.93
+0.000
+1.318
+Aislamiento 14.831
+4.754
+3.12
+0.007
+1.011
+Antigüedad
+6.101
+4.012
+1.52
+0.148
+1.310

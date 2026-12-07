@@ -1,0 +1,36 @@
+Capítulo 7 Estadística inferencial
+Suficiencia. Se dice que un estimador (por ejemplo, la media muestral) es suficiente si utiliza tanta
+información que ningún otro estimador (la mediana) pueda extraer acerca del parámetro poblacional que se está estimando.
+Estimación por intervalos
+La estimación puntual que se obtiene con un estadístico muestral como la media aritmética cambia de valor de muestra en muestra, debido a que depende de los elementos seleccionados de la
+población para formar una muestra particular. Entonces se tendría una infinidad de muestras y
+estimaciones puntuales del parámetro de una población (figura 7.4). Calcular todos los estimadores para decidir cuál es el mejor es un problema muy complejo de tiempo y recursos. Una solución
+a esto consiste en desarrollar un estimador de intervalo.
+Población de estudio
+Muestra n
+Xn
+F
+Figura 7.4
+Muestra 1
+X1
+Muestra 2
+X2
+Muestra 3
+X3
+Un estimador de intervalo consiste en expresar el valor que probablemente tenga un parámetro
+poblacional dentro de un rango de valores (o amplitud).
+Este intervalo o rango de valores, dentro del cual se espera que esté el parámetro poblacional
+buscado, recibe el nombre de intervalo de confianza. Dicho intervalo tendrá especificada la confianza o probabilidad de que la estimación del valor verdadero del parámetro de la población sea
+la correcta.
+Se puede calcular una estimación por intervalo para cualquier valor de probabilidad (60%,
+70%, 83%, etc.), pero en la práctica los intervalos de confianza calculados son de 90%, 95% y 99%.
+La probabilidad que se asocia con una estimación de intervalo recibe el nombre de nivel de confianza. Por tanto, esta probabilidad indicará qué tanta confianza se tiene en que la estimación de
+intervalo incluya al parámetro de la población.
+Como en la práctica, para un problema de estimación por intervalo únicamente se toma una
+sola muestra y se desconoce el valor del parámetro de la población; nunca se sabe con seguridad
+si el intervalo específico obtenido con esos datos incluye el parámetro buscado de esta. Sin embargo, sí puede afirmarse que se tiene una confianza de porcentaje (x%), por ejemplo, 90% de una
+selección de una muestra cuyo intervalo incluye el parámetro poblacional buscado.
+Estimación del intervalo de confianza para la media aritmética cuando se conoce
+la desviación estándar de la población (s)
+Como ya se indicó previamente, en estadística inferencial se parte de los datos de una muestra
+para encontrar el valor del parámetro de una población; es decir, si se estima el valor de la media

@@ -1,0 +1,38 @@
+16.2 Componentes de una serie de tiempo
+16.1 Introducción
+En este capítulo se efectúa el análisis y la proyección de las series de tiempo. Una serie de
+tiempo es un grupo de datos registrados durante un periodo semanal, trimestral o anual. Dos
+¿Qué es una serie de tiempo?
+ejemplos de las series de tiempo son las ventas
+de Microsoft Corporation por trimestre desde
+1985, y la producción anual de ácido sulfúrico
+desde 1970.
+Un análisis de la historia, que es una serie de
+tiempo, es útil para que la administración tome
+decisiones hoy y planee con base en una predicción, o proyección, de largo plazo. En general, se
+supone que los patrones pasados continuarán en
+el futuro. Las proyecciones de largo plazo se
+amplían a más de 1 año; son comunes las proyecciones de 2, 5 y 10 años. Las proyecciones de largo plazo son esenciales a fin de dar tiempo
+suficiente para que los departamentos de compras, manufactura, ventas, finanzas y otros de
+una compañía elaboren planes para construir nuevas plantas, solicitar financiamiento, desarrollar productos nuevos y métodos de ensamble innovadores.
+En Estados Unidos, la proyección del nivel de ventas, tanto de corto como de largo plazos, se rige casi por la propia naturaleza de las organizaciones de negocios. La competencia
+por el dinero de los consumidores, la presión para obtener utilidades para los accionistas, el
+deseo de obtener una mayor participación de mercado y las ambiciones de los ejecutivos son
+algunas fuerzas de motivación en los negocios. Por lo tanto, se necesita una proyección (una
+declaración de los objetivos de la administración) para tener las materias primas, las instalaciones de producción y el personal para cumplir con la demanda.
+Este capítulo trata del uso de los datos para proyectar eventos futuros. Primero se analizan los componentes de una serie de tiempo; luego, algunas técnicas para analizar los datos
+y, por último, se proyectan eventos futuros.
+16.2 Componentes de una serie de tiempo
+Una serie de tiempo consta de cuatro componentes: tendencia, variación cíclica, variación
+estacional y variación irregular.
+OA1 Definir los componentes de una serie de
+tiempo.
+Tendencia secular
+Las tendencias de largo plazo de las ventas, el empleo, los precios accionarios y de otras
+series de negocios y económicas siguen varios patrones. Algunas se mueven hacia arriba en
+forma uniforme, otras declinan y otras más permanecen iguales con el paso del tiempo.
+TENDENCIA SECULAR Dirección uniforme de una serie de tiempo de largo plazo.
+Los siguientes son varios ejemplos de una tendencia secular.
+• Home Depot se fundó en 1978, y es el minorista más grande de Estados Unidos en artículos para mejorar el hogar. En la siguiente gráfica se muestra el número de empleados
+en Home Depot, Inc. Puede observar que este número aumentó con rapidez en los últimos 15 años. En 1993 había poco más de 50 000 empleados, mientras que en 2006 el
+número aumentó a más de 364 000. Desde entonces, el número de asociados ha disminuido a 317 000 en 2010.

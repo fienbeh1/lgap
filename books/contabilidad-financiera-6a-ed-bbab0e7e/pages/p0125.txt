@@ -1,0 +1,77 @@
+Capítulo 4 Ajustes
+Análisis de la información
+Respecto de la transacción anterior, en junio 30 de 2014 se debe reconocer una sexta parte del total
+de dichos ingresos, es decir, $10 000, que fueron devengados en ese mes; por tanto, el análisis de este
+asiento de ajuste es el siguiente:
+Pasivo: la cuenta anticipo de clientes representa un pasivo, puesto que es un servicio aún no brindado; sin embargo, ha transcurrido un mes y debe reconocerse el ingreso correspondiente, por ello se
+debe hacer una disminución a esta cuenta de pasivo mediante un cargo de $10 000.
+Ingresos: la cuenta de ingreso por servicios aumenta con un abono de $10 000 por el reconocimiento
+de los ingresos del mes.
+Registro en el diario general
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 30, 2014
+Anticipos de clientes
+1030-1
+$10 000
+Ingreso por servicios
+4010-2
+$10 000
+Reconocimiento de los ingresos durante junio.
+Clasifi cación en el mayor general
+Offi ce Clean, S.A.
+Nombre: anticipos de clientes
+Cuenta núm. 1030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$60 000
+Junio 30, 2014
+2 D-3
+$10 000
+$50 000
+Saldo ajustado
+50 000
+Offi ce Clean, S.A.
+Nombre: ingresos por servicios
+Cuenta núm. 4010-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$180 000
+Junio 30, 2014
+2 D-3
+$15 000
+195 000
+Saldo ajustado (a)
+195 000
+Junio 30, 2014
+2 D-3
+10 000
+205 000
+Saldo ajustado (b)
+205 000
+En este segundo ejemplo, las repercusiones serán en el estado de resultados, que mostrará los
+$10 000 de ingresos por servicios, y en el balance general, donde aparecerá la cuenta de anticipos a
+clientes con un saldo de $50 000 ($60 000 – $10 000).
+Ajustes a las cuentas de gastos
+Todos los asientos de ajuste relacionados con gastos acumulados pendientes de pago y gastos que al
+pagarse fueron registrados como activo en espera de que fueran devengados, requieren de un cargo a
+una cuenta de gasto y un abono a una cuenta de activo o pasivo. A continuación se muestran tres tipos
+de ajustes de gastos:
+1. Gastos devengados (devengar quiere decir “desquitar, incurrir”) que aún no se han registrado o pagado.
+2. Gastos pagados por anticipado que se registraron como un activo cuando se pagaron.
+3. Distribución del costo de un activo fi jo a lo largo de su vida útil mediante el proceso de depreciación.
+Y aquí se detalla el registro contable de los tres tipos de asiento de ajuste relativos a los gastos.

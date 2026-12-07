@@ -1,0 +1,60 @@
+100 Administración de proyectos
+3.5 Operaciones del sistema
+3.5.1 Requisitos de factores humanos del sistema
+3.5.2 Requisitos de mantenibilidad del sistema
+3.5.3 Requisitos de confiabilidad del sistema
+3.6 Políticas y regulaciones organizacionales
+3.7 Soporte del ciclo de vida del sistema
+4. Requisitos de interfaces del sistema (con usuarios, otros sistemas, protocolos de
+comunicación, dispositivos, estándares, etcétera)
+Apéndice A. Glosario
+Apéndice B. Modelos del análisis
+Historia de cambios
+Los componentes de la Documentación de requisitos pueden incluir, pero no están limitados a:
+•
+seguridad, cumplimiento de estándares, etcétera
+Requisitos de calidad
+Criterios de aceptación
+Reglas de negocio
+Impacto en otras áreas organizacionales
+Requisitos de soporte y entrenamiento
+Supuestos y restricciones
+Necesidad de negocio u oportunidad
+a ser aprovechada
+Objetivos del negocio y del proyecto
+a rastrear
+Requisitos funcionales que describan
+procesos del negocio, información
+e interacción con el producto de
+manera que se puedan documentar
+textualmente o con modelos
+Requisitos no funcionales, tales
+como nivel de servicio, desempeño,
+•
+•
+•
+•
+•
+•
+•
+•
+•
+Es importante verifi car que los requisitos sean correctos, completos, legibles, no ambiguos (que se puedan medir y probar), rastreables, consistentes y aceptados por los
+involucrados.
+4.1.4.2 Matriz de rastreo
+Es una tabla que enlaza requisitos desde su origen y a través del ciclo de vida del proyecto. Ayuda a asegurar que cada requisito añada valor mediante su enlace con un objetivo
+del negocio y del proyecto. Provee un medio para tener la certeza de que los requisitos
+aprobados son liberados al fi nal del proyecto. También facilita administrar cambios en
+el alcance del producto.
+Se pueden crear matrices para rastrear requisitos con:
+•
+Necesidades, oportunidades, metas
+y objetivos
+Alcance/entregables de la EDT
+•
+•
+•
+Diseño del producto
+Desarrollo del producto
+Estrategias y escenarios de prueba
+•

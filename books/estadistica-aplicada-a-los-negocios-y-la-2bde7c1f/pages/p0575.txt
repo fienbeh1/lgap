@@ -1,0 +1,33 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+3.
+Revisando la significancia de los coeficientes individuales, comprobamos que los valores
+p asociados con cada una de las variables independientes restantes son menores a 0.05.
+Concluimos que todos los coeficientes de regresión son distintos a cero. Cada variable
+independiente es un factor de predicción útil del ingreso familiar.
+Nuestro paso final es examinar las suposiciones de regresión, enumeradas en la sección
+14-5, a partir de la página 531, con nuestro modelo de regresión. La primera suposición es que
+existe una relación lineal entre cada variable independiente y la variable dependiente. No es
+necesario revisar la variable ficticia género porque hay sólo dos posibles resultados. A continuación se muestran los diagramas de dispersión del ingreso familiar versus el valor de la casa,
+y el ingreso familiar versus los años de educación.
+El diagrama de dispersión del ingreso contra el valor de la casa muestra una tendencia
+general ascendente. A medida que aumenta el valor de la casa, se eleva también el ingreso
+familiar. Los puntos parecen ser lineales, esto es, no hay un patrón no lineal observable en los
+datos. El diagrama de dispersión de la derecha, del ingreso contra los años de educación,
+muestra que los datos se miden hasta el año próximo pasado. La medida asociada a dicho
+año, es una variable discreta. Dado el método de medición, es difícil hacer una observación en
+el sentido de que la relación es lineal.
+Un trazo de los residuos es útil también para evaluar la suposición general de linealidad.
+Recuerde que un residuo es (Y 
+) la diferencia entre el valor real de la variable dependiente
+Yˆ
+(Y) y el valor pronosticado de la variable independiente (
+). Asumiendo que existe una relación
+lineal, la distribución de los residuos debería mostrar una proporción aproximadamente igual
+de los residuos negativos (puntos por encima de la línea) y los positivos (puntos debajo de la
+línea) centrados en cero. No debería haber un patrón observable entre los puntos. El diagrama
+es así:
+Yˆ
+No hay un patrón discernible en el trazo, de modo que concluimos que la suposición de linealidad es razonable.
+Si esta suposición de linealidad es válida, entonces la distribución de residuos debe seguir
+una distribución de probabilidad normal con una media de cero. Para evaluar esta suposición,
+utilizaremos un histograma y un trazo de probabilidad normal.

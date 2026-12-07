@@ -1,0 +1,46 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+variables cuantitativas continuas, para lo cual se requiere aplicar un proceso simple y definir algunos conceptos. En el segundo caso, el proceso de creación de una tabla de frecuencias es un proceso más sencillo.
+Distribución de frecuencias para variables cuantitativas continuas
+Como ya se expuso, la mejor forma de organizar, presentar y examinar los datos es mediante la
+elaboración de cuadros, tablas y gráficos. Cuando se tienen grandes cantidades de datos, se recomienda organizarlos en un cuadro de distribución de frecuencias con intervalos de clase; y siempre
+y cuando la variable sea continua, el primer paso para la creación de un cuadro de frecuencia incluye la determinación del número de intervalos o clases que lo formarán. Un intervalo de clase es
+el elemento en la tabla que permite condensar un conjunto de datos en mayor grado, con el objetivo de hacer un resumen de ellos.
+La frecuencia del intervalo de clase está constituida por el número de casos o mediciones que
+quedan dentro de un intervalo, y por lo general se denota como fi. La diferencia entre el extremo
+mayor y el extremo menor del intervalo de clase se llama longitud o ancho del intervalo (fi).
+Para elaborar un cuadro de distribución de frecuencias de una variable continua es recomendable seguir estos pasos:
+1. Determinar el número de intervalos o clases que constituirán el cuadro; para realizar lo anterior debe considerarse el número de datos que habrá que condensar, y para ello pueden utilizarse dos criterios de selección:
+a) El investigador selecciona el número de intervalos o clases con base en el número de datos
+que deben ser clasificados, para lo que se emplea, por ejemplo, el cuadro 1.28.
+C
+Cuadro 1.28
+Número de datos a clasificar
+Número de intervalos
+De 10 a 100
+De 4 a 8
+De 100 a 1 000
+De 8 a 11
+De 1 000 a 10 000
+De 11 a 20
+Como se observa al elaborar cuadro de distribución de frecuencias, el número de intervalos
+de clase no debe ser menor que cuatro, ni mayor que 20 para poder obtener una distribución
+óptima.
+b) Por medio de la fórmula de Sturges, se calcula el número aproximado de intervalos de clase (k) del cuadro de distribución de frecuencias. Esta forma de cálculo no siempre es adecuada, pero es una relación muy utilizada como una aproximación.
+k 5 l + 3.322log(n)
+(1.11)
+En donde n representa el número de datos que habrá que condensar en el cuadro.
+En la mayoría de los casos el número de intervalos de clase es el adecuado para contener
+todos los datos a condensar y en la minoría de las ocasiones hay necesidad de aumentar un
+intervalo de clase para contener todos los datos a condensar.
+2. Cuando se conoce el número de intervalos (k), se procede a calcular la longitud, ancho o tamaño que tendrá el intervalo de clase (ti). Esta longitud es la misma para todos los intervalos
+de clase que conforman el cuadro de frecuencia, lo cual se hace con la finalidad de facilitar los
+cálculos estadísticos mediante métodos simplificados.
+dato mayor
+dato menor
+t
+k
+i
+(1.12)

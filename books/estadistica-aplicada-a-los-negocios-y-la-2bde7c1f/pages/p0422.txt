@@ -1,0 +1,63 @@
+11.6 Comparación de muestras dependientes e independientes
+De la fórmula (11-6), t es 0.716.
+As2
+A206.50a
+t 
+X1  X2
+
+226.8  222.2
+
+4.6
+6.4265  0.716
+ 1
+10  1
+10 b
+n1
+pa
+b
+n2
+El valor calculado de t (0.716) es menor que 2.101, de manera que la hipótesis nula no se
+rechaza. No es posible demostrar que hay una diferencia entre los avalúos medios. ¡Ésta no
+es la misma conclusión a la que se llegó antes! ¿Por qué? El numerador es el mismo que en
+la prueba de observaciones apareadas (4.6). Sin embargo, el denominador es menor. En la
+prueba por pares el denominador es 1.3920 (vea los cálculos en la página 394). En el caso de
+las muestras independientes, el denominador es 6.4265. La variación o incertidumbre son
+mayores. Esto explica la diferencia entre los valores t y la diferencia entre las decisiones estadísticas. El denominador mide el error estándar de la estadística. Cuando las muestras no se
+aparean, se presentan dos clases de variación: diferencias entre las dos empresas valuadoras
+y la diferencia en el valor del bien raíz. Las propiedades 4 y 10 tienen valores comparativamente altos, en tanto que el del número 5 es relativamente bajo. Estos datos muestran lo diferentes que son los avalúos de las propiedades, pero lo que interesa en realidad es la diferencia
+entre las dos empresas valuadoras.
+La estrategia es aparear los valores para reducir la variación entre las propiedades. En la
+prueba apareada sólo se emplea la diferencia entre las dos empresas valuadoras para
+la misma propiedad. Así, la estadística apareada o dependiente se enfoca sobre la variación
+entre Schadek Appraisals y Bowyer Real State. Por lo tanto, su error estándar siempre es
+menor. Esto, a su vez, conduce a una estadística de prueba mayor y a una probabilidad mayor
+de rechazar la hipótesis nula. Por lo tanto, siempre que sea posible se deben aparear los
+datos.
+Aquí hay una mala noticia. En la prueba de observaciones apareadas, los grados de libertad son la mitad de lo que serían si no se apareasen las muestras. En el ejemplo de bienes raíces, los grados de libertad disminuyen de 18 a 9 cuando las observaciones están apareadas.
+Sin embargo, en la mayoría de los casos, éste es un precio pequeño que se debe pagar por
+una prueba mejor.
+Autoevaluación 11-5
+La publicidad que realiza Sylph Fitness Center afirma que, al terminar su entrenamiento, las personas bajarán de peso. Una muestra aleatoria de ocho participantes recientes reveló los pesos
+siguientes antes y después de terminar el entrenamiento. Con un nivel de significancia de 0.01,
+¿se puede concluir que los participantes bajan de peso?
+Nombre
+Antes
+Después
+Hunter
+Cashman
+Mervine
+Massa
+Creola
+Peterson
+Redding
+Poust
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es el valor crítico de t?
+c)
+¿Cuál es el valor calculado de t?
+d)
+Interprete el resultado. ¿Cuál es el valor p?
+e)
+¿Qué suposición necesita acerca de la distribución de las diferencias?

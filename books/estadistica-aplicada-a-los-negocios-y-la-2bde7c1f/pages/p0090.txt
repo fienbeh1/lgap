@@ -1,0 +1,43 @@
+3.7 Moda
+Observe que existe el mismo número de precios bajo la mediana de $70 000 que sobre
+ella. Por consiguiente, a la mediana no le afectan precios bajos o altos. Si el precio más
+alto fuera de $90 000 o de $300 000, incluso de $1 000 000, el precio mediano aún sería de
+$70 000. Asimismo, si el precio más bajo fuera de $20 000 o $50 000, el precio mediano todavía sería de $70 000.
+A la mediana le afectan
+menos los valores extremos.
+En el ejemplo anterior hay un número impar de observaciones (cinco). ¿Cómo se determina la mediana en el caso de un número par de observaciones? Como antes, se ordenan las
+observaciones. En seguida, con el fin de obtener un único valor por convención, calcule la
+media de las dos observaciones medias. Así, en el caso de un número par de observaciones,
+la mediana quizá no sea uno de los valores dados.
+Ejemplo
+Facebook es una popular red social en internet. Los usuarios pueden agregar amigos y enviarles mensajes, así como actualizar sus perfiles personales para informar a sus amigos sobre sí
+mismos y sus actividades. Una muestra de 10 adultos reveló que pasaron los siguientes números de horas utilizando Facebook el mes pasado.
+Encuentre la media aritmética de horas.
+Solución
+Observe que el número de adultos muestreados es par (10). Como antes, el primer paso es
+ordenar las horas durante las cuales se usó Facebook de menor a mayor. Identifique los dos
+tiempos medios. La media aritmética de las dos observaciones del medio nos da la mediana
+de horas. Si organizamos los valores de menor a mayor tenemos que:
+Para encontrar la media se promedian los dos valores centrales, que en este caso son 5 y 7
+horas; la media de estos dos valores es 6. Se concluye que el usuario de Facebook típico pasa
+6 horas al mes en el sitio. Observe que la mediana no es uno de los valores. Asimismo, la mitad
+de los tiempos se encuentran por debajo de la mediana y la mitad sobre ella.
+Las principales propiedades de la mediana son las siguientes:
+1.
+No influyen en ella valores extremadamente grandes o pequeños. Por consiguiente, la
+mediana es una valiosa medida de ubicación cuando dichos valores se presentan.
+2.
+Es calculable en el caso de datos de nivel ordinal o más altos. Recuerde del capítulo 1 que los datos de nivel ordinal pueden ordenarse de menor a mayor.
+La mediana se determina
+para cualquier nivel de datos,
+excepto los nominales.
+3.7 Moda
+La moda es otra medida de ubicación.
+OA5 Identificar la moda.
+MODA Valor de la observación que aparece con mayor frecuencia.
+La moda es de especial utilidad para resumir datos de nivel nominal. Un ejemplo de esta
+aplicación en datos de nivel nominal: una compañía creó cinco aceites para baño. La gráfica
+3-1 muestra los resultados de una encuesta de mercado que se diseñó para determinar qué
+aceite para baño prefieren los consumidores. La mayoría de los encuestados se inclinó por
+Lamoure, según lo evidencia la barra más grande. Por consiguiente, Lamoure representa la
+moda.

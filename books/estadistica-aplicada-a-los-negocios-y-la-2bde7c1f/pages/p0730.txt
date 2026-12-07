@@ -1,0 +1,52 @@
+18.6 Correlación por orden de rango
+Graduado
+Calificación en campus, X
+Calificación de capacitación, Y
+Davison, Jack
+Brydon, Tom
+Bobko, Jack
+Koppel, Marty
+Nyland, Patricia
+Determine la asociación entre las calificaciones en el campus y en la planta. ¿Los reclutados que obtienen mayores calificaciones en la entrevista en el campus obtienen también las
+puntuaciones más altas durante su entrenamiento en la planta?
+Solución
+En la sección 4.6 se investigó la asociación entre dos variables mediante un diagrama de dispersión. Éste es un buen punto de partida. Abajo se muestra un diagrama de dispersión de la
+asociación entre las calificaciones del campus y de la planta. Es claro que existe una asociación directa o positiva entre ambas calificaciones. Sin embargo, observe el trazo para Jack
+Bobko, el tercer graduado de abajo hacia arriba. Su puntuación en el campus, 193, es 66 puntos más alta que la de Ann Wallace, que obtuvo la siguiente puntuación más alta. El trazo de
+Bobko es un dato atípico potencial con respecto a los otros, y puede distorsionar la asociación
+entre las dos variables.
+Diagrama de dispersión de las calificaciones de los reclutados
+por Lorrenger Plastics en el campus y en la planta
+Puntuación en la planta
+Estadística en acción
+Puntuación en el campus
+La medida usual de asociación es el coeficiente de correlación, descrito en la sección
+13.3, página 468. Esta medida de asociación requiere que ambas variables estén en una
+escala de intervalo. En este caso, las calificaciones son de escala de intervalo, pero el
+hecho de que una de ellas sea mucho más alta, un dato atípico, es un problema. Como
+ese punto parece ser tan diferente de los otros, los estadísticos suelen recomendar que se
+utilice el rango de puntuaciones en vez de las calificaciones reales. El coeficiente de correlación de rangos de Spearman utiliza los rangos de las calificaciones y no las calificaciones en sí. Esto es, correlaciona los rangos y no las calificaciones, lo cual reduce el efecto
+de que la puntuación que obtuvo Bobko en el campus sea mucho más alta que las otras.
+Para calcular el coeficiente de correlación de rangos, se clasifican primero las variables de baja a alta. Comenzamos con las calificaciones en el campus. La calificación más
+baja, 48, fue la de Ginny Alvear, quien recibió el rango 1. La siguiente calificación más baja,
+78, fue la de Jack Davison, por lo que se le dio el rango 2. Hubo dos graduados con puntuaciones de 83. El empate se resuelve al dar a cada uno un rango de 3.5, que es el promedio de los rangos 3 y 4. El más alto en el campus fue Jack Bobko, con 193, quien recibió
+el mayor rango, 12.
+Los manatíes son mamíferos grandes que suelen
+flotar a pocos centímetros
+por debajo de la superficie del agua. Debido a
+esto, están en peligro de
+ser alcanzados por las
+hélices del motor de las
+embarcaciones. Un estudio de la correlación
+entre el número de
+embarcaciones registradas
+en los condados de la
+costa de Florida y el
+número de muertes accidentales de manatíes
+reveló una fuerte correlación positiva. Como
+resultado, en Florida se
+designaron regiones
+donde se prohíben las
+embarcaciones de motor,
+a fin de proteger a los
+manatíes.

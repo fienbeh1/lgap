@@ -1,0 +1,43 @@
+Presentación y descripción de datos
+Para construir la escala de razón se debe conocer la unidad de medida, así como determinar la
+igualdad de las razones y fijar el punto cero; por ejemplo, se pueden medir las siguientes variables:
+gasto en copias fotostáticas de un alumno universitario, peso de doce cajas de hojas blancas, longitud de una carretera, ingresos monetarios anuales de un ingeniero, gasto en transporte de un
+obrero, etcétera.
+Si se selecciona la variable gasto diario en transporte de un obrero a su centro de trabajo.
+C
+Cuadro 1.8 Gasto diario en transporte de un obrero
+Gasto ($)
+Obrero
+0-25
+26-51
+52-77
+78-103
+El obrero puede tener un gasto de $ 67.00 al día, pero también podría suceder que tenga un
+gasto de $ 0.00, lo que significa que camina diariamente a su centro de trabajo. En este caso, el cero
+tiene significado y la unidad de medida es el peso ($).
+Considere ahora a un obrero que gasta $ 114.00 diarios en transporte y otro solo $ 38.00. El
+primer obrero gasta el triple de lo que el segundo; es decir, el cociente entre ambas cantidades
+tiene un significado al realizar un análisis.
+Presentación y descripción de datos
+Cuando el investigador ha diseñado el experimento, procede a determinar el tamaño de su muestra, y mediante un instrumento de recolección de datos (cuestionario, entrevista, observación,
+etc.) habrá realizado las mediciones de todas las unidades contenidas en la muestra. De esta manera se ha concluido la obtención de datos originales (datos en bruto), los cuales no son significativos. La etapa de agrupación de datos (tabulación) tiene como objetivo condensarlos en una
+primera fase antes de obtener las medidas estadísticas que los condensa aún más.
+La agrupación de datos, que en estadística se define como presentación tabular, consiste en
+agruparlos mediante la elaboración de cuadros estadísticos o tablas estadísticas. En la actualidad
+se cuenta con dos formas de tabulación: la manual y la de proceso electrónico. Independientemente de cuál alternativa se tome para agrupar los datos, se deberán realizar los pasos siguientes:
+Primero se definen cuáles y cuántas clases o grupos se tienen en cada variable de la investigación (utilizar la definición operacional de variable).
+Después, se procede al conteo y clasificación de cada dato en los grupos o clases determinados
+previamente; por ejemplo.
+Característica
+Categoría
+Conteo
+Mujer
+Género
+Hombre
+Soltero
+Casado
+Estado civil
+Unión libre
+Viudo
+La característica género se establece en dos categorías o clases, las cuales se definen como
+hombre y mujer. Para la característica estado civil se establecen cuatro categorías soltero, casado,

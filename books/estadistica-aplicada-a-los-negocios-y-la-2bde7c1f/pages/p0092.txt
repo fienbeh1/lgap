@@ -1,0 +1,48 @@
+3.7 Moda
+variable millas se mide utilizando la escala de razón. Se ha calculado que la media es de 4.57
+millas. Vea la página 59. ¿Es la media la mejor medida de ubicación para representar estos
+datos? Probablemente no. Hay muchos casos en que la distancia entre salidas es larga. Estos
+valores afectan la media, pues la hacen demasiado grande y no representativa de las distancias entre salidas. ¿Y qué hay de la mediana? La distancia mediana es de 3 millas. Esto es, la
+mitad de las distancias entre salidas son de 3 millas o menos. En este caso, la mediana de 3
+millas entre salidas probablemente es una medida más representativa.
+En resumen, es posible determinar la moda para todos los niveles de datos: nominal, ordinal, de intervalo y de razón. La moda también tiene la ventaja de que no influyen en ella valores extremadamente grandes o pequeños.
+No obstante, la moda tiene sus desventajas, por las cuales se le utiliza con menor frecuencia que a la media o la mediana. En el caso de muchos conjuntos de datos no existe la moda,
+porque ningún valor se presenta más de una vez. Por ejemplo, no hay moda en el siguiente
+conjunto de datos de precios: $19, $21, $23, $20 y $18. Sin embargo, como cada valor es diferente, podría argumentar que cada valor es la moda. Por el contrario, en el caso de
+algunos conjuntos de datos hay más de una moda. Suponga que las edades de los miembros
+de un club de inversionistas son 22, 26, 27, 27, 31, 35 y 35. Las edades 27 y 35 son modas.
+Así, este agrupamiento de edades se denomina bimodal (tiene dos modas). Alguien podría
+cuestionar la utilización de dos modas para representar la ubicación de este conjunto de datos
+de edades.
+Desventajas de la moda.
+Autoevaluación 3-3
+1.
+Una muestra de personas solteras, residentes en Towson, Texas, que reciben pagos por seguridad social reveló los siguientes subsidios mensuales: $852, $598, $580, $1 374, $960, $878 y
+$1 130.
+a)
+¿Cuál es la mediana del subsidio mensual?
+b)
+¿Cuántas observaciones se encuentran debajo de la mediana? ¿Por encima de ella?
+2.
+El número de interrupciones de trabajo en la industria del automóvil en meses muestreados son
+de 6, 0, 10, 14, 8 y 0.
+a)
+¿Cuál es la mediana del número de interrupciones?
+b)
+¿Cuántas observaciones se encuentran por debajo de la mediana? ¿Por encima de ella?
+c)
+¿Cuál es el número modal de interrupciones de trabajo?
+Ejercicios
+17. ¿Qué informaría usted como valor modal de un conjunto de observaciones si hubiera un total de:
+a) 10 observaciones y no hubiera dos valores iguales;
+b) 6 observaciones, todas iguales;
+c) 6 observaciones con valores de 1, 2, 3, 4 y 4?
+En los ejercicios 18 a 20, determine a) la media, b) la mediana y c) la moda.
+18. Los siguientes son los números de cambios de aceite de los últimos 7 días en Jiffy Lube, que se
+ubica en la esquina de Elm Street y Pennsylvania Avenue.
+19. El siguiente es el cambio porcentual en el ingreso neto del año pasado al presente en una muestra de 12 compañías constructoras de Denver.
+10
+6
+1
+20. Las siguientes son las edades de 10 personas que se encuentran en la sala de videojuegos del
+Southwyck Shopping Mall a las 10 de la mañana.

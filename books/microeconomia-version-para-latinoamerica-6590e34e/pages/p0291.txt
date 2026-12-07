@@ -1,0 +1,103 @@
+◆Restricción tecnológica
+a corto plazo
+Para aumentar la producción a corto plazo, la empresa
+debe incrementar la cantidad de trabajo que emplea.
+La relación entre la producción y la cantidad de trabajo
+empleado se describe mediante tres conceptos relacionados:
+1. Producto total.
+2. Producto marginal.
+3. Producto medio.
+Estos conceptos sobre el producto pueden ilustrarse ya
+sea a través de planes de producto o mediante curvas de
+producto. Analicemos primero los planes de producto.
+Planes de producto
+La tabla 11.1 muestra algunos datos que describen
+el producto total, el producto marginal y el producto
+medio de Camisas Don Carlos. Las cifras nos indican
+cómo aumenta la producción de esta empresa cuando
+se emplean más trabajadores y también cuál es la
+productividad de su fuerza laboral.
+Concentrémonos primero en las columnas “Trabajo”
+y “Producto total”. El producto total es la producción
+máxima que se puede generar con una cantidad de trabajo determinada. Como usted puede ver en esas columnas, a medida que Don Carlos emplea más trabajo,
+el producto total aumenta. Por ejemplo, cuando emplea
+1 trabajador, el producto total es de 4 camisas por día;
+cuando emplea 2 trabajadores, el producto total es de
+10 camisas por día. Cada aumento en el trabajo contratado da lugar a un incremento en el producto total.
+El producto marginal del trabajo es el aumento del producto total como resultado de aumentar en una unidad
+la cantidad de trabajo empleado cuando todos los demás
+insumos permanecen constantes. Por ejemplo, de acuerdo con la tabla 11.1, cuando Carlos aumenta de 2 a 3
+la cantidad de empleados sin cambiar su capital, el producto marginal del tercer trabajador es de 3 camisas:
+el producto total aumenta de 10 a 13 camisas.
+El producto medio nos indica qué tan productivos
+son los trabajadores en promedio. El producto medio del
+trabajo es igual al producto total dividido entre la cantidad de trabajo empleado. Siguiendo con el ejemplo de
+la tabla 11.1, el producto medio de 3 trabajadores es
+igual a 4.33 camisas por trabajador, es decir, 13 camisas
+por día divididas entre 3 trabajadores.
+Si observa con cuidado las cifras de la tabla 11.1, descubrirá algunos patrones. A medida que la cantidad de
+trabajo empleado aumenta, el producto marginal primero
+aumenta y después comienza a disminuir. Por ejemplo, el
+Restricción tecnológica a corto plazo
+TABLA 11.1
+Producto total, producto
+marginal y producto medio
+Producto
+Producto
+Producto
+marginal
+medio
+Trabajo
+total
+(camisas por
+(camisas
+(trabajadores
+(camisas
+trabajador
+por
+por día)
+por día)
+adicional)
+trabajador)
+A
+. . . . . . . .
+B
+. . . . . . . .
+4.00
+C
+. . . . . . . .
+5.00
+D
+. . . . . . . . .
+4.33
+E
+. . . . . . . .
+3.75
+F
+3.20
+El producto total es la cantidad total producida. El producto marginal es el cambio en el producto total como
+resultado de aumentar el trabajo en una unidad.
+Por ejemplo, cuando el trabajo aumenta de 2 a 3 trabajadores por día (renglón C a D), el producto total
+aumenta de 10 a 13 camisas diarias. El producto
+marginal de pasar de 2 a 3 trabajadores es de
+3 camisas. El producto medio es la producción total
+dividida entre la cantidad de trabajo empleada.
+Por ejemplo, el producto medio de 3 trabajadores
+es 4.33 camisas por trabajador (13 camisas al día
+divididas entre 3 trabajadores).
+producto marginal aumenta de 4 camisas diarias para
+el primer trabajador a 6 camisas diarias para el segundo
+trabajador, y después disminuye a 3 camisas diarias para
+el tercero. El producto medio también aumenta al
+principio para después disminuir. Mediante las curvas de
+producto es posible ver las relaciones entre la cantidad
+de trabajo empleada y los tres conceptos de producto.
+Curvas de producto
+Las curvas de producto son representaciones gráficas de
+las relaciones entre la cantidad de trabajo empleada y los
+tres conceptos de producto que acabamos de estudiar.
+Con ellas se muestra cómo cambian el producto total,
+el producto marginal y el producto medio conforme se
+modifica la cantidad de trabajo empleada, así como la
+relación que existe entre los tres conceptos. Veamos
+cómo funcionan estas curvas de producto.

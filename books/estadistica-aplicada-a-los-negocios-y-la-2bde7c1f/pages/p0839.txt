@@ -1,0 +1,198 @@
+Distribución de las medias muestrales
+.50
+.40
+Probabilidad
+.30
+.20
+.10
+1.33 2.33 3.33
+3.0 4.0
+2.0
+Número de casos en
+las medias muestrales
+Media
+de la muestra
+Número de medias
+Probabilidad
+1.33
+.1500
+2.00
+.1500
+2.33
+.2000
+3.00
+.2000
+3.33
+.1500
+4.00
+.1500
+1.0000
+La población tiene mayor dispersión que las medias muestrales.
+Las medias de la muestra varían de 1.33 a 4.0; la población,
+de 0 a 6.
+11.
+a)
+.1
+.05
+7 8
+  0  1  · · ·  9
+ 4.5
+b)
+X
+X
+Muestra
+Suma
+Muestra
+Suma
+2.2
+6.2
+4.2
+4.8
+4.2
+4.0
+4.6
+5.8
+7.0
+5.4
+Frecuencia
+Valores
+2.0
+La media de las 10 medias muestrales es de 4.84, que se
+aproxima a la media de la población de 4.5. Las medias
+muestrales varían de 2.2 a 7.0, mientras que los valores de la
+población varían de 0 a 9. De acuerdo con la gráfica anterior,
+las medias muestrales tienden a agruparse entre 4 y 5.
+13.
+a)-c) Las respuestas variarán dependiendo de las monedas que
+1219  0.75
+tenga.
+z  63  60
+1219  1.00
+15.
+a)
+P
+.2266, calculado con .5000
+.2734
+z  56  60
+b)
+P
+.1587, calculado con .5000
+.3413
+c)
+P  .6147, calculado con 0.3413  0.2734
+o virtualmente cierta.
+z
+1 950
+2 200
+250 150
+7.07
+P
+1,
+17.
+19.
+a)
+Formal Man, Summit Stationers, Bootleggers, Leather Ltd,
+Petries.
+b)
+Las respuestas pueden variar.
+c)
+Elder-Beerman, Frederick Hollywood, Summit Stationers, Lion
+Store, Leather Ltd. Things Remembered, County Seat, Coach
+House Gifts, Regis Hairstylists.
+21.
+a)
+Desviación
+Cuadrado de
+Muestras
+Media
+de la media
+la desviación
+1, 1
+1.0
+1.0
+1.0
+1, 2
+1.5
+0.5
+0.25
+1, 3
+2.0
+0.0
+0.0
+2, 1
+1.5
+0.5
+0.25
+2, 2
+2.0
+0.0
+0.0
+2, 3
+2.5
+0.5
+0.25
+3, 1
+2.0
+0.0
+0.0
+3, 2
+2.5
+0.5
+0.25
+3, 3
+3.0
+1.0
+1.0
+p
+b)
+La media de las medias muestrales es (1.0  1.5  2.0 
+
+3.0)9  189  2.0 La media poblacional es (1  2  3)/3 
+2. Son el mismo valor.
+c)
+La varianza de las medias muestrales es (1.0  0.25 
+0.0 
+ 3.0)9  189  2.0 La media poblacional es
+(1  1.0)9  13. La varianza de los valores poblacionales es
+(1  0  1)3  23. La varianza de la población es dos veces
+más grande que la de las medias muestrales.
+d)
+Las medias muestrales siguen un pico triangular a 2. La
+población es uniforme entre 1 y 3.
+23.
+Muestras mayores proporcionan estimaciones más precisas de una
+media poblacional. Así que la compañía con 200 clientes
+encuestados puede ofrecer estimaciones más precisas. Además,
+se trata de clientes selectos familiarizados con las computadoras
+portátiles, que pueden estar mejor calificados para evaluar la nueva
+computadora.
+25.
+a)
+Seleccione 60, 104, 75, 72 y 48. Las respuestas variarán.
+b)
+Seleccione la tercera observación. De modo que la muestra
+consiste en 75, 72, 68, 82 y 48. Las respuestas varían.
+c)
+El número de los primeros 20 moteles de 00 a 19. Seleccione
+tres números al azar. En seguida enumere los cinco últimos de
+20 a 24. Seleccione al azar dos números de ese grupo.
+27.
+a)
+15, calculado mediante 6C2
+b)
+p
+Muestra
+Valor
+Suma
+Media
+79, 64
+71.5
+79, 84
+81.5
+o
+o
+o
+o
+92, 77
+84.5
+1 195.0

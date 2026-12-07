@@ -1,0 +1,60 @@
+de detección
+Tiempo de
+Nota: los índices están en una escala de 1 a 5 donde 1 = alto y 5 = bajo. El tiempo de consumo se refiere a la persona que controla la recepción de la comunicación. E/R significa que el emisor y el receptor comparten el control.
+Memoranda
+Receptor
+Correo postal
+Receptor
+Fax
+Receptor
+Publicaciones
+Receptor
+Boletines
+Receptor
+Cintas de audio/video
+Receptor
+Líneas de apoyo
+Receptor
+Correo electrónico
+Receptor
+Correo de voz
+Receptor
+consumo
+Presentaciones formales
+Emisor
+Cara a cara
+E/R
+Telefónica
+E/R
+Reuniones de grupo
+E/R
+Conferencias por computadora
+E/R
+Teleconferencias
+E/R
+Videoconferencias
+E/R
+personal
+Formalidad
+Capacidad
+espacio
+Costo
+Calidez
+decodificación
+Limitación de
+de tiempo de
+Facilidad
+Fuente: P.G. Clampitt, Communicating for Managerial Effectiveness (Newbury Park, CA: Sage Publications, 1991), p. 136.
+Criterios
+amplitud
+Confidencialidad
+Facilidad de
+codificación
+Potencial
+de
+Figura 14–2 Comparación de los métodos de comunicación
+alimentación
+Capacidad de
+complejidad
+Potencial
+de retroCanal

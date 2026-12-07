@@ -1,0 +1,113 @@
+Análisis marginal y la decisión
+de oferta
+Otra manera de encontrar la producción que maximice
+las ganancias es usar el análisis marginal y comparar el
+ingreso marginal (IMg) con el costo marginal (CMg).
+A medida que la producción aumenta, el ingreso marginal permanece constante, pero a la larga el costo
+aumenta.
+Si el ingreso marginal excede el costo marginal de
+la empresa (si IMg  CMg), el ingreso por vender
+una unidad más excede el costo en que se incurre por
+producirla; por lo tanto, su ganancia económica crece
+si la producción aumenta. Si el ingreso marginal es menor que el costo marginal (si IMg  CMg), el ingreso
+por vender una unidad adicional es menor que el costo
+en que se incurre por producirla; por lo tanto, su ganancia económica aumenta si la producción disminuye. Si
+el ingreso marginal es igual al costo marginal (si IMg 
+CMg), el ingreso por vender una unidad adicional es
+igual al costo en que se incurre por producirla. La ganancia económica se maximiza; en este caso, tanto un
+aumento como una disminución de la producción
+disminuyen la ganancia económica.
+La figura 12.3 ilustra estas proposiciones. Si don
+Carlos aumenta la producción de 8 a 9 camisas por
+día, el ingreso marginal, 25 dólares, excede el costo
+marginal, 23 dólares; así, al producir la novena camisa,
+la ganancia económica aumenta en 2 dólares, de 40
+a 42 dólares diarios. Este aumento de la ganancia
+económica que ocurre cuando la empresa aumenta
+su producción de 8 a 9 camisas por día se ilustra mediante el área de color azul de la figura.
+Si la empresa aumenta su producción de 9 a 10 camisas por día, el ingreso marginal, 25 dólares, es menor
+que el costo marginal, 27 dólares; así, al producir la
+décima camisa, la ganancia económica disminuye.
+La última columna de la tabla muestra que la ganancia
+económica disminuye de 42 a 40 dólares diarios. Esta
+pérdida económica que surge cuando la empresa aumenta su producción de 9 a 10 camisas por día se ilustra
+mediante el área de color rojo de la figura.
+Don Carlos maximiza la ganancia económica cuando
+produce 9 camisas diarias, cantidad a la que el ingreso
+marginal es igual al costo marginal.
+La producción que maximiza las ganancias de una
+empresa es su cantidad ofrecida al precio de mercado.
+La cantidad ofrecida a un precio de 25 dólares por camisa es de 9 camisas diarias. Si el precio fuera mayor
+de 25 dólares por camisa, la empresa aumentaría la
+producción, y si fuera menor de 25 dólares por camisa,
+la empresa disminuiría la producción. Estas respuestas
+que maximizan las ganancias a diferentes precios de
+mercado son el fundamento de la ley de la oferta:
+Siempre que los demás factores permanezcan constantes, cuanto mayor sea el precio de mercado de
+un bien, mayor será su cantidad ofrecida.
+La decisión de producción de la empresa
+FIGURA 12.3
+Producción que maximiza
+las ganancias
+Ingreso marginal y costo marginal
+(dólares por camisa)
+CMg
+Punto de
+maximización
+de las ganancias
+Pérdida por la
+décima camisa
+IMg
+Ganancia por la
+novena camisa
+Cantidad (camisas por día)
+Ingreso
+Costo
+marginal
+marginal
+Cantidad Ingreso
+(IMg)
+Costo
+(CM)
+Ganancia
+(Q)
+total
+(dólares por
+total
+(dólares
+económica
+(camisas
+(IT )
+camisa
+(CT )
+por camisa
+(IT – CT)
+por día)
+(dólares)
+adicional)
+(dólares)
+adicional)
+(dólares)
+175 . . . . . 25
+141 . . . . 19
+200 . . . . . 25
+160 . . . . 23
+. . . . . 25
+. . . . 27
+. . . . . 25
+. . . . 35
+La empresa maximiza las ganancias al generar la producción a la que el ingreso marginal es igual al costo marginal
+y el costo marginal aumenta. La tabla y la figura muestran
+que el costo marginal es igual al ingreso marginal, por
+lo que la ganancia económica se maximiza cuando Camisas
+Don Carlos produce 9 camisas por día. La tabla muestra
+que si la empresa aumenta su producción de 8 a 9 camisas,
+el costo marginal es de 23 dólares, lo cual es menos que el
+ingreso marginal de 25 dólares. Si la producción aumenta
+de 9 a 10 camisas, el costo marginal es de 27 dólares, lo
+cual excede al ingreso marginal de 25 dólares. Si el ingreso marginal excede el costo marginal, un aumento de la
+producción incrementa la ganancia económica. Si el ingreso marginal es menor que el costo marginal, un aumento
+de la producción disminuye la ganancia económica. Si el
+ingreso marginal es igual al costo marginal, la ganancia
+económica se maximiza.
+animación

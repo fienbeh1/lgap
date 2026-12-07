@@ -1,0 +1,58 @@
+CAPíTULO 10 Pruebas de hipótesis de una muestra
+10-4 a) H₀:μ≥ 9.0; H₁:μ < 9.0.
+b) H₀:π≥.40
+b) 7, que se calcula mediante n − 1 = 8 − 1 = 7.
+H1:π<.40
+c) Se rechaza H₀ si t < −2.998.
+c) Se rechaza H₀ si z < −2.33.
+Región
+Región
+de rechazo
+No se
+de rechazo
+rechaza H0
+α = .01
+-2.998
+Escala de t
+Valor
+crítico
+-2.33
+Valor crítico
+d) t = −2.494, que se calcula:
+d) z = −0.87, que se calcula:
+0.36
+.37 - .40
+-.03
+S
+8 - 1
+0.2268
+Z =
+.40(1 -.40)
+√.0012
+-0.87
+70.4
+= 8.8
+No se rechaza Ho.
+De esta manera,
+e) El valor p es de .1922, que se calcula mediante .5000
+- .3078.
+8.8-9.0
+t =
+= -2.494
+10-6 0.0054, que se encuentra al determinar el área bajo la
+0.2268/√8
+curva entre 10 078 y 10 180.
+Como –2.494 se encuentra a la derecha de –2.998,
+Xc -μ1
+no se rechaza H. No se demostró que la media es
+σ/√n
+menor que 9.0.
+e) El valor p se localiza entre .025 y .010.
+10 078 - 10 180
+= -2.55
+10-5 a) Sí, porque tanto nπ como n(1 – π) son mayores a 5:
+400/√100
+nπ = 200(.40) = 80, y
+El área bajo la curva para un valor z de –2.55 es .4946
+n(1 − π) = 200(.60) = 120.
+(apéndice B.1), y .5000 – .4946 = .0054.

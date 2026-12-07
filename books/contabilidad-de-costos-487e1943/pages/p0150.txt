@@ -1,0 +1,11 @@
+Costos Predeterminados
+Como su nombre lo indica, los costos predeterminados se calculan antes de iniciarse la
+producción de los artículos; pueden clasificarse en estimados o estándar:
+Costos estimados: Su determinación se basa en la experiencia que la empresa ha obtenido en
+años anteriores o bien en las estimaciones que del costo efectúen los especialistas en la materia.
+Las empresas que utilizan como base los costos predeterminados por lo general prefieren el
+estimado.
+Costos estándar: Se basa, en forma primordial, en el costo que se obtendría en condiciones
+óptimas de fabricación con base en investigaciones que se hacen al respecto y en las
+especificaciones técnicas de la maquinaria que se utiliza. Este costo representa una medida de
+eficiencia y consideramos que su adopción en nuestro país ha sido casi nula.

@@ -1,0 +1,55 @@
+3.10 Media geométrica
+Otro modelo de aplicación de la media geométrica se relaciona con la determinación de
+un cambio porcentual promedio durante cierto periodo. Por ejemplo, si usted ganó $30 000 en
+2000 y $50 000 en 2010, ¿cuál es la tasa anual de incremento durante el periodo? Ésta es de
+5.24%. La tasa de incremento se determina a partir de la siguiente fórmula.
+(3-5)
+Valor al final del periodo
+Valor al inicio del periodo
+MG
+n
+B
+En el recuadro anterior, n es el número de periodos. Un ejemplo mostrará los detalles para
+determinar el incremento porcentual anual.
+Ejemplo
+Durante la década de los noventa y hasta los primeros años de 2000, Las Vegas, Nevada, fue
+la ciudad de mayor crecimiento en Estados Unidos. La población se incrementó de 258 295 en
+1990 a 607 876 en 2009. Es un incremento de 349 581 personas o 135.3% durante el periodo.
+¿Cuál es el incremento anual promedio?
+Solución
+Hay 19 años entre 1990 y 2009, así que n  19. De esta manera, la fórmula (3-5) de la media
+geométrica, aplicada a este problema, se transforma en:
+19 Valor al final de periodo
+Valor al inicio del periodo
+1.0
+B
+19 607 876
+258 295
+1.0
+1.0461
+1.0
+0.0461
+MG
+B
+El valor de 0.0461 indica que el crecimiento anual promedio durante el periodo fue de
+4.61%. Expresado en otros términos, la población de Las Vegas creció a una tasa de 4.61%
+por año de 1990 a 2009.
+Autoevaluación 3-5
+1.
+El incremento porcentual de ventas de los pasados 4 años en Combs Cosmetics fue de 4.91,
+5.75, 8.12 y 21.60.
+a) Determine la media geométrica del incremento porcentual.
+b) Determine la media aritmética del incremento porcentual.
+c) ¿La media aritmética es igual o mayor que la media geométrica?
+2.
+La producción de camiones Cablos se elevó de 23 000 unidades en 2000 a 120 520
+unidades en 2010. Calcule la media geométrica del incremento porcentual anual.
+Ejercicios
+27. Calcule la media geométrica de los siguientes incrementos porcentuales: 8, 12, 14, 26 y 5.
+28. Estime la media geométrica de los siguientes incrementos porcentuales: 2, 8, 6, 4, 10, 6, 8 y 4.
+29. A continuación se enlista el incremento porcentual de ventas de MG Corporation durante los pasados 5 años. Determine la media geométrica del incremento porcentual de ventas en ese periodo.
+9.4
+13.8
+11.7
+11.9
+14.7

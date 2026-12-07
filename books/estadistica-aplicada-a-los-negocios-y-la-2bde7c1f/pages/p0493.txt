@@ -1,0 +1,38 @@
+CAPÍTULO 13 Regresión lineal y correlación
+todos los representantes, excepto Mike Kiel. Por lo tanto, se espera que el coeficiente de
+correlación tenga un valor positivo.
+Si las dos variables tienen una relación inversa, una variable estará arriba y la otra debajo
+de la media. En este caso, la mayoría de los puntos se ubican en los cuadrantes superior izquierdo e inferior derecho, es decir, en los cuadrantes II y IV. Ahora
+y
+tendrán signos
+opuestos, y su producto será negativo. El coeficiente de correlación resultante es negativo.
+(Y  Y )
+(X  X)
+¿Qué sucede si no hay una relación lineal entre las dos variables? Los puntos en el diagrama de dispersión aparecerán en los cuatro cuadrantes. Los productos negativos de
+g(X  X)(Y  Y )
+(X  X)(Y  Y )
+equilibran los productos positivos, por lo cual la suma es cero. Esto lleva al
+coeficiente de correlación cercano a cero. De esta manera, el término
+. conduce la fuerza y el signo de la relación entre las dos variables.
+Es necesario también que el coeficiente de correlación no sea afectado por las unidades
+de las dos variables. Por ejemplo, si se hubieran empleado cientos de copiadoras vendidas en
+lugar del número vendido, el coeficiente de correlación sería el mismo. El coeficiente de correlación es independiente de la escala empleada si se divide el término
+entre
+las desviaciones estándares muestrales. También se independiza del tamaño muestral y es
+acotado por los valores 1.00 y 1.00 si se divide entre (n  1).
+©(X  X)(Y  Y )
+Este razonamiento conduce a la siguiente fórmula:
+(13-1)
+r  ©(X  X)(Y  Y )
+(n  1)sx sy
+Para calcular el coeficiente de correlación, se utilizan las desviaciones estándares de la
+muestra de 10 llamadas de ventas y 10 copiadoras vendidas. Se puede emplear la fórmula
+(3-12) para calcular las desviaciones estándares muestrales o un paquete de software estadístico. Para los comandos específicos en Excel y Minitab vea la sección Comandos de software al final del capítulo 3. La siguiente es la captura de pantalla de Excel. La desviación estándar
+del número de llamadas de ventas es 9.189, y del número de copiadoras vendidas, 14.337.
+Ahora se sustituyen estos valores en la fórmula (13-1) para determinar el coeficiente de
+correlación:
+r  ©(X  X)(Y  Y )
+
+(10  1)(9.189)(14.337)  0.759
+(n  1)sx sy
+¿Cómo se interpreta una correlación de 0.759? Primero, es positiva, por lo que se observa una relación directa entre el número de llamadas de ventas y el número de copiadoras ven-

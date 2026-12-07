@@ -1,0 +1,31 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+(3-11)
+s  A
+estándar de la muestra es la raíz cuadrada de la varianza de la muestra. La desviación estándar de la muestra se calcula con mayor facilidad de la siguiente manera:
+(X  X )2
+n  1
+Ejemplo
+La varianza de la muestra en el ejemplo anterior, que incluye salarios por hora, se calculó en
+10. ¿Cuál es la desviación estándar?
+Solución
+La desviación estándar de la muestra es $3.16, que se determina con
+. Observe nuevamente que la varianza de la muestra se expresa en términos de dólares al cuadrado, pero al
+extraer la raíz cuadrada a 10 se obtiene $3.16, que se encuentra en las mismas unidades (dólares) que los datos originales.
+3.13 Solución con software
+En la página 69 utilizamos Excel para determinar la media y la mediana de los datos de
+Applewood Auto Group. También notará que Excel presenta la desviación estándar de la
+muestra. Como la mayoría de los paquetes de software de estadística, Excel supone que los
+datos corresponden a una muestra.
+Otro paquete de software que se empleará en el libro es Minitab, que utiliza un formato de
+hoja de cálculo, muy parecido a Excel, aunque genera una variedad más amplia de datos
+de estadística. En seguida aparece la información de las ganancias por la venta de 180 vehículos el mes pasado en Applewood Auto Group.
+Autoevaluación 3-8
+Los años de servicio de una muestra de siete empleados en la oficina de quejas de State Farm
+Insurance, de Cleveland, Ohio, son: 4, 2, 5, 4, 5, 2 y 6. ¿Cuál es la varianza de la muestra? Calcule
+la desviación estándar de la muestra.
+Ejercicios
+En los ejercicios 47-52, efectúe lo siguiente:
+a) Calcule la varianza de la muestra.
+b) Determine la desviación estándar de la muestra.
+47. Considere los siguientes valores como una muestra: 7, 2, 6, 2 y 3.
+48. Los siguientes cinco valores son una muestra: 11, 6, 10, 6 y 7.

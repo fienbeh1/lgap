@@ -1,0 +1,96 @@
+Capítulo 9 Inventarios
+Con base en la misma información de Harinera La Providencia, el inventario fi nal se calcula, según
+el método UEPS, de la forma siguiente:
+Fecha
+de compra
+Cantidad
+Precio por
+Costo
+Fecha
+de la venta
+Cantidad
+unidad
+total
+6 de enero
+50 costales
+$100
+$5 000
+10 de enero
+25 costales
+20 de marzo
+100 costales
+10 500
+25 de marzo
+120 costales
+29 de abril
+150 costales
+16 500
+5 de mayo
+145 costales
+26 de octubre
+200 costales
+23 000
+31 de octubre
+195 costales
+7 de noviembre
+75 costales
+9 000
+9 de noviembre
+50 costales
+Total
+575 costales
+$64 000
+535 costales
+Los 40 costales de harina del inventario fi nal se valuarán conforme el método UEPS:
+40 costales a $100 cada uno = $4 000 Costo del inventario fi nal según el método UEPS
+El costo de ventas sería:
+75 costales a $120 cada uno =
+$9 000
+200 costales a $115 cada uno =
+23 000
+150 costales a $110 cada uno =
+16 500
+100 costales a $105 cada uno = 10 500
+10 costales a $100 cada uno = 1 000
+535 costales
+$60 000 Costo de ventas según el método UEPS
+Promedio ponderado
+El método de promedio ponderado para valuación de inventarios reconoce que los precios varían según
+se adquieren las mercancías durante el periodo; por tanto, de acuerdo con él las unidades del inventario fi nal deben ser valoradas al costo promedio por unidad de las existencias disponibles durante todo
+el año. Antes de calcular el valor del inventario fi nal mediante el método del promedio ponderado, es
+necesario determinar el costo promedio por unidad, que después se aplicará al número de unidades del
+inventario fi nal.
+Utilizando la misma información de Harinera La Providencia se calcula el inventario fi nal, con el
+método del promedio ponderado, de la forma siguiente:
+Fecha de
+Precio por
+compra
+Cantidad
+unidad
+Costo total
+6 de enero
+50 costales
+$100
+$5 000
+20 de marzo
+100 costales
+10 500
+29 de abril
+150 costales
+16 500
+26 de octubre
+200 costales
+23 000
+7 de noviembre
+75 costales
+9 000
+Total
+575 costales
+$64 000
+A continuación se muestra el costo promedio de los 575 costales de harina comprados durante el
+año:
+Costo: $64 000
+575 costales comprados = $111.30 costo promedio por unidad
+Una vez obtenido el costo promedio por unidad, el valor del inventario fi nal, con el método del
+promedio ponderado, se calcula así:
+40 costales × $111.30 = $4 452 Valor del inventario fi nal con el método del promedio ponderado

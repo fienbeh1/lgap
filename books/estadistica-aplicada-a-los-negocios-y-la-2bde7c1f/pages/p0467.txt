@@ -1,0 +1,69 @@
+CAPÍTULO 12 Análisis de la varianza
+Resumen del capítulo
+I. Las características de la distribución F son:
+A. Es continua.
+B. Sus valores no pueden ser negativos.
+C. Tiene sesgo positivo.
+D. Hay una familia de distribuciones F. Cada vez que cambian los grados de libertad en el numerador o en el denominador, se crea una distribución nueva.
+II. Con la distribución F se prueba si son iguales dos varianzas poblacionales.
+A. Las poblaciones muestreadas deben seguir la distribución normal.
+B. La mayor de las dos varianzas muestrales se coloca en el numerador, para forzar que la razón
+sea al menos 1.00.
+C. El valor de F se calcula con la siguiente ecuación:
+F  s2
+s2
+III. Una ANOVA de una vía se utiliza para comparar varias medias de tratamiento.
+A. Un tratamiento es una fuente de variación.
+B. Las suposiciones subyacentes a la prueba ANOVA son:
+1. Las muestras son de poblaciones que siguen una distribución normal.
+2. Las poblaciones tienen desviaciones estándar iguales.
+3. Las muestras son independientes.
+C. La información para determinar el valor de F se resume en una tabla ANOVA.
+1. La fórmula de SS total, el total de la suma de los cuadrados, es:
+SS total  ©(X  XG)2
+2. La fórmula de SSE, la suma de los errores al cuadrado, es:
+SSE  ©(X  Xc)2
+(12-1)
+(12-2)
+(12-3)
+3. La fórmula de SST, el tratamiento de la suma de cuadrados, se determina por la resta:
+SST  SS total  SSE
+(12-4)
+4. Esta información se resume en la siguiente tabla y se determina el valor de F.
+Fuente de
+Suma
+Grados
+variación
+de cuadrados
+de libertad
+Media cuadrática
+F
+Tratamientos
+SST
+k  1
+SST(k  1)  MST
+MSTMSE
+Error
+SSE
+n  k
+SSE(n  k)  MSE
+Total
+SS total
+n  1
+IV. Si se rechaza una hipótesis nula de tratamiento de medias iguales, se identifican los pares de
+(X1  X2) 
+ tBMSEa 1
+medias diferentes a partir del intervalo de confianza siguiente.
+b
+ 1
+n1
+n2
+V. En una ANOVA de dos vías se considera una segunda variable de tratamiento.
+A. La segunda variable de tratamiento se denomina variable de bloqueo.
+B. Ésta se determina con la siguiente ecuación:
+SSB  k©(Xb  XG)2
+(12-5)
+(12-6)
+C. El término SSE, o suma de los errores al cuadrado, se determina a partir de la siguiente ecuación:
+(12-7)
+SSE  SS total  SST  SSB

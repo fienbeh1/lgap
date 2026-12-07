@@ -1,0 +1,46 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Ejercicios
+15. Se seleccionaron las siguientes observaciones de manera aleatoria de poblaciones que no necesariamente tenían una distribución normal. Utilice un nivel de significancia de 0.05, una prueba de
+dos colas y la prueba de Wilcoxon de la suma de los rangos para determinar si hay una diferencia
+entre las dos poblaciones.
+Población A:
+38, 45, 56, 57, 61, 69, 70, 79
+Población B:
+26, 31, 35, 42, 51, 52, 57, 62
+16. Se seleccionaron las siguientes observaciones de manera aleatoria de poblaciones que no necesariamente tenían una distribución normal. Utilice un nivel de significancia de 0.05, una prueba de
+dos colas y la prueba de Wilcoxon de la suma de los rangos para determinar si hay una diferencia
+entre las dos poblaciones.
+Población A:
+12, 14, 15, 19, 23, 29, 33, 40, 51
+Población B:
+13, 16, 19, 21, 22, 33, 35, 43
+17. La Tucson State University ofrece dos programas de maestría en administración de empresas. En
+el primer programa, los estudiantes se reúnen dos noches por semana en el campus principal,
+en el centro de Tucson. En el segundo programa, sólo se comunican por internet con el profesor.
+El director de la maestría de Tucson quiere comparar el número de horas que estudiaron la semana pasada los dos grupos. Una muestra de 10 estudiantes en el campus y otra de 12 estudiantes
+por internet reveló la siguiente información.
+Campus
+28, 16, 42, 29, 31, 22, 50, 42, 23, 25
+Por internet
+26, 42, 65, 38, 29, 32, 59, 42, 27, 41, 46, 18
+No suponga que las dos distribuciones del tiempo de estudio, que se reportan en horas, siguen
+una distribución normal. A un nivel de significancia de 0.05, ¿es posible concluir que los estudiantes por internet estudian más?
+18. En fechas recientes, debido a los bajos niveles de las tasas hipotecarias, las instituciones financieras han comenzado a ofrecer mayores beneficios a los clientes. Una innovación de Coastal
+National Bank and Trust es la presentación de solicitudes por internet. En la siguiente tabla aparece el tiempo, en minutos, necesario para completar el proceso de solicitud de clientes que piden
+un préstamo hipotecario de tasa fija a 15 años y 30 años.
+Tasa fija a 15 años
+41, 36, 42, 39, 36, 48, 49, 38
+Tasa fija a 30 años
+21, 27, 36, 20, 19, 21, 39, 24, 22
+A un nivel de significancia de 0.05, ¿es posible concluir que el proceso que deben cubrir los clientes que solicitan un préstamo hipotecario a tasa fija a 30 años tarda menos? No suponga que la
+distribución del tiempo sigue una distribución normal para algún grupo.
+18.5 Prueba de Kruskal-Wallis:
+análisis de la varianza por rangos
+El procedimiento del análisis de la varianza (ANOVA) que se estudió en el capítulo 12 se relaciona con la igualdad de las medias de varias poblaciones. Los datos estaban en un nivel de
+intervalo o de razón. Asimismo, se supuso que las poblaciones seguían la distribución normal
+de probabilidad y que sus desviaciones estándar eran iguales. ¿Qué sucede si los datos están
+a escala ordinal y/o las poblaciones no siguen una distribución normal? En 1952, W.H. Kruskal
+OA5 Realizar e interpretar
+la prueba de Kruskal-Wallis
+de varias muestras
+independientes.

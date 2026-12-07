@@ -1,0 +1,73 @@
+Las ecuaciones (1), (2), (3) y (4) forman un sistema de 4 ecuaciones lineales con
+4 incógnitas. Una forma de resolver este sistema es sustituir las ecuaciones (2), (3) y (4)
+en la ecuación (1); es decir,
++
++
+=
+k
+k
+k
+68 640
+k
+68 640
+k
+68 640
+Por lo tanto,
+x
+k(24)
+(1320)(24)
+$31 680
+y
+k(18)
+(1320)(18)
+$23 760
+z
+k(10)
+(1320)(10)
+$13 200
+■
+Una sociedad mercantil se forma cuando dos o más personas comparten la propiedad de
+un negocio. La aportación de cada socio al negocio consiste en dinero, bienes o trabajo.
+Las utilidades netas o las pérdidas netas del negocio son compartidas por cada uno de
+los socios.
+Existen varios métodos para dividir las utilidades o las pérdidas de un negocio,
+siendo el método de partes iguales el más sencillo. Este método consiste en que los
+socios convienen en dividir las utilidades o las pérdidas por igual.
+Otro método es el de los porcentajes fijos. En este caso, los socios acuerdan recibir
+cada uno un porcentaje fijo de las utilidades o de las pérdidas. Por ejemplo, 3 socios
+acuerdan repartir las utilidades de la siguiente forma: el 30% al primer socio, 38% al
+segundo y 32% al tercero.
+El método más utilizado es el del reparto proporcional, basado en la variación proporcional. El reparto puede ser directo, inverso o mixto, dependiendo de si la variación
+proporcional es directa, inversa o mixta, respectivamente.
+Ejemplo 3.6
+Hugo, Paco y Luis se asocian para iniciar un negocio. Hugo invierte $260 000; Paco,
+$310 000, y Luis, $415 000. Asimismo, quedan de acuerdo en que tanto las utilidades
+como las pérdidas serán repartidas en forma directamente proporcional al capital invertido. ¿Cuánto recibe cada uno si la utilidad para repartir en el primer año de trabajo
+fue de $830 000?
+Solución
+Sea:
+x  cantidad de dinero que le corresponde a Hugo
+y  cantidad de dinero que le corresponde a Paco
+z  cantidad de dinero que le corresponde a Luis
+Por lo tanto, se forman las siguientes ecuaciones:
++
++
+=
+x
+y
+830 000
+z
+(1)
+x
+k
+260 000
+(2)
+y
+k
+310 000
+(3)
+k
+415 000
+z
+(4)
+Matemáticas financieras

@@ -1,0 +1,40 @@
+Variables
+C
+Cuadro 1.4 Orden de la escala ascendente
+Calidad del servicio
+Respuestas
+Muy bueno
+Bueno
+Regular
+Malo
+Muy malo
+Total
+Fuente: Datos hipotéticos.
+C
+Cuadro 1.5 Orden de la escala descendente
+Limpieza del metrobús
+Respuestas
+Muy malo
+Malo
+Regular
+Bueno
+Muy Bueno
+Total
+Fuente: Datos hipotéticos.
+Escala de intervalo
+En esta escala de medición, es posible constituir valores numéricos constantes en las diversas categorías, y por ello establecer medidas o cuantificaciones entre unas y otras. También puede conocerse la magnitud que hay entre dos medidas cualesquiera y es posible ordenar las mediciones.
+Para construir una escala de intervalos se debe conocer: la distancia unitaria y el punto de
+origen o de partida, el cual recibe el nombre de cero móvil o arbitrario.
+La escala de temperatura es la medición de la temperatura ambiente. La temperatura normal
+para un determinado municipio de la costa del estado de Nayarit es de 29 °C a las 12 a.m. y
+cuando amanece (6:00 a.m.), y la temperatura oscila entre 15° y 18 °C. Cuando se conoce la
+diferencia entre dos medidas se forma un intervalo entre 15° y 18 °C, y entonces el incremento
+de la temperatura es de 3 °C. También puede considerarse el mismo incremento a las 10:00
+a.m., pero ahora esta temperatura está entre 23 ° y 26 °C. Obsérvese que el cero (0 °C) en este
+tipo de escala es arbitrario, ya que 0° en el ambiente no significa que no haya temperatura sino
+solo un determinado estado de frío.
+EJEMPLO 5
+La escala de intervalo que se muestra en el cuadro 1.6, califica la habilidad de los operarios
+para el armado de automóviles en una empresa de Ciudad Sahagún.
+En este ejemplo, un operario puede tener una habilidad de 71, otro de 75 y otro de 79. La diferencia de habilidad entre los operarios es cuantificable en cuatro unidades. Como puede observarse en el cuadro 1.6, el valor cero no tiene significado, ya que finalmente todos los operarios
+tienen algún grado de habilidad.

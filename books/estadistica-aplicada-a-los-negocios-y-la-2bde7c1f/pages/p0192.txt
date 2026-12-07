@@ -1,0 +1,64 @@
+5.7 Teorema de Bayes
+32. Si pregunta a tres extraños las fechas de sus cumpleaños, ¿cuál es la probabilidad de que a) todos
+hayan nacido el miércoles; b) todos hayan nacido en diferentes días de la semana; c) todos hayan
+nacido el sábado?
+5.7 Teorema de Bayes
+En el siglo XVIII, el reverendo Thomas Bayes, un ministro presbiteriano inglés, planteó esta pregunta: ¿Dios realmente existe? Dado su interés en las matemáticas, intentó crear una fórmula
+para llegar a la probabilidad de que Dios existiera sobre la base de la evidencia de que disponía en la Tierra. Más tarde, Pierre-Simon Laplace perfeccionó el trabajo de Bayes y le dio el
+nombre de teorema de Bayes. De una forma entendible, el teorema de Bayes es el siguiente:
+OA8 Calcular probabilidades con base en el teorema
+de Bayes.
+(5-7)
+P(Ai ƒ B) 
+P(Ai)P(B ƒ Ai)
+P(A1)P(B ƒ A1)  P(A2)P(B ƒ A2)
+En la fórmula (5-7) los eventos A1 y A2 son mutuamente excluyentes y colectivamente exhaustivos, y Ai se refiere al evento A1 o a A2. De ahí que en este caso A1 y A2 sean complementos.
+El significado de los símbolos utilizados se ilustra en el siguiente ejemplo.
+Estadística en acción
+Suponga que 5% de la población de Umen, un país ficticio del Tercer mundo, tiene una
+enfermedad propia del país. Sea A1 el evento “padece la enfermedad” y A2 el evento “no padece la enfermedad”. Por lo tanto, si selecciona al azar a una persona de Umen, la probabilidad
+de que el individuo elegido padezca la enfermedad es de 0.05 o P(A1)  0.05. Esta probabilidad, P (A1)  P(padece la enfermedad)  0.05, recibe el nombre de probabilidad a priori. Se
+le da este nombre, porque la probabilidad se asigna antes de obtener los datos empíricos.
+PROBABILIDAD A PRIORI Probabilidad basada en el nivel de información actual.
+Por ende, la probabilidad a priori de que una persona no padezca la enfermedad es de 0.95,
+o P(A2)  0.95, que se calcula restando 1  0.05.
+Un estudio reciente de la
+National Collegiate
+Athletic Association
+(NCAA) informó que de
+150 000 muchachos de los
+últimos cursos de la escuela secundaria que juegan
+en su equipo de basquetbol, 64 formarían un equipo profesional. En otras
+palabras, las posibilidades
+de que un jugador de basquetbol de los últimos cursos de la escuela secundaria forme parte de un equipo profesional son de 1 en
+2 344. De acuerdo con el
+mismo estudio:
+Existe una técnica de diagnóstico para detectar la enfermedad, pero no es muy precisa.
+Sea B el evento “la prueba revela la presencia de la enfermedad”. Suponga que la evidencia
+histórica muestra que si una persona padece realmente la enfermedad, la probabilidad de que
+la prueba indique su presencia es de 0.90. De acuerdo con las definiciones de probabilidad
+condicional que se establecieron en el capítulo, dicho enunciado se expresa de la siguiente
+manera:
+1. Las posibilidades de que
+un jugador de basquetbol de los últimos cursos de la escuela secundaria juegue en alguna
+universidad son de alrededor de 1 en 40.
+P(B ƒ A1)  .90
+Suponga la probabilidad de que la prueba indique la presencia de la enfermedad en una persona que en realidad no la padece es de 0.15.
+P(B ƒ A2)  .15
+Elija al azar a una persona de Umen y aplique la prueba. Los resultados indican que la
+enfermedad está presente. ¿Cuál es la probabilidad de que la persona en realidad padezca
+la enfermedad? Lo que desea saber, en forma simbólica, es P(A1|B), que se interpreta de la
+siguiente manera: P(padece la enfermedad | la prueba resulta positiva). La probabilidad
+P(A1|B) recibe el nombre de probabilidad a posteriori.
+2. Las posibilidades de que
+un chico de los últimos
+cursos de la escuela
+secundaria juegue basquetbol universitario
+como estudiante de los
+últimos cursos de la universidad son de 1 en 60.
+PROBABILIDAD A POSTERIORI Probabilidad revisada a partir de información adicional.
+3. Si usted juega basquetbol como estudiante
+de los últimos cursos de
+la universidad, las posibilidades de formar
+parte de un equipo profesional son de alrededor de 1 en 37.5.
+Con la ayuda del teorema de Bayes, fórmula (5-7), determine la probabilidad a posteriori:

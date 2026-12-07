@@ -1,0 +1,150 @@
+Lind, Marchal y Wathen
+•
+Estadística aplicada a los negocios y la economía
+CAPÍTULO 3
+• Media poblacional
+X
+ 
+(3-1)
+N
+• Media de la muestra, datos brutos
+X
+_
+ X
+(3-2)
+n
+• Media ponderada
+X
+_
+w  w1X1  w2X2      wn Xn
+(3-3)
+w1  w2      wn
+• Media geométrica
+MG
+n (X1)(X2)(X3) # # # (Xn)
+(3-4)
+• Razón de cambio de la media geométrica
+Valor al final del periodo
+Valor al inicio del periodo
+1.0
+MG
+n
+B
+(3-5)
+• Rango
+Rango  valor más alto  valor más bajo
+(3-6)
+• Desviación de la media
+DM
+X
+X
+_
+(3-7)
+n
+• Varianza poblacional
+ 2  (X  )2
+(3-8)
+N
+• Desviación estándar poblacional
+  (X  )2
+(3-9)
+N
+• Varianza de la muestra
+_
+)2
+s2  (X  X
+(3-10)
+n  1
+s  B
+• Desviación estándar de la muestra
+g(X  X )2
+(3-11)
+n  1
+• Media muestral, datos agrupados
+X  gfM
+(3-12)
+s  B
+n
+• Desviación estándar de la muestra, datos agrupados
+gf(M  X )2
+(3-13)
+n  1
+CAPÍTULO 4
+• Localización de un percentil
+Lp  (n  1) P
+(4-1)
+• Coeficiente de sesgo de Pearson
+sk
+3( X
+Mediana)
+(4-2)
+s
+• Coeficiente de sesgo calculado con software
+sk 
+n
+(n  1)( n  2) ca a X  X
+b
+d
+(4-3)
+s
+CAPÍTULO 5
+• Regla especial de la adición
+P( A o B)  P( A)  P(B)
+(5-2)
+• Regla del complemento
+P( A)  1  P(~A)
+(5-3)
+• Regla general de la adición
+P( A o B)  P( A)  P(B)  P( A y B)
+(5-4)
+• Regla especial de la multiplicación
+P( A y B)  P( A)P(B)
+(5-5)
+• Regla general de la multiplicación
+P( A y B)  P( A)P(BA)
+(5-6)
+• Teorema de Bayes
+P( A1B) 
+P( A1)P(BA1)
+P( A1)P(BA1)  P( A2)P(BA2)
+(5-7)
+• Fórmula de la multiplicacón
+Total de disposiciones  ( m)(n)
+(5-8)
+• Número de permutaciones
+n Pr 
+n!
+(n  r)!
+(5-9)
+• Número de combinaciones
+nCr 
+n!
+r!(n  r)!
+(5-10)
+CAPÍTULO 6
+• Media de una distribución de probabilidad
+  [xP(x)]
+(6-1)
+• Varianza de una distribución de probabilidad
+2  [(x  )2P(x)]
+(6-2)
+• Distribución de probabilidad binomial
+P(x)  nCx x(1  )n  x
+(6-3)
+• Media de una distribución binomial
+  n
+(6-4)
+• Varianza de una distribución binomial
+2  n(1  )
+(6-5)
+• Distribución de probabilidad hipergeométrica
+P(x)  (SCx)(NSCnx)
+(6-6)
+NCn
+• Distribución de probabilidad de Poisson
+P(x)  xe
+x!
+(6-7)
+• Media de una distribución de Poisson
+  n
+(6-8)

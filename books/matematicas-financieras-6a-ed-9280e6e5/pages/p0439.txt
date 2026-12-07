@@ -1,0 +1,92 @@
+una tasa de interés del 12% capitalizable cada mes. Si el crédito es por 10
+años y los abonos mensuales crecen el 5% cada año, ¿cuál será el abono
+mensual correspondiente al primero y segundo años?
+4. El señor Zárate desea comprar una videocámara digital que cuesta $11 700
+de contado. Como al señor Zárate no le gusta comprar a crédito, decide
+crear un fondo de ahorro con depósitos mensuales que se incrementan
+8% cada trimestre. Si desea comprar la videocámara dentro de un año, y
+el fondo de ahorro gana una tasa de interés del 1% mensual capitalizable
+mensualmente, ¿cuánto deberá depositar al final de cada mes durante el
+año? Suponga que el precio de la videocámara será 10% más cara debido,
+básicamente, a la cotización con el dólar.
+5. Heriberto, quien trabaja de manera independiente, decide abrir un fondo
+de jubilación. Su objetivo es acumular $3 000 000 en él, mediante depósitos mensuales vencidos, para cuando deje de trabajar dentro de 20 años.
+El fondo paga el 11.44% anual capitalizable cada mes y Heriberto desea
+incrementar el valor de sus depósitos al 6% cada año. Inicia con un depósito al final del primer mes e incrementa este depósito a una tasa del 6%
+cada año subsecuente. ¿Cuál debe ser el valor de los primeros 12 depósitos mensuales?
+6. Gradiente aritmético creciente infinito. Es posible deducir una fórmula para
+calcular el valor presente de un gradiente aritmético creciente con vida
+infinita, calculando el límite de la ecuación (9.3) cuando n tiende a infinito.
+Esto es,
+⎧
+⎨⎪
+⎫
+⎬⎪
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+n
+−
+P
+A
+i
+i
+in
+i
+lím
+lím
+(1
+)
+(1
+)
+n
+n
+G
+i
++
+−
++
++
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+⎥⎥⎥
+n
+⎭⎪
+→∞
+→∞
+⎩⎪
+⎣
+⎦
+⎣
+⎦
+Demuestre que al hallar el límite se obtiene la siguiente fórmula general:
+G
+i2
+(9.8)
+=
++
+P
+A
+i
+7. Utilice la ecuación (9.8) para resolver el siguiente problema: Un fondo de jubilación proporciona retiros mensuales a perpetuidad. Si el primer retiro es por
+$15 000 y cada mes posterior se incrementará en una cantidad fija de $150,
+calcule el valor presente del fondo si la tasa de interés es del 1% mensual.
+8. Gradiente geométrico creciente infinito. Deduzca la fórmula para calcular el
+valor presente de un gradiente geométrico creciente con vida infinita.
+9. Utilice la fórmula obtenida en el ejercicio anterior para resolver el siguiente problema: Alejandro se ganó un premio en la lotería y desea guardar
+parte del mismo en un fondo de inversión que le paga una tasa de interés
+del 10.6% anual capitalizable cada mes. ¿Cuánto deberá depositar hoy en
+la cuenta para que pueda retirar al cabo de un mes $30 000 y, cada mes
+posterior, incrementar la cantidad retirada en 0.5% por tiempo indefinido?
+10. Al utilizar las fórmulas (9.6) y (9.7), la tasa de interés por período no puede
+ser igual al valor del gradiente, ya que el denominador se volvería cero.
+Investigue cómo se resuelven los problemas de gradiente geométrico
+cuando i  j y, posteriormente, resuelva el siguiente ejercicio:
+Araceli deposita una cantidad cada mes en una cuenta de ahorro que
+paga un interés del 1% mensual capitalizable cada mes. Si el primer depósito fue por $500 y los depósitos siguientes aumentan al 1% cada mes, calcule el valor presente y el valor futuro de los depósitos al cabo de 5 años.
+Matemáticas financieras

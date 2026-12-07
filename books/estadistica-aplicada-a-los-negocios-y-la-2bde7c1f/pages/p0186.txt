@@ -1,0 +1,46 @@
+5.4 Algunas reglas para calcular probabilidades
+La regla general de la multiplicación sirve para determinar la probabilidad conjunta de dos
+eventos cuando éstos no son independientes. Por ejemplo, cuando el evento B ocurre después del evento A, y A influye en la probabilidad de que el evento B suceda, entonces A y B
+no son independientes.
+La regla general de la multiplicación establece que en caso de dos eventos, A y B, la probabilidad conjunta de que ambos eventos ocurran se determina multiplicando la probabilidad
+de que ocurra el evento A por la probabilidad condicional de que ocurra el evento B, dado que
+A ha ocurrido. Simbólicamente, la probabilidad conjunta, P(A y B), se calcula de la siguiente
+manera:
+P(A y B)  P(A)P(B|A)
+(5-6)
+Ejemplo
+Un golfista tiene 12 camisas en su clóset. Suponga que 9 son blancas y las demás azules.
+Como se viste de noche, simplemente toma una camisa y se la pone. Juega golf dos veces
+seguidas y no las lava. ¿Cuál es la probabilidad de que las dos camisas elegidas sean blancas?
+El evento que se relaciona con el hecho de que la primera camisa seleccionada sea blanca es
+W1. La probabilidad es P(W1)  9/12, porque 9 de cada 12 camisas son blancas. El evento de
+que la segunda camisa seleccionada sea blanca también se identifica con W2. La probabilidad
+condicional relacionada con el hecho de que la segunda camisa seleccionada sea blanca, dado
+que la primera camisa seleccionada es blanca también, es P(W2|W1)  8/11. ¿A qué se debe
+esto? A que después de que se selecciona la primera camisa, quedan 11 camisas en el clóset
+y 8 de éstas son blancas. Para determinar la probabilidad de que se elijan 2 camisas blancas
+aplicamos la fórmula (5-6):
+Solución
+P(W1 y W2)
+P(W1)P(W2 ƒ W1)
+a 9
+12b a 8
+11b
+.55
+Por consiguiente, la probabilidad de seleccionar dos camisas, y que ambas sean de color blanco, es de 0.55.
+A propósito, se supone que este experimento se llevó a cabo sin reemplazo. Es decir, que
+la primera camisa no se lavó y se colocó en el clóset antes de hacer la selección de la segunda. Así, el resultado del segundo evento es condicional o depende del resultado del primer
+evento.
+Es posible ampliar la regla general de la multiplicación para que incluya más de dos eventos. En el caso de los tres eventos, A, B y C, la fórmula es:
+P(A y B y C)  P(A)P(B|A)P(C|A y B)
+En el caso del ejemplo de la camisa de golf, la probabilidad de elegir tres camisas blancas sin
+reemplazo es:
+P(W1 y W2 y W3)
+P(W1)P(W2 ƒ W1)P(W3 ƒ W1 y W2)
+a 9
+12b a 8
+11b a 7
+10b
+.38
+De esta manera, la probabilidad de seleccionar tres camisas sin reemplazo, todas las cuales
+sean blancas, es de 0.38.

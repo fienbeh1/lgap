@@ -1,0 +1,46 @@
+Ejercicios del capítulo
+madas diarias. Suponga que la desviación estándar de la población de Larry Clark es 1.05 llamadas por día, y de 1.23 la de George Murnen. Una muestra aleatoria de 40 días que se realizó el año
+pasado reveló que Larry Clark hace un promedio de 4.77 llamadas por día. En una muestra de 50
+días, George Murnen realizó un promedio de 5.02 llamadas por día. Con un nivel de significancia
+de 0.05, ¿hay alguna diferencia entre los números medios de llamadas por día de los dos empleados? ¿Cuál es el valor p?
+30. Un fabricante de café está interesado en saber si el consumo diario medio de bebedores de café
+regular es menor que el de bebedores de café descafeinado. Suponga que la desviación estándar
+de la población de los bebedores de café regular es 1.20 tazas por día, y 1.36 tazas por día en el
+caso de los bebedores de café descafeinado. Una muestra aleatoria de 50 bebedores de café
+regular reveló una media de 4.35 tazas por día. Una muestra de 40 bebedores de café descafeinado reveló una media de 5.84 tazas por día. Utilice el nivel de significancia de 0.01. Calcule el
+valor p.
+31. Una compañía de teléfonos celulares ofrece dos planes a sus suscriptores. En el momento en que
+los suscriptores firman el contrato se les pide que proporcionen alguna información demográfica.
+El ingreso anual medio de una muestra de 40 suscriptores al Plan A es $57 000, con una desviación estándar de $9 200. Esta distribución tiene una asimetría positiva; el coeficiente de asimetría
+real es 2.11. En una muestra de 30 suscriptores al Plan B, el ingreso medio es de $61 000, con una
+desviación estándar de $7 100. La distribución de los suscriptores al Plan B también tiene una asimetría positiva, pero no tan marcada. El coeficiente de asimetría es 1.54. Con un nivel de significancia de 0.05, ¿es razonable concluir que el ingreso medio de los que eligen el Plan B es mayor?
+¿Cuál es el valor p? ¿Afectan los coeficientes de asimetría los resultados de la prueba de hipótesis? ¿Por qué?
+32. Un fabricante de computadoras ofrece una línea de ayuda para sus compradores, quienes pueden
+llamar las 24 horas de los 7 días de la semana. Responder a estas llamadas de ayuda en forma
+oportuna es importante para la imagen de la compañía. Después de decirle al cliente que la solución del problema es importante, se le pregunta si el problema se relaciona con el software o con
+el hardware. El tiempo medio que emplea un técnico en resolver un problema de software es 18
+minutos, con una desviación estándar de 4.2 minutos. Esta información se obtuvo de una muestra de 35 llamadas supervisadas. En un estudio de 45 problemas de hardware, el tiempo medio
+que emplea el técnico para resolver el problema fue de 15.5 minutos, con una desviación estándar de 3.9 minutos. Esta información también se obtuvo de llamadas supervisadas. Con un nivel
+de significancia de 0.05, ¿es más lento resolver problemas de software? ¿Cuál es el valor p?
+33. Suponga que el fabricante de Advil, analgésico común para el dolor de cabeza, hace poco desarrolló una fórmula nueva del medicamento que afirma ser más eficaz. Para evaluar el nuevo medicamento, se pidió que lo probara una muestra de 200 usuarios. Después de una prueba de un
+mes, 180 indicaron que el medicamento nuevo era más eficaz. Al mismo tiempo, a una muestra de
+300 usuarios de Advil se les da el medicamento actual, pero se les dice que tiene la fórmula nueva.
+De este grupo, 261 dijo que había mejorado. Con un nivel de significancia de 0.05, ¿se puede concluir que el medicamento nuevo es más eficaz?
+34. Cada mes, la National Association of Purchasing Managers publica el índice NAPM. Una de las
+preguntas que se plantea en la encuesta a los agentes de compras es: ¿Considera que la economía está en expansión? El mes pasado, de las 300 respuestas, 160 fueron afirmativas. Este mes,
+170 de las 290 respuestas indicaron que la economía estaba en expansión. Con un nivel de significancia de 0.05, ¿se puede concluir que una proporción mayor de los agentes considera que la
+economía está en expansión este mes?
+35. Como parte de una encuesta reciente entre parejas en que los dos cónyuges trabajan, un psicólogo industrial determinó que 990 hombres de 1 500 encuestados creen que es justa la división de
+tareas domésticas. Una muestra de 1 600 mujeres reveló que 970 creen que la división es justa.
+Con un nivel de significancia de 0.01, ¿es razonable concluir que es más alta la proporción de
+hombres que creen que es justa la división de tareas domésticas? ¿Cuál es el valor p?
+36. En el área de Colorado Springs, Colorado, hay dos proveedores de internet: HTC y Mountain
+Communications. Se desea investigar si hay alguna diferencia en la proporción de veces que un
+cliente puede conectarse a internet. Durante un periodo de una semana, se hicieron 500 llamadas
+a HTC en diversas horas del día y la noche. Se logró una conexión a internet en 450 ocasiones.
+Un estudio similar durante una semana con Mountain Communications reveló que la conexión se
+logró en 352 de 400 intentos. Con un nivel de significancia de 0.01, ¿hay alguna diferencia en el
+porcentaje de veces que se logró la conexión a internet?
+37. La Consumer Confidence Survey es una revisión mensual que mide la confianza del consumidor
+en la economía estadounidense. Se basa en una muestra típica de 5 000 hogares. El mes pasado,
+9.1% de los consumidores dijo que las condiciones eran “buenas”. El mes anterior, sólo 8.1% sostuvo que eran “buenas”. Utilice el método de prueba de hipótesis de cinco pasos a un nivel de sig-

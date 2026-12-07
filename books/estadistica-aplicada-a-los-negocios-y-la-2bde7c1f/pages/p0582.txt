@@ -1,0 +1,114 @@
+Ejercicios del capítulo
+Residuos (Y – Y )
+1.2
+^
+–1.2
+^
+Y
+Valores ajustados
+19. El administrador de un nuevo programa para practicantes de leyes en Seagate Technical College
+desea estimar el promedio de calificaciones en el programa, y considera que el promedio de calificaciones en el bachillerato, la calificación en aptitudes verbales en el Examen de Aptitud Escolar
+(SAT) y la calificación en matemáticas en el SAT serían buenos factores de predicción de la calificación promedio en el programa. Los datos de nueve estudiantes son:
+Promedio de
+Promedio de
+calificaciones
+SAT
+SAT
+calificaciones
+Estudiante
+en el bachillerato
+Verbal
+matemáticas
+en el programa
+3.25
+3.21
+1.80
+1.68
+2.89
+3.58
+3.81
+3.92
+3.13
+3.00
+2.81
+2.82
+2.20
+1.65
+2.14
+2.30
+2.63
+2.33
+a) Considere la siguiente matriz de correlación. ¿Qué variable tiene la correlación más fuerte con
+la variable dependiente? Algunas correlaciones entre las variables independientes son fuertes.
+¿Esto representaría un problema?
+leyes
+gpa
+verbal
+calificación 0.911
+promedio
+0.616
+0.609
+matemáticas
+0.487
+0.636
+0.599
+b) Considere el siguiente resultado. Calcule el coeficiente de determinación múltiple.
+La ecuación de regresión es
+Leyes 
+0.411 
+1.20 calificación 
+0.00163 verbal 
+0.00194 matemáticas
+Factor de
+Desviación
+predicción
+Coef
+estándar
+Razón t
+P
+Constante
+0.4111
+0.7823
+0.53
+0.622
+GPA
+1.2014
+0.2955
+4.07
+0.010
+Verbal
+0.001629
+0.002147
+0.76
+0.482
+matemáticas
+0.001939
+0.002074
+0.94
+0.393
+Análisis de la varianza
+Fuente
+GL
+SS
+MS
+F
+P
+Regresión
+4.3595
+1.4532
+10.33
+0.014
+Residual Error
+0.7036
+0.1407
+Total
+5.0631
+FUENTE
+DF
+Seq SS
+GPA
+4.2061
+Verbal
+0.0303
+Matemáticas
+0.1231

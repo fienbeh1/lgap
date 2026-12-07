@@ -1,0 +1,46 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+muestra aleatoria de 36 estudiantes universitarios reveló que la cantidad media de películas en
+DVD que vieron el mes pasado fue de 6.2. Con un nivel de significancia de 0.05, ¿puede concluir
+que los estudiantes universitarios ven menos películas en DVD que los estudiantes de secundaria?
+8.
+En el momento en que fue contratada como mesera en el Grumney Family Restaurant, a Beth
+Brigden le dijeron: “Puedes ganar en promedio más de $80 al día en propinas.” Suponga que la
+desviación estándar de la distribución de población es de $3.24. Los primeros 35 días de trabajar
+en el restaurante, la suma media de sus propinas fue de $84.85. Con el nivel de significancia de
+0.01, ¿la señorita Brigden puede concluir que gana un promedio de más de $80 en propinas?
+10.8 Prueba de la media poblacional:
+desviación estándar de la
+población desconocida
+En el ejemplo anterior se conocía , la desviación estándar de la población. No obstante, en
+la mayoría de los casos, la desviación estándar de la población es desconocida. Por consiguiente,  debe basarse en estudios previos o calcularse por medio de la desviación estándar
+de la muestra, s. La desviación estándar poblacional en el siguiente ejemplo no se conoce, por
+lo que se emplea la desviación estándar muestral para estimar .
+Para determinar el valor del estadístico de la prueba utilice la distribución t y modifique la
+fórmula (10.1) de la siguiente manera:
+PRUEBA DE UNA MEDIA;  DESCONOCIDA
+(10-2)
+s1n
+t  X 
+con n 1 grados de libertad, donde:
+X
+representa la media de la muestra.
+, la media poblacional hipotética.
+s, la desviación estándar de la muestra.
+n, el número de observaciones incluidas en la muestra.
+Es una situación similar a cuando construyó intervalos de confianza en el capítulo anterior. Vea
+las páginas 306-312, capítulo 9. En la gráfica 9-3 de la página 309 se resumió el problema. En
+estas condiciones, el procedimiento estadístico correcto consiste en sustituir la distribución
+normal estándar con la distribución t. Para repasar las principales características de la distribución t:
+• Es una distribución continua.
+• Tiene forma de campana y es simétrica.
+• Existe una familia de distribuciones t; cada vez que se cambia de grados de libertad, se
+crea una nueva distribución.
+• Conforme se incrementa el número de grados de libertad, la forma de la distribución t se
+aproxima a la de la distribución normal estándar.
+• La distribución t es plana, o más dispersa, que la distribución normal estándar.
+El siguiente ejemplo muestra los detalles.
+Ejemplo
+El departamento de quejas de McFarland Insurance Company informa que el costo medio para
+tramitar una queja es de $60. Una comparación en la industria demostró que esta cantidad es
+mayor que en las demás compañías de seguros, así que la compañía tomó medidas para reducir gastos. Para evaluar el efecto de las medidas de reducción de gastos, el supervisor del
+departamento de quejas seleccionó una muestra aleatoria de 26 quejas atendidas el mes pasado. La información de la muestra aparece a continuación.

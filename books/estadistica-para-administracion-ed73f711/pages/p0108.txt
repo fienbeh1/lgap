@@ -1,0 +1,40 @@
+Capítulo 2 Estadística descriptiva Parte 2
+2. Se determinan las variables de la fórmula.
+Como la cuarta clase contiene la mediana, las variables de la fórmula toman los valores siguientes:
+Linf 5 22.5
+Fac 5 8
+fi 5 5
+ti 5 5
+n 5 20
+3. Calcular la mediana con la fórmula (2.12).
+⎡
+⎤
+⎥
+⎥
+⎥
+⎢
+⎢
+⎢
+(5)
+Me
+22.5
+⎣
+⎦
+Me 5 22.5 1 (0.4) (5)
+Me 5 24.5
+El valor encontrado indica que 50% de los trabajadores tiene un ingreso menor que 24.50 pesos, y el otro 50%, mayor que 24.50 pesos.
+Cálculo de la mediana de datos numéricos no agrupados en Excel
+La función estadística que permite calcular la mediana de datos numéricos no agrupados en Excel
+se define como:
+5 Mediana (rango de conjunto de datos)
+El conjunto de datos es: 1, 4, 7, 3, 5, 8, 6. Si estos se ubican por columna en las celdas D1 a D11,
+la mediana podría calcularse en la celda G8 como
+EJEMPLO 19
+F
+Figura 2.11.
+Moda
+Esta es una medida de tendencia central que no se calcula por medio de los procesos ordinarios
+de la aritmética; por tanto, esta medida es un estadístico muy útil cuando se desea cuantificar las
+características de variables cualitativas.
+Los empleados de la Secretaría de Marina se clasifican en: grado militar, nivel máximo de estudios, estatura, género, estado civil, peso, estado donde nació, etcétera.
+EJEMPLO 20

@@ -1,0 +1,93 @@
+observa que el abono es cada vez menor, debido a que los intereses van decreciendo
+mes a mes.
+Es una práctica común que el abono realizado sea igual cada mes. Como el monto
+de la deuda es de $13 260, entonces el abono mensual constante es:
+Abono
+13 260
+$2210
+■
+En las operaciones a crédito de mediano y largo plazo, el cálculo del pago periódico constante, sea este semanal, quincenal, mensual, etc., se convierte en un trabajo demasiado laborioso y tardado cuando se usa la tabla de amortización. Por tal
+motivo, se deducirá una fórmula que permita obtener el interés total sobre saldos
+insolutos.
+La fórmula se deduce ante el hecho de que los intereses forman una sucesión aritmética, lo cual se puede constatar con facilidad en la tabla de amortización elaborada
+anteriormente.
+Sea P el valor de la deuda al inicio o saldo insoluto inicial, n el número de períodos, i la tasa de interés por período (expresada en forma decimal) y a la amortización
+constante.
+Si P es el saldo insoluto al inicio, el interés por pagar al final del primer período
+será de Pi. En el segundo período el saldo insoluto es (P  a) y el interés por pagar será
+(P  a) i. El saldo insoluto en el tercer período es (P  2a) y el interés por pagar será (P  2a)
+i, y así sucesivamente, de tal forma que se tiene la siguiente sucesión:
+
+
+
+Pi P
+a i P
+a i P
+a i
+,(
+) ,(
+2 ) ,(
+3 ) ,…
+La sucesión anterior es una sucesión aritmética con diferencia común (ai ). Por
+lo tanto, es posible calcular el valor del n-ésimo término de la sucesión mediante la
+ecuación (4.1), el cual representa el interés generado en el n-ésimo período:
+=
++
+−
+−
+=
+−
+−
+I
+Pi
+n
+ai
+Pi
+ai n
+(
+1)(
+)
+(
+1)
+n
+Al sumar los n términos de la sucesión se obtiene el interés total, I, en n períodos.
+La suma se obtiene mediante la ecuación (4.2):
+[
+]
+=
+=
++
+−
+−
+S
+I
+n Pi
+Pi
+ai n
+(
+1)
+n
+Simplificando:
+[
+]
+=
+−
+−
+I
+n i
+P
+a n
+2 2
+(
+1)
+(8.2) ■
+Ejemplo 8.3
+Utilice la ecuación (8.2) para calcular el interés total y el abono mensual constante
+del ejemplo 8.2.
+Solución
+P  $12 000
+a  $2000
+n  6 meses
+i
+3% mensual
+Matemáticas financieras

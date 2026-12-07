@@ -1,0 +1,49 @@
+64 Administración de proyectos
+Considerando el uso de una metodología de desarrollo de software complementada con otras
+metodologías para el diseño centrado en el usuario de páginas Web, el ciclo de vida del proyecto
+será el de espiral (Boehm)4. Éste es un modelo de proceso de software evolutivo que acompaña la
+naturaleza interactiva de construcción de prototipos con los aspectos controlados y sistemáticos
+del modelo de cascada. Se escogió como modelo para este proyecto por dos razones:
+“Los sitios Web no son estáticos, de esfuerzos de una sola vez, sino que requieren actualización constante y atención delicada, sobre todo si como editores de una revista se necesita una
+publicación periódica”.5 Esto implica que constantemente se tengan que añadir páginas y mover
+la información analizando y probando su capacidad de uso para crear una página acorde con las
+necesidades de los usuarios. En segundo lugar, porque hacer una página Web es un proceso que
+debe iniciar con una información básica, capaz de ser probada y juzgada por clientes, usuarios y
+asesores, para seguir añadiendo los demás elementos que la conformarán. El ciclo en espiral se
+divide en un número de actividades estructurales llamadas regiones de tareas2, las cuales son:
+Comunicación con el cliente. Tareas requeridas para establecer comunicación entre el desarrollador y el cliente. Los procesos de la etapa 2 (preparación preliminar) pertenecen a
+esta área.
+Planifi cación. Tareas para defi nir recursos, tiempo y otras informaciones relacionadas. Los
+procesos de la etapa 1 corresponden a esta área.
+Análisis de riesgos. Tareas necesarias para evaluar riesgos técnicos y de gestión. La administración de riesgos (proceso 1.6) pertenece a esta área.
+Ingeniería. Tareas para construir una o más representaciones de la aplicación. El análisis
+(proceso 3) y el diseño (proceso 4) forman parte de esta área.
+Construcción y adaptación. Tareas requeridas para construir, probar, instalar y proporcionar
+soporte al usuario. El diseño de pruebas (4.7) y la implementación pertenecen a esta área.
+Evaluación del cliente. Tareas necesarias para obtener la reacción del cliente según la
+evaluación de las representaciones del software creadas durante las etapas anteriores. Las
+pruebas pertenecen a está área, dando por resultado los cambios, implementaciones o aportaciones necesarios para el prototipo actual.
+•
+•
+•
+•
+•
+•
+2) Realice una búsqueda en fuentes secundarias (libros, revistas, Internet) de los tipos
+de proyectos más comunes y métodos de trabajo más importantes relacionados
+con su profesión. Complete una matriz como la del ejemplo que se muestra a continuación.
+Método de trabajo
+Investigación
+de mercados
+cualitativa
+Investigación
+de mercados
+cuantitativa
+Tipo de proyecto
+Lanzamiento de producto
+x
+x
+Determinación de hábitos de consumo de un segmento
+x
+4 Roger S. Pressman, Ingeniería de software, McGraw-Hill, México, 1997 (actualizar versión).
+5 Darrell Sano, Designing large scale web sites, Wiley Computer Publishing, USA, p. 31.

@@ -1,0 +1,120 @@
+parte al vendedor del bono y en parte al comprador. Por lo tanto, el precio neto, PN, que
+pagará el comprador será la suma del precio de mercado más el interés acumulado.
+Si por 184 días transcurridos se reciben $65 de interés, entonces por 126 días transcurridos del 11 de marzo al 15 de julio del 2015 el interés acumulado será:
+(65)(126)
+$44.51
+El precio neto por pagar por el bono es:
+=
++
+=
++
+=
+PN
+PM
+44.51
+$934.68
+44.51
+$979.19
+■
+Ejemplo 10.14
+Resuelva el ejemplo 10.12 utilizando el método exponencial.
+Solución
+Para calcular el precio de mercado, o precio limpio, mediante el método exponencial,
+se utiliza el interés compuesto con períodos de capitalización fraccionarios. Consulte
+la sección 5.2.
+Entre el 15 de julio del 2015, fecha de compra del bono, y el 11 de marzo del 2020,
+fecha de vencimiento, hay 9 semestres y 58 días, es decir, 9.31694 semestres, considerando que un semestre consta de 183 días. Por lo tanto, tomando como fecha focal el
+15 de julio del 2015, el precio de mercado será:
+−
+⎡
+⎤
+0.15
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+0.31694
+=
++
+⎛
+9.31694
+−
+−
+0.15
+$915
+PM
+1000 1
+0.15
++
+⎛
+⎞
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+⎠
+⎟⎟
+=
+■
+0.15
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+Ejemplo 10.15
+El 15 de enero del 2016 un inversionista adquiere un bono con fecha de redención
+20 de diciembre del 2017. Su valor nominal es de $500 y será redimido a 113. ¿Qué precio neto debe pagar el inversionista por el bono si la tasa del cupón es del 15% anual
+y los intereses se pagan cada trimestre? Suponga una tasa de rendimiento del 11.22%
+anual capitalizable cada trimestre.
+Solución
+El interés del cupón es:
+I
+(500)
+0.15
+(1)
+$18.75
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+El diagrama de tiempo es:
+18.75
+565.00
+18.75
+18.75
+18.75
+18.75
+18.75
+18.75
+18.75
+18.75
+20 dic.
+20 marzo
+20 junio
+20 sept.
+20 dic.
+20 marzo
+20 junio
+20 sept.
+20 dic.
+15 enero del 2016
+Fecha de compra del bono
+Matemáticas financieras

@@ -1,0 +1,44 @@
+2. Utilice la ecuación (6.8) para obtener el tiempo equivalente del,
+a) ejercicio 28 del conjunto de ejercicios 6.4 y
+b) ejercicio 32 del conjunto de ejercicios 6.4.
+Compare los resultados obtenidos.
+Aunque no son muy comunes, existen situaciones donde se plantean
+ecuaciones de valor a interés simple. Para plantear una ecuación de valor
+a interés simple, se utiliza la fórmula del monto simple, en lugar de la
+fórmula del monto compuesto.
+En los problemas de ecuaciones de valor a interés simple es necesario
+que las partes involucradas fijen de común acuerdo la fecha focal, ya que
+en este caso, el resultado varía al tomar una fecha focal u otra.
+3. El señor Gómez solicitó un préstamo por $19 000 a 7 meses de plazo y una
+tasa de interés simple del 28%. Si realiza un pago de $8000 a los 3 meses,
+¿cuánto deberá pagar al final de los 7 meses? Utilice como fecha focal,
+a) el final del mes siete y
+b) el momento actual.
+4. El señor Chávez compra una estufa a crédito, cuyo precio de contado es de
+$6730, bajo las siguientes condiciones: sin enganche, 3 meses para pagar
+dando abonos mensuales iguales y una tasa de interés simple del 38%.
+Calcule el valor del abono mensual utilizando como fecha focal el mes
+dos, así como el interés que se paga por el financiamiento.
+5. Una empresa tiene 3 deudas con un mismo proveedor, cuyos valores y
+fechas de vencimiento son las siguientes: $45 300 para pagar dentro de
+45 días; $93 600 para pagar dentro de 60 días, y $107 300 para pagar dentro
+de 90 días. La empresa desea reemplazar estas deudas por una sola, con
+vencimiento al cabo de 120 días. Calcule el valor de la deuda si se aplica
+una tasa de interés simple del 23.2% anual y se utiliza el momento actual
+como fecha focal.
+6. Fátima compra un automóvil en $214 370 y lo va a pagar de la siguiente
+manera: enganche del 15% y dos pagos al final del quinto y del décimo
+mes. Si la tasa de interés simple que se cobra es del 1.58% mensual, calcule el valor de los pagos sabiendo que el segundo pago será el doble del
+primero. Coloque la fecha focal en el mes 10.
+7. La señorita Ruiz tiene las siguientes deudas con un mismo acreedor.
+r BQBHBSEFOUSPEFNFTFTZ
+r BQBHBSEFOUSPEFNFTFT
+Se desea sustituir estos documentos por un único pagaré cuyo valor de
+vencimiento sea igual a la suma de los valores de vencimiento de los pagarés originales. Encuentre la fecha de vencimiento del nuevo pagaré si la
+tasa de interés es del 2.2% mensual y se fija la fecha focal en el momento
+actual.
+8. En una tienda especializada en artículos para bebés se vende una cuna en
+$4800, de contado. A crédito, se vende mediante 2 pagos bimestrales de
+$2789.77 cada uno. ¿Qué tasa de interés simple anual se cobra en el plan a
+crédito? Utilice como fecha focal el día de la compra.
+Matemáticas financieras

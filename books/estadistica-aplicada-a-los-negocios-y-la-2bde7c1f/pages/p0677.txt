@@ -1,0 +1,81 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+teos se registraron en la tabla 17-1. Los siguientes son los cálculos de la ji cuadrada. (Observe una vez más que las frecuencias esperadas son las mismas para
+cada celda.)
+Columna 1: Determine las diferencias entre cada fo y fe. Es decir, fo  fe. La suma
+de estas diferencias es cero.
+Columna 2: Eleve al cuadrado la diferencia entre cada frecuencia observada y
+esperada, es decir (fo  fe)2.
+Columna 3: Divida el resultado de cada observación entre la frecuencia espera-
+(fo  fe)2fe.
+da. Es decir
+Finalmente, sume estos valores.
+El resultado es el valor de 2, que es 2.20.
+Plato
+favorito
+(fo  fe)2fe
+(fo  fe)2
+(fo  fe)
+fe
+fo
+Pollo
+0.133
+Pescado
+6
+1.200
+Carne
+0.833
+Pasta
+1
+0.033
+Total
+2.200
+La 2 calculada de 2.20 no está en la región de rechazo, es menor que el valor crítico de 7.815. Por lo tanto, la decisión es no rechazar la hipótesis nula. Se concluye que las diferencias entre las frecuencias observada y esperada podrían
+deberse al azar. Esto significa que no hay preferencia entre los cuatro platillos.
+Se puede emplear software para calcular el valor de ji cuadrada. A continuación se presenta la
+captura de pantalla de MegaStat. Los pasos se muestran en la sección Comandos de software, al final del capítulo. El valor calculado de ji cuadrada es 2.20, el mismo valor que se obtuvo en los cálculos anteriores. También observe que el valor p es .5319, mucho mayor que .05.
+Prueba de bondad de ajuste
+% de ji
+Observado
+Esperado
+O  E
+(O  E)2/E
+cuadrada
+30.000
+2.000
+0.133
+6.06
+30.000
+6.000
+1.200
+54.55
+30.000
+5.000
+0.833
+37.88
+30.000
+1.000
+0.033
+1.52
+120.000
+0.000
+2.200
+100.00
+2.20
+ji
+cuadrada
+gl
+.5319
+valor p
+La distribución ji cuadrada, que se utiliza como el estadístico de prueba en este capítulo,
+tiene las características siguientes.
+1.
+Los valores de ji cuadrada nunca son negativos. Esta característica se debe a que la
+diferencia entre fo y fe se eleva al cuadrado, es decir (fo  fe)2.
+2.
+Existe una familia de distribuciones de ji cuadrada. Hay una distribución de ji cuadrada para 1 grado de libertad, otra para 2, otra para 3 grados de libertad, etc. En este tipo
+de problema, el número de grados de libertad se determina mediante k  1, donde k es
+el número de categorías. Por lo tanto, la forma de la distribución ji cuadrada no depende
+del tamaño de la muestra, sino del número de categorías. Por ejemplo, si clasifica a 200
+OA2 Enumerar y explicar
+las características de la
+distribución ji cuadrada.

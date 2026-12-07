@@ -1,0 +1,104 @@
+5. loga(6xyz3)4
+6.
+m
+n
+p
+q
+logb
+7.
+p u
+log
+8.
+x
+y
+log
+9.
+(
+)
+x
+yz
+log
+10.
+−
++
+x
+x
+x
+log
+(
+5)
+b
+&TDSJCBDBEBVOBEFMBTTJHVJFOUFTFYQSFTJPOFTDPNPVOTPMPMPHBSJUNP
+11.
++
+−
+z
+x
+y
+3log
+4 log
+7log
+a
+a
+a
+12.
++
+−
+−
+z
+x
+y
+w
+log
+3 log
+5log
+log
+13.
+
+a b
+a
+b
+log
+3log
+c
+c
+14.
+−
++
+−
+log
+log
+log
+log
+15.
+−
++
+t
+t
+2 log 5
+4 log (2
+3)
+b
+b
+16. Demuestre el tercer teorema de los logaritmos.
+17. Demuestre el quinto teorema de los logaritmos.
+18. Demuestre que
+= −
+N
+N
+log
+log
+b
+b
+, en donde b y N son números reales
+positivos, con b  1.
+19. Sabiendo que log10 2  0.30103 y log10 5  0.69897, encuentre log10 20.
+20. Sabiendo que log2 5  2.3219281, encuentre log2 50.
+1.4 Sistemas de logaritmos
+Debido a que cualquier número positivo, excepto el 1, puede ser usado como base de
+un sistema de logaritmos, el número de tales sistemas es infinito. Sin embargo, los sistemas logarítmicos más utilizados, tanto en matemática pura como en aplicaciones,
+son el sistema de logaritmos naturales y el sistema de logaritmos decimales.
+Sistema de logaritmos decimales
+Este sistema, llamado también sistema de logaritmos comunes o de Briggs (en honor
+del matemático inglés Henry Briggs), emplea el número 10 como base. Por lo tanto,
+Preliminares

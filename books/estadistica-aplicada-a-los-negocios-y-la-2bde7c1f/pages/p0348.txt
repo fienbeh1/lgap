@@ -1,0 +1,59 @@
+Ejercicios del capítulo
+Resumen del capítulo
+I. Un estimador puntual es un solo valor (estadístico) para estimar un valor de la población (parámetro).
+II. Un intervalo de confianza es un conjunto de valores entre los cuales se espera que ocurra el parámetro de la población.
+A. Los factores que determinan la magnitud de un intervalo de confianza de una media son:
+1. El número de observaciones en la muestra, n.
+2. La variabilidad en la población, normalmente calculada por la desviación estándar de la
+muestra, s.
+3. El nivel de confianza.
+a) Para determinar los límites de confianza cuando se conoce la desviación estándar de la
+1n
+población se utiliza la distribución z. La fórmula es:
+X  z 
+(9-1)
+b) Para determinar los límites de confianza cuando no se conoce la desviación estándar
+1n
+de la población se utiliza la distribución t. La fórmula es:
+X  t s
+(9-2)
+III. Las principales características de la distribución t son:
+A. Es una distribución continua.
+B. Tiene forma de campana y es simétrica.
+C. Es plana, o más amplia, que la distribución normal estándar.
+D. Existe una familia de distribuciones t, según el número de grados de libertad.
+IV. Una proporción es una razón, fracción o porcentaje que indica la parte de la muestra o población
+que posee una característica particular.
+A. Una proporción muestral se determina por medio de X, el número de éxitos, dividido entre n, el
+número de observaciones.
+B. Se construyó un intervalo de confianza de una proporción muestral con la siguiente fórmula:
+p  z C
+p(1  p)
+(9-4)
+n
+V. Es posible determinar un tamaño apropiado de muestra para calcular tanto medias como proporciones.
+A. Hay tres factores que determinan el tamaño de una muestra cuando desea calcular la media.
+1. El margen de error máximo, E.
+2. El nivel de confianza deseado.
+3. La variación en la población.
+4. La fórmula para determinar el tamaño muestral de la media es:
+E b
+n  az
+(9-5)
+B. Hay tres factores que determinan el tamaño de una muestra cuando desea calcular una proporción.
+1. El margen de error, E.
+2. El nivel de confianza deseado.
+3. Un valor de  para calcular la variación en la población.
+4. La fórmula para determinar el tamaño muestral de una proporción es:
+n  (1  )a z
+Eb
+(9-6)
+VI. En el caso de una población finita, el error estándar se ajusta con el factor
+.
+C
+N  n
+N  1
+Ejercicios del capítulo
+31. Una muestra aleatoria de 85 líderes de grupo, supervisores y personal similar de General Motors
+reveló que, en promedio, pasan 6.5 años en su trabajo antes de ascender. La desviación estándar
+de la muestra fue de 1.7 años. Construya el intervalo de confianza de 95 por ciento.

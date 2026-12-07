@@ -1,0 +1,98 @@
+Juegos de oligopolio
+es de 9 000 dólares. Treta y Engranaje están de acuerdo
+en cobrar este precio.
+Coludirse para maximizar las utilidades Veamos
+cuáles serían las recompensas para las dos empresas si
+se coludieran para operar como un monopolio y con
+ello obtener las máximas utilidades para el cártel. Los
+cálculos que realizan las dos empresas son los mismos
+que realiza un monopolio. (Si quiere refrescar su memoria sobre dichos cálculos, revise el capítulo 13,
+páginas 304-305.) La única diferencia es que las
+empresas del duopolio deben ponerse de acuerdo
+respecto del monto total de producción que cada
+una debe generar.
+Para mantener el precio de 9 000 dólares por unidad,
+la producción debe ser de 4 000 unidades por semana.
+Por lo tanto, Treta y Engranaje deben ponerse de acuerdo en cuál será el nivel de producción de cada una para
+dar un total de 4 000 unidades por semana. Supongamos
+que convienen en dividirse el mercado a partes iguales,
+así que cada empresa produce 2 000 conmutadores por
+semana. Debido a que las empresas son idénticas, esta
+división es la más probable.
+El costo total promedio (CTP) de producir 2 000
+conmutadores por semana es de 8 000 dólares, de modo
+que las utilidades por unidad son de 1 000 dólares y las
+utilidades económicas totales para cada empresa ascienden
+a 2 millones de dólares (2 000 unidades  1 000 dólares
+por unidad). Estas utilidades económicas para cada empresa se representan con el rectángulo azul en la gráfica
+(a) de la figura 15.5.
+La figura 15.5 muestra el precio y la cantidad que
+maximizan las utilidades de la industria para el duopolio.
+La gráfica (a) muestra la situación de cada empresa y la
+gráfica (b) muestra la situación de la industria como un
+todo. La curva IM es la curva del ingreso marginal de la
+industria. Esta curva de ingreso marginal es semejante
+a la de un monopolio de precio único (capítulo 13, página 302). La curva CMI es la curva de costo marginal
+de la industria cuando cada empresa genera el mismo
+nivel de producción. Dicha curva es resultado de sumar
+las producciones de las dos empresas a cada nivel de
+costo marginal. Como las dos empresas son del mismo
+tamaño, a cada nivel de costo marginal, la producción
+de la industria es el doble de la producción individual de
+cada empresa. Por lo tanto, la curva CMI de la gráfica
+(b) se encuentra dos veces más a la derecha que la curva
+CM de la gráfica (a).
+Hemos descrito uno de los posibles resultados para
+un juego de duopolio: las dos empresas se coluden para
+generar una producción monopólica que maximiza las
+utilidades y dividen esa producción entre sí a partes iguales. Desde el punto de vista de la industria, esta solución
+es idéntica a un monopolio. No es posible distinguir
+entre un monopolio y un duopolio que opera de esta
+manera. Las utilidades económicas obtenidas por un
+monopolio son las utilidades económicas máximas
+que puede obtener el duopolio cuando ambas empresas
+se coluden.
+Para maximizar las utilidades de la industria, las empresas en el duopolio acuerdan limitar la producción a la
+tasa en la cual el costo marginal es igual al ingreso marginal de la industria. Como se muestra en la gráfica (b),
+esa tasa de producción es de 4 000 unidades por semana.
+La curva de demanda muestra que el precio más alto al
+que puede venderse cada uno de los 4 000 conmutadores
+Sin embargo, con un precio superior al costo marginal,
+cada empresa podría tratar de aumentar sus utilidades
+violando el convenio y produciendo más que la cantidad
+acordada. Veamos qué ocurre si una de las empresas engaña a la otra de esta manera.
+FIGURA 15.5
+Colusión para obtener utilidades de monopolio
+En la gráfica (b), la curva del costo marginal
+de la industria, CMI es la suma horizontal de
+las curvas de costo marginal de las dos empresas, CM en la gráfica (a). La curva de
+ingreso marginal de la industria es IM. Para
+maximizar las utilidades, las empresas producen 4 000 unidades por semana (la cantidad a la que el ingreso marginal es igual
+al costo marginal) y venden esa producción
+a 9 000 dólares por unidad. Cada empresa
+produce 2 000 unidades por semana.
+El costo total promedio es de 8 000 dólares
+por unidad, así que cada empresa obtiene
+utilidades económicas de 2 millones de dólares (el rectángulo azul), es decir, 2 000 unidades multiplicadas por los 1 000 dólares
+de utilidad por unidad.
+(miles de dólares por unidad)
+(miles de dólares por unidad)
+Precio y costo
+Precio y costo
+CTP
+CM
+La colusión
+logra resultados
+de monopolio
+CMI
+Utilidades
+económicas
+D
+IM
+Cantidad (miles de
+conmutadores por semana)
+Cantidad (miles de
+conmutadores por semana)
+(a) Empresa individual
+(b) Industria
+animación

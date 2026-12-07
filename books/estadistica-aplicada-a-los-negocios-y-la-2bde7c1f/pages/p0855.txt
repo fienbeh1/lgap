@@ -1,0 +1,173 @@
+29.
+a) La ecuación de regresión es
+Predictor
+Coef StDev t-ratio
+p
+Constant
+784.2 316.8
+2.48 0.020
+Service
+9.021 3.106
+2.90 0.007
+Gender
+224.41 87.35
+2.57 0.016
+Ventas (000)  1.02  0.0829 Infomerciales
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+1.0188
+0.3105
+3.28
+0.006
+Informericals
+0.08291
+0.01680
+4.94
+0.000
+Analysis of Variance
+SOURCE
+DF
+SS
+MS
+F
+p
+Regression
+998779 499389 9.19 0.001
+Error
+27 1466703
+54322
+Total
+29 2465481
+Analysis of Variance
+Source
+DF
+SS
+MS
+F
+P
+Regression
+2.3214
+2.3214
+24.36
+0.000
+Residual Error
+1.2386
+0.0953
+Total
+3.5600
+Un hombre gana $224 más al mes que una mujer. La diferencia
+entre empleos técnicos y administrativos no es relevante.
+27.
+a)
+ 29.913  5.324X1  1.449X2
+b)
+EPS es (t   3.26, valor p  0.005). Producción no es (t 
+0.81, valor p  0.431).
+c)
+Un aumento de 1 en EPS genera una disminución de 5.324 en
+P/E.
+d)
+El número 2 de acciones está devaluada.
+e)
+La siguiente es una gráfica residual. No parece seguir la
+distribución normal.
+La prueba global demuestra que hay una relación entre ventas y
+el número de informerciales.
+b)
+Yˆ
+Histograma de RESI1
+3.0
+2.5
+2.0
+Frecuencia
+1.5
+1.0
+0.5
+0.0
+−0.4
+−0.2
+0.0
+0.2
+0.4
+RESI1
+Los residuos parecen seguir la distribución normal.
+31.
+a) La ecuación de regresión es
+Precio en la subasta  118 929  1.63 Préstamo  2.1 Pago
+mensual  50 Pagos realizados
+Analysis of Variance
+Source
+DF
+SS
+MS
+F
+P
+Regression
+5966725061
+1988908354
+39.83
+0.000
+Residual
+Error
+798944439
+49934027
+Total
+6765669500
+f)
+No parece haber problema con la gráfica de los residuos contra
+los valores ajustados.
+La F calculada es 39.83. Es mucho mayor que el valor crítico
+3.24. Asimismo, el valor p es muy pequeño. Por lo tanto, la
+hipótesis nula que todos los coeficientes de regresión son cero
+se puede rechazar. Al menos uno de los coeficientes de
+regresión múltiples es diferente a cero.
+b)
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+118929
+19734
+6.03
+0.000
+Loan
+1.6268
+0.1809
+8.99
+0.000
+Monthly
+Payment
+2.06
+14.95
+0.14
+0.892
+Payments
+Made
+50.3
+134.9
+0.37
+0.714
+La hipótesis nula es que el coeficiente es cero en la prueba
+individual. Se debería rechazar si t es menor que 2.120 o
+mayor que 2.120. En este caso, el valor t de la variable
+préstamo es mayor que el valor crítico. Por lo tanto, no se debe
+eliminar. Sin embargo, las variables pago mensual y pagos
+realizados es probable que se eliminen.
+c)
+La ecuación de regresión revisada es: Precio en la subasta 
+119 893  1.67 Préstamo
+g) La correlación entre producción y EPS no es un problema. No
+hay problema con la multicolinealidad.
+PE
+EPS
+EPS
+0.602
+Producción
+.054
+.162

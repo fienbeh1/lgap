@@ -1,0 +1,162 @@
+Solución
+Fin de año
+Depreciación anual
+Depreciación
+Valor en libros
+acumulada
+60 000.00 dlls
+(0.35) (60 000.00) = 21 000.00 dlls
+21 000.00 dlls
+39 000.00 dlls
+(0.35) (39 000.00) = 13 650.00 dlls
+34 650.00 dlls
+25 350.00 dls
+(0.35) (25 350.00) = 8872.50 dlls
+43 522.50 dlls
+16 477.50 dlls
+(0.35) (16 477.50) = 5767.13 dlls
+49 289.63 dlls
+10 710.37 dlls
+(0.35) (10 710.37) = 3748.63 dlls
+53 038.26 dlls
+6961.74 dlls
+El valor de desecho del aparato es de 6961.74 dólares.
+■
+Utilizando el ejemplo anterior como modelo, es posible deducir una fórmula general
+que proporcione el valor de salvamento de un activo que se deprecia a una cierta tasa
+anual mediante el método del porcentaje fijo.
+Sea C el costo inicial de un bien, S su valor de salvamento, n el número de años de
+vida útil y d la tasa de depreciación expresada en forma decimal. Al finalizar el primer
+año, la depreciación sufrida por el activo es:
+D
+Cd
+y su valor en libros será:
+(
+)
+=
+−
+=
+−
+=
+−
+V
+C
+D
+C
+Cd
+C
+d
+Al término del segundo año, el activo se deprecia en:
+(
+)
+=
+=
+−
+D
+V d
+C
+d d
+y su valor en libros al finalizar el segundo año será:
+(
+)
+=
+−
+=
+−
+−
+−
+V
+V
+D
+C
+d
+C
+d d
+(1
+)
+(
+)(
+)
+(
+)
+=
+−
+−
+=
+−
+V
+C
+d
+d
+C
+d
+Al término del tercer año, el activo se deprecia en:
+(
+)
+=
+=
+−
+D
+V d
+C
+d
+d
+y su valor en libros al finalizar el tercer año será:
+(
+)
+(
+)
+=
+−
+=
+−
+−
+−
+V
+V
+D
+C
+d
+C
+d
+d
+(
+) (
+)
+(
+)
+=
+−
+−
+=
+−
+V
+C
+d
+d
+C
+d
+Continuando con el proceso se tiene que el valor en libros al final del m-ésimo año
+viene dado por:
+m
+(11.7)
+(
+)
+=
+−
+V
+C
+d
+m
+En el último año el valor en libros es exactamente igual al valor de desecho; por lo
+tanto:
+(
+)
+=
+−
+S
+C
+d
+n
+(11.8)
+Matemáticas financieras

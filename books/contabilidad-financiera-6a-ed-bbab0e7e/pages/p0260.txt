@@ -1,0 +1,58 @@
+Efectivo en bancos (cuentas de cheques): registro contable
+Cálculo para reponer el fondo de caja chica
+Monto de caja chica
+$5 000
+Pagos realizados al 14 de octubre:
+Gastos de paquetería
+$1 200
+Fletes sobre compras
+Periódicos y revistas
+Papelería
+Total de pagos
+2 600
+Efectivo que debería estar disponible
+2 400
+Efectivo disponible real
+1 950
+Gastos sin comprobante
+Asiento para reponer fondo de caja chica:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 14, 2014
+Gastos de paquetería
+$1 200
+Fletes sobre compras
+Periódicos y revistas
+Papelería
+Gastos varios
+Bancos
+$3 050
+Asiento para incrementar el fondo de caja chica:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 17, 2014
+Caja chica
+$1 000
+Bancos
+$1 000
+Efectivo en bancos (cuentas de cheques):
+registro contable
+Cuando una empresa abre una cuenta de cheques, el banco le pide que llene una tarjeta de fi rmas en
+la que aparezcan las de todas las personas autorizadas para fi rmar o girar cheques de la empresa. Esta
+tarjeta la guarda el banco en sus archivos para que, si existe alguna duda sobre la fi rma en un cheque, el
+cajero pueda compararla con la registrada en la tarjeta y así asegurarse de que ha fi rmado una persona
+autorizada por la compañía.
+Una vez abierta la cuenta, el banco entrega cheques numerados con el nombre de la empresa, su
+dirección y el número de cuenta. Cada mes, la compañía debe recibir un estado de cuenta enviado por
+el banco. El estado de cuenta muestra los saldos de efectivo (inicial y fi nal), los depósitos, los cobros
+efectuados por el banco a nombre de la compañía, los cheques pagados, las deducciones correspondientes a honorarios por servicios y otros cargos, así como los cheques de clientes que fueron depositados
+pero que no pudo cobrar el banco. Todas las adiciones y deducciones al estado de cuenta del banco, que
+no corresponden a depósitos realizados o cheques pagaderos durante el mes, se identifi can mediante
+una letra clave. En el estado del banco debe aparecer una explicación del signifi cado de cada una de
+estas letras.
+Los comprobantes de depósito se preparan por duplicado: un ejemplar se queda en los registros del
+banco y otro se conserva en los registros de la compañía, cuyo objetivo es contar con un historial de

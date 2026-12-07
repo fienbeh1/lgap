@@ -1,0 +1,85 @@
+Ejemplo 6.12
+El 10 de marzo del 2015, el señor Aldo prestó al señor Cruz $75 000, cobrándole una
+tasa de interés del 28.44% con capitalización diaria. El señor Cruz firmó un pagaré
+con vencimiento al 10 de septiembre del 2015. El 18 de julio del 2015 el señor Aldo
+descontó el documento en un banco. ¿Cuánto dinero recibió el señor Aldo por el
+pagaré…
+a) si se descontó con una tasa de descuento del 25.18% anual?
+b) si se descontó con una tasa de interés del 25.18% capitalizable cada día?
+Utilice el año comercial.
+Solución
+Para resolver el problema es necesario, en primer lugar, calcular el monto de la deuda
+o valor de vencimiento del pagaré, ya que el descuento se efectúa sobre dicho valor.
+=
++
+⎛
+F
+75 000 1
+0.2844
+$86 729.21
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+Observe que la tasa de interés se divide entre 360 para convertirla en tasa de interés diaria, ya que se pide el uso del año comercial.
+a) Al utilizar una tasa de descuento, se sobreentiende que el descuento es del tipo
+de descuento bancario; por lo tanto, se utiliza la ecuación (5.6) para obtener el
+valor efectivo:
+⎠
+⎟⎟
+⎡
+⎤
+VE
+86 729.21 1
+0.2518
+(54)
+$83 453.45
+=
+−
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+b) En este caso se trata de descuento racional, por tal motivo el valor efectivo es
+el valor presente del documento.
+VP
+86 729.21
+$83 515.64
+=
+=
+■
+0.2518
+⎞
++
+⎛
+⎝⎜
+⎠⎟
+Ejemplo 6.13
+¿A qué tasa de interés compuesto se deben depositar $17 500 para disponer de $20 000
+en un plazo de 15 meses? Considere que los intereses se capitalizan cada quincena.
+Solución
+La solución se obtiene despejando i de la ecuación (6.2), lo cual puede hacerse de dos
+formas distintas.
+Solución 1
+=
++
+F
+P
+i
+(1
+)n
+=
++
+F
+P
+i
+(1
+)n
+Interés compuesto e inflación

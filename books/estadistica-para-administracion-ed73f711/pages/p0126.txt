@@ -1,0 +1,42 @@
+Capítulo 2 Estadística descriptiva Parte 2
+n
+5∑(
+)
+x
+X
+i
+i
+48.10
+2.31
+s
+n
+Con el resultado de la desviación estándar pueden hacerse dos observaciones:
+1. Las unidades en que está dada la desviación estándar son las mismas que la de los datos y la
+media aritmética.
+2. Si la distribución de estos datos es normal y simétrica, entonces 68% de las observaciones debe
+quedar comprendida entre [X 2 s] y [X 1 s]; es decir, entre 4.39 y 9.01. Desafortunadamente,
+la desviación estándar es una medida de dispersión absoluta, es decir, no indica qué tan grande
+o qué tan pequeña es la dispersión de los datos con respecto a la media aritmética, por lo que
+el analista deberá recurrir a una medida de dispersión relativa que le permita llegar a una conclusión. Una de estas medidas de dispersión relativa es el coeficiente de variación, el cual se
+estudiará en la siguiente sección.
+En la figura 2.15 se muestran las columnas que son necesarias para calcular el valor de la varianza
+y el de la desviación estándar.
+EJEMPLO 39
+F
+Figura 2.15
+k
+5∑
+(
+)
+( )
+f
+x
+X
+i
+i
+i
+s
+n
+701.85
+s 5
+s 5 5.2

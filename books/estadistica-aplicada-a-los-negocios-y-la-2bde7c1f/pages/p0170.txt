@@ -1,0 +1,37 @@
+5.1 Introducción
+5.1 Introducción
+Los capítulos 2, 3 y 4 se enfocan en la estadística descriptiva. En el capítulo 2 se organizaron
+las ganancias de 180 vehículos que vendió el Applewood Auto Group en una distribución de
+frecuencias, que muestra las ganancias más baja y más alta y el punto donde se presenta la
+concentración de datos. En el capítulo 3, mediante medidas numéricas de ubicación y dispersión, se definió una ganancia típica y se examinó la variación de la ganancia derivada de una
+venta. Se describió la variación de las ganancias con medidas de dispersión como el rango y
+la desviación estándar. En el capítulo 4 se diseñaron diagramas y gráficas, tales como el diagrama de dispersión, con el fin de presentar los datos de manera gráfica.
+A la estadística descriptiva le concierne el resumen de datos recogidos de eventos pasados. Ahora se presenta la segunda faceta de la estadística, a saber, el cálculo de la probabilidad de que algo ocurra en el futuro. Esta faceta de la estadística recibe el nombre de inferencia estadística o estadística inferencial.
+Quien toma decisiones, pocas veces cuenta con la información completa para hacerlo.
+Por ejemplo:
+• Toys and Things, un fabricante de juguetes y
+rompecabezas, creó un nuevo juego basado en
+una trivia deportiva. Pretende saber si los fanáticos del deporte comprarán el juego. Slam
+Dunk y Home Run son dos de los nombres que
+se consideran. Una forma de reducir al mínimo
+el riesgo de tomar una decisión incorrecta consiste en contratar a una empresa de investigación de mercado para que tome una muestra
+de, por ejemplo, 2 000 consumidores de la población y pregunte a cada entrevistado su opinión del nuevo juego y los nombres que propone. De acuerdo con los resultados de la muestra, la compañía calculará la proporción
+de la población que comprará el juego.
+• El departamento de control de calidad de la fundidora Bethlehem Steel debe asegurar a
+la administración que el cable de un cuarto de pulgada que se fabrica tiene una fuerza de
+tensión aceptable. Es obvio que no se prueba la fuerza de tensión de todo el cable que se
+fabrica, ya que la prueba requiere que el cable se tense hasta que se rompa, es decir, lo
+destruye. De modo que se selecciona una muestra de 10 piezas y se prueban. A partir de
+los resultados del estudio, todo el cable que se fabrica se califica de aceptable o inaceptable.
+• Otras preguntas que implican incertidumbre son: ¿debe suspenderse de inmediato la telenovela Days of Our Lives? ¿Será redituable un nuevo cereal con sabor a menta si se
+comercializa? ¿Charles Linden será elegido auditor del condado en Batavia County?
+La inferencia estadística se relaciona con las conclusiones relacionadas con una población sobre la base de una muestra que se toma de ella. (Las poblaciones de los ejemplos anteriores son: todos los consumidores aficionados a las trivias deportivas; todos los cables de
+acero de un cuarto de pulgada; todos los televidentes que ven telenovelas; toda la gente que
+compra cereal para el desayuno, etcétera.)
+Dada la incertidumbre existente en la toma de decisiones, es importante que se evalúen
+científicamente todos los riesgos implicados. La teoría de la probabilidad, a menudo conocida como la ciencia de la incertidumbre, resulta útil para hacer esta evaluación. Su aplicación
+permite a quien toma decisiones y posee información limitada analizar los riesgos y reducir al
+mínimo el riesgo que existe, por ejemplo, al lanzar al mercado un nuevo producto o aceptar un
+envío que quizá contenga partes defectuosas.
+Puesto que los conceptos de la probabilidad son importantes en el campo de la inferencia estadística (tema que se analiza en el capítulo 8), en este capítulo se introduce el lenguaje
+básico de la probabilidad, que incluye términos como experimento, evento, probabilidad subjetiva y reglas de la adición y de la multiplicación.

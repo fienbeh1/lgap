@@ -1,0 +1,28 @@
+Costo estándar, por metro
+7.50
+Variación desfavorable del uso de los materiales
+$ 37 500
+Como el margen para desperdicio en los pañuelos 105 se basa en los costos de conversión, así
+como en los materiales perdidos, es teóricamente incorrecto tratar todo el margen para
+desperdicio como si fuera una reducción de la variación desfavorable del uso de los materiales.
+Una alternativa posible es la de asignar el crédito de margen de desperdicio entre la variación
+en el uso de los materiales, la variación en la eficiencia en el trabajo y la variación en el
+presupuesto de costos indirectos de fabricación. Un método menos complicado es el de
+considerar el margen por desperdicio como una variación separada (crédito) y dar cuenta del
+mismo junto con otras variaciones en los informes administrativos internos.
+La variación del uso de los materiales puede deberse a distintos factores, entre los que se
+cuentan la compra de materiales de inferior calidad, deficiencias de la inspección, deficiencia
+de la mano de obra, malas especificaciones de ingeniería, hurtos y máquinas o herramientas
+defectuosas. No puede suponerse automáticamente que la variación del uso de los materiales
+es controlable por un supervisor de departamento, ni tampoco puede suponerse que una
+variación favorable del uso de los materiales es necesariamente ventajosa para la compañía.
+Puede haber una interrelación entre las variaciones. Por ejem- plo, una variación favorable del
+uso de los materiales puede estar relacionada con una variación desfavorable en la eficiencia
+de la mano de obra. Es decir, la mano de obra puede haber conservado los materiales operando
+con mayor cuidado y a un ritmo de producción más lento. El análisis apropiado de las
+variaciones requiere una cuidadosa investigación de las verdaderas causas.
+El Plan Único
+Compañía Maqui
+El caso de la compañía Maqui se presenta para hacer notar las características de procedimiento
+de un sistema de contabilidad de costos estándar que funciona de acuerdo al plan único. En una
+de sus muchas plantas descentralizadas, esta empresa fabrica un solo producto estandarizado

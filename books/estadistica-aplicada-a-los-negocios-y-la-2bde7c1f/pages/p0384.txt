@@ -1,0 +1,60 @@
+10.10 Error tipo II
+Autoevaluación 10-5
+Un informe reciente de la industria de seguros indicó que 40% de las personas implicadas en accidentes de tránsito menores había tenido por lo menos un accidente los pasados cinco años. Un
+grupo de asesoría decidió investigar dicha afirmación, pues creía que la cantidad era muy grande.
+Una muestra de 200 accidentes de tránsito de este año mostró que 74 personas también estuvieron
+involucradas en otro accidente los pasados cinco años. Utilice el nivel de significancia 0.01.
+a)
+¿Se puede emplear z como estadístico de la prueba? Indique la razón.
+b)
+Formule la hipótesis nula y la hipótesis alternativa.
+c)
+Muestre gráficamente la regla de decisión.
+d)
+Calcule el valor z y plantee su decisión respecto de la hipótesis nula.
+e)
+Determine e interprete el valor p.
+Ejercicios
+21. Sean las siguientes hipótesis:
+H0:  
+ .70
+H1:  7 .70
+Una muestra de 100 observaciones reveló que p  0.75. ¿Puede rechazar la hipótesis nula en el
+nivel de significancia de 0.05?
+a) Formule la regla de decisión.
+b) Calcule el valor del estadístico de prueba.
+c) ¿Cuál es su decisión respecto de la hipótesis nula?
+22. Sean las siguientes hipótesis:
+H0:   .40
+H1:   .40
+Una muestra de 120 observaciones reveló que p  0.30. ¿Puede rechazar la hipótesis nula en el
+nivel de significancia de 0.05?
+a) Formule la regla de decisión.
+b) Calcule el valor del estadístico de prueba.
+c) ¿Cuál es su decisión respecto de la hipótesis nula?
+Nota: se recomienda utilizar el procedimiento de los cinco pasos de la prueba de hipótesis y resolver
+los siguientes problemas.
+23. El National Safety Council informó que 52% de los conductores estadounidenses que viajan por
+autopista de cuota es de género masculino. Una muestra de 300 automóviles que viajaron el día
+de ayer por la autopista de Nueva Jersey reveló que a 170 los manejaban hombres. Con un nivel de
+significancia de 0.01, ¿puede concluir que por la autopista de cuota de Nueva Jersey manejaba
+una proporción mayor de hombres que lo indicado por las estadísticas nacionales?
+24. Un artículo reciente de USA Today informó que sólo hay un trabajo disponible por cada tres nuevos graduados de universidad. Las principales razones fueron una sobrepoblación de graduados
+universitarios y una economía débil. Una encuesta de 200 recién graduados reveló que 80 estudiantes tenían trabajo. Con un nivel de significancia de 0.02, ¿puede concluir que una proporción
+mayor de estudiantes de su escuela tienen empleo?
+25. Chicken Delight afirma que 90% de sus pedidos se entrega en 10 minutos desde que se hace el
+pedido. Una muestra de 100 pedidos mostró que 82 se entregaron en el tiempo prometido. Con
+un nivel de significancia de 0.10, ¿puede concluir que menos de 90% de los pedidos se entregó
+en menos de 10 minutos?
+26. Una investigación de la Universidad de Toledo indica que 50% de los estudiantes cambia de área
+de estudios después del primer año. Una muestra aleatoria de 100 estudiantes de la Facultad de
+Administración reveló que 48 habían cambiado de área de estudio después del primer año del programa de estudios. ¿Hubo una reducción significativa en la proporción de estudiantes que cambian
+de área el primer año en este programa? Realice una prueba con un nivel de significancia de 0.05.
+10.10 Error tipo II
+Recuerde que el nivel de significancia, identificado con el símbolo , es la probabilidad de que
+la hipótesis nula se rechace cuando es verdadera. Esto recibe el nombre de error tipo I. Los
+niveles de significancia más comunes son 0.05 y 0.01, y los establece el investigador desde el
+inicio de la prueba.
+OA9 Calcular la
+probabilidad de un error
+tipo II.

@@ -1,0 +1,64 @@
+Emisión de acciones
+Fecha
+Detalle
+Debe
+Haber
+Mayo 17, 2014
+Bancos
+$9 600 000
+Capital social común
+$6 000 000
+Prima en acciones ordinarias
+3 600 000
+Emisión de 600 000 acciones con valor nominal de $16, totalmente pagadas.
+La cuenta capital social común o capital en acciones ordinarias siempre se mantendrá en los registros contables en términos de valor par o establecido . La cuenta prima en acciones ordinarias se presentará como un incremento a la cuenta capital social común en el balance general, lo que representará el
+capital total pagado por los accionistas.
+Es bastante común que una sociedad anónima acepte una solicitud de acciones mediante una entrega a cuenta y el compromiso de pagar el saldo en una fecha específi ca. Cuando la sociedad recibe el
+pedido de un suscriptor (comprador) para adquirir acciones a plazos, esto se conoce como suscripción
+de acciones . Las acciones ordinarias no se emiten sino hasta que se recibe el pago total de la suscripción. El importe adeudado se carga a la cuenta capital social suscrito no pagado y se abona a capital
+en acciones suscritas , que se clasifi can, respectivamente, en cuentas de capital , en el balance general .
+Ejemplo 3
+El 1 de agosto de 2014 se suscribieron 400 000 acciones ordinarias con un valor de mercado de $12 cada
+una; se entregó 60% de la suscripción en efectivo y el resto se pagará en los 30 días siguientes.
+400 000 acciones × $10 valor nominal = $4 000 000
+400 000 acciones × $2 prima = $800 000
+400 000 acciones × $12 valor de la acción = $4 800 000
+Porcentaje pagado 60%
+Monto total pagado $2 880 000
+El asiento de diario es:
+Fecha
+Detalle
+Debe
+Haber
+Agosto 1, 2014
+Bancos
+$2 880 000
+Capital suscrito no pagado
+1 920 000
+Acciones ordinarias suscritas
+$4 000 000
+Prima en acciones ordinarias
+800 000
+Emisión de 400 000 acciones con valor nominal de $12, pagado solo 60%.
+El importe en exceso al valor par ($2 × 400 000 acciones) se registra como prima en acciones ordinarias.
+El 1 de octubre de 2014, los suscriptores pagaron el saldo de la suscripción y se emitieron las acciones. En seguida se muestran los asientos de diario de la operación:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 1, 2014
+Bancos
+$1 920 000
+Capital suscrito no pagado
+$1 920 000
+Se recibe el pago de las acciones suscritas parcialmente pagadas.
+Fecha
+Detalle
+Debe
+Haber
+Octubre 1, 2014
+Acciones ordinarias suscritas
+$4 000 000
+Capital social común
+$4 000 000
+Emisión de certifi cados por 400 000 acciones.

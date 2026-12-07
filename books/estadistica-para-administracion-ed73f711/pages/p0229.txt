@@ -1,0 +1,73 @@
+Distribución de probabilidad de Poisson
+P(x . 3) 5 1 2 0.26503
+P(x . 3) 5 0.73497
+Debido a que el administrador no desea que dicha probabilidad exceda 0.65, este concluye que la
+probabilidad de tener más de tres accidentes en la zona (0.73497) es alta, por lo que deberá reunir
+a las autoridades del CAPCE y analizar con ellos dicha problemática para obtener una solución
+que permita reducir esta probabilidad de accidentes escolares.
+Un estudio de ingreso económico en una zona marginada de la ciudad de Guadalajara, México,
+mostró que el ingreso promedio de la población de esa zona es de 4.2 salarios mínimos por mes.
+El analista en jefe quiere realizar algunas estimaciones de probabilidad para reportarlas en el estudio.
+EJEMPLO 17
+a)	¿Qué probabilidad hay de que al seleccionar un individuo de la muestra, este reciba hasta dos
+salarios mínimos al mes?
+b)	¿Qué probabilidad hay de que al seleccionar un individuo de la muestra, este reciba por lo
+menos cinco salarios mínimos al mes?
+c) ¿Qué probabilidad hay de que reciba exactamente ocho salarios mínimos al mes?
+d)	Desea elaborar un gráfico que muestre el comportamiento de la probabilidad en la muestra.
+Solución
+a)	P(x # 2) 5 P(0) 1 P(1) 1 P(2)
+#
+(
+2)
+4.2
+0!
+4.2
+1!
+4.2
+2!
+4.2
+P x
+e
+e
+e
+4.2
+4.2
+P(x # 2) 5 1 2 0.01500 1 0.06298 1 0.13226
+P(x # 2) 5 0.21024
+Con la distribución de probabilidad acumulada de Poisson en Excel:
+5POISSON(2,4.2,1)
+P(x # 2) 5 0.21024
+b)	P(x $ 5) 5 1 2 [P(0) 1 P(1) 1 P(2) 1 P(3) 1 P(4)]
+#
+(
+2)
+4.2
+0!
+4.2
+1!
+4.2
+2!
+4.2
+P x
+e
+e
+e
+4.2
+4.2
+P(x # 2) 5 0.01500 1 0.06298 1 0.13226
+P(x # 2) 5 0.21024
+Con la distribución de probabilidad acumulada de Poisson en Excel:
+5POISSON(4,4.2,1)
+P(x $ 5) 5 1 2 POISSON(4,4.2,1)
+P(x $ 5) 5 1 2 0.58983
+P(x $ 5) 5 0.41017
+c) P(x 5 8)
+(
+8)
+4.2
+8!
+4.2
+P x
+e
+P(x 5 8) 5 0.03601

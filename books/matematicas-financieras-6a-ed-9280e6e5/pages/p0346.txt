@@ -1,0 +1,14 @@
+Figura 7.12
+Al hacer clic en Aceptar, el resultado se copia en la celda activa, A1. Vea la figura 7.13.
+Este resultado es la tasa de interés por semana. Al multiplicar por 52 se obtiene la
+tasa de interés nominal anual del 79.962048%.
+Figura 7.13
+Otra manera de resolver el problema es la siguiente: en la celda donde se desea
+que se muestre el resultado se escribe TASA y se abre un paréntesis. Al abrir el
+paréntesis aparecen los argumentos (o variables) de la función escogida, como se
+muestra en la figura 7.14.
+Figura 7.14
+Los datos se introducen dentro del paréntesis separándolos mediante comas,
+como se muestra en la figura 7.15
+Figura 7.15
+Anualidades vencidas, anticipadas y diferidas

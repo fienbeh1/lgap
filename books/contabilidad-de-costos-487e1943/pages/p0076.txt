@@ -1,0 +1,30 @@
+4.
+Cafetería para empleados
+5.
+Facilidad de recreo
+6.
+Boletín de la empresa
+Cronometraje
+La función de cronometraje sirve para mantener un registro de las horas trabajadas, de la
+naturaleza de las asignaciones de trabajo y de las unidades producidas. Esta información la
+utiliza el departamento de nóminas para determinar las ganancias de cada empleado, y el
+departamento de contabilidad de costos para cargar los gastos a las cuentas, departamentos y/o
+trabajos.
+La función de cronometraje es parte importante del sistema de control interno de una empresa,
+ya que sirve para garantizar al departamento de nóminas que las horas que se indican en las
+tarjetas del reloj de control han sido realmente trabajadas. También ofrece información al
+departamento de contabilidad de costos en cuanto a las causas del tiempo ocioso o de
+actuaciones inferiores a la norma. Estas razones para la ineficiencia en el trabajo pueden
+entonces incorporarse a informes destinados a la gerencia.
+El estado organizativo de la función de cronometraje difiere entre las distintas empresas. En
+algunas compañías, los encargados de esta función rinden cuentas directamente al gerente de
+producción o al contralor.
+En otras compañías, el cronometraje puede incluirse dentro de la contabilidad de costos. En las
+compañías pequeñas, la función de cronometraje la pueden realizar los mismos trabajadores.
+Los dos documentos principales que están bajo la jurisdicción de la función de cronometraje
+son la tarjeta del reloj marcador de tiempo.
+La tarjeta del reloj es un registro de la asistencia de los empleados. Revela el número de horas
+regulares y de sobre tiempo que han trabajado duran-te la semana. Generalmente, se requiere
+que los trabajadores perforen la tarjeta del reloj al empezar y al terminar su trabajo. Al final de
+la semana, estas tarjetas se envían al departamento de nóminas, donde se computan y utilizan
+como base para calcular el pago bruto de cada empleado por hora La boleta de tiempo indica

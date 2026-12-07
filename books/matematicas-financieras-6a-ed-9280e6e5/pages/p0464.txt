@@ -1,0 +1,105 @@
+El precio que deberá pagar el señor Romo por cada bono es de $924.93. Este precio
+no incluye los intereses del cupón que vence el día de la compraventa, ya que el interés de este cupón pertenece al vendedor del bono.
+La ganancia que obtiene el inversionista por cada bono es de
+Ganancia = $1000 + ($8.33/mes) (60 meses) – $924.93 = $574.87
+■
+Este tipo de bonos, con tasa
+de interés fija, se conocen
+como bonos straight o bullet y
+es el tipo más usual de bono
+que se emite.
+Ejemplo 10.4
+Resuelva el ejemplo anterior si los bonos se redimen a 115.
+Solución
+Ya se mencionó que 115 significa que el valor de redención es 115% de su valor nominal, es decir, se tiene un valor de redención sobre la par.
+El valor de redención de cada bono es:
+F = (1.15) (1000) = $1150
+El interés mensual que se obtiene es el mismo ($8.33 por cada bono), ya que su
+cálculo se basa en el valor nominal.
+El precio de mercado del bono es:
+−
+⎡
+⎤
+0.12
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+PM
+1150 1
+0.12
+8.33
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.12
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+PM
+$1007.49
+■
+Ejemplo 10.5
+Una compañía emite bonos con valor nominal de $100 cada uno, redimibles a la par
+a un plazo de 5 años. La tasa de cupón que ofrece es del 12.8% anual pagadero cada
+trimestre. ¿Qué precio se debe pagar por cada bono si se adquieren un año antes de su
+vencimiento y se desea un rendimiento del 15.6% capitalizable cada mes?
+Solución
+Antes de calcular el interés y el valor de mercado del bono, es necesario obtener la
+tasa equivalente capitalizable trimestralmente de la tasa de rendimiento deseada. Por
+la ecuación (6.4), se tiene que:
+⎠
+⎟⎟
+−
+⎡
+⎤
+=
++
+⎛
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+i
+0.156
+1 4
+15.8037%
+eq
+⎞
+=
+anual capitalizable cada trimestre
+⎝
+⎜⎜
+⎣
+⎦
+El interés trimestral de cada cupón es:
+I
+(100)
+0.128
+(1)
+$3.20
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+Bonos y obligaciones

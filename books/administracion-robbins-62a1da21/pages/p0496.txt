@@ -1,0 +1,98 @@
+Apéndice B 477
+1. Identificar cada actividad significativa que se debe realizar para poder completar un proyecto.
+Figura B–7
+El cumplimiento de cada actividad da como resultado un conjunto de eventos o resultados.
+2. Determinar el orden en el cual se deben completar estos eventos.
+3. Diagramar el flujo de actividades desde el inicio hasta el final, identificar cada actividad y su
+Pasos para el desarrollo de
+una red PERT
+relación con todas las demás actividades. Utilice círculos para indicar eventos y flechas para
+representar a las actividades. Esto da como resultado un diagrama de flujo llamado red PERT.
+4. Calcular el tiempo estimado para completar cada actividad. Esto se lleva a cabo mediante
+la media ponderada que utiliza una estimación optimista del tiempo (to) que tomaría bajo
+condiciones ideales, un estimado probable (tm) del tiempo que normalmente tomaría y un
+estimado pesimista del tiempo (tp) que representa el tiempo que tomaría una actividad bajo
+las peores condiciones posibles. Entonces, la fórmula para calcular el tiempo esperado (te) es
+to + 4tm + tp
+te =
+5. Usar el diagrama de red que contiene los tiempos estimados de cada actividad, determinar
+un calendario de inicio y término de cada actividad y del proyecto completo. Cualquier
+retardo que ocurra a lo largo de la ruta crítica requiere la mayor atención debido a que
+pueden retardar todo el proyecto.
+de un proyecto, identificar posibles cuellos de botella y cambiar los recursos necesarios
+para mantener el proyecto en calendario.
+Para entender cómo construir una red PERT, es necesario conocer cuatro términos.
+Los eventos son puntos terminales que representan la conclusión de actividades importantes. Las actividades representan el tiempo o los recursos necesarios para progresar de
+un evento a otro. El tiempo de holgura es la cantidad de tiempo que se puede retrasar una
+actividad individual sin retrasar todo el proyecto. La ruta crítica es la secuencia de actividades y eventos más larga o que toma más tiempo en una red PERT. Cualquier retraso en la
+terminación de eventos de la ruta crítica retrasaría la terminación del proyecto. En otras
+palabras, las actividades en la ruta crítica tienen un tiempo de holgura igual a cero.
+El desarrollo de una red PERT requiere que un gerente identifique todas las actividades
+clave necesarias para completar un proyecto, clasificarlas en orden de ocurrencia y estimar
+cada terminación de actividad. En la figura B-7 se muestran los pasos de este proceso.
+La mayoría de los proyectos PERT son complicados e incluyen numerosas actividades.
+Tales cálculos complicados se pueden llevar a cabo mediante software PERT especializado.
+Sin embargo, revisemos un ejemplo sencillo. Supongamos que es el superintendente en una
+compañía constructora y se le ha pedido que supervise la construcción de un edificio de
+oficinas. Debido a que en su negocio el tiempo en realidad es dinero, usted debe establecer
+Figura B–8
+Tiempo esperado
+Actividad
+Evento
+Descripción
+(en semanas)
+anterior
+A
+Aprobación del diseño y obtención de los permisos
+Ninguna
+B
+Cavado del estacionamiento subterráneo
+A
+C
+Construcción del marco y revestimientos
+B
+D
+Construcción del piso
+C
+E
+Instalación de las ventanas
+C
+F
+Colocación del techo
+C
+G
+Instalación del cableado interno
+D, E, F
+H
+Instalación del elevador
+G
+I
+Colocación del recubrimiento
+D
+J
+Colocación de puertas y ajuste decorativo interior
+I,H
+K
+Entrega al grupo de administración del edificio
+J
+Eventos y actividades en la
+construcción de un edificio
+de oficinas
+gráfica de carga
+Gráfica de Gantt modificada que programa la capacidad
+en departamentos completos o en recursos específicos.
+eventos
+Puntos terminales que representan la conclusión de
+actividades importantes dentro de una red PERT.
+red PERT
+Diagrama de flujo que representa la secuencia de
+actividades necesarias para completar un proyecto y el
+tiempo o costo asociado con cada uno.
+actividades
+Tiempo o recursos necesarios para progresar de un
+evento a otro dentro de una red PERT.
+tiempo de holgura
+Cantidad de tiempo que se puede retrasar una actividad
+individual sin retrasar todo el proyecto.
+ruta crítica
+Secuencia más larga de actividades en una red PERT.

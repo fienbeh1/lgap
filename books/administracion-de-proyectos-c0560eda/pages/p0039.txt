@@ -1,0 +1,29 @@
+Conceptos de proyectos y otros términos útiles 15
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos administrativos
+El proyecto trata sobre la integración de los procesos administrativos de Plásticos decorativos, empresa industrial que
+produce globos para fi estas. Los tres procesos considerados son los siguientes:
+1. Compras–recepción-inventario de materia prima-cuentas por pagar
+2. Ventas-entrega-cuentas por cobrar
+3. Contabilidad y bancos
+La empresa ha contratado un despacho de consultores para que realice el trabajo en colaboración con su personal.
+Las tecnologías que se aplicarán durante el proyecto son principalmente las siguientes:
+Modelado de los procesos por medio de técnicas IDEF (Integration defi nition for activity modeling).
+•
+Método de consultoría.
+Método de administración de proyectos: PMI.
+Enfoque por procesos para modelar y entender la empresa.
+Técnica de GQM1 (Goal-question-metrics) para determinar los indicadores de medición del desempeño de cada
+proceso.
+•
+•
+•
+•
+Computadora de escritorio.
+Software aplicativo: para administrar el proyecto, MS Project, WBS Chart Pro, Pert Chart Expert; para modelar los
+procesos, MS Visio, MS Word.
+•
+•
+Norma CONOCER de consultoría general
+•
+1 Gladys M. Mercier, Carnegie Mellon University, 2000.

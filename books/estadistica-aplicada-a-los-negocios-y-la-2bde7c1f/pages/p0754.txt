@@ -1,0 +1,52 @@
+19.5 Objetivo y tipos de diagramas de control de calidad
+¿Cuáles son las quejas que le sugeriría a Tom que resolviera primero para mejorar la calidad del
+servicio?
+Queja
+Frecuencia
+Queja
+Frecuencia
+Problema sin corregir
+Precio demasiado alto
+Error en la factura
+Mucho tiempo para
+Ambiente poco sociable
+prestar el servicio
+2.
+En un taller de reparaciones se descubrió que de 110 motores que funcionan con diesel, 9 tenían
+bombas de agua con fugas, 15 presentaban cilindros defectuosos, 4 padecían problemas de
+encendido, 52 tenían fugas de aceite y 30 bloques agrietados. Trace un diagrama de Pareto para
+identificar el problema clave de los motores.
+19.5 Objetivo y tipos de diagramas
+de control de calidad
+Los diagramas de control identifican el momento en que entran en el proceso las causas asignables de variación o los cambios. Por ejemplo, Wheeling Company fabrica ventanas de aluminio recubiertas con vinilo para casas antiguas. El recubrimiento de vinilo debe tener un
+espesor comprendido entre ciertos límites. Si es demasiado grueso, provocará que las ventanas se atoren. Por otro lado, si es demasiado delgado, la ventana no sellará bien. El mecanismo que determina cuánto recubrimiento se pone en cada ventana se desgasta y comienza a
+engrosarlo demasiado. Por lo tanto, ocurrió un cambio en el proceso. Los diagramas de control son útiles para detectar el cambio en las condiciones del proceso. Es importante saber
+OA5 Comparar un atributo
+con una medida de calidad
+variable.
+cuándo se produjeron cambios en el proceso, de modo que la causa se identifique
+y corrija antes de que se produzca un gran número de artículos inaceptables.
+Los diagramas de control se parecen a la pizarra del marcador de un juego de
+béisbol. Al ver la pizarra, los fanáticos, entrenadores y jugadores saben qué equipo
+va ganando. Sin embargo, la pizarra no hace nada para ganar o perder el juego. Los
+diagramas de control tienen una función similar: indican a los trabajadores, líderes
+de grupos, ingenieros de control de calidad, supervisores de producción y gerentes
+si la producción de la parte o el servicio está “bajo control” o “fuera de control”. En
+este último caso, el diagrama de control no solucionará la situación; sólo es una hoja
+de papel con cifras y puntos. En cambio, la persona responsable ajustará la máquina, fabricará la pieza o hará lo que sea necesario para poner la producción “bajo
+control”.
+Hay dos tipos de diagramas de control. Un diagrama de control de variables
+representa mediciones, como la cantidad de refresco de cola en una botella de dos
+litros o el diámetro exterior de una tubería. Un diagrama de control de variables
+requiere un intervalo o escala de razón de medición. Un diagrama de control de
+atributos clasifica un producto o servicio como aceptable o inaceptable. Se basa
+en la escala de medición nominal. A los infantes de marina estacionados en Camp
+Lejeune se les pide calificar los alimentos que se les sirven como aceptables o
+inaceptables; los préstamos bancarios se pagan o se dejan de pagar.
+Diagramas de control de variables
+Para elaborar diagramas de control de variables se depende de la teoría de muestreo que se
+analizó, junto con el teorema central del límite, en el capítulo 8. Suponga que selecciona una
+muestra de cinco piezas cada hora del proceso de producción y calcula la media de cada
+una. Las medias de la muestra son
+etc. La media de estas medias de las muestras
+X1, X2, X3,

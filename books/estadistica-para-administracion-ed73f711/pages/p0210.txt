@@ -1,0 +1,29 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Los posibles resultados del experimento son: gana A, gana B, hay empate. Sin embargo, no se
+sabe cuál de estos tres resultados ocurrirá. La variable aleatoria tiene tres valores numéricos de
+probabilidad de ocurrencia. Por ejemplo, supóngase que la variable aleatoria referida toma los
+valores de ocurrencia siguientes:
+2 gana “B”
+1 gana “A”
+3 empate
+F
+Figura 4.1
+Entonces, la variable aleatoria de este juego de fútbol tiene tres resultados posibles:
+Espacio muestral (juego de fútbol) 5 {gana A, gana B, empate}.
+La variable aleatoria del juego puede definirse como
+VA (juego de fútbol) 5 {1, 2, 3}
+Formalmente, Hildebrand y Lyman1 proponen la siguiente definición de variable aleatoria: “Dado
+un espacio muestral S, una variable aleatoria es una regla (función) que asigna un valor numérico
+a cada resultado de S ”.
+Por otro lado, dado que una variable aleatoria toma valores numéricos producto de un proceso de contar o bien de un proceso de medir, entonces, con base en ello, estas variables se clasifican
+en variables aleatorias discretas o continuas.
+Las variables aleatorias discretas son aquellas que toman un número limitado de valores, generalmente números enteros que son producto de un conteo.
+Considérese que en una oficina de la Tesorería de la Ciudad de México se analiza el número de contribuyentes que son atendidos diariamente. Los registros de los últimos 80 días indican que el número de contribuyentes atendidos oscila entre 120 y 130, como se muestra en el cuadro estadístico 4.1.
+EJEMPLO 1
+C
+Cuadro 4.1
+Número de contribuyentes
+Días observados en este nivel
+Total
+1 D. K. Hildebrand y O. T. Lyman, (1998), Estadística aplicada a la administración y economía, México, Addison Wesley
+Longman, p. 128.

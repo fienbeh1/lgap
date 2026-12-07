@@ -1,0 +1,112 @@
+Los pagos forman una sucesión aritmética, donde la cantidad base es $1500 y el
+gradiente es igual a $300. Esto es,
+A  1500
+G  300
+n  12
+i  30% anual  2.5% mensual
+Sustituyendo los valores en la ecuación (9.3), se tiene:
+(
+)
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+−
+P
+0.025
+0.025
+(0.025)
+(0.025)(12)
+(1
+0.025)
+⎥⎥⎥+
+−
++
+⎢⎢⎢
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
+⎣
+⎦
+P
+$31 407.77
+Los intereses son la diferencia entre el total pagado y la cantidad prestada. El total
+pagado es la suma de una sucesión aritmética, esto es
+
+
+
+
+…
+El valor de la suma anterior se obtiene utilizando la ecuación (4.2):
+(
+)
++
++
++
++
+=
++
+=
+2 1500
+$37 800
+…
+Por lo tanto,
+=
+−
+=
+I
+37 800
+31 407.77
+$6392.23
+■
+Ejemplo 9.13
+Pablo desea ahorrar cada fin de quincena, durante 2 años. El primer depósito que
+realiza es por $300 y los depósitos sucesivos aumentan $50 cada quincena. Calcule
+el monto y el interés ganado al cabo de dos años si la tasa de interés es del 14.0408%
+capitalizable cada mes.
+Solución
+En dos años, el número total de depósitos quincenales es de 48. Por la ecuación (4.1) se
+tiene que el valor del depósito quincenal número 48 es:
+=
++
+−
+=
+a
+(48
+1)(50)
+$2650
+Por lo tanto,
+2 650
+2 600
+quincenas
+…
+F
+Como el período de capitalización no coincide con el período del depósito, es necesario encontrar la tasa de interés equivalente:
+⎠
+⎟⎟
+−
+⎡
+⎤
+anual capitalizable quincenalmente
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+=
+i
+0.140408
+1 24
+14%
+eq
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎣
+⎦
+Otras anualidades

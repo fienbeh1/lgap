@@ -1,0 +1,37 @@
+Planifi cación del proyecto 99
+4.1.4.1 Documentación de requisitos
+El formato de la Documentación de requisitos puede variar desde una simple lista categorizada por involucrado y prioridad, hasta formas más elaboradas con resúmenes ejecutivos, descripciones detalladas y anexos. Ejemplos de estos formatos son los sugeridos por
+el estándar IEEE-1233 para Especifi cación de requisitos de sistemas (ver tabla de contenidos más abajo) y el sugerido por IEEE-830 para Especifi cación de requisitos de software.
+Especifi cación de requisitos de sistema (IEEE-1233)
+Página de título (nombre del proyecto, tipo y número de documento, número y fecha de
+revisión, autores y colaboradores)
+Tabla de contenido
+Lista de fi guras
+Lista de tablas
+1. Introducción
+1.1 Propósito del documento
+1.2 Alcance del documento
+1.3 Definiciones, siglas y abreviaturas
+1.4 Contenido, organización y convenciones tipográficas del documento
+1.5 Referencias
+1.6 Vista general del sistema
+2. Descripción general del sistema
+2.1 Propósito del sistema
+2.2 Alcance del sistema
+2.3 Contexto del sistema
+2.4 Estados y modos del sistema
+2.5 Capacidades principales del sistema
+2.6 Condiciones principales del sistema
+2.7 Restricciones principales del sistema
+2.8 Características de los usuarios
+2.9 Dependencias y suposiciones
+2.10 Escenarios de operación (ejemplos descriptivos de cómo será usado el sis tema)
+3. Capacidades, condiciones y restricciones
+3.1 Requisitos físicos
+3.1.1 Requisitos de construcción
+3.1.2 Requisitos de durabilidad
+3.1.3 Adaptabilidad
+3.1.4 Condiciones ambientales (temperatura, ruido y otros)
+3.2 Características de desempeño del sistema (tiempo de vida u otro)
+3.3 Requisitos de seguridad del sistema
+3.4 Administración de la información

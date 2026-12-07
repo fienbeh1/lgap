@@ -1,0 +1,54 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+20. En una distribución binomial, n  12 y   0.60. Determine las probabilidades de los siguientes
+eventos.
+a) x  5.
+b) x 5.
+c) x 
+ 6.
+21. En un estudio reciente se descubrió que 90% de las familias de Estados Unidos tiene televisores
+de pantalla grande. En una muestra de nueve familias, ¿cuál es la probabilidad de que:
+a) las nueve tengan televisores de pantalla grande?
+b) menos de cinco tengan televisores de pantalla grande?
+c) más de cinco tengan televisores de pantalla grande?
+d) al menos siete familias tengan televisores de pantalla grande?
+22. Un fabricante de marcos para ventanas sabe, por experiencia, que 5% de la producción tendrá
+algún tipo de defecto menor, que requerirá reparación. ¿Cuál es la probabilidad de que en una
+muestra de 20 marcos:
+a) ninguno requiera reparación?
+b) por lo menos uno requiera reparación?
+c) más de dos requieran reparación?
+23. La rapidez con la que las compañías de servicios resuelven problemas es de suma importancia.
+Georgetown Telephone Company afirma que es capaz de resolver 70% de los problemas de los
+clientes el mismo día en que se reportan. Suponga que los 15 casos que se reportaron el día de
+hoy son representativos de todas las quejas.
+a) ¿Cuántos problemas esperaría que se resolvieran el día de hoy? ¿Cuál es la desviación estándar?
+b) ¿Cuál es la probabilidad de que 10 problemas se resuelvan el día de hoy?
+c) ¿Cuál es la probabilidad de que 10 u 11 problemas se resuelvan el día de hoy?
+d) ¿Cuál es la probabilidad de que más de 10 problemas se resuelvan el día de hoy?
+24. Se afirma que 80% de los autos que se aproximan a una caseta individual de peaje en Nueva
+Jersey están equipados con un transponder E-ZPass. Encuentre la probabilidad de que en una
+muestra de seis autos:
+a) Todos tendrán transponder.
+b) Cuando menos tres tendrán transponder.
+c) Ninguno tendrá transponder.
+6.6 Distribución de probabilidad hipergeométrica
+Para aplicar una distribución binomial, la probabilidad de que ocurra un éxito debe permanecer igual en cada ensayo. Por ejemplo, la probabilidad de adivinar la respuesta correcta a una
+pregunta de verdadero o falso es de 0.50. Esta probabilidad es igual para cada pregunta de
+un examen. Asimismo, suponga que 40% de los electores registrados en un distrito electoral
+es republicano. Si se seleccionan al azar 27 de los votantes registrados, la probabilidad de elegir a un republicano en la primera selección es de 0.40. La posibilidad de elegir a un republicano en la siguiente selección es de 0.40, tomando en cuenta que el muestreo incluye reemplazo, lo cual significa que la persona elegida vuelve a la población antes de elegir a la que
+sigue.
+No obstante, la mayor parte del muestreo se realiza sin reemplazos. Por lo tanto, si la
+población es pequeña, la probabilidad de cada observación cambiará. Por ejemplo, si la población consta de 20 elementos, la probabilidad de seleccionar un elemento de ella es de 1/20.
+Si el muestreo se realiza sin reemplazos, sólo quedan 19 elementos después de la primera
+selección; la probabilidad de seleccionar un elemento en la segunda selección es de sólo 1/19.
+En la tercera selección, la probabilidad es de 1/18, etc. Esto supone que la población es finita; es decir, se conoce el número de elementos de la población, que es relativamente reducido. Ejemplos de poblaciones finitas son los 2 842 republicanos de un distrito electoral, las
+9 421 solicitudes para la escuela de medicina y los 18 Dakota 4
+4 Crew Crabs 2010 actualmente en existencia en Helfman Dodge Chrysler Jeep en Houston, Texas.
+Recuerde que uno de los criterios relacionados con la distribución binomial estriba en que
+la probabilidad de éxito debe permanecer igual en todos los ensayos. Como la probabilidad
+de éxito no es la misma en todos los ensayos cuando se realiza un muestreo sin reemplazo en
+una población relativamente pequeña, no debe aplicarse la distribución binomial. En lugar de
+ésta se aplica la distribución hipergeométrica. Por lo tanto, 1) si se selecciona una muestra
+OA6 Describir y calcular las
+probabilidades en una
+distribución hipergeométrica.

@@ -1,0 +1,38 @@
+Eventos y sus probabilidades
+C: Hay menos de tres locales comerciales vacíos (x , 3)
+P(C) 5 0.18 1 0.10 1 0.03 5 0.31
+D: No Hay un local comercial vacío (x 5 0)
+P(D) 5 0.03
+Probabilidad del suceso complemento
+El complemento de un suceso A es aquel que está formado por todos los puntos muestrales que
+no están incluidos en A, pero que pertenecen al espacio muestral. El suceso complemento se representa A’.
+Se sabe que: P(A) 1 P(A’) 5 1
+El complemento del suceso A se encuentra al utilizar la siguiente expresión:
+P(A’) 5 1 2 P(A)
+Un restaurante al entregar a sus clientes la cuenta del consumo les anexa un cuestionario para que
+lo contesten a fin de conocer la calidad del servicio que ofrece el restaurante. El mes pasado, de un
+total de 1100 clientes, 660 contestaron el cuestionario. ¿Cuál es la probabilidad de que los clientes
+no contesten el cuestionario?
+EJEMPLO 3
+S 5 {Contestado, No contestado} N 5 2
+Suceso A: El cliente contestó el cuestionario, y su probabilidad es:
+( )
+0.60
+P A 5
+Suceso A’: El cliente no contestó el cuestionario, y la probabilidad es:
+P(A’) 5 1 2 P(A) 5 1 2 0.60 5 0.40
+Regla de la suma
+Cuando se tienen dos sucesos (A y B) y nos interesa conocer la probabilidad de ocurrencia del
+suceso A, el suceso B, o ambos, se emplea la regla de la suma.
+En la unión de dos o más eventos, primero se debe analizar si los sucesos son mutuamente
+excluyentes entre sí o no lo son.
+Sucesos mutuamente excluyentes
+Sean los sucesos A y B mutuamente excluyentes; al unir el suceso A y B, el nuevo suceso contiene
+todos los puntos muestrales que pertenecen a A o a B (se representa A x B), y no hay ningún
+punto muestral en común entre los dos sucesos (A y B 5 f); en donde f es el suceso imposible, el
+cual no tiene ningún punto muestral.
+El cálculo de la probabilidad de suceso A x B es: P(A x B) 5 P(A) 1 P(B)
+1. En un estado de la República Mexicana se realizó una encuesta para clasificar a las personas
+de acuerdo con su género y afiliación a un partido político. Los resultados se muestran en el
+cuadro 3.9.
+EJEMPLO 4

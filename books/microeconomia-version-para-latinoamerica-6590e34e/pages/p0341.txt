@@ -1,0 +1,90 @@
+Cómo decide la producción y el precio un monopolio de precio único
+Ingreso marginal y elasticidad
+El ingreso marginal de un monopolio de precio único
+está relacionado con la elasticidad de la demanda del bien
+que ofrece. La demanda de un bien puede ser elástica (la
+elasticidad de la demanda es mayor que 1), inelástica
+(la elasticidad de la demanda es menor que 1) o con elasticidad unitaria (la elasticidad de la demanda es igual a 1).
+La demanda es elástica elástica si una reducción de 1 por
+ciento en el precio provoca un incremento mayor que
+1 por ciento en la cantidad demandada. La demanda es
+inelástica si una reducción de 1 por ciento en el precio da
+por resultado un aumento menor que 1 por ciento en
+la cantidad demandada. La demanda tiene elasticidad
+unitaria si una reducción de 1 por ciento en el precio da
+por resultado un aumento de 1 por ciento en la cantidad
+demandada (vea el capítulo 4, páginas 86-87).
+Si la demanda es elástica, una caída en el precio da por
+resultado un aumento en el ingreso total (la ganancia en
+ingresos por el aumento en la cantidad vendida es mayor
+que la pérdida en ingresos provocada por la reducción de
+precio); en consecuencia, el ingreso marginal es positivo.
+Si la demanda es inelástica, una caída en el precio da por
+resultado una disminución en el ingreso total (la ganancia en ingresos por el aumento en la cantidad vendida es
+menor que la pérdida en ingresos provocada por la reducción de precio); en consecuencia, el ingreso marginal
+es negativo. Si la demanda tiene elasticidad unitaria, el
+ingreso total no cambia (la ganancia en ingresos por
+el aumento en la cantidad vendida compensa exactamente la pérdida en ingresos provocada por la reducción de
+precio); en consecuencia, el ingreso marginal es cero
+(vea el capítulo 4, página 90).
+La figura 13.3 ilustra la relación entre el ingreso marginal, el ingreso total y la elasticidad. A medida que el
+precio de un corte de cabello baja de 20 a 10 dólares, la
+cantidad de cortes demandada aumenta de 0 a 5 por
+hora. En este intervalo de producción, el ingreso marginal es positivo [gráfica (a)], el ingreso total aumenta
+[gráfica (b)] y la demanda de cortes de cabello es elástica.
+A medida que el precio de un corte baja de 10 a cero
+dólares, la cantidad de cortes demandada aumenta de
+5 a 10 por hora. En este intervalo de producción, el
+ingreso marginal es negativo [gráfica (a)], el ingreso
+total disminuye [gráfica (b)] y la demanda de cortes de
+cabello es inelástica. Cuando el precio es de 10 dólares
+por corte el ingreso marginal es cero [gráfica (a)], el
+ingreso total se encuentra al máximo [gráfica (b)], y la
+demanda de cortes de cabello tiene elasticidad unitaria.
+En el monopolio, la demanda siempre es elástica
+Esta relación entre el ingreso marginal y la elasticidad
+que acabamos de explicar implica que un monopolio que
+busca maximizar sus utilidades nunca genera una producción en el intervalo inelástico de la curva de demanda del mercado. Si lo hiciera, podría cobrar un precio
+más alto, produciría una cantidad más pequeña y aumentaría sus utilidades. Veamos con más detalle cómo
+decide el monopolio la producción y el precio.
+FIGURA 13.3
+Ingreso marginal y
+elasticidad
+Precio e ingreso marginal
+(dólares por corte de cabello)
+Elástica
+Elasticidad unitaria
+Inelástica
+Cantidad
+(cortes de
+cabello
+por hora)
+D
+Ingreso total
+máximo
+IMg
+(a) Curvas de demanda y de ingreso marginal
+Ingreso total (dólares por hora)
+Ingreso
+marginal
+cero
+Cantidad
+(cortes de
+cabello
+por hora)
+IT
+(b) Curva de ingreso total
+En la gráfica (a), la curva de demanda es D y la curva
+de ingreso marginal es IMg. En la gráfica (b), la curva del
+ingreso total es IT. En el intervalo que va de 0 a 5 cortes
+de cabello por hora, una reducción en el precio aumenta
+el ingreso total, por lo tanto, el ingreso marginal es positivo
+(como indican las barras de color azul) y la demanda es
+elástica. En el intervalo que va de 5 a 10 cortes de cabello
+por hora, una reducción en el precio disminuye el ingreso
+total, por lo tanto, el ingreso marginal es negativo (como
+indican las barras de color rojo) y la demanda es inelástica.
+A 5 cortes de cabello por hora, el ingreso total está en su
+nivel máximo y el ingreso marginal es de cero. La demanda
+tiene elasticidad unitaria.
+animación

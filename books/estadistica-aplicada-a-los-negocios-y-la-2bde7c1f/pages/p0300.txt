@@ -1,0 +1,31 @@
+8.4 Distribución muestral de la media
+En la tercera muestra aleatoria, la media fue de 1.8, y el error de muestro fue de 1.33.
+Cada una de estas diferencias, 0.67, 0.27 y 1.33, representa el error de muestreo cometido al calcular la media de la población. A veces estos errores son valores positivos, lo cual
+indica que la media muestral sobreexcedió la media poblacional; otras veces son valores negativos, lo cual indica que la media muestral resultó inferior a la media poblacional.
+En este caso, con una población de 30 valores y muestras de 5 valores, existe una gran
+cantidad de muestras posibles, 142 506, para ser exactos. Para calcular este valor se aplica la
+fórmula de las combinaciones (5-10), de la página 174. Cada una de las 142 506 diferentes
+muestras cuenta con las mismas posibilidades de que se le seleccione. Cada muestra puede
+tener una media muestral diferente y, por consiguiente, un error de muestreo distinto. El valor
+del error de muestreo se basa en el valor particular de las 142 506 muestras posibles seleccionadas. Por consiguiente, los errores de muestreo son aleatorios y se presentan al azar. Si determinara la suma de estos errores de muestreo en una gran cantidad de muestras, el resultado
+se aproximaría mucho a cero. Sucede así porque la media de la muestra constituye un estimador sin sesgo de la media de la población.
+Una media simple es una
+estimación sin sesgo de la
+media poblacional.
+8.4 Distribución muestral de la media
+Debido a que existe la posibilidad de que se presente un error de muestreo cuando se emplean los resultados del muestreo para aproximar un parámetro poblacional, ¿cómo hacer un
+pronóstico preciso relacionado con el posible éxito de un nuevo dentífrico u otro producto
+sobre la única base de los resultados del muestreo? ¿Cómo puede el departamento de control de calidad de una compañía de producción en serie enviar un cargamento de microchips
+a partir de una muestra de 10 chips? ¿Cómo pueden las organizaciones electorales de CNNUSA Today o ABC News-Washington Post hacer pronósticos precisos sobre la elección presidencial con base en una muestra de 1 200 electores registrados de una población de cerca de
+90 millones? Para responder estas preguntas, primero hay que precisar el concepto de distribución muestral de la media.
+OA4 Definir y construir una
+distribución muestral de la
+media de la muestra.
+Las medias muestrales del ejemplo anterior varían de una muestra a la siguiente. La media
+de la primera muestra de 5 días fue de 3.80 habitaciones, y la media de la segunda muestra
+fue de 3.40 habitaciones. La media poblacional fue de 3.13 habitaciones. Si se organizan las
+medias de todas las muestras posibles de 5 días en una distribución de probabilidad, el resultado recibe el nombre de distribución muestral de la media.
+Las medias muestrales varían
+de muestra en muestra.
+DISTRIBUCIÓN MUESTRAL DE LA MEDIA Distribución de probabilidad de todas las posibles
+medias de las muestras de un determinado tamaño muestral de la población.

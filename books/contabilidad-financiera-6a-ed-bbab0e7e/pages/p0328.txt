@@ -1,0 +1,80 @@
+Últimas entradas, primeras salidas (UEPS)
+Como se observa, la suma del costo de ventas y el inventario fi nal es igual al costo total ($59 350
++ $4 650 = $64 000).
+Primeras entradas, primeras salidas (PEPS)
+Cuando se aplica el método de primeras entradas, primeras salidas o método PEPS de valuación de
+inventarios , se supone que las primeras mercancías compradas son las primeras que se venden. Por lo
+tanto, las mercancías en existencia al fi nal del periodo serán las últimas, es decir, las de compra más
+reciente, valoradas al precio actual o al último precio de compra.
+Este método refl eja al fi nal un mayor saldo de inventarios (sobrevaluado) y un costo de ventas
+menor (subvalorado).
+Con la misma información de Harinera La Providencia, el cálculo del inventario fi nal, según el
+método PEPS, debe efectuarse como sigue:
+Fecha
+de compra
+Cantidad
+(costales)
+Precio por
+Costo
+Fecha
+de la venta
+Cantidad
+(costales)
+Desglose
+(capas del inventario)
+unidad
+total
+6 de enero
+$100
+$5 000
+10 de enero
+25 unidades del 6 de enero
+20 de marzo
+10 500
+25 de marzo
+25 unidades del 6 de enero
+95 unidades del 20 de marzo
+29 de abril
+16 500
+5 de mayo
+5 unidades del 20 de marzo
+140 unidades del 29 de abril
+26 de
+octubre
+7 de
+noviembre
+23 000
+31 de
+octubre
+9 000
+9 de
+noviembre
+10 unidades del 29 de abril
+185 unidades del 26 de octubre
+15 unidades del 26 de octubre
+35 unidades del 7 de noviembre
+Total
+$64 000
+Quedaron 40 costales
+del 7 de noviembre
+Los 575 costales de harina disponibles para la venta menos los 535 costales vendidos dejan un saldo
+en existencia al fi nal del periodo contable de 40 costales de harina. De acuerdo con el método PEPS
+estos 40 costales se valúan de la siguiente forma:
+40 costales a $120 cada uno = $4 800 Costo del inventario fi nal según el método PEPS
+El costo de ventas sería:
+50 costales a $100 cada uno = $5 000
+100 costales a $105 cada uno = 10 500
+150 costales a $110 cada uno = 16 500
+200 costales a $115 cada uno = 23 000
+35 costales a $120 cada uno = 4 200
+535 costales
+$59 200 Costo de ventas según el método PEPS
+De igual forma, la suma del costo de ventas y el inventario fi nal debe ser igual al costo total ($59 200
++ $4 800 = $64 000).
+Últimas entradas, primeras salidas (UEPS)
+Cuando se emplea el método de últimas entradas, primeras salidas, o método UEPS de valuación de
+inventarios , se supone que las últimas mercancías compradas son las primeras que se venden. Las mercancías que no se venden al fi nal del periodo representan las que se encontraban en existencia en el inventario inicial o los primeros productos comprados. Cuando se utiliza el método UEPS para valuación
+de inventarios, se supone que los primeros artículos comprados son los últimos que se venden: por lo
+tanto, el inventario fi nal debe valuarse según el primer precio de compra o el más antiguo. De acuerdo
+con este método, el inventario fi nal es menor (subvaluado) y el costo de ventas es mayor (sobrevaluado).
+Recuerde que este método ya no puede utilizarse bajo las normas del IASB ni del CINIF .

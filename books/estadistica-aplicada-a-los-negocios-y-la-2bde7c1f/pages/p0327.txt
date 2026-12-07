@@ -1,0 +1,59 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+muestral y se crea un intervalo de confianza basado en cada media muestral, se esperaría
+encontrar una media poblacional de aproximadamente 95 de los 100 intervalos.
+Los siguientes cálculos en el caso de un intervalo de confianza de 95% se resumen con
+la siguiente fórmula:
+1n
+X  1.96 
+De manera similar, un intervalo de confianza de 99% se calcula de la siguiente manera:
+1n
+X  2.58 
+Como ya se señaló, los valores de 1.96 y 2.58 son valores z correspondientes a 95%
+medio y 99% medio de las observaciones, respectivamente.
+No hay restricción a los niveles de confianza de 95 y 99%. Es posible seleccionar cualquier nivel de confianza entre 0 y 100% y encontrar el valor correspondiente de z. En general,
+un intervalo de confianza de la media poblacional, cuando se conoce la desviación estándar
+poblacional, se calcula de la siguiente manera:
+POBLACIONAL CON UNA  CONOCIDA
+(9-1)
+X  z 
+1n
+En esta fórmula, z depende del nivel de confianza. Por consiguiente, con un nivel de confianza de 92%, el valor z en la fórmula (9-1) es de 1.75. El valor de z proviene del apéndice B.1.
+Esta tabla se basa en la mitad de la distribución normal, por lo que 0.9200/2  0.4600. El valor
+más próximo en el cuerpo de la tabla es de 0.4599, y el valor z correspondiente es de 1.75.
+Con frecuencia, también se utiliza el nivel de confianza de 90%. En este caso, se desea
+que el área entre 0 y z sea de 0.4500, que se determina con la operación 0.9000/2. Para determinar el valor z con este nivel de confianza, descienda por la columna izquierda del apéndice
+B.1 hasta 1.6, y después recorra las columnas con los encabezamientos 0.04 y 0.05. El área
+correspondiente al valor z de 1.64 es 0.4495, y de 1.65, 0.4505. Para proceder con cautela,
+utilice 1.65. Intente buscar los siguientes niveles de confianza y verifique sus respuestas con
+los valores correspondientes de z indicados a la derecha.
+Nivel de
+Probabilidad
+Valor
+confianza
+media más cercana
+z
+80%
+.3997
+1.28
+94%
+.4699
+1.88
+96%
+.4798
+2.05
+El siguiente ejemplo muestra los detalles para calcular un intervalo de confianza e interpreta el resultado.
+La American Management Association desea información acerca del ingreso medio de los
+gerentes de la industria del menudeo. Una muestra aleatoria de 256 gerentes revela una media
+muestral de $45 420. La desviación estándar de esta muestra es de $2 050. A la asociación le
+gustaría responder las siguientes preguntas:
+Ejemplo
+1.
+¿Cuál es la media de la población?
+2.
+¿Cuál es un conjunto de valores razonable de la media poblacional?
+3.
+¿Cómo se deben interpretar estos resultados?
+En general, las distribuciones de los salarios e ingresos tienen un sesgo positivo, pues unos
+cuantos individuos ganan considerablemente más que otros, lo cual sesga la distribución en
+dirección positiva. Por fortuna, el teorema central del límite estipula que, si se selecciona una
+Solución

@@ -1,0 +1,50 @@
+Capítulo 8 Cuentas y documentos por cobrar
+Fecha
+Detalle
+Debe
+Haber
+Mayo 04, 2014
+Devoluciones y bonifi caciones sobre ventas
+$40 000
+Clientes/Constructora Ponderosa, S.A.
+$40 000
+Nota de crédito emitida por la mercancía devuelta.
+Cuando se recibe el pago en el periodo de descuento, se acredita a clientes y se hace un cargo a
+bancos y a descuentos sobre ventas. Si Constructora Ponderosa, S.A., paga la cuenta en el periodo de
+descuento y este es de 2%, el asiento será:
+Fecha
+Detalle
+Debe
+Haber
+Mayo 10, 2014
+Bancos
+$107 800
+Descuentos sobre ventas
+2 200
+Clientes/Constructora Ponderosa, S.A.
+$110 000
+Cobro de la cuenta, menos 2% de descuento por pronto pago.
+Presentación en el balance general
+La cuenta clientes solo se usa cuando se trata de importes adeudados por clientes, partidas por cobrar
+que se clasifi can como un activo circulante en el balance general. Los importes por cobrar correspondientes a préstamos a funcionarios de la compañía, anticipos a empleados, documentos recibidos y los
+intereses acumulados sobre los documentos por cobrar también se consideran activo circulante , si se
+piensa cobrarlos dentro de un año o menos.
+Visita la página de la Bolsa Mexicana de Valores para conocer ejemplos adicionales de presentación de información fi nanciera de las empresas públicas relativa a cuentas por cobrar y el tipo de decisiones que se pueden tomar
+con base en dicha información.
+Las partidas por cobrar a largo plazo, que no se cobrarán en el transcurso de un año (o menos), se
+muestran en la sección otros activos del balance general .
+Cuentas incobrables
+Es normal que un negocio que vende mercancías y servicios a crédito tenga algunos clientes que no
+paguen sus cuentas. Estas cuentas se conocen como incobrables y se clasifi can en el rubro de gasto por
+cuentas incobrables , en la sección de gastos de operación /gastos de venta del estado de resultados . El
+monto de gasto por cuentas incobrables que resulte varía según las políticas generales de crédito de la
+compañía.
+Al terminar cada periodo contable se estima el importe de las cuentas incobrables para obtener una
+cifra razonable de las pérdidas en cuentas incobrables que aparecerán en el estado de resultados. Cuando
+algunas cuentas de clientes adquieren carácter de dudosas o incobrables, deben disminuirse para que
+muestren la suma estimada de futuros cobros; de otra forma, el importe que aparece en el balance general no se ajustaría a la realidad y la situación fi nanciera del negocio que se presentaría a los administradores, acreedores y otros grupos interesados sería engañosa. El importe del balance general se ajusta
+utilizando la cuenta estimación de cuentas incobrables , de naturaleza acreedora, presentada después
+de la cuenta clientes . Este proceso es necesario para cumplir con el postulado básico de asociación de
+costos y gastos con ingresos y lograr incluir todos los gastos en el periodo correspondiente.
+En seguida se presenta la sección de cuentas por cobrar de FEMSA, así como la sección de cuentas
+incobrables:

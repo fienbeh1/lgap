@@ -1,0 +1,76 @@
+Sección A: Casos de negocios: Nacionales y globales
+C94
+Grove también ejercería su administración al inspeccionar instalaciones y oicinas, demandaría que estuvieran limpias, algo que le ganó el sobrenombre de “Mr.
+Clean”. Presionó al departamento de recursos humanos
+para que instituyera un sistema estándar de clasiicación
+y caliicación que tenía cuatro categorías de desempeño: “superior”, “excede las expectativas”, “cumple
+con las expectativas”, “no cumple con las expectativas”.
+Las personas se compararían con las demás dentro de
+su categoría. Los aumentos salariales y, más tarde, las
+opciones de compra de acciones, se basaban en estas
+caliicaciones.
+Impulsado por la presión constante de Andy Grove,
+cuyo estilo de administración “descarado” estaba rindiendo frutos a expensas de algunos costos humanos,
+para octubre de 1970, Intel pudo producir un chip
+DRAM, llamado el 1103, en cantidades relativamente
+altas (lo cual implicaba que algunos chips se tuvieran
+que descartar). El 1103 podía almacenar 1 024 bits de
+información (ceros o unos), que era cuatro veces la capacidad más alta del dispositivo de memoria de los semiconductores en existencia. Dado que los costos ijos que
+se requerían para establecer una instalación de manufactura eran muy altos, la clave para hacer dinero del
+1103 era producir altos volúmenes y altos rendimientos.
+Si Intel pudiera lograr ambos objetivos, los costos unitarios se reducirían, por tanto, obtendría grandes utilidades y ijaría precios bajos. A su vez, los precios bajos
+implicaban que la adopción de los DRAM comenzaría a
+difundirse en gran medida entre los fabricantes de computadoras.
+A pesar de su estilo autocrático, Grove era muy admirado dentro de la empresa. Era un brillante solucionador
+de problemas, un hombre con un control tremendo de
+los datos y detalles, y alguien que estaba determinado
+a dominar los proyectos técnicos desaiantes en los que
+Intel trabajaba. Además, mientras él presionaba a todos
+con dureza, se presionaba a sí mismo aún más, por lo
+cual se ganó el respeto de muchos empleados.
+El 1103 puso a Intel irmemente en la jugada. Los
+chips pronto se convirtieron en la tecnología de almacenamiento preferida de los fabricantes de computadoras. Para inales de 1971, 14 de cada 18 fabricantes de
+mainframe líderes en el mundo utilizaban el 1103. Sin
+embargo, Intel no tenía todo el mercado para sí mismo.
+Los fabricantes de computadoras no querían depender
+de una sola fuente de componentes críticos. Para evitarlo, la mayoría de los fabricantes de computadoras exigía que los componentes fueran al menos provistos por
+una fuente doble. Para Intel, esto signiicó que si quería
+hacer negocios, tenía que licenciar su tecnología a otras
+empresas. Primero, licenció los derechos de fabricar el
+1103 a una empresa canadiense llamada MIL a cambio
+de un pago por adelantado y una cuota de regalías por
+unidad. Pronto, MIL, estaba compitiendo contra Intel
+en el mercado por el 1103. Sin embargo, MIL cometió
+un error crítico en su proceso de manufactura y no pasó
+mucho tiempo antes de que una multitud de antiguos
+clientes de MIL estuvieran tocando las puertas de Intel.
+La compañía de
+los chips de memoria
+Hacer un DRAM mediante métodos MOS demostró ser
+extremadamente difícil. Un problema importante que se
+encontró fue que pequeñas cantidades de polvo contaminaban los circuitos durante la manufactura, lo cual
+los inutilizaba. Así que Intel tuvo que desarrollar “habitaciones limpias” para mantener el polvo fuera del proceso. Otro desafío fue cómo grabar líneas de circuitos en
+las obleas de silicio, sin que las líneas de grabado se fracturaran mientras la oblea se calentaba y enfriaba una y
+otra vez durante el proceso de manufactura. La solución
+a este problema, identiicada por Moore, fue “lubricar”
+el óxido metálico con impurezas, lo cual reducía su fragilidad. Después, Intel hizo todo lo posible por mantener
+en secreto este aspecto de su proceso de manufactura
+por tanto tiempo como fuera posible.
+En el camino, Intel recibió una consulta de dos inconformes ingenieros de Honeywell, que preguntaban si
+Intel estaba dispuesta a desarrollar sistemas de memoria.
+La idea era montar miles de chips 1103 en una tarjeta
+de circuitos que pudiera enchufarse a una computadora
+mainframe para incrementar su capacidad de memoria.
+Impresionado con la idea, Intel pronto contrató a los
+dos ingenieros y estableció una división dedicada a la
+tarea. Pronto, la nueva división estaba vendiendo tarjetas de circuitos a los clientes que trabajaban con
+mainframe de IBM. Esto fue un éxito: IBM ni siquiera
+Por supuesto, Intel no estaba sola en la carrera por
+desarrollar un proceso comercial para fabricar DRAM.
+Entre los competidores potenciales había otra compañía
+de semiconductores iniciada en 1969 por Jerry Sanders,
+un antiguo director de marketing en Fairchild. Sanders inició su empresa (AMD) con la ayuda de varios
+empleados de Fairchild que no trabajaban en Intel. Para
+AMD fue difícil recabar capital hasta que recibió una
+inversión de nada menos que de Robert Noyce, quien
+vio algo que le agradaba en el ostentoso Sanders.

@@ -1,0 +1,47 @@
+xiv Administración de proyectos
+Como ya se mencionó, el texto está basado en el método del PMI que se presenta en la Guía
+de los fundamentos de la dirección de proyectos, cuarta edición y en otras obras que se mencionan en
+la Bibliografía, varias de ellas publicadas por el propio PMI. Como, en nuestra opinión, ese
+documento es bastante complejo y árido en su lectura, este libro está pensado principalmente para alumnos de nivel de licenciatura y, por ende, aborda el método de modo integral,
+pero de forma simplifi cada en algunos aspectos. Su énfasis está puesto en los documentos
+asociados con cada proceso, sus entradas y salidas y cómo producirlos, y no tanto en las
+herramientas y técnicas propias del proceso. Para conocerlos y profundizar en cada tema, se
+sugiere al lector buscarlos en las referencias incluidas al fi nal de cada capítulo.
+Por otra parte, se han suprimido ciertos procesos considerados en la Guía, por ejemplo lo
+que podríamos llamar la planifi cación de la planifi cación, porque creemos que resultarían engorrosos para el lector en esta primera aproximación al estudio de la administración de proyectos.
+El enfoque de este libro es general. Se trata de aprender a administrar proyectos de cualquier índole independientemente del área de aplicación. El método del PMI ofrece condiciones
+para ello, y los ejemplos y casos prácticos propuestos en la obra tratan sobre proyectos administrativos, de ingeniería y de tecnología de la información con el fi n de abrir un panorama
+amplio y que el lector pueda elegir un caso para su estudio según sus intereses profesionales.
+Contenido del libro
+Los principales temas abordados son:
+a) Administración del alcance
+b) Administración del tiempo
+c) Administración del costo
+PRIMERA PARTE.
+Conceptos y métodos aplicables
+B. Procesos adicionales
+1. Conceptos de proyectos y otros
+a) Administración de la calidad
+b) Administración de los recurtérminos útiles.
+2. Métodos de trabajo: desarrollo de
+sos humanos
+c) Administración de las comuproductos, consultoría empresarial, mejora de procesos, desarrollo e implantación de software,
+estándares y ciclos de vida de los
+proyectos.
+nicaciones
+d) Administración de los riesgos
+e) Administración de las adquisiciones
+f) Administración de la integraSEGUNDA PARTE.
+Administración del proyecto
+ción.
+5. Ejecución y control del proyecto
+3. Iniciación del proyecto
+6. Cierre del proyecto
+a) Requerimientos del cliente
+b) Descripción del producto
+c) Proceso de iniciación
+ANEXO.
+Procedimientos y formatos de la administración de proyectos
+4. Planificación del proyecto
+A. Procesos relativos al alcance,
+tiempo y costos

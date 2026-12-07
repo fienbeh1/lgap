@@ -1,0 +1,87 @@
+Costos a corto plazo
+TABLA 11.2
+Glosario resumido de costos
+Término
+Símbolo
+Definición
+Ecuación
+Costo fijo
+Costo independiente del nivel de producción;
+costo de un insumo fijo.
+Costo variable
+Costo que varía con el nivel de producción;
+costo de un insumo variable.
+Costo fijo total
+CFT
+Costo de los insumos fijos.
+Costo variable total
+CVT
+Costo de los insumos variables.
+Costo total
+CT
+Costo de todos los insumos.
+CT = CFT + CVT
+Producción (producto total)
+PT
+Cantidad total producida (producción Q).
+Costo marginal
+CM
+Cambio en el costo total como resultado del
+CMg = ΔCT ÷ ΔQ
+aumento en una unidad de la producción total.
+Costo fijo medio
+CFM
+Costo fijo total por unidad de producción.
+CFM = CFT ÷ Q
+Costo variable medio
+CVM
+Costo variable total por unidad de producción.
+CVM = CVT ÷ Q
+Costo total medio
+CTM
+Costo total por unidad de producción.
+CTM = CFM + CVM
+Otro ejemplo es el uso que hacen los bancos de los
+cajeros automáticos para entregar efectivo, Los cajeros
+automáticos, que son capital fijo, han reemplazado a
+los cajeros humanos, que son trabajo variable. Cuando
+ocurre un cambio tecnológico como éste, el costo total
+disminuye, pero los costos fijos aumentan y los costos
+variables disminuyen. Este cambio en la mezcla de costo
+fijo y costo variable significa que, a menores niveles
+de producción, el costo total medio puede aumentar,
+mientras que a mayores niveles de producción, el costo
+total medio disminuye.
+Precios de los factores de producción Un aumento
+en el precio de uno de los factores de producción incrementa los costos de la empresa y provoca un desplazamiento de sus curvas de costo; pero cómo se desplacen
+dichas curvas, depende de cuál factor cambia de precio.
+Un aumento en el alquiler o en algún otro componente de los costos fijos desplaza hacia arriba las curvas
+de costos fijos (CFT y CFM) y también desplaza hacia
+arriba la curva de costo total (CT ), pero no afecta las
+curvas de costos variables (CVM y CVT ) ni la curva
+de costo marginal (CMg). Por ejemplo, si el gasto por
+intereses que paga una compañía de camiones se incrementa, el costo fijo de los servicios de transporte
+aumenta.
+Un aumento de los salarios, de la gasolina o de algún
+otro componente de los costos variables desplaza hacia
+arriba las curvas de costos variables (CVT y CVM ) y
+también desplaza hacia arriba la curva de costo marginal (CMg), pero no modifica las curvas de costos fijos
+(CFM y CFT ). Por ejemplo, si el salario de los conductores de camiones o el precio de la gasolina sube, el
+costo variable y el costo marginal de los servicios de
+transporte aumentan.
+Hemos terminado el análisis de los costos a corto
+plazo. Todos los conceptos que hemos visto están resumidos en el glosario que se presenta en la tabla 11.2.
+Preguntas de repaso ◆
+1 ¿Qué relaciones muestran las curvas de costos
+a corto plazo de una empresa?
+2 ¿Cómo cambia el costo marginal cuando aumenta
+la producción (a) inicialmente y (b) a la larga?
+3 ¿Qué implicación tiene la ley de los rendimientos
+decrecientes para la forma de la curva de costo
+marginal?
+4 ¿Cuál es la forma de la curva de costo fijo medio
+y por qué?
+5 ¿Cuáles son las formas de la curva de costo variable medio y de la curva de costo total medio y
+por qué?
+Trabaje en el plan de estudio 11.3 y
+obtenga retroalimentación al instante.

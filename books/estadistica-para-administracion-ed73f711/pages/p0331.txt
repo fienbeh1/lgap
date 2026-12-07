@@ -1,0 +1,15 @@
+Capítulo 8
+Pruebas de hipótesis
+Introducción
+En estadística hay dos formas de realizar inferencias acerca de los parámetros de una población.
+La primera consiste en estimar los valores de los parámetros, como se planteó en el capítulo 6; y la
+segunda, en plantear hipótesis acerca de su comportamiento para poder tomar alguna decisión
+con respecto a este. De acuerdo con las circunstancias que se presenten en la situación práctica que
+se quiera resolver, se utilizará una de las dos formas.
+Por ejemplo, una universidad pública en México desea ofrecer a sus empleados (profesores y
+trabajadores) de mayor antigüedad (más de 25 años de trabajo en la universidad) un programa de
+retiro voluntario; para ello debe conocer la proporción de empleados que aceptarán dicho programa. En este caso se debe obtener una estimación de la proporción poblacional de los empleados
+de la universidad que lo aceptarán, con un error de estimación especificado.
+Además, esa misma universidad tiene dos planes de retiro voluntario, por lo que debe efectuar
+un muestreo entre sus empleados en edad de retiro para determinar qué plan quieren tomar y escoger el que tenga la mayor proporción de aceptación. En este caso se deberá tomar una decisión
+acerca de la diferencia entre las dos proporciones de aceptación de los planes que se proponen.

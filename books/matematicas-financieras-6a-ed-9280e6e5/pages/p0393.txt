@@ -1,0 +1,22 @@
+Uso de Excel
+Los ejemplos y ejercicios involucrados en este capítulo implicaban plazos pequeños
+o relativamente pequeños. Cuando el plazo es grande, realizar manualmente una
+tabla de amortización resulta laborioso. En este caso, Excel se vuelve una excelente
+herramienta para la elaboración de tablas de amortización.
+Ejemplo 1
+Una empresa solicita un préstamo de $1 000 000 que será pagado mediante 6 abonos
+trimestrales. La tasa de interés es del 20% anual capitalizable cada trimestre. ¿Cuál
+es el valor de los abonos? Elabore la tabla de amortización.
+Solución
+En las celdas A4, B4 y C4 se escriben el capital, la tasa de interés y el número de pagos
+trimestrales, respectivamente. En la celda D4 se calcula el valor del abono trimestral
+utilizando la función financiera PAGO. Las celdas A4 y D4 están en formato de moneda y la celda B4 en formato de porcentaje. Vea la figura 8.3.
+Figura 8.3
+Al hacer clic en aceptar, el resultado se copia en la celda D4. Vea la figura 8.4.
+Figura 8.4
+■
+Una vez que se tiene el pago trimestral, la siguiente tabla muestra las celdas y
+las fórmulas que deben insertarse en dichas celdas para poder elaborar la tabla de
+amortización.
+Matemáticas financieras
+Matemáticas financieras

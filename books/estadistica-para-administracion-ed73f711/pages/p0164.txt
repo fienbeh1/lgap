@@ -1,0 +1,39 @@
+Capítulo 3 Probabilidad
+Sucesos colectivamente exhaustivos. Al realizar un experimento se obtiene el espacio muestral
+y que puede estar formado por una lista de sucesos que son mutuamente excluyentes y colectivamente exhaustivos (la lista está completa).
+Todos los espacios muestrales son listas colectivamente exhaustivas porque contienen todos
+los puntos muestrales del experimento.
+El experimento consiste en preguntar a 500 personas mayores de 50 años su estado civil.
+EJEMPLO 1
+Espacio muestral:
+S 5 {soltero, casado, unión libre, divorciado, viudo}.
+Del espacio muestral anterior se observa que la lista de los sucesos simples son mutuamente excluyentes entre sí y colectivamente exhaustivos (la lista está completa).
+Técnicas de conteo
+Para determinar el espacio muestral, es importante saber cuántos resultados posibles (o puntos
+muestrales) se obtienen del experimento. Cuando el experimento no se lleva a la práctica, entonces
+es necesario utilizar las técnicas de conteo.
+La notación ! significa factorial; por ejemplo, tres factorial ese indica: 3! 5 3 3 2 3 1 5 6
+Definición
+Si n es un entero positivo; entonces puede definirse a n factorial como n! 5 (n)(n 21)(n 2 2)...,
+y puede afirmarse que 0! 5 1.
+Técnica de conteo para experimento de etapas múltiples
+La cantidad de resultados posibles que forman el espacio muestral se obtiene utilizando la técnica
+de conteo para experimento de etapas múltiples o de multiplicación.
+Se tiene un experimento que se describe como una sucesión de k etapas en las que hay n1 resultados posibles de la primera etapa, n2 en la segunda, n3 en la tercera, etc., obteniendo el total de
+resultados posibles del experimento como: (n1)(n2)(n3) ... (nk).
+Esta técnica consiste en considerar que hay n1 maneras de realizar una cosa y n2 maneras de
+hacer otra, de tal manera que hay n1 3 n2 maneras de hacer las dos cosas. El resultado de multiplicar n1 3 n2 es el número total de resultados posibles que tendrá el espacio muestral.
+1. La cadena de pastelerías La Viga está por abrir cuatro sucursales más, y hasta el día de hoy
+tiene vacantes en tres áreas de trabajo: cajeras, empacadoras y personal para limpieza. ¿Cuántos empleos hay disponibles?
+EJEMPLOS
+n1 5 número de sucursales
+n2 5 número de áreas de trabajo
+Número de empleos disponibles 5 n1 3 n2
+Número de empleos disponibles 5 (4)(3) 5 12
+2. Una agencia de automóviles compactos pone en promoción, en la compra de cualquiera de sus
+tres modelos de automóviles (de dos, cuatro y cinco puertas) y dos modelos de GPS. ¿Cuántos
+arreglos diferentes puede ofrecer de modelos de automóviles y GPS?
+n1 5 número de modelos de automóviles
+n2 5 número de GPS diferentes
+Número de modelos y GPS 5 n1 3 n2
+Número de modelos y GPS 5 (3)(2) 5 6

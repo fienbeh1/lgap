@@ -1,0 +1,44 @@
+4.5 Sesgo
+e) Identifique cualesquiera datos atípicos y calcule su valor.
+f) ¿Es la distribución simétrica, o tiene sesgo positivo o negativo?
+16. El diagrama de caja muestra el cargo interestatal de crédito por hora para carreras de cuatro años
+de estudiantes graduados en universidades públicas.
+$1 500
+*
+1 200
+a) Calcule la mediana.
+b) Calcule el primer y tercer cuartiles.
+c) Determine el rango intercuartil.
+d ) ¿Más allá de qué punto se considera dato atípico un valor?
+e) Identifique cualesquiera datos atípicos y calcule su valor.
+f ) ¿La distribución es simétrica, o tiene sesgo positivo o negativo?
+17. En un estudio sobre el rendimiento en millas por galón de gasolina de automóviles modelo 2011,
+la media fue de 27.5 y la mediana de 26.8. El valor más pequeño fue de 12.70 millas por galón y
+el más grande de 50.20. El primer y tercer intercuartiles fueron 17.95 y 35.45 millas por galón, respectivamente. Elabore un diagrama de caja y haga algún comentario sobre la distribución. ¿Es una
+distribución simétrica?
+18. Una muestra de 28 departamentos de tiempo compartido en el área de Orlando, Florida, reveló las
+siguientes tarifas diarias de una suite con una recámara. Por comodidad, los datos se encuentran
+ordenados de menor a mayor. Construya un diagrama de caja para representar los datos. Haga
+algún comentario sobre la distribución. Identifique el primer y tercer cuartiles, y la mediana.
+$116
+$121
+$157
+$192
+$207
+$209
+$209
+4.5 Sesgo
+En el capítulo 3 se trataron las medidas de ubicación central de un conjunto de observaciones
+por medio de la presentación de un informe sobre la media, la mediana y la moda. También se
+describieron medidas que muestran el grado de propagación o variación de un conjunto de
+datos, como el rango y la desviación estándar.
+Otra característica de un conjunto de datos es la forma. Hay cuatro formas: simétrica, con
+sesgo positivo, con sesgo negativo y bimodal. En un conjunto simétrico de observaciones la
+media y la mediana son iguales, y los valores de datos se dispersan uniformemente en torno
+a estos valores. Los valores de datos debajo de la media y de la mediana constituyen una imagen especular de los datos arriba de estas medidas. Un conjunto de valores se encuentra sesgado a la derecha o positivamente sesgado si existe un solo pico y los valores se extienden
+mucho más allá a la derecha del pico que a la izquierda de éste. En este caso la media es más
+grande que la mediana. En una distribución negativamente sesgada existe un solo pico, pero
+las observaciones se extienden más a la izquierda, en dirección negativa. En una distribución
+negativamente sesgada, la media es menor que la mediana. Las distribuciones positivamente
+OA5 Calcular y entender el
+coeficiente de sesgo.

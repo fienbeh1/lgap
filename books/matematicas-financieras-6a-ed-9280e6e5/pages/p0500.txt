@@ -1,0 +1,49 @@
+11.3 Método de la suma de dígitos
+Este método, al igual que los otros dos que se estudiarán más adelante, no está autorizado por la Secretaría de Hacienda y Crédito Público para efectos fiscales; sin embargo, se utilizan de manera interna por las empresas para depreciar contablemente
+sus activos.
+El método de la suma de dígitos es un método de depreciación acelerada en el cual
+la depreciación es mayor en los primeros años de vida del activo fijo, disminuyendo en
+los años subsecuentes.
+Si DT es la depreciación total o base a depreciar de un activo fijo, entonces la depreciación anual viene dada por:
+D  ( DT )( F )
+(11.5)
+en donde F es una fracción cuyo denominador es la suma de los años de la vida útil del
+activo; de ahí el nombre de este método. Por ejemplo, si la vida útil de un activo es de
+5 años, entonces el denominador de la fracción F es
++
++
++
++
+=
+15 .
+Si n años es la vida útil de un activo, entonces el numerador de la fracción para
+el primer año es n; para el segundo año, el numerador será (n – 1), para el tercer
+año (n – 2), para el cuarto año (n – 3), y así sucesivamente. Por ejemplo, para un bien
+con 5 años de vida útil, las fracciones F serían las siguientes:
+F
+15 para el primer año
+F
+15 para el segundo año
+F
+15 para el tercer año
+F
+15 para el cuarto año
+F
+15 para el quinto año
+Ejemplo 11.9
+Un camión para el transporte urbano que cuesta $1 280 000 se espera que tenga una
+vida útil de 7 años y tenga un valor de salvamento de $150 000 al final de ese tiempo.
+Elabore la tabla de depreciación usando el método de la suma de dígitos.
+Solución
+Utilizando la ecuación (11.2), se obtiene la base a depreciar:
+=
+−
+=
+DT
+1 280 000
+150 000
+$1 130 000
+Se calcula el denominador de la fracción F sumando los dígitos de los años de la
+vida útil del camión.
+1 + 2 + 3 + 4 + 5 + 6 + 7 = 28
+Depreciación

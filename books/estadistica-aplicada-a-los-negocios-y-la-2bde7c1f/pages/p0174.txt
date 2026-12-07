@@ -1,0 +1,38 @@
+5.3 Enfoques para asignar probabilidades
+Si un experimento incluye un conjunto de eventos con todo tipo de resultados posibles,
+como los eventos “un número par” y “un número impar” en el experimento del lanzamiento del
+dado, entonces el conjunto de eventos es colectivamente exhaustivo. En el experimento del
+lanzamiento del dado, cada resultado será par o impar. Por consiguiente, el conjunto es colectivamente exhaustivo.
+COLECTIVAMENTE EXHAUSTIVO Por lo menos uno de los eventos debe ocurrir cuando se lleva a
+cabo un experimento.
+Si el conjunto de eventos es colectivamente exhaustivo y los eventos son mutuamente
+excluyentes, la suma de las probabilidades es 1. En términos históricos, el enfoque clásico de
+la probabilidad fue creado y aplicado en los siglos XVII y XVIII a los juegos de azar, como las cartas y los dados. Resulta innecesario llevar a cabo un experimento para determinar la probabilidad de un evento mediante el enfoque clásico, ya que el número total de resultados se sabe
+antes de realizar el experimento. Lanzar una moneda tiene dos posibles resultados; arrojar un
+dado tiene seis posibles resultados. Por lógica, es posible determinar la probabilidad de sacar
+una cruz al lanzar una moneda o tres caras al lanzar tres monedas.
+El enfoque clásico de la probabilidad también puede aplicarse a la lotería. En Carolina del
+Sur, uno de los juegos de la Lotería Educativa es “Pick 3”. Para concursar, una persona compra un billete de lotería y selecciona tres números entre 0 y 9. Una vez a la semana, tres números son seleccionados en forma aleatoria de una máquina que hace girar tres contenedores,
+cada uno de los cuales contiene bolas numeradas de 0 a 9. Una forma de ganar consiste en
+atinar los números, así como el orden de éstos. Dado que hay 1 000 posibles resultados (000
+a 999), la probabilidad de ganar con un número de tres dígitos es de 0.001, o 1 en 1 000.
+Probabilidad empírica
+La probabilidad empírica o frecuencia relativa, el segundo tipo de probabilidad, se basa en
+el número de veces que ocurre el evento como proporción del número de intentos conocidos.
+PROBABILIDAD EMPÍRICA La probabilidad de que un evento ocurra representa una fracción
+de los eventos similares que sucedieron en el pasado.
+En términos de una fórmula:
+Número de veces que el evento ocurre
+Probabilidad empírica 
+Número total de observaciones
+El enfoque empírico de la probabilidad se basa en la llamada ley de los grandes números. La
+clave para determinar probabilidades de forma empírica consiste en que una mayor cantidad
+de observaciones proporcionarán un cálculo más preciso de la probabilidad.
+LEY DE LOS GRANDES NÚMEROS En una gran cantidad de intentos, la probabilidad empírica de
+un evento se aproximará a su probabilidad real.
+Para explicar la ley de los grandes números, supongamos que lanzamos una moneda común.
+El resultado de cada lanzamiento es cara o cruz. Si lanza la moneda una sola vez, la probabilidad empírica de las caras es cero o uno. Si lanzamos la moneda una gran cantidad de veces,
+la probabilidad del resultado de las caras se aproximará a 0.5. La siguiente tabla muestra los
+resultados de un experimento en el que se lanza una moneda 1, 10, 50, 100, 500, 1 000 y
+10 000 veces, y, en seguida, se calcula la frecuencia relativa de las caras. Observe que conforme incrementamos el número de intentos, la probabilidad empírica de que salga una cara
+se aproxima a 0.5, que es su valor de acuerdo con el enfoque clásico de la probabilidad.

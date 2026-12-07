@@ -1,0 +1,30 @@
+Capítulo 3 Probabilidad
+Experimentos, reglas de conteo y asignación de probabilidades
+Experimentos
+Fenómeno aleatorio. Fenómeno o experimento cuyos posibles resultados conocemos pero desconocemos qué resultado particular se presentará, es decir, el resultado del fenómeno se presenta al
+azar, esto es, sin ninguna intención o plan de elección.
+Fracción probabilística. Cada uno de los posibles resultados de un fenómeno o experimento aleatorio, a los cuales puede asignarse una fracción probabilística o valor de probabilidad de ocurrencia. Por ejemplo, al lanzar una moneda al aire, hay dos posibles resultados, lado “A” o lado “B”,
+o al seleccionar un examen de un alumno existen dos posibilidades que tenga calificación aprobatoria o reprobatoria, en los ejemplos anteriores cada resultado tiene una probabilidad de ocurrencia.
+Unidad 5 1 moneda
+1/2 lado A
+1/2 lado B
+Experimento (e). Proceso mediante el cual se obtienen mediciones de un fenómeno (observaciones), que pueden ser de tipo numérico o no numérico; a cada resultado del experimento se le llama
+punto muestra. Cuando se tienen todos los resultados posibles del experimento se habrá formado
+el espacio muestral.
+1. Seleccionar a un profesional para ocupar el puesto de subdirector en la Secretaría de Turismo;
+se tienen tres opciones con base en el grado de estudios (doctorado, maestría o licenciatura).
+EJEMPLOS
+2. Registrar las ventas mensuales durante un año de un supermercado de una pequeña población.
+3. Registrar los resultados de lanzar un dado; los cuales son 1, 2, 3, 4, 5 y 6.
+4. Los resultados de un juego de fútbol son: ganar, empatar y perder.
+5. Ventas por internet; el resultado es compra o no compra.
+Espacio muestral (S). Se define como el conjunto de todos los resultados posibles que pueden obtenerse de un determinado experimento (e), por ejemplo:
+1. El experimento e1 consiste en seleccionar a un profesionista para ocupar el puesto de subdirector en la Secretaría de Turismo con base en el grado de estudios. El espacio muestral está formado por tres puntos muestrales: doctorado, maestría y licenciatura, S 5 {Doc., Mtro, Lic}.
+2. El experimento e2 consiste en seleccionar un paquete de facturas de los primeros seis meses
+del año 2017, de una tienda de ropa juvenil femenina del centro comercial Santa Cecilia. El
+espacio muestral estará formado por seis puntos muestrales, S 5 {ene., feb., marz., abr., may.,
+jun.}. En este espacio, cada punto muestral también puede representarse con numerales; por
+ejemplo, el 1 le corresponde al mes de enero, el 2 a febrero, el 3 a marzo y, así, sucesivamente,
+quedando la expresión como S 5 {1, 2, 3, 4, 5, 6}.
+La escala de los valores posibles de probabilidad se ubica siempre entre 0 y 1. La probabilidad
+de 0 significa que es difícil que el evento ocurra; cuando es de 0.5 indica que es probable que ocurra, o bien que no ocurra. Si la probabilidad es de 1, entonces es seguro que el evento ocurrirá.

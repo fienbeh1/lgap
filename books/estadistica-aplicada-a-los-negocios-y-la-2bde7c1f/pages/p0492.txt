@@ -1,0 +1,77 @@
+13.3 Coeficiente de correlación
+sión, similar a la gráfica 13-2. Se traza una recta vertical con los valores de datos en la media
+de los valores X y una recta horizontal en la media de los valores Y. En la gráfica 13-4 se agregó una recta en 22.0 llamadas
+y una recta horizontal en 45.0 copia-
+(X  ©Xn  22010  22)
+doras
+Estas rectas pasan por el “centro” de los datos y dividen
+el diagrama de dispersión en cuatro cuadrantes. Considere mover el origen de (0, 0) a (22, 45).
+(Y  ©Yn  45010  45.0).
+X = 22
+Copiadoras vendidas (Y )
+IV
+I
+Y = 45
+III
+II
+Llamadas de ventas (X )
+GRÁFICA 13-4 Cálculo del coeficiente de correlación
+Dos variables tienen una relación positiva cuando el número de copiadoras vendidas está
+por arriba de la media y el número de llamadas de ventas también se encuentra arriba de la
+media. Estos puntos aparecen en el cuadrante superior derecho (cuadrante I) de la gráfica
+13-4. De manera similar, cuando el número de copiadoras vendidas es menor que la media,
+también lo es el número de llamadas de ventas. Estos puntos se encuentran en el cuadrante
+inferior izquierdo de la gráfica 13-4 (cuadrante III). Por ejemplo, la última persona de la lista de
+la tabla 13-2, Soni Jones, hizo 30 llamadas de ventas y vendió 70 copiadoras. Estos valores
+se encuentran arriba de sus medias respectivas, por lo que este punto se ubica en el cuadrante I, que es el cuadrante superior derecho. Soni hizo 8
+más llamadas de
+ventas que la media y vendió 25
+más copiadoras que la media. Tom Keller,
+el primer nombre de la lista de la tabla 13-2, hizo 20 llamadas y vendió 30 copiadoras. Ambos
+valores son menores que sus respectivas medias, por lo que este punto se ubica en el cuadrante inferior derecho. Tom hizo 2 llamadas menos y vendió 15 copiadoras menos que las
+medias respectivas. Las desviaciones del número medio de llamadas de ventas y del número
+medio de copiadoras vendidas de los 10 representantes de ventas se resumen en la tabla
+13-3. La suma de los productos de las desviaciones de las medias respectivas es 900. Es
+decir, el término ©(X  X)(Y  Y )  900.
+(X  X  30  22)
+(Y  Y  70  45)
+En los cuadrantes superior derecho e inferior izquierdo, el producto de
+es
+positivo debido a que los dos factores tienen el mismo signo. En el ejemplo, esto sucede con
+(X  X)(Y  Y )
+TABLA 13-3 Desviaciones de la media y sus productos
+Representante de ventas Llamadas, X
+Ventas, Y
+X 
+Y 
+(X 
+)(Y 
+)
+Y
+X
+Y
+X
+Tom Keller
+2
+15
+Jeff Hall
+Brian Virost
+2
+5
+Greg Fish
+Susan Welch
+12
+15
+Carlos Ramírez
+12
+5
+Rich Niles
+2
+5
+Mike Kiel
+2
+10
+Mark Reynolds
+2
+15
+Soni Jones

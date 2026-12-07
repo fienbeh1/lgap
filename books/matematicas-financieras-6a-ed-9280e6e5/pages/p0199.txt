@@ -1,0 +1,53 @@
+El interés compuesto que se ganó fue de:
+I
+1 060 162.28
+325 000 = 735 162.28
+=
+−
+■
+Ejemplo 6.3
+¿Qué cantidad de dinero se habrá acumulado al cabo de 5 años si se invierten $75 000
+al 1.12% mensual con intereses capitalizables cada bimestre?
+Solución
+La tasa de interés es del 1.12% mensual, pero pagadera cada bimestre; por lo tanto, se
+paga el 2.24% en cada período bimestral.
+Como el tiempo total de inversión es de 5 años, entonces el número total de períodos de capitalización será de 30 bimestres, ya que cada año consta de 6 bimestres.
+Al sustituir los datos en la fórmula (6.2), se tiene:
+F
+75 000(1 + 0.0224)30
+F
+$145 776.15
+■
+Ejemplo 6.4
+¿Qué interés producirá un capital de $50 000 invertido al 15% anual compuesto cada
+28 días, en 2 años? Utilice el
+a) año natural y
+b) año comercial.
+Solución
+a) La frase “compuesto cada 28 días” significa “capitalizable cada 28 días”. La tasa
+de interés por período de capitalización se obtiene de la siguiente forma:
+Un año natural tiene
+13.03571429 períodos de 28 días. Por lo tanto, la
+tasa de interés por período de capitalización será:
+15%
+13.03571429
+1.150684931% por período de 28 días
+En 2 años de inversión, se tendrán (2) (13.03571429)  26.07142858 períodos de
+capitalización.
+Al sustituir los datos en la ecuación 6.2, se tiene:
+F
+50 000(1 + 0.01150684931)26.07142858
+F
+$67 377.43
+Por lo tanto,
+=
+−
+=
+I
+67 377.43
+50 000
+$17 377.43
+b) Un año comercial tiene
+12.85714286 períodos de 28 días. Por lo tanto, la
+tasa de interés por período de capitalización será:
+Matemáticas financieras

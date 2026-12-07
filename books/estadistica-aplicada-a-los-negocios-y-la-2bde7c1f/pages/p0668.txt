@@ -1,0 +1,35 @@
+Comandos de software
+36. Visite el sitio del Bureau of Labor Statistics en www.bls.gov y haga clic en la opción Consumer
+Price Index, seleccione Consumer Price Index—All Urban Consumers (Current Series), luego
+U.S. All items, 1982-1984  100 y haga clic en Retrieve data, en la parte inferior. Pida el resultado anual de los últimos 10 o 20 años. Elabore la ecuación de regresión del Índice de Precios al
+Consumidor anual durante el periodo seleccionado. Utilice el enfoque lineal y el logarítmico. ¿Cuál
+considera mejor?
+37. Desarrolle la recta de tendencia de los últimos 10 años de una compañía grande o bien conocida,
+como GM, General Electric o Microsoft. Visite el sitio web de la compañía. La mayoría de las
+empresas tienen una sección denominada “Financial Information” o alguna similar. En esa ubicación busque las ventas durante los últimos 10 años. Si no conoce el sitio web de la compañía, vaya
+a la sección financiera de Yahoo! o USA Today, donde hay una ubicación para “symbol lookup”.
+Escriba el nombre de la compañía, lo que le dará el símbolo. Busque la compañía por medio de su
+símbolo y deberá encontrar la información. El símbolo de GM es sólo GM, y el de General Electric
+es GE. Haga un comentario sobre la recta de tendencia de la compañía que seleccionó durante el
+periodo. ¿Aumenta o disminuye la tendencia? La recta de tendencia, ¿sigue una ecuación lineal o
+logarítmica?
+38. Seleccione uno de los indicadores económicos más importantes, como el Promedio Industrial Dow
+Jones, Nasdaq o el S&P 500. Desarrolle la recta de tendencia del índice durante los últimos años,
+con el valor del índice al cierre de año o de los últimos 30 días seleccionando el valor de cierre del
+índice de los últimos 30 días. Puede ubicar esta información en muchos lugares. Por ejemplo, visite http://finance.yahoo.com, haga clic en Nasdaq a la izquierda, seleccione Historical Prices y un
+periodo, tal vez los últimos 30 días, y encontrará la información. Haga un comentario sobre la recta
+de la tendencia que elaboró. La recta de la tendencia, ¿aumenta o disminuye? ¿Sigue una ecuación lineal o logarítmica?
+Ejercicios de la base de datos
+39. Consulte los datos Baseball 2009, con información respecto de la temporada de la Liga Mayor de
+Béisbol 2009. Los datos incluyen el salario medio de los jugadores desde 1989. Trace la información y elabore una ecuación de tendencia lineal. Escriba un reporte breve de sus averiguaciones.
+Comandos de software
+1. Los comandos en MegaStat para elaborar los índices estacionales de las páginas 625 y 626 son:
+a)
+Escriba el periodo codificado y el valor de la serie de
+tiempo en dos columnas. Quizá también desee incluir
+información sobre los años y trimestres.
+b)
+Seleccione MegaStat, Time/Forecasting y Deseasonalization, y oprima Enter.
+c)
+Escriba el rango de los datos, indique que los datos son
+del primer trimestre y haga clic en OK.

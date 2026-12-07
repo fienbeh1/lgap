@@ -1,0 +1,211 @@
+⎡
+⎤
+i
+(1
+)n
+(4)
+in
+=
+−
++
+⎥⎥⎥
+L
+i
+⎢⎢⎢
++
+⎣
+⎦
+Sustituyendo la expresión (4) en la ecuación (1) se tiene,
+n
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+n
+P
+A
+i
+i
+in
+i
+(1
+)
+(1
+)
+G
+i
+−
++
+−
++
++
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+⎥⎥⎥
+(9.3) ■
+⎣
+⎦
+⎣
+⎦
+La ecuación (9.3) es la fórmula general para obtener el valor presente de una serie
+de gradiente aritmético.
+Para obtener la fórmula del valor futuro de la serie de gradiente aritmético, se utiliza la fórmula del interés compuesto:
+=
++
+F
+P
+i
+(1
+)n
+Donde P es sustituida por la ecuación (9.3). Esto es,
+⎧
+⎨⎪
+⎫
+⎬⎪
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+n
+−
+F
+A
+i
+i
+in
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+G
+i
++
+−
++
++
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+⎥⎥⎥
+n
+⎭⎪
++
+n
+⎩⎪
+⎣
+⎦
+⎣
+⎦
+Es decir,
+=
+−
++
+⎡
+⎤
+⎡
+⎤
+n
+−
+F
+A
+i
+i
+i
+G
+i
+in
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+(1
+)
++
++
+−
++
++
+⎢⎢⎢
+⎥⎥⎥
+⎢⎢⎢
+⎥⎥⎥
+n
+n
++
+n
+⎣
+⎦
+⎣
+⎦
+Simplificando la expresión anterior,
+n
+=
++
+−
+⎡
+⎤
+n
+F
+A
+i
+G
+i
+i
+in
+(1
+)
+(1
+)
+⎢⎢⎢
+⎥⎥⎥
++
++
+−
+−
+⎡⎣⎢
+⎤⎦⎥
+(9.4) ■
+i
+⎣
+⎦
+La ecuación (9.4) es la fórmula general para obtener el valor futuro de una serie de
+gradiente aritmético.
+Ejemplo 9.12
+Guillermo pide prestada cierta cantidad de dinero y firma un pagaré en el que se estipula la obligación de pagar en un año con pagos mensuales vencidos y una tasa de
+interés del 30% anual con capitalización mensual. Si el primer pago mensual es por
+$1500 y los pagos sucesivos aumentan en $300 cada mes, encuentre la cantidad de
+dinero que Guillermo pidió prestada. ¿Cuánto se paga de intereses?
+Solución
+El valor del pago número 12 se obtiene utilizando la ecuación (4.1):
+=
++
+−
+=
+a
+(12
+1)(300)
+$4800
+Por lo tanto, el diagrama de tiempo o de flujo de efectivo es el siguiente:
+12 meses
+…
+P
+Matemáticas financieras

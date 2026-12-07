@@ -1,0 +1,87 @@
+Problemas
+c) ¿Cuál es la probabilidad de que todos sean hombres?
+15. Se sabe que 90% de los estudiantes que toman un curso
+propedéutico de álgebra lo aprueba. ¿Cuál es la probabilidad de que al menos tres estudiantes de un grupo de 15
+alumnos no aprueben el curso?
+d) ¿Cuál es la probabilidad de que ninguno sea hombre?
+22. En la fábrica de juguetes MAT se fabricaron 50 muñecas
+que caminan; 40 de ellas funcionaron perfectamente y
+10 tuvieron defectos en el desplazamiento. Al seleccionar al azar una muestra de cinco de ellas, ¿cuál es la
+probabilidad de que cuatro de las cinco funcionen perfectamente?
+16. Treinta por ciento de todos los trabajadores que permiten
+que un vendedor de seguros los visite en su trabajo terminará comprando un seguro de vida. Se supone que 10
+personas han permitido que las viste un vendedor en su
+trabajo. Calcule la probabilidad de que:
+23. La compañía Sias recibió un embarque de 10 televisores.
+El fabricante informó que por descuido se enviaron tres
+televisores defectuosos. La compañía decidió probar dos
+de los 10 recibidos. ¿Cuál es la probabilidad de que ninguno de los dos esté defectuoso?
+a) a lo sumo cuatro de ellas compren un seguro de vida.
+b) al menos cuatro personas lo compren.
+17. Una compañía manufacturera tiene un plan de muestreo
+para inspeccionar las partes que adquiere. Se seleccionan aleatoriamente 20 partes de un gran lote y se realizan las pruebas correspondientes. Si se encuentran dos o
+más partes defectuosas, el lote será rechazado y devuelto
+al proveedor; de lo contrario, será aceptado. En caso de
+que el lote contenga exactamente 10% de partes defectuosas,
+24. Un profesor de estadística tiene un conjunto de 15 preguntas de opción múltiple referentes a distribuciones
+probabilísticas. Cuatro de estas preguntas se relacionan
+con distribuciones probabilísticas de variable aleatoria
+continua. ¿Cuál es la probabilidad de que al menos una
+de cinco preguntas sobre variable aleatoria continua aparezca en el próximo examen?
+a) ¿cuál es la probabilidad de que el lote sea aceptado?
+25. Una microempresa de reparto de paquetería cuenta con
+15 vehículos de reparto en la ciudad de Toluca. Seis de
+los choferes de estos vehículos reportan problemas con el
+motor. El gerente selecciona cinco vehículos al azar para
+revisarlos. ¿Cuál es la probabilidad de que dos de los vehículos de reparto tengan problemas con el motor?
+b) ¿cuál es la probabilidad de que el lote sea rechazado?
+18. El administrador de un laboratorio ordenó realizar un estudio acerca de la efectividad que tiene un nuevo medicamento lanzado al mercado. La compañía que contrata
+para realizar el estudio toma una muestra en forma aleatoria de 30 personas que consumieron el medicamento
+(pacientes). El estudio revela que el medicamento tiene
+una efectividad de 50%; es decir, en promedio de cada
+100 pacientes que lo tomaron, 50 se curaron. Sea x el
+número de pacientes curados. ¿Qué probabilidad hay de
+que:
+26. Una encuesta en una oficina pública revela que de 10
+empleados hombres, siete de ellos tenían esposas que
+trabajaban. Se seleccionan tres trabajadores al azar.
+¿Qué probabilidad hay de que a lo sumo cuando mucho
+uno de ellos tenga una esposa que trabaje?
+27. De 15 ingenieros especializados en producción, se seleccionan 12 para ser entrenados en una nueva planta del
+corporativo en un nuevo proceso de producción. Ocho de
+estos ingenieros ya habían tomado un curso de capacitación previo. ¿Cuál es la probabilidad de que cinco de los
+enviados al nuevo curso hayan tomado el anterior?
+a) 20 o menos pacientes se curen?
+b) 18 o más se curen?
+c) más de 12, pero menos de 22 pacientes se curen?
+19. En el último semestre de la licenciatura en informática
+en la FCA, 60% de los alumnos tiene un promedio de 8.
+¿Cuál es la probabilidad de que en una muestra de 10
+alumnos seleccionados aleatoriamente del último semestre se encuentren:
+28. Rodríguez y Asociados Contadores realiza una auditoría
+en una empresa mediante una muestra de 10 de las 87
+cuentas que tiene la compañía. El contador en jefe detecta que 13 de ellas tenían errores. ¿Qué probabilidad
+hay de que en la muestra se incluyan exactamente dos
+cuentas que presenten errores?
+a) cinco alumnos con promedio de 8?
+b) más de cinco alumnos con promedio de 8?
+c) al menos cinco alumnos con promedio de 8?
+29. BanSur ha detectado que en 250 cuentas de ahorro juvenil, 12 de ellas han sido alteradas por medio de su portal
+en internet. Las alteraciones solo pueden detectarse mediante una auditoría muy minuciosa. El auditor elige una
+muestra de 5 cuentas juveniles. ¿Qué probabilidad hay
+de que se descubra por lo menos una de las cuentas juveniles alterada?
+d) entre dos y siete alumnos con promedio de 8?
+20. En un café internet se tienen 25 computadoras, cinco de
+las cuales han estado fallando últimamente. ¿Cuál es la
+probabilidad de que al elegir tres para trabajar, ninguna
+esté defectuosa?
+21. En una empresa frutícola hay 25 empleados (14 hombres
+y 11 mujeres), de lo que cinco de ellos faltaron el lunes.
+30. Determine la media y la desviación estándar del número
+de cuentas alteradas descubiertas en la auditoría del problema 29.
+a) ¿Cuál es la probabilidad de que dos de los ausentes
+sean mujeres?
+31. La pastelería La Estrella elabora galletas con chispas de
+chocolate que aparentemente siguen una distribución de
+b) ¿Cuál es la probabilidad de que dos de los ausentes
+sean hombres?

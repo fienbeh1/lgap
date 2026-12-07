@@ -1,0 +1,44 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+¿Cuál es mejor: el esquema de puntos o el diagrama de tallo y hojas? En realidad, este
+dilema es cuestión de elección y conveniencia personal. Para presentar datos, en especial con
+una gran cantidad de observaciones, usted se dará cuenta de que los diagramas de puntos
+se utilizan con mayor frecuencia. Encontrará diagramas de puntos en la literatura analítica,
+informes de marketing y, en ocasiones, informes anuales. Si realiza un análisis rápido para
+usted mismo, los diagramas de tallo y hojas son accesibles y fáciles, en particular en relación
+con un conjunto pequeño de datos.
+Autoevaluación 4-1
+1.
+El siguiente diagrama muestra el número de empleados en cada una de las 142 tiendas de Home
+Depot ubicadas al sureste de Estados Unidos.
+Número de empleados
+a) ¿Cuáles son los números máximo y mínimo de empleados por tienda?
+b) ¿Cuántas tiendas emplean a 91 personas?
+c) ¿Alrededor de qué valores tiende a acumularse el número de empleados por tienda?
+2.
+La tasa de recuperación de 21 acciones es la siguiente:
+8.3
+9.6
+9.5
+9.1
+8.8
+11.2
+7.7
+10.1
+9.9
+10.8
+10.2
+8.0
+8.4
+8.1
+11.6
+9.6
+8.8
+8.0
+10.4
+9.8
+9.2
+Organice esta información en un diagrama de tallo y hojas.
+a) ¿Cuántas tasas son menores que 9.0?
+b) Haga una lista de las tasas en la categoría que va de 10.0 a 11.0.
+c) ¿Cual es la mediana?
+d ) ¿Cuáles son las tasas máxima y mínima de recuperación?

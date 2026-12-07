@@ -1,0 +1,56 @@
+5. Encuentre el término número 100 de la sucesión
+32 , 1
+16 ,
+8 , 1
+4 , …
+
+
+6. Encuentre el n-ésimo término de la sucesión geométrica cuyo primer
+término es 10 y la razón común es 2. Calcule el décimo término.
+7. Encuentre el n-ésimo término de la sucesión geométrica cuyo primer
+término es 6 y la razón común es 2. Calcule el décimo tercer término.
+8. ¿Cuál es el n-ésimo término y el décimo sexto término de la sucesión
+1.3, 1.69, 2.197, 2.8561, …
+9. Para cada una de las siguientes sucesiones, calcule la suma indicada.
+a) 6, 24, 96, … calcule S12
+b) 5, 15, 45, … calcule S10
+c) 1,
+1.05 ,
+(1.05) ,
+(1.05) ,…
+, calcule S18
+d) 5
+…
+−
++
+−
++
+, calcule S20
+10. Halle el doceavo término de la sucesión m
+n
+m n
+m n
+,
+,
+,…
+11. ¿Cuántos términos hay en cada una de las siguientes sucesiones?
+a) 2, 3, 4.5, …, 389.2390137
+b) 1/3, 1, 3, 9, …, 59 049
+12. La sucesión geométrica 1, …, 14 348 907 consta de 16 términos. Calcule
+la razón común.
+13. La sucesión 1
+8 , …, 8 es geométrica y consta de 7 términos. Encuentre la
+suma.
+14. El décimo término y la razón común de una sucesión geométrica son
+1536 y 2, respectivamente. Encuentre el primer término.
+15. ¿Cuál debe ser el valor de K para que la sucesión 150, K, 121.5, sea
+geométrica?
+16. El cuarto término de una sucesión geométrica es 4 y el séptimo término es 32.
+a) Calcule el primer término y la razón común.
+b) Escriba una fórmula recursiva para la sucesión.
+c) Escriba la fórmula que proporcione el n-ésimo término de la
+sucesión.
+d) Calcule a10 y S10.
+17. El quinto término de una sucesión geométrica es 21.25 y el octavo término es 2.65625.
+a) Calcule el primer término y la razón común.
+Sucesiones y series

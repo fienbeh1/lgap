@@ -1,0 +1,57 @@
+5.8 Principios de conteo
+Un orden para el primer ejemplo sería: primero el transistor, en seguida las LED y en tercer
+lugar el sintetizador. A esta distribución se le conoce como permutación.
+PERMUTACIÓN Cualquier distribución de r objetos seleccionados de un solo grupo de n posibles objetos.
+Observe que las distribuciones a b c y b a c son permutaciones diferentes. La fórmula para
+contar el número total de diferentes permutaciones es:
+(5-9)
+n Pr 
+n!
+(n  r)!
+donde:
+n representa el total de objetos;
+r representa el total de objetos seleccionados.
+Antes de resolver los dos problemas planteados, note que en las permutaciones y las
+combinaciones (que se plantean en breve) se emplea la notación denominada n factorial. Ésta
+se representa como n! y significa el producto de
+Por ejemplo,
+1  120.
+5!  5 # 4 # 3 # 2 #
+n(n  1)(n  2)(n  3) p (1).
+Muchas calculadoras tienen una tecla con x!, que ejecuta el cálculo. Ahorrará mucho tiempo. Por ejemplo, la calculadora Texas Instrument TI-36X tiene la siguiente tecla:
+x!
+10x
+LOG
+Es la tercera función, así que revise el manual del usuario o internet para leer las instrucciones.
+La notación factorial se puede eliminar cuando los mismos números aparecen tanto en el
+numerador como en el denominador, como se muestra a continuación:
+6!3!
+4!  6 # 5 # 4 # 3 # 2 # 1(3 # 2 # 1)
+4 # 3 # 2 # 1
+ 180
+Por definición, cero factorial, que se escribe 0!, es 1. Es decir que 0!  1.
+Ejemplo
+Respecto del grupo de tres piezas electrónicas que se van a montar en cualquier orden, ¿de
+cuántas formas se pueden montar?
+Solución
+Hay tres piezas electrónicas que van a montarse, así que n  3. Como las tres se van a insertar en la unidad conectable, r  3. De acuerdo con la fórmula (5-9), el resultado es:
+n Pr 
+n!
+(n  r)! 
+3!
+(3  3)!  3!
+0!  3!
+1  6
+Podemos verificar el número de permutaciones que obtuvimos con la fórmula de las permutaciones. Determinamos cuántos espacios hay que llenar y las posibilidades para cada
+espacio. En el problema de las tres piezas electrónicas, hay tres lugares en la unidad conectable para las tres piezas. Hay tres posibilidades para el primer lugar, dos para el segundo (una
+se ha agotado) y una para el tercero:
+(3)(2)(1) 
+6 permutaciones
+Las seis formas en que las tres piezas electrónicas, representadas con las letras A, B, C, se
+pueden ordenar, es:
+ABC
+BAC
+CAB
+ACB
+BCA
+CBA

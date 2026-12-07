@@ -1,0 +1,51 @@
+Ejemplo 6.43
+La economía mexicana experimentó una inflación del 6.53% en el año 2008. Suponiendo
+que esta tasa de inflación se hubiera mantenido constante a partir de entonces, calcule el precio que habría alcanzado un escritorio en diciembre del 2015, sabiendo que en
+diciembre del 2008 tenía un precio de $2180.
+Solución
+Mediante la ecuación (6.12) se obtiene el valor futuro del escritorio, expresado en pesos corrientes, o sea, en pesos de diciembre del 2015.
+(
+)
+=
++
+=
+VC
+2 180 1
+0.0653
+$3 394.38
+Los $3394.38 serían la estimación del valor futuro del escritorio, en pesos de diciembre del 2015, de haberse mantenido constante la tasa de inflación anual.
+■
+Ejemplo 6.44
+La inflación mensual en un país de la Unión Europea se ha mantenido aproximadamente constante en 0.37%. ¿Cuál era el precio de un bien hace 14 meses si actualmente cuesta 194.60 euros?
+Solución
+Se conoce el valor actual del bien, en euros corrientes o nominales. Para calcular su
+valor hace 14 meses es necesario descontar la inflación ocurrida en el período, mediante la ecuación (6.13).
+=
++
+=
+VR
+194.60
+(1
+0.0037)
+184.79
+euros
+■
+Ejemplo 6.45
+La inflación del mes de enero del 2014 fue del 0.89%. Si esta tasa de inflación mensual
+se hubiera mantenido constante todos los meses del año, ¿qué tasa de inflación se
+hubiera tenido a fin de año?
+Solución
+Para obtener la tasa de inflación acumulada en el año (tasa de inflación anualizada)
+se utiliza la fórmula (6.12), suponiendo un valor para VR, por ejemplo, $100. Entonces,
+Por lo tanto,
+Matemáticas financieras
+VR  $100
+n  12 meses
+l  0.89% cada mes
+=
++
+=
+VC
+100(1
+0.0089)
+$111.22

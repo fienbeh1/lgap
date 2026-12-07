@@ -1,0 +1,14 @@
+Capítulo 1 Estadística descriptiva Parte 1
+3. Oprimir el botón seleccionar datos en la barra de herramienta de gráficos, después aparece la
+ventana seleccionar datos de origen y en la subventana etiquetas del eje horizontal oprimir el
+botón editar, después seleccionar todos los datos de la columna punto medio o marca de clase
+(Xi) en el cuadro de distribución de frecuencia, utilizando la ventana de Rótulos del eje (ver
+figura 1.24).
+F
+Figura 1.24
+4. En la subventana Etiquetas del eje horizontal (categorías) se muestra la serie de datos de la
+columna del punto medio y en la gráfica se observa cómo queda la serie de datos en el eje de
+las abscisas (ver figura 1.25).
+F
+Figura 1.25
+5. Se debe especificar el título de la gráfica, la etiqueta del eje X (equis) y la del eje de las Y; después, desactivar líneas de división.

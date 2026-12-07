@@ -1,0 +1,99 @@
+4PMVDJÓO
+Como el valor presente es el capital de un monto dado, se debe calcular, en primer
+lugar, el monto de la deuda. Esto es,
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+170 000 1+
+0.24
+$238 000
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+(
+)
+=
+Por lo tanto, el valor presente de la deuda 6 meses antes de su vencimiento será:
+=
+VP
+238 000
+$212 500
+■
+=
+1+
+0.24
+(6)
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+Cuando el tiempo en un préstamo está dado en días, es necesario convertir la tasa de
+interés anual a una tasa de interés por día. Cuando la tasa anual se convierte a tasa
+diaria utilizando el año natural (365 días o 366 si el año es bisiesto) como divisor en la
+fórmula del interés simple o del monto, el interés obtenido se llama JOUFSÊTFYBDUP.
+Cuando se lleva a cabo la conversión utilizando como divisor el número 360, se dice
+que se está utilizando el BÒPDPNFSDJBM. En este caso, el interés obtenido se llama inUFSÊTDPNFSDJBM, o JOUFSÊTPSEJOBSJP.
+&KFNQMP
+Calcule el interés comercial y exacto de un préstamo por $18 300 al 35% y 48 días de
+plazo.
+4PMVDJÓO
+Interés comercial
+Interés exacto
+⎠
+⎟⎟
+=
+I
+(18 300)
+0.35
+(48)
+$854
+⎞
+⎛
+⎝
+⎜⎜
+=
+⎠
+⎟⎟
+=
+I
+(18 300)
+0.35
+(48)
+$842.30
+⎞
+⎛
+⎝
+⎜⎜
+=
+Como se puede observar, el interés comercial resulta más elevado que el interés
+exacto para el mismo capital, tasa de interés y tiempo. Esta ganancia extra hace que el
+año comercial sea muy utilizado en los bancos, casas de bolsa y en comercios que venden a crédito.
+■
+El año comercial es utilizado por bancos, casas de bolsa y comercios en, prácticamente,
+todas sus operaciones financieras. El año comercial se debe a una costumbre surgida
+entre los prestamistas de la Edad Media, los cuales definieron el año comercial como
+aquel formado de 12 meses de 30 días cada uno. La razón por la cual el año se definió
+de esta forma no está muy clara. El uso del año natural en los cálculos financieros
+prácticamente no se utiliza en México. En este libro se verán ejemplos y ejercicios con
+ambos tipos de interés; sin embargo, si el problema no menciona de manera explícita cuál
+interés debe calcularse, entonces se supone que se trata del interés comercial.
+En muchas ocasiones, el periodo entre el momento en que se toma un préstamo o
+se invierte un determinado capital y su vencimiento se indica mediante fechas. Para
+calcular el tiempo transcurrido entre dos fechas, se cuentan los días efectivos calendario. Al calcular el número de días se acostumbra excluir el primer día e incluir el
+La práctica general en
+Estados Unidos es utilizar el
+interés ordinario. En Canadá,
+Costa Rica y algunos otros
+países se utiliza el interés
+exacto.
+Matemáticas financieras

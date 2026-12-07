@@ -1,0 +1,47 @@
+6.5 Distribución de probabilidad binomial
+8.
+La Downtown Parking Authority, de Tampa, Florida, reportó los siguientes datos de una muestra
+de 250 clientes relacionados con el número de horas que se estacionan los automóviles y las cantidades que pagan.
+Número de horas
+Frecuencia
+Pago
+$ 3.00
+6.00
+9.00
+12.00
+14.00
+16.00
+18.00
+20.00
+a) Convierta la información del número de horas de estacionamiento en una distribución de probabilidad. ¿Es una distribución de probabilidad discreta o continua?
+b) Determine la media y la desviación estándar del número de horas de estacionamiento. ¿Qué
+respondería si se le pregunta por el número de horas que se estaciona un cliente normal?
+c) Calcule la media y la desviación estándar del pago.
+6.5 Distribución de probabilidad binomial
+La distribución de probabilidad binomial es una distribución de probabilidad discreta que se
+presenta con mucha frecuencia. Una de sus características consiste en que sólo hay dos posibles resultados en un determinado ensayo del experimento. Por ejemplo, el enunciado en una pregunta de cierto o falso puede ser o cierto o falso.
+Los resultados son mutuamente excluyentes, lo
+cual significa que la respuesta a una pregunta de
+cierto o falso no puede ser al mismo tiempo cierta
+o falsa. En otro ejemplo, un producto se clasifica
+como aceptable o inaceptable por el departamento de control de calidad; un trabajador se clasifica como empleado o desempleado, y una llamada
+da como resultado que el cliente compre el producto o no lo compre. Con frecuencia, se clasifican los dos posibles resultados como éxito y
+fracaso. Sin embargo, esta clasificación no implica que un resultado sea bueno y el otro malo.
+OA5 Describir y calcular las
+probabilidades de una
+distribución binomial.
+Otra característica de la distribución binomial es el hecho de que la variable aleatoria es
+el resultado de conteos. Es decir, se cuenta el número de éxitos en el número total de ensayos. Lance una moneda equilibrada cinco veces y cuente el número de veces que aparece una
+cara; seleccione 10 trabajadores y liste cuántos tienen más de 50 años, o seleccione 20 cajas
+de Raisin Bran de Kellog y cuente el número de cajas que pesan más de lo que indica el
+paquete.
+Una tercera característica de una distribución binomial consiste en que la probabilidad de
+éxito es la misma de un ensayo a otro. Dos ejemplos son:
+• La probabilidad de que adivine la primera pregunta de una prueba de verdadero o falso
+(éxito) es de un medio. Esto constituye el primer ensayo. La probabilidad de que adivine
+la segunda pregunta (segundo ensayo) también es de un medio; la probabilidad de éxito
+en el tercer ensayo es un medio y así sucesivamente.
+• Si la experiencia reveló que el puente giratorio sobre Intercoastal Waterway, en Socastee,
+se elevó una de cada 20 veces que usted se aproximó a él, entonces la probabilidad es
+un veinteavo (un éxito) de que se eleve la próxima ocasión que se acerque a él, es de un
+veinteavo la siguiente vez y así consecutivamente.

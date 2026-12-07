@@ -1,0 +1,83 @@
+146 Administración de proyectos
+ES:05/02/09 EF:06/02/09
+ES:06/02/09 EF:06/02/09
+Actividad A
+ES:29/01/09 EF:29/01/09
+ES:29/01/09 EF:02/02/09
+Inicio
+Actividad E
+cierre
+Dur. 0 días H: 0 días
+Dur. 3 días
+H: 2 días
+Dur. 2 días
+H: 0 días
+Dur. 0 días
+H: 0 días
+LS:29/01/09 LF:29/01/09
+LS:02/02/09 LF:04/02/09
+LS:05/02/09 LF:06/02/09
+LS:06/02/09 LF:06/02/09
+ES:29/01/09 EF:30/01/09
+ES:02/02/09 EF:03/02/09
+ES:04/02/09 EF:04/02/09
+Actividad D
+Actividad B
+Actividad C
+Dur. 1 días
+Dur. 2 días
+Dur. 2 días
+H: 0 días
+H: 0 días
+H: 0 días
+LS:29/01/09 LF:30/01/09
+LS:02/02/09 LF:03/02/09
+LS:04/02/09 LF:04/02/09
+Figura 4.18 Diagrama de red con ruta crítica
+Errores y omisiones cometidos frecuentemente
+Se omiten en la red las actividades de
+administración del proyecto.
+No se sigue la lógica del trabajo requerida en el proyecto para defi nir la red.
+No se realiza al menos una iteración
+en su defi nición para verifi car el uso
+correcto de los recursos disponibles,
+quedando en paralelo actividades
+que sólo se podrán realizar en serie
+por falta de recursos.
+•
+•
+•
+Criterios de terminación
+•
+validada por el cliente y el patrocinador del proyecto y verifi cada por un
+miembro del equipo de trabajo.
+Se cuenta con una red completa que
+incluye actividades de producción
+de entregables y de soporte. Ha sido
+4.2.4.2 Cronograma
+El Cronograma del proyecto es un gráfi co que generalmente toma la forma de un diagrama de barras, donde en el eje de las x encontramos el tiempo, y en el de las y los nombres
+de las actividades y las actividades mismas en forma de barras, representando su duración en periodos/calendario.
+Conviene precisar los hitos del proyecto en el gráfi co, entendiendo por hitos los eventos
+relevantes, como la terminación de una actividad importante.
+Errores y omisiones cometidos frecuentemente
+La planifi cación la realizó una sola
+persona, en soledad, y los demás
+participantes no conocen realmente
+el proyecto ni tuvieron oportunidad
+de dar su opinión.
+Los tiempos del proyecto fueron
+estimados de manera optimista,
+incompleta o imprecisa, sin considerar todos los factores que intervienen
+en él, como la adecuada elección de
+materiales, herramientas, equipos y
+economías de escala, y los imprevistos que pudieran aparecer durante
+su ejecución.
+Toda planifi cación se realiza con
+base en supuestos y restricciones; si
+éstos cambian, se modifi cará la planifi cación del proyecto. Sin embargo,
+pocas veces se tiene conciencia de
+cuáles son los supuestos y restricciones en cada proyecto, y rara vez se
+documentan.
+•
+•
+•

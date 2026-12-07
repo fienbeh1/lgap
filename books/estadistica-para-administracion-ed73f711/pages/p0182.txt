@@ -1,0 +1,59 @@
+Capítulo 3 Probabilidad
+Propiedades de la probabilidad axiomática
+1. P(S) 5 1
+2. Si el número real es pi, es llamada probabilidad de un punto muestral cualesquiera.
+a) pi $ 0, i 5 1, 2, ..., k
+b) pi 1 p2 1 ... 1 pk 5 1
+3. Si todos los números real pi del espacio muestral, son mutuamente excluyentes entre sí, entonces:
+k
+i 5
+i 5 1, 2, ..., k
+x
+1 p
+i
+4. Sea el suceso A entonces su probabilidad es: 0 # P(A) # 1
+5. Si todos los números reales pi del suceso A, son mutuamente excluyentes entre sí, entonces:
+j
+( )
+x
+Z 0
+l
+P A
+p
+i
+i
+i 5 1, 2, ..., j
+Ley de la multiplicación
+La probabilidad de la intersección de dos sucesos (A y B) se conoce como probabilidad conjunta;
+por consiguiente, la ley general de la multiplicación y la regla especial de la multiplicación también
+se emplean para encontrar esta probabilidad conjunta.
+Antes de estudiar la ley general de la multiplicación y la regla especial de la multiplicación, se
+analizará la probabilidad incondicional y la probabilidad condicional.
+Probabilidad incondicional
+Se tienen dos sucesos A y B. A la probabilidad de que ocurra un suceso A sin considerar que ocurra el suceso B, se le llama probabilidad incondicional, lo anterior se cumple, si los sucesos A y B
+son independientes. Esta probabilidad también es conocida como probabilidad marginal y los
+números base para su cálculo se encuentran en el margen del cuadro 3.15.
+C
+Cuadro 3.15 Asignaturas
+Economía (E )
+Administración (A)
+Total
+Promedio # 9
+Promedio . 9
+Total
+El cálculo de probabilidades marginales con base en la tabla anterior es:
+Sucesos:
+A: el estudiante curse la asignatura de Economía
+( )
+P A 5
+B: el estudiante curse la asignatura de Administración
+(
+)
+P B 5
+C: el estudiante tenga promedio mayor que 9
+(
+)
+P C 5
+D: el estudiante tenga promedio menor o igual que 9
+( )
+P A 5

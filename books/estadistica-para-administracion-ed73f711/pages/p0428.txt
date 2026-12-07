@@ -1,0 +1,77 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Coeficientes
+Error típico
+Estadístico t
+Probabilidad
+Inferior 95%
+Superior 95%
+2.7317487227
+0.197792669
+0.789958836
+0.035078362
+3.458089968
+5.638600504
+0.01807944
+0.00243334
+0.701094892
+0.107621069
+4.762402561
+0.287964669
+Intercepción
+X
+13. a) Y 5 280.44 1 6.49x
+b) Se 5 10.23
+c) Y 5 373.96
+14. a) sí; b) no
+15. a) Coeficiente de determinación 5 0.008; b) Coeficiente de correlación 5 0.090
+Model Summary
+Adjusted R
+Std. Error of
+the Estimate
+Model
+R
+R Square
+Square
+.090a
+.008
+2.116
+3.06959
+a. Predictors: (Constant), Nivel de ruido (prob 15)
+16. a) Coeficiente de determinación 5 0.7725
+b) Coeficiente de correlación 5 0.8789
+c) Se 5 5.938
+d) 54.278
+Model Summary
+Adjusted R
+Std. Error of
+the Estimate
+Model
+R
+R Square
+Square
+.879a
+.773
+.744
+5.9382
+a. Predictors: (Constant), Nivel de ruido (prob 16)
+17. a) Coeficiente de determinación 5 0.723
+b) Coeficiente de correlación 5 0.851
+c) Se 5 21.457
+d) 191.408
+Model Summary
+Adjusted R
+Std. Error of
+the Estimate
+Model
+R
+R Square
+Square
+.851a
+.723
+.689
+21.4574
+a. Predictors: (Constant), Calificación (prob 17)
+18. a) El grado de asociación que existe entre dos variables X y Y cuando se usa una muestra de
+puntos para encontrar las rectas de regresión.
+b) Relación entre dos tipos de variación, la variación de los valores de Y en un conjunto de
+datos alrededor de la recta de regresión y de su media; también el coeficiente de determinación es igual a la suma de cuadrados de la regresión entre la suma total de cuadrados:

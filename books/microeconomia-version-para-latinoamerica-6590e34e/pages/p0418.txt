@@ -1,0 +1,89 @@
+CAPÍTULO 16 Externalidades
+Acciones gubernamentales para enfrentar
+los costos externos
+Los tres métodos principales que utilizan los gobiernos
+para enfrentar las externalidades son:
+■Impuestos.
+■Cargos por emisión de contaminantes.
+■Permisos de emisión negociables.
+Impuestos El gobierno puede utilizar los impuestos como un incentivo para que los productores reduzcan sus
+niveles de contaminación. Cuando se emplean de esta
+manera, los impuestos se denominan impuestos pigouvianos,
+en honor de Arthur Cecil Pigou, el economista británico
+que desarrolló por primera vez este método para el control de externalidades en la década de 1920.
+Al establecerse una tasa impositiva igual al costo marginal externo, las empresas pueden verse obligadas a comportarse de la misma manera que si el costo de la externalidad recayera directamente sobre ellas. Para ver cómo las
+acciones del gobierno pueden cambiar los resultados del
+mercado frente a las externalidades, volvamos al ejemplo
+de las fábricas de productos químicos y el río.
+Supongamos que el gobierno ha valorado con precisión el costo marginal externo y aplica a las fábricas un
+impuesto exactamente igual a dicho costo. En la figura
+16.4 se ilustran los efectos de este impuesto.
+La curva de demanda y de beneficio marginal social,
+D  BMS, y la curva de costo marginal de las empresas,
+CM, son las mismas que en la figura 16.2. El impuesto
+a la contaminación es igual al costo marginal externo de
+la contaminación. Para obtener la curva de oferta del mercado sumamos este impuesto al costo marginal privado.
+La curva que se obtiene es O  CM  impuesto  CMS.
+Esta curva es la curva de oferta del mercado, porque nos
+indica la cantidad ofrecida a cada precio, dado el costo
+marginal de las empresas y el impuesto que deben pagar.
+Esta curva es también la curva de costo marginal social,
+ya que el impuesto a la contaminación establecido es
+igual al costo marginal externo.
+Ahora la demanda y la oferta determinan el precio de
+equilibrio del mercado a 150 dólares por tonelada y la
+cantidad de equilibrio en 2 000 toneladas de sustancias
+químicas por mes. En esta escala de producción de dichas
+sustancias, el costo marginal social es de 150 dólares, y
+el beneficio marginal social es de 150 dólares; por lo
+tanto, el resultado es eficiente. Las empresas incurren
+en un costo marginal de 88 dólares por tonelada y pagan
+un impuesto de 62 dólares por tonelada. El gobierno
+obtiene un ingreso de 124 000 dólares mensuales por
+concepto de impuestos.
+Cargos por emisión de contaminantes Los cargos por
+emisión de contaminantes son una alternativa a los impuestos cuya finalidad es confrontar a quienes contaminan
+con el costo externo de contaminar. El gobierno establece
+un precio por unidad de contaminación. Cuanto más
+contaminantes genere una empresa, más pagará por concepto de cargos por emisiones. Este método para hacer
+FIGURA 16.4
+Un impuesto a la
+contaminación para lograr
+un resultado eficiente
+Precio y costo (dólares por tonelada)
+O = CM + impuesto = CMS
+Costo marginal
+social y beneficio
+marginal social
+Equilibrio
+eficiente de
+mercado
+Impuesto
+sobre la
+contaminación
+CM
+Ingreso por
+impuestos
+D = BMS
+Cantidad (miles de toneladas de sustancias químicas por mes)
+Aquí se ha aplicado un impuesto a la contaminación por
+un monto igual que el costo marginal externo de la contaminación. La curva de oferta se convierte en la curva del costo
+marginal privado, CM, más el impuesto O = CM + impuesto.
+El equilibrio del mercado ocurre a un precio de 150 dólares
+por tonelada y una cantidad de 2 000 toneladas de sustancias químicas por mes, y es eficiente debido a que el costo
+marginal social se equipara al beneficio marginal social.
+El monto que el gobierno obtiene por impuestos está representado por el rectángulo morado.
+animación
+frente a las externalidades de la contaminación se ha empleado poco en Estados Unidos, pero es muy común en
+Europa donde, por ejemplo, Francia, Alemania y Holanda
+obligan a quienes contaminan el agua a pagar un cargo
+por eliminación de desperdicios.
+Para decidir cuál es el cargo por emisión de contaminantes que logra la eficiencia, el gobierno necesita contar
+con mucha información acerca de la industria contaminante, la cual rara vez está disponible en la práctica.
+Permisos de emisión negociables En lugar de aplicar
+un impuesto o imponer cargos por emisiones a quienes
+producen la contaminación, podría asignarse a cada uno
+de ellos un límite de contaminación permitido. Cada
+empresa conoce sus propios costos y beneficios de contaminar. Por lo tanto, la posibilidad de negociar los límites de contaminación es una forma inteligente de
+utilizar esta información privada que el gobierno ignora.
+El gobierno otorga permisos para que cada empresa pueda emitir cierta cantidad de contaminación. Las empresas

@@ -1,0 +1,53 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Datos
+n 5 12, r 5 6, p 5 0.85
+q 5 1 2 p 5 0.15
+Solución
+12!
+6!(12
+6)! 0.85 (0.15
+)
+12,6
+P
+P12,6 5 924 (0.377149515625)(0.0000113906)
+P12,6 5 0.0039695
+En Excel, 5DISTR.BINOM(6,12,0.85,), es decir, 0.0039695.
+El dueño de una microempresa ha estado estudiando los retardos de sus seis empleados. Con base
+en ello, ha determinado la probabilidad de una llegada tarde en 0.35. Para este problema se construye una distribución binomial en forma gráfica.
+EJEMPLO 10
+Solución
+Se calcula la probabilidad de 0, 1, 2, 3, 4, 5 y 6 llegadas tarde.
+C
+Cuadro 4.13
+Número de empleados que llegan tarde
+Cálculo de la probabilidad con Excel
+Probabilidad de llegar tarde
+5 DISTR.BINOM(0,6,0.35,)
+0.0754189
+5 DISTR.BINOM(1,6,0.35,)
+0.243661
+5 DISTR.BINOM(2,6,0.35,)
+0.3280052
+5 DISTR.BINOM(3,6,0.35,)
+0.2354909
+5 DISTR.BINOM(4,6,0.35,)
+0.0951021
+5 DISTR.BINOM(5,6,0.35,)
+0.0204835
+5 DISTR.BINOM(6,6,0.35,)
+0.0018383
+La figura 4.4 muestra la distribución binomial de este problema.
+0.35
+0.30
+0.25
+Probabilidad
+0.20
+retardos
+0.15
+0.10
+0.00
+0.05
+Número de empleados
+F
+Figura 4.4 Distribución de probabilidad binomial de retardos de los empleados de la
+microempresa.

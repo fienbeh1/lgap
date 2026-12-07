@@ -1,0 +1,54 @@
+Capítulo 3  Probabilidad
+Espacio muestral:
+Eléctricas (A)
+Electrónicas (B)
+Total
+Nuevas (N)
+Usadas (U)
+Total
+Calcular la probabilidad de los siguientes sucesos:
+a) ¿Cuál es la probabilidad de que sea nueva?
+N
+(
+)
+0.70
+P N
+n
+N
+b) ¿Cuál es la probabilidad de que sea eléctrica, dado que se escogió una nueva?
+P(A y N) 5 40/100
+0.57
+P A N 5
+( /
+)
+c) ¿Cuál es la probabilidad de que sea nueva dado que se escogió una eléctrica?
+P(A) 5 60/100
+y
+(
+)
+P A
+N 5
+0.67
+P N A 5
+(
+/ )
+Como se puede observar en el inciso b y c, la probabilidad condicional no es conmutativa. No es lo mismo seleccionar una máquina eléctrica dado que se escogió una nueva, que
+seleccionar una nueva dado que se escogió una eléctrica.
+P(A/N) Z P(N/A)
+Z
+d) ¿Cuál es la probabilidad de que sea eléctrica dado que se escogió una usada?
+P(U) 5 30/100
+P(A y U) 5 20/100
+y
+( / )
+(
+)
+(
+)
+0.67
+P AU
+P A
+U
+P U
+e) ¿Cuál es la probabilidad de que sea usada dado que se escogió una electrónica?
+P(B) 5 40/100 5 0.40

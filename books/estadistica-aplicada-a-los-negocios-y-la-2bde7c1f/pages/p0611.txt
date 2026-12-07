@@ -1,0 +1,102 @@
+CAPÍTULO 15 Números índice
+Ejemplo
+Los precios y las cantidades que vendió Waleska Clothing Emporium de varias prendas de vestir en mayo de 2000 y mayo de 2009 son:
+Cantidad
+Cantidad
+vendida
+vendida
+Precio
+en 2000
+Precio
+en 2009
+en 2000,
+(miles),
+en 2009,
+(miles),
+Artículo
+p0
+q0
+pt
+qt
+Corbatas (pieza)
+$ 1
+1 000
+$ 2
+Trajes (pieza)
+Zapatos (par)
+Solución
+¿Cuál es el índice de valores de mayo de 2009 con mayo de 2000 como periodo base?
+Las ventas totales en mayo de 2009 ascendieron a $10 600 000, y la cifra comparable de 2000
+es de $9 000 000. (Consulte la tabla 15-4.) Por lo tanto, el índice de valores de mayo de 2009
+con 2000  100 es 117.8. El valor de las ventas de ropa en 2009 fue 117.8% de las ventas en
+2000. En otras palabras, el valor de las ventas de ropa aumentó 17.8% de mayo de 2000 a
+mayo de 2009.
+V
+©pt qt
+©p0 q0
+(100)
+$10 600 000
+(100)
+117.8
+$9 000 000
+TABLA 15-4 Elaboración de un índice de valores de 2009 (2000  100)
+Cantidad
+Cantidad
+vendida
+vendida
+Precio
+en 2000
+p0q0
+Precio
+en 2009
+ptqt
+en 2000,
+(miles),
+(miles de
+en 2009,
+(miles),
+(miles
+Artículo
+p0
+q0
+dólares)
+pt
+qt
+de dólares)
+Corbatas (pieza)
+$ 1
+1 000
+$1 000
+$ 2
+$ 1 800
+Trajes (pieza)
+3 000
+4 800
+Zapatos (par)
+5 000
+4 000
+$9 000
+$10 600
+Autoevaluación 15-3
+El número de artículos que produjo Houghton Products en 1996 y 2009, y los precios al mayoreo de
+los dos periodos son:
+Precio
+Número producido
+Artículo producido
+Pernos de tijeras (caja)
+$ 3
+$4
+10 000
+9 000
+Compuesto para corte
+(libra)
+Varillas de tensión (pieza)
+3 000
+5 000
+a)
+Encuentre el índice de valores de la producción de 2009 con 1996 como periodo base.
+b)
+Interprete el valor del índice.
+Ejercicios
+9.
+Los siguientes son los precios y la producción de granos en agosto de 1995 y agosto de 2009.

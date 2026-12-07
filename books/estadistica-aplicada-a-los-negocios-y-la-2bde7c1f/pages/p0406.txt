@@ -1,0 +1,50 @@
+11.3 Prueba de proporciones de dos muestras
+bilidad de determinar que el valor del estadístico de prueba sea menor que 2.21 o mayor que
+2.21 es:
+Valor p
+2(.5000
+.4864)
+2(.0136)
+.0272
+El valor p de 0.0272 es menor que el nivel de significancia 0.05, por lo cual debe rechazar la
+hipótesis nula. Una vez más, la conclusión es que hay una diferencia entre las proporciones de
+mujeres jóvenes y mayores que comprarían la fragancia Heavenly.
+El sistema Minitab tiene un procedimiento para determinar de forma rápida el valor del
+estadístico de prueba y calcular el valor p. Los resultados son los siguientes.
+Observe que en el resultado de Minitab aparecen dos proporciones de las muestras, el valor
+de z y el valor p.
+Autoevaluación 11-2
+De 150 adultos que probaron un nuevo pastel sabor durazno, 87 lo calificaron como excelente. De
+200 niños muestreados, 123 lo calificaron como excelente. Con un nivel de significancia de 0.10,
+¿puede concluir que existe una diferencia significativa entre la proporción de adultos y la de niños
+que calificaron al nuevo sabor como excelente?
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la probabilidad de un error tipo I?
+c)
+¿Se trata de una prueba de una o dos colas?
+d)
+¿Cuál es la regla de decisión?
+e)
+¿Cuál es el valor del estadístico de prueba?
+f)
+¿Cuál es su decisión respecto de la hipótesis nula?
+g)
+¿Cuál es el valor p? Explique qué significa en términos de este problema.
+Ejercicios
+7.
+Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1 7 2
+Una muestra de 100 observaciones de la primera población indicó que X1 es 70. Una muestra de
+150 observaciones de la segunda población reveló que X2 es 90. Utilice un nivel de significancia
+de 0.05 para probar la hipótesis.
+a) Formule la regla de decisión.
+b) Calcule la proporción conjunta.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+8.
+Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1  2

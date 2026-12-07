@@ -1,0 +1,58 @@
+Ejercicios del capítulo
+d ) ¿Cuál es la probabilidad de que más de 10 de los asegurados seleccionados hayan utilizado la
+póliza el año pasado?
+46. Tire and Auto Supply contempla hacer una división de 2 a 1 de las acciones. Antes de realizar la
+transacción, por lo menos dos terceras partes de los 1 200 accionistas de la compañía deben
+aprobar la oferta. Para evaluar la probabilidad de que la oferta se apruebe, el director de finanzas
+eligió una muestra de 18 accionistas. Contactó a cada uno y comprobó que 14 aprobaron la propuesta. ¿Cuál es la posibilidad de este evento, si dos terceras partes de los accionistas dan su
+aprobación?
+47. Un estudio federal informó que 7.5% de la fuerza laboral de Estados Unidos tiene problemas con
+las drogas. Una oficial antidrogas del estado de Indiana decidió investigar esta afirmación. En una
+muestra de 20 trabajadores:
+a) ¿Cuántos cree que presenten problemas de adicción a las drogas? ¿Cuál es la desviación
+estándar?
+b) ¿Cuál es la probabilidad de que ninguno de los trabajadores de la muestra manifieste problemas de adicción?
+c) ¿Cuál es la probabilidad de que por lo menos uno de los trabajadores de la muestra presente
+problemas de adicción?
+48. El Banco de Hawai informa que 7% de sus clientes con tarjeta de crédito dejará de pagar en algún
+momento. La sucursal de Hilo envió el día de hoy 12 nuevas tarjetas.
+a) ¿Cuántos de los nuevos tarjetahabientes cree que dejarán de pagar? ¿Cuál es la desviación
+estándar?
+b) ¿Cuál es la probabilidad de que ninguno de los tarjetahabientes deje de pagar?
+c) ¿Cuál es la probabilidad de que por lo menos uno deje de pagar?
+49. Estadísticas recientes sugieren que 15% de los que visitan un sitio de ventas de menudeo en la
+web realiza la compra. Un minorista desea verificar esta afirmación. Para hacerlo, seleccionó una
+muestra de 16 “visitas” de su sitio y descubrió que 4 realizaron una compra.
+a) ¿Cuál es la probabilidad de que exactamente cuatro realicen una compra?
+b) ¿Cuántas compras deben esperarse?
+c) ¿Cuál es la probabilidad de que cuatro o más “visitas” terminen en compra?
+50. En el capítulo 19 se estudia la muestra de aceptación. El muestreo de aceptación se utiliza para
+supervisar la calidad de la materia prima que entra. Suponga que un comprador de componentes
+electrónicos permite que 1% de los componentes se encuentren defectuosos. Para garantizar la
+calidad de las partes que entran, por lo general se toman 20 partes como muestra y se permite
+una parte defectuosa.
+a) ¿Cuál es la probabilidad de aceptar un lote con 1% de partes defectuosas?
+b) Si la calidad del lote que ingresa en realidad fue de 2%, ¿cuál es la probabilidad de que se
+acepte?
+c) Si la calidad del lote que ingresa en realidad fue de 5%, ¿cuál es la probabilidad de que se
+acepte?
+51. Colgate-Palmolive, Inc., creó recientemente una nueva pasta dental con sabor a miel. Ésta fue probada por un grupo de diez personas. Seis de ellas dijeron que les gustaba el nuevo sabor y las
+cuatro restantes indicaron que en definitiva no les agradaba. Cuatro de las diez se seleccionan
+para que participen en una entrevista a fondo. Entre quienes fueron elegidos para la entrevista,
+¿cuál es la probabilidad de que a dos les haya gustado el nuevo sabor, y a dos no?
+52. La doctora Richmond, psicóloga, estudia el hábito de ver televisión durante el día de estudiantes
+de preparatoria. Ella cree que 45% de los estudiantes de preparatoria ve telenovelas por la tarde.
+Para investigar un poco más, elige una muestra de 10.
+a) Elabore una distribución de probabilidad del número de estudiantes de la muestra que ven telenovelas.
+b) Determine la media y la desviación estándar de esta distribución.
+c) ¿Cuál es la probabilidad de encontrar que exactamente cuatro vean telenovelas?
+d ) ¿Cuál es la probabilidad de que menos de la mitad de los estudiantes elegidos vean telenovelas?
+53. Un estudio reciente llevado a cabo por Penn, Shone, and Borland para LastMinute.com reveló que
+52% de los viajeros de negocios planea sus viajes menos de dos semanas antes de partir. El estudio se va a repetir en un área que abarca tres estados con una muestra de 12 viajeros de negocios frecuentes.
+a) Elabore una distribución de probabilidad del número de viajeros que planean sus viajes a dos
+semanas de partir.
+b) Determine la media y la desviación estándar de esta distribución.
+c) ¿Cuál es la probabilidad de que exactamente 5 de los 12 agentes viajeros planeen sus viajes
+dos semanas antes de partir?
+d ) ¿Cuál es la probabilidad de que 5 o más de los 12 agentes viajeros seleccionados planeen sus
+viajes dos semanas antes de partir?

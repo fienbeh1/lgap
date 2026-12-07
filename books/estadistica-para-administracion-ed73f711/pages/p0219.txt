@@ -1,0 +1,49 @@
+Distribución de probabilidad binomial
+Conviene recordar que el símbolo n! significa n factorial (por ejemplo, 3! 5 3 3 2 3 1 5 6), y que
+0! 5 1.
+En un cuestionario acerca del empleo se pregunta: ¿Usted trabaja actualmente? Se ha considerado
+que 65% de los entrevistados responderá “Sí”. Se hicieron ocho cuestionarios del estudio. ¿Qué
+probabilidad hay de que en cinco de ellos respondan afirmativamente?
+EJEMPLO 7
+Datos
+n 5 8, r 5 5, p 5 0.65
+q 5 12 p 5 0.35
+Solución
+8!
+5!(8
+5)! 0.65 0.35
+8,5
+P
+8!
+5!(8
+5)! 0.65 (0.35
+)
+8,5
+P
+P8,5 5 56(0.116029)(0.042875)
+P8,5 5 0.2786
+La probabilidad de que en cinco de ellos respondan afirmativamente es 0.2786
+En la hoja electrónica de cálculo Excel puede utilizarse la función que permite calcular la probabilidad de una distribución binomial (ecuación 4.1) en la forma siguiente:
+5DISTR.BINOM(r,n,p,).
+Para nuestro ejemplo, la probabilidad buscada se calcula con la función 5DISTR.BINOM(5,8,
+0.65,), cuyo valor en la celda de la hoja es P8,5 5 0.278585779.
+Para las próximas elecciones se ha estimado que aproximadamente 30% del electorado no votará.
+¿Qué probabilidad hay de que 8 de 15 partidarios del PRI empadronados en la colonia Tabacalera
+de la Ciudad de México no voten en las elecciones para elegir Gobernador de la Ciudad de México?
+EJEMPLO 8
+Datos
+n 5 15, r 5 8, p 5 0.30
+q 5 1 2 p 5 0.70
+Solución
+15!
+8!(15
+8)! 0.30 (0.70
+)
+15,8
+P
+P15,8 5 6435(0.00006561)(0.0823543)
+P15,8 5 0.03477
+En Excel, 5DISTR.BINOM(8,15,0.30,), es decir, 0.03477.
+En una planta de Colgate y Palmolive, una máquina que llena tubos de pasta dental los llena correctamente 85% de las veces. Se quiere calcular la probabilidad de obtener exactamente seis tubos
+de doce (la mitad de una caja) llenos de manera correcta.
+EJEMPLO 9

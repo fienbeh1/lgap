@@ -1,0 +1,49 @@
+254 Administración de proyectos
+4.9 Administración de la integración
+Caso Desayuno: integración del plan del proyecto
+La señora, administradora del proyecto, invita a su esposo a revisar los documentos de planifi cación del
+proyecto producidos hasta ahora; ambos cruzan la información y verifi can su integridad, coordinación y
+coherencia. Realizan las correcciones necesarias auxiliados con la tabla siguiente.
+E. del
+alcance
+EDT
+Cronograma
+Presupuesto
+Calidad
+Recursos
+humanos
+Comunicaciones
+Riesgos
+Adquisiciones
+E. del alcance
+EDT
+Cronograma
+Presupuesto
+Calidad
+Recursos
+Humanos
+Comunicaciones
+Riesgos
+Adquisiciones
+Adicionalmente, trabajan en un esquema de administración de los cambios al proyecto,
+que se muestra a continuación.
+Comité de
+aprobación CCB
+Equipo de
+Originador
+proyecto
+Requerimiento
+Evaluación
+del cambio
+de cambio
+Aprobado
+¿Hacer el
+Ejecución del
+cambio?
+cambio
+Rechazado
+Notificación
+Fin
+de rechazo
+Cambio
+rechazado

@@ -1,0 +1,54 @@
+6.5 Distribución de probabilidad binomial
+P(x)
+.50
+n = 7
+n = 12
+n = 20
+n = 40
+.40
+.30
+.20
+.10
+.00
+0 1 2 3 4 5 6 7 8 910
+0 1 2 3 4 5 6 7 8
+0 1 2 3 4 5 6 7
+0 1 2 3 4
+Número de éxitos
+(x)
+GRÁFICA 6-3 Representación gráfica de la distribución de probabilidad binomial para valores
+ de 0.10 y n de 7, 12, 20 y 40
+Ejercicios
+9.
+En una situación binomial, n  4 y   0.25. Determine las probabilidades de los siguientes eventos usando la fórmula binomial.
+a) x  2
+b) x  3
+10. En una situación binomial, n  5 y   0.40. Determine las probabilidades de los siguientes eventos usando la fórmula binomial.
+a) x  1
+b) x  2
+11. Suponga una distribución binomial en la que n  3 y   0.60.
+a) Consulte el apéndice B.9 y elabore una lista de probabilidades para valores de x de 0 a 3.
+b) Determine la media y la desviación estándar de la distribución a partir de las definiciones generales de las fórmulas (6-1) y (6-2).
+12. Suponga que existe una distribución binomial en la que n  5 y   0.30.
+a) Consulte el apéndice B.9 y elabore una lista de probabilidades para valores de x de 0 a 5.
+b) Determine la media y la desviación estándar de la distribución a partir de las definiciones generales de las fórmulas (6-1) y (6-2).
+13. Un estudio de la American Society of Investors descubrió que 30% de inversionistas particulares
+había utilizado un agente de descuentos. En una muestra aleatoria de nueve personas, ¿cuál es la
+probabilidad de que:
+a) exactamente dos personas hayan utilizado un agente de descuentos?
+b) exactamente cuatro personas hayan recurrido a él?
+c) ninguna persona lo haya empleado?
+14. El Servicio Postal de Estados Unidos informa que 95% de la correspondencia de primera clase
+dentro de la misma ciudad se entrega en un periodo de dos días a partir del momento en que se
+envía. Se enviaron seis cartas de forma aleatoria a diferentes lugares.
+a) ¿Cuál es la probabilidad de que las seis lleguen en un plazo de dos días?
+b) ¿Cuál es la probabilidad de que exactamente cinco lleguen en un plazo de dos días?
+c) Determine la media del número de cartas que llegarán en un plazo de dos días.
+d ) Calcule la varianza y la desviación estándar del número de cartas que llegarán en un plazo de
+dos días.
+15. Las normas de la industria sugieren que 10% de los vehículos nuevos requiere un servicio de
+garantía durante el primer año. El día de ayer, Jones Nissan, de Sumter, Carolina del Sur, vendió
+12 automóviles marca Nissan.
+a) ¿Cuál es la probabilidad de que ninguno de estos vehículos requiera servicio de garantía?
+b) ¿Cuál es la probabilidad de que exactamente uno de estos vehículos requiera servicio de
+garantía?

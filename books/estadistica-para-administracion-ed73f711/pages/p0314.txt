@@ -1,0 +1,75 @@
+Capítulo 7 Estadística inferencial
+El ingeniero en jefe del departamento de producción de Imprenta México, S. A., desea determinar
+la proporción de revistas mal impresas (borrosas, mal paginadas, páginas duplicadas, etc.) de una
+publicación muy conocida (PlayGame), para lo cual toma una muestra aleatoria de 180 revistas
+del último tiraje y encuentra que 27 de ellas presentan algún tipo de error de impresión. También
+quiere elaborar una estimación de la proporción verdadera de la población de las revistas defectuosas, por lo que utiliza un intervalo de confianza de 95%.
+EJEMPLO 14
+Datos
+n 5180
+x 5 27
+p 5 27/180 5 0.15
+1 2 p 5 0.85
+(1 2 a) 5 95%
+Z0.95 5 1.96
+Solución
+Primero se determina la proporción muestral:
+0.15
+p
+x
+n
+El intervalo estará dado por:
+0.1
+(1.96)(0.0266)
+0.1
+0.052
+p
+Z
+p
+p
+n
+(
+)
+⎡
+⎦⎥
+⎤
+0.1
+(1.96)
+(0.15)(0.85)
+⎡
+⎤
+⎣
+⎢
+⎢
+⎦
+⎥
+⎥
+⎣⎢
+0.098 d 0.15 S 0.202
+0.098 # p # 0.202
+El ingeniero en jefe del área de producción puede estar 95% seguro de que entre 9.8% y 20.2% de
+las revistas tiene algún error. Estos porcentajes son elevados, por lo que deberá analizar más a
+fondo la problemática que presenta la línea de producción de esa empresa.
+Tamaño de la muestra para estimar la proporción poblacional (p)
+Otra aplicación de la estimación es determinar el tamaño requerido de una muestra para estimar
+la proporción poblacional ( p), el cual permite obtener un grado de precisión deseado; la precisión
+estará definida por el nivel de confianza.
+De la ecuación:
+(1
+)
+Z
+p
+p
+p
+p
+n
+En donde el error de muestreo corresponde a la diferencia entre p y p, y se expresa:
+E 5 p 2 p
+Se sustituye en la fórmula el error muestral:
+(1
+)
+Z
+E
+p
+p
+n

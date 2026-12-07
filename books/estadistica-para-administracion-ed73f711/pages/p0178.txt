@@ -1,0 +1,76 @@
+Capítulo 3 Probabilidad
+1. Si el espacio muestral está formado por 10 elementos, entonces la probabilidad de cada punto
+muestral es de 1/10, si estos son mutuamente excluyentes entre sí, entonces la probabilidad del
+espacio muestral es igual a 1.
+EJEMPLOS
+P(S) 5 1/10 1 1/10 1 ... 1 1/10 5 1
+Para calcular la probabilidad de un suceso A 5 {a1, a2, ..., ak }, este está compuesto de un
+número “k ” de puntos muestrales y a cada punto muestral le corresponde un valor de probabilidad “pi”.
+Definición
+La probabilidad de ocurrencia de un evento A se determina como la razón entre los puntos
+muestrales (nA) que forman el evento A y el número de puntos muestrales (N) del espacio
+muestral (S).
+k
+A
+5∑
+( )
+números de casos favorables del suceso
+p
+i
+i
+n
+A
+S
+P A
+número total de resultados posibles de
+N
+N
+La expresión anterior solamente se puede aplicar cuando la probabilidad de todos los resultados posibles es la misma (equiprobables).
+A 5 {a1, a2, ..., ak }
+P(A) 5 p1 1 p2 1 ... 1 pk
+2. Si el suceso A está formado por ocho elementos, entonces la probabilidad de cada punto muestral es de 1/8, si estos son mutuamente excluyentes entre sí, entonces la probabilidad del suceso
+A será la suma de todos los puntos muestrales.
+( )
+P A 5
+3. En el cuadro 3.13 se muestran los servicios públicos prioritarios que deben descentralizarse en
+el estado de Guanajuato hacia los municipios; los resultados se obtuvieron de un estudio realizado en el año 2007.
+C
+Cuadro 3.13
+Prioritarios (A)
+Proceso iniciado (B)
+Interés especial (C)
+Punto muestral
+Símbolo
+Punto muestral
+Símbolo
+Punto muestral
+Símbolo
+Agua
+a
+Educación
+e
+Seguridad
+se
+Campo
+c
+Festivales
+f
+Procuración de
+Justicia Fiscal
+pj
+Salud
+s
+Comunicaciones
+y transportes
+ct
+Fuente: Base de datos de LAGEEM-UAM-X.
+Sucesos:
+A: seleccionar el servicio de comunicaciones y transportes.
+A 5 {ct}
+nA 5 1
+B: seleccionar el servicio de educación y festivales.
+B 5 {e, f}
+nB 5 2
+C: seleccionar el servicio de seguridad y procuración de justicia.
+C 5 {se, pj}
+nC 5 2

@@ -1,0 +1,80 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Diámetro exterior (milímetros)
+Hora
+8:00
+87.1
+87.3
+87.9
+87.0
+87.0
+8:30
+86.9
+88.5
+87.6
+87.5
+87.4
+9:00
+87.5
+88.4
+86.9
+87.6
+88.2
+9:30
+86.0
+88.0
+87.2
+87.6
+87.1
+10:00
+87.1
+87.1
+87.1
+87.1
+87.1
+10:30
+88.0
+86.2
+87.4
+87.3
+87.8
+a) Determine los límites de control de la media y del rango.
+b) Trace los límites de control del diámetro exterior medio y del rango.
+c) ¿Hay algunos puntos en la gráfica de la media o del rango fuera de control? Comente sobre la
+gráfica.
+23. Long Last Company, como parte de su proceso de inspección, prueba sus neumáticos para verificar el desgaste del área de contacto en condiciones de caminos simulados. Se seleccionaron 20
+muestras de 3 neumáticos de turnos distintos durante el mes pasado. El desgaste del área de contacto aparece a continuación, en centésimos de pulgada.
+Desgaste del área
+Desgaste del área
+Muestra
+de contacto
+Muestra
+de contacto
+a) Determine los límites de control de la media y del rango.
+b) Trace los límites de control del desgaste del área de contacto medio y del rango.
+c) ¿Hay algunos puntos en la gráfica de la media o del rango “fuera de control”? Comente sobre
+la gráfica.
+24. Charter National Bank tiene un grupo de ejecutivos de préstamos en sus sucursales de todo el
+suroeste de Estados Unidos. Robert Kerns, vicepresidente de préstamos, quiere obtener información sobre la cantidad común de los préstamos y el rango de la cantidad de los préstamos. Su
+analista de personal seleccionó una muestra de 10 ejecutivos de préstamos así como una muestra de cinco préstamos que cada uno de ellos otorgó el mes pasado. Los datos aparecen en la
+siguiente tabla. Elabore una gráfica de control de la media y del rango. ¿Parece que alguno de los
+ejecutivos está “fuera de control”? Comente sus resultados.
+Cantidad del préstamo
+Cantidad del préstamo
+(miles de dólares)
+(miles de dólares)
+Ejecutivo
+Ejecutivo
+Weinraub
+Bowyer
+Visser
+Kuhlman
+Moore
+Ludwig
+Brunner
+Longnecker
+Wolf
+Simonetti
+25. El fabricante de una barra de dulce, llamada “A Rod”, informa en el paquete que el contenido calórico de una barra de 2 onzas es de 420 unidades. Una muestra de 5 barras de cada uno de los
+últimos 10 días se somete a un análisis químico de contenido calórico. Los resultados aparecen
+en la siguiente tabla. ¿Parece que hay algunos días en los cuales el conteo de las calorías está
+fuera de control? Desarrolle una gráfica de control apropiada y analice sus resultados.

@@ -1,0 +1,109 @@
+Estados fi nancieros
+(continuación)
+Servi-Mant, S.A.
+Nombre: gasto por materiales de ofi cina
+Cuenta núm. 5030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+4 D-5
+$500
+$500
+Saldo ajustado
+Mayo 31, 2014
+2 C-6
+$500
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por renta
+Cuenta núm. 5030-4
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+2 D-4
+$10 000
+$10 000
+Saldo ajustado
+10 000
+Mayo 31, 2014
+2 C-6
+$10 000
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por servicios públicos
+Cuenta núm. 5030-7
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+14 D-3
+$2 900
+$2 900
+Saldo ajustado
+2 900
+Mayo 31, 2014
+2 C-6
+$2 900
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por depreciación de mobiliario y equipo de ofi cina
+Cuenta núm. 5030-12
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+7 D-5
+$1 500
+$1 500
+Saldo ajustado
+1 500
+Mayo 31, 2014
+2 C-6
+$1 500
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por mantenimiento
+Cuenta núm. 5030-13
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 22, 2014
+11 D-2
+$1 300
+$1 300
+Saldo ajustado
+1 300
+Mayo 31, 2014
+2 C-6
+$1 300
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: gasto por intereses
+Cuenta núm. 5040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+3 D-4
+$200
+$200
+Saldo ajustado
+Mayo 31, 2014
+2 C-6
+$200
+Saldo al cierre
+(continúa)

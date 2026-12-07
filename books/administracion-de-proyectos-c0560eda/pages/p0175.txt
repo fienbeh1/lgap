@@ -1,0 +1,59 @@
+Planifi cación del proyecto 151
+c) Calcule la desviación estándar (De) del tiempo esperado empleando la siguiente
+fórmula:
+De = (tp – to)/6
+d) Tomando en cuenta la secuencia de tareas y el tiempo esperado calculado, elabore el Diagrama de Gantt.
+e) Determine el tiempo esperado total del proyecto.
+DURACIÓN
+DURACIÓN
+DURACIÓN
+ESPERADA
+ID
+EDT
+TAREAS
+PROBABLE
+Aceptación de proyectos para feria
+4.1
+Recepción de proyectos
+4.2
+Revisión y aceptación de proyectos
+4.3
+Cobro de cuotas de proyectos aceptados
+4.4
+Publicación de lista de proyectos aceptados
+Feria
+5.1
+Instalación de infraestructura general
+5.2
+Instalación de cada proyecto en su stand
+5.3
+Inauguración de la feria
+5.4
+Exposición de proyectos
+5.5
+Elaborar diplomas de participación
+5.6
+Seleccionar a ganadores
+5.7
+Elaborar diplomas de ganadores
+5.8
+Entregar premios
+5.9
+Clausurar la feria
+Evaluar y cerrar
+6.1
+Desmontar stand de proyectos
+6.2
+Desmontar infraestructura y realizar limpieza
+6.3
+Entregar reconocimientos a patrocinadores
+6.4
+Efectuar cobros, pagos pendientes y balance
+6.5
+Finiquitar contrato de montaje de stands
+6.6
+Efectuar junta para evaluar la feria
+6.7
+Publicación de resultados en los medios
+6.8
+Acordar mejoras y fecha para nueva edición

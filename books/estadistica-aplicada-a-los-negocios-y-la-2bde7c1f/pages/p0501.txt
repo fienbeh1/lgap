@@ -1,0 +1,57 @@
+CAPÍTULO 13 Regresión lineal y correlación
+mir su número asignado de cervezas un miembro de la oficina local del alguacil midió el contenido de alcohol en la sangre. La información muestral es la siguiente.
+Contenido de alcohol
+Contenido de alcohol
+Estudiante
+Cervezas
+en la sangre
+Estudiante
+Cervezas
+en la sangre
+0.10
+0.07
+0.09
+0.05
+0.09
+0.08
+0.10
+0.04
+0.10
+0.07
+0.07
+0.06
+0.10
+0.12
+0.12
+0.05
+0.09
+0.02
+Utilice un paquete de software estadístico para responder las siguientes preguntas.
+a) Elabore un diagrama de dispersión del número de cervezas consumidas y el contenido de
+alcohol en la sangre. Comente sobre la relación. ¿Parece fuerte o débil? ¿Parece directa o
+inversa?
+b) Determine el coeficiente de correlación.
+c) Con un nivel de significancia de 0.01, ¿es razonable concluir que hay una relación positiva
+entre el número de cervezas consumidas y el contenido de alcohol en la sangre de la población? ¿Cuál es el valor p?
+13.5 Análisis de regresión
+En la sección anterior se desarrollaron medidas para expresar la fuerza y la dirección de la relación lineal entre dos variables. En esta sección se elabora una ecuación para expresar la relación lineal entre dos variables. Además, se desea estimar el valor de la variable dependiente
+Y con base en un valor seleccionado de la variable independiente X. La técnica para
+desarrollar la ecuación y proporcionar las estimaciones se denomina análisis de
+regresión.
+OA3 Aplicar un análisis de
+regresión para estimar la
+relación lineal entre dos
+variables.
+En la tabla 13-1 se reporta el número de llamadas de ventas y el número de unidades vendidas de una muestra de 10 representantes de ventas de Copier Sales of
+America. En la gráfica 13-1 se presenta esta información en un diagrama de dispersión. Recuerde que probamos la significancia del coeficiente de correlación (r 
+0.759) y concluimos que existe una relación significativa entre ambas variables.
+Ahora se busca desarrollar una ecuación lineal que exprese la relación entre el
+número de llamadas de ventas, la variable independiente, y el número de unidades
+vendidas, la variable dependiente. A la ecuación de la recta para estimar Y con base
+en X se le denomina ecuación de regresión.
+ECUACIÓN DE REGRESIÓN Ecuación que expresa la relación lineal entre dos variables.
+Principio de los mínimos cuadrados
+En el análisis de regresión, el objetivo es utilizar los datos para trazar una línea que represente mejor la relación entre las dos variables. Nuestro primer enfoque es utilizar un diagrama de
+dispersión para visualizar la posición de la línea.
+El diagrama de dispersión de la gráfica 13-1 se reproduce en la gráfica 13-7, con una recta
+que une los puntos para ilustrar que una recta probablemente ajustaría los datos. Sin embar-

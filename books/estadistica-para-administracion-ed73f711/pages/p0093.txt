@@ -1,0 +1,44 @@
+Medidas de tendencia central y de posición
+N
+∑
+m5
+x
+i
+i
+(2.4a)
+N
+Donde xi son todas las observaciones de la variable cuantitativa desde la primera x1 hasta la
+última xn o xN, según corresponda.
+De lo anterior se deduce que la medida de tendencia central se utiliza para conocer un centro
+dentro de un conjunto de datos, lo que significa que los datos encontrados se condensan en un
+solo valor central, alrededor del cual se distribuyen todos los demás datos muestrales.
+En una agencia de ventas de productos de limpieza se seleccionó una muestra de 25 agentes de
+ventas, a quienes se les preguntó cuánto habían ganado de comisiones la semana pasada, ya que
+se quiere conocer el promedio que obtuvieron de estas.
+EJEMPLO 2
+300, 420, 300, 170, 230, 130, 260, 170, 300, 260, 260, 170,
+300, 420, 70, 80, 260, 440, 80, 300, 420, 230, 130, 230, 300
+Para conocer el promedio, es necesario calcular la media aritmética de la serie simple de datos.
+X
+i∑
+$249
+X
+Si se compara el resultado anterior con los datos originales:
+Se puede observar que ningún agente de ventas obtuvo ganancias por $ 249.
+También hay 11 agentes que ganaron comisiones menores y 14 mayores, respecto al valor de la
+media de $ 249.
+A partir de este análisis, puede deducirse que la media aritmética siempre se verá afectada por
+los valores extremos en la serie de observaciones obtenidas de una muestra; por tanto, puede afirmarse que la media siempre actuará como punto de equilibrio o balanceo, de tal modo que los
+valores de las observaciones mayores equilibran a las menores. También deben estudiarse los datos que se encuentran alrededor o dispersos de la media, en especial los valores extremos de la
+serie; siendo para el ejemplo anterior de $ 70.00 el valor más bajo, mientras que el más alto es de
+$ 440.00. Esta variabilidad siempre estará presente cuando se toma de una muestra y se desee conocer la media aritmética de una serie de valores obtenidos de la variable cuantitativa. Esta dispersión es otro punto de análisis de la serie de datos, para poder realizar inferencias estadísticas a
+partir de los datos de la muestra. Esto se muestra claramente en el siguiente ejemplo.
+a) En la construcción de la presa Las Cruces, en el estado de Nayarit, se toma una muestra de
+siete mandos medios de esta compañía, y se les pregunta, ¿cuánto les pagan al día por una
+jornada de ocho horas? La respuesta es $ 120.00, y el valor de la media es:
+EJEMPLO 3
+X
+i∑
+x
+F
+Figura 2.1

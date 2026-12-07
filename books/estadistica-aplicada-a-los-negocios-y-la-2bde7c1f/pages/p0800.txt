@@ -1,0 +1,17 @@
+Apéndice A
+A.2 Conjunto de datos 2: Ligas Mayores de Béisbol, temporada 2009
+Variables
+x1  Equipo
+x2  Liga (Americana  1; Nacional  0)
+x3  Construcción (año en que se construyó el estadio)
+x4  Tamaño (capacidad del estadio)
+x5  Salario (salario total del equipo en 2009 en millones de dólares)
+x6  Victorias
+x7  Asistencia (total anual del equipo)
+x8  BA (promedio de bateo del equipo)
+x9  ERA (promedio de carreras)
+x10  HR (cuadrangulares)
+x11  Errores
+x12  SB (bases robadas)
+x13  Año
+x14  Salario promedio por jugador (en dólares)

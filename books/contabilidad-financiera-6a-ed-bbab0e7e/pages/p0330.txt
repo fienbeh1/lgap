@@ -1,0 +1,57 @@
+Sistemas de estimación de inventarios
+El costo de ventas es:
+535 costales × $111.30 = $59 548 Valor del costo de ventas con el método del promedio ponderado
+Comparación de los métodos de valuación
+Enseguida se resumen los resultados obtenidos mediante la aplicación de los cuatro métodos de valuación de inventarios:
+Costos
+identifi cados
+PEPS
+UEPS
+Promedio
+ponderado
+Concepto
+Costo de
+ventas
+$59 350
+$59 200
+$60 000
+$59 548
+Inventario fi nal
+4 650
+4 800
+4 000
+4 452
+Total
+$64 000
+$64 000
+$64 000
+$64 000
+La comparación de los cuatro métodos de valuación pone en evidencia que el método de últimas
+entradas primeras salidas (UEPS) es más conveniente cuando los precios tienden al alza. En estas circunstancias, el método UEPS reporta el costo de ventas a los valores más recientes, y por consiguiente
+se obtiene una utilidad menor. Cualquiera de los cuatro métodos propuestos constituye una práctica
+contable aceptable.
+Congruencia de los métodos de valuación
+Se analizó que existen diferentes métodos para llevar y valuar los inventarios. Asimismo, cada compañía tiene la opción de escoger el más apropiado para ella. El método que se seleccione tiene un efecto
+directo sobre las utilidades.
+La información contenida en los estados fi nancieros es utilizada por la administración, los acreedores y los inversionistas; estos grupos evalúan los resultados pasados y futuros de la empresa para
+tomar decisiones administrativas, conceder créditos o contratos, en informes estadísticos o fi scales y
+para inversiones. Por consiguiente, el contador debe exponer en forma clara el método utilizado para
+valorar los inventarios y otras partidas de los estados, y aplicarlo en forma congruente para que estos
+grupos realicen comparaciones seguras y signifi cativas. Si el contador tiene la necesidad de cambiar los
+métodos utilizados en años anteriores, debe describir las razones del cambio, su justifi cación y el efecto
+que tuvo o puede tener sobre los estados fi nancieros.
+Sistemas de estimación de inventarios
+En algunas ocasiones la empresa debe obtener de manera rápida el valor del inventario, utilizando la
+menor cantidad de tiempo y dinero. Existen dos métodos para estimar el valor del inventario :
+1. El método de precios al menudeo o detallista , que generalmente utilizan las cadenas de tiendas y
+departamentales, igual que los establecimientos mayoristas. Para estimar el costo del inventario
+por este método, es necesario que el negocio disponga de registros de las mercancías devueltas, así
+como de los precios de venta de todas las mercancías vendidas durante el periodo contable.
+2. El método de la utilidad bruta se usa con frecuencia para determinar el costo de los inventarios
+cuando las mercancías se han perdido o destruido. Para estimar el valor del inventario, según este
+método, se multiplican las ventas netas por la utilidad bruta promedio sobre venta.
+1. Método de precios al menudeo o detallista
+Según el método del precio al menudeo o detallista, es necesario utilizar el costo y el precio al menudeo
+de los productos disponibles para la venta, para obtener una relación del costo con el precio de venta;
+después se aplica esta relación al inventario fi nal a precios al menudeo (el precio de menudeo de las
+existencias disponibles menos las ventas netas), para obtener el inventario fi nal al costo. Para estimar

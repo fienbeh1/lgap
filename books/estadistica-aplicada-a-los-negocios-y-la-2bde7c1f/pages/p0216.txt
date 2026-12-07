@@ -1,0 +1,41 @@
+6.4 Media, varianza y desviación estándar de una distribución de probabilidad discreta
+• La temperatura ambiente en el momento en que usted lee este libro.
+• La suma de dinero que gana cada uno de los 750 jugadores actuales en la lista de los
+equipos de la Liga Mayor de Béisbol.
+6.4 Media, varianza y desviación estándar
+de una distribución de probabilidad discreta
+En el capítulo 3 estudió medidas de ubicación y variación de una distribución de frecuencias.
+La media indica la posición central de los datos, y la varianza describe la dispersión de los
+datos. De forma similar, una distribución de probabilidad queda resumida por su media y su
+varianza. La media de una distribución de frecuencias se identifica mediante la letra minúscula griega mu (), y la desviación estándar, con sigma ().
+Media
+La media constituye un valor típico para representar la posición central de una distribución de
+probabilidad. También es el valor promedio a la larga de la variable aleatoria. La media de una
+distribución de probabilidad también recibe el nombre de valor esperado. Se trata de un promedio ponderado en el que los posibles valores de una variable aleatoria se ponderan con sus
+correspondientes probabilidades de ocurrir.
+La media de una distribución de probabilidad discreta se calcula con la fórmula:
+(6-1)
+OA3 Calcular la media de
+una distribución de
+probabilidad.
+  ©[xP(x)]
+aquí P(x) es la probabilidad de un valor particular x. En otras palabras, se multiplica cada valor
+x por la probabilidad de que ocurra y en seguida se suman los productos.
+Varianza y desviación estándar
+Como se observó, la media constituye un valor típico para resumir una distribución de probabilidad discreta. Sin embargo, no describe el grado de dispersión (variación) en una distribución. La varianza sí lo hace. La fórmula de la varianza de una distribución de probabilidad es:
+(6-2)
+2  ©[(x  )2P(x)]
+OA4 Calcular la varianza y
+la desviación estándar de una
+distribución de probabilidad.
+Los pasos para el cálculo son los siguientes:
+1.
+La media se resta de cada valor y la diferencia se eleva al cuadrado.
+2.
+Cada diferencia al cuadrado se multiplica por su probabilidad.
+3.
+Se suman los productos que resultan para obtener la varianza.
+La desviación estándar, , se determina al extraer la raíz cuadrada positiva de 2; es decir,
+  2 2.
+Un ejemplo ayudará a explicar los detalles del cálculo e interpretación de la media y la
+desviación estándar de una distribución de probabilidad.

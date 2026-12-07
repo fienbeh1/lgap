@@ -1,0 +1,108 @@
+CAPÍTULO 16 Series de tiempo y proyección
+22. En la siguiente tabla aparece el precio de venta de las acciones de PepsiCo, Inc., al cierre de año.
+Año
+Precio
+Año
+Precio
+Año
+Precio
+Año
+Precio
+12.9135
+27.7538
+49.5625
+59.85
+16.8250
+29.0581
+48.68
+62.00
+20.6125
+36.0155
+42.22
+77.51
+20.3024
+40.6111
+46.62
+54.77
+18.3160
+35.0230
+52.20
+60.80
+a) Trace los datos.
+b) Determine la ecuación de la tendencia de mínimos cuadrados.
+c) Calcule los puntos de 1995 y 2000.
+d) Calcule el precio de venta en 2011. ¿Parece una estimación razonable con base en los datos
+históricos?
+e) ¿En cuánto aumentó o disminuyó (por año) el precio accionario, en promedio, durante el periodo?
+23. Si se graficara la siguiente serie de ventas, aparecería curvilínea, lo cual indicaría que las ventas
+aumentan a una tasa (porcentaje) anual un tanto constante. En consecuencia, para ajustar las ventas se deberá utilizar una ecuación logarítmica.
+Ventas (millones
+Ventas (millones
+Año
+de dólares)
+Año
+de dólares)
+8.0
+39.4
+10.4
+50.5
+13.5
+65.0
+17.6
+84.1
+22.8
+109.0
+29.3
+a) Determine la ecuación logarítmica.
+b) Determine las coordenadas de los puntos de la recta logarítmica de 1997 y 2006.
+c) ¿Cuál es el aumento porcentual anual de las ventas, en promedio, durante el periodo de 2000
+a 2008?
+d) Con base en la ecuación, ¿cuáles son las ventas estimadas para 2009?
+24. Las siguientes son las cantidades que gasta en publicidad (millones de dólares) una empresa grande de 2000 a 2010.
+Año
+Cantidad
+Año
+Cantidad
+88.1
+132.6
+94.7
+141.9
+102.1
+150.9
+109.8
+157.9
+118.1
+162.6
+125.6
+a) Determine la ecuación de la tendencia logarítmica.
+b) Estime los gastos en publicidad en 2013.
+c) ¿Cuál es el aumento porcentual anual del gasto en publicidad durante el periodo?
+25. Los siguientes son los precios de venta de las acciones de Oracle, Inc., al cierre de año.
+Año
+Precio
+Año
+Precio
+Año
+Precio
+Año
+Precio
+0.1944
+3.1389
+29.0625
+12.21
+0.3580
+4.6388
+13.81
+19.11
+0.7006
+3.7188
+10.80
+20.23
+1.4197
+7.1875
+13.23
+17.73
+2.1790
+28.0156
+13.72
+24.53

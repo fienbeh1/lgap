@@ -1,0 +1,60 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+Debe considerarse que la cuenta ventas sólo se utiliza para las mercancías y productos destinados
+a la venta, si una empresa vende algún activo fi jo o de otro tipo, se hace un cargo a las cuentas bancos
+o cuentas por cobrar y se abona a la cuenta del activo que se vende. Esta clase de transacciones se verá
+con detalle en capítulos posteriores.
+Devoluciones sobre ventas
+Siempre que una empresa realiza ventas de mercancías, existen clientes que devuelven todo o una parte
+de los artículos comprados. Las devoluciones se deben a varias razones: la mercancía puede haberse
+dañado en el embarque, los clientes pueden haber cambiado de idea y no quieren o no necesitan los productos, o pueden haber comprado más de lo que les hacía falta. Se utiliza una cuenta especial denominada devoluciones y bonifi caciones sobre ventas para registrar las devoluciones y conocer en cualquier
+momento la cantidad de productos devueltos. Si hay demasiadas devoluciones, tal vez sea necesario
+tomar medidas para eliminar o reducir su monto, antes de que se vuelvan excesivas. Las devoluciones
+son costosas para una compañía por el gasto extraordinario que representa el registro, el empaque, la
+manipulación y el embarque de la mercancía. Cuando se emplea el sistema periódico no se registra la
+entrada al almacén por una devolución, pero en el sistema de registro perpetuo es necesario hacerlo.
+Ejemplo 5
+El 12 de enero de 2014, Constructores del Norte, S.A., devolvió uno de los vitrales adquiridos el 10 de
+enero.
+Análisis de la información
+Ingresos: las ventas disminuyen por la devolución de la mercancía, para ello se emplea la cuenta
+devoluciones y bonifi caciones sobre ventas que se debe cargar.
+Activo: la cuenta clientes, en la cual se registró la venta a crédito, se debe disminuir por la devolución
+hecha.
+Solo en caso de que Vidrioclaro, S.A., utilizara el sistema de registro perpetuo, se tendría que hacer
+el análisis y registro de un asiento contable adicional, referente a la devolución de mercancías.
+Activo: aumenta el inventario por la devolución de mercancías.
+Gastos: disminuye la cuenta costo de ventas mediante un abono.
+Registro en el diario general
+El asiento de diario se muestra a continuación:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 12, 2014
+Enero 12, 2014
+Devoluciones y bonifi -
+caciones sobre ventas
+$10 000
+Devoluciones y bonifi -
+caciones sobre ventas
+$10 000
+Clientes
+$10 000
+Clientes
+$10 000
+Para registrar la devolución de mercancía vendida el 10 de enero a Constructores del Norte, S.A.
+El registro de la entrada de mercancía al inventario se muestra a continuación:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 10, 2014
+Enero 10, 2014
+No se hace ningún registro
+Inventarios
+$5 500
+Costo de ventas
+5 500
+Para registrar la entrada de la mercancía devuelta (solo en el sistema de inventarios perpetuo).

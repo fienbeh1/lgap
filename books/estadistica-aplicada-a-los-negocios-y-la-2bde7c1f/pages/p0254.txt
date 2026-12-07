@@ -1,0 +1,52 @@
+7.4 Distribución de probabilidad normal estándar
+Por último, la gráfica 7-6 muestra tres distribuciones normales con diferente media y desviación estándar. Éstas muestran la distribución de fuerzas de tensión, medidas en libras por
+pulgada cuadrada (psi), de tres clases de cables.
+Medias diferentes, desviación
+estándar diferente.
+σ  26 psi
+σ  41 psi
+σ  52 psi
+μ
+2 000
+psi
+μ
+2 107
+psi
+μ
+2 186
+psi
+GRÁFICA 7-6 Distribuciones de probabilidad normal con medias y desviación estándar diferente
+Recuerde que, en el capítulo 6, las distribuciones de probabilidad discreta muestran las
+posibilidades específicas de que ocurra un valor discreto. Por ejemplo, en la página 196,
+mediante la distribución binomial se calcula la probabilidad de que ninguno de los cinco vuelos que llegan al Aeropuerto Regional Bradford de Pennsylvania esté retrasado.
+En el caso de la distribución de probabilidad continua, las áreas bajo la curva definen probabilidades. El área total bajo la curva normal es de 1.0. Esto explica todos los posibles resultados. Como una distribución de probabilidad normal es simétrica, el área bajo la curva a la
+izquierda de la media es de 0.5, y el área bajo la curva a la derecha de la media, de 0.5. Aplique
+esta regla a la distribución de Sugar Yummies en la gráfica 7-5. Es una distribución normal con
+una media de 283 gramos. Por consiguiente, la probabilidad de llenar una caja con más de
+283 gramos es de 0.5, y la probabilidad de llenar una caja con menos de 283 gramos, de 0.5.
+También puede determinar la probabilidad de que una caja pese entre 280 y 286 gramos. Sin
+embargo, para determinar esta probabilidad necesita conocer la distribución de probabilidad
+normal estándar.
+7.4 Distribución de probabilidad normal estándar
+El número de distribuciones normales es ilimitado, y cada una posee diferentes media (), desviación estándar (), o ambas. Mientras que es posible proporcionar tablas de probabilidad de
+distribuciones discretas, como la binomial y la de Poisson, es imposible elaborar tablas de una
+infinidad de distribuciones normales. Por fortuna, un miembro de la familia se utiliza para
+determinar las probabilidades de todas las distribuciones de probabilidad normal. Es la distribución de probabilidad normal estándar y es única, pues tiene una media de 0 y una desviación estándar de 1.
+Cualquier distribución de probabilidad normal puede convertirse en una distribución de
+probabilidad normal estándar si se resta la media de cada observación y se divide esta diferencia entre la desviación estándar. Los resultados reciben el nombre de valores z o valores
+tipificados.
+Hay sólo una distribución
+normal estándar. Tiene una
+media de 0 y una desviación
+estándar de 1.
+VALOR z Distancia con signo entre un valor seleccionado, designado X, y la media, ,
+dividida entre la desviación estándar, .
+De esta manera, el valor z es la distancia de la media, medida en unidades de desviación
+estándar.
+En términos de una fórmula,
+(7-5)
+z  X  
+OA4 Convertir una
+distribución normal en una
+distribución normal estándar.
+

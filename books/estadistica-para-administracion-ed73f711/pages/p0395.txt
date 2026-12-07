@@ -1,0 +1,53 @@
+Solución del modelo de regresión lineal con SPSS
+Igual que en Excel, SPSS muestra el valor de a (Constante) y b (coeficiente de x) en un cuadro
+de coeficientes, lo que permite construir la recta de regresión:
+Y 5 6 420.284 1 0.743x
+Con este valor puede determinarse la posible derrama económica para el año 2009, si la inversión esperada es de 498 millones de pesos:
+Y 5 6 420.284 1 0.743 (498) 5 $6 790.30
+Análisis de correlación
+El análisis de correlación se usa en estadística para describir el grado en que una variable está relacionada con otra (u otras). La correlación se emplea para medir el grado de asociación entre dos
+(o más) variables, y es muy común utilizar el análisis de correlación y el de regresión para explicar
+los cambios de la variable Y con respecto a la línea de regresión. Hasta ahora se han desarrollado
+dos medidas que describen la relación entre dos variables:
+1. Coeficiente de determinación
+2. Coeficiente de correlación
+Estos coeficientes incluyen el cálculo de medidas de variación. Estas medidas se utilizan en estadística para expresar la suma de cuadrados de un grupo de desviaciones al emplear el método de
+mínimos cuadrados para encontrar los coeficientes de regresión de un conjunto de datos; por
+tanto, se tienen que calcular las tres medidas de variación siguientes.
+La suma total de cuadrados (SST)3 es una medida de variación de los valores Yi alrededor de
+la media Y . Esta se divide en la suma de cuadrados de la regresión (SSR),4 la cual se debe a la
+relación de X y Y, y el error de la suma de cuadrados (SSE),5 el cual es causado por factores distintos a la relación entre X y Y (figura 9.23).
+y
+n
+∑(
+)
+SSE
+ˆ
+ˆ 5
+y
+a
+bx
+i
+i
+y
+y
+i
+i
+i
+n
+∑(
+)
+SSR
+ˆ
+y
+y
+i
+i
+i
+y
+x
+xi
+F   Figura 9.23  Medidas de variación.
+3  Por sus siglas en inglés.
+4  Ibid.
+5  Ibid.

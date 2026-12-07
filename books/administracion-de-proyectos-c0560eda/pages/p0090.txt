@@ -1,0 +1,37 @@
+66 Administración de proyectos
+2.8 Referencias a temas avanzados
+Business Process Improvement Workbook, H. James Harrington, Eric K. Esseling y Harm Van
+Nimwegen, McGraw-Hill, 1997.
+Diseño y desarrollo de productos, Kart T. Ulrich y Steven D. Eppinger, 3a. ed., McGraw-Hill,
+2004.
+“Especifi cación de procesos para el diseño de ciclos de vida para el desarrollo de software”,
+José Carlos Peña Gómez, tesis de maestría en informática aplicada (asesor: Francisco
+Rivera Martínez), ITESO, 2001.
+Guía de los fundamentos de la dirección de proyectos, PMI, 2004.
+Hoja de concepto. Reporte técnico, Humberto Valdivia, ITESO, 2007.
+IEEE: desarrollo 12207 + implantación 1062 + requisitos (8012)
+Ingeniería de software, Roger S. Pressman, 6a. ed., McGraw-Hill, 2006.
+La consultoría de empresas, Milan Kubr, 3a. ed., Limusa, 2006.
+“Metodología para la gestión de la tecnología (MEGESTEC)”, CD interactivo, Ana Guzmán,
+Álvaro Pedroza y Francisco Rivera, ITESO, 2006.
+Norma de consultoría general, CCON0147.03, CONOCER.
+Norma UNE 166002, Gestión de la I+D+i: Requisitos de un proyecto de I+D+i, AENOR, España.
+Norma UNE 166002, Gestión de la I+D+i: Requisitos del sistema de gestión de la I+D+i,
+AENOR, España.
+Systems Analysis and Design, Shelly Cashman Rosenblatt, Thompson, 2006.
+Software Engineering Project Management, Richard H. Thayer, IEEE Computer Society, 2a. ed.,
+1997.
+The Basics of Process Mapping, Roberto Damelio, Productivity Inc.
+2.9 Referencias a páginas Web
+Sitio del Consejo Nacional de Normalización y Certifi cación de Competencias Laborales
+(CONOCER): http://www.sep.gob.mx/wb/sep1/sep1_CONOCER. Se recomienda buscar
+las normas de competencia laboral que se pueden obtener gratuitamente.
+Sitio del PMI (Project Management Institute): www.pmi.org. Entre otros, buscar “marketplace”, donde se encuentran libros relativos a proyectos y temas afi nes.
+Sitio del SEI (Software Engineering Institute), Universidad de Carnegie Mellon, www.sei.
+cmu.edu. Se pueden encontrar publicaciones y cursos sobre procesos de software.
+Sitio de la ISO (Internacional Organization for Standardization): www.iso.org. Buscar métodos de referencia de trabajo para diferentes áreas industriales y de servicios.
+Sitio del IEEE (Institute of Electrical and Electronics Engineers): www.ieee.org. Se encuentran, entre otros, estándares de proceso y de producto en el campo de la eléctrica, la
+electrónica, la computación y las comunicaciones.
+2.10 Desarrollo de su proyecto
+El profesor solicitará a los alumnos diseñar la metodología a emplear en su proyecto, así
+como elegir los estándares y normas del caso. Los alumnos deberán identifi car primero el

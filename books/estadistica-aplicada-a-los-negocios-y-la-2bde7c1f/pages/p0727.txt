@@ -1,0 +1,35 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+En la captura de pantalla anterior, el valor calculado de F es 3.822, y el valor p, .041. La decisión es rechazar la hipótesis nula y aceptar la hipótesis alternativa. Utilizando la prueba ANOVA
+de una vía, se concluye que los tiempos de espera medios en los tres hospitales del Sistema
+Hospitalario de las Carolinas son distintos.
+Resultados similares de la
+ANOVA de una vía y la prueba
+de Kruskal-Wallis.
+Hay conclusiones contradictorias sobre los mismos datos. ¿Por qué resulta así? Si compara los resultados con el empleo de valores p, las respuestas son similares. En el caso de la
+prueba de Kruskal-Wallis el valor p fue 0.057, que sólo es un poco mayor que el nivel de significancia 0.05, pero la regla de decisión fue no rechazar H0. El valor p mediante ANOVA es
+0.041, que no es mucho menor que el valor crítico en la región de rechazo. Por lo tanto, para
+resumir, apenas falló en rechazar H0 con la prueba de Kruskal-Wallis y apenas estuvo en la
+región de rechazo mediante ANOVA. La diferencia entre los valores p es 0.016. Por lo tanto,
+en realidad los resultados están muy cercanos en términos de los valores p.
+Autoevaluación 18-6
+El gerente del banco regional Statewide Financial Bank tiene interés en el índice de movimientos de
+dinero de las cuentas de cheques personales en cuatro sucursales. (El índice de movimientos es la
+velocidad a la que el dinero en una cuenta se deposita y se retira; una cuenta extremadamente activa puede tener un índice de 300; si sólo se emiten uno o dos cheques, el índice puede ser de 30,
+aproximadamente). Los índices de rotación de las muestras seleccionadas de las cuatro sucursales
+bancarias aparecen en la siguiente tabla. Con un nivel de significancia de 0.01 y la prueba de
+Kruskal-Wallis, determine si hay una diferencia entre los índices de rotación de las cuentas de cheques personales de las cuatro sucursales.
+Sucursal
+Sucursal
+Sucursal
+West
+Great
+Sucursal
+Englewood
+Side
+Northern
+Sylvania
+Ejercicios
+19. ¿En qué condiciones debe utilizar la prueba de Kruskal-Wallis en lugar del análisis de la varianza?
+20. ¿En qué condiciones debe utilizar la prueba de Kruskal-Wallis en lugar de la prueba de Wilcoxon
+de la suma de los rangos?
+21. Los siguientes datos de la muestra se obtuvieron de tres poblaciones que no siguen una distribución normal.

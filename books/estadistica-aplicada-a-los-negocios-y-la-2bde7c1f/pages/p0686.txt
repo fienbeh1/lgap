@@ -1,0 +1,93 @@
+17.5 Prueba de hipótesis de que la distribución de datos proviene de una población normal
+El área a la izquierda de $600 es la probabilidad de un valor z menor a 1.93. Para encontrar
+este valor, se utiliza el apéndice B.1 y se calcula que 0.5000  0.4732  0.0268.
+Finalmente, para encontrar el área entre $200 y $600:
+P($200 X $600)  P(2.55 z 1.93)  .0268  .0054  .0214
+Esto es, alrededor de 2.14% de los vehículos vendidos generará una ganancia de entre $200
+y $600.
+Existe una probabilidad de que la ganancia obtenida sea menor a $200. Para encontrarla:
+P(X $200)  P(z 2.55)  .5000  .4946  .0054
+Ingresamos estas dos probabilidades en la segunda y tercera filas de la columna 3 de la tabla
+17-6.
+TABLA 17–6 Ganancias en Applewood Auto Group, valores z, áreas bajo la distribución normal y
+frecuencias esperadas
+Ganancia
+Valores z
+Área
+Calculada por
+Frecuencia esperada
+Menor a $200
+Menor a 2.55
+.0054
+0.5000  0.4946
+0.97
+$ 200 a $ 600
+2.55 a 1.93
+.0214
+0.4946  0.4732
+3.85
+600 a 1 000
+1.93 a 1.31
+.0683
+0.4732  0.4049
+12.29
+1 000 a 1 400
+1.31 a 0.69
+.1500
+0.4049  0.2549
+27.00
+1 400 a 1 800
+0.69 a 0.07
+.2270
+0.2549  0.0279
+40.86
+1 800 a 2 200
+0.07 a
+0.55
+.2367
+0.0279  0.2088
+42.61
+2 200 a 2 600
+0.55 a
+1.18
+.1722
+0.3810  0.2088
+31.00
+2 600 a 3 000
+1.18 a
+1.80
+.0831
+0.4641  0.3810
+14.96
+3 000 a 3 400
+1.80 a
+2.42
+.0281
+0.4922  0.4641
+5.06
+3 400 o más
+2.42 o más
+.0078
+0.5000  0.4922
+1.40
+Total
+1.0000
+180.00
+Lógicamente, si se vendieron 180 vehículos, se espera obtener una ganancia de entre
+$200 y $600 en 3.852 de ellos, calculado por 0.0214(180). Se esperaría vender 0.972 vehículos con una ganancia menor a $200, calculada por 180(0.0054). El proceso continúa con las
+clases restantes. Esta información se resume en la tabla 17-7, en la página siguiente. No se
+preocupe de que se estén reportando fracciones de vehículos.
+Antes de seguir, debemos destacar una de las limitaciones de las pruebas que utilizan ji
+cuadrada como estadístico de prueba. La segunda limitación, que se encuentra en la sección
+17.4, en la página 657, indica que si más de 20% de las celdas tienen frecuencias esperadas
+menores a 5, deben combinarse algunas de las categorías. En la tabla 17-6 hay tres clases en
+donde las frecuencias esperadas son menores a 5. Por lo tanto, combinamos la clase “Menor
+a $200” con la clase “$200 a $600”, y la clase “$3 400 o más” con la clase “$3 000 a $3 400”.
+Por ello, la frecuencia esperada en la clase “Menor a $600” es ahora 4.82, calculada por 0.97
+más 3.85. Hacemos lo mismo con la clase “$3 000 o más”: 5.06  1.40  6.46. Los resultados se muestran en la tabla 17-7, en la página siguiente. El valor calculado de ji cuadrada es
+5.220.
+Ahora pongamos esta información en un formato formal de prueba de hipótesis. Las hipótesis nula y alternativa son:
+H0: La población de ganancias sigue la distribución normal.
+H1: La población de ganancias no sigue la distribución normal.
+Para determinar el valor crítico de ji cuadrada, es necesario saber los grados de libertad.
+En este caso, hay 8 categorías, o clases, así que los grados de libertad son k  1  8  1  7.

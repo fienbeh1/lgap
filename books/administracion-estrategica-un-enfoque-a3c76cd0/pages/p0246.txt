@@ -1,0 +1,39 @@
+Parte 3 &TUSBUFHJBT
+formato, una empresa puede inducir a los consumidores a aceptar cargar con el costo del
+cambio asociado con adoptar su tecnología y aprovechar cualquier retroalimentación
+positiva que pudiera existir. También es importante no adoptar estrategias que tengan
+el efecto contrario. Por ejemplo, ijar un precio alto para obtener utilidades de los adoptantes tempranos, que tienden a no ser tan sensibles al precio como los adoptadores
+tardíos, puede tener el desafortunado efecto de desacelerar el crecimiento de la demanda
+y permitir que un competidor más agresivo se apodere de su participación de mercado y
+establezca su formato como el estándar de la industria.
+Costos en las industrias
+de alta tecnología
+En muchas industrias de alta tecnología, los costos ijos de desarrollar un producto son
+muy altos, pero los costos de producir una unidad adicional del producto son muy bajos.
+El caso más evidente de esto es el del software. Por ejemplo, supuestamente a Microsoft le costó 5 000 millones de dólares desarrollar el Windows Vista, una de las últimas
+versiones de su sistema operativo Windows, pero el costo de producir una copia más de
+Windows Vista es casi de cero. Una vez que se completó el Windows Vista, Microsoft
+produjo discos maestros que se enviaron a los fabricantes de PC, como Dell Computer,
+quienes después cargaron una copia del programa a cada PC que vendían. El costo para
+Microsoft en realidad fue de cero; sin embargo, sí recibe una signiicativa cuota de licenciamiento por cada copia de Windows Vista instalada en una PC.7 Para Microsoft, el
+costo marginal de hacer una copia más de Windows Vista es casi cero, aunque los costos
+ijos de desarrollar el producto hayan sido de 5 000 millones de dólares.
+Muchos otros productos de alta tecnología tienen economías cuyos costos son similares: costos ijos muy altos y costos marginales muy bajos. Casi todos los productos de
+software comparten estas características, aunque si se venden en tiendas, los costos
+de empaque y distribución aumentarán los costos marginales y si venden mediante una
+fuerza de ventas directa a los usuarios inales, esto también incrementará los costos
+marginales. Muchos productos de electrónica de consumo tienen las mismas economías
+básicas. Los costos ijos para desarrollar un reproductor de DVD o una consola de juegos pueden ser muy altos, pero es posible que los costos de producir una unidad incremental sean muy bajos. Los costos de desarrollar un medicamento nuevo, como Viagra,
+pueden ascender a más de 800 millones de dólares, pero el costo marginal de producir
+cada pastilla adicional es a lo mucho de unos cuantos centavos.
+Economía de costos comparativa
+Para comprender por qué la estructura de costos es estratégicamente importante, una
+empresa debe entender que, en muchas industrias, los costos marginales aumentan a
+medida que una empresa intenta expandir la producción (lo que los economistas llaman ley de los rendimientos decrecientes). Para producir más de un bien, una empresa
+debe contratar más mano de obra e invertir en más maquinaria y área de planta. En el
+margen, los recursos adicionales empleados no son tan productivos, así que esto genera
+costos marginales crecientes. Sin embargo, la ley de los rendimientos decrecientes suele
+no ser aplicable en muchos escenarios de alta tecnología, como en el caso de producir
+software o enviar un bit más de datos por la red de telecomunicaciones digitales.
+Piense en dos empresas, α y β (igura 7.3). La empresa α es un productor convencional y enfrenta rendimientos decrecientes, así que sus costos marginales aumentan a
+medida que intenta expandir su producción. La empresa β es un productor de alta tecnología, y sus costos marginales no aumentan a medida que la producción se incrementa.

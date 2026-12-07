@@ -1,0 +1,60 @@
+Resumen del capítulo
+En general, el histograma de la izquierda muestra las mayores características de una distribución normal, esto es, la mayoría de las observaciones están en el medio y centradas en la
+media de cero, con menores frecuencias en las colas de la distribución. El trazo de probabilidad normal a la derecha se basa en una distribución de probabilidad normal acumulada. La
+línea azul muestra la distribución normal acumulada estandarizada. Los puntos rojos muestran
+la distribución acumulada de los residuos. Para confirmar la distribución normal de los residuos, los puntos rojos deben estar próximos a la línea azul. Esto es cierto para la mayoría del
+trazo. Sin embargo, observe que hay capturas de pantalla e incluso quizás un patrón no lineal
+entre los residuos de la parte baja de la gráfica. Como antes, estamos buscando series obtenidas de la linealidad, que no están indicadas en estas gráficas.
+La suposición final se refiere a la multicolinealidad. Esto significa que las variables independientes no deben estar altamente correlacionadas. Sugerimos la regla de oro de que la
+multicolinealidad debe generar preocupación si las correlaciones entre las variables independientes están próximas a 0.7 o 0.7. No hay violaciones a este lineamiento.
+Existe una prueba estadística más precisa para evaluar la multicolinealidad, el factor de
+inflación de la varianza (VIF). A continuación utilizamos Minitab para calcular los VIF. El estándar es que el VIF debe ser menor a 10. Note que todos los VIF son claramente menores a 10,
+así que la multicolinealidad no debe preocuparnos.
+La ecuación de la regresión es
+Ingreso (miles de dólares)  74.5  0.0634 Valor (miles de dólares)
+ 1.02 Educación  1.77 Género
+Factor de
+predicción
+Coef
+SE Coef
+T
+P
+VIF
+Constante
+74.527
+6.870
+10.85
+0.000
+Valor ($000)
+0.06336
+0.01092
+5.80
+0.000
+1.062
+Educación
+1.0158
+0.4492
+2.26
+0.034
+1.030
+Género
+1.7697
+0.6163
+2.87
+0.009
+1.044
+Para resumir, la ecuación de la regresión múltiple es
+Yˆ
+74.527
+.0634(Valor)
+1.0158(Educación)
+1.7697(Género)
+Esta ecuación explica 71.6% de la variación del ingreso familiar. No hay partidas principales
+de las suposiciones de linealidad de la regresión múltiple, residuos normalmente distribuidos
+y multicolinealidad.
+Resumen del capítulo
+I. La fórmula general de una ecuación de regresión múltiple es:
+Yˆ  a  b1X1  b2X2  . . .  bkXk
+(14-1)
+donde a es la intersección con el eje Y cuando todas las X son cero, bj se refiere a los coeficientes
+de regresión de la muestra, y Xj al valor de las diversas variables independientes.

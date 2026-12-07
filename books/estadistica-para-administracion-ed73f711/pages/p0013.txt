@@ -1,0 +1,37 @@
+¿Qué es la estadística?
+El jefe del departamento de control de calidad de una fábrica de cafeteras eléctrica, al recibir
+un nuevo embarque de bases de jarras de vidrio, se pregunta si lo acepta o no, ya que el empleado encargado del almacén le informa que en una caja de 60 bases, siete están defectuosas.
+EJEMPLOS
+En el programa de prevención de incendios forestales se decide seleccionar dos técnicas diferentes de combate (“A” y “B”) para capacitar a campesinos en la quema de pastizales de manera segura. En el municipio se forman cuatro grupos de campesinos con características y
+habilidades semejantes; los dos primeros grupos emplean la técnica “A” y los dos últimos, la
+técnica “B”. Al terminar el curso de capacitación, se realiza un simulacro, en el cual participan
+los cuatro grupos. Se obtiene una calificación promedio con base en el desempeño y las habilidades alcanzadas por cada grupo. El director del programa de capacitación se pregunta ¿puede evaluarse la efectividad relativa de las técnicas?
+Las preguntas de los ejemplos anteriores implican tomar una decisión o elegir una alternativa
+ante una incertidumbre. La estadística inferencial también constituye el conjunto de técnicas que
+habrán de emplearse para poder tomar decisiones en situaciones de incertidumbre.
+EJEMPLO 1
+La inferencia estadística representa la base teórica del muestreo, es decir, permite conocer el
+todo con cierta aproximación a partir del estudio de una parte.
+Un investigador de la UAM-X quiere saber cuántos refrescos consumen en promedio los
+alumnos de las secundarias particulares en Coyoacán en la Ciudad de México. Dicho investigador debe entrevistar a todos los alumnos de las 36 secundarias de Coyoacán del turno matutino como el vespertino; pero realizar un censo sería imposible, por los recursos humanos,
+económicos, tecnológicos y por el tiempo, que se requieren para realizarlo. Por tanto, decide
+tomar una muestra representativa de la población en forma aleatoria y utilizar la estadística
+inferencial para determinar el consumo promedio de refrescos de los alumnos de las secundarias de Coyoacán. Los datos de la muestra se utilizan para inferir (deducir) o llegar a conclusiones acerca de la población de la cual se toma la muestra.
+Es importante mencionar que la descripción de un todo o población con base en los principios
+de la Estadística inferencial no brinda una certeza completa en sus medidas sumarias, ya que éstas
+están sujetas a un posible error a causa de que las unidades seleccionadas (muestra), más o menos
+numerosas, no hayan sido seleccionadas de acuerdo con ciertos procedimientos y que la variabilidad de las características de estudio sea más o menos grande.
+En las anteriores definiciones se utilizó una serie de conceptos estadísticos muy comunes, por
+lo que es conveniente especificarlos a fin de comprenderlos y entenderlos más.
+Recolección de datos. Esta es la etapa de mayor importancia en un trabajo de investigación, ya
+que una buena recolección de datos da por resultado una gran confianza en los mismos. Una excelente recolección de datos se logra al aplicar reglas estrictas en su obtención.
+Dato. Es un número, una medida o una característica que ha sido recopilada como resultado
+de una observación. Los datos tambien pueden ser producto de un conteo o una medición, por
+ejemplo: número de centros comerciales en una ciudad, casas en un municipio, el número de
+Pymes en el estado de Tlaxcala, las toneladas de basura generada en Tepic, Nayarit, la temperatura que se registra en un día en Cancún, el peso de una computadora portátil, el número de alumnos reprobados en una asignatura, el sexo y nombre de una persona, etcétera. En ocasiones, la
+información requerida ya existe; por ejemplo, en los archivos internos de una compañía, en el
+Archivo General de la Nación, en INEGI, en BANXICO, en los discos duros de las computadoras, en una USB, en la memoria de una Tablilla, en la de un celular, etcétera.
+Los datos se representan por medio de números y numerales, y se dividen en dos tipos: cualitativos y cuantitativos.
+Los datos cualitativos se asocian con atributos o características y (se representan con numerales); por ejemplo, género, nacionalidad, nivel social, color de ojos, etcétera.
+Los datos cuantitativos son resultados que se obtienen de una observación y se representan por
+medio de números que se asocian con una unidad de medida; por ejemplo, la longitud de una

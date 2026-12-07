@@ -1,0 +1,98 @@
+Ejemplo 4.19
+En un balneario, todos los días por la mañana se le agrega cloro al agua de las albercas
+a fin de controlar los microorganismos presentes. Se sabe que alrededor del 25% del
+cloro se disipa en la atmósfera cada 24 horas y el 75% permanece disuelto en el agua.
+Si en una de las albercas se agrega un litro de cloro cada día, ¿cuánto cloro contendrá
+a largo plazo el agua de la alberca ?
+Para
+saber
+más
+P
+s
+m
+Solución
+“Largo plazo” significa que el cloro se agrega todos los días por tiempo indefinido.
+Al inicio del primer día hay en el agua un litro de cloro, esto es:
+S
+litro.
+Al comienzo del segundo día hay el 75% del cloro disuelto el día anterior más un
+litro de cloro agregado, esto es:
+=
++
+=
+S
+(0.75)(1)
+1.75
+litros.
+Al inicio del tercer día hay un 75% del cloro del primer día más un 75% del cloro
+del segundo día más un litro agregado, esto es:
+=
++
++
+=
+S
+(0.75)(1)
+(0.75) (1)
+2.3125
+litros.
+En las siguientes
+páginas de Internet
+podrá encontrar
+más información
+sobre las sucesiones
+geométricas:
+r www.youtube.
+Al inicio del cuarto día hay:
+=
++
++
++
+=
+S
+(0.75)(1)
+(0.75) (1)
+(0.75) (1)
+2.7344
+litros, y
+así sucesivamente. Se observa que se forma una serie geométrica con razón común 0.75.
+com/watch?vaB_
+L1pM8FkE
+r https://es.khan
+La cantidad total de cloro a largo plazo en el agua de la alberca viene dada por la
+ecuación (4.6):
+=
+−
+=
+S
+0.75
+4 litros
+■
+academy.org/
+math/precalculus/
+seq_induction/
+precalc-geometricsequences
+Tema especial
+Leyenda sobre el tablero de ajedrez1
+El ajedrez es un juego antiquísimo. Cuenta con muchos siglos de existencia y por eso
+no es extraño que estén ligadas a él leyendas cuya veracidad es difícil de comprobar
+debido a su antigüedad. Precisamente se narra una de éstas. Para comprenderla no
+hace falta saber jugar al ajedrez; basta simplemente saber que el tablero donde se
+juega está dividido en 64 casillas, 32 blancas alternadas con 32 negras.
+El juego del ajedrez fue inventado en la India. Cuando el rey hindú Sheram lo conoció, quedó maravillado de lo ingenioso que era y de la variedad de posiciones que
+en él son posibles. Al enterarse de que el inventor era uno de sus súbditos, el rey lo
+mandó llamar con objeto de recompensarle personalmente por su acertado invento.
+El inventor, llamado Seta, se presentó ante el soberano; era un sabio vestido con
+modestia que vivía gracias a los medios que le proporcionaban sus discípulos.
+Seta, quiero recompensarte dignamente por el ingenioso juego que has inventado —dijo el rey.
+El sabio contestó con una inclinación.
+Soy bastante rico como para poder cumplir tu deseo más elevado —continuó
+diciendo el rey—. Di la recompensa que te satisfaga y la recibirás.
+Seta continuó callado.
+No seas tímido —lo animó el rey—. Expresa tu deseo, no escatimaré nada para
+satis facerlo.
+Grande es tu magnanimidad, soberano. Pero concédeme un corto plazo para
+meditar la respuesta. Mañana, tras maduras reflexiones, te comunicaré mi petición.
+Cuando al día siguiente Seta se presentó de nuevo ante el trono, dejó maravillado
+al rey con su petición sin precedente por su modestia.
+Tomado del libro Matemáticas recreativas de Yakov Perelmán. Editorial Mir, Moscú, 1982.
+Matemáticas financieras

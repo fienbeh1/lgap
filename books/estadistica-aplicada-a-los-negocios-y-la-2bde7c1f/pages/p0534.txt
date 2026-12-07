@@ -1,0 +1,35 @@
+Ejercicios de la base de datos
+Ejercicios de la base de datos
+62. Consulte los datos de bienes raíces, donde se reporta información sobre casas vendidas en
+Goodyear, Arizona, el año pasado.
+a) Sea el precio de venta la variable dependiente, y el tamaño de la casa, la variable independiente. Determine la ecuación de regresión. Estime el precio de venta de una casa con un área de
+2 200 pies cuadrados. Determine el intervalo de confianza de 95% y el intervalo de predicción
+de 95% del precio de venta de una casa con área de 2 200 pies cuadrados.
+b) Sea el precio de venta la variable dependiente, y la distancia desde el centro de la ciudad, la
+variable independiente. Determine la ecuación de regresión. Estime el precio de venta de una
+casa a 20 millas del centro de la ciudad. Encuentre el intervalo de confianza de 95% y el intervalo de predicción de 95% de las casas a 20 millas del centro de la ciudad.
+c) ¿Puede concluir que las variables independientes “distancia desde el centro de la ciudad” y
+“precio de venta” se correlacionan en forma negativa, y que el área de la casa y el precio de
+venta se correlacionan en forma positiva? Utilice el nivel de significancia de 0.05. Reporte el
+valor p de la prueba. Resuma sus resultados en un breve reporte.
+63. Consulte los datos de Baseball 2009, donde se reporta información sobre la temporada 2009 de
+la Liga Mayor. Sean los juegos ganados la variable dependiente, y el salario total del equipo, en
+millones de dólares, la variable independiente. Determine la ecuación de regresión y conteste las
+siguientes preguntas.
+a) Trace un diagrama de dispersión. Con base en ese diagrama, ¿parece haber una relación directa entre ambas variables?
+b) ¿Cuántas victorias estimaría para un salario de 100.0 millones?
+c) Cuántas victorias adicionales traería un salario de 5 millones adicionales?
+d) A un nivel de significancia de 0.05, ¿se puede concluir que la pendiente de la recta de regresión es positiva? Realice la prueba de hipótesis correspondiente.
+e) ¿Qué porcentaje de la variación de victorias representa el salario?
+f) Determine la correlación entre victorias y el promedio de bateo por equipo, y entre las victorias
+y el promedio de carreras. ¿Cuál es más fuerte? Realice la correspondiente prueba de la hipótesis para cada grupo de variables.
+64. Consulte los datos de los autobuses escolares del Distrito Escolar Buena. Desarrolle una ecuación
+de regresión que exprese la relación entre la edad del autobús como variable independiente, y el
+mantenimiento.
+a) Trace un diagrama de dispersión. ¿Qué sugiere el diagrama con respecto a la relación entre las
+dos variables? ¿Es directa o indirecta? ¿Fuerte o débil?
+b) Desarrolle una ecuación de regresión. ¿Cuánto añade al mantenimiento un año más de vida?
+¿Cuál es el costo estimado de mantenimiento de un camión de diez años de edad?
+c) Realice una prueba de hipótesis para determinar si la pendiente de la recta de regresión es
+mayor a cero. Utilice el nivel de significancia de 0.05. Interprete sus resultados de los incisos
+a), b) y c) en un breve reporte.

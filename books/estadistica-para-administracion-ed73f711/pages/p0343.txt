@@ -1,0 +1,58 @@
+Pasos de una prueba de hipótesis
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de no aceptación, la compañía deberá rechazar la hipótesis nula (H0), ya que hay evidencia estadística
+de que la proporción de clientes mujeres ha crecido con la promoción.
+El departamento de Control de calidad de una empresa sabe por experiencia que uno de cada diez
+productos presenta algún defecto de fabricación, por lo que este tiene que ser reenviado a la línea
+de producción para su corrección y lograr así pasar la inspección de calidad. Para cambiar esta
+situación, la gerencia implanta modificaciones a la línea de producción. Después de una semana,
+toma una muestra de 400 productos, y Control de calidad detecta que 22 necesitan regresar de
+nuevo a la línea. Sin embargo, la gerencia quiere determinar si hay evidencia de que la proporción
+de productos defectuosos disminuyó con la modificación en la línea, para lo cual elabora una
+prueba de hipótesis con un nivel de significancia de 0.05.
+EJEMPLO 8
+Solución
+5 0.10 son productos con defectos (valor supuesto de la proporción poblacioPaso 1: px 5 1
+nal).
+H0 : pp $ 0.10 (10% o más es producto con algún defecto).
+H1 : pp , 0.10 (menos de 10% de los productos presenta defecto con la modificación de la
+línea).
+Prueba de hipótesis de un extremo, unilateral o de una cola.
+Paso 2: a 5 0.05, para la muestra: pm 5 22/400 5 0.055, n 5 400 y
+s 5
+(1
+)
+0.10(1
+10)
+0.015
+p
+p
+n
+m
+x
+x
+Paso 3: Dado que n . 30, npx 5 40 y n(1 2 px) 5 360 mayor o igual que 5, se puede suponer
+normalidad.
+s
+0.055
+0.10
+0.015
+3.0
+Z
+p
+p
+m
+x
+m
+Paso 4: Establecer la regla de decisión. Con a 5 0.05 se busca el valor Z en las tablas de la
+distribución normal estandarizada para una probabilidad de 0.95.
+La región de rechazo será Z , 21.645. Se calcula en Excel con:
+5DISTR.NORM.ESTAND.INV(0.5 1 0.45).
+Zona de
+rechazo
+0.95
+0.05
+Zona de aceptación
+23.0
+21.645
+F
+Figura 8.7

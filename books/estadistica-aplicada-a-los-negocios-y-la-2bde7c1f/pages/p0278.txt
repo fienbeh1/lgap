@@ -1,0 +1,56 @@
+Ejercicios del capítulo
+estándar de dos horas, para armar el modelo Red Barn. Suponga que los tiempos de montaje tienen una distribución normal.
+a) Determine los valores z de 29 y 34 horas. ¿Qué porcentaje de cocheras requiere entre 32 y 34
+horas de armado?
+b) ¿Qué porcentaje de cocheras requiere entre 29 y 34 horas de armado?
+c) ¿Qué porcentaje de cocheras requiere 28.7 horas o menos de armado?
+d ) ¿Cuántas horas se requieren para armar 5% de las cocheras?
+47. Un informe reciente publicado en USA Today indicaba que una familia común de cuatro miembros
+gasta $490 al mes en alimentos. Suponga que la distribución de gastos de alimento de una familia de cuatro miembros sigue una distribución normal, con una media de $490 y una desviación
+estándar de $90.
+a) ¿Qué porcentaje de familias gasta más de $30 y menos de $490 en alimentos al mes?
+b) ¿Qué porcentaje de familias gasta menos de $430 al mes en alimentos?
+c) ¿Qué porcentaje de familias gasta entre $430 y $600 mensuales en alimentos?
+d ) ¿Qué porcentaje de familias gasta entre $500 y $600 mensuales en alimentos?
+48. Un estudio de llamadas telefónicas de larga distancia que se realizó en las oficinas centrales de
+Pepsi Botting Group, Inc., en Somers, Nueva York, demostró que las llamadas, en minutos, se
+rigen por una distribución de probabilidad normal. El lapso medio de tiempo por llamada fue de
+4.2 minutos, con una desviación estándar de 0.60 minutos.
+a) ¿Qué porcentaje de llamadas duró entre 4.2 y 5 minutos?
+b) ¿Qué porcentaje de llamadas duró más de 5 minutos?
+c) ¿Qué porcentaje de llamadas duró entre 5 y 6 minutos?
+d ) ¿Qué porcentaje de llamadas duró entre 4 y 6 minutos?
+e) Como parte de su informe al presidente, el director de comunicaciones desea informar la duración de 4% de las llamadas más largas. ¿Cuál es este tiempo?
+49. Shaver Manufacturing, Inc., ofrece a sus empleados seguros de atención dental. Un estudio
+reciente realizado por el director de recursos humanos demuestra que el costo anual por empleado tuvo una distribución de probabilidad normal, con una media de $1 280 y una desviación estándar de $420 anuales.
+a) ¿Qué porcentaje de empleados generó más de $1 500 anuales de gastos dentales?
+b) ¿Qué porcentaje de empleados generó entre $1 500 y $2 000 anuales de gastos dentales?
+c) Calcule el porcentaje que no generó gastos por atención dental.
+d ) ¿Cuál fue el costo de 10% de los empleados que generó gastos más altos por atención dental?
+50. Las comisiones anuales que percibieron los representantes de ventas de Machine Products, Inc.,
+fabricante de maquinaria ligera, tienen una distribución de probabilidad normal. El monto anual
+medio percibido es de $40 000, y la desviación estándar, de $5 000.
+a) ¿Qué porcentaje de representantes de ventas percibe más de $42 000 anuales?
+b) ¿Qué porcentaje de representantes de ventas percibe entre $32 000 y $42 000 anuales?
+c) ¿Qué porcentaje de representantes de ventas percibe entre $32 000 y $35 000 anuales?
+d ) El gerente desea gratificar a los representantes de ventas que perciben las comisiones más
+altas con un bono de $1 000. Les puede conceder un bono a 20% de ellos. ¿Cuál es el límite
+entre los que obtienen un bono y quienes no lo obtienen?
+51. De acuerdo con el South Dakota Department of Health, la media de la cantidad de horas que se
+ve televisión a la semana es más alta entre mujeres adultas que entre hombres. Un estudio reciente mostró que las mujeres ven televisión un promedio de 34 horas a la semana, y los hombres, 29
+horas a la semana. Suponga que la distribución de horas que ven televisión tiene una distribución
+normal en ambos grupos, y que la desviación estándar entre las mujeres es de 4.5 horas, mientras
+que en los hombres es de 5.1 horas.
+a) ¿Qué porcentaje de mujeres ve televisión menos de 40 horas a la semana?
+b) ¿Qué porcentaje de hombres ve televisión más de 25 horas a la semana?
+c) ¿Cuántas horas de televisión ve 1% de las mujeres que ve más televisión por semana? Encuentre el valor comparable en el caso de los hombres.
+52. De acuerdo con un estudio del gobierno, entre los adultos de 25 a 34 años de edad, la suma media
+que gastan cada año en lectura y entretenimiento es de $1 994. Suponga que la distribución de
+las sumas que se gastan tiene una distribución normal, con una desviación estándar de $450.
+a) ¿Qué porcentaje de adultos gastó más de $2 500 anuales en lectura y entretenimiento?
+b) ¿Qué porcentaje gastó entre $2 500 y $3 000 anuales en lectura y entretenimiento?
+c) ¿Qué porcentaje gastó menos de $1 000 anuales en lectura y entretenimiento?
+53. La administración de Gordon Electronics piensa instituir un sistema de bonos para incrementar la
+producción. Una sugerencia consiste en pagar un bono sobre el 5% más alto de la producción
+tomado de la experiencia previa. Los registros del pasado indican que la producción semanal tiene
+una distribución normal. La media de esta distribución es de 4 000 unidades a la semana, y la des-

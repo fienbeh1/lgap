@@ -1,0 +1,56 @@
+22 Administración de proyectos
+o servicio, o en su proceso de fabricación o comercialización— nos permita obtener las
+características determinadas previamente. Al hablar aquí de tecnología nos estamos refi riendo al paquete tecnológico defi nido en el capítulo anterior, es decir, una tecnología
+que puede ser de producto, proceso, maquinaria y equipo, o de operaciones.
+Más aún, si se pretende lograr una ventaja sostenible en nuestro nuevo producto o
+servicio, entonces estaremos obligados a utilizar una tecnología propia, protegida por
+ejemplo por una patente para evitar que la competencia nos copie.
+EJEMPLO
+Producto: MuscleCount
+A. Identifi cación de las necesidades del destinatario
+Mejorar el servicio a los socios evitando quejas por demoras en pagos de membresía, facturación y registro de asistencia.
+Mejorar la comunicación con los clientes.
+Evitar disgusto en los usuarios debido a:
+•
+•
+•
+Aparatos en mal estado.
+No recordarles vencimientos de membresía.
+º
+º
+Satisfacer el creciente requerimiento de los clientes acerca de contar con acceso desde
+Internet a su expediente físico con registro de avance y rutinas ejecutadas.
+Atraer a nuevos clientes.
+Evitar pérdida de negocio por falta de un control estricto en la reservación de salones. (En ocasiones no se registra una cancelación y se pierde la renta de un espacio.)
+Aprovechar al máximo la base de salones y equipos instalados.
+Contar con un sistema de información confi able que permita tomar decisiones de negocio
+acertadas. En especial, se desea conocer cuáles son los servicios más vendidos y requeridos,
+así como los instructores que atraen más público.
+•
+•
+•
+•
+•
+B. Especifi caciones del producto
+Administración de socios: membresías, pagos, asistencia, expediente físico y rutinas de entrenamiento.
+Administración de banco de dietas y rutinas de ejercicios.
+Reservación de salones a instructores.
+Administración del equipo del gimnasio: adquisiciones, mantenimiento y bajas.
+Administración contable del gimnasio.
+Administración de empleados.
+Lector de código de barra para credenciales.
+Plataforma operativa: Windows®.
+Consultas y actualizaciones en la Web.
+Administración de accesos.
+Respaldos automáticos de la base de datos.
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•

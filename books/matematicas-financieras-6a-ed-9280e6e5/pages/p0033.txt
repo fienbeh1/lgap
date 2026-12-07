@@ -1,0 +1,106 @@
+Por la definición de logaritmo, las expresiones (1) y (2) se pueden escribir como:
+logb M  u
+(3)
+logb N  v
+(4)
+Por otro lado, multiplicando (1) y (2), se tiene: bubv  MN.
+Por una ley de los exponentes, la expresión anterior se puede escribir como
+=
++
+b
+MN
+u
+v
+. Por la definición de logaritmo (1.1), esta última expresión es equivalente a
+=
++
+MN
+u
+v
+logb
+.
+Sustituyendo u y v de la expresión anterior por (3) y (4), se tiene, finalmente, que:
+=
++
+MN
+M
+N
+log
+log
+log
+b
+b
+b
+Este teorema puede extenderse al caso del producto de tres o más números
+positivos.
+■
+Ejemplos:
+Teorema 5
+=
++
+log (12)(25)
+log 12
+log 25
+=
++
++
+log (100)(70)(22)
+log
+log
+log
+El logaritmo del cociente de dos números positivos es igual al logaritmo del numerador menos el logaritmo del denominador; esto es:
+Ejemplos:
+Teorema 6
+⎠
+⎟⎟
+M
+⎞
+⎛
+⎝
+⎜⎜
+logb
+N
+ logb M  logb N
+=
+−
+log 20
+log 20
+log 15
+=
+−
+log
+log
+log
+El logaritmo de un número positivo elevado a un exponente es igual al exponente
+multiplicado por el logaritmo del número positivo; esto es:
+logb Mn  nlogb M
+Demostración
+Si (1) se eleva a la potencia n, se tiene
+b
+M
+(
+)
+u n
+n. La expresión anterior es equivalente
+a:
+b
+M
+u n
+n.
+Pasando la última igualdad a la forma logarítmica, se tiene:
+M
+un
+logb
+n
+.
+Utilizando (3) para sustituir u, se tiene:
+n
+M
+n
+M
+log
+log
+b
+b
+■
+Matemáticas financieras

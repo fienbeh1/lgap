@@ -1,0 +1,42 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+la mejora de largo plazo. Para lograr este objetivo, es necesario implementar una educación y
+capacitación continuas.
+Deming tenía algunas ideas que no concordaban con las filosofías contemporáneas de la
+administración en Estados Unidos. Dos áreas donde sus ideas diferían de la perspectiva administrativa en Estados Unidos fueron las cuotas de producción y las clasificaciones de excelencia. Afirmó que estas dos prácticas, comunes en ese país, no eran productivas y se debían
+eliminar. También señaló que en Estados Unidos los gerentes tienen mucho interés en recibir
+buenas noticias. Sin embargo, éstas no dan oportunidad de mejorar. Por otro lado, las malas
+noticias abren la puerta para nuevos productos y permiten que la compañía mejore.
+A continuación se resumen los 14 puntos del doctor Deming, quien afirmaba de manera
+categórica que debían adoptarse como un paquete para tener éxito. El tema es la cooperación, el trabajo en equipo y la convicción de que los trabajadores quieren que su trabajo sea
+de calidad.
+LOS 14 PUNTOS DE DEMING
+1. Crear un propósito constante de mejora continua de productos y servicio para la
+sociedad.
+2. Adoptar la filosofía de que ya no es posible vivir con los niveles de retrasos, errores, materiales defectuosos y mano de obra deficiente comúnmente aceptados.
+3. Eliminar la necesidad de la inspección masiva como manera de lograr calidad. Para
+obtenerla se debe fabricar el producto en forma correcta desde el principio.
+4. Terminar con la práctica de ganar negocios sólo con base en el precio: es necesario incluir medidas de calidad significativas junto con él.
+5. Mejorar de manera constante y por siempre cada proceso de planeación, producción y servicio.
+6. Implementar métodos modernos de capacitación en el trabajo para todos los
+empleados, incluso para los administradores. Esto generará un mejor aprovechamiento de cada empleado.
+7. Adoptar e instituir un liderazgo dirigido a ayudar a la gente para que haga un mejor
+trabajo.
+8. Fomentar la comunicación bidireccional eficaz y otros medios para ahuyentar el
+miedo en la organización, de modo que todos trabajen de manera más eficiente y
+productiva para la compañía.
+9. Romper las barreras entre los departamentos y las áreas de personal.
+10. Eliminar el uso de lemas, carteles y exhortaciones que exijan cero defectos y nuevos niveles de productividad sin proporcionar los métodos para lograrlos.
+11. Eliminar los estándares de trabajo que fijan cuotas para la fuerza de trabajo y
+metas numéricas para el personal administrativo. Sustituir los apoyos y el liderazgo
+conveniente a fin de lograr una mejora permanente en la calidad y la productividad.
+12. Eliminar las barreras que roban a los jornaleros y al personal administrativo su derecho a enorgullecerse del fruto de su trabajo.
+13. Instituir un programa educativo riguroso y fomentar la superación personal de
+todos. Lo que una organización necesita es buen personal que se supere con la
+educación. El ascenso a un puesto competitivo tendrá sus raíces en el conocimiento.
+14. Definir con claridad el compromiso permanente de la administración para mejorar la
+calidad y la productividad y aplicar todos estos principios.
+OA1 Analizar la función del
+control de calidad en operaciones de producción y
+servicio.
+Los 14 puntos de Deming no ignoraron el control estadístico de la calidad, que con frecuencia se abrevia SQC, por sus siglas en inglés. El objetivo del control estadístico de la calidad es supervisar la producción en muchas etapas de la manufactura. Se emplean las
+herramientas del control estadístico de la calidad, como las gráficas de barras X y R, para

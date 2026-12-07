@@ -1,0 +1,59 @@
+10.1 Introducción
+En el estudio de los cetes, capítulo 5, se mencionó que el mercado de valores es el mercado organizado para la compraventa de valores (inversiones financieras) y se divide
+en mercado de dinero, mercado de capitales y mercados especializados.
+Los bonos y las obligaciones pertenecen al mercado de dinero, conocido también
+como mercado de deuda, y representan una importante fuente de financiamiento para
+las empresas privadas, públicas y gobierno.
+Mercado de dinero, o mercado
+de deuda, llamado así porque
+el emisor de los títulos se
+convierte en deudor ante el
+inversionista.
+Cuando una empresa privada o pública o un gobierno necesitan dinero para financiar sus proyectos a largo plazo, y la cantidad requerida es bastante elevada, de
+tal manera que sería muy difícil obtenerla de un solo banco o inversionista, el problema se puede resolver emitiendo obligaciones o bonos, los cuales pueden ser comprados
+tanto por personas físicas como morales. La empresa o gobierno emisor de las obligaciones o bonos recolectan el dinero proveniente de los inversionistas obligándose a
+pagarles un interés periódico y a reintegrar el capital al cabo de cierto tiempo.
+Las obligaciones o bonos se pueden definir como documentos o títulos de crédito
+a largo plazo, emitidos por una empresa privada o pública o por un gobierno, que ganan intereses pagaderos a intervalos de tiempo perfectamente definidos.
+Cuando los documentos se emiten por parte de una empresa privada, se les llama
+obligaciones o bonos corporativos; cuando los emite una institución gubernamental
+reciben el nombre de bonos. Sin embargo, esta nomenclatura no es estricta.
+Una obligación o bono es
+una promesa de pago futuro
+que adquiere la entidad que
+lo emite con los inversionistas que lo compran. Los
+bonos desempeñan un rol
+muy importante en los mercados financieros de todo el
+mundo.
+De ahora en adelante se empleará únicamente el término genérico bono para referirse tanto a los bonos en sí como a las obligaciones.
+Los bonos se clasifican en nominativos y al portador. Son nominativos aquellos que
+tienen el nombre de su propietario, mientras que los bonos al portador no lo tienen.
+Los bonos corporativos también se clasifican por el tipo de garantía que los respalda. Una obligación fiduciaria se refiere a aquella garantía que está constituida en un
+fideicomiso. La obligación hipotecaria es aquella que está garantizada con hipoteca
+sobre bienes propiedad de la empresa emisora. Una obligación prendaria es aquella
+que está garantizada por diversos bienes. La obliga ción quirografaria está garantizada por la buena reputación de la empresa emisora en cuanto a su cumplimiento con
+las obligaciones contraídas.
+Antiguamente, los bonos se emitían a través de un documento que iba acompañado
+de cupones para el pago de los intereses. Los cupones eran pagarés impresos en serie
+y unidos al bono, y cada uno tenía impresa la fecha de su vencimiento. Para cobrar el
+interés ganado en determinado período, el tenedor del bono desprendía el cupón correspondiente y lo presentaba al banco para su cobro. En la actualidad, la mayor parte de los
+bonos se representan a través de registros virtuales y todas las transacciones se registran
+en forma electrónica. Sin embargo, a pesar de que los bonos ya no existen físicamente,
+se continúa usando la palabra cupón para indicar el interés que recibe el inversionista.
+Algunos bonos no pagan intereses periódicamente, es decir, carecen de cupones; en
+este caso, el interés generado se capitaliza y se paga el monto al vencimiento del bono.
+También existen bonos que no pagan intereses en absoluto, debido a que se venden
+en una cantidad inferior a su valor nominal; es decir, se venden aplicando una tasa de
+descuento. Este tipo de bonos se llaman bonos de cupón cero.
+Los cetes, estudiados en el
+capítulo 5, pueden considerarse bonos de cupón cero.
+También existen bonos perpetuos, que pagan intereses periódicos a perpetuidad,
+y el capital invertido en el bono no es devuelto nunca al inversionista, ya que carecen
+de fecha de vencimiento.
+Un bono perpetuo también
+se llama bono no amortizable.
+Las partes esenciales de un bono son:
+r Fecha de emisión: es aquella en la cual la empresa emisora coloca en el mercado
+de valores sus bonos.
+r Valor nominal: es el valor marcado en el documento y, por lo general, constituye el capital que recibe el inversionista o tenedor del documento en la fecha de
+Matemáticas financieras

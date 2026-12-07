@@ -1,0 +1,55 @@
+316 Administración de proyectos
+ciones y su posterior aprobación, el borrador del presupuesto del proyecto antes
+de pasar a su ejecución.
+Para realizar el presupuesto del proyecto se muestran a continuación las entradas
+o insumos para esta fase; el proceso o acciones a seguir para lograr el resultado, y
+la salida o producto de la fase.
+Entradas
+•
+EDT
+Cronograma del proyecto
+Costo por hora del personal y de los recursos materiales del proyecto
+•
+•
+Proceso
+Utilizando la EDT podemos estimar el costo de cada tarea al más bajo nivel y,
+sumando hacia arriba, el costo de cada etapa y del proyecto completo. Para
+ello debemoS especifi car las personas y recursos de todo tipo a emplear en
+cada tarea, así como sus tiempos y costos por hora.
+Es conveniente desglosar el presupuesto en costos directos, la fuerza de trabajo y
+su herramental, y costos indirectos, como renta, luz, secretaria, teléfono, etcétera.
+Asimismo, se considera adecuado considerar al menos dos cotizaciones por
+escrito, así como cuadros comparativos de materiales, herramientas, equipos y
+consumibles, expresando cantidades netas (impuestos incluidos). Igualmente,
+es adecuado tener por escrito los costos de sueldos, incluyendo un análisis de
+costos patronales (impuestos, IMSS, Infonavit, fondos para el retiro, etcétera).
+Es importante conocer los fl ujos fi nancieros, entradas y salidas de dinero por
+periodos, para asegurar la disponibilidad de recursos cuando se necesiten.
+Para lograr una mayor efi ciencia en el trabajo, debemos auxiliarnos de la herramienta de software MS Project, u otra, para trabajar los costos del proyecto.
+Al terminar de estimar el presupuesto, los miembros realizarán una refl exión
+sobre sus aprendizajes y desempeños con el auxilio del director del proyecto.
+•
+•
+•
+•
+•
+•
+Salidas
+Presupuesto
+Flujo de efectivo
+•
+•
+Errores u omisiones cometidos frecuentemente
+No se le asigna un identificador único a los requisitos.
+Se enuncian requisitos que no se pueden verificar debido a que no son mensurables
+o son ambiguos.
+No se determina la estabilidad de los requisitos y por tanto no se puede estimar en
+qué medida van a cambiar durante el desarrollo del proyecto, ni se garantiza que
+se implementen primero los menos factibles de cambiar.
+La especificación de requisitos es incompleta. Algunos son contradictorios o inconsistentes. No se priorizan los requisitos de manera que se apliquen primero los
+de más alta prioridad.
+No se consideran a todos los tipos de involucrados como fuente de requisitos.
+Hay requisitos no alineados con objetivos de mayor nivel (de negocio, sociales,
+legales, etcétera).
+Después de documentados, no se verifican con la fuente para asegurarse de que
+fueron adecuadamente comprendidos.

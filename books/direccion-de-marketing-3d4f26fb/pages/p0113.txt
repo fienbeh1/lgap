@@ -1,0 +1,90 @@
+RECOPILACIÓN DE INFORMACIÓN Y PRONÓSTICOS DE LA DEMANDA | CAPÍTULO 3
+el potencial de ventas de la empresa es inferior al potencial de mercado incluso cuando sus inversiones en marketing
+aumentan en forma significativa. Cada competidor tiene un fuerte núcleo de compradores leales que no son receptivos
+a los esfuerzos de marketing de otras empresas que intentan atraerlos.
+Ahora estamos preparados para estudiar los métodos prácticos para calcular la demanda real del mercado. Los ejecutivos de marketing desearán calcular el potencial de mercado en su totalidad, el potencial total por zonas, así como las
+ventas totales de la industria y la participación de mercado.
+MERCADO POTENCIAL TOTAL El mercado potencial total es el volumen máximo de ventas que podría estar
+disponible para todas las empresas de un mismo sector industrial durante un periodo determinado, con un nivel de
+gasto en actividades de marketing concreto y con unas condiciones del entorno específicas. Un método común para
+calcular el mercado potencial total consiste en calcular el número de compradores potenciales y multiplicarlo por la
+cantidad promedio de adquisiciones por comprador y por el precio.
+Si 100 millones de personas compran libros cada año y el comprador medio adquiere tres libros por año a un precio
+promedio de $20 por libro, entonces el potencial total del mercado de libros es de $6000 millones (100 millones × 3 ×
+$20). El elemento más difícil de calcular es el número de compradores. Siempre se puede comenzar con la población
+total del país, digamos, 314 millones de habitantes. El siguiente paso es eliminar a los grupos que, por razones obvias,
+no adquieren el producto. Supongamos que los analfabetos y los niños menores de 12 años no compran libros y que representan el 20 por ciento de la población. Esto significa que sólo el 80 por ciento de la población, es decir, 251 millones
+de personas, podrían considerarse compradores potenciales. Mayores investigaciones podrían indicar que las personas
+con pocos ingresos y bajo nivel de estudios rara vez leen libros y que representan el 30 por ciento de la población; si se
+eliminan, se llega a un grupo de aproximadamente 175.7 millones de compradores potenciales de libros. Este número es
+el que se utilizará para calcular el mercado potencial total.
+Una variante de este enfoque es el método de proporciones en cadena, que consiste en multiplicar un número base por
+una serie de porcentajes de ajuste. Supongamos que una empresa fabricante de cerveza quiere calcular el mercado potencial
+para una nueva cerveza ligera diseñada especialmente para acompañar los alimentos. El cálculo se podría hacer como sigue:
+Porcentaje
+Porcentaje
+Porcentaje
+Porcentaje
+promedio
+de cantidad
+Porcentaje
+promedio
+de cantidad
+promedio
+de cantidad
+esperado
+de cantidad
+Ingreso
+personal discrecional per
+Demanda
+promedio
+del ingreso
+discrecional
+gastada en
+bebidas que
+
+
+de la
+nueva
+cerveza
+gastada en
+gastada en
+alimentos que
+ Población 
+gastada en
+cerveza que
+se destinará a
+cerveza ligera
+
+
+
+bebidas
+alcohólicas que
+cápita
+se destina
+gastado en
+se destina a
+a bebidas
+alcohólicas
+ligera
+se destina a
+alimentos
+bebidas
+cerveza
+MERCADO POTENCIAL POR ZONAS Debido a que las empresas deben distribuir su presupuesto de
+marketing de manera óptima entre sus territorios, es preciso que calculen el mercado potencial de diferentes
+zonas —ciudades, estados y naciones—. Existen dos métodos principales para realizar este cálculo: el método
+de construcción de mercado, que se utiliza fundamentalmente en mercados empresariales, y el método del
+índice multifactorial de mercado, que se aplica sobre todo en mercados de consumo.
+Método de construcción de mercado. El método de construcción de mercado consiste en identificar el
+total de compradores potenciales de cada mercado y calcular sus posibles compras. Este método arroja resultados
+precisos siempre que se utilice una lista de todos los compradores potenciales y un cálculo certero de qué adquirirá
+cada uno. Por desgracia, no siempre es fácil conseguir esta información.
+Imaginemos que una empresa que fabrica maquinaria y herramientas quiere calcular el mercado potencial de la
+zona de Boston para un torno para madera. El primer paso consiste en identificar a todos los compradores potenciales de tornos para madera localizados en el área, principalmente las fábricas que tallan o cortan madera para su
+proceso productivo. La empresa podría elaborar una lista a partir de un directorio que registre todos los fabricantes de la zona. A continuación podría calcular el número de tornos que utiliza cada empresa en función del número
+de tornos por cada mil empleados o por cada millón de dólares de ventas de la industria.
+Un método eficiente para estimar el potencial de mercado de diferentes zonas es el que utiliza el North
+American Industry Classification System (NAICS, Sistema de clasificación sectorial de Estados Unidos) desarrollado
+por la Oficina del Censo de Estados Unidos en colaboración con los gobiernos canadiense y mexicano.58 El NAICS
+clasifica todas las empresas de fabricación en 20 sectores principales y desglosa cada sector en una estructura jerárquica de seis dígitos como sigue:

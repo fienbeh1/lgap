@@ -1,0 +1,61 @@
+Capítulo 13 Capital contable
+lidades retenidas se le llama défi cit . Casi nunca se permite distribuir utilidades por un
+importe mayor del que existe en la cuenta utilidades retenidas para evitar que se distribuyan entre los accionistas cantidades ilimitadas de los fondos de la sociedad anónima .
+Défi cit
+Saldo deudor en la cuenta utilidades
+retenidas.
+En una sociedad anónima , el saldo de pérdidas y ganancias se cierra contra utilidades retenidas. Si la compañía Repassa, S. A., tuvo una utilidad de $350 000, esta
+se refl eja en la cuenta pérdidas y ganancias con un saldo acreedor al realizar los asientos de cierre. El
+asiento de cierre de esta cuenta sería el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31
+Pérdidas y ganancias
+$350 000
+Utilidades retenidas
+$350 000
+Para cerrar la cuenta pérdidas y ganancias y transferir la utilidad neta a utilidades retenidas.
+Si durante el periodo Repassa, S. A. hubiera sufrido una pérdida de $150 000, la cuenta pérdidas y
+ganancias se refl ejaría al tener un saldo deudor y se cerraría de la siguiente manera:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31
+Utilidades retenidas
+$150 000
+Pérdidas y ganancias
+$150 000
+Para cerrar la cuenta pérdidas y ganancias y transferir la pérdida a utilidades retenidas.
+La utilidad retenida al 1 de enero de 2014 de Repassa, S. A., era de $850 000; durante el ejercicio
+se logró una utilidad de $350 000 y se repartieron dividendos por $200 000. La presentación de las utilidades retenidas de Repassa se hace mediante el siguiente formato:
+Repassa, S. A.
+Utilidades retenidas del año que termina el 31 de diciembre de 2014
+Saldo inicial de utilidades retenidas (1 de enero)
+$850 000
++ Utilidad del ejercicio
+350 000
+= Utilidad repartible
+$1 200 000
+– Dividendos
+200 000
+= Saldo fi nal de utilidades retenidas (31 de diciembre)
+$1 000 000
+Este no es un estado fi nanciero básico como el de resultados y el de situación fi nanciera; de hecho,
+muchas empresas lo presentan en la sección de capital contable del balance general.
+Dividendos
+Los dividendos son utilidades que se pagan a los accionistas como retribución de su inversión. El pago de efectivo a los accionistas como retribución a su inversión se conoce
+como dividendos en efectivo . Los dividendos solo pueden ser declarados por la asamblea
+de accionistas , que tiene autoridad para ordenar el pago de un dividendo. Si la asamblea decide declarar un dividendo, se deben tomar las medidas para que se pague a los
+accionistas en determinada fecha. Tres fechas son importantes para el proceso de otorgamiento de dividendos:
+Dividendos
+Utilidades que se pagan a los accionistas como retribución de su inversión.
+Dividendos en efectivo
+Pago de efectivo a los accionistas como
+retribución a su inversión.
+1. Fecha de declaración: en la que la asamblea de accionistas declara el dividendo.
+2. Fecha de registro: los accionistas que en una fecha determinada poseen acciones tienen derecho a
+recibir el dividendo.
+3. Fecha de pago: en la que se envían por correo a los accionistas los cheques de los dividendos.

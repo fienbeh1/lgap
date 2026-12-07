@@ -1,0 +1,57 @@
+8. ¿Cuál es el valor actual de 25 000 dólares que vencen dentro de 15 meses
+si la tasa de interés es del 9.8% anual capitalizable cada dos meses. Utilice
+la regla comercial.
+9. Gabriel le compró a Perla una casa que cuesta $475 000 de contado. La
+compra fue a crédito, a un año de plazo y tasa de interés del 18% capitalizable cada mes. Transcurridos 5 meses, Perla descuenta el pagaré firmado
+por Gabriel, en un banco que emplea una tasa de interés del 20% capitalizable cada bimestre. ¿Qué cantidad recibe Perla por su documento? Utilice
+el método teórico.
+10. Una persona invierte 85 000 dólares el 20 de enero en un banco norteamericano que ofrece el 6.25% anual capitalizable cada mes. Utilizando el método
+teórico, calcule el monto que podrá retirar el 23 de diciembre del mismo año.
+11. Paty invirtió $15 600 hace 15 meses en una cuenta que capitaliza los intereses cada bimestre. Si el monto de la cuenta al día de hoy es de $17 877.93,
+obtenga la tasa de interés anual utilizando el método teórico.
+12. Estela invierte hoy $12 365 al 8.5% anual capitalizable cada quincena. ¿En
+cuánto tiempo se tendrá un monto de $15 428? Utilice el método teórico.
+Ejercicio especial
+1. Resuelva el ejercicio 11 utilizando la regla comercial.
+6.3 Tasas de interés equivalente, nominal y efectiva
+La tasa de interés anual que se capitaliza varias veces en un año se llama tasa de
+interés nominal, o simplemente tasa nominal. La tasa nominal es la tasa de interés
+convenida en una operación financiera y queda estipulada en el contrato; por esta razón también se llama tasa contractual. Las tasas de interés que se han utilizado hasta
+el momento en todos los ejemplos y ejercicios han sido tasas nominales.
+Nominal, del latín nomen,
+nombre.
+Se dice que dos tasas de interés anuales con diferentes períodos de capitalización son equivalentes si producen el mismo monto compuesto al final de un plazo dado. Por ejemplo, al invertir $1000 al 25% capitalizable cada trimestre, el monto obtenido al final de dos años
+será de $1624.17. Si el dinero se invierte al 24.372774% con capitalización quincenal,
+al final de dos años se tendrá un monto de $1624.17. Como el monto compuesto es el
+mismo en ambos casos, se dice que las tasas de interés son equivalentes.
+Sea i la tasa de interés anual nominal capitalizable m veces en un año y, sea ieq la
+tasa de interés anual nominal equivalente capitalizable q veces en un año. Si se invierte un capital P a la tasa del i%, el monto al cabo de t años será
+mt
+⎞
+=
++
+⎛
+⎠
+⎟⎟
+F
+P
+i
+m
+⎝
+⎜⎜
+La misma cantidad P invertida al ieq% proporcionará un monto, al cabo de t años, de
+q t
+⎞
+=
++
+⎛
+i
+⎟⎟⎟
+F
+P
+⎜⎜⎜
+eq
+q
+⎝
+⎠
+Matemáticas financieras

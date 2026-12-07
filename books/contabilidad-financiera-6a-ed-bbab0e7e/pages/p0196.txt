@@ -1,0 +1,183 @@
+Apéndice 5.1
+(continuación)
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Bancos
+1010-3
+85 500
+Pago de los sueldos y salarios correspondientes al mes de octubre.
+17 octubre
+Bancos
+1010-3
+45 500
+Clientes
+1030-1
+100 000
+Ingreso por servicios
+4010-2
+145 500
+Ingreso de contado por los servicios brindados.
+20 octubre
+Gasto por reparación de equipo de cómputo
+5010-7
+2 000
+Bancos
+1010-3
+2 000
+Pago del mantenimiento del equipo de cómputo con cheque 4028.
+20 octubre
+No se requiere asiento
+22 octubre
+Clientes
+1030-1
+25 000
+Ingreso por servicios
+4010-2
+25 000
+Registro de los servicios brindados a Delicatessen a crédito, deberán pagarse el día 31.
+23 octubre
+Gasto por servicios públicos
+5020-7
+2 200
+Bancos
+1010-3
+2 200
+Pago de servicios públicos (agua, luz y teléfono) con cheques 4029, 4030 y 4031.
+25 octubre
+Equipo de cómputo
+1070-8
+18 500
+Proveedores
+2010-1
+18 500
+Compra de impresora a crédito.
+26 octubre
+Deudores diversos
+1030-4
+5 000
+Bancos
+1010-3
+5 000
+Préstamo con cheque 4032 a Rodrigo Pérez, empleado, pagará en 15 días.
+30 octubre
+Proveedores
+2010-1
+11 500
+Bancos
+1010-3
+11 500
+Pago del saldo pendiente por la compra de computadoras el 10 de octubre, cheque 4033.
+31 octubre
+Bancos
+1010-3
+25 000
+Clientes
+1030-1
+25 000
+Reconocimiento de los ingresos brindados a crédito a Delicatessen el 22 de octubre.
+31 octubre
+Dividendos
+3030-2
+12 000
+Bancos
+1010-3
+12 000
+Dividendos pagados a los socios.
+31 octubre
+Impuesto sobre la renta
+5050-1
+15 000
+Impuestos por pagar
+2030-1
+15 000
+Clasifi cación en el mayor general
+Una vez que las transacciones han sido registradas en el diario general se debe hacer el traspaso a las
+cuentas del mayor:
+Compunet, S.A.
+1010-3 Bancos
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+02 octubre
+1 D-1
+$300 000
+$300 000
+05 octubre
+2 D-1
+$30 000
+270 000
+08 octubre
+3 D-1
+26 200
+243 800
+10 octubre
+4 D-1
+11 500
+232 300
+11 octubre
+5 D-1
+28 000
+204 300
+11 octubre
+6 D-1
+28 000
+232 300
+13 octubre
+7 D-1
+53 500
+285 800
+14 octubre
+8 D-1
+3 500
+282 300
+14 octubre
+9 D-2
+6 800
+275 500
+15 octubre
+10 D-2
+13 000
+262 500
+15 octubre
+11 D-2
+25 000
+287 500
+15 octubre
+12 D-2
+85 500
+202 000
+17 octubre
+13 D-2
+45 500
+247 500
+20 octubre
+14 D-2
+2 000
+245 500
+23 octubre
+17 D-2
+2 200
+243 300
+26 octubre
+19 D-2
+5 000
+238 300
+30 octubre
+20 D-2
+11 500
+226 800
+31 octubre
+21 D-2
+25 000
+251 800
+31 octubre
+22 D-2
+12 000
+239 800
+Saldo antes de ajustes
+239 800

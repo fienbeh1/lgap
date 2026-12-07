@@ -1,0 +1,62 @@
+17.7 Análisis de tablas de contingencia
+gl = 3
+Probabilidad
+Región de rechazo
+No se
+rechaza
+.01
+H0
+11.345
+Escala de 2
+Valor
+crítico
+GRÁFICA 17-4 Distribución de ji cuadrada de 3 grados de libertad
+Además, observe que 80 de los 200 exprisioneros (40%) no regresaron a vivir a su ciudad
+natal. Por lo tanto, de los 60 que los psicólogos consideraron con una adaptación “regular” a
+la vida civil, se esperaría que 0.40 
+ 60, o sea 24, no regresaran a su ciudad natal.
+La determinación de la frecuencia esperada en cualquier celda es:
+(17-2)
+(Total de filas)(Total de columnas)
+fe
+Gran total
+A partir de esta fórmula, la frecuencia esperada en la celda superior izquierda en la tabla 17.5
+es:
+Frecuencia esperada
+(Total de filas)(Total de columnas)
+(120)(40)
+Gran total
+Las frecuencias observadas, fo, y las frecuencias esperadas, fe, de todas las celdas de la tabla
+de contingencia se presentan en la tabla 17-9.
+TABLA 17-9 Frecuencias observadas y esperadas
+Adaptación a la vida civil
+al salir de
+Sobresaliente
+Buena
+Regular
+Insatisfactoria
+Total
+Residencia
+fe
+fo
+fe
+fo
+fe
+fo
+fe
+fo
+fe
+fo
+prisión
+Ciudad natal
+No en la ciudad natal
+Total
+(80)(50)
+Deben ser
+Deben ser
+iguales
+iguales
+Recuerde que el valor calculado de ji cuadrada mediante la fórmula (17-1) se determina con:
+2  © c (fo  fe)2
+d
+fe

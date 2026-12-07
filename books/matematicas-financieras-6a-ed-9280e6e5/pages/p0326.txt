@@ -1,0 +1,155 @@
+6 meses
+F
+Si la fecha focal se establece en el sexto mes, entonces se tiene la siguiente ecuación de valor:
+donde F es el monto requerido.
+0.18
+(5)
+0.18
+( 4 )
+0.18
+(3)
+0.18
+(2)
+⎞
+⎛
+⎞
+⎛
+⎞
+⎛
+⎞
+⎛
+⎠
+⎟⎟⎟
+⎝
+⎜⎜⎜
+⎠
+⎟⎟⎟
+⎝
+⎜⎜⎜
+⎠
+⎟⎟⎟
+⎝
+⎜⎜⎜
+⎠
+⎟⎟⎟
+⎝
+⎜⎜⎜
+F
+e
+e
+e
+e
+=
++
++
++
++
+0.18
+(1)
+⎞
+⎛
+⎠
+⎟⎟⎟
+⎝
+⎜⎜⎜
+e
++
+Factorizando,
+=
++
++
++
++
++
+⎡
+⎣⎢
+⎤
+⎦⎥
+F
+e
+e
+e
+e
+e
+(0.015)(5)
+(0.015)(4)
+(0.015)(3)
+(0.015)(2)
+(0.015)(1)
+(
+)
+=
+=
+F
+1000 6.231316156
+$6231.32
+■
+Usted estará de acuerdo en que si el número de pagos periódicos, sean éstos depósitos o retiros, es muy grande, el uso de una ecuación de valor resulta impráctico
+debido al elevado número de operaciones que se tendrán que realizar. En este caso
+es mejor utilizar una fórmula. A continuación se proporcionan, sin demostración, las
+fórmulas para obtener el monto o valor futuro (F) y el valor presente o valor actual (P)
+de una anualidad vencida capitalizable continuamente:
+⎡
+⎤
+i n
+⎦
+⎥⎥⎥
+F
+A
+e
+=
+−
+−
+⎣
+⎢⎢⎢
+i
+(7.3)
+e
+⎡
+⎤
+i n
+−
+P
+A
+e
+e
+=
+−
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+i
+(7.4)
+−
+donde i es la tasa de interés, expresada en forma decimal, y n es el número de
+pagos. Las unidades de tiempo de i y de n deben coincidir con la unidad de tiempo
+de la anualidad.
+Al resolver el ejemplo 1 mediante la ecuación (7.3), se tiene:
+A  1000
+i  18% anual  1.5% mensual  0.015 por mes
+n  6 depósitos mensuales
+⎡
+⎤
+(0.015)(6)
+=
+F
+e
+e
+$6231.32
+=
+−
+−
+⎢⎢⎢
+⎥⎥⎥
+0.015
+■
+⎣
+⎦
+Ejemplo 2
+Un millonario desea donar al Departamento de Matemáticas de una universidad
+$600 000 semestrales para que se lleve a cabo investigación en Matemática Aplicada.
+El donativo se entregará al final de cada semestre durante los próximos 5 años. Si el
+dinero se manejará a través de un fideicomiso, ¿qué cantidad deberá dar el millonario en este momento a fin de establecer el fideicomiso, sabiendo que el dinero gana
+el 10% capitalizable en forma continua?
+Anualidades vencidas, anticipadas y diferidas

@@ -1,0 +1,46 @@
+ISO 9001:2015
+NMX-CC-9001-IMNC-2015
+en la interfaz con el cliente. Esto significa, por ejemplo, que la conformidad con los requisitos no puede
+confirmarse necesariamente antes de la entrega del servicio.
+En la mayoría de los casos, productos y servicios se usan juntos. La mayoría de las salidas que las
+organizaciones proporcionan a los clientes, o que les suministran los proveedores externos, incluyen tanto
+productos como servicios. Por ejemplo, un producto tangible o intangible puede tener algún servicio asociado o
+un servicio puede tener algún producto tangible o intangible asociado.
+A.3 Comprensión de las necesidades y expectativas de las partes interesadas
+El apartado 4.2 especifica requisitos para que la organización determine las partes interesadas que son
+pertinentes para el sistema de gestión de la calidad y los requisitos de esas partes interesadas. Sin embargo, el
+apartado 4.2 no implica la ampliación de los requisitos del sistema de gestión de la calidad más allá del objeto y
+campo de aplicación de esta norma mexicana. Como se establece en el objeto y campo de aplicación, esta
+norma mexicana es aplicable cuando una organización necesita demostrar su capacidad para proporcionar
+regularmente productos y servicios que cumplen los requisitos del cliente y los legales y reglamentarios
+aplicables, y que aspira a aumentar la satisfacción del cliente.
+Esta norma mexicana no establece requisitos para que la organización considere partes interesadas cuando ha
+decidido que esas partes no son pertinentes para su sistema de gestión de la calidad. La organización es la que
+decide si es pertinente para su sistema de gestión de la calidad un requisito particular de una parte interesada
+pertinente.
+A.4 Pensamiento basado en riesgos
+El concepto de pensamiento basado en riesgos ha estado implícito en ediciones previas de esta norma
+mexicana, por ejemplo, mediante requisitos para la planificación, la revisión y la mejora. Esta norma mexicana
+especifica requisitos para que la organización entienda su contexto (ver 4.1) y determine los riesgos como base
+para la planificación (ver 6.1). Esto representa la aplicación del pensamiento basado en riesgos a la planificación
+e implementación de los procesos del sistema de gestión de la calidad (ver 4.4) y ayudará a determinar la
+extensión de la información documentada.
+Uno de los propósitos fundamentales de un sistema de gestión de la calidad es actuar como una herramienta
+preventiva. Consecuentemente, esta norma mexicana no tiene un capítulo o apartado separado sobre acciones
+preventivas. El concepto de acción preventiva se expresa mediante el uso del pensamiento basado en riesgos al
+formular requisitos del sistema de gestión de la calidad.
+El pensamiento basado en riesgos aplicado en esta norma mexicana ha permitido alguna reducción en los
+requisitos prescriptivos y su sustitución por requisitos basados en el desempeño. Existe una mayor flexibilidad
+que en la NMX-CC-9001-IMNC-2008 en los requisitos para los procesos, la información documentada y las
+responsabilidades de la organización.
+Aunque el apartado 6.1 especifica que la organización debe planificar acciones para abordar los riesgos, no hay
+ningún requisito en cuanto a métodos formales para la gestión del riesgo ni un proceso documentado de la
+gestión del riesgo. Las organizaciones pueden decidir si desarrollar o no una metodología de la gestión del riesgo
+más amplia de lo que requiere esta norma mexicana, por ejemplo mediante la aplicación de otra orientación u
+otras normas.
+No todos los procesos de un sistema de gestión de la calidad representan el mismo nivel de riesgo en términos
+de la capacidad de la organización para cumplir sus objetivos, y los efectos de la incertidumbre no son los
+mismos para todas las organizaciones. Bajo los requisitos del apartado 6.1, la organización es responsable de la
+aplicación del pensamiento basado en riesgos y de las acciones que toma para abordar los riesgos, incluyendo si
+conserva o no información documentada como evidencia de su determinación de riesgos.
+Derechos reservados © IMNC 2015

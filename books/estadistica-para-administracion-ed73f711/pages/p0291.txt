@@ -1,0 +1,23 @@
+Estadística inferencial
+El programa de apoyo a jubilados en la Ciudad de México permite realizar descuentos en el pago
+mensual del servicio de agua. Se toma una muestra de 35 pagos (en pesos) hechos por los jubilados. Se quiere obtener una estimación puntual de la media y la desviación estándar del pago que
+hace un jubilado por este servicio en la Ciudad de México.
+EJEMPLO 1
+Solución
+Se capturan los datos en Excel, y por medio de las funciones estadísticas (que se mencionaron en
+el capítulo 2) se obtiene la estimación de lo que paga en promedio un jubilado por este servicio
+(figura 7.1).
+Pago promedio 5 $101.83
+Desviación estándar del pago 5 $6.08
+Con base en lo anterior se estima que los jubilados en la Ciudad de México pagan en promedio
+$101.83 gracias a este programa de apoyo.
+En este ejemplo se incluye una estimación de la mediana poblacional ($100.00).
+F
+Figura 7.1
+Se estudia la posibilidad de ampliar la capacidad (asientos disponibles) del Foro Sol de la Ciudad
+de México, para lo cual se requiere conocer el promedio de asistencia a los eventos que organiza,
+así como la variabilidad de asistencia. Se toma como referencia para este análisis 15 eventos (conciertos de rock, conciertos de artistas internacionales, eventos especiales, etc.) seleccionados al
+azar. Los datos están dados en miles de asistentes. Elabore una estimación de asistencia a este
+foro.
+EJEMPLO 2
+8.8, 14.0, 21.3, 7.9, 12.5, 20.6, 16.3, 14.1, 13.0, 9.1, 11.2, 20.4, 19.5, 21.2, 18.0

@@ -1,0 +1,69 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+2 de las 50 tarjetas (4%) no son aceptables, mientras que 48 de 50 lo son. De acuerdo con
+el procedimiento mencionado, como la muestra contiene menos de 6% de tarjetas que no
+cumplen con las normas, el envío se acepta. ¡Puede suceder que, por azar, las 48 tarjetas que
+contiene la muestra sean las únicas aceptables en todo el envío, que consta de miles de tarjetas!
+En retrospectiva, el investigador no puede estudiar cada elemento o individuo de la población. Por lo tanto, existe la posibilidad de que se presenten dos clases de error: un error tipo
+I, en el que se rechaza la hipótesis nula cuando en realidad debe aceptarse, y un error tipo II,
+en el que se acepta la hipótesis nula cuando en realidad debe rechazarse.
+OA3 Definir los errores tipo
+I y tipo II.
+Con frecuencia se hace referencia a la probabilidad de cometer estos dos posibles errores como alfa, , y beta, . Alfa () es la probabilidad de cometer un error tipo I, y beta (), la
+probabilidad de cometer un error tipo II.
+La siguiente tabla resume las decisiones que el investigador puede tomar y sus posibles
+consecuencias.
+Investigador
+Hipótesis
+No rechaza
+Rechaza
+nula
+H0
+H0
+H0 es verdadera
+Decisión
+Error
+correcta
+tipo I
+H0 es falsa
+Error
+Decisión
+tipo II
+correcta
+Paso 3: Se selecciona el estadístico de prueba
+Hay muchos estadísticos de prueba. En este capítulo se utilizan z y t como estadísticos de
+prueba. En otros capítulos aparecen estadísticos de prueba como F y 2, conocida como jicuadrada.
+ESTADÍSTICO DE PRUEBA Valor, determinado a partir de la información de la muestra, para
+determinar si se rechaza la hipótesis nula.
+OA4 Definir el término
+prueba estadística y explicar
+la forma de utilizarlo.
+La prueba de hipótesis de la media (), cuando se conoce  o el tamaño de la muestra es grande, es el estadístico de prueba z que se calcula de la siguiente manera:
+PRUEBA DE LA MEDIA CUANDO SE CONOCE 
+(10-1)
+
+1n
+z  X 
+El valor z se basa en la distribución muestral de
+que sigue la distribución normal cuando la
+muestra es razonablemente grande, con una media
+igual a  y una desviación estándar
+igual a
+. Por consiguiente, puede determinar si la diferencia entre
+y  es significativa desde una perspectiva estadística al determinar el número de desviaciones estándares a
+las que se encuentra
+de , con la fórmula (10.1).
+X
+1n
+x
+(x )
+X,
+X
+Paso 4: Se formula la regla de decisión
+Una regla de decisión es un enunciado sobre las condiciones específicas en que se rechaza
+la hipótesis nula y aquellas en las que no se rechaza. La región o área de rechazo define la ubicación de todos esos valores que son tan grandes o tan pequeños que la probabilidad de que
+ocurran en una hipótesis nula verdadera es muy remota.
+La regla de decisión establece
+las condiciones cuando se
+rechaza H0.
+En la gráfica 10-1 se presenta la región de rechazo de una prueba de significancia que se
+efectuará más adelante en este capítulo.

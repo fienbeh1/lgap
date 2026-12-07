@@ -1,0 +1,31 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+d ) Elabore una lista de los valores reales de la cuarta fila.
+e) Elabore una lista de los valores reales de la segunda fila.
+f ) ¿Cuántos valores son menores que 70?
+g) ¿Cuántos valores son iguales a 80 o más?
+h) ¿Cuál es la mediana?
+i) ¿Cuántos valores se encuentran entre 60 y 89, inclusive?
+8. El siguiente diagrama de tallo y hojas presenta la cantidad de películas rentadas por día en Video
+Connection, ubicado en la esquina de las calles Forth y Main.
+24568
+(5)
+13456
+034679
+00179
+a) ¿Cuántos días se registraron?
+b) ¿Cuántas observaciones hay en la última clase?
+c) ¿Cuáles son los valores máximo y mínimo de todo el conjunto de datos?
+d ) Elabore una lista de valores reales de la cuarta fila.
+e) Elabore una lista de valores reales que aparecen en la penúltima fila.
+f ) ¿En cuántos días se rentaron menos de 160 películas?
+g) ¿En cuántos días se rentaron 220 o más películas?
+h) ¿Cuál es el valor medio?
+i) ¿En cuántos días se rentaron entre 170 y 210 películas?
+9. Una encuesta sobre el número de llamadas telefónicas por celular realizada con una muestra de
+suscriptores de Verizon la semana pasada reveló la siguiente información. Elabore un diagrama
+de tallo y hojas. ¿Cuántas llamadas hizo un suscriptor típico? ¿Cuáles fueron los números máximo y mínimo de llamadas que realizaron?
+10. Aloha Banking Co. estudia el uso de cajeros automáticos en los suburbios de Honolulu. Una
+muestra de 30 cajeros mostró que éstos se utilizaron la siguiente cantidad de veces el día de
+ayer. Elabore un diagrama de tallo y hojas. Resuma la cantidad de veces que se utilizó cada
+cajero automático. ¿Cuáles son los números mínimo y máximo de veces que se utilizó cada uno
+de ellos?

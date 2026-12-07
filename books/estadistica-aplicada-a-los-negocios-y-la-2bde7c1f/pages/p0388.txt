@@ -1,0 +1,71 @@
+Clave de pronunciación
+C. Se selecciona el estadístico de prueba.
+1. Un estadístico de prueba es un valor que se calcula a partir de la información de una muestra para determinar si se rechaza la hipótesis nula.
+2. En este capítulo se consideraron dos estadísticos de prueba.
+a) La distribución normal estándar se utiliza cuando la población sigue la distribución normal
+y se conoce la desviación estándar de la población.
+b) La distribución t de Student se emplea cuando la población sigue la distribución normal y
+se desconoce la desviación estándar de la población.
+D. Se establece la regla de decisión.
+1. La regla de decisión indica la condición o condiciones en que se rechaza la hipótesis nula.
+2. En una prueba de dos colas, la región de rechazo se divide uniformemente entre las colas
+izquierda y derecha de la distribución.
+3. En una prueba de una cola, toda la región de rechazo se encuentra en la cola izquierda o
+en la cola derecha.
+E. Se selecciona una muestra, se calcula el valor del estadístico de la prueba, se toma una decisión respecto de la hipótesis nula y se interpretan los resultados.
+III. Un valor p es la probabilidad de que el valor del estadístico de prueba sea tan extremo como el
+valor calculado cuando la hipótesis nula es verdadera.
+IV. Al probar una hipótesis sobre la media de la población:
+A. Si se conoce la desviación estándar de la población, , el estadístico de prueba es la distribu-
+1n
+ción normal estándar, y se determina a partir de:
+z  X 
+(10-1)
+B. Si no se conoce la desviación estándar de la población, pero hay por lo menos 30 observaciones en la muestra, s se sustituye por . El estadístico de prueba es la distribución t, y su valor
+se determina de acuerdo con:
+s1n
+t  X 
+(10-2)
+Las principales características de la distribución t de Student son:
+1. Es una distribución continua.
+2. Tiene forma de campana y es simétrica.
+3. Es plana o más amplia que la distribución normal estándar.
+4. Existe una familia de distribuciones t, según el número de grados de libertad.
+V. Cuando se prueba la proporción de una población:
+A. Deben cumplirse las condiciones binomiales.
+B. Tanto n como n(1 ) deben ser al menos 5.
+C. El estadístico de prueba es
+A
+z 
+p 
+(1 )
+n
+VI. Existen dos tipos de errores que se pueden presentar en una prueba de hipótesis.
+A. Un error tipo I, cuando se rechaza una hipótesis nula.
+1. La probabilidad de cometer un error tipo I es igual al nivel de significancia.
+2. Esta probabilidad se designa con la letra griega .
+B. Un error tipo II, cuando no se rechaza una hipótesis nula falsa.
+1n
+1. La probabilidad de cometer un error tipo II se designa con la letra griega .
+2. La probabilidad de cometer un error tipo II se determina por medio de
+z  Xc 1
+Clave de pronunciación
+SÍMBOLO
+H0
+Hipótesis nula
+H, subíndice cero
+H1
+Hipótesis alternativa
+H, subíndice uno
+/2
+Nivel de significancia de dos colas
+Alfa sobre 2
+X
+c
+Límite de la media muestral
+X barra, subíndice c
+0
+Media supuesta de la población
+Mu, subíndice cero
+(10-3)
+(10-4)

@@ -1,0 +1,96 @@
+Repaso de los capítulos 13 y 14
+Capítulo 14
+Respuestas a las autoevaluaciones
+14-1 a) $389 500 o bien 389.5 (en miles de dólares); determinado por
+b) En el caso de la variable 1: H0:
+y H1:
+.
+1  0
+1  0
+La regla de decisión es: rechazar H0 si t 
+ –2.086,
+o si t 
+ 2.086. Como 2.000 no sobrepasa estos límites, no se rechaza la hipótesis nula. Este coeficiente
+de regresión puede ser cero. Puede considerar eliminar esta variable. Por lógica paralela, se rechaza la
+hipótesis nula para las variables 3 y 4.
+2.5  3(40)  4(72)  3(10)  .2(20)  1(5)
+ 3895
+b) La b2 de 4 indica que la ganancia aumentará hasta
+$4 000 por cada hora extra que abra el restaurante (si
+no cambia ninguna otra variable). La b3 de 3 implica
+que la ganancia disminuirá $3 000 por cada milla adicional desde el área central (si no cambia ninguna otra
+variable).
+14-2 a) Los grados totales de libertad (n – 1) son 25. Por lo
+tanto, el tamaño muestral es 26.
+b) Hay 5 variables independientes.
+c) Sólo hay una variable dependiente (ganancia).
+d)
+, determinada por
+. 95% de los
+residuos estará entre 2.828 y 2.828, determinado por
+±2(1.414).
+e) R2  0.714, determinado por 100/140. De la desviaPara la variable 1, la regla de decisión es rechazar
+H0: 1  0 si el valor p es menor a 0.05. Como el valor
+p es 0.056, no se puede rechazar la hipótesis nula.
+Este coeficiente de regresión podría ser cero. Por lo
+tanto, podemos considerar prescindir de esta variable.
+Por lógica paralela, se rechazan las hipótesis nulas
+para las variables 3 y 4.
+c) Se debe considerar la eliminación de las variables 1, 2
+SY.12345  1.414,
+y 5. La variable 5 tiene un valor absoluto menor de t.
+Por lo tanto, elimínela primero y vuelva a elaborar el
+análisis de regresión.
+ción de la ganancia, 71.4% se debe a estas cinco
+variables.
+f )
+determinado por
+Yˆ  15.7625  0.4415X1  3.8598X2
+14-4 a)
+R2
+adj  .643,
+ 32.87
+Yˆ  15.7625  0.4415(30)  3.8598(1)
+1  c
+(26  (5  1)) d/c
+(26  1) d
+b) Las agentes ganan $3 860 más que los agentes.
+c)
+1  2  3  4  5  0
+H0:
+14-3 a)
+H1: no todas las  son cero.
+La regla de decisión es rechazar H0 si F 
+ 2.71. El valor calculado de F es 10, determinado por 20/2. Por lo
+tanto, se rechaza H0, lo que indica que al menos uno
+de los coeficientes de regresión es diferente de cero.
+3  0
+H0:
+3  0
+H1:
+gl  17, rechace H0 si t 
+ –2.110, o si t 
+ 2.110
+t  3.8598  0
+1.4724
+ 2.621
+El estadístico t excede el valor crítico de 2.110. También,
+el valor p  0.0179 es menor que 0.05. Rechace H0. Se
+debería incluir al género en la ecuación de regresión.
+Basados en los valores p, la regla de decisión es
+rechazar la hipótesis nula si el valor p es menor a 0.05.
+El valor calculado de F es 10, determinado por 20/2, y
+tiene un valor p de 0.000. Así, se rechaza la hipótesis
+nula, que indica que cuando menos uno de los coeficientes de regresión es distinto a cero.
+Repaso de los capítulos 13 y 14
+Esta sección es un repaso de los conceptos y términos más importantes que se presentaron en los
+capítulos 13 y 14. En el capítulo 13 se indicó que la fuerza de la relación entre la variable independiente y la dependiente se mide con el coeficiente de correlación. El coeficiente de correlación se designa
+con la letra r, y adopta cualquier valor entre 1.00 y 1.00 inclusive. Los coeficientes de 1.00 y 
+1.00 indican una relación perfecta, y un 0 indica que no hay relación. Un valor cercano a 0, como 0.14
+o 0.14, indica una relación débil. Una valor cercano a 1 o 1, como 0.90 o 0.90, indica una relación fuerte. Al elevar al cuadrado r se obtiene el coeficiente de determinación, designado r2, e indica la
+proporción de la variación total en la variable dependiente explicada por la variable independiente.
+La regresión simple y la
+correlación analizan la relación entre dos variables.
+De igual forma, la fuerza de la relación entre diversas variables independientes y una variable
+dependiente se mide por el coeficiente de determinación múltiple, R2, que mide la proporción de la
+variación en Y explicada por dos o más variables independientes.

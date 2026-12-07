@@ -1,0 +1,49 @@
+Ejercicios 11.1
+1.
+¿Cómo se define la depreciación de un activo?
+2.
+¿Qué es la vida útil de un activo?
+3.
+¿Cuáles son los principales métodos de depreciación de activos?
+4.
+Investigue qué otros métodos de depreciación de activos existen.
+5.
+¿Cree usted que los terrenos y algunos metales como el oro y la plata se
+pueden depreciar?
+11.2 Método de línea recta
+Este método de depreciación es el más sencillo de todos y el más utilizado. Además, es
+el que se asemeja al establecido por la Secretaría de Hacienda y Crédito Público para
+cumplir con las disposiciones fiscales sobre depreciación de activos fijos. La Ley del
+Impuesto Sobre la Renta (lisr 2016), en el artículo 34, establece los porcentajes máximos autorizados de acuerdo con el tipo de activo fijo y su uso.
+Este método supone que la depreciación anual del activo fijo es la misma durante cada año de su vida útil. Designando como DT la depreciación total sufrida por el
+activo a lo largo de su vida útil, y como n, la vida útil de activo, en años, entonces la
+depreciación anual D viene dada por la ecuación:
+D
+DT
+n
+(11.1)
+La depreciación total o base a depreciar viene dada por la ecuación:
+=
+−
+DT
+C
+S
+(11.2)
+donde C representa el costo inicial del activo y S su valor de salvamento.
+Al combinar las ecuaciones (11.1) y (11.2), se tiene que:
+=
+−
+D
+C
+S
+n
+(11.3)
+Ejemplo 11.1
+Se compra una máquina en $620 000 y se calcula que su vida útil será de 6 años. Si se
+calcula que tendrá un valor de desecho de $62 000, calcule la depreciación total y la
+depreciación anual.
+Solución
+C = 620 000
+S = 62 000
+n = 6
+Depreciación

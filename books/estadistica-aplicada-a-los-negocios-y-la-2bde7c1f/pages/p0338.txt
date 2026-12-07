@@ -1,0 +1,54 @@
+9.4 Intervalo de confianza de una proporción
+12. La industria estadounidense de lácteos desea calcular el consumo medio de leche por año. Una
+muestra de 16 personas revela que el consumo medio anual es de 60 galones, con una desviación
+estándar de 20 galones.
+a) ¿Cuál es el valor de la media poblacional? ¿Cuál es el mejor estimador de este valor?
+b) Explique por qué necesita utilizar la distribución t. ¿Qué suposiciones necesita hacer?
+c) ¿Cuál es el valor de t en un intervalo de confianza de 90%?
+d ) Construya el intervalo de confianza de 90% de la media de población.
+e) ¿Es razonable concluir que la media poblacional es de 63 galones?
+13. Merrill Lynch Securities y Health Care Retirement, Inc., son dos grandes empresas ubicadas en el
+centro de Toledo, Ohio. Contemplan ofrecer de forma conjunta servicio de guardería para sus
+empleados. Como parte del estudio de viabilidad del proyecto, desean calcular el costo medio
+semanal por el cuidado de los niños. Una muestra de 10 empleados que recurren al servicio de
+guardería revela las siguientes cantidades gastadas la semana pasada.
+$107
+$92
+$97
+$95
+$105
+$101
+$91
+$99
+$95
+$104
+Construya el intervalo de confianza de 90% de la media poblacional. Interprete el resultado.
+14. Greater Pittsburgh Area Chamber of Commerce desea calcular el tiempo medio que los trabajadores que laboran en el centro de la ciudad utilizan para llegar al trabajo. Una muestra de 15 trabajadores revela las siguientes cantidades de minutos de viaje.
+Construya el intervalo de confianza de 98% de la media poblacional. Interprete el resultado.
+9.4 Intervalo de confianza de una proporción
+El material hasta ahora expuesto en este capítulo utiliza la
+escala de medición de razón. Es decir, se emplean variables como ingresos, pesos, distancias y edades. Ahora se
+considerarán casos como los siguientes:
+OA5 Construir el intervalo
+de confianza de una
+proporción de la población.
+•
+El director de servicios profesionales de Southern
+Technical Institute informa que 80% de sus graduados entra en el mercado laboral en un puesto relacionado con su área de estudio.
+•
+Un representante de ventas afirma que 45% de las
+ventas de Burger King se lleva a cabo en la ventana
+de servicio para automóviles.
+•
+Un estudio de las casas del área de Chicago indicó
+que 85% de las construcciones nuevas cuenta con
+sistema de aire acondicionado central.
+•
+Una encuesta reciente entre hombres casados de
+entre 35 y 50 años de edad descubrió que 63% creía
+que ambos cónyuges deben aportar dinero.
+Estos ejemplos ilustran la escala de medición nominal. Cuando se mide con una escala nominal, una observación se clasifica en uno de dos o más grupos mutuamente excluyentes. Por ejemplo, un
+graduado de Southern Tech entra al mercado laboral en un puesto relacionado con su campo
+de estudio o no lo hace. Un consumidor de Burger King hace una compra en la ventana de
+servicio para automóviles o no. Sólo hay dos posibilidades, y el resultado debe clasificarse en
+uno de los dos grupos.

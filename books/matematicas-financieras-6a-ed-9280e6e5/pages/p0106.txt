@@ -1,0 +1,119 @@
+Ejemplo 4.5
+El décimo segundo término de una sucesión aritmética es 71 y su diferencia común es
+5. Encuentre el primer término.
+Solución
+Se despeja a1 de la fórmula (4.1):
+a
+a
+n
+d
+(
+1)
+=
++
+−
+n
+a
+a
+n
+d
+(
+1)
+=
+−
+−
+n
+Al sustituir an  a12  71, n  12 y d  5, se tiene
+=
+−
+−
+=
+−
+=
+a
+(12
+1)5
+(11)(5)
+■
+Ejemplo 4.6
+El primer término de una sucesión aritmética es 0 y el vigésimo término es 190.
+Encuentre la diferencia común.
+Solución
+Se despeja d de la ecuación (4.1):
+a
+a
+n
+d
+(
+1)
+=
++
+−
+n
+a
+a
+n
+d
+(
+1)
+−
+=
+−
+n
+a
+a
+n
+d
+−
+−
+=
+n
+Por lo tanto, al sustituir los datos se tiene
+=
+−
+−
+=
+d
+■
+Ejemplo 4.7
+¿Cuántos términos tiene la sucesión aritmética 7, 3,. . ., 29?
+Solución
+La diferencia común es: d  (3)  (7)  4.
+Se despeja n de la ecuación (4.1):
+a
+a
+n
+d
+(
+1)
+=
++
+−
+n
+a
+a
+n
+d
+(
+1)
+−
+=
+−
+n
+a
+a
+d
+n
+−
+=
+−
+n
+n
+a
+a
+d
+=
+−
++
+n
+Sucesiones y series

@@ -1,0 +1,37 @@
+24. El dueño de una tienda de frutas y verduras compró 150 kilogramos de
+naranja a $2.50 el kilogramo. Su utilidad bruta es el 60% del costo total
+de la compra. Por experiencia, sabe que alrededor del 6% de la naranja
+se va a descomponer y tendrá que tirarse. ¿Qué precio por kilogramo
+dará la utilidad bruta requerida?
+25. Un supermercado compró 270 kilogramos de pescado a $22 el kilogramo. Si la experiencia muestra que alrededor del 5% del pescado se daña
+y se desecha, ¿a qué precio por kilogramo se debe marcar el pescado a
+fin de obtener una utilidad bruta del 50% del costo?
+26. Una pastelería entrega pasteles a varios cafés y restaurantes de la
+ciudad y recoge toda la mercancía que no vendan en el plazo de una
+semana. El costo de producción es de $100 por pastel. La pastelería
+distribuye 1000 pasteles a la semana y le devuelven alrededor del 3%.
+¿Qué precio debe tener cada pastel si la utilidad bruta de la pastelería
+es del 40% del precio de venta?
+2.3 Descuento comercial
+Es usual que los fabricantes de productos y los mayoristas proporcionen a sus clientes
+listas de precios propuestos por cada producto. El precio mostrado en estas listas recibe el nombre de precio de lista y es el precio sugerido al menudeo; en otras palabras,
+el precio de lista puede o no ser el precio final por pagar por el consumidor.
+Los fabricantes y mayoristas venden sus productos a los minoristas o detallistas con un descuento basado en el precio de lista, llamado descuento comercial. El
+descuento comercial es un porcentaje del precio de lista y recibe el nombre de tasa de
+descuento comercial. El precio de lista menos el descuento comercial se llama precio
+neto.
+Los descuentos comerciales se aplican generalmente a las ventas hechas por el
+fabricante al mayorista, por el mayorista al minorista y cuando el fabricante vende
+directamente al minorista. Los descuentos comerciales no se aplican a las ventas al
+menudeo.
+Ejemplo 2.16
+Encuentre el precio neto de una mercancía, cuyo precio de lista es $478, si se aplica un
+descuento comercial del 23%.
+Solución
+Descuento  23% del precio de lista  23% de 478  $109.94
+Precio neto  precio de lista  descuento  478  109.94  $368.06
+■
+Los descuentos comerciales pueden ser simples o en cadena. El descuento aplicado en el ejemplo 2.16 fue un descuento comercial simple.
+Es común que sobre un precio de lista se hagan varios descuentos por diversas
+razones. Por ejemplo, un fabricante que vende tanto a mayoristas como a minoristas puede especificar que al minorista se le concede un descuento comercial del 20%,
+Porcentaje y sus aplicaciones

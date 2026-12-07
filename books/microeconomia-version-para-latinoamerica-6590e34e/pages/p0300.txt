@@ -1,0 +1,78 @@
+CAPÍTULO 11 Producción y costos
+◆Costos a largo plazo
+Ahora estudiaremos los costos a largo plazo de la empresa. A largo plazo, la empresa puede variar tanto la
+cantidad de trabajo como la cantidad de capital. Por lo
+tanto, a largo plazo, todos los costos de la empresa son
+variables.
+El comportamiento de los costos a largo plazo depende de la función de producción, de la empresa, que es la
+relación entre la máxima producción alcanzable y las
+cantidades tanto de trabajo como de capital de ésta.
+La función de producción
+En la tabla 11.3 se muestra la función de producción de Camisas Don Carlos. La tabla enumera los
+planes de producto total para cuatro cantidades de
+capital diferentes. Mediante el tamaño de la planta es
+como identificamos la cantidad de capital. Las cifras
+para la Planta 1 corresponden a una fábrica con sólo
+una máquina de coser, el caso que estamos estudiando.
+Las otras tres plantas tienen 2, 3 y 4 máquinas.
+Si Camisas Don Carlos duplica su capital de 1 a 2 máquinas de coser, las distintas cantidades de trabajo
+pueden generar las producciones que aparecen en la
+segunda columna de la tabla. Las otras dos columnas
+muestran las producciones con cantidades de capital
+aún mayores. Cada columna de la tabla puede representarse gráficamente como una curva de producto
+total para cada planta.
+Rendimientos decrecientes A medida que la cantidad
+de trabajo aumenta surgen los rendimientos decrecientes
+con cada uno de los cuatro tamaños de las plantas.
+Puede verificar este hecho calculando el producto marginal del trabajo en las plantas con 2, 3 y 4 máquinas.
+En cada tamaño de planta, el producto marginal del
+trabajo disminuye (a la larga) conforme la cantidad
+de trabajo aumenta.
+Producto marginal del capital decreciente Los rendimientos decrecientes también tienen lugar con cada
+cantidad de trabajo a medida que la cantidad de capital
+aumenta. Para comprobarlo, calcule el producto marginal del capital a una determinada cantidad de trabajo.
+El producto marginal del capital es el cambio en el producto total dividido entre el cambio en el capital cuando
+la cantidad de trabajo permanece constante; es decir,
+es el cambio en la producción que resulta del aumento
+de la cantidad del capital en una unidad. Por ejemplo,
+si Camisas Don Carlos tiene 3 trabajadores y aumenta
+su capital de 1 a 2 máquinas, la producción aumenta
+de 13 a 18 camisas por día. El producto marginal de la
+segunda máquina es de 5 camisas por día. Si aumenta
+de 2 a 3 el número de máquinas, la producción se
+incrementa de 18 a 22 camisas diarias. El producto
+TABLA 11.3
+La función de producción
+Producción
+(camisas por día)
+Trabajo
+(trabajadores por día)
+Planta 1 Planta 2 Planta 3
+Planta 4
+Máquinas de coser
+(número)
+La tabla muestra los datos de producto total para
+cuatro cantidades de capital (tamaños de la planta).
+Cuanto más grande es el tamaño de la planta, mayor
+será el producto total para cualquier cantidad determinada de trabajo. Pero para un tamaño de planta
+determinado, el producto marginal del trabajo disminuye a medida que se emplea más trabajo. Para una
+cantidad determinada de trabajo, el producto marginal del capital también disminuye a medida que la
+cantidad de capital utilizado aumentas.
+marginal de la tercera máquina es de 4 camisas por día,
+lo cual es inferior a las 5 camisas por día que se obtuvieron con la segunda máquina.
+Veamos ahora qué implicación tiene la función de
+producción para los costos a largo plazo.
+Costos a corto y largo plazos
+Sigamos suponiendo que Camisas Don Carlos puede
+contratar trabajadores por 25 dólares diarios y que el
+alquiler de máquinas continúa a 25 dólares diarios por
+máquina. Con los precios de estos factores y los datos
+de la tabla 11.3 podemos calcular y representar gráficamente las curvas de costo total medio para las fábricas
+con 1, 2, 3 y 4 máquinas de coser. En las figuras 11.4
+y 11.5 ya analizamos los costos de una fábrica con una
+máquina de coser. En la figura 11.7, la curva de costo
+total medio para ese caso es CTM1. La figura 11.7 también muestra la curva de costo total medio para una fábrica con 2 máquinas, CTM2, con 3 máquinas, CTM3,
+y con 4 máquinas, CTM4.
+Como puede ver en la figura 11.7, el tamaño de la
+planta tiene un gran efecto sobre el costo total medio
+de la empresa. Al analizar la figura, resaltan dos cosas:

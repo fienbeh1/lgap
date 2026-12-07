@@ -1,0 +1,66 @@
+Pruebas con dos muestras
+Paso 4: Establecer la regla de decisión. Se debe buscar el valor Z en las tablas de la distribución
+normal estandarizada para una probabilidad de 0.95, ya que a 5 0.05. La región de
+rechazo es Z . 1.6448 (figura 8.12). Se calcula en Excel con:
+5DISTR.NORM.ESTAND.INV(0.5 1 0.45).
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de rechazo,
+el sindicato deberá rechazar la hipótesis nula propuesta por la Secretaría; es decir, los
+salarios medios deberán ser revisados, ya que los empleados de la Ciudad de México
+ganan más que los de la ciudad de Guadalajara.
+0.95
+Zona de
+rechazo
+Zona de
+aceptación
+0.05
+2.833
+1.645
+0.95
+F
+Figura 8.12
+Prueba de hipótesis para diferencias entre medias:
+muestras pequeñas (n1 , 30 y n2 , 30)
+Las pruebas de hipótesis para la diferencia entre medias de dos poblaciones (m1 y m2) de las que se
+han obtenido dos muestras pequeñas (n1 , 30 y n2 , 30) requieren dos modificaciones para su
+desarrollo. Una de ellas es la forma de calcular el error estándar estimado de la diferencia entre
+estas dos medias muestrales, y la segunda se refiere al cambio de distribución de probabilidad que
+se emplea en estas pruebas. Los demás elementos que forman la prueba de hipótesis son similares
+a los que se mostraron en el punto anterior.
+En este tipo de prueba se debe suponer que las varianzas de las poblaciones que se estudian
+son desconocidas pero iguales; es decir, s1
+2 5 s2
+2 .
+Por otro lado, como ya se indicó en el capítulo 7, al tener muestras pequeñas (n1 , 30 y n2 , 30)
+para probar una hipótesis, no es conveniente utilizar la distribución normal estandarizada; por tanto, en estos casos se utiliza la distribución t de Student, propuesta por William S. Gosset en 1908.
+Para calcular el error estándar estimado de la diferencia entre dos medias muestrales se debe
+suponer que las varianzas de las poblaciones son desconocidas pero iguales (s1
+2 5 s2
+2 ), por lo que
+se utilizarán las varianzas muestrales (S1
+2 y S2
+2) como estimadores de las varianzas poblacionales.
+Con ellas se calcula un promedio ponderado, en donde los pesos del promedio son el número de
+grados de libertad de cada muestra. Este promedio ponderado se conoce con el nombre de estimación conjunta de la varianza (Sc
+2), la cual se define como:
+(
+1)
+(
+1)
+S
+n
+S
+n
+S
+n
+n
+c
+Con base en la ecuación anterior, se obtiene la nueva relación que permite calcular el error
+estándar para la diferencia entre dos medias muestrales, con muestras pequeñas y varianzas de
+población iguales:
+s
+S
+n
+n
+X
+X
+c

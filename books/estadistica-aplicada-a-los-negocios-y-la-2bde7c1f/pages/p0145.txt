@@ -1,0 +1,80 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+sesgadas son más comunes. Con frecuencia, los salarios obedecen este patrón. Piense en los
+salarios del personal de una pequeña compañía con alrededor de 100 empleados. El presidente y unos cuantos altos ejecutivos recibirían mucho más que los demás trabajadores, por lo
+que la distribución de salarios mostraría un sesgo positivo. Una distribución bimodal tendrá
+dos o más picos. Con frecuencia éste es el caso cuando los valores provienen de dos o más
+poblaciones. Esta información se resume en la gráfica 4-1.
+El sesgo muestra la falta de
+simetría en un grupo de
+observaciones.
+Positivamente sesgada
+Negativamente sesgada
+Bimodal
+Simétrica
+Salarios mensuales
+Calificaciones
+en las pruebas
+Diámetro externo
+Edades
+Frecuencia
+Frecuencia
+Frecuencia
+Frecuencia
+75 80 Calificación
+$3 000 $4 000
+.98 1.04 Pulgadas
+$
+Años
+X
+Mediana
+Mediana
+Media
+Media
+Media
+GRÁFICA 4-1 Formas de los polígonos de frecuencias
+En la literatura estadística se utilizan diversas fórmulas para calcular el sesgo. La más sencilla, ideada por el profesor Karl Pearson (1857-1936), se basa en la diferencia entre la media
+y la mediana.
+Estadística en acción
+(4-2)
+sk
+3(X
+Mediana)
+s
+De acuerdo con esta expresión, el sesgo puede variar de 3 a 3. Un valor próximo a 3, como
+2.57, indica un sesgo negativo considerable. Un valor como 1.63 indica un sesgo positivo
+moderado. Un valor de 0, que ocurre cuando la media y la mediana son iguales, indica que la
+distribución es simétrica y que no se presenta ningún sesgo.
+En esta obra se presentan resultados que se obtuvieron con paquetes de software de
+estadística en Minitab y Excel. Con ambos se calcula un valor del coeficiente de sesgo basado en las desviaciones de la media elevadas al cubo. La fórmula es la siguiente:
+(4-3)
+d
+sk 
+n
+(n  1)(n  2) c aaX  X
+s
+b
+La fórmula (4-3) permite comprender la idea de sesgo. El miembro derecho de la fórmula
+es la diferencia entre cada valor y la media, dividida entre la desviación estándar. Esto corresponde a la porción
+de la fórmula. Esta idea recibe el nombre de estandarización. El
+concepto de estandarización de un valor se analiza con más detalle en el capítulo 7 cuando
+se describe la distribución de probabilidad normal. En este punto, observe que el resultado
+El difunto Stephen Jay
+Gould (1941-2002) fue
+profesor de zoología y de
+geología en la
+Universidad de Harvard.
+En 1982 se le diagnosticó
+cáncer y le dieron ocho
+meses de vida. No obstante, y sin darse por vencido, mostró en su investigación que la distribución de tiempos de supervivencia se encuentra
+drásticamente sesgada a
+la derecha y que no sólo
+50% de pacientes de cáncer similar sobreviven
+más de 8 meses, sino que
+el tiempo de supervivencia podía ser de años, no
+de meses. Sobre la base
+de su experiencia, escribió un ensayo varias veces
+publicado que se tituló
+“The Median Is not the
+Message” (La mediana
+no es el mensaje).
+(X  X)/s

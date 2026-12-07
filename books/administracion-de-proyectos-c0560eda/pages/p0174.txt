@@ -1,0 +1,65 @@
+150 Administración de proyectos
+3.1.2
+Elaborar listado de posibles patrocinadores
+3.1.3
+Preparar documento con objetivos para patrocinadores
+3.1.4
+Negociación y seguimiento
+3.1.5
+Negociar y formalizar patrocinios
+15, 16
+3.1.6
+Evaluar completitud de patrocinios
+3.2.1
+Seleccionar a subcontratistas
+3.2.2
+Subcontratar montaje de infraestructura de stands
+3.2.3
+Pagar anticipo
+4.1
+Recepción de proyectos
+4.2
+Revisar y aceptar proyectos
+4.3
+Cobrar cuotas de proyectos aceptados
+4.4
+Publicar lista de proyectos aceptados
+5.1
+Instalar infraestructura general
+5.2
+Instalar cada proyecto en su stand
+5.3
+Inaugurar la feria
+5.4
+Exponer proyectos
+5.5
+Elaborar diplomas de participación
+5.6
+Seleccionar a ganadores
+5.7
+Elaborar diplomas de ganadores
+5.8
+Entregar premios
+5.9
+Clausurar la feria
+6.1
+Desmontar stand de proyectos
+6.2
+Desmontar infraestructura general y realizar limpieza
+6.3
+Entregar reconocimientos a patrocinadores
+6.4
+Efectuar cobros y pagos pendientes; hacer balance
+6.5
+Finiquitar contrato de montaje de stands
+6.6
+Efectuar junta del equipo de trabajo para evaluar la feria
+6.7
+Publicación en medios de la universidad
+6.8
+Acordar mejoras y fecha para la nueva edición
+4) Para las tareas del proyecto que se listan más abajo:
+a) Estime para cada una: duración optimista (to), duración más probable (tm) y
+duración pesimista (tp).
+b) Calcule el tiempo esperado (Te) empleando la fórmula:
+Te = (to + 4* tm + tp)/6

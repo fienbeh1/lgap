@@ -1,0 +1,70 @@
+Ejemplo 6.33
+¿Qué cantidad deberá depositar Olivia el día de hoy en una inversión bancaria que paga
+el 1.13% mensual capitalizable cada bimestre a fin de retirar $25 000 dentro de 5 meses y $40 000 dentro de un año y tener un monto en la cuenta, al cabo de 15 meses,
+igual al 25% del capital originalmente depositado?
+Solución
+Si la fecha focal se ubica en el mes 15, el diagrama de tiempo es:
+x
+0 1 2 3
+4 5
+6 7 8 9 10 11 12 13 14 15 meses
+25 000
+40 000
+0.25x
+donde x es la cantidad para depositar el día de hoy, y 0.25x es el monto deseado en la
+cuenta después de efectuados los retiros.
+La tasa de interés es
+(1.13)(2)
+2.26% bimestral capitalizable cada bimestre.
+La ecuación de valor es:
+(
+)
++
+=
++
++
++
++
+x
+x
+0.0226
+25 000(1
+0.0226)
+40 000(1
+0.0226)
+0.25
+7.5
+1.5
+−
+=
++
+x
+x
+1.182478935
+0.25
+27 955.60855
+41 363.63278
+x
+0.932478935
+69 319.24133
+x
+$74 338.67
+Olivia deberá depositar hoy $74 338.67 y, al cabo de 15 meses, una vez realizados
+los dos retiros, tendrá en su cuenta el 25% de dicha cantidad: $18 584.67.
+■
+Ejemplo 6.34
+Tomás tiene las siguientes deudas con el señor De la Vega: $36 110 que debe pagar
+dentro de 6 meses y $52 430 que debe pagar dentro de 10 meses. El señor De la Vega
+aceptó recibir un abono el día de hoy de $25 000, que Tomás tenía disponibles. Si
+Tomás desea liquidar su adeudo mediante un segundo pago de $55 000, ¿en qué fecha
+deberá realizarlo? La tasa de interés acordada es del 24% capitalizable cada quincena.
+Solución
+Deuda original
+36 110
+52 430
+7 n
+10 meses
+25 000
+55 000
+Deuda propuesta
+Matemáticas financieras

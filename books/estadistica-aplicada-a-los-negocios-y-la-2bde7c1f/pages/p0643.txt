@@ -1,0 +1,88 @@
+CAPÍTULO 16 Series de tiempo y proyección
+Ejercicios
+3.
+A continuación se reporta el número de habitaciones alquiladas en Plantation Resorts, Georgia, de
+los años de 1999 a 2009.
+Año
+Alquiladas
+Año
+Alquiladas
+Año
+Alquiladas
+6 714
+9 762
+6 162
+7 991
+10 180
+6 897
+9 075
+8 334
+8 285
+9 775
+8 272
+Determine la ecuación de mínimos cuadrados. De acuerdo con esta información, ¿cuáles son los
+alquileres estimados para 2010?
+4.
+En la siguiente tabla aparecen las ventas netas en millones de dólares de Home Depot, Inc., y sus
+subsidiarias de 1993 a 2009.
+Año
+Ventas netas
+Año
+Ventas netas
+Año
+Ventas netas
+$ 9 239
+$38 434
+$81 511
+12 477
+45 738
+90 837
+15 470
+53 553
+77 349
+19 535
+58 247
+71 300
+24 156
+64 816
+66 200
+30 219
+73 094
+Determine la ecuación de mínimos cuadrados. Con base en esta información, ¿cuáles son las ventas estimadas para 2010 y 2011?
+5.
+En la siguiente tabla aparecen las cantidades anuales de vidrio de desecho producido por Kimble
+Glass Works, Inc.
+Desecho
+Año
+Código
+(toneladas)
+Desecho
+Año
+Código
+(toneladas)
+Determine la ecuación de la tendencia de mínimos cuadrados. Estime la cantidad de desecho que
+se generará en 2012.
+6.
+En la siguiente tabla aparecen las ventas de Walder’s Milk and Dairy Products, en millones de dólares, durante el periodo de 2004 a 2010.
+Ventas (en
+Año
+Código
+millones de dólares)
+17.5
+19.0
+21.0
+22.7
+Ventas (en
+Año
+Código
+millones de dólares)
+24.5
+26.7
+27.3
+Determine la ecuación de la tendencia de mínimos cuadrados. Estime las ventas de 2012.
+16.7 Tendencias no lineales
+En el análisis anterior la atención se centró en una serie de tiempo cuyo crecimiento o declinación se aproximaban a una recta. Una ecuación de tendencia lineal se utiliza para representar la serie de tiempo cuando se considera que los datos aumentan (o disminuyen) en
+cantidades iguales, en promedio, de un periodo a otro.
+OA5 Calcular una ecuación
+de tendencia no lineal.
+Los datos que aumentan (o disminuyen) en cantidades cada vez mayores durante un periodo aparecen curvilíneos cuando se trazan en una gráfica con escala aritmética. En otras pa-

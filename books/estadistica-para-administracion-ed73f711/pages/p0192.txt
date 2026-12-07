@@ -1,0 +1,76 @@
+Capítulo 3 Probabilidad
+2. Una tienda de ropa pone una rebaja en 20%, durante el mes de enero, de 35 chalecos para caballero; hay tres tamaños diferentes (6 chicos, 13 medianos y 16 grandes) que presentan un
+defecto. Un cliente selecciona dos chalecos al azar. ¿Cuál es la probabilidad de los siguientes
+sucesos?:
+A: que la primera selección sea una talla chica.
+B: que la segunda selección también sea talla chica.
+La selección de los chalecos debe realizarse sin reemplazo. Para poder seleccionar el segundo chaleco de talla chica, se necesita que la primera selección haya sido talla chica.
+a) Seleccionar dos chalecos de talla chica con sustitución.
+¿Cuál es la probabilidad de que ambos chalecos sean de talla chica?
+( )
+( )
+P A
+P B
+⎝⎜
+⎞
+⎠⎟
+(
+)
+( ) (
+)
+1 225
+P A
+B
+P A P B
+y
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+P A
+B
+y
+(
+)
+1 225
+0.0294
+b) Seleccionar dos chalecos de talla chica sin sustitución.
+¿Cuál es la probabilidad de que ambos chalecos sean de talla chica?
+( )
+P A 5
+(
+)
+P B 5
+Por último, se calcula la probabilidad de que ambos chalecos estén defectuosos:
+P(A y B) 5 P(A) [P(A/B)]
+⎝⎜
+⎞
+⎠⎟
+(
+)
+y
+P A
+B 5
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+y
+(
+)
+0.0252
+P A
+B 5
+3. La Secretaría de Seguridad Pública ha detenido a 194 personas que se dedicaban a robar tiendas de autoservicio o departamentales. Estas tiendas han sido robadas en varias ocasiones
+durante el mes anterior por supuestos compradores, motivo por el cual se instaló un sistema
+de seguridad más eficiente, lo que dio como resultado haber logrado detener en el presente mes
+a 194 personas que roban en las tiendas. En el cuadro 3.20 se muestra el espacio muestral:
+C
+Cuadro 3.20
+Sexo
+Primer robo (PR )
+Reincidente en robos (RR )
+Total
+Hombre (H )
+Mujer (M )
+Total

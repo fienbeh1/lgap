@@ -1,0 +1,45 @@
+35. Sofía debe pagar $110 000 dentro de 2 años. Con este fin, comienza a ahorrar a partir de este momento $3000 mensuales durante 18 meses consecutivos, ganando el 1.6% mensual capitalizable cada mes durante el primer
+año y el 1.9% mensual capitalizable cada mes el resto del tiempo. Sofía
+desea saber cuánto tendrá que depositar al final del mes 20, ganando el
+1.9% mensual capitalizable cada mes, para poder obtener un monto total,
+a los dos años, igual al monto de la deuda.
+36. Mario desea obtener $1 000 000 en 3 años mediante depósitos mensuales anticipados, más dos depósitos extraordinarios, adicionales a los depósitos mensuales, realizados al final del primero y segundo años por
+un valor igual al triple del depósito mensual. Si la tasa de interés es del
+18% capitalizable cada mes, calcule el valor de los depósitos mensuales y
+extraordinarios.
+37. Fernando compra un seguro de vida que garantiza a su familia el pago de
+$30 000 mensuales durante 10 años y, adicionalmente, $300 000 al final
+de cada dos años, durante 10 años. Si los pagos mensuales son anticipados, calcule el valor de la suma asegurada, sabiendo que la compañía
+de seguros invierte el dinero al 12% capitalizable cada mes.
+38. El diagrama de tiempo mostrado presenta una serie de pagos hechos cada
+uno de ellos al inicio de cada año, durante 6 años. Sustituya esta serie de
+pagos por el equivalente a una serie de 6 pagos anuales iguales,
+a) anticipados y
+b) vencidos.
+100 000
+100 000
+100 000
+300 000
+300 000
+300 000
+6 años
+i  16% anual
+39. Rebeca compra una computadora a crédito mediante 18 pagos mensuales
+anticipados de $1110 cada uno, excepto los pagos número 8 y 14, en los
+cuales, en lugar de realizar el pago normal de $1110, realizará un pago de
+$2500. Si la tasa de interés es del 32% capitalizable cada mes, encuentre el
+precio de contado de la computadora. Asimismo, calcule el interés pagado
+por el financiamiento.
+40. Los padres de una joven que cumplirá 13 años próximamente desean depositar en una cuenta, durante 3 años, cierta cantidad de dinero al inicio
+de cada mes, comenzando el día en que ella cumpla los 13 años. El monto
+obtenido en el momento en que la hija cumpla 18 años será utilizado para
+generar una serie de pagos semestrales de $40 000 anticipados durante
+4 años y medio a fin de pagar las colegiaturas de la universidad. Si la hija
+ingresará a la universidad justo cuando cumpla 18 años, ¿qué cantidad se
+debe depositar en la cuenta a fin de cumplir este objetivo? La tasa de interés se mantiene constante durante todo este tiempo al 14% anual capitalizable cada mes al efectuar los depósitos y capitalizable cada semestre al
+efectuar los retiros.
+41. Se desea obtener $100 000 en un año depositando A pesos al inicio de cada
+mes, durante 6 meses, y 2A pesos en los siguientes seis meses. Calcule el
+valor de los depósitos mensuales si la tasa de interés anual es del 13.45%
+capitalizable cada mes.
+Anualidades vencidas, anticipadas y diferidas

@@ -1,0 +1,32 @@
+Capítulo 2  Estadística descriptiva  Parte 2
+Cálculo de la moda para datos no agrupados en Excel
+Al igual que en el caso de la media y la mediana hay una función en Excel que permite calcular la
+moda para datos no agrupados, la cual se define como:
+5MODA(rango usado por el conjunto de datos)
+Por ejemplo, el conjunto de datos: 3, 3, 4, 5, 6, 7, 8, 9, 1, 3, se ubica en una columna de la
+hoja de cálculo, en las celdas C3 a C12, entonces su moda puede calcularse en E3 como:
+5MODA (C3:C12), cuyo resultado es tres.
+Cuando el conjunto tiene más de una moda (bimodal o polimodal), Excel solo encuentra una
+de estas, esto es, la primera que se halle en orden ascendente. Y en aquellos casos donde el conjunto no tenga moda, se observa el mensaje: #N/A, en la celda de cálculo.
+Medidas de posición
+Además de las medidas de tendencia central ya estudiadas (media, mediana, moda, media geométrica y media ponderada), hay otras que son más útiles en ciertas situaciones en que el investigador o el estudiante o profesionista no busca una ubicación central, sino una posición específica en
+la distribución de una serie de datos. Estas medidas de posición (o de dispersión de distancia) específica se conocen como cuartiles, deciles y percentiles.
+Intervalos interfractílicos
+Los intervalos que miden las diferencias entre dos valores se llaman fractiles o percentiles. Cualquier valor de una serie de datos que se encuentre bajo una proporción específica se conoce como
+fractil y el que esté bajo un porcentaje determinado, percentil. El fractil de 0.50 es el que corresponde a la mediana en una serie de datos; este también, se conoce como quincuagésimo percentil
+(50%). En cierta forma, los cuartiles, los deciles y los percentiles son una extensión de la mediana.
+Cuartiles
+En una serie de datos ordenados, los números que dividen a la serie en cuatro partes porcentualmente iguales se llaman cuartiles. Estos son tres y se denotan como Q1, Q2 y Q3. El segundo cuartil (Q2) es el valor que coincide con el de la mediana. El primero es el valor por debajo del cual
+queda un cuarto (25%) de los valores de la serie ordenada, mientras que para el tercero es el valor
+del cual quedan tres cuartas partes por debajo (75%) de la serie de datos. Los cuartiles se utilizan
+en la construcción de gráficas de caja y de bigote.
+3er.
+cuartil
+Mediana
+1er.
+cuartil
+F
+Figura 2.12
+Para calcular la ubicación del cuartil se deben llevar a cabo los siguientes pasos:
+1. Organizar los datos en forma ascendente.
+2. Calcular la posición del cuartil.

@@ -1,0 +1,51 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+al cloro para saber si éste incrementaba la duración del cloro. Una muestra de nueve frascos de
+cloro arrojó los siguientes tiempos de duración (en horas) en las tiendas:
+2 159
+2 170
+2 180
+2 179
+2 160
+2 167
+2 171
+2 181
+2 185
+¿Con el nivel de significancia de 0.025, ¿incrementó el Holdlonger la duración del cloro en las tiendas? Calcule el valor p.
+19. Un grupo de expertos en Washington, D.C. anuncia que el adolescente típico envió 50 mensajes
+de texto por día durante 2009. Para actualizar la estimación, usted contacta por teléfono a una
+muestra de adolescentes y les pregunta cuántos mensajes enviaron el día anterior. Sus respuestas fueron:
+A un nivel de significancia de 0.05, ¿puede concluir que el número medio es mayor a 50? Estime
+el valor p y describa qué le revela.
+20. Hugger Polls afirma que un agente realiza una media de 53 entrevistas extensas a domicilio a la
+semana. Se introdujo un nuevo formulario para las entrevistas, y Hugger desea evaluar su eficacia.
+La cantidad de entrevistas extensas por semana de una muestra aleatoria de agentes es:
+Con un nivel de significancia de 0.05, ¿puede concluir que la cantidad media de entrevistas de los
+agentes es más de 53 a la semana? Calcule el valor de p.
+10.9 Pruebas relacionadas con proporciones
+En el capítulo anterior se analizaron los intervalos de confianza para proporciones. Vea la sección 9.4 en las páginas 313-316. También puede llevar a cabo una prueba de hipótesis de una
+proporción. Recuerde que una proporción es la razón entre el número de éxitos y el número de
+observaciones. Si X se refiere al número de éxitos y n al de observaciones, la proporción
+de éxitos en una cantidad fija de pruebas es X/n. Por consiguiente, la fórmula para calcular
+una proporción muestral, p, es p  X/n. Considere los siguientes casos de posibles pruebas
+de hipótesis.
+• Según sus registros, General Motors informa que 70% de los vehículos rentados se
+devuelve con menos de 36 000 millas. Una muestra reciente de 200 vehículos devueltos
+al final de su periodo de renta mostró que 158 tenían menos de 36 000 millas. ¿Se incrementó la proporción?
+• La American Association of Retired Persons (AARP) informa que 60% de los retirados de
+menos de 65 años de edad regresaría a trabajar de tiempo completo si hubiera disponible un trabajo adecuado. Una muestra de 500 retirados de menos de 65 años reveló que
+315 volverían a trabajar. ¿Puede concluir que más de 60% volvería a trabajar?
+• Able Moving and Storage, Inc., anuncia a sus clientes que el traslado a largas distancias
+de los bienes familiares se entregarán de 3 a 5 días a partir del momento de recogerlos.
+Los registros de Able muestran que han tenido éxito 90% de las veces. Una auditoría
+reciente mostró que de 200 veces, 190 tuvieron éxito. ¿La compañía puede concluir que
+aumentó este registro de éxitos?
+OA8 Llevar a cabo una
+prueba de hipótesis de una
+proporción poblacional.
+Se deben hacer algunas suposiciones antes de probar una proporción de población. Para
+probar una hipótesis relativa a una proporción de población, se elige una muestra aleatoria de
+ésta. Se supone que se satisfacen los supuestos binomiales del capítulo 6: 1) los datos de la
+muestra que se recogen son resultado de conteos; 2) el resultado de un experimento se clasifica en una de dos categorías mutuamente excluyentes —“éxito” o “fracaso”—; 3) la probabilidad de un éxito es la misma para cada prueba; 4) las pruebas son independientes, lo cual
+significa que el resultado de una prueba no influye en el resultado de las demás. La prueba
+que realizará en breve es adecuada cuando n y n(1 ) son de al menos 5. El tamaño de la
+muestra es n, y , la proporción poblacional. Se tiene la ventaja de que una distribución binomial puede aproximarse por medio de la distribución normal.

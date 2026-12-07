@@ -1,0 +1,67 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+30. En 1996, en Estados Unidos, un total de 14 968 000 contribuyentes presentaron en forma electrónica sus declaraciones de impuestos. En el año 2009 el número se había incrementado a
+95 000 000. ¿Cuál es la media geométrica del incremento anual del periodo?
+31. El U.S. Bureau of Labor Statistics publica mensualmente el índice de precios al consumidor.
+Informa el cambio de precios de una canasta de artículos en el mercado de un periodo a otro. El
+índice de 2000 fue de 172.2. En 2009 se incrementó a 214.5. ¿Cuál es la media geométrica del
+incremento anual de dicho periodo?
+32. JetBlue Airways es una aerolínea estadounidense de bajo costo con sede en la ciudad de Nueva
+York. Su base principal está en el Aeropuerto Internacional John F. Kennedy. La ganancia de
+JetBlue en 2002 fue de 635.2 millones de dólares. En 2009 se incrementó a 3 290.0 millones. ¿Cuál
+es la media geométrica del incremento anual en dicho periodo?
+33. En 1985 había 340 213 suscriptores a la telefonía celular en Estados Unidos. En 2008, el número
+de suscriptores aumentó a 262 700 000. ¿Cuál es la media geométrica del incremento anual en
+dicho periodo?
+34. La información que sigue muestra el costo de un año de estudios en universidades públicas y privadas en 1980-1981 y 2007-2008. ¿Cuál es la media geométrica del incremento anual en dicho
+periodo en el caso de los dos tipos de escuelas? Compare las tasas de incremento.
+Tipo de universidad
+1980-1981
+2007-2008
+Pública
+$2 550
+$ 6 966
+Privada
+5 594
+13 424
+3.11 ¿Por qué estudiar la dispersión?
+Una medida de ubicación, como la media o la mediana, sólo describe el centro de los datos.
+Desde este punto de vista resulta valiosa, pero no dice nada sobre la dispersión de los datos. Por ejemplo, si la guía de turismo ecológico dice que el río que se encuentra a pocos
+pasos tiene en promedio 3 pies de profundidad, ¿querría usted cruzarlo a pie sin más información? Quizá no. Usted desearía saber algo sobre la variación de la profundidad. ¿Mide 3.25
+pies la máxima profundidad y 2.75 pies la mínima? En dicho caso, usted estaría de acuerdo
+en cruzar. ¿Qué hay si usted se enteró de que la profundidad del río variaba de 0.50 a 5.5 pies?
+Su decisión probablemente sería no cruzar. Antes de tomar una decisión, usted desea información tanto de la profundidad típica como de la dispersión de la profundidad del río.
+Estadística en acción
+Una medida de dispersión pequeña indica que los datos se acumulan con proximidad
+alrededor de la media aritmética. Por consiguiente, la media se considera representativa de los
+datos. Por el contrario, una medida grande de dispersión indica que la media no es confiable
+(vea la gráfica 3-5). Los 100 empleados de Hammond Iron Works, Inc., una compañía que
+fabrica acero, se organizan en un histograma basado en el número de años que los empleados han laborado en la compañía. La media es de 4.9 años, pero la dispersión de los datos es
+de 6 meses a 16.8 años. La media de 4.9 años no es muy representativa de todos los empleados.
+Una segunda razón para estudiar la dispersión en un conjunto de datos consiste en comparar la propagación en dos o más distribuciones. Por ejemplo, suponga que el nuevo monitor de computadora Vision Quest LCD se arma en Baton Rouge y también en Tucson. La producción media aritmética por hora, tanto en la planta de Baton Rouge como en la de Tucson,
+es de 50. Sobre la base de las dos medias, podría concluir que las distribuciones de las producciones por hora son idénticas. Sin embargo, los registros de producción de 9 horas en las
+dos plantas revelan que esta conclusión no es correcta (vea la gráfica 3-6). La producción de
+Baton Rouge varía de 48 a 52 montajes por hora. La producción en la planta de Tucson es más
+errática, ya que varía de 40 a 60 la hora. Por lo tanto, la producción por hora en Baton Rouge
+se acumula cerca de la media de 50; la producción por hora de Tucson es más dispersa.
+El servicio postal de
+Estados Unidos ha intentado comportarse de
+forma más amigable con
+el usuario en los últimos
+siete años. Una encuesta
+reciente mostró que los
+consumidores estaban
+interesados en que
+hubiera más regularidad
+en los tiempos de entrega. Antes, una carta local
+podría tardar en llegar
+un día o varios. “Sólo
+díganme con cuántos
+días de anticipación
+tengo que enviar una tarjeta de felicitación a
+mamá para que llegue el
+día de su cumpleaños, ni
+antes ni después”, era
+una queja común. El
+nivel de regularidad se
+mide a partir de la desviación estándar de los
+tiempos de entrega.

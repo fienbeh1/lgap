@@ -1,0 +1,75 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+C
+Cuadro 1.38 Número de hijos por familia en Santiago, Jalisco, 2007
+Número de hijos por familia
+fi
+fi (%)
+fi /n
+Fi
+Fi /n
+5.7
+20/350
+20/350
+34.3
+120/350
+140/350
+57.1
+200/350
+340/350
+2.9
+10/350
+350/350
+Total
+350/350
+Fuente: Datos hipotéticos.
+Cabe recordar que, las frecuencias relativas pueden expresarse como proporciones (como en el
+ejemplo) o como porcentajes.
+Para la variable del cuadro 1.38 puede indicarse que, en una muestra de 350 familias, solo 5.7%
+de ellas tiene un solo hijo; 34%, dos hijos; 57%, tres hijos; y solo 3%, cuatro hijos. Esto permite
+indicar que 97% de las familias muestreadas tienen tres hijos o menos.
+Como puede observarse de los ejemplos anteriores para variables continuas y discretas, el uso
+de cuadros de distribución de frecuencias no solo permite condensar los datos, sino también desarrollar con ello una primera interpretación o análisis de los mismos.
+Distribución de frecuencias para variables cualitativas
+Para construir cuadros de frecuencia para variables cualitativas solo se requiere contar el número
+de elementos o individuos que entran dentro de una cualidad o en una determinada característica.
+Para datos cualitativos no hay intervalos de clase ni frecuencias acumuladas, ya que ello carecería de sentido; por tanto, para construir un cuadro de distribución de frecuencias para variables
+cualitativas se realizan los pasos siguientes:
+1. En la primera columna se registran las características.
+2. En la segunda se anotan las frecuencias absolutas.
+3. En la tercera se registran las frecuencias relativas.
+Cuadro de distribución de frecuencias para datos cualitativos en empresas con inversión extranjera directa (IED) en el estado de Chihuahua.
+EJEMPLO 21
+C
+Cuadro 1.39 Inversión extranjera directa (IED) en Chihuahua
+Municipio
+Empresas fi
+Participación fi /n
+Participación %
+Juárez
+509/677
+75.2
+Chihuahua
+130/677
+19.2
+Hidalgo del Parral
+5/677
+0.7
+Aldama
+4/677
+0.6
+Cuauhtémoc
+4/677
+0.6
+Ojinaga
+4/677
+0.6
+Otros
+21/677
+3.1
+Total
+677/677
+100.0
+Fuente: Dirección General de Inversiones Extranjeras, SECOFI. Leman A. A., Globalización-Regionalización, UAM-X, 1999, p. 86.

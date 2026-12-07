@@ -1,0 +1,80 @@
+Por lo tanto,
+[
+]
+=
+−
+−
+I
+(6)(0.03)
+2(12 000)
+2000(6
+1)
+I
+$1260
+=
+=
++
+=
+n
+abono mensual
+monto
+12 000
+$2210
+■
+Ejemplo 8.4
+Implementos Agrícolas, S.A. vende un tractor cuyo precio de contado es de $525 000 con
+las siguientes condiciones: dar un enganche del 25% del precio de contado y el resto
+a pagar en 72 abonos quincenales iguales con una tasa de interés simple del 24% sobre saldos insolutos. Calcule el importe del abono quincenal mediante el método de
+amortización constante.
+Solución
+El valor inicial o saldo insoluto inicial de la deuda es el precio de contado menos el
+enganche; esto es:
+=
+−
+=
+P
+de
+525 000
+25%
+525 000
+$393 750
+La amortización quincenal es:
+a
+393 750
+$5468.75
+El interés total para pagar por el crédito se obtiene sustituyendo los datos en la
+ecuación (8.2):
+(72)
+0.24
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+[
+]
+=
+−
+−
+I
+2(393 750)
+5468.75(72
+1)
+I
+143 718.75
+Por lo tanto,
+Abono quincenal 
++
+=
+393 750
+143 718.75
+$7464.84
+■
+Ejemplo 8.5
+Se obtiene un préstamo por $36 000 para pagar en 10 meses mediante pagos mensuales y una tasa del 38% sobre saldos insolutos. Utilizando la amortización constante,
+calcule el interés total que se ha pagado en los primeros 6 meses del crédito.
+Solución
+La fórmula (8.2) permite calcular los intereses que se pagan de un crédito una vez
+transcurridos n períodos.
+Amortización y fondos de amortización

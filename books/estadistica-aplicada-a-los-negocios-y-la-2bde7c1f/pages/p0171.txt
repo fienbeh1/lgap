@@ -1,0 +1,69 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+5.2 ¿Qué es la probabilidad?
+Sin duda usted se encuentra familiarizado con términos como probabilidad, azar y posibilidad.
+Con frecuencia se les emplea de manera indistinta. El meteorólogo anuncia que hay 70% de
+probabilidad de lluvia para el domingo del Súper Tazón. Con base en una encuesta de consumidores que degustaron un pepinillo recién elaborado con sabor a plátano, la probabilidad de
+que sea un éxito financiero si se le comercializa es de 0.03. (Esto significa que la probabilidad
+de que el pepinillo sabor a plátano sea aceptado por el público es muy remota.) ¿Qué es la
+probabilidad? En general es un número que describe la posibilidad de que algo suceda.
+PROBABILIDAD Valor entre cero y uno, inclusive, que describe la posibilidad relativa (oportunidad o casualidad) de que ocurra un evento.
+Es común que una probabilidad sea expresada en forma decimal, como 0.70, 0.27 o 0.50.
+No obstante, también se da en forma de fracción, como 7/10, 27/100 o 1/2. Se puede suponer cualquier número de 0 a 1, inclusive. Si una compañía sólo tiene cinco regiones de ventas,
+y el nombre o número de cada región se escribe en un trozo de papel, que se coloca en un
+sombrero, la probabilidad de seleccionar una de las cinco regiones es de 1. La probabilidad
+de sacar del sombrero un trozo de papel rotulado con “Pittsburgh Steelers” es 0. Por consiguiente, la probabilidad de 1 representa algo que seguramente sucederá, y la probabilidad de
+0 representa algo que no sucederá.
+Cuanto más próxima se encuentre una probabilidad a 0, más improbable es que el evento suceda. Cuanto más próxima se encuentre la probabilidad a 1, más seguro es que suceda.
+El siguiente diagrama muestra la relación e incluye algunas conjeturas personales. Sin embargo, usted podría seleccionar una probabilidad distinta de que Slo Poke gane el Derby de
+Kentucky o de que se incrementen los impuestos federales.
+No
+Con seguridad
+sucederá
+sucederá
+0.00
+0.10
+0.20
+0.30
+0.40
+0.50
+0.60
+0.70
+0.80
+0.90
+1.00
+Posibilidad
+de que llueva
+Posibilidad
+Posibilidades
+Posibilidades
+Probabilidad
+de que se
+incrementen
+los impuestos
+de que
+caiga cara
+en un solo
+lanzamiento
+que tiene
+de
+que nuestro
+en Florida
+Slo Poke
+de ganar
+este año
+Sol
+desaparezca
+federales
+el Derby
+de Kentucky
+de moneda
+este año
+En el estudio de la probabilidad se utilizan tres palabras clave: experimento, resultado y
+evento. Dichos términos son empleados en el lenguaje de la vida cotidiana, pero en estadística adquieren significados específicos.
+EXPERIMENTO Proceso que induce a que ocurra una y sólo una de varias posibles observaciones.
+Esta definición es más general que la que se emplea en las ciencias físicas, en las que es
+de imaginar a alguien que manipula tubos de ensayo o microscopios. Respecto de la probabilidad, un experimento tiene dos o más posibles resultados y no se sabe cuál ocurrirá.
+OA1 Explicar los términos
+experimento, evento y
+resultado.
+RESULTADO Resultado particular de un experimento.

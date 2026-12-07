@@ -1,0 +1,65 @@
+Repaso de los capítulos 15 y 16
+Repaso de los capítulos 15 y 16
+En el capítulo 15 se presentan los números índices. Un número índice describe el cambio relativo de
+valor de un periodo, denominado periodo base, a otro denominado periodo dado. En realidad es un
+porcentaje, pero, en general, el signo de porcentaje se omite. Los índices se utilizan para comparar el
+cambio en series desiguales en el tiempo. Por ejemplo, una compañía podría querer comparar el cambio en las ventas con el cambio en el número de vendedores empleados durante el mismo periodo. Una
+comparación directa no es significativa porque las unidades de un conjunto de datos son dólares, y del
+otro, personas. Los números índice también facilitan la comparación de valores muy grandes, donde la
+cantidad de cambio en los valores actuales es muy grande y, por lo tanto, difíciles de interpretar.
+Hay dos tipos de índices de precios. Un índice de precios no ponderado no considera las cantidades. Para formar un índice no ponderado se divide el valor del periodo base entre el periodo actual
+(también denominado periodo dado) y se reporta el cambio porcentual. Por lo tanto, si las ventas fueron de $12 000 000 en 2004 y de $18 600 000 en 2010, el índice de precios sin ponderar simple de
+2010 es:
+(100)
+$18 600 000
+$12 000 000 (100)
+155.0
+P
+pt
+p0
+Se concluye que las ventas aumentaron 55% durante el periodo de seis años.
+Un índice de precios ponderado considera las cantidades. El índice ponderado más común es el
+índice de precios de Laspeyres. En él se utilizan las cantidades del periodo base como ponderaciones
+para comparar cambios de precios. Se calcula al multiplicar las cantidades del periodo base por el precio del periodo base por cada producto considerado, y se suma el total. Este resultado es el denominador de la fracción. El numerador de la fracción es el producto de las cantidades del periodo base por
+el precio actual. Por ejemplo, una tienda de aparatos electrónicos vendió 50 computadoras a $1 000 y
+200 reproductores de DVD a $150 cada uno en el año 2004. En 2010, la misma tienda vendió 60 computadoras a $1 200 y 230 reproductores de DVD a $175. El índice de precios de Laspeyres es:
+P
+©pt q0
+©p0q0
+(100)
+$1 200
+$175
+$1 000
+$150
+200 (100)
+$95 000
+$80 000 (100)
+118.75
+Observe que se utilizan las mismas cantidades del periodo base como ponderaciones tanto en el
+numerador como en el denominador. El índice indica 18.75% de aumento del valor de las ventas durante el periodo de seis años.
+El índice de uso y reporte más frecuente es el Índice de Precios al Consumidor (IPC). El IPC es un
+índice del tipo de Laspeyres. Lo elabora cada mes el U.S. Department of Labor para reportar la tasa de
+inflación de los precios de bienes y servicios en Estados Unidos. El periodo base actual es 1982-1984.
+En el capítulo 16 se estudiaron las series de tiempo y los pronósticos (proyección). Una serie de
+tiempo es un conjunto de datos durante un periodo. Las ganancias por acción de las acciones comunes de General Electric durante los últimos diez años es un ejemplo de una serie de tiempo. Una serie
+de tiempo consta de cuatro componentes: de tendencia, efectos cíclicos, efectos estacionales y efectos irregulares.
+La tendencia es la dirección de largo plazo de la serie de tiempo. Puede aumentar o disminuir.
+El componente cíclico es la fluctuación por arriba y por debajo de la recta de tendencia durante
+un periodo de varios años. Los ciclos económicos son ejemplos del componente cíclico. La mayoría de
+los negocios cambian entre periodos de expansión relativa y reducción durante un ciclo de varios años.
+La variación estacional es el patrón recurrente de la serie de tiempo en un año. El consumo de
+muchos productos y servicios es por temporadas. Las casas de playa a lo largo de la Costa del Golfo
+casi no se rentan durante el invierno, y los albergues de ski en Wyoming no se utilizan en los meses de
+verano. De aquí que la renta de propiedades frente a la playa y los albergues de ski sean estacionales.
+El componente irregular incluye cualesquiera eventos impredecibles. En otras palabras, incluye
+eventos que no se pueden prever. Hay dos tipos de componentes irregulares. Las variaciones episódicas son impredecibles, pero en general se pueden identificar. La inundación de Nashville en el verano
+de 2010 es un ejemplo. La variación residual es de naturaleza aleatoria y no se puede predecir ni identificar.
+La tendencia lineal de una serie de tiempo se obtiene por medio de la ecuación
+ a  bt, donde
+es el valor estimado de la tendencia, a es la intersección con el eje Y, b es la pendiente de la recta
+de tendencia (la tasa de cambio) y t se refiere a los valores codificados de los periodos. El método de
+mínimos cuadrados descrito en el capítulo 13 se emplea para determinar la recta de la tendencia. Con
+frecuencia, la autocorrelación es un problema cuando se utiliza la ecuación de tendencia.
+Autocorrelación significa que los valores sucesivos de la serie de tiempo están correlacionados.
+Yˆ
+Yˆ

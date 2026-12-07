@@ -1,0 +1,77 @@
+CAPÍTULO 16 Series de tiempo y proyección
+mestre “se desplaza” al sumar las ventas de primavera, verano y otoño de 2004
+a las ventas de invierno de 2005. El total es $33.8 (millones), determinado por 4.6
+ 10.0  12.7  6.5. Este procedimiento se aplica a las ventas trimestrales de
+cada uno de los seis años. En la columna 2 de la tabla 16-7 aparecen los totales
+móviles. Observe que el total móvil, 34.0, se coloca entre las ventas de primavera y verano de 2004; el siguiente total móvil, 33.8, se coloca entre las ventas del
+verano y otoño de 2004, etc. Verifique los totales con frecuencia para evitar errores aritméticos.
+Paso 2: Cada total móvil trimestral en la columna 2 se divide entre 4 para obtener el promedio móvil trimestral. (Vea la columna 3.) Todos los promedios móviles aún están
+colocados entre los trimestres. Por ejemplo, el primer promedio móvil (8.500) se
+coloca entre la primavera y el verano de 2004.
+Paso 3: Se centran los promedios móviles. El primer promedio móvil centrado se determina mediante (8.500  8.450)/2  8.475, y se centra en oposición al verano de
+2004. El segundo promedio móvil se determina mediante (8.450  8.450)/2 
+8.450. Los otros se determinan de manera similar. Observe en la columna 4 que
+cada promedio móvil centrado se coloca en un trimestre en particular.
+Paso 4: Luego calcule el índice estacional específico por cada trimestre dividiendo las
+ventas en la columna 1 entre el promedio móvil centrado en la columna 4. El índice estacional específico reporta la razón del valor de la serie de tiempo original
+con el promedio móvil. Para explicar esta cuestión un poco más, si representa la
+serie de tiempo con TSCI y el promedio móvil con TC, de manera algebraica, si
+calcula TSCI/TC, el resultado es el componente estacional específico SI. El índice estacional específico del trimestre del verano de 2004 es 1.180, determinado
+por 10.0/8.475.
+Paso 5: Los índices estacionales específicos aparecen organizados en la tabla 16-8. Esta
+tabla ayuda a ubicar los estacionales específicos de los trimestres correspondientes. Los valores 1.180, 1.130, 1.141, 1.126 y 1.143 representan estimaciones del
+índice estacional habitual del trimestre de verano. Un método razonable para
+encontrar un índice estacional habitual es promediar estos valores a fin de eliminar el componente irregular. Por lo tanto, el índice habitual del trimestre de verano se determina mediante (1.180  1.130  1.141  1.126  1.143)/5  1.144.
+Se utilizó la media aritmética, aunque también pudo emplear la mediana o una
+media modificada.
+TABLA 16-8 Cálculos necesarios para determinar índices trimestrales habituales
+Año
+Invierno
+Primavera
+Verano
+Otoño
+1.180
+1.503
+0.772
+0.540
+1.130
+1.550
+0.775
+0.553
+1.141
+1.535
+0.753
+0.581
+1.126
+1.558
+0.733
+0.590
+1.143
+1.466
+0.801
+0.615
+Total
+3.834
+2.879
+5.720
+7.612
+Media
+0.767
+0.576
+1.144
+1.522
+4.009
+Ajustado
+0.765
+0.575
+1.141
+1.519
+4.000
+Índice
+76.5
+57.5
+114.1
+151.9
+Paso 6: En teoría, las cuatro medias trimestrales (0.767, 0.576, 1.144 y 1.522) deberán
+totalizar 4.00, pues el promedio se fija en 1.0. El total de las cuatro medias trimestrales quizá no sea exactamente igual a 4.00 debido al redondeo. En este problema, el total de las medias es 4.009. Por lo tanto, se aplica un factor de corrección
+a cada una de las cuatro medias para que sumen 4.00.

@@ -1,0 +1,62 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+31. Un científico social investiga el uso de iPods entre los estudiantes universitarios. Una muestra de
+45 estudiantes reveló que escucharon ayer el siguiente número de canciones.
+Organice esa información en una distribución de frecuencias.
+a) ¿Cuántas clases sugiere?
+b) ¿Cuál es el intervalo de clase más apropiado?
+c) ¿Cuál es el límite inferior de la clase inicial?
+d) Elabore la distribución de frecuencias.
+e) Describa el perfil de la distribución.
+32. Por muchos años, David Wise ha manejado su propio portafolio de inversiones. Abajo se enlista el
+periodo de tenencia (registrado al último año completo) entre la compra y la venta de su colección
+de acciones.
+a) ¿Cuántas clases propone?
+b) ¿Qué intervalo de clase sugiere?
+c) ¿Qué cantidad utilizaría para el límite inferior de la clase inicial?
+d) Con base en sus respuestas a los incisos a), b) y c), construya una distribución de frecuencias.
+e) Identifique la apariencia de la distribución de frecuencias.
+33. Está usted explorando la música en su librería de iTunes. El número total de reproducciones durante el último año de las canciones que están en su lista de “favoritas” se muestra a continuación.
+Elabore una distribución de frecuencias de las reproducciones y describa su forma. A menudo se
+dice que una pequeña fracción de las canciones de una persona representa la mayoría de sus
+reproducciones totales. ¿Éste parece ser el caso aquí?
+34. A partir de julio de 2005, el Journal of Finance puso su contenido a disposición de los lectores en
+internet. La tabla siguiente muestra el número de veces que se descargó una versión mensual, y
+el número de artículos que fueron vistos cada mes. Suponga que desea hacer una distribución de
+frecuencias del número de descargas.
+2 753
+2 595
+6 057
+7 624
+6 624
+6 362
+6 575
+7 760
+7 085
+7 272
+5 967
+5 256
+6 160
+6 238
+6 709
+7 193
+5 631
+6 490
+6 682
+7 829
+7 091
+6 871
+6 230
+7 253
+5 507
+5 676
+6 974
+6 915
+4 999
+5 689
+6 143
+7 086
+a) ¿Cuántas clases propone?
+b) Sugiera un intervalo de clase.
+c) ¿Qué cantidad usaría para el límite inferior de la clase inicial?
+d) En base a sus respuestas a los incisos a), b) y c), cree una distribución de frecuencias.
+e) Identifique la apariencia de la distribución de frecuencias.

@@ -1,0 +1,88 @@
+El 70% de $120 000 son $84 000, y el resto (30%) son $36 000. Al invertir $84 000
+al 4.11% trimestral (1.37% mensual), durante un mes, el interés ganado es
+I
+(84 000)(0.0137)(1)
+$1150.80
+El interés ganado por $36 000 invertidos al 5.82% semestral (0.97% mensual),
+durante un mes, es
+I
+(36 000)(0.0097)(1)
+$349.20
+El interés total obtenido al cabo de un mes es de 1150.80 + 349.20 = $1500.
+■
+Si la ecuación (5.2) se sustituye en la (5.1), se obtiene una forma alterna para el
+cálculo del monto o valor futuro de un capital P:
+=
++
+=
++
+F
+P
+I
+P
+Pit
+Factorizando la expresión anterior, se tiene
+F  P	it
+
+&KFNQMP
+Ramón tiene una deuda por $28 000 que debe pagar dentro de 20 quincenas. Si la
+operación fue pactada a una tasa de interés simple igual a la tiie vigente al inicio del
+préstamo más 26 puntos porcentuales, ¿cuánto deberá pagar para saldar su deuda,
+sabiendo que la tiie es igual al 3.47%?
+4PMVDJÓO
+La tasa de interés aplicable a la deuda es:
+=
++
+=
+i
+3.47
+29.47%anual
+Al sustituir los datos en la ecuación (5.3), se tiene
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+28 000 1+
+0.2947
+(20)
+$34 876.33
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+Observé cómo la tasa de interés anual se cambió a tasa de interés quincenal, dividiendo entre 24, que son las quincenas que hay en un año.
+Otra forma de resolver el problema sería cambiando el plazo y la tasa de interés a
+meses. Sabiendo que 20 quincenas son 10 meses, entonces
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+28 000 1+
+0.2947
+(10)
+$34 876.33
+■
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+&KFNQMP
+¿En cuánto tiempo se duplicará cierta cantidad de dinero si se invierte al 20% de interés simple?
+4PMVDJÓO
+Sea x la cantidad de dinero que se invierte. Como el dinero se va a duplicar, entonces
+el monto será 2x. Despejando t de la ecuación (5.3), se tiene
+Interés simple y descuento simple

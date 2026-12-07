@@ -1,0 +1,70 @@
+mientras que el mayorista recibe el 10% adicional debido al volumen de la compra.
+Estos descuentos sucesivos reciben el nombre de descuentos en cadena, en serie o
+sucesivos.
+Debido a que las tasas de los descuentos en cadena se aplican a bases diferentes en
+cada etapa de la solución de un problema, los descuentos en cadena nunca se deben
+sumar y utilizar la suma como un solo descuento.
+Cuando se aplican tasas de descuento comercial en serie, el precio de lista se multiplica por la primera tasa de descuento y el resultado se resta del precio de lista para
+obtener un residuo que se convierte en la base para la segunda tasa de descuento. Este
+residuo se multiplica por la segunda tasa de descuento y el resultado se resta del residuo para obtener un nuevo residuo que es la base para la tercera tasa de descuento,
+y así sucesivamente.
+Ejemplo 2.17
+Un fabricante de muebles finos ofrece a un mayorista descuentos comerciales del 20%,
+12 y 8%. Encuentre el precio neto de un pedido por $300 000.
+Solución
+Precio de lista
+ $300 000
+Descuento del 20%
+ (300 000) (0.20)  $60 000
+Saldo
+ 300 000  60 000  $240 000
+Descuento del 12% sobre el saldo
+ (240 000) (0.12)  $28 800
+Saldo nuevo
+ 240 000  28 800  $211 200
+Descuento del 8% sobre el saldo nuevo
+ (211 200) (0.08)  $16 896
+Precio neto
+ 211 200  16 896  $194 304
+■
+Otro método para hallar el precio neto en un problema donde se aplica descuento
+comercial (simple o en cadena) consiste en utilizar la siguiente fórmula general:
+=
+−
+−
+−
+…
+PN
+PL
+d
+d
+d
+(1
+)(1
+)
+(1
+)
+n
+(2.4)
+en donde PN es el precio neto, PL es el precio de lista y d1, d2, . . . , dn son las tasas de
+descuento comercial aplicadas.
+Ejemplo 2.18
+Resuelva el ejemplo 2.17 utilizando la ecuación (2.4).
+Solución
+PL  $300 000
+d1  20%
+d2  12%
+d3  8%
+=
+−
+−
+−
+=
+PN
+300 000(1
+0.20)(1
+0.12)(1
+0.08)
+$194 304
+■
+Matemáticas financieras

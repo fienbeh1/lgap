@@ -1,0 +1,73 @@
+Distribución de probabilidades de una variable aleatoria discreta
+determinar el número de empleados que requerirá para seguir prestando un servicio de calidad.
+Entonces, este analista deberá obtener un número estimado de contribuyentes para estos días (un
+promedio) y tomar una decisión.
+La herramienta requerida, en este caso, recibe el nombre de media o valor esperado de una
+distribución de probabilidad discreta.
+El valor esperado de una variable aleatoria discreta es una media ponderada de todos los resultados posibles que presenta esta variable aleatoria. En esta media ponderada, los ponderadores o
+pesos son las probabilidades que están relacionadas con cada uno de los valores numéricos de la
+variable.
+Matemáticamente, este valor esperado se puede expresar así:
+n
+5∑
+VE X
+E X
+X P X
+i
+n
+i
+i
+m5
+(
+)
+(
+)
+(
+) , para toda
+1,2,3,...,
+i
+donde:
+Xi 5 i-ésimo valor numérico de la variable aleatoria discreta X.
+P(Xi ) 5 probabilidad de ocurrencia del i-ésimo resultado de la variable aleatoria discreta X.
+De la expresión matemática se observa que para obtener el valor esperado de una VA discreta
+X se debe multiplicar cada valor que la variable toma por la probabilidad de ocurrencia de ese
+valor, y luego sumar los productos.
+Por ejemplo, si se desea obtener el valor esperado de contribuyentes que llegarán a la Oficina
+de la Tesorería de la CDMX, ello tendría que hacerse de la siguiente manera:
+C
+Cuadro 4.8
+Número de contribuyentes X i
+Días observados en este nivel
+Probabilidad de que la variable
+aleatoria X i se presente
+X i P(X i )
+0.0250
+3.000
+0.0500
+6.050
+0.0875
+10.675
+0.1125
+13.838
+0.1375
+17.050
+0.1750
+21.875
+0.1375
+17.325
+0.1125
+14.288
+0.0875
+11.200
+0.0500
+6.450
+0.0250
+3.250
+Total
+VE(X) o E(X) 5 125 contribuyentes
+Lo anterior significa que el analista estaría esperando en los próximos días un promedio de 125
+contribuyentes, lo cual le permite tomar una decisión acerca del número de empleados que se requerirán para atenderlos y ofrecer con ello un servicio de calidad.
+Una franquicia de helados lanza al mercado de la ciudad de Puebla, México, un nuevo helado
+sabor mandarina. El comportamiento de las ventas se muestra en el cuadro 4.9. ¿Qué cantidad de
+helados de este sabor espera vender esta franquicia en esta ciudad en los próximos días?
+EJEMPLO 6

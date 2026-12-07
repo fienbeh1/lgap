@@ -1,0 +1,70 @@
+Solución
+y
+y
+y
+x
+x
+2252.8
+■
+Ejemplo 1.10
+1.16
+⎛
+⎞
+⎠⎟
++
+⎝⎜
+Obtenga el valor de
+utilizando una calculadora.
+−
+Solución
+y
+y
+y
+y
+x
+x
+x
+1.16
+0.4465277362
+x
+x
+x
+x
+1 (o bien
+) se llama tecla de recíprocos y permite obtener el recíproco de
+La tecla
+x
+x
+un número.
+■
+Todas las calculadoras científicas, financieras y graficadoras poseen por lo menos
+un registro de memoria, lo cual evita tener que escribir resultados intermedios que se
+utilizarán posteriormente.
+Las teclas de memoria usadas comúnmente son:
+o
+: Almacena un número en la memoria.
+r
+o
+: Muestra en pantalla el número almacenado en la memoria.
+r
+: Suma el número en pantalla con el número almacenado en la memoria.
+r
+Ejemplo 1.11
+Resuelva el ejemplo 1.3 empleando la memoria de la calculadora.
+Solución
+16.5
+21.7
+14.3
+10.7
+Al presionar la tecla
+, se obtiene el resultado: 3129.61.
+■
+es la tecla de cambio de signo, la cual se usa para cambiar el signo
+del número presentado en pantalla; esta tecla permite introducir números negativos
+directamente. En algunas calculadoras, sobre todo en las científicas y en las graficadoras, la tecla de cambio de signo es
+La tecla
+,
+.
+Ejemplo 1.12
+Resuelva el ejemplo 1.6 empleando la memoria de la calculadora.
+Preliminares

@@ -1,0 +1,48 @@
+Estadística inferencial
+Seleccione el comando OK; con esto se obtienen los mismos resultados que en Excel.
+Descriptive Statistics
+N
+Minimum
+Maximum
+Mean
+Std Deviation
+Datos de jubilados
+92.00
+114.00
+101.8286
+6.08028
+Asistencia al Foro Sol
+7.90
+21.30
+15.1933
+4.77485
+Valid N (listwise)
+El departamento de control de calidad de un laboratorio farmacéutico recibe un lote de 100 cajas
+especiales para guardar un medicamento. Al revisar el lote se observó que siete de ellas tienen algún defecto. Con esta información, estime la proporción de cajas defectuosas que recibe este laboratorio.
+EJEMPLO 3
+Solución
+n 5 100 cajas (muestra); cajas defectuosas 5 7
+Proporción muestral 5 7/100 5 0.07 cajas dañadas en la muestra.
+Se usa la proporción muestral como un estimador de la proporción poblacional; así, para el ejemplo la proporción de cajas defectuosas que recibe el laboratorio es de 0.07.
+Criterios para seleccionar un estimador
+En los ejemplos anteriores se ha observado que pueden calcularse varios estimadores para determinar un parámetro poblacional; entonces la pregunta que seguiría a esos cálculos sería: ¿cuál de
+los estimadores calculados es el mejor?
+En estadística hay cuatro criterios que permiten seleccionar un estadístico como el mejor estimador de un parámetro: insesgabilidad, eficiencia, consistencia y suficiencia.
+Insesgabilidad (sin sesgo, insesgado). Este término indica que un estimador (por ejemplo, la
+media aritmética de una muestra) es un estimador insesgado de la media de la población, debido
+a que si se calcula la media de la distribución de las medias de las muestras tomadas de la misma
+población se obtendría la media de esa población.
+Por tanto, un estadístico es un estimador no sesgado o insesgado, si en promedio este tiende a
+tomar la misma cantidad de valores que están tanto arriba como abajo del parámetro de la población.
+Eficiencia. Un estimador es eficiente para un problema específico si presenta el error estándar más
+pequeño de todos los estimadores insesgados posibles de calcular para dicho problema.
+Por ejemplo, se selecciona una muestra de tamaño n, y lo que se desea saber es si la media
+aritmética o la mediana es el mejor estadístico para estimar la media poblacional. Para ello se
+calcula la desviación estándar (es un estimador del error estándar) de la media de la muestra, cuyo
+resultado es 1.09; posteriormente, se calcula la desviación estándar de la mediana de la muestra
+(también es un estimador del error estándar), cuyo resultado es 1.35. Entonces se concluiría que
+la media aritmética de la muestra es un estimador más eficiente de la media poblacional, ya que su
+error estándar es menor.
+Consistencia. Un estadístico (por ejemplo, la media aritmética) es un estimador que consiste de un
+parámetro de la población (la media aritmética poblacional) si al aumentar el tamaño de la muestra (n S N) se tiene mucha certeza de que el valor del estadístico se aproxima mucho más al valor
+del parámetro poblacional (media aritmética muestral > media aritmética poblacional).

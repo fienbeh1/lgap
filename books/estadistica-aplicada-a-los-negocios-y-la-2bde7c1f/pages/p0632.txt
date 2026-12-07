@@ -1,0 +1,63 @@
+16.2 Componentes de una serie de tiempo
+VARIACIÓN CÍCLICA Aumento y reducción de una serie de tiempo durante periodos mayores
+de un año.
+En la tabla 16-1 se presentan las unidades anuales de baterías que vendió National
+Battery Retailers, Inc., desde 1991 hasta 2010. Se resalta el ciclo natural del negocio. Los
+periodos son de recuperación, seguidos por prosperidad, luego recesión y, por último, el ciclo
+desciende con depresión.
+Baterías vendidas (miles)
+Recesión
+Prosperidad
+Tendencia secular
+de largo plazo
+Recuperación
+Depresión
+Año
+GRÁFICA 16-1 Baterías que vendió National Battery Retailers, Inc., de 1991 a 2010
+Variación estacional
+El tercer componente de una serie de tiempo es la variación estacional. Muchas series
+de ventas, de producción y de otro tipo fluctúan de acuerdo con las temporadas. La unidad de
+tiempo se reporta por trimestre o por mes.
+Estadística en acción
+VARIACIÓN ESTACIONAL Patrones de cambio en una serie de tiempo en un año. Estos patrones
+tienden a repetirse cada año.
+Casi todos los negocios suelen tener patrones estacionales recurrentes. Por ejemplo, la
+ropa para caballeros y niños tiene ventas muy elevadas justo antes de Navidad, y relativamente bajas después de esa celebración y durante el verano. Las ventas de juguetes son otro
+ejemplo con un patrón estacional extremo. Más de la mitad de los negocios del año se realizan, en general, en noviembre y diciembre. El negocio de jardinería es estacional en los estados del noreste y del centro-norte de Estados Unidos. Muchos negocios tratan de equilibrar
+los efectos estacionales y se dedican a otras actividades de compensación estacional. En el
+noreste de Estados Unidos es posible ver al encargado de un negocio de jardinería con un quitanieve al frente del camión, en un intento por obtener algún ingreso durante la temporada de
+invierno. Con frecuencia, en las cercanías de los centros de esquí de todo el país hay campos
+de golf. Los propietarios de los albergues tratan de rentarlos a esquiadores en el invierno y a
+golfistas en el verano. Éste es un método eficaz para repartir los gastos fijos en todo el año,
+en lugar de distribuirlos sólo en algunos meses.
+En la gráfica 16-2 aparecen las ventas trimestrales, en millones de dólares, de Hercher
+Sporting Goods, Inc. Dicha compañía de artículos deportivos del área de Chicago se especializa en la venta de equipo de béisbol y softbol a preparatorias, universidades y ligas juveniles.
+También tiene varias tiendas de descuento en algunos de los centros comerciales más grandes. Para su negocio existe un patrón estacional distintivo. La mayoría de sus ventas son en el
+primero y segundo trimestres del año, cuando las escuelas y organizaciones compran equipo
+Los profesionales en estadística, economistas y ejecutivos de negocios
+constantemente tratan de
+encontrar variables que
+les permitan proyectar la
+economía del país. La
+producción de petróleo
+crudo, el precio del oro
+en los mercados mundiales y el Promedio Dow
+Jones, así como muchos
+índices que publica el
+gobierno, son variables
+que han tenido cierto
+éxito. También se han
+probado variables como
+la longitud de los trajes y
+el ganador del Súper
+Tazón. La variable que
+en general parece más
+exitosa es el precio del
+metal de desecho. ¿Por
+qué? El metal de desecho
+es el inicio de la cadena
+de manufactura. Cuando
+aumenta su demanda, es
+un indicador de que la
+manufactura también lo
+hará.

@@ -1,0 +1,55 @@
+138 Parte Dos Planeación
+RESUMEN
+6.1  EL PROCESO DE TOMA DE DECISIONES
+•
+Defina qué es decisión.
+•
+Describa las ocho etapas del proceso de toma de decisiones.
+Una decisión es una elección. El proceso de toma de decisiones consiste en ocho etapas: (1) identificación del problema, (2) identificación de los criterios de decisión, (3) ponderación de criterios, (4) desarrollo de alternativas, (5) análisis de alternativas, (6) selección de una alternativa, (7) implementación de la
+alternativa y (8) evaluación de la efectividad de la decisión.
+6.2  CÓMO TOMAN DECISIONES LOS GERENTES
+•
+Analice las suposiciones de la toma de decisiones racional.
+•
+Describa los conceptos de racionalidad limitada, satisfacer e intensificación del compromiso.
+•
+Explique la toma de decisiones intuitiva.
+Los supuestos de racionalidad son los siguientes: el problema es evidente e inequívoco; se logrará un solo
+objetivo bien definido; todas las alternativas y consecuencias son conocidas; y la elección final maximizará
+los resultados. La racionalidad limitada dice que los gerentes toman decisiones racionales pero limitadas
+por su capacidad de procesar información. Los tomadores de decisiones intentan satisfacer cuando aceptan soluciones que son suficientemente buenas. La intensificación del compromiso es cuando los gerentes
+aumentan su compromiso con una decisión, incluso cuando es evidente que pudo ser una mala decisión.
+La toma de decisiones intuitiva es decidir con base en experiencia, sensaciones y opiniones acumuladas.
+6.3  TIPOS DE DECISIONES Y CONDICIONES PARA LA TOMA DE
+•
+Explique los dos tipos de problemas y decisiones.
+•
+Compare las tres condiciones de toma de decisiones.
+•
+Describa los métodos de decisión maximax, maximin y minimax.
+Las decisiones programadas son decisiones repetitivas que pueden manejarse mediante un método de
+rutina y se utilizan cuando el problema por resolver es sencillo, conocido y fácilmente definido (estructurado). Las decisiones no programadas son decisiones únicas que requieren una solución a la medida y
+se utilizan cuando los problemas son nuevos o inusuales (no estructurados) y cuando la información de
+los problemas es ambigua o incompleta. La certidumbre es una situación en la que un gerente puede
+tomar decisiones precisas, debido a que todos los resultados son conocidos. El riesgo es una situación
+en la que un gerente puede estimar la probabilidad de ciertos resultados. La incertidumbre es una situación en la que un gerente no tiene certeza sobre los resultados e incluso no puede hacer estimaciones
+probabilísticas razonables. Cuando los tomadores de decisiones enfrentan incertidumbre, su orientación
+psicológica determina si elegirán una opción maximax (maximizar el rendimiento al máximo posible), una
+opción maximin (maximizar el rendimiento mínimo posible) o una opción minimax (reducir al mínimo los
+“resultados inevitables”; la cantidad de dinero que pudo obtenerse si se hubiera tomado otra decisión).
+6.4  ESTILOS DE TOMA DE DECISIONES
+•
+Describa dos estilos de toma de decisiones.
+•
+Analice los 12 prejuicios en la toma de decisiones.
+•
+Explique el modelo gerencial de toma de decisiones.
+El estilo de pensamiento de una persona refleja dos cosas: la fuente de información que la persona
+tiende a utilizar (externa o interna) y cómo procesa dicha información (lineal o no lineal). Estas cuatro
+dimensiones se dividieron en dos estilos. El estilo de pensamiento lineal se caracteriza por la preferencia
+de una persona por utilizar información externa y procesarla a través del pensamiento racional y lógico.
+El estilo de pensamiento no lineal se caracteriza por una preferencia por fuentes internas y por procesar
+la información con intuición, sensaciones y corazonadas. Los 12 errores y prejuicios comunes en la toma
+de decisiones son el exceso de confianza, satisfacción inmediata, efecto ancla, percepción selectiva,
+confirmación, contextualización, disponibilidad, representación, casualidad, gastos realizados, prejuicios
+egoístas, y retrospectiva. El modelo gerencial de toma de decisiones explica cómo se utiliza el proceso

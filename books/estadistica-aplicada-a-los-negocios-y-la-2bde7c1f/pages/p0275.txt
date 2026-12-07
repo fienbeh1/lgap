@@ -1,0 +1,60 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+En seguida, resolvemos la ecuación para x. Por lo tanto, restamos 1 de ambos lados de la
+ecuación y multiplicamos por –1 para simplificar los signos. El resultado es:
+4 000 (x)
+.95
+e
+El siguiente paso es tomar el logaritmo natural de ambos lados y lo resolvemos para x:
+ln (.95 )
+4 000
+x
+(.051293294)
+4 000
+x
+x
+205.17
+En este caso, x  205.17. De esta forma, Compton puede establecer el periodo de garantía en
+205 horas, y esperar que alrededor de 5% de las fuentes de poder será devuelto.
+Autoevaluación 7-8
+El tiempo entre la llegada de ambulancias a la sala de urgencias del Methodist Hospital sigue una
+distribución exponencial, con una media de 10 minutos.
+a)
+¿Cuál es la probabilidad de que la próxima ambulancia llegue en 15 minutos o menos?
+b)
+¿Cuál es la probabilidad de que la próxima ambulancia llegue en más de 25 minutos?
+c)
+¿Cuál es la probabilidad de que la próxima ambulancia llegue en más de 15 minutos, pero menos
+de 25?
+d)
+Encuentre el 80o. percentil para el tiempo entre las llegadas de las ambulancias. (Esto significa
+que sólo un 20% de las corridas son más largas que este lapso.)
+Ejercicios
+37. Los tiempos de espera para recibir la comida después de hacer el pedido en la tienda Subway
+local siguen una distribución exponencial con una media de 60 segundos. Calcule la probabilidad
+de que un cliente espere:
+a) Menos de 30 segundos.
+b) Más de 120 segundos.
+c) Entre 45 y 75 segundos.
+d ) ¿Cincuenta por ciento de los clientes espera menos de cuántos segundos? ¿Cuál es la mediana?
+38. El tiempo de vida de los televisores de plasma y LCD sigue una distribución exponencial con una
+media de 100 000 horas. Calcule la probabilidad de que un televisor:
+a) Falle en menos de 10 000 horas.
+b) Dure más de 120 000 horas.
+c) Falle entre 60 000 y 100 000 horas de uso.
+d ) Encuentre el 90o. percentil. ¿Diez por ciento de los televisores duran más de cuánto tiempo?
+39. La encuesta realizada por The Bureau of Labor Statitics’ American Time mostró que el tiempo que
+se pasa en Estados Unidos utilizando una computadora para entretenimiento varía mucho según
+la edad. Los individuos de 75 años en adelante promediaron 0.3 horas (18 minutos) por día. Los
+de 15 a 19 años pasaban 1.0 hora al día. Si estos tiempos siguen una distribución exponencial,
+encuentre la proporción de cada grupo que pasa:
+a) Menos de 15 minutos al día usando la computadora para entretenimiento.
+b) Más de dos horas.
+c) Entre 30 y 90 minutos.
+d ) Encuentre el 20o. percentil. ¿Ochenta por ciento pasan más de cuánto tiempo?
+40. El costo por artículo en el supermercado sigue una distribución exponencial. Hay muchos artículos baratos y pocos que son relativamente caros. El costo medio por artículo es de $3.50. ¿Cuál
+es el porcentaje de artículos que cuestan:
+a) menos de $1?
+b) más de $4?
+c) entre $2 y $3?
+d ) Encuentre el 40o. percentil. ¿Sesenta por ciento de los artículos del supermercado cuestan
+más de cuánto?

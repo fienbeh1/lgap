@@ -1,0 +1,84 @@
+Inferencia estadística para muestras grandes
+donde x representa el número de éxitos y n el número total de pruebas en el experimento. Como
+con ello se establece el mejor estimador, esto indica que ˆp se trata de un estimador insesgado con
+varianza mínima.
+La media y la desviación estándar de la distribución muestral de ˆp pueden calcularse con:
+s 5
+( ˆ)
+, donde
+(1
+)
+ˆ
+E p
+p y
+pq
+n
+q
+p
+p
+Con base en ello, el intervalo de confianza de x % (90, 95 o 99%) se obtiene, cuando el tamaño de
+la muestra es grande, con:
+⎦⎥
+p
+Z
+pq
+ˆ
+(
+)
+ˆ ˆ
+⎡
+⎤
+n
+(7.13)
+⎣⎢
+Para poder establecer el intervalo de confianza con la ecuación (7.13) deberá tenerse una muestra
+lo suficientemente grande, de tal manera que la distribución de muestreo de ˆp sea una normal o se
+aproxime mucho a una normal.
+Una muestra aleatoria de 100 proveedores de la cadena de tiendas Wall Mark planea aumentar
+sus ventas el año que entra. Cincuenta y siete de ellos ya han manifestado su interés por este aumento a la gerencia. Por un lado, esta desea estimar la proporción de proveedores que quieren
+incrementar sus ventas, y por otro, establecer un intervalo de confianza de 95% para la población
+que forma el total de los proveedores de la cadena de supermercados y que esperan aumentar sus
+ventas el próximo año.
+EJEMPLO 21
+Solución
+La estimación de la proporción de proveedores que incrementarán sus ventas el año próximo será:
+ˆ
+0.57
+p
+x
+n
+es decir, se espera que 57% de sus proveedores aumente sus ventas.
+Por otro lado, el intervalo de confianza de 95% para ˆp será:
+⎦⎥
+p
+Z
+pq
+ˆ
+(
+)
+ˆ ˆ
+⎡
+⎤
+n
+, y al sustituir, se tiene:
+⎣⎢
+⎡
+⎤
+⎦⎥
+0.57
+(1.96)
+(0.57)(0.43)
+0.57
+(1.96)(0.0495)
+0.57
+(0.097)
+⎣⎢
+0.473 d 0.57 S 0.667
+0.473 # p # 0.667
+Es decir, la gerencia puede estar 95% segura de que la verdadera proporción de los proveedores
+que incrementarán sus ventas el año siguiente estará entre 47.3% (0.473) y 66.7% (0.667).
+El contador de un laboratorio agroquímico que se encuentra en las afueras de la ciudad Campeche desea estimar la proporción de trabajadores que no están de acuerdo con los $255 otorgados
+al mes por el laboratorio como ayuda de transporte. El contador decide seleccionar una muestra
+aleatoria de 150 trabajadores para conocer el gasto promedio de transporte y también quienes
+están en desacuerdo con la cantidad otorgada, el estudio indica que 67 trabajadores no están de
+EJEMPLO 22

@@ -1,0 +1,152 @@
+Para calcular el precio de mercado del bono en la fecha de compra se determinan,
+en primer lugar, los precios de mercado en las fechas de pago de cupón inmediatamente antes y después de la fecha de compra, utilizando la ecuación (10.1). Luego, se
+lleva a cabo una interpolación lineal entre estos dos valores para obtener el precio del
+bono en la fecha de compra.
+Sea PM0 el precio de mercado del bono en la fecha de cupón que se encuentra inmediatamente antes de la fecha de compra; esto es, el 11 de marzo del 2015, y sea PM1
+el precio de mercado en la fecha de cupón que se encuentra inmediatamente después
+de la fecha de compra, es decir el 11 de septiembre del 2015.
+−
+⎤
+⎡
+0.15
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+PM
+1000 1
+0.15
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+$931.36
+=
+0.15
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+−
+⎡
+⎤
+0.15
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+PM
+1000 1
+0.15
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+$936.21
+=
+0.15
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+El precio de mercado del bono en la fecha de compra se calcula suponiendo que
+éste aumenta en forma lineal entre las dos fechas, lo cual no es cierto, ya que el crecimiento en el precio es realmente exponencial debido a que la tasa de rendimiento es
+capitalizable. Por lo tanto, al suponer que el crecimiento es lineal, se lleva a cabo una
+interpolación lineal entre los dos precios. Para esto, se calcula la pendiente de la línea
+recta, la cual representa el aumento de precio por cada día:
+PM
+PM
+t
+t
+m
+PM
+936.21
+931.36
+0.02636
+Δ
+=
+=
+−
+−
+=
+−
+=
+pesos/día
+Δ
+t
+donde m representa la pendiente de la recta, 
+PM significa el incremento en el precio
+de mercado y 
+t es el incremento de tiempo.
+Como el bono se vendió 126 días después del 11 de marzo, el precio de mercado
+aumenta en
+Interpolar es calcular el
+valor aproximado de una
+magnitud que se encuentra
+entre dos valores conocidos.
+El método más utilizado
+para interpolar es el lineal,
+debido a su sencillez. Para
+ampliar este tema, vea la
+página de Internet http://
+luda.azc.uam.mx/curso2/
+tema2/interpol.html de la
+Universidad Autónoma Metropolitana.
+(0.02636pesos/día)(126días)
+$3.32
+Entonces, el precio de mercado del bono el 15 de julio del 2015 es:
+=
++
+=
++
+=
+PM
+PM
+3.32
+931.36
+3.32
+$934.68
+El precio anterior es el precio limpio, ya que no incluye la parte proporcional de
+los intereses del cupón que vence el 11 de septiembre del 2015 y que pertenecen al
+vendedor del bono.
+Este método de cálculo supone que el precio del bono crece linealmente desde un
+valor de $931.36 hasta un valor de $936.21, en un período de 184 días.
+■
+Ejemplo 10.13
+Obtenga el precio neto o precio sucio del bono del ejemplo anterior.
+Solución
+Ya se mencionó que el precio de mercado no incluye el interés acumulado del cupón
+que vence el 11 de septiembre del 2015. Los intereses de este cupón pertenecen en
+Bonos y obligaciones

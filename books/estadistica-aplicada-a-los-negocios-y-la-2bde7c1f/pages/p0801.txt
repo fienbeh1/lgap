@@ -1,0 +1,228 @@
+Apéndice
+A
+Salario promedio por jugador,
+$ 512,930
+578,930
+891,188
+1,084,408
+1,120,254
+1,188,679
+1,071,029
+1,176,967
+1,383,578
+1,441,406
+1,720,050
+1,988,034
+2,264,403
+2,383,235
+2,555,476
+2,486,609
+2,632,655
+2,866,544
+2,944,556
+3,154,845
+3,240,000
+Xy
+Año,
+S
+1.8
+Errores,
+9L
+Xo
+17.3
+1.5
+ERA,
+5.15
+4.35
+4.14
+5.06
+4.29
+4.83
+4.45
+4.50
+4.26
+4.26
+3.87
+4.33
+4.38
+4.47
+4.42
+3.57
+3.84
+4.18
+4.22
+4.29
+4.54
+3.41
+4.83
+4.45
+4.16
+4.59
+4.37
+3.55
+3.66
+5.00
+BA
+X
+0.268
+0.270
+0.258
+0.264
+0.260
+0.259
+0.285
+0.274
+0.283
+0.262
+0.258
+0.263
+0.260
+0.266
+0.253
+0.263
+0.255
+0.247
+0.261
+0.268
+0.260
+0.270
+0.263
+0.270
+0.258
+0.252
+0.242
+0.257
+0.263
+0.258
+Asistencia,
+1.91
+3.06
+2.28
+1.77
+2.57
+1.80
+3.24
+2.42
+3.72
+1.41
+2.20
+1.87
+2.16
+1.88
+2.13
+2.37
+3.17
+1.75
+2.67
+1.46
+2.52
+3.76
+3.04
+3.15
+3.60
+1.58
+1.92
+2.86
+3.34
+1.82
+Victorias,
+X6
+OL
+OL
+j
+Salario,
+67.1
+121.8
+96.1
+81.6
+115.1
+70.5
+113.7
+65.3
+201.5
+62.3
+98.9
+63.3
+68.2
+80.5
+73.5
+96.7
+134.8
+73.6
+75.2
+36.8
+103.0
+100.4
+80.2
+149.4
+113.0
+48.7
+43.7
+82.6
+77.6
+60.3
+Construcción, Tamaño,
+48,876
+39,928
+40,615
+43,345
+41,782
+40,793
+45,050
+40,000
+52,325
+34,077
+47,116
+36,048
+49,115
+50,516
+49,033
+50,091
+41,118
+42,059
+50,445
+36,331
+40,950
+56,000
+42,200
+45,000
+43,647
+38,496
+42,445
+41,503
+49,660
+41,888
+X
+Liga,
+Arizona Diamondbacks
+Equipo,
+Baltimore Orioles
+Boston Red Sox
+Chicago White Sox
+Cleveland Indians
+Detroit Tigers
+Kansas City Royals
+Los Angeles Angels
+Minnesota Twins
+New York Yankees
+Oakland Athletics
+Seattle Mariners
+Tampa Bay Rays
+Texas Rangers
+Toronto Blue Jays
+Atlanta Braves
+Chicago Cubs
+Cincinnati Reds
+Colorado Rockies
+Florida Marlins
+Houston Astros
+Lose Dg gers
+Milwaukee Brewers
+New York Mets
+Philadelphia Phillies
+Pittsburgh Pirates
+San Diego Padres
+San Francisco Giants
+St. Louis Cardinals
+Washington Nationals
+X

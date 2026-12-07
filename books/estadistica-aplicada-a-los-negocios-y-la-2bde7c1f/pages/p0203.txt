@@ -1,0 +1,45 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Ejercicios del capítulo
+47. El departamento de investigación de mercados de Pepsico planea realizar una encuesta entre adolescentes sobre un refresco recién creado. A cada uno de ellos se le va a pedir que lo comparen
+con su refresco favorito.
+a) ¿En qué consiste el experimento?
+b) ¿Cuál es uno de los eventos posibles?
+48. El número de veces que ocurrió un evento en el pasado se divide entre el número de veces que
+ocurre. ¿Cómo se llama este enfoque de la probabilidad?
+49. La probabilidad de que la causa y la cura de todo tipo de cáncer se descubran antes del año 2020
+es de 0.20. ¿Qué enfoque de la probabilidad ilustra este enunciado?
+50. Berdine’s Chicken Factory posee varias tiendas en el área del Hilton Head, Carolina del Sur. Al
+entrevistar a los candidatos para el puesto de mesero, al propietario le gustaría incluir información
+referente a la propina que un mesero espera ganar por cuenta (o nota). Un estudio de 500 cuentas recientes indicó que el mesero ganaba las siguientes propinas por turno de 8 horas.
+Propina
+Número
+$0 a $ 20
+20 a
+50 a
+100 a 200
+200 o más
+Total
+a) ¿Cuál es la probabilidad de que una propina sea de $200 o más?
+b) Las categorías $0 a $20, $20 a $50, etc., ¿se consideran mutuamente excluyentes?
+c) Si las probabilidades relacionadas con cada resultado se sumaran, ¿cuál sería el total?
+d ) ¿Cuál es la probabilidad de que una propina sea de $50?
+e) ¿De que una propina sea inferior a $200?
+51. Ganar en todas las carreras “Triple Corona” se considera la mayor hazaña de un caballo de carreras de pedigrí. Después de un exitoso Derby de Kentucky, Big Brown es favorito 1 a 2 para ganar
+las Apuestas de Preakness.
+a) Si Big Brown es favorito 1 a 2 para ganar las Apuestas de Belmont también, ¿cuál es la probabilidad de que gane la Triple Corona?
+b) ¿Cuáles tendrían que ser sus oportunidades para las Apuestas de Preakness para que sea una
+“apuesta segura” para ganar la Triple Corona?
+52. La primera carta de una baraja de 52 cartas es un rey.
+a) Si lo regresa a la baraja, ¿cuál es la probabilidad de sacar un rey en la segunda selección?
+b) Si no lo regresa a la baraja, ¿cuál es la probabilidad de sacar un rey en la segunda selección?
+c) ¿Cuál es la probabilidad de seleccionar un rey en la primera carta que se toma de la baraja y
+otro rey en la segunda (suponiendo que el primer rey no fue reemplazado?
+53. Armco, un fabricante de sistemas de semáforos, descubrió que, en las pruebas de vida acelerada, 95% de los sistemas recién desarrollados duraban 3 años antes de descomponerse al cambiar de señal.
+a) Si una ciudad comprara cuatro de estos sistemas, ¿cuál es la probabilidad de que los cuatro
+sistemas funcionen adecuadamente durante 3 años por lo menos?
+b) ¿Qué regla de la probabilidad se ejemplifica en este caso?
+c) Representando los cuatro sistemas con letras, escriba una ecuación para demostrar cómo llegó
+a la respuesta a).
+54. Observe el siguiente dibujo.
+B
+B

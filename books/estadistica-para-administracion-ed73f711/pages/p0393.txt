@@ -1,0 +1,7 @@
+Solución del modelo de regresión lineal con SPSS
+F Figura 9.19 Variables del modelo.
+En el menú Analizar, seleccione la opción Regresión S Lineales (figura 9.20).
+F Figura 9.20 Análisis de regresión lineal.sav [Conjunto_de_datos0]-IBM SPSS Statistics
+Editor de datos.
+En la ventana de regresión lineal defina la variable dependiente (Derrama) e independiente
+(Inversión), así como el método de cálculo (mínimos cuadrados [Enter]), como se muestra en la figura 9.21.

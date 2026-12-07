@@ -1,0 +1,66 @@
+5.5 Tablas de contingencias
+El siguiente ejemplo muestra la forma en que las reglas de adición y multiplicación se
+emplean en tablas de contingencias.
+OA7 Calcular probabilidades por medio de una tabla
+de contingencias.
+Ejemplo
+Se entrevistó a una muestra de ejecutivos respecto de su lealtad a la compañía. Una de las
+preguntas fue: Si otra compañía le hace una oferta igual o le ofrece un puesto un poco mejor
+del que tiene ahora, ¿permanecería con la compañía o aceptaría el otro puesto? A partir de las
+respuestas de los 200 ejecutivos que participaron en la encuesta se hizo una clasificación cruzada según el tiempo de servicio en la compañía.
+TABLA 5-1 Lealtad de los ejecutivos y tiempo de servicio a la compañía
+Tiempo de servicio
+Menos de
+1 a 5
+6 a 10
+Más de
+1 año,
+años,
+años,
+10 años,
+Lealtad
+B1
+B2
+B3
+B4
+Total
+Permanecería, A1
+No permanecería, A2
+¿Cuál es la probabilidad de seleccionar al azar a un ejecutivo leal a la compañía —que permanecería en ella— y cuál de ellos tiene más de 10 años de servicio?
+Solución
+Note que los dos eventos ocurren al mismo tiempo: el ejecutivo permanecería en la compañía
+y tiene más de 10 años de servicio.
+1.
+El evento A1 ocurre si un ejecutivo elegido de forma aleatoria permanece en la compañía
+a pesar de que otra empresa le haga una oferta igual o mejor. Para determinar la probabilidad de que el evento A1 suceda, consulte la tabla 5-1. Note que hay 120 ejecutivos, de
+los 200 de la encuesta, que permanecerían en la compañía, de modo que P(A1)  120/200,
+o 0.60.
+2.
+El evento B4 sucede si un ejecutivo elegido al azar tiene más de 10 años de servicio en la
+compañía. Por consiguiente, P(B4ƒA1) es la probabilidad condicional de que un ejecutivo
+con más de 10 años de servicio permanezca en la compañía a pesar de que otra firma le
+haga una oferta igual o mejor. Respecto de la tabla de contingencias, tabla 5-1, 75 de los
+120 ejecutivos que permanecerían tienen más de 10 años de servicio, así que P(B4ƒA1) 
+75/120.
+Para despejar la probabilidad de elegir al azar un ejecutivo que permanezca en la compañía y
+que tenga más de 10 años de servicio, usando la regla general de la multiplicación, incluida en
+la fórmula (5-6), se obtiene:
+200b a 75
+120b
+9 000
+24 000
+.375
+P(A1 y B4)
+P(A1)P(B4 ƒ A1)
+a120
+Para determinar la probabilidad de elegir un ejecutivo que permanezca o que tenga menos de
+1 año de experiencia, aplique la regla general de la adición, la fórmula (5-4).
+1.
+El evento A1 se refiere a los ejecutivos que permanecerían en la compañía. De este modo,
+P(A1)  120/200  .60.
+2.
+El evento B1 se refiere a los ejecutivos que han laborado en la compañía menos de 1 año.
+La probabilidad de que ocurra B1 es P(B1)  35/200  .175.
+3.
+Los eventos A1 y B1 no son mutuamente excluyentes. Es decir que un ejecutivo puede
+querer permanecer en la compañía y tener menos de 1 año de experiencia.

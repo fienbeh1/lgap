@@ -1,0 +1,66 @@
+11.4 Comparación de medias poblacionales con desviaciones estándares desconocidas
+el primer caso se deseaba comparar dos medias muestrales de poblaciones independientes
+para determinar si provenían de las mismas poblaciones o de poblaciones iguales. En ese
+caso se supuso que la población seguía la distribución de probabilidad normal y que se conocía la desviación estándar de la población. En muchos casos, de hecho en la mayoría, no se
+conoce la desviación estándar de la población. Este problema se soluciona, igual que en el
+caso de una muestra en el capítulo anterior, al sustituir la desviación estándar de la muestra
+(s) por la desviación estándar de la población (). Vea la fórmula (10-2) en la página 348.
+Desviaciones estándares poblacionales iguales
+En esta sección se describe otro método para comparar las medias muestrales de dos poblaciones independientes y determinar si las poblaciones muestreadas pueden tener, de forma
+razonable, la misma media. Dicho método no requiere que se conozcan las desviaciones
+estándares de las poblaciones. Esto proporciona más flexibilidad cuando se investiga la diferencia entre las medias de las muestras. Hay dos diferencias importantes entre esta prueba y
+la descrita antes en este capítulo.
+1.
+Las poblaciones muestreadas tienen desviaciones estándares iguales pero desconocidas.
+Debido a esta suposición, las desviaciones estándares de las muestras se combinan, o
+“agrupan”.
+2.
+Se utiliza la distribución t como el estadístico de prueba.
+La fórmula para determinar el valor del estadístico de prueba t es similar a la fórmula (11-2),
+pero es necesario un cálculo adicional. Las dos desviaciones estándares de las muestras se
+agrupan para formar una sola estimación de la desviación estándar desconocida de la población. En esencia, se calcula una media ponderada de las dos desviaciones estándares de las
+dos muestras y se emplea este valor como una estimación de la desviación estándar desconocida de la población. Las ponderaciones son los grados de libertad que proporciona cada
+muestra. ¿Por qué es necesario agrupar las desviaciones estándares de las muestras? Como
+supuso que las dos poblaciones tienen desviaciones estándares iguales, la mejor estimación
+posible de ese valor es combinar o agrupar toda la información de las muestras que se tenga
+acerca del valor de la desviación estándar de la población.
+OA3 Ejecutar una prueba de
+hipótesis de que dos medias
+poblacionales independientes
+son iguales, bajo el supuesto
+de desviaciones estándares
+poblacionales iguales pero
+desconocidas.
+La fórmula siguiente se emplea para agrupar las desviaciones estándares de las muestras.
+Observe que participan dos factores: el número de observaciones en cada muestra y las propias desviaciones estándares de las muestras.
+(11-5)
+p  (n1  1)s2
+1  (n2  1)s2
+n1  n2  2
+s2
+donde:
+es la varianza (desviación estándar elevada al cuadrado) de la primera muestra.
+s2
+s2
+es la varianza de la segunda muestra.
+El valor de t se calcula a partir de la ecuación siguiente.
+MUESTRAS  DESCONOCIDAS
+(11-6)
+Bs2
+t 
+X1  X2
+pa 1
+b
+ 1
+n1
+n2
+donde :
+X1
+es la media de la primera muestra.
+X2
+es la media de la segunda muestra.
+n1 es el número de observaciones en la primera muestra.
+n2 es el número de observaciones en la segunda muestra.
+es la estimación conjunta de la varianza de la población.
+s2
+p

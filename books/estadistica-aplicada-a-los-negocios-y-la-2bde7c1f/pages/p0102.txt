@@ -1,0 +1,27 @@
+3.12 Medidas de dispersión
+Ejemplo
+La siguiente tabla muestra el número de capuchinos
+que se vendieron en el local de Starbucks de los aeropuertos de Orange County y de Ontario, California,
+entre las 4 y las 5 de la tarde, de una muestra de 5 días
+el mes pasado.
+Aeropuertos de California
+Determine la media, la mediana, el rango y la desviación
+media de cada local. Compare las similitudes y diferencias.
+Solución
+La media, la mediana y el rango de cada aeropuerto se reportan a continuación como parte de
+una hoja de cálculo de Excel.
+Aeropuertos de California
+Media
+Mediana
+Rango
+Observe que las tres medidas son exactamente iguales. ¿Indica esto que no hay diferencias
+entre ambos grupos de datos? Calculando las desviaciones medias, se obtiene un panorama
+más claro. Primero, Orange County:
+Cálculo de la desviación media: Orange County
+Vendidos
+Cada valor – Media
+Desviación absoluta
+DM
+@ X
+X @
+n

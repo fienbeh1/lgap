@@ -1,0 +1,19 @@
+R$
+Revenue Streams
+}
+The Revenue Streams Building Block represents
+the cash a company generates from each Customer
+Segment (costs must be subtracted from revenues to
+create earnings)
+If customers comprise the heart of a business model, Revenue
+Streams are its arteries. A company must ask itself, For what value
+is each Customer Segment truly willing to pay? Successfully
+answering that question allows the firm to generate one or more
+Revenue Streams from each Customer Segment. Each Revenue
+Stream may have diΩerent pricing mechanisms, such as fixed list
+prices, bargaining, auctioning, market dependent, volume dependent, or yield management.
+A business model can involve two diΩerent types of Revenue Streams:
+• Transaction revenues resulting from one-time customer payments
+• Recurring revenues resulting from ongoing payments to either
+deliver a Value Proposition to customers or provide post-purchase
+customer support

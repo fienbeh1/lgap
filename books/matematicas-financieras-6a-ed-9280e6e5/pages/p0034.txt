@@ -1,0 +1,129 @@
+Ejemplos:
+log (24.6)
+3 log
+24.6
+log
+log (100)
+5 log 100
+1/5
+En el segundo ejemplo, la raíz se transformó en un exponente fraccionario utilizando la siguiente ley de los radicales:
+a
+a
+m
+n
+m n
+/
+Ejemplo 1.19
+Utilice las leyes de los logaritmos para desarrollar las siguientes expresiones.
+a) log (7.83)(18.1)
+b)
+mn
+pq
+log10
+c)
+a
+log
+a
+Solución
+a)
+=
++
+log (7.83)(18.1)
+log 7.83
+log (18.1)
+Teorema 4
+
+
+log 7.83
+7log 18.1
+Teorema 6
+b)
+=
+−
+mn
+pq
+mn
+pq
+log
+log
+log
+Teorema 5
+
++
+−
++
+m
+n
+p
+q
+log
+log
+(log
+log
+)
+Teorema 4
+
++
+−
+−
+m
+n
+p
+q
+log
+log
+log
+log
+Teorema 4
+c)
+=
+=
++
+a
+a
+log
+log (510) a
+log (510)
+log
+a
+a
+a
+a
+
+
+a
+2 log 510
+4 log
+a
+a
+Teorema 6
+
+
+2 log 510
+a
+Teorema 3
+■
+Ejemplo 1.20
+Utilice las leyes de los logaritmos para escribir las siguientes expresiones como un
+solo logaritmo.
+a)
+
+log
+2 log
+b)
++
+−
++
+x
+y
+x
+log
+2.1log
+log (
+1)
+m
+m
+m
+Solución
+Se utilizan las leyes de los logaritmos leídas de derecha a izquierda.
+Preliminares

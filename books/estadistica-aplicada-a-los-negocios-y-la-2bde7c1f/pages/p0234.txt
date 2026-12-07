@@ -1,0 +1,108 @@
+6.7 Distribución de probabilidad de Poisson
+En otras palabras, en 74% de los vuelos no habrá maletas perdidas. La probabilidad de que
+se pierda exactamente una maleta es:
+P(1)  (0.3)1(e0.3)
+1!
+ 0.2222
+Por consiguiente, se espera que se pierda exactamente una maleta en 22% de los vuelos.
+Las probabilidades de Poisson también se pueden consultar en el apéndice B.5.
+Ejemplo
+De acuerdo con el ejemplo anterior, el número de maletas se rige por una distribución de
+Poisson con una media de 0.3. Consulte el apéndice B.5 para determinar la probabilidad
+de que ninguna maleta se pierda en un vuelo. ¿Cuál es la probabilidad de que se pierda exactamente una maleta en un vuelo? ¿En qué momento debe sospechar el supervisor de que en
+un vuelo se están perdiendo demasiadas maletas?
+Solución
+Parte del apéndice B.5 se reproduce en la tabla 6-6. Para determinar la probabilidad de que
+ninguna maleta se pierda, se localiza la columna con el encabezado “0.3” y se desciende por
+dicha columna hasta el renglón señalado con “0”. La probabilidad es de 0.7408. Ésta es la probabilidad de que no haya maletas perdidas. La probabilidad de que se pierda una maleta es
+0.2222, y está en el siguiente renglón de la tabla, en la misma columna. La probabilidad de que
+se pierdan dos maletas es de 0.0333, renglón inferior; en el caso de tres maletas perdidas, la
+probabilidad es de 0.0033; y en el de cuatro maletas perdidas es de 0.0003. Por consiguiente,
+un supervisor no debería sorprenderse de que se pierda una maleta, pero debería esperar ver
+con menos frecuencia más de una maleta perdida.
+TABLA 6-6 Tabla de Poisson para diversos valores de  (del apéndice B.5)
+
+x
+0.1
+0.2
+0.3
+0.4
+0.5
+0.6
+0.7
+0.8
+0.9
+0.9048
+0.8187
+0.7408
+0.6703
+0.6065
+0.5488
+0.4966
+0.4493
+0.4066
+0.0905
+0.1637
+0.2222
+0.2681
+0.3033
+0.3293
+0.3476
+0.3595
+0.3659
+0.0045
+0.0164
+0.0333
+0.0536
+0.0758
+0.0988
+0.1217
+0.1438
+0.1647
+0.0002
+0.0011
+0.0033
+0.0072
+0.0126
+0.0198
+0.0284
+0.0383
+0.0494
+0.0000
+0.0001
+0.0003
+0.0007
+0.0016
+0.0030
+0.0050
+0.0077
+0.0111
+0.0000
+0.0000
+0.0000
+0.0001
+0.0002
+0.0004
+0.0007
+0.0012
+0.0020
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0001
+0.0002
+0.0003
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+0.0000
+Estas probabilidades también se determinan con el sistema Minitab. Los comandos que
+se requieren se incluyen al final del capítulo.

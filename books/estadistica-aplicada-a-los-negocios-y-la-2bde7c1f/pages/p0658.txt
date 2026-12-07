@@ -1,0 +1,93 @@
+16.10 El estadístico de Durbin-Watson
+Banner Rocker Company fabrica y comercializa mecedoras. La compañía diseñó una mecedora especial para adultos mayores, que
+anuncia en la televisión. El mercado de la silla
+especial se encuentra en los estados de
+Carolina del Norte, Carolina del Sur, Florida y
+Arizona, donde viven muchos adultos mayores
+y jubilados. El presidente de Banner Rocker
+estudia la asociación entre sus gastos en publicidad (X) y el número de mecedoras vendidas
+en los últimos 20 meses (Y), para lo cual recopiló los siguientes datos. A él le gustaría elaborar un modelo para proyectar las ventas, con base en la cantidad que la empresa gastó en
+publicidad, pero le preocupa que, como reunió estos datos durante meses consecutivos,
+pueda tener problemas con la autocorrelación.
+Ejemplo
+Ventas
+Publicidad (en
+Ventas
+Publicidad (en
+Mes
+(en miles)
+millones de dólares)
+Mes
+(en miles)
+millones de dólares)
+$5.5
+$6.3
+5.5
+5.9
+5.3
+6.1
+5.5
+6.2
+5.4
+6.2
+5.3
+6.5
+5.5
+6.7
+5.7
+6.9
+5.9
+6.5
+6.2
+6.4
+Determine la ecuación de regresión. ¿Es la publicidad un buen factor de proyección de las ventas? Si el propietario aumentara la cantidad gastada en publicidad $1 000 000, ¿cuántas sillas
+adicionales esperaría vender? Investigue la posibilidad de autocorrelación.
+Solución
+El primer paso es determinar la ecuación de regresión.
+Análisis de regresión: mecedoras (miles) frente a publicidad
+(millones de dólares)
+La ecuación de regresión es
+Mecedoras (miles) 
+43.8 
+36.0 Publicidad (millones de dólares)
+Factor de
+predicción
+Coef
+SE Coef
+T
+P
+Constante
+43.80
+34.44
+1.27
+0.220
+Publicidad (millones
+de dólares)
+35.950
+5.746
+6.26
+0.000
+S 
+12.3474 R2
+
+68.5% R2
+(ajust) 
+66.8%
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Regresión
+5967.7
+5967.7
+39.14
+0.000
+Error residual
+2744.3
+152.5
+El coeficiente de determinación es 68.5%. Por lo tanto, hay una asociación positiva fuerte entre
+las variables. La conclusión es que, conforme aumenta la cantidad gastada en publicidad, se
+venderán más mecedoras. Por supuesto, esto es lo que se esperaba.

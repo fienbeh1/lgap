@@ -1,0 +1,64 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Como i no es un número entero, entonces P75 es el octavo término desde abajo; entonces: Q3 5
+P75 5 21.
+El rango intercuartílico es:
+Q3 2 Q15 21 2 15 5 6
+El 50% de tiempo medio de entrega de pedidos tiene un rango de 18 minutos.
+2. ¿Cuál es el tiempo medio de la entrega de un pedido de tacos?
+El segundo cuartil coincide con el valor de la mediana:
+Me 5 Q2 5 18 min
+Mediana
+Valor
+Mínimo
+Valor
+Máximo
+Q3
+Q1
+F
+Figura 2.14 Gráfica de caja que muestra que el 50% central
+de las entregas se hacen entre 15 y 21 minutos,
+con un rango intercuartílico de 6 minutos.
+Esta medida adquiere mayor importancia cuando los datos se agrupan en una tabla de distribución de frecuencias. A continuación se muestra la fórmula de cálculo para estos casos.
+Los cuartiles se calculan con la siguiente fórmula:
+⎠⎟
+⎡
+⎤
+⎛
+⎝⎜⎞
+k
+n
+F
+(2.18)
+( ) 4
+Q
+L
+T
+⎢
+⎢
+⎢
+⎢
+⎥
+⎥
+⎥
+⎥
+k
+(
+)
+F
+k
+k
+k
+⎣
+⎦
+donde:
+k 5 1, 2, 3 el número de cuartil a calcular.
+Lk 5 límite real (exacto) inferior de la clase donde se ubica el cuartil k.
+n 5 número de datos.
+Fk 5 frecuencia acumulada de la clase que antecede a la clase del cuartil k.
+ƒk 5 frecuencia absoluta de la clase del cuartil k.
+T 5 tamaño del intervalo de la clase del cuartil k.
+La clase del cuartil k se determina de manera similar que en el caso de la mediana [(k) (n/4)].
+Con los datos del cuadro 2.15, acerca de ingresos extras a la semana de los trabajadores de una
+empresa manufacturera de Hermosillo, Sonora, se quiere conocer en dónde se ubica del primer
+cuartil.
+EJEMPLO 27

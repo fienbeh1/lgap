@@ -1,0 +1,35 @@
+38 Administración de proyectos
+1.4. Si el cambio es aceptado, se comunica y se realizan las actualizaciones correspondientes en los productos del trabajo.
+2. Controlar versiones.
+2.1. Defi nir un esquema de identifi cación de documentos del proyecto.
+2.2. Defi nir un esquema de identifi cación de versiones.
+2.3. Registrar y controlar versiones de documentos del proyecto.
+3. Trazar enlaces de requisitos con otros elementos. Elaborar las matrices de rastreo de
+requisitos (G9).
+4. Registrar y reportar el estado de los elementos de la confi guración.
+Salidas
+Reporte del análisis del impacto en cambio de requisitos.
+Documentos actualizados con los cambios y sus versiones.
+Matrices de rastreo.
+Matriz de estado de requisitos actualizada.
+•
+•
+•
+•
+2.2.4 Desarrollo de software de aplicación
+1. Especifi cación de requisitos
+2. Análisis y diseño
+3. Implementación
+4. Pruebas
+Tabla 2.4 Método de desarrollo de software del proceso unifi cado
+Los métodos empleados en proyectos de desarrollo de software han evolucionado constantemente. Entre los que más se han aplicado encontramos los métodos ad hoc; los centrados
+en datos popularizados por Warnier, Orr y Jackson; los de descomposición funcional y
+estructurados [DeMarco 78] [Gane y Sarson 79] [Ward y Mellor 85] [Yourdon 91], los
+métodos formales como Cleanroom [Mills 85], los orientados a objetos [Wirfs-Brock et
+al 90][Jacobson et al 99] y los métodos ágiles [Ambler y Jeffries 02] [Beck et al 91] [Larman
+04], así como una variada combinación de los anteriores.
+Hoy en día los más empleados son los métodos orientados a objetos. Éstos son aplicados en el marco de trabajos como el de Pressman [Pressman 06] o el del Proceso unifi cado [Jacobson et al 99]. En estos métodos, según los autores de referencia, el software
+se organiza como clases de objetos relacionados. Éstos pueden ser de diferente índole:
+abstracciones del dominio del problema (un alumno, una factura, un producto); objetos
+que encapsulan procedimientos para administrar otros objetos; interfaces con usuario o
+con dispositivos, etc. Cada clase de objetos contiene una implementación de sus datos y

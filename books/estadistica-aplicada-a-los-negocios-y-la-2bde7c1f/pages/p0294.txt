@@ -1,0 +1,72 @@
+8.2 Métodos de muestreo
+Excel. Los pasos en Excel se incluyen en la sección Comandos de software, al final del capítulo. El sistema Excel lleva a cabo el muestreo con reemplazo. Esto significa que tal vez el
+mismo día aparezca más de una vez en una muestra.
+Autoevaluación 8-1
+La siguiente lista incluye a los estudiantes que se matricularon en un curso de introducción a la
+estadística administrativa. Se eligen al azar tres estudiantes, a quienes se formulan varias preguntas
+relacionadas con el contenido del curso y el método de enseñanza.
+a)
+Se escriben a mano los números 00 a 45 en papeletas y se colocan en un recipiente. Los tres
+números seleccionados son 31, 7 y 25. ¿Qué estudiantes se van a incluir en la muestra?
+b)
+Ahora utilice la tabla de dígitos aleatorios, apéndice B.6, para seleccionar su propia muestra.
+c)
+¿Qué haría si localizara el número 59 en la tabla de números aleatorios?
+CSPM 264 01 BUSINESS & ECONOMIC STAT
+8:00 AM 9:40 AM MW ST 118 LIND D
+RANDOM
+CLASS
+NUMBER
+NAME
+RANK
+SO
+SO
+FR
+FR
+SO
+JR
+SO
+JR
+SO
+JR
+SR
+SR
+JR
+JR
+SO
+SO
+SO
+JR
+FR
+SO
+SO
+SO
+JR
+RANDOM
+CLASS
+NUMBER
+NAME
+RANK
+SO
+FR
+SO
+SO
+JR
+SO
+SO
+JR
+SO
+SR
+SO
+SO
+SR
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+SO
+JR

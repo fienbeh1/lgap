@@ -1,0 +1,21 @@
+19.7 Diagramas de control de atributos
+El límite de control inferior calculado sería 3.7  3(1.924)  2.07. Sin embargo, el número de
+palabras mal escritas no puede ser menor que 0, por lo que debe emplear 0 como límite inferior. El límite de control inferior es 0, y el superior, 9.47. Cuando se compara cada uno de los
+puntos de datos con el valor 9.47, resulta que todos son menores que el límite de control superior; el número de palabras mal escritas “está bajo control”. Por supuesto, el periódico hará un
+esfuerzo para eliminar todas las palabras mal escritas, pero las técnicas de los diagramas de
+control ofrecen un medio para dar seguimiento a los resultados diarios y determinar si hay un
+cambio. Por ejemplo, si se contrata una nueva correctora de pruebas, se puede comparar su
+trabajo con el de otros. Estos resultados se resumen en la gráfica 19-7, que es la captura de
+pantalla de Minitab.
+GRÁFICA 19-7 Diagrama de control c de las palabras mal escritas por edición del Oak Harbor
+Daily Telegraph
+Autoevaluación 19-3
+Auto-Lite Company fabrica baterías para automóviles. Al final de cada turno, el departamento de
+calidad selecciona una muestra de baterías para probarlas. El número de unidades defectuosas
+durante los últimos 12 turnos es 2, 1, 0, 2, 1, 1, 7, 1, 1, 2, 6 y 1. Elabore un diagrama de control del
+proceso y comente si está bajo control.
+Ejercicios
+9.
+El siguiente es un diagrama del porcentaje de defectos de un proceso de manufactura.
+Diagrama de defectos P
+Proporción

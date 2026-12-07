@@ -1,0 +1,18 @@
+Uso de Excel
+Para determinar la tasa efectiva correspondiente a una tasa nominal se utiliza la
+función INT.EFECTIVO.
+Ejemplo 1
+Calcule la tasa efectiva anual equivalente a la tasa nominal del 32.6% capitalizable
+cada mes.
+Solución
+Al seleccionar la función INT.EFECTIVO del cuadro de diálogo Insertar función, se
+muestra el cuadro de dialogo con los argumentos de la función, como se muestra en
+la figura 6.19.
+Figura 6.19
+Al introducir los datos, 32.6% y 12, la tasa efectiva, en forma decimal, se muestra
+en la parte inferior de los cuadros de datos: 0.379402498. Por lo tanto, la tasa efectiva
+es 37.9402498% anual. Véase la figura 6.20. Al hacer clic en Aceptar, el resultado se
+copiará en la celda activa.
+Figura 6.20
+Matemáticas financieras
+Matemáticas financieras

@@ -1,0 +1,137 @@
+Ejercicios del capítulo
+El objetivo de Speedy Swift consiste en entregar 99% de la mercancía en forma anticipada o a
+tiempo. Otro objetivo es jamás perder un paquete.
+Speedy recogió los siguientes datos del desempeño del mes pasado:
+A tiempo
+A tiempo
+Anticipada
+Tarde
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+Tarde
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+Tarde
+Anticipada
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+Tarde
+Tarde
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+Tarde
+Anticipada
+A tiempo
+Anticipada
+A tiempo
+Extraviada
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+Anticipada
+A tiempo
+A tiempo
+Tarde
+Anticipada
+Extraviada
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+Anticipada
+A tiempo
+Anticipada
+A tiempo
+Tarde
+A tiempo
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+Tarde
+A tiempo
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+A tiempo
+Anticipada
+Anticipada
+A tiempo
+A tiempo
+A tiempo
+a) ¿Qué escala se empleó para medir el desempeño del reparto? ¿Qué clase de variable es el desempeño del reparto?
+b) Construya una tabla de frecuencias que muestre el desempeño de reparto en el mes pasado.
+c) Construya una tabla de frecuencias relativas del desempeño de reparto en el mes pasado.
+d) Dibuje una gráfica de barras de la tabla de frecuencias del desempeño de reparto en el mes
+pasado.
+e) Construya una gráfica de pastel del desempeño del reparto a tiempo durante el mes pasado.
+f ) Analice los resúmenes de datos y redacte una evaluación del desempeño del reparto durante
+el mes pasado en relación con los objetivos de desempeño de Speedy. Elabore una recomendación general para realizar un análisis posterior.
+27. Un conjunto de datos incluye 83 observaciones. ¿Cuántas clases recomendaría para elaborar una
+distribución de frecuencias?
+28. Un conjunto de datos consta de 145 observaciones que van de 56 a 490. ¿Qué tamaño de intervalo de clase recomendaría?
+29. A continuación se muestra el número de minutos que emplea un grupo de ejecutivos para viajar
+en automóvil de su casa al trabajo.
+a) ¿Cuántas clases recomendaría?
+b) ¿Cuántos intervalos de clase sugeriría?
+c) ¿Qué intervalo de clase sugeriría como límite inferior de la primera clase?
+d) Organice los datos en una distribución de frecuencias.
+e) Comente la forma de la distribución de frecuencias.
+30. Los siguientes datos proporcionan las cantidades semanales que gasta en abarrotes una muestra
+de hogares.
+$271
+$363
+$159
+$ 76
+$227
+$337
+$295
+$319
+$250
+a) ¿Cuántas clases recomendaría?
+b) ¿Qué intervalo de clase sugeriría?
+c) ¿Cuál recomendaría como límite inferior de la primera clase?
+d) Organice los datos en una distribución de frecuencias.

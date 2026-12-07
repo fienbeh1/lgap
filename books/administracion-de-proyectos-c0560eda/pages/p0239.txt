@@ -1,0 +1,38 @@
+Planifi cación del proyecto 215
+recomienda utilizar una comunicación bidireccional, donde cada vez habrá que verifi car
+que lo entendido coincida con lo que se desea comunicar. Y, por otro lado, si hay varios
+involucrados, es necesario ser selectivos y defi nir una cantidad limitada de canales o vías
+de comunicación, por ejemplo, por medio de la defi nición de grupos de participantes con
+necesidades y características similares.
+Una vez hecho lo anterior y obtenido un documento con los requisitos de información
+y comunicación, habrá que considerar las tecnologías disponibles para que se puedan
+concretar. Por ejemplo, si en las organizaciones implicadas se cuenta con teléfono, correo
+electrónico, medios de comunicación visual o correo interno; si son usuales las reuniones
+y juntas de trabajo, etc., y si se utilizan estos medios efi cazmente.
+Así, conociendo el contexto organizacional y cultural, los requisitos de información de
+los involucrados y las tecnologías disponibles, podemos redactar el plan de comunicación del proyecto.
+Planificación
+Enunciado del alcance
+de las
+comunicaciones
+Plan de comunicación
+EDT
+Cronograma
+Figura 4.26 Documentos del proceso de planifi cación de las comunicaciones
+4.6.4 Documentos de la planifi cación de las comunicaciones
+La principal entrada del proceso lo constituye el listado de requisitos del equipo de trabajo y la salida de la planifi cación de las comunicaciones la integra el plan respectivo.
+Al fi nal de este capítulo se presentan los documentos correspondientes a la planifi cación de las comunicaciones del proyecto de tres casos de estudio. Se sugiere elegir para
+su lectura y discusión el caso concreto que se prefi era: de administración, de ingeniería o
+de tecnologías de información.
+A continuación presentamos una breve descripción del documento producto de la
+planifi cación de las comunicaciones.
+Plan de administración de las comunicaciones
+Este documento permite especifi car cuándo y cómo se comunicarán los integrantes del
+equipo de trabajo. Está constituido por los elementos siguientes:
+1. Las políticas de comunicación
+2. Los objetivos de la comunicación
+3. Los mensajes a enviar o recibir
+4. Los grupos de involucrados previamente definidos
+5. Las tecnologías o medios a emplear para establecer la comunicación
+6. Un esquema de comunicación, que puede ser matricial, que cruce a grupos de involucrados con los mensajes y los medios a utilizar
+7. Un programa de comunicación

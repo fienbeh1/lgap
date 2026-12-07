@@ -1,0 +1,51 @@
+Parte 3 &TUSBUFHJBT
+nueva “tecnología disruptiva” ha ingresado al mercado y se está arraigando en nichos
+mal atendidos por las empresas existentes que usan la tecnología establecida.
+Límites naturales de la tecnología Richard Foster ha formalizado la relación entre
+el desempeño de una tecnología y el tiempo en términos de lo que él llama curva S de la
+tecnología (igura 7.5).18 Esta curva muestra la relación en el tiempo de las inversiones
+acumuladas en investigación y desarrollo y el desempeño (o funcionalidad) de una tecnología determinada. En las primeras etapas de su evolución, las inversiones de investigación
+y desarrollo en nueva tecnología tienden a producir mejoras rápidas en el desempeño,
+pues los problemas básicos de ingeniería se resuelven. Después de un tiempo, los rendimientos decrecientes en la investigación y desarrollo acumulados comienzan a aparecer,
+la tasa de mejora del desempeño se desacelera y la tecnología comienza a alcanzar su
+límite natural, en el que ya no es posible avanzar más. Por ejemplo, se podría decir que
+hubo más mejoras en los primeros 50 años del negocio aeroespacial comercial después
+del vuelo pionero de los hermanos Wright, que las que siguieron los 50 años posteriores.
+De hecho, el venerable Boeing 747 está basado en un diseño de la década de los sesenta.
+Por tanto, en el espacio aéreo comercial ahora nos encontramos en la región de los rendimientos decrecientes y es posible que estemos acercándonos al límite de las mejoras en
+la tecnología del espacio aéreo comercial.
+De manera similar, se puede argumentar que estamos alcanzando el límite natural
+de la tecnología en el desempeño de los chips semiconductores de silicio. Durante las
+pasadas dos décadas, el desempeño de estos chips ha mejorado de manera sorprendente
+al empaquetar siempre más transistores en un solo pequeño chip de silicio. Este proceso
+ha ayudado a aumentar el poder de las computadoras, reducir sus costos y tamaño. Pero
+estamos comenzando a alcanzar los límites de la capacidad para reducir el ancho de
+las líneas en chip e incluso empaquetar más transistores en él. Las leyes naturales de la
+física son las que imponen el límite. Las ondas lumínicas se usan para grabar las líneas
+en un chip y no es posible grabar una línea menor que la longitud de onda lumínica que
+se está usando. Las empresas de semiconductores ya están usando luz con ondas lumínicas muy pequeñas, como la extrema ultravioleta, para grabar líneas en un chip, pero
+existen límites en cuanto al grado al que se puede aprovechar esta tecnología, y muchos
+creen que alcanzaremos esos límites en menos de una década. ¿Esto signiica que nuestra
+habilidad para fabricar computadoras más pequeñas, rápidas y baratas está llegando a
+su in? Quizá no. Es más probable que encontremos otra tecnología para reemplazar las
+computadoras basadas en silicio que nos permita continuar desarrollando computadoras más rápidas, pequeñas y baratas. De hecho, en la actualidad ya se desarrollan varias
+tecnologías exóticas de la competencia, las cuales pueden reemplazar a las computadoras
+Figura 7.5 -BDVSWB4EFMBUFDOPMPHÓB
+Límite natural de la tecnología
+Probabilidad de
+que el cambio
+de paradigma
+aumente a
+medida que
+la tecnología
+alcanza su límite
+natural
+Desempeño/funcionalidad
+de los atributos deseados
+Rendimientos
+decrecientes
+Punto de inflexión
+Rendimientos
+crecientes
+Esfuerzo acumulado
+de investigación y desarrollo

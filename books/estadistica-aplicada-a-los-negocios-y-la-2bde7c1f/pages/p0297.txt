@@ -1,0 +1,174 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Ejercicios
+1.
+La siguiente lista incluye las tiendas de Marco’s Pizza en el condado de Lucas. También se indica
+si la tienda es propiedad de alguna corporación (C) o del administrador (A). Se debe seleccionar e
+inspeccionar una muestra de cuatro establecimientos en relación con la conveniencia para el cliente, la seguridad, la higiene y otras características.
+Número de
+Número de
+identificación
+Dirección
+Tipo
+identificación
+Dirección
+Tipo
+2607 Starr Av
+C
+2040 Ottawa River Rd
+C
+309 W Alexis Rd
+C
+2116 N Reynolds Rd
+C
+2652 W Central Av
+C
+3678 Rugby Dr
+C
+630 Dixie Hwy
+A
+1419 South Av
+C
+3510 Dorr St
+C
+1234 W Sylvania Av
+C
+5055 Glendale Av
+C
+4624 Woodville Rd
+A
+3382 Lagrange St
+A
+5155 S Main
+A
+2525 W Laskey Rd
+C
+106 E Airport Hwy
+C
+303 Louisiana Av
+C
+6725 W Central
+A
+149 Main St
+C
+4252 Monroe
+C
+835 S McCord Rd
+A
+2036 Woodville Rd
+C
+3501 Monroe St
+A
+1316 Michigan Av
+A
+a) Los números aleatorios seleccionados son 08, 18, 11, 02, 41 y 54. ¿Qué tiendas se eligieron?
+b) Utilice la tabla de números aleatorios para seleccionar su propia muestra de establecimientos.
+c) Una muestra consta de cada séptimo establecimiento. El número 03 es el punto de partida.
+¿Qué establecimientos se incluirán en la muestra?
+d ) Suponga que una muestra consta de tres establecimientos, de los cuales dos son propiedad
+corporativa y uno del administrador. Seleccione una muestra adecuada.
+2.
+La siguiente lista incluye hospitales que se localizan en las regiones de Cincinnati (Ohio) y la región
+norte de Kentucky. También indica si se trata de un hospital general médico o quirúrgico (M/Q), o
+de especialidades (E). Se debe calcular el promedio de enfermeras que trabaja medio tiempo en
+los hospitales del área.
+a) Se debe seleccionar de forma aleatoria una muestra de cinco hospitales. Los números aleatorios son 09, 16, 00, 49, 54, 12 y 04. ¿Qué hospitales se incluyen en la muestra?
+b) Utilice una tabla de números aleatorios para formar su propia muestra de cinco hospitales.
+Número de
+identificación
+Nombre
+Dirección
+Tipo
+Bethesda North
+10500 Montgomery
+M/Q
+Cincinnati, Ohio 45242
+Ft. Hamilton-Hughes
+630 Eaton Avenue
+M/Q
+Hamilton, Ohio 45013
+Jewish Hospital4700 East Galbraith Rd.
+M/Q
+Kenwood
+Cincinnati, Ohio 45236
+Mercy Hospital3000 Mack Road
+M/Q
+Fairfield
+Fairfield, Ohio 45014
+Mercy Hospital100 Riverfront Plaza
+M/Q
+Hamilton
+Hamilton, Ohio 45011
+Middletown
+105 McKnight Drive
+M/Q
+Regional
+Middletown, Ohio 45044
+Clermont Mercy
+3000 Hospital Drive
+M/Q
+Hospital
+Batavia, Ohio 45103
+Mercy Hospital7500 State Road
+M/Q
+Anderson
+Cincinnati, Ohio 45255
+Bethesda Oak
+619 Oak Street
+M/Q
+Hospital
+Cincinnati, Ohio 45206
+Children’s Hospital
+3333 Burnet Avenue
+M/Q
+Medical Center
+Cincinnati, Ohio 45229
+Número de
+identificación
+Nombre
+Dirección
+Tipo
+Christ Hospital
+2139 Auburn Avenue
+M/Q
+Cincinnati, Ohio 45219
+Deaconess
+311 Straight Street
+M/Q
+Hospital
+Cincinnati, Ohio 45219
+Good Samaritan
+375 Dixmyth Avenue
+M/Q
+Hospital
+Cincinnati, Ohio 45220
+Jewish Hospital
+3200 Burnet Avenue
+M/Q
+Cincinnati, Ohio 45229
+University Hospital
+234 Goodman Street
+M/Q
+Cincinnati, Ohio 45267
+Providence Hospital
+2446 Kipling Avenue
+M/Q
+Cincinnati, Ohio 45239
+St. Francis3131 Queen City Avenue
+M/Q
+St. George Hospital
+Cincinnati, Ohio 45238
+St. Elizabeth Medical
+401 E. 20th Street
+M/Q
+Center, North Unit
+Covington, Kentucky 41014
+St. Elizabeth Medical
+One Medical Village
+M/Q
+Center, South Unit
+Edgewood, Kentucky 41017
+St. Luke’s Hospital
+7380 Turfway Drive
+M/Q
+West
+Florence, Kentucky 41075

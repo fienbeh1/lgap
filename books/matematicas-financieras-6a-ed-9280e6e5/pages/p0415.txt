@@ -1,0 +1,77 @@
+Ejemplo 9.8
+Una institución de beneficencia recibe al final de cada semestre la cantidad de
+$180 000 por tiempo indefinido. Si la tasa de interés es del 10% capitalizable cada mes,
+determine el valor presente de la donación.
+Solución
+Aplicando la ecuación (9.2) se tiene que:
+P
+A
+i
+(1
+)
+1 =
+180 000
+n
+=
++
+−
+0.10
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+P
+$3 525 726.12
+$3 525 726.12 es la cantidad de dinero que se debe de invertir hoy al 10% capitalizable cada mes, a fin de poder retirar $180 000 al final de cada semestre. La comprobación sería la siguiente:
+Si $3 525 726.12 se depositan en una cuenta durante 6 meses al 10% capitalizable
+cada mes, se tendrá un monto de:
+Para
+saber
+más
+P
+s
+m
+⎠
+⎟⎟
+=
+F
+3 525 726.12 1
+0.10
+$3 705 726.12
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Si a esta cantidad se le resta el donativo que se hace a la institución de beneficencia, se tiene el saldo que volverá a ser invertido.
+Para ampliar el tema
+de las anualidades
+perpetuas visite la
+página:
+r https://www.
+Saldo a invertir  3 705 726.12  180 000  $3 525 726.12
+Por lo tanto, la institución de beneficencia podrá seguir gozando del donativo
+semestral en tanto el capital continúe ganando el 10% anual con capitalización
+cada mes.
+■
+youtube.com/
+watch?v
+9BulC8RKiHo
+Ejercicios 9.2
+1. El testamento de la señora Gómez establece que una parte de su fortuna se
+invertirá de modo que el Centro de Investigación de Fenómenos Paranormales
+reciba, a perpetuidad, la cantidad de $1 000 000 cada fin de año. Si la tasa
+de interés en el mercado financiero es del 10% anual, calcule el valor presente de la donación.
+2. ¿Cuánto puede retirar cada bimestre por tiempo indefinido el señor Rizo
+si deposita $1 000 000 en un fondo de inversión que paga un interés del
+12% anual capitalizable cada bimestre?
+3. ¿Qué cantidad de dinero es necesario depositar en un fideicomiso, a fin
+de otorgar una beca por tiempo indefinido para estudios de maestría que
+cuesta $82 000 el semestre, suponiendo una tasa de interés del 11.3%
+anual capitalizable cada semestre?
+Matemáticas financieras

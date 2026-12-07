@@ -1,0 +1,90 @@
+CAPÍTULO 13 Monopolio
+◆ Comparación entre el monopolio
+de precio único y la competencia
+perfecta
+Imagine que a una industria integrada por muchas empresas pequeñas que operan en competencia perfecta
+llega una empresa que las compra a todas y crea un
+monopolio.
+¿Qué pasa con esta industria? ¿El precio subirá o bajará? ¿La cantidad producida aumentará o disminuirá?
+¿Las utilidades económicas se incrementarán o disminuirán? ¿Qué situación será eficiente, la primera, donde
+había competencia, o la nueva, en donde hay un
+monopolio?
+Éstas son las preguntas que responderemos a continuación. Primero veremos los efectos del monopolio
+sobre el precio y la cantidad producida. Después
+abordaremos las preguntas acerca de la eficiencia.
+Comparación de la producción
+y el precio
+En la figura 13.5 se muestra el mercado que vamos
+a analizar. La curva de demanda del mercado es D.
+La curva de demanda es la misma independientemente
+de cómo esté organizada la industria; pero la oferta y
+el equilibrio son distintos en un monopolio y en un
+mercado competido. Analicemos primero el caso de
+la competencia perfecta.
+Competencia perfecta Al principio, cuando el mercado
+está compuesto por muchas empresas pequeñas en perfecta competencia, la curva de oferta del mercado es O.
+Esta curva de oferta se obtiene al sumar las curvas de
+oferta de todas las empresas individuales en el mercado.
+En competencia perfecta, el equilibrio ocurre en el
+punto de intersección de la curva de oferta y la curva
+de demanda. La cantidad producida por la industria es
+QC y el precio es PC. Cada empresa toma el precio PC
+y maximiza sus utilidades al generar la producción a la
+que su propio costo marginal se iguala al precio. Debido
+a que cada empresa representa una pequeña parte del
+total de la industria, no hay incentivos para que cualquiera de ellas intente manipular el precio variando
+su producción.
+Monopolio Ahora suponga que una sola empresa adquiere a todas las demás de esta industria. Los consumidores no cambian, por lo que la curva de demanda del
+mercado permanece igual que con la competencia perfecta. Sin embargo, ahora el monopolio interpreta esta
+curva de demanda como una restricción al precio al que
+puede vender su producción. La curva de ingreso marginal del monopolio es IMg.
+El monopolio maximiza sus utilidades al producir
+la cantidad a que el ingreso marginal es igual al costo
+marginal. Para encontrar la curva de costo marginal del
+monopolio, recuerde primero que, en la competencia
+perfecta, la curva de oferta de la industria es la suma de
+las curvas de oferta de las empresas que integran dicha
+industria. También recuerde que la curva de oferta de
+cada empresa es, al mismo tiempo, su curva de costo
+marginal (vea el capítulo 12, p. 279). Por lo tanto,
+cuando la industria es controlada por una sola empresa,
+la curva de oferta de la industria competitiva se convierte en la curva de costo marginal del monopolio.
+Para que no olvide este hecho, a la curva de oferta de
+la figura también se le denomina CMg.
+La producción a que el ingreso marginal es igual al
+costo marginal es QM. Esta producción es más pequeña
+que la producción competitiva QC, y el monopolio
+cobra el precio PM, el cual es más alto que PC. Hemos
+establecido que:
+En comparación con una industria perfectamente
+competitiva,un monopolio de precio único restringe
+su producción y cobra un precio más alto.
+Ya vimos cómo se comparan la producción y el precio de un monopolio con los de una industria competitiva. Comparemos ahora la eficiencia de ambos tipos
+de mercado.
+FIGURA 13.5
+Menor producción y precio
+más alto del monopolio
+Precio y costo
+O = CMg
+Monopolio de precio
+único: precio más alto
+y menor producción
+M
+P
+Competencia
+perfecta
+C
+P
+IMg
+D
+Cantidad
+M
+Q
+C
+Q
+Una industria competitiva produce la cantidad QC al precio
+PC. Un monopolio de precio único produce la cantidad QM,
+a la que el ingreso marginal es igual al costo marginal, y
+vende esa cantidad al precio PM. En comparación con la
+competencia perfecta, el monopolio de precio único restringe la producción y aumenta el precio.
+animación

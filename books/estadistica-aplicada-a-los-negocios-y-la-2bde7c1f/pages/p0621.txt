@@ -1,0 +1,128 @@
+CAPÍTULO 15 Números índice
+concluye que el precio de todos los artículos para el consumidor combinados aumentaron
+114.537% desde el periodo base (1982-1984) hasta 2009. (Desde enero de 2007, el IPC se
+reporta con tres decimales en vez de uno.) De igual forma, los precios de las viviendas aumentaron 117.057%, los servicios médicos 375.613%, y así sucesivamente.
+Sin embargo, surge un problema cuando dos o más series que se comparan no tienen el
+mismo periodo base. En el siguiente ejemplo se comparan los dos índices de negocios que se
+reportan con más frecuencia, el DJIA y el Nasdaq.
+Ejemplo
+Quiere comparar los cambios de precios en el Promedio Industrial Dow Jones (DJIA) con el
+Nasdaq. Los índices de los periodos seleccionados desde 1995 son los siguientes. La información se reporta el 1 de julio de cada año.
+Fecha
+DJIA
+Nasdaq
+1-Jul-95
+4 708.47
+1 001.21
+1-Jul-00
+10 521.98
+3 766.99
+1-Jul-01
+10 522.81
+2 027.13
+1-Jul-02
+8 736.59
+1 328.26
+1-Jul-03
+9 233.80
+1 735.02
+1-Jul-04
+10 139.71
+1 887.36
+1-Jul-05
+10 640.91
+2 184.83
+1-Jul-06
+11 228.02
+2 190.43
+1-Jul-07
+13 535.43
+2 632.30
+1-Jul-08
+11 382.26
+1 875.42
+1-Jul-09
+8 504.06
+1 845.72
+Solución
+A partir de esta información, no existe la certeza de que los periodos base sean los mismos.
+De aquí que no sea posible una comparación apropiada. Como desea comparar los cambios
+que sufrieron los dos índices de negocios, el enfoque lógico es dejar que un año en particular,
+digamos 1995, sea la base de los dos índices. En el caso del DJIA la base es 4 708.47, y en el
+de Nasdaq, 1 001.21.
+El cálculo del índice del DJIA en 2005 es:
+Índice
+10 640.91
+4 708.47
+(100)
+226.0
+En la siguiente captura de pantalla de Excel se reporta el conjunto completo de índices.
+Comparación entre DJIA y Nasdaq
+Fecha
+DJIA
+Índice
+NASDAQ
+Índice
+1-Jul-95
+4 708.47
+100.0
+1 001.21
+100.0
+1-Jul-00
+10 521.98
+223.5
+3 766.99
+376.2
+1-Jul-01
+10 522.81
+223.5
+2 027.13
+202.5
+1-Jul-02
+8 736.59
+185.6
+1 328.26
+132.7
+1-Jul-03
+9 233.80
+196.1
+1 735.02
+173.3
+1-Jul-04
+10 139.71
+215.4
+1 887.36
+188.5
+1-Jul-05
+10 640.91
+226.0
+2 184.83
+218.2
+1-Jul-06
+11 228.02
+238.5
+2 190.43
+218.8
+1-Jul-07
+13 535.43
+287.5
+2 632.30
+262.9
+1-Jul-08
+11 382.26
+241.7
+2 304.97
+230.2
+1-Jul-09
+8 504.06
+180.6
+1 845.72
+184.3
+Se concluye que los dos índices aumentaron durante este periodo. El DJIA subió 187.5%
+y el Nasdaq 162.9% del 1 de julio de 1995 al 1 de julio de 2007. Observe que ambos índices
+alcanzaron un máximo en 2000, declinaron a su punto más bajo en 2002 y aumentaron hasta
+2007. Ambos índices declinaron en 2008 y 2009.
+La siguiente información, que se obtuvo de la sección financiera de Yahoo!, está contenida en una gráfica lineal del DJIA y Nasdaq. En el eje vertical se muestra el cambio porcentual
+desde el periodo base de junio de 2003 de los dos índices. A partir de esta gráfica se concluye que ambos alcanzaron su incremento porcentual más grande a finales de 2007, y después
+declinaron en 2008 y 2009. Por supuesto, si selecciona periodos distintos como base, los
+resultados quizá no sean exactamente iguales.

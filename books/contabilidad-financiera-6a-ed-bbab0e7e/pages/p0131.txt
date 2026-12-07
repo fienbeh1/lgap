@@ -1,0 +1,89 @@
+Capítulo 4 Ajustes
+Caso demostrativo: ajustes
+Con el fi n de aclarar la aplicación del segundo módulo del ciclo contable, correspondiente a ajustes, en
+esta sección nos referiremos al ejemplo mostrado en la última parte del capítulo anterior; el punto de
+partida es la balanza de comprobación antes de ajustes.
+Servi-Mant, S.A.
+Balanza de comprobación antes de ajustes
+Al 31 de mayo de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$74 800
+1030-1
+Clientes
+100 000
+1040-1
+Materiales de ofi cina
+5 000
+1040-2
+Productos químicos
+63 000
+1060-1
+Renta pagada por anticipado
+50 000
+1070-4
+Equipo de transporte
+270 000
+1070-8
+Mobiliario y equipo de ofi cina
+120 000
+2010-1
+Proveedores
+$68 000
+2010-3
+Acreedores diversos
+162 000
+2030-1
+ISR por pagar
+10 500
+2040-1
+Anticipos de clientes
+40 000
+2050-2
+Documentos por pagar a largo plazo
+40 000
+3010-1
+Capital social
+300 000
+3030-1
+Dividendos
+8 000
+4010-2
+Ingresos por servicios
+160 000
+5020-4
+Gasto por publicidad
+20 000
+5030-1
+Gasto por sueldos y salarios
+55 000
+5030-7
+Gasto por servicios
+2 900
+5030-13
+Gasto por mantenimiento
+1 300
+5050-1
+ISR
+10 500
+Totales
+$780 500
+$780 500
+De igual forma se presenta la siguiente información adicional:
+• Se deberán reconocer los gastos incurridos en renta e intereses, así como los ingresos devengados
+al cierre de junio.
+• Se realizó un inventario de los almacenes de productos químicos y se calculó que, al cierre del
+mes, su valor era de $53 000. También se realizó un inventario de los materiales de ofi cina y se
+cuantifi có un valor de $4 500.
+• La vida útil estimada del equipo de transporte es de seis años sin valor de rescate.
+• Se estimó una vida útil para el mobiliario de ofi cina de cinco años y se considera que tendrá un
+valor de rescate fi nal de $30 000.
+En seguida se presentan el análisis, el registro y la clasifi cación de los asientos de ajuste, así como
+la elaboración de la balanza de comprobación ajustada:
+Podrás dar seguimiento a la solución de este ejemplo visitando la página electrónica del curso; ahí podrás utilizar
+el sistema de contabilidad ContaFin.
+Efectivamente, si utilizas el módulo de ajustes del sistema ContaFin podrás verifi car la solución al caso de la
+Compañía Servi-Mant, S.A.

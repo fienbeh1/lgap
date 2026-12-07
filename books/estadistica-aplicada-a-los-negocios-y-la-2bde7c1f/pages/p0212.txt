@@ -1,0 +1,40 @@
+6.2 ¿Qué es una distribución de probabilidad?
+6.1 Introducción
+Los capítulos 2 a 4 se dedicaron al estudio de la estadística descriptiva: datos en bruto organizados en una distribución de frecuencias, la cual se representa en tablas, gráficas y diagramas. Asimismo, se calculó una medida de ubicación —como la media aritmética, la mediana
+o la moda— para localizar un valor típico cercano al centro de la distribución. Mediante el
+rango y la desviación estándar se describió la dispersión de los datos. Estos capítulos se centran en describir algo que sucedió.
+A partir del capítulo 5, el tema cambia: ahora el análisis es sobre algo que posiblemente
+suceda. Esta faceta de la estadística recibe el nombre de estadística inferencial. El objetivo
+consiste en hacer inferencias (afirmaciones) sobre una población con base en determinada
+cantidad de observaciones, denominadas muestras, que se seleccionan de la población. En el
+capítulo 5 se estableció que una probabilidad es un valor entre 0 y 1, inclusive, y se analizó la
+forma en que las probabilidades pueden combinarse de acuerdo con las reglas de la adición
+y la multiplicación.
+En este capítulo comienza el estudio de las distribuciones de probabilidad. Una distribución de probabilidad proporciona toda la gama de valores que se pueden presentar en un
+experimento. Es similar a una distribución de frecuencias relativas, pero, en lugar de describir
+el pasado, describe la probabilidad de que un evento se presente en el futuro. Por ejemplo, si
+un fabricante de medicamentos afirma que cierto tratamiento permitirá que 80% de la población baje de peso, la agencia de protección al consumidor quizá someta a prueba el tratamiento con una muestra de seis personas. Si la afirmación del fabricante es cierta, es casi imposible tener un resultado en el que nadie en la muestra pierda peso y es muy probable que 5 de
+cada 6 pierdan peso.
+En este capítulo se examinan la media, la varianza y la desviación estándar de una distribución de probabilidad, así como tres distribuciones de probabilidad que se presentan con frecuencia: binomial, hipergeométrica y de Poisson.
+6.2 ¿Qué es una distribución de probabilidad?
+Una distribución de probabilidad muestra los posibles resultados de un experimento y la probabilidad de que cada uno se presente.
+DISTRIBUCIÓN DE PROBABILIDAD Lista de todos los resultados de un experimento y la probabiOA1 Explicar las
+características de una
+distribución de probabilidad.
+lidad asociada a cada uno de ellos.
+A continuación se mencionan las principales características de una distribución de probabilidad.
+1.
+La probabilidad de un resultado en particular se encuentra entre 0 y 1, inclusive.
+2.
+Los resultados son eventos mutuamente excluyentes.
+3.
+La lista es exhaustiva. Por lo tanto, la suma de las probabilidades de los diversos eventos es igual a 1.
+¿Cómo generar una distribución de probabilidad? El siguiente ejemplo sirve para ilustrarlo.
+Ejemplo
+Suponga que le interesa el número de caras que aparecen en tres lanzamientos de una moneda. Tal es el experimento. Los posibles resultados son: cero caras, una cara, dos caras y tres
+caras. ¿Cuál es la distribución de probabilidad del número de caras?
+Solución
+Hay ocho posibles resultados. En el primer lanzamiento puede aparecer una cara, una cruz en
+el segundo y otra cruz en el tercero. O puede obtener cruz, cruz y cara, en ese orden. Para
+obtener el conteo de resultados (5-8), aplique la fórmula de la multiplicación: (2)(2)(2), es decir,
+8 posibles resultados. Estos resultados se listan en seguida.

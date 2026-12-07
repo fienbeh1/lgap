@@ -1,0 +1,52 @@
+216 Administración de proyectos
+Errores u omisiones cometidos frecuentemente
+Se omiten las políticas o los objetivos del plan relativos al proyecto, o
+se redactan de manera equívoca.
+No queda claro qué aportará la
+comunicación al proyecto.
+No se determinan tipos o grupos de
+involucrados, de modo que la información se dirige a todos y a ninguno
+en particular.
+•
+•
+•
+Criterios de terminación
+•
+El cliente o destinatario y el patrocinador del proyecto están de acuerdo
+con su redacción.
+El documento logrado está completo
+y redactado con claridad.
+•
+4.6.5 Herramientas de software
+TIPO DE
+PRODUCTO/REFERENCIA
+LICENCIA
+KPlato
+www.koffi ce.org/kplato
+Open Workbench
+www.openworkbench.org
+De
+escritorio
+No permiten el trabajo colaborativo.
+TaskJuggler
+www.taskjuggler.org
+GANTT Project
+www.ganttproject.biz
+Código abierto
+Sistema de tickets de problemas basado en
+email; permite comunicación con todos los involucrados; se pueden crear foros de discusión por
+proyectos para dar seguimiento a conversaciones.
+dotProject
+www.dotproject.net
+Enfatiza el trabajo colaborativo más que la
+administración centralizada; permite defi nir derechos de seguridad por roles, proyectos, grupos,
+individuos y objetos.
+Project.net
+Web
+www.project.net
+Favorece el trabajo colaborativo; se pueden asociar mensajes con los hitos y las listas de tareas;
+posibilita manejo de privacidad y de control de
+derechos de usuarios; genera formas y asignación
+de usuarios a proyectos.
+ProjectPier
+www.projectpier.org

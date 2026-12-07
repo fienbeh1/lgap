@@ -1,0 +1,91 @@
+Un concepto importante utilizado no sólo en la Matemática Financiera, sino también en Economía y Finanzas es el de tasa de interés real, la cual indica el aumento o
+pérdida real del poder adquisitivo de una moneda en una unidad de tiempo, normalmente un año. La tasa de interés real, o simplemente tasa real, simbolizada por iR,
+es el rendimiento que se obtiene por una inversión una vez descontada la inflación.
+Ejemplo 6.53
+Eduardo presta $100 000 con un interés simple del 10% anual y 18 meses de plazo.
+Suponga que en el momento de efectuarse el préstamo el índice de precios era de
+109.848, y en la fecha de vencimiento, de 116.345. Calcule:
+a) el monto que recibe Eduardo, expresado en pesos corrientes,
+b) el monto expresado en pesos constantes al día del préstamo y
+c) la tasa de interés real obtenida en el período.
+Solución
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+100 000 1
+0.10
+(18)
+$115 000
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+a)
+=
++
+b) La inflación ocurrida en el período de 18 meses fue:
+O =
+−
+=
+116.345
+109.848
+5.9145%
+Por lo tanto, el monto expresado en pesos constantes a la fecha del préstamo es:
+=
++
+=
+VR
+115 000
+(1
+0.059145)
+$108 578.15
+c) Nominalmente, Eduardo tiene un monto de $115 000, pero debido a la inflación
+ese dinero tiene un valor real de $108 578.15 de hace 18 meses. Debido a que
+las cantidades $100 000 y $108 578.15 están expresadas en pesos constantes,
+la tasa de interés real ganada en el período de 18 meses se puede calcular mediante la fórmula del interés compuesto, donde i se sustituye por iR:
+=
++ i
+108 578.15
+100 000(1
+)
+R
+=
++ i
+108 578.15
+100 000
+R
+Por lo tanto,
+=
+−
+=
+=
+i
+1.0857815
+0.0857815
+8.57815%
+R
+en el período de 18 meses
+A pesar de la inflación, Eduardo obtuvo un rendimiento real del 8.57815%.
+■
+Si se generaliza el procedimiento utilizado en el ejemplo 6.53, inciso (c), es posible
+deducir una fórmula que permita obtener la tasa de interés real efectiva por período.
+Esta fórmula se conoce con el nombre de fórmula de Fisher, en honor del matemático
+y economista norteamericano Irving Fisher (18671947). La fórmula de Fisher es:
+O
+O
+=
+−
++
+i
+i
+e
+(6.17)
+R
+Matemáticas financieras

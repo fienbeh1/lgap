@@ -1,0 +1,65 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+2. Los comandos en Minitab para la prueba de Kruskal-Wallis
+de la página 701 son:
+a)
+Escriba las calificaciones en la columna 1 y un código
+correspondiente a su grupo en la columna 2. Nombre la
+variable en C1 Scores, y la variable en C2, Group.
+b)
+En la barra de menú seleccione Stat, Nonparametric y
+Kruskal-Wallis y oprima Enter.
+c)
+Seleccione las variables Scores como la variable Response y Groups como Factor.
+3. Los comandos en Excel para la ANOVA en una dirección de
+la página 702 son:
+a)
+Escriba los nombres Manufacturing, Finance y Trade en
+la primera fila, y los datos, en las columnas debajo de
+ellos.
+b)
+Seleccione Data de la barra de herramientas. Después,
+en el extremo derecho, seleccione Data Analysis y
+ANOVA: Single Factor, y luego haga clic en OK.
+c)
+En el cuadro de diálogo, el Input Range es A1:C9, haga
+clic en Labels in First Row y escriba E1 como el Output Range, luego haga clic en OK.
+Capítulo 18
+Respuestas a las autoevaluaciones
+(pero sin excederlo), que es la mitad del nivel de significancia. La regla de decisión es rechazar H0 si el
+número de signos más es 2 o menor, o 10 o mayor.
+c) Rechace H0; acepte H1. Sí existe una preferencia.
+18-2 a) H0:   0.50, H1:   0.50.
+b) Rechace H0 si z  1.65.
+c) Como 80 es mayor que n/2  100/2  50, se emplea:
+18-1 a) De dos colas, porque H1 no establece una dirección.
+b)
+Y
+.25
+.501100
+ 29.5
+Región
+de rechazo
+Región
+de rechazo
+Probabilidad de éxito
+.20
+z  (80  .50)  .50(100)
+ 5.9
+.15
+.10
+d) H0 se rechaza.
+e) La supervisión fue eficaz.
+18-3 H0: La mediana  $123, H1: La mediana es mayor que
+$123. La regla de decisión es rechazar H0 si z  1.65.
+.50164
+ 9.5
+.05
+X
+0 1 2 3 4 5 6 7 8 9 10 11 12
+z  (42  .50)  32
+Número de éxitos
+4  2.38
+Al sumar hacia abajo, 0.000  0.003  0.016  0.019.
+Ésta es la probabilidad acumulada mayor hasta 0.050
+Se rechaza H0, debido a que 2.38 es mayor que 1.65.
+La mediana de la cantidad gastada es mayor a $123.

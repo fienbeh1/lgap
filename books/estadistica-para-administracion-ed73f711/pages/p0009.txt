@@ -1,0 +1,48 @@
+Contenido
+XVII
+Coeficiente de determinación .
+Método abreviado para calcular el coeficiente de determinación
+de la muestra .
+Coeficiente de correlación
+Cálculo de los coeficientes de determinación
+y correlación con Excel y SPSS
+Supuestos para el análisis de regresión lineal.
+Análisis del residual..
+Evaluación de las suposiciones ..
+Linealidad..
+Independencia.
+Normalidad.
+Igualdad de varianza u homocedasticidad.
+Error estándar de la estimación...
+Intervalos de confianza para la estimación ..
+Intervalos de predicción para el caso
+de muestras pequeñas (n < 30).
+Estimación del intervalo de confianza para la media de Y con el error
+estándar exacto
+Inferencia de parámetros de la población.
+Prueba de hipótesis para la pendiente β, de población mediante
+la prueba t ..
+Estimación del intervalo de confianza de la pendiente β
+Prueba t para el coeficiente de correlación simple....
+Ejemplo de un cambio en el valor de la pendiente..
+Prueba F.
+Problemas
+Respuestas..
+Capítulo 10 Series de tiempo
+Introducción..
+Tipo de variaciones en las series de tiempo......
+Tendencia secular..
+Variación cíclica..
+Variación estacional.
+Descargar archivo
+Variación irregular.
+Análisis de las tendencias seculares .
+Ecuación de segundo grado en una serie de tiempo..
+Variación cíclica ...
+Método de residuos
+Variación estacional.
+Método de razón de promedio móvil..
+Variación irregular .
+Números índice
+Tipos de números índice..
+Índice Nacional de Precios al Consumidor (INPC)

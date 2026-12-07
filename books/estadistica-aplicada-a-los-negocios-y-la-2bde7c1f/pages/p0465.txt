@@ -1,0 +1,59 @@
+CAPÍTULO 12 Análisis de la varianza
+valores p de las cinco tablas ANOVA de una vía (rechace la hipótesis nula si el valor p es menor
+que 0.05), se sabe que los tiempos de recorrido medios de las rutas son distintos en el caso
+de tres conductores: Filbeck, Snaverly y Zollaco. Sin embargo, en el de Deans y Ormson, sus
+tiempos de recorrido medios de las rutas no difieren de manera significativa.
+Ahora que se conoce esta nueva e interesante información, se quiere saber por qué existen estas diferencias. Se requerirá una investigación más profunda de los hábitos de conducción de los cinco conductores.
+En resumen, la presentación de ANOVA de dos vías con interacción demuestra el poder
+del análisis estadístico. En este análisis se demostró el efecto combinado del conductor y la
+ruta sobre el tiempo de recorrido, y también que los distintos conductores, en efecto, se comportan de manera diferente cuando recorren sus rutas. Conocer los efectos de la interacción
+es muy importante en muchas aplicaciones, desde áreas científicas, como agricultura y control de calidad, hasta campos gerenciales, como administración de recursos humanos y equidad de género en las tabulaciones salariales y evaluaciones de desempeño.
+Autoevaluación 12-5
+Vea la siguiente tabla ANOVA.
+ANOVA
+Fuente de variación
+SS
+gl
+MS
+F
+Valor p
+Factor A
+6.41
+2.137
+3.46
+0.0322
+Factor B
+5.01
+2.507
+4.06
+0.0304
+Interacción
+33.15
+5.525
+8.94
+0.0000
+Error
+14.83
+0.618
+Total
+59.41
+Utilice el nivel de significancia de 0.05 para responder las siguientes preguntas.
+a)
+¿Cuántos niveles tiene el factor A? ¿Existe una diferencia significativa entre las medias del factor A? ¿Cómo lo sabe?
+b)
+¿Cuántos niveles tiene el factor B? ¿Existe una diferencia significativa entre las medias del factor B? ¿Cómo lo sabe?
+c)
+¿Cuántas observaciones hay en cada celda? ¿Existe alguna interacción significativa entre el factor A y el factor B sobre la variable de respuesta? ¿Cómo lo sabe?
+Ejercicios
+19. Considere los siguientes datos muestrales de un experimento ANOVA de dos factores:
+Tamaño
+Chico
+Mediano
+Grande
+Pesado
+Peso
+Ligero
+Utilice el nivel de significancia de 0.05 para responder las siguientes preguntas.
+a) ¿Hay alguna diferencia entre las medias del tamaño?
+b) ¿Hay alguna diferencia entre las medias del peso?
+c) ¿Hay alguna interacción significativa entre peso y tamaño?

@@ -1,0 +1,125 @@
+Solución
+Cuando n  1, entonces a
+1 =
+−
+= −
+Cuando n  2, entonces
+=
+−
+=
+a
+Cuando n  3, entonces
+=
+−
+=
+a
+Cuando n  4, entonces
+=
+−
+=
+=
+a
+Cuando n  5, entonces
+=
+−
+=
+a
+Cuando n  20, entonces
+=
+−
+=
+=
+a
+La sucesión se escribe como 1,0,1
+Otra forma de definir una sucesión es mediante una fórmula recursiva. Ésta consiste en que se dan los valores de uno o varios términos de la sucesión y el término
+n-ésimo, an, se expresa en función de los términos precedentes, como se muestra en el
+siguiente ejemplo.
+3,1
+2 , 3
+5,..., 9
+10 ,...
+■
+Ejemplo 4.2
+Escriba los primeros cinco términos de la sucesión definida recursivamente como
+=
+−
+−
+a
+a
+n
+n 1
+, con
+a
+Solución
+El primer término se conoce, ya que es dato del problema, y es
+a
+.
+Para obtener el segundo término, se sustituye n  2 en la fórmula recursiva y se
+obtiene:
+=
+−
+=
+−
+=
+−
+=
+−
+a
+a
+a
+4(8)
+2 1
+El tercer término se obtiene al sustituir n  3 en la fórmula:
+=
+−
+=
+−
+=
+−
+=
+−
+a
+a
+a
+4(22)
+3 1
+El cuarto y el quinto términos son:
+=
+−
+=
+−
+=
+−
+=
+−
+a
+a
+a
+4(78)
+4 1
+=
+−
+=
+−
+=
+−
+=
+−
+a
+a
+a
+4(302)
+1 198
+5 1
+Como se puede observar, para obtener un término cualquiera se requiere conocer
+el valor del término precedente.
+■
+Una serie se define como la suma de los términos de una sucesión. Así, para la
+sucesión 10, 15, 20, 25, 30, la serie es:
++
++
++
++
+=
+Una serie puede ser infinita o finita, según la sucesión que la forma sea infinita o finita.
+Sucesiones y series

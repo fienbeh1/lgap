@@ -1,0 +1,38 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+¿Cuál es la probabilidad de que un paquete en particular pese menos o pese más?
+Solución
+El resultado “pesa menos” es el evento A. El resultado “pesa más” es el evento C. Al aplicar la
+regla especial de la adición se tiene:
+P(A o C)  P(A)  P(C) = .025 + 0.75 = .10
+Observe que los eventos son mutuamente excluyentes, lo cual significa que un paquete de verduras mixtas no puede pesar menos, tener el peso satisfactorio y pesar más al mismo tiempo.
+Éstos también son colectivamente exhaustivos; es decir, que un paquete seleccionado debe
+pesar menos, tener un peso satisfactorio o pesar más.
+El lógico inglés J. Venn (1834-1923) creó un diagrama para representar de manera gráfica
+el resultado de un experimento. El concepto de eventos mutuamente excluyentes, así como de
+otras reglas para combinar probabilidades, se ilustra mediante este dispositivo. Para construir
+un diagrama de Venn, primero se encierra un espacio, el cual representa el total de posibles
+resultados. Este espacio es de forma rectangular. Así, un evento se representa por medio de
+un área circular, que se dibuja dentro del rectángulo, la cual corresponde a la probabilidad del
+evento. El siguiente diagrama de Venn ilustra el concepto de eventos mutuamente excluyentes. Los eventos no se superponen, lo cual significa que son mutuamente excluyentes. En el
+siguiente diagrama suponga que los eventos A, B y C son igualmente probables.
+Evento
+A
+Evento
+B
+Evento
+C
+Regla del complemento
+La probabilidad de que una bolsa de verduras mixtas seleccionadas pese menos, P(A), más la probabilidad de que no sea una bolsa con menos peso, P
+,
+que se lee no A, deber ser por lógica igual a 1. Esto se escribe:
+(A)
+P(A)  P(A)  1
+Esta expresión puede reformularse:
+(5-3)
+P(A)  1  P(A)
+Tal es la regla del complemento. Se emplea para determinar la probabilidad de que un evento ocurra restando de 1 la probabilidad de un evento que no ha ocurrido. Esta regla es útil porque a veces es más fácil calcular la probabilidad de que un evento suceda determinando la
+probabilidad de que no suceda y restando el resultado de 1. Observe que los eventos A y ,A
+son mutuamente excluyentes y colectivamente exhaustivos. Por consiguiente, las probabilidades de A y ,A suman 1. Un diagrama de Venn ilustra la regla del complemento de la siguiente manera:
+Evento
+A
+ A

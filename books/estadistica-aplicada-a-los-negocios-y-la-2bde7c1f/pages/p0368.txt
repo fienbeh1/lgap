@@ -1,0 +1,59 @@
+10.6 Pruebas de la media de una población: se conoce la desviación estándar poblacional
+Se localiza 0.4950 en el cuerpo de la tabla. El valor más cercano a 0.4950 es
+0.4951. En seguida se lee el valor crítico en el renglón y columna correspondientes a 0.4951. Éste es de 2.58. Por conveniencia, se repite el apéndice B.1, Áreas
+bajo la curva normal, en la tercera de forros.
+Todas las facetas de este problema aparecen en el diagrama de la gráfica 10-4.
+.5000
+.5000
+H0: μ = 200
+H1: μ ≠ 200
+=
+= .005
+α
+_
+.01
+___
+.01
+___
+α
+_
+.4950
+=
+= .005
+.4950
+Escala de z
+–2.58
+2.58
+H0 no se rechaza
+Región
+de rechazo
+Valor crítico
+Región
+de rechazo
+Valor crítico
+GRÁFICA 10-4 Regla de decisión del nivel de significancia de 0.01
+Por lo tanto, la regla de decisión es: rechazar la hipótesis nula y aceptar la
+hipótesis alternativa (que indica que la media de la población no es 200) si el valor
+z calculado no se encuentra entre 2.58 y 2.58. La hipótesis nula no se rechaza si z se ubica entre 2.58 y 2.58.
+Paso 5: Se toma una decisión y se interpreta el resultado. Se toma una muestra de la
+población (producción semanal), se calcula z, se aplica la regla de decisión y se
+llega a la decisión de rechazar o no H0. La cantidad media de escritorios que
+se produjeron el año pasado (50 semanas, pues la planta cerró 2 semanas por
+vacaciones) es de 203.5. La desviación estándar de la población es de 16 escritorios semanales. Al calcular el valor z a partir de la fórmula (10-1), se obtiene:
+1n  203.5 200
+16150
+ 1.55
+z  X 
+Como 1.55 no cae en la región de rechazo, H0 no se rechaza. La conclusión
+es: la media de la población no es distinta de 200. Por lo tanto, se informa al vicepresidente de fabricación que la evidencia de la muestra no indica que la tasa de
+producción en la planta de Fredonia haya cambiado de 200 semanales. La diferencia de 3.5 unidades entre la producción semanal histórica y la del año pasado
+puede atribuirse razonablemente al error de muestreo. Esta información se resume en el siguiente diagrama:
+Valor de z calculado
+H0 no se
+acepta
+H0 se acepta
+Se rechaza H0
+Escala de z
+2.58
+1.55
+–2.58

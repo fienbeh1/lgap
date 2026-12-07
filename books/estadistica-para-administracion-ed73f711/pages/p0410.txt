@@ -1,0 +1,49 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+cual significa que estos puntos deben encontrarse distribuidos de acuerdo con la siguiente regla
+empírica:
+68.3% de los puntos dentro de 16 Se (más, menos un error estándar de la estimación).
+95.4% de los puntos dentro de 26 Se (más, menos dos errores estándar de la estimación).
+99.7% de los puntos dentro de 36 Se (más, menos tres errores estándar de la estimación).
+La figura 9.38 muestra los límites alrededor de la línea de mejor ajuste, en donde el error estándar de la estimación se mide a lo largo del eje y, de donde se pueden establecer además las siguientes suposiciones:
+Los valores observados para y deben tener una distribución normal alrededor de cada valor
+estimado de y, presentando las características de la regla empírica mencionada.
+La varianza de las distribuciones alrededor de cada valor debe ser la misma.
+El error estándar de la estimación es utilizado para hacer afirmaciones de probabilidad del
+intervalo ubicado alrededor del valor esperado de y, dentro del cual se encuentra el valor real
+de y.
+Al observar la figura 9.38 se puede tener 68% de seguridad de que el valor real de y se encuentra
+dentro de más-menos un error estándar de la estimación (16 Se).
+y
+y^  a 
+ bx 
+ 3(Se)
+y^  a 
+ bx 
+ 2(Se)
+y^  a 
+ bx 
+ 1(Se)
+y^  a 
+ bx
+y^  a 
+ bx < 1(Se)
+y^  a 
+ bx < 2(Se)
+y^  a 
+ bx < 3(Se)
+x
+(1 Se (68.3%) (2 Se (95.4%)
+(3 Se (99.7%)
+F Figura 9.38 Límites alrededor de la línea de mejor ajuste o regresión.
+Para aplicar el concepto de intervalo de confianza de la estimación, se retoma el problema de la
+antigüedad de las patrullas y los gastos anuales de reparación en Los Cabos, Baja California Sur.
+En principio, se parte de la ecuación de estimación:
+EJEMPLO 1
+y 5 a 1 bx 5 1453.25 1 1573x
+Se sabe que para el año 2016, el municipio de Los Cabos, Baja California Sur, tendrá un gasto
+anual para las patrullas con seis años de antigüedad de $10 891.25:
+y 5 1453.25 1 1573(6) 5 $10 891.25
+y un error estándar de estimación de $ 879.20:
+Se 5
+772 988.6
+$879.20

@@ -1,0 +1,66 @@
+18.2 Prueba de los signos
+Ejemplo
+El departamento de investigación de mercado de Cola, Inc., tiene la tarea de probar una nueva
+bebida. Se consideran dos versiones: un refresco más bien dulce y uno un tanto amargo. La
+prueba de preferencia que se realizará consiste en una muestra de 64 consumidores. Cada uno
+de éstos degustará las dos bebidas de cola, la dulce (con la etiqueta A) y la amarga (con la etiqueta B), e indicará su preferencia. Realice una prueba de hipótesis para determinar si hay una
+diferencia entre las preferencias por el refresco dulce o por el amargo. Utilice un nivel de significancia de 0.05.
+Solución
+Paso 1: Formule las hipótesis nula y alternativa.
+H1
+H0
+:   .50
+No hay preferencia.
+:  
+ .50
+Sí hay preferencia.
+Paso 2: Seleccione un nivel de significancia. Es de 0.05, indicado en el problema.
+Paso 3: Seleccione el estadístico de prueba. Es z, dado en la fórmula (18-1).
+z  (X 
+ .50) 
+donde 
+  0.50n y
+.
+Paso 4: Formule la regla de decisión. En el apéndice B.1, “Áreas debajo de la curva nor-
+ .501n
+mal”, para una prueba de dos colas (debido a que H1 estipula que  
+ 0.50) y el
+nivel de significancia de 0.05, los valores críticos son 1.96 y 1.96. Recuerde
+del capítulo 10 que, en una prueba de dos colas, se divide la probabilidad de
+rechazo a la mitad y se coloca una mitad en cada cola. Es decir, /2  0.05/2 
+0.025; lo que sigue es 0.5000  0.0250  0.4750. Al buscar 0.4750 en el cuerpo
+de la tabla y leer el valor z en el margen izquierdo obtiene 1.96, el valor crítico.
+Por lo tanto, no rechace H0 si el valor z calculado se encuentra entre 1.96 y
+1.96. De lo contrario, rechace H0 y acepte H1.
+Paso 5: Calcule z, compare el valor calculado con el valor crítico y tome una decisión respecto de H0. A la preferencia por el refresco A se le asignó un signo “”,
+y a la preferencia por el B, un signo “”. De las 64 personas de la muestra, 42
+prefirieron el sabor dulce, que es el refresco A. Por lo tanto, hay 42 signos más.
+Como 42 es mayor que n/2  64/2  32, emplee la fórmula (18-2) de z:
+.501n
+ (42  .50)  .50(64)
+.50164
+ 2.38
+z  (X  .50)  .50n
+El valor z calculado de 2.38 es mayor que el valor crítico de 1.96. En consecuencia, se debe rechazar la hipótesis nula de que no hay diferencia con un nivel de
+significancia de 0.05. Conclusión: los consumidores prefieren el refresco de cola
+dulce al otro.
+El valor p es la probabilidad de encontrar un valor z mayor que 2.38 o menor
+que 2.38. Del apéndice B.1, la probabilidad de encontrar un valor z mayor que
+2.38 es 0.5000  0.4913  0.0087. Así, el valor p de dos colas es 0.0174, resultado de 2(0.0087). Por lo tanto, la probabilidad de obtener un estadístico de la
+muestra tan extremo cuando la hipótesis nula es verdadera es menor que 2%.
+Autoevaluación 18-2
+El departamento de recursos humanos de Ford Motor Company implantó un programa de medición
+de la presión arterial y educación sobre cómo mantenerla dentro de ciertos límites para los 100
+empleados del departamento de pintura el primer día del año. Como seguimiento, en julio se les
+tomó la presión arterial a los mismos 100 empleados, y 80 de ellos mostraron una reducción. ¿Es
+posible concluir que las mediciones fueron eficaces para reducir la presión arterial?
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la regla de decisión con un nivel de significancia de 0.05?
+c)
+Calcule el valor del estadístico de prueba.
+d)
+¿Cuál es su decisión respecto de la hipótesis nula?
+e)
+Interprete su decisión.

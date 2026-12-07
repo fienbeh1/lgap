@@ -1,0 +1,51 @@
+6.7 Distribución de probabilidad de Poisson
+En el caso anterior se utilizó la distribución de Poisson como aproximación de la binomial.
+Note que se cumplió con las condiciones binomiales anotadas en la página 196.
+• Sólo hay dos posibles resultados: un huracán azota el área de St. Simons o no lo hace.
+• Hay una cantidad fija de ensayos, en este caso, 30 años.
+• Existe una probabilidad constante de éxito; es decir, la probabilidad de que un huracán
+azote la zona es de 0.05 cada año.
+• Los años son independientes. Esto significa que si una tormenta importante azota en el
+quinto año, esto no influye en ningún otro año.
+Para calcular la probabilidad de que por lo menos una tormenta azote el área en un periodo de 30 años aplique la distribución binomial:
+P(x 
+ 1)  1  P(x  0)  1  30C0(.05)0 (.95)30  1  (1)(1)(.2146)  .7854
+La probabilidad de que por lo menos un huracán azote el área de St. Simons durante el
+periodo de 30 años con la distribución binomial es de 0.7854.
+¿Qué respuesta es correcta? ¿Por qué considerar el problema desde ambos puntos de
+vista? La respuesta que se obtiene con la distribución binomial es la más “técnicamente
+correcta”. La que se obtuvo con la distribución de Poisson puede tomarse como una aproximación de la binomial, cuando n, el número de ensayos, es grande, y , la probabilidad de un
+éxito, pequeña. Considere el problema desde las dos distribuciones para destacar la convergencia de las dos distribuciones discretas. En ocasiones, la aplicación de la distribución de
+Poisson permite una solución más rápida y, como se ve, hay poca diferencia entre las respuestas. De hecho, conforme n se torna más grande y  más pequeña, se reducen las diferencias
+entre ambas distribuciones.
+La distribución de probabilidad de Poisson siempre tiene un sesgo positivo, y la variable
+aleatoria no posee límite superior específico. La distribución de Poisson en el caso de las
+maletas perdidas, en que   0.3, está muy sesgada. Conforme  se incrementa, la distribución de Poisson adquiere más simetría. Por ejemplo, la gráfica 6-4 muestra las distribuciones
+del número de servicios de transmisión, reemplazos de silenciadores y cambios de aceite al
+día en Avellino’s Auto Shop. Éstas se ajustan a las distribuciones de Poisson con medias de
+0.7, 2.0 y 6.0, respectivamente.
+Probabilidad de que ocurra un suceso
+P (x)
+ = 0.7
+ = 2.0
+ = 6.0
+.50
+.40
+.30
+.20
+.10
+.00
+0 1 2 3 4 5 6 7 8 9 10
+0 1 2 3 4 5 6 7
+0 1 2 3 4
+11 12 13
+Servicios
+de transmisión
+Reemplazo de
+Cambios de aceite
+silenciadores
+Número de veces que se presenta el evento
+GRÁFICA 6-4 Distribuciones de probabilidad de Poisson con medias de 0.7, 2.0 y 6.0
+En resumen, la distribución de Poisson es en realidad una familia de distribuciones discretas. Todo lo que se requiere para construir una distribución de probabilidad de Poisson es la
+media del número de defectos, errores, etc., que se designan con .
+Sólo se necesita  para construir la distribución de Poisson

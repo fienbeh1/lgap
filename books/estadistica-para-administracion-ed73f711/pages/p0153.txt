@@ -1,0 +1,250 @@
+Respuestas
+20.
+21. a) Media = 5.
+Clase
+Intervalos de clase
+t
+FI
+k(0)
+xX
+(x-X)3
+t [x-X)2
+b) ∑(xi − µ) = (6 −5) + (3− 5) + (4 − 5)
+60.5
+65.5
+40 5 202
+10.4
+108.16
+432.64
+NO
+65.5
+70.5
+70.5
+76.5
+5.4
+0.4
+29.16
+0.16
+145.8
+1.12
+i=1
++ (5 − 5) + (7 − 5) = 0
+75.5
+80.5
+85.5
+4.6
+4.6
+92.16
+21.16
+368.64
+84.64
+22. a) Media = 164.67
+85.5
+90.5
+.14.6
+213.16
+213.16
+Total
+b) Mediana = 162
+=25
+Varianza·51.92
+K= 5.61
+Desviación estándar 7.21
+23. a) Media = 1 433; mediana = 1 456.5
+ti= 3.03
+Error = 0.5
+24. a) Caso 2.
+d) 235.1–250.3.
+Media = 73.4
+Mediana =73
+d, = 2
+b) Caso 1.
+e) Caso 1 y 3.
+Moda = 72.5
+d2=3
+c) Caso 4.
+f) 1.83 %.
+25.
+Cuadro de distriboción de frecuencias
+Nümero
+Aflos
+Frecuencia ()
+(F)
+Pxecentaje(f)
+Porcentaje (Fà Fracción (
+Fracción (F)
+(()
+x-X
+x·X
+(6x-X2
+35221211
+17.6
+17.6
+3/17
+3/17
+5.24
+27.41
+2345678
+29.4
+47.1
+5/17
+8/17
+4.24
+17.94
+89.69
+11.8
+58.8
+2/17
+10/17
+-3.24
+11.47
+20.93
+11.8
+70.6
+2/17
+12/17
+-2.24
+5.00
+5.9
+1/17
+13/17
+-1.24
+1.53
+1.53
+11.8
+88.2
+2/17
+15/17
+8.76
+75.82
+153.64
+5.9
+94.1
+1/17
+16/17
+9.76
+96.35
+95.35
+5.9
+100.0
+1/17
+17/17=1
+21.76
+473.70
+473.70
+Total
+100.0
+17/17=1
+927.06
+Media = 24.24
+Moda = 20
+Posición (N/2) = 8.5
+Mediana = 21
+Varianza = 57.94
+Desviación estándar = 7.61
+Mo < Me < X sesgo positivo o a la derecha
+26.
+27.
+Edad
+Estatura
+Peso
+Media =
+18.84
+Número
+(porcentaje)
+(porcentaje)
+(porcentaje)
+Moda =
+-18.0
+4.61
+5.21
+4.54
+4.61
+5.28
+5.02
+Mediana =
+18.0
+4.61
+5.49
+5.16
+Varianza =
+1.67
+4.85
+5.56
+5.24
+Desviación estándar =
+1.29
+4.85
+5.63
+5.42
+Sesgo negativo o a la izquierda
+4.85
+5.70
+5.42
+4.85
+5.74
+5.50
+28.
+4.85
+5.74
+5.50
+Clase
+Intervalo de clase
+Marca de clase (x)
+Contao
+Frecuencia (t)
+5.10
+5.81
+5.50
+4.95
+0.65
+6.35
+6.65
+6.0
+5.3
+2n
+6.35
+7.06
+5.10
+5.88
+5.59
+7.05
+7.76
+7.78
+8.45
+8.1
+8.45
+8.15
+5.34
+5.95
+5.59
+Total
+Dato mayor= 9
+g satu eRO
+5.34
+6.12
+5.68
+Rango= 4
+n= 25
+log(t)= 1.40
+5.58
+6.16
+6.20
+k= 5.64
+t= 0.7087227 0.7
+8.01
+6.20
+6.38
+8.01
+6.41
+6.55
+8.25
+6.55
+8.13
+11.17
+6.58
+8.56
+Total
+100.00
+100.00
+100.00

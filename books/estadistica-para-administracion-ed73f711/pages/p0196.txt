@@ -1,0 +1,69 @@
+Capítulo 3 Probabilidad
+pital regional la cantidad y el tipo de sangre necesaria para las operaciones de emergencia que
+se pudieran presentar para el próximo año. El resultado del estudio se muestra en el cuadro
+3.24. Del siguiente grupo de personas a quienes se les tomó la muestra de sangre y se determinó el grupo sanguíneo se podría pensar que: ¿el sexo y el grupo sanguíneo son independientes?
+Para responder a esta pregunta se debe calcular las probabilidades adecuadas para demostrar
+lo planteado.
+C
+Cuadro 3.24 Espacio muestral
+Grupo sanguíneo
+Hombre (H)
+Mujer (M)
+Total
+O
+A
+B
+AB
+Total
+1 029
+1 650
+Para demostrar que el sexo es independiente del grupo sanguíneo se puede tomar cualquier
+par de variables del espacio muestral; en este caso, se toma el grupo sanguíneo B y que sea
+mujer.
+El primer paso es calcular la probabilidad de que sea mujer:
+P M
+(
+)1029
+0.624
+Como segundo paso, se calcula la probabilidad de pertenecer al grupo sanguíneo B dado
+que es mujer:
+0.0923
+P B M 5
+( /
+)
+Después se encuentra la probabilidad de que sea mujer y del grupo sanguíneo B:
+P B
+M
+y
+(
+)
+0.0575
+Por último, se demuestra que los sucesos sean independientes:
+P B
+M
+y
+⎛
+⎞
+⎛
+⎞
+⎠⎟
+(
+)
+( /
+) (
+)
+⎝⎜
+⎠⎟
+⎝⎜
+⎛
+⎞
+⎛
+⎞
+⎠⎟
+⎝⎜
+⎠⎟
+⎝⎜
+Del resultado anterior se afirma que el sexo y el grupo sanguíneo son sucesos independientes.
+Probabilidad total
+Para calcular la probabilidad de un solo suceso A, se parte de considerar el espacio muestral dividido en los sucesos C1, C2, ... Cj; estos sucesos deben ser mutuamente excluyentes entre sí, de tal
+forma que al unir todos los sucesos (C1 hasta Cj ) den como resultado el espacio muestral.

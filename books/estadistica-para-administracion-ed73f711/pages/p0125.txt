@@ -1,0 +1,96 @@
+Medidas de dispersión o de variabilidad
+k
+k
+∑
+∑
+(
+)
+( )
+( )( )
+f
+x
+X
+f
+d
+i
+i
+i
+i
+i
+i
+(2.30)
+s
+n
+n
+k
+k
+2 m
+∑
+∑
+(
+)
+( )
+( )( )
+=
+f
+x
+f
+d
+i
+i
+i
+i
+i
+i
+(2.31)
+s
+N
+N
+donde:
+xi 5 marca de clase del intervalo i.
+ƒi 5 frecuencia absoluta del intervalo i.
+X 5 media aritmética de la muestra.
+m 5 media aritmética de la población.
+n 5 número total de datos en la muestra.
+N 5 número total de datos en la población.
+k 5 número total de clases o intervalos.
+Para mostrar el procedimiento de cálculo de la desviación estándar, se usará el mismo conjunto de datos del ejemplo 2.35.
+Solución
+Como se trata de una muestra de datos no agrupados se utiliza la ecuación 2.30. Los pasos a seguir para encontrar el valor de la desviación estándar son:
+1. Calcular la media aritmética de los datos (X 5 6.7).
+2. Encontrar el valor de la suma de las desviaciones elevadas al cuadrado,
+d 2
+i 5 (xi 2 X )2 5 48.40
+3. Calcular la varianza (la media de las desviaciones elevadas al cuadrado s2 5 5.34).
+48.10
+5.34
+2s 5
+4. Encontrar el valor de la desviación estándar (raíz cuadrada de la varianza).
+C
+Cuadro 2.18
+Número
+Dato
+(xi 2 X ) 5 di
+(di )2
+–3.70
+13.69
+–2.70
+7.29
+–1.70
+2.89
+–0.70
+0.49
+–0.70
+0.49
+0.30
+0.09
+1.30
+1.69
+2.30
+5.29
+2.30
+5.29
+3.30
+10.89
+Total
+48.10

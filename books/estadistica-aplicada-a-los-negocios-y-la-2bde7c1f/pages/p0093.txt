@@ -1,0 +1,51 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+21. Abajo se enlistan diversos indicadores del crecimiento económico a largo plazo de Estados Unidos.
+Indicador económico
+Cambio porcentual
+Indicador económico
+Cambio porcentual
+Inflación
+4.5%
+PNB real
+2.9%
+Exportaciones
+4.7
+Inversión (residencial)
+3.6
+Importaciones
+2.3
+Inversión (no residencial)
+2.1
+Ingreso real disponible
+2.9
+Productividad (total)
+1.4
+Consumo
+2.7
+Productividad (fabricación)
+5.2
+a) ¿Cuál es la mediana del cambio porcentual?
+b) ¿Cuál es el cambio porcentual modal?
+22. Sally Reynolds vende bienes raíces en el área costera de California del Norte. En seguida se muestra la cantidad total de las comisiones que ha ganado desde 2000. Encuentre la media, la mediana y la moda de las comisiones que ha ganado en los 11 años.
+Año
+Cantidad (miles)
+$237.51
+233.80
+206.97
+248.14
+164.69
+292.16
+269.11
+225.57
+255.33
+202.67
+206.53
+23. La empresa de contabilidad de Rowatti y Koppel se especializa en la elaboración de declaraciones del impuesto sobre la renta de profesionales independientes, como médicos, dentistas, arquitectos y abogados. La firma emplea a 11 contadores que preparan declaraciones. El año pasado,
+el número de declaraciones que elaboró cada contador fue la siguiente:
+Determine la media, la mediana y la moda de los números de declaraciones que elaboró cada contador. Si usted elaborara una, ¿qué medida de ubicación recomendaría?
+24. La demanda de videojuegos que suministra Mid-Tech Video Games, Inc., se ha disparado en los
+últimos siete años. De ahí que el propietario requiera contratar técnicos que se mantengan a la par
+con la demanda. Mid-Tech proporciona a cada solicitante una prueba que el doctor McGraw, diseñador de la prueba, cree que se relaciona estrechamente con la habilidad para crear videojuegos.
+Para la población en general, la media de esta prueba es de 100. En seguida aparecen los resultados de la prueba en el caso de los aspirantes.
+El presidente se encuentra interesado en las cualidades generales de los aspirantes al puesto
+basadas en la prueba. Calcule los resultados medio y mediano de los diez aspirantes. ¿Qué informaría usted al presidente? ¿Le parece que los aspirantes son mejores que el resto de la población?

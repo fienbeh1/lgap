@@ -1,0 +1,50 @@
+PARTE 7 | COMUNICACIÓN DE VALOR
+Bases de datos de clientes y marketing
+de bases de datos
+Para utilizar el marketing directo, los especialistas en marketing deben conocer a sus clientes.16 Y para ello, deben
+recabar información y almacenarla en una base de datos que les permita poner en práctica el marketing de bases de
+datos. Una base de datos de clientes es una colección organizada de información exhaustiva sobre clientes individuales
+o potenciales que está actualizada y ayuda a generar prospectos y calificarlos, a vender productos o servicios, o bien, a
+mantener las relaciones con los clientes. El marketing de bases de datos es el proceso de conformar, mantener y utilizar
+bases de datos de clientes y otro tipo de información (acerca de productos, proveedores o distribuidores), con la finalidad de ponerse en contacto con los clientes, efectuar transacciones y forjar relaciones con ellos.
+En el capítulo 3 se habló de los datos masivos (“Big Data”) y del análisis de conjuntos de ellos. Aquí consideramos algunos temas adicionales relacionados con la conformación de bases de datos de clientes y con el marketing de bases de datos.
+Muchas compañías confunden una lista de correo de clientes con una base de datos de clientes. Una lista de correo de
+clientes es, simplemente, un conjunto de nombres, direcciones y números telefónicos. Una lista de correo electrónico
+de clientes cita, literalmente, sólo nombres y direcciones de correo electrónico. En cambio, una base de datos de clientes
+contiene mayor cantidad de información acumulada gracias a las transacciones con los clientes, los registros de información, los sondeos por vía telefónica, cookies y a partir de todos los contactos que se hayan tenido con un cliente.
+De manera ideal, una base de datos de clientes también incluye información sobre las compras anteriores de éstos, datos
+demográficos (edad, ingreso, número de miembros de la familia, fecha de cumpleaños), datos psicográficos (actividades, intereses y opiniones), consumo de medios de comunicación (medios preferidos) y otra información útil.
+Una base de datos empresarial contiene información sobre las compras anteriores de los clientes institucionales de la
+empresa, así como los volúmenes de compra, precios y utilidades; los nombres de los miembros del equipo de compras
+(y sus edades, fechas de cumpleaños, pasatiempos y comidas favoritas); el estatus de los contratos actuales; una estimación
+de la participación del proveedor en el negocio del cliente; el nombre de los proveedores competidores; una evaluación de
+las fortalezas y las debilidades competitivas para vender y dar servicio a la cuenta y una relación de las prácticas, los patrones y las políticas de compra relevantes del cliente. Por ejemplo, una unidad latinoamericana de la empresa farmacéutica
+suiza Novartis tiene información sobre 100 mil agricultores argentinos, sabe qué productos químicos compra cada uno
+para proteger sus cosechas, los agrupa de acuerdo con su valor y trata a cada grupo en forma específica.
+Las compañías inteligentes captan información cada vez que un cliente entra en contacto con
+cualquiera de sus departamentos, ya sea al realizar una compra, solicitar un servicio, hacer
+una consulta en línea o canjear los puntos de una tarjeta de recompensas.17 Los bancos y las
+empresas emisoras de tarjetas de crédito, las compañías telefónicas, las empresas de venta
+por catálogo y muchas otras organizaciones tienen gran cantidad de información sobre sus
+clientes, la cual incluye el historial de transacciones y datos actualizados acerca de su edad, el
+número de miembros de su familia, sus ingresos y otras características demográficas.
+Estos datos son recopilados por el centro de contacto de la empresa y se organizan en un
+almacén de datos al que los especialistas en marketing pueden recurrir para obtener información y realizar consultas y análisis con la finalidad de hacer inferencias sobre las necesidades
+y posibles respuestas de un cliente en particular. Los representantes de servicio al cliente
+dentro de la compañía pueden responder a las preguntas del cliente con base en una imagen
+completa de la relación que tienen con él y son capaces de dirigir actividades personalizadas
+de marketing a cada cliente individual. Algunas compañías brindan ayuda especializada para
+apoyar el marketing de bases de datos.18
+DUNNHUMBY La empresa británica de investigación Dunnhumby ha aumentado
+la rentabilidad de los minoristas y de otras firmas al hacer deducciones a partir de los datos que le
+proporcionan los programas de lealtad y las transacciones con tarjeta de crédito. La empresa ayudó
+al gigante británico de los supermercados, Tesco, a administrar cada aspecto de su negocio: crear
+nuevos formatos de compra, modificar la disposición de las tiendas, desarrollar productos
+de marcas privadas y diseñar cupones y descuentos especiales para sus compradores con tarjeta de lealtad. Tesco decidió mantener en sus anaqueles un tipo de pan que apenas se vendía
+después de que el análisis de Dunnhumby reveló que era un “producto destino” para una cohorte
+leal que compraría en otro lugar si ese tipo de pan desaparecía. Entre los clientes estadounidenses
+Fuente: © Elena Elisseeva/Shutterstock
+En Argentina, Novartis posee una detallada
+base de datos de sus clientes agricultores de
+manera que pueda venderles productos con
+mayor eficacia.

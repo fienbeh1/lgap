@@ -1,0 +1,38 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Ejemplos de grados de correlación.
+GRÁFICA 13-3 Diagramas de dispersión que representan una correlación cero, débil y fuerte
+COEFICIENTE DE CORRELACIÓN Medida de la fuerza de la relación lineal entre dos variables.
+Las características del coeficiente de correlación se resumen a continuación.
+1.
+El coeficiente de correlación de la muestra se identifica con la letra minúscula r.
+2.
+Muestra la dirección y fuerza de la relación lineal (recta) entre dos variables en escala de
+intervalo o en escala de razón.
+3.
+Varía de 1 hasta 1, inclusive.
+4.
+Un valor cercano a 0 indica que hay poca asociación entre las variables.
+5.
+Un valor cercano a 1 indica una asociación directa o positiva entre las variables.
+6.
+Un valor cercano a 1 indica una asociación inversa o negativa entre las variables.
+¿Cómo se determina el coeficiente de correlación? Como ejemplo, emplee los datos de
+Copier Sales of America, que se reportan en la tabla 13-2. Inicie con un diagrama de disperTABLA 13-2 Llamadas de ventas y copiadoras vendidas de 10 vendedores
+Llamadas
+Copiadoras
+de ventas
+vendidas
+Representantes de ventas
+(X )
+(Y )
+Tom Keller
+Jeff Hall
+Brian Virost
+Greg Fish
+Susan Welch
+Carlos Ramírez
+Rich Niles
+Mike Kiel
+Mark Reynolds
+Soni Jones
+Total

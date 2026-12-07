@@ -1,0 +1,272 @@
+Como 2.36 es menor que 3.71, no se rechaza H0. No hay diferencia
+entre los números medios de semanas.
+15.
+a)
+H0:
+H1: No todas las medias de tratamiento son
+iguales.
+b)
+Rechace H0 si F > 18.5
+c)
+H0:
+H1: No todas las medias de bloqueo son
+iguales.
+Se rechaza H0 si F > 19.0
+d)
+Sí, parece haber un efecto de interacción. Las ventas son diferentes
+con base en la posición de la máquina, ya sea en la posición dentro
+o fuera.
+1  2;
+b)
+ANOVA de dos vías: ventas contra posición, máquina
+Fuente
+gl
+SS
+MS
+F
+P
+1  2  3;
+Posición
+104.167
+104.167
+9.12
+0.007
+Máquina
+16.333
+8.167
+0.72
+0.502
+Interacción
+457.333
+228.667
+20.03
+0.000
+Error
+205.500
+11.417
+ 85.3333
+SSE  (46  42.3333)2  . . .  (35  30.6667)2
+SS total  (46.0  36.5)2  . . .  (35 36.5)2  289.5
+SST  289.5  85.3333  204.1667
+SSE  289.50  204.1667  76  9.3333
+2(39.5  36.5)2  8  50  18  76
+SSB  2(38.5  36.5)2  2(31.5  36.5)2 
+Total
+783.333
+La posición y la interacción de la posición y los efectos de la
+máquina son relevantes. El efecto de la máquina en las ventas no
+es importante.
+e)
+Fuente
+SS
+gl
+MS
+F
+c)
+Tratamiento
+204.167
+204.167
+43.75
+Bloques
+76.000
+38.000
+8.14
+Error
+9.333
+4.667
+ANOVA de una vía: Ventas contra posición D-320
+Fuente
+gl
+SS
+MS
+F
+P
+Posición
+364.50
+364.50
+40.88
+0.001
+Error
+53.50
+8.92
+Total
+289.5000
+Total
+418.00
+f)
+43.75 > 18.5, por lo tanto, rechace H0. Hay una diferencia entre
+los tratamientos. 8.14 < 19.0, por lo tanto, no rechace H0
+para los bloques. No hay diferencia entre los bloques.
+17.
+Para tratamiento:
+Para bloques:
+ANOVA de una vía: Ventas contra posición J-1 000
+Fuente
+gl
+SS
+MS
+F
+P
+Posición
+84.5
+84.5
+5.83
+0.052
+Error
+87.0
+14.5
+1  2  3  4  5
+H0:
+1  2  3
+H0:
+H1: No todas las medias
+H1: No todas las medias
+son iguales
+son iguales
+Rechace si F > 4.46
+Rechace si F > 3.84
+Total
+171.5
+ANOVA de una vía: Ventas contra posición UV-57
+Fuente
+gl
+SS
+MS
+F
+P
+Fuente
+SS
+gl
+MS
+F
+Posición
+112.5
+112.5
+10.38
+0.018
+Error
+65.0
+10.8
+Tratamiento
+62.53
+31.2650
+5.75
+Bloques
+33.73
+8.4325
+1.55
+Error
+43.47
+5.4338
+Total
+177.5
+Total
+139.73
+Recomendaciones utilizando los resultados estadísticos y las
+ventas medias graficadas en el inciso a): posicione la máquina
+D-320 fuera. De manera estadística, la posición de J-1 000 no
+importa. Posicione la máquina UV-57 dentro.
+23.
+gl1  21  1  20;
+gl2  18  1  17. Se rechaza H0 si F > 3.16.
+Hay una diferencia entre los turnos, no entre empleados.
+19.
+Fuente
+SS
+gl
+MS
+F
+P
+Tamaño
+156.333
+78.1667
+1.98
+0.180
+Peso
+98.000
+98.000
+2.48
+0.141
+Interacción
+36.333
+18.1667
+0.46
+0.642
+Error
+473.333
+39.444
+1 7 
+2.
+H1:
+1  
+2;
+H0:
+F
+(45 600)2
+(21 330)2
+4.57
+Total
+764.000
+Rechace H0. Hay más variación entre los precios de venta de las
+casas con frente al mar.
+25.
+Sharkey: n  7
+White:
+n  8
+a)
+Como el valor p (0.18) es mayor a 0.05, no hay diferencia entre
+las medias del tamaño.
+b)
+El valor p de Peso (0.141) también es mayor que 0.05. Por lo
+tanto, no hay diferencia entre esas medias.
+c)
+No existe una interacción significativa porque el valor p (0.642)
+es mayor a 0.05.
+21.
+a)
+sw  22.95
+ss  14.79
+w 7 
+s.
+H1:
+w  
+gls  7  1  6;
+glw  8  1 7 Rechace H0 si F > 8.26.
+s;
+H0:
+Gráfica de interacción (medias de datos) de ventas
+F  (22.95)2
+(14.79)2  2.41
+Posición
+Dentro
+Fuera
+No puede rechazar H0. No hay diferencia entre las variaciones de
+las ventas mensuales.
+27.
+a)
+H0: 1  2  3  4
+H1: No todas las medias de tratamiento son iguales.
+b)
+  .05
+Rechace H0 si F > 3.10.
+c)
+Media
+Fuente
+SS
+gl
+MS
+F
+Tratamiento
+4  1  3
+503
+1.67
+Error
+24  4  20
+Total
+24  1  23
+d)
+No rechace H0.
+uv-57
+d-320
+j-1 000
+Máquina

@@ -1,0 +1,22 @@
+El resultado obtenido, P1, se utiliza para calcular el valor presente P de la anualidad
+en el mes 0, el momento inicial, utilizando, de nuevo, la función VA. Hay que tener
+cuidado de escoger una celda diferente y vacía en donde se copiará el resultado.
+Observe en la figura 7.21 cómo el valor P1 se convierte en un valor futuro al calcular P.
+Vea la figura 7.21.
+Figura 7.21
+Al hacer clic en Aceptar, el resultado se muestra en la celda A3. Vea la figura 7.22.
+Figura 7.22
+Debido a que se dio enganche de $2000, el precio de contado de la batidora es:
+7280  2000  $9280
+■
+Ejercicios
+Utilizando la hoja de cálculo Excel, resuelva los siguientes ejercicios.
+1. En una mueblería se puede comprar una recámara de 6 piezas en $52 910.
+También se puede comprar a crédito mediante 12 pagos mensuales, empezando
+con la primera mensualidad dentro de 4 meses. Si la tasa de interés es del 2.5%
+mensual, ¿de cuánto será la mensualidad a pagar?
+2. Una máquina usada en la industria textil tiene un precio de contado de $1 630 000.
+Se puede comprar a crédito mediante pagos mensuales vencidos de $139 780.
+Si se concede un período de gracia de 6 meses y la tasa de interés es del 20% capitalizable mensualmente, calcule el número de pagos necesarios para liquidar
+el adeudo.
+Anualidades vencidas, anticipadas y diferidas

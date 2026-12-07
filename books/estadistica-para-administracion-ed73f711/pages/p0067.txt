@@ -1,0 +1,26 @@
+.SQ@RQDOQDRDMS@BHNMDRFQƥB@R
+F
+Figura 1.29
+3. Oprimir el botón seleccionar datos en la barra de herramienta de gráficos, después aparece la
+ventana seleccionar datos de origen y en la subventana etiquetas del eje horizontal oprimir el
+botón editar, después seleccionar todos los datos de la columna del límite superior de los intervalos de clase del cuadro de distribución de frecuencia, utilizando la ventana de Rótulos del
+eje.
+4. Especificar el título de la gráfica, la etiqueta del eje X (equis) y la del eje de las Y; después,
+desactivar líneas de división y leyendas ver figura 1.29.
+Otras representaciones gráficas
+En la presentación de los resultados de un estudio es muy común utilizar diferentes tipos de gráficas. Hasta aquí se han estudiado los histogramas, los polígonos de frecuencia y las ojivas, pero
+no solo hay este tipo de gráficas también se pueden presentar los datos y cálculos estadísticos en
+otras formas gráficas. A continuación se listan algunos tipos de estas representaciones gráficas.
+Gráfica de barra o columna simple.
+Gráfica de barras agrupadas.
+Gráfica de barras de desviaciones.
+Gráfica de sectores.
+Mapas estadísticos.
+Gráficas pictóricas
+Gráficas de barras (columnas) simples para datos cualitativos
+Esta es la más sencilla de las gráficas, y consiste en representar datos mediante una barra o columna simple, la cual puede colocarse horizontal o verticalmente.
+En la construcción de este tipo de gráfico se utilizan las variables cualitativas y cuantitativas
+discretas. Algunas de las características de estas variables son que no tienen intervalos de clase por
+carecer de sentido tampoco se calcula la frecuencia acumulada, no hay polígono de frecuencias ni
+ojivas para estas. Por tanto, con las variables cualitativas solo pueden construirse gráficas de barras (columnas) simples, tanto para las frecuencias absolutas de cada categoría como para las
+frecuencias relativas de estas.

@@ -1,0 +1,53 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+2.1 Introducción
+El altamente competitivo negocio de la venta de automóviles al menudeo en
+Estados Unidos ha sufrido un cambio significativo durante los últimos años.
+Estos cambios desataron eventos como:
+•
+Las quiebras de General Motors y Chrysler en 2009.
+•
+La eliminación de marcas bien conocidas, como Pontiac y Saturno.
+•
+El cierre de más de 1 500 distribuidoras locales.
+•
+El colapso de la disponibilidad de créditos al consumidor.
+•
+La consolidación de grupos de concesionarias.
+Por tradición, una familia local poseía y manejaba la concesionaria de la
+comunidad, que pudo haber incluido a uno o dos fabricantes, como Pontiac y
+GMC Trucks o Chrysler y la popular línea Jeep. Sin embargo, compañías hábilmente administradas y bien financiadas han adquirido recientemente las concesionarias locales en extensas
+regiones de ese país. Al adquirirlas, estos grupos traen consigo sus prácticas de venta acostumbradas, plataformas tecnológicas comunes de software y hardware, y técnicas de presentación de informes administrativos. El objetivo consiste en proporcionar al consumidor una
+mejor experiencia de compra, mientras se incrementa la rentabilidad. Con frecuencia, estas
+megaconcesionarias emplean alrededor de diez mil personas, que generan varios miles de
+millones de dólares en ventas anuales, poseen más de cien franquicias y se cotizan en la Bolsa
+de Valores de Nueva York o NASDAQ. Hoy en día, la megaconcesionaria más grande es
+AutoNation (símbolo bursátil AN). Otros incluyen Penske Auto Group (PAG y la segunda más
+grande), Asbury Automotive Group (ABG) y Hendrick Auto Group (empresa privada).
+El Applewood Auto Group comprende cuatro concesionarias. El grupo vende una amplia
+gama de vehículos, entre ellas las marcas económicas de importación Kia y Hyundai, la línea
+de alta calidad de sedanes BMW y Mercedes Benz y una línea completa de automóviles y
+camiones Ford y Chevrolet.
+La señora Kathryn Ball es miembro del equipo de alta gerencia de Applewood Auto Group,
+cuyas oficinas corporativas son adyacentes a Hilltop Motors. Es responsable de rastrear y
+analizar los precios de venta y la rentabilidad de los vehículos. A ella le gustaría resumir las
+ganancias obtenidas de la venta de los vehículos en tablas y gráficas que pudiese revisar cada
+mes. A partir de estas tablas y gráficas desea conocer la ganancia por vehículo vendido, así
+como las ganancias más bajas y más altas. Además, está interesada en describir el perfil
+demográfico de los compradores. ¿Qué edades tienen? ¿Cuántos vehículos han adquirido
+previamente de una de las distribuidoras de Applewood? ¿Qué tipo de vehículo compraron?
+El Applewood Auto Group opera cuatro distribuidoras:
+•
+Tionesta Ford Lincoln Mercury vende automóviles y camiones Ford, Lincoln y Mercury.
+•
+Olean Automotive Inc. tiene la franquicia de
+Nissan y las marcas Chevrolet, Cadillac y
+camiones GMC.
+•
+Sheffield Motors Inc. vende Buick, camiones GMC, Hyundai y Kia.
+•
+Hilltop Motors ofrece Chrysler, Dodge y la
+línea Jeep, así como BMW y Volvo.
+Cada mes, la señora Ball recaba datos de
+cada una de las cuatro concesionarias y los ingresa en una hoja de cálculo de Excel. El último mes,
+Applewood Auto Group vendió 180 vehículos en
+sus cuatro distribuidoras. Una copia de sus pri-

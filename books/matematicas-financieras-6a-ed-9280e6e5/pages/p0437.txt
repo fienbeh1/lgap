@@ -1,0 +1,41 @@
+y la tasa de interés es del 1.54% bimestral capitalizable cada bimestre?
+¿Cuál es el valor del último depósito? ¿Cuánto se gana de intereses?
+33. Resuelva el ejercicio anterior si los depósitos son anticipados.
+34. Una empresa tiene que realizar 6 pagos semestrales vencidos para liquidar una deuda, de acuerdo con el siguiente esquema:
+Semestre
+Valor del pago ($)
+300 000.00
+319 500.00
+340 267.50
+362 384.89
+385 939.91
+411 026.00
+Si se considera una tasa de interés del 9% semestral capitalizable cada
+semestre,
+a) calcule el capital solicitado en préstamo,
+b) calcule el interés total pagado,
+c) elabore la tabla de amortización y
+d calcule el abono semestral uniforme que reemplazaría a los pagos
+originales.
+35. Un automóvil antiguo se vende en $847 975. El comprador da un enganche de
+$100 000 y se compromete a pagar el saldo mediante pagos mensuales que
+crecen al 5%, siendo el primer pago por $12 200. Si la tasa de interés es del
+24% capitalizable cada mes, calcule el número de pagos mensuales que es
+necesario efectuar.
+36. ¿Cuántos depósitos quincenales vencidos serán necesarios para acumular $100 000, sabiendo que el primer depósito será de $2500 y los depósitos
+siguientes crecerán al 3%? La tasa de interés es del 14% anual convertible
+quincenalmente.
+37. Se compra un proyector, cuyo precio de contado es de $21 000, mediante
+abonos quincenales que aumentan al 12% sucesivamente. Si el primer abono
+es de $952.60 y la tasa de interés es del 28.2% capitalizable cada quincena,
+¿cuánto abonos saldan la deuda? ¿Cuál es el valor del último abono?
+38. Una tienda especializada en equipo de cómputo vende una computadora
+a crédito, bajo el siguiente esquema: sin enganche y 13 mensualidades
+vencidas de $1388 cada una, calculadas con una tasa de interés del 33%
+anual capitalizable cada mes.
+Ramiro desea comprar una de estas computadoras, pero desea pagarla
+bajo el siguiente esquema de crédito: sin enganche y 6 mensualidades
+vencidas crecientes en sucesión aritmética, siendo $500 el valor del gradiente. Si el dueño de la tienda acepta la forma de pago propuesta por
+Ramiro y si la tasa de interés es la misma, encuentre el valor de los pagos
+mensuales equivalentes.
+Matemáticas financieras

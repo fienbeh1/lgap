@@ -1,0 +1,85 @@
+14.5 Evaluación de las suposiciones de la regresión múltiple
+8.
+La siguiente captura de pantalla de regresión se obtuvo de un estudio de empresas de arquitectura. La variable dependiente es la cantidad total de honorarios, en millones de dólares.
+Factor de
+predicción
+Coef
+SE Coef
+T
+Valor p
+Constante
+7.987
+2.967
+2.69
+—
+X1
+0.12242
+0.03121
+3.92
+0.000
+X2
+0.12166
+0.05353
+2.27
+0.028
+X3
+0.06281
+0.03901
+1.61
+0.114
+X4
+0.5235
+0.1420
+3.69
+0.001
+X5
+0.06472
+0.03999
+1.62
+0.112
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+Valor p
+Regresión
+3710.00
+742.00
+12.89
+0.000
+Error residual
+2647.38
+57.55
+Total
+6357.38
+X1 es el número de arquitectos que trabajan en la compañía.
+X2 es el número de ingenieros que trabajan en la compañía.
+X3 es el número de años invertidos en proyectos de cuidado de la salud.
+X4 es el número de estados en los que opera la empresa.
+X5 es el porcentaje del trabajo de la empresa que se relaciona con el cuidado de la salud.
+a) Elabore la ecuación de regresión.
+b) ¿Cuál es el tamaño de la muestra? ¿Cuántas variables independientes hay?
+c) Realice una prueba de hipótesis global para ver si alguno de los coeficientes de regresión del
+conjunto puede ser diferente de 0. Utilice el nivel de significancia 0.05. ¿Cuál es su conclusión?
+d) Realice una prueba de hipótesis por cada variable independiente. Utilice el nivel de significancia 0.05. ¿Qué variables consideraría eliminar?
+e) Formule una estrategia para eliminar variables independientes en este caso.
+14.5 Evaluación de las suposiciones
+de la regresión múltiple
+En la sección anterior se describieron métodos para evaluar de manera estadística la ecuación
+de regresión múltiple. Los resultados de la prueba permitieron saber si al menos uno de los
+coeficientes no era igual a cero y se describió un proceso de evaluación de cada coeficiente
+de regresión. También se analizó el proceso de toma de decisiones para incluir y excluir variables independientes en la ecuación de regresión múltiple.
+Es importante saber que la validez de las pruebas estadísticas global e individual parte de
+varias suposiciones. Es decir, si las suposiciones no son válidas, los resultados pueden estar
+sesgados o ser confusos. Sin embargo, se debe mencionar que en la práctica no siempre es
+posible un apego estricto a las suposiciones siguientes. Por fortuna, las técnicas estadísticas
+que se analizan en este capítulo parecen funcionar muy bien aunque se viole una o más de las
+suposiciones. Incluso si los valores de la ecuación de regresión múltiple tienen cierta “desviación”, las estimaciones que proporciona estarán más cerca que cualquiera que se pudiera
+hacer de otra manera. En general, los procedimientos estadísticos son lo bastante robustos
+para superar las violaciones de algunas suposiciones.
+En el capítulo 13 se enumeraron las suposiciones necesarias para la regresión cuando se
+consideró sólo una variable independiente. (Vea la sección 13-8, página 490.) Las suposiciones de la regresión múltiple son similares.
+1.
+Existe una relación lineal. Es decir, existe una relación directa entre la variable dependiente y el conjunto de variables independientes.

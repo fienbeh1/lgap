@@ -1,0 +1,53 @@
+78 Administración de proyectos
+3.5 Herramientas de software
+Sugerimos al lector revisar las siguientes herramientas de software que podrán resultar
+de utilidad para su trabajo en administración de proyectos, en particular en la fase de
+iniciación.
+PRODUCTO/
+TIPO DE
+LICENCIA
+Es una suite de aplicaciones de código abierto basadas en Web que
+contiene: seguimiento de tareas, control de incidencias, plantillas
+para websites, envíos de email y fax, gestión de contenidos, Intranet,
+groupware, agenda, directorio de personal, gestión de recursos, foros
+y FAQs, Clientes, proveedores e integración con outlook. Desde el
+inicio hasta el cierre del proyecto es útil contar con este tipo de
+herramientas.
+Código abierto
+Hipergate
+Web
+http://www.hipergate.org/
+Es una solución de administración de portafolios que provee formatos
+para ingresar datos de una inversión, scorecards para evaluar inversiones de un portafolio, mapas de inversión para revisar y analizar,
+etcétera.
+Primavera ProSight
+Comercial
+www.primavera.com
+De
+escritorio
+Permite formular y evaluar un proyecto de inversión antes de decidir
+ejecutarlo. Incluye aspectos de mercado, técnicos y fi nancieros.
+DECIDE
+www.decide.com.mx
+Herramientas genéricas
+Es recomendable hacerse de las herramientas que se emplearán en el proyecto, entre ellas de manera especial los CRM (client
+relationship management), que permiten manejar todas las interacciones con el cliente del proyecto y en general con los involucrados en el mismo, incluida la documentación asociada.
+Plantillas de documentos para la fase de iniciación (Enunciado del trabajo, Acta del proyecto, contratos, etc.), que se pueden
+encontrar en páginas como www.ittoolkit, http://offi ce.microsoft.com, www.technologyevaluation.com, entre otras.
+Búsquedas tecnológicas en bases de datos de patentes (www.impi.gob.mx, www.upsto.gov, www.espacenet.org).
+Herramientas de administración de requisitos como DOORS® o RequisitePro®
+Herramientas de estimación preliminar de esfuerzo, tiempo, personal y costo. Algunas son específi cas de proyectos de software
+(COCOMO® http://sunset.usc.edu/csse/research/COCOMOII/cocomo_main.html).
+•
+•
+•
+•
+•
+3.6 Ejercicios sugeridos
+1) Los objetivos de un proyecto deben ser tipo SMART (eSpecíficos, Medibles, Alcanzable, Realistas y en el Tiempo establecido). ¿Cuáles de estos criterios de calidad no
+cumplen los siguientes objetivos de proyectos? Vuélvalos a redactar corrigiendo sus
+problemas.
+a) Definir, mediante entrevistas a profundidad, las opiniones de los académicos
+de instituciones de educación media superior sobre las evaluaciones que éstas
+aplican a sus maestros.
+b) Conocer qué piensan todos los involucrados en el sistema educativo medio superior acerca de un sistema de software de evaluación de maestros para determi-

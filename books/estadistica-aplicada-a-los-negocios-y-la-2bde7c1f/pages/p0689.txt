@@ -1,0 +1,45 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+bución normal? Se puede usar la prueba de Anderson-Darling para evaluar estas diferencias.
+En esta prueba, las hipótesis nula y alternativa son las siguientes:
+H0: La población de ganancias sigue una distribución normal.
+H1: La población de ganancias no sigue una distribución normal.
+Los detalles del cálculo de la prueba de Anderson-Darling están fuera del espectro de este
+texto. Sin embargo, mediante un software estadístico, puede observar en el recuadro del
+ángulo superior derecho de la gráfica que se han resumido los cinco estadísticos de la prueba. Se muestran la media, la desviación estándar y el tamaño de la muestra. “AD” es el estadístico de la prueba de Anderson-Darling que se utiliza para probar la hipótesis nula. Como se
+presentó en el capítulo 10, cada estadístico de prueba posee un valor p que se utiliza para
+tomar una decisión con respecto a la hipótesis nula. Elegimos 0.05 como el nivel de significancia para esta prueba, y empleamos la regla de decisión de que si el valor p es mayor que el
+nivel de significancia, no se rechaza la hipótesis nula. Como el valor p es 0.602, no rechazamos la hipótesis nula. Así que en este caso, con base en los métodos gráficos y al valor p calculado, inferimos que es razonable asumir que las ganancias siguen una distribución normal.
+Autoevaluación 17-3
+Consulte la autoevaluación 10-4 en la página 355. En ese problema, una máquina se calibra para
+llenar una pequeña botella con 9.0 gramos de medicamento. Una muestra de ocho botellas reveló
+las siguientes cantidades (en gramos) en cada botella. Se realizó una prueba de hipótesis con respecto a la media. Para hacer la prueba, la suposición fue que los datos muestrales seguían una distribución normal.
+9.2
+8.7
+8.9
+8.6
+8.8
+8.5
+8.7
+9.0
+A continuación se presenta una gráfica que muestra una distribución acumulativa normal y las frecuencias acumulativas de los pesos. ¿Es razonable la suposición normal? Cite dos evidencias que
+sustenten su decisión. Utilice un nivel de significancia de 0.01.
+Trazo de probabilidad de gramos
+Normal
+Media
+8.8
+0.2268
+0.185
+0.865
+Desv. est.
+N
+AD
+Valor p
+Porcentaje
+8.2
+8.4
+8.6
+8.8
+9.0
+9.2
+9.4
+Gramos

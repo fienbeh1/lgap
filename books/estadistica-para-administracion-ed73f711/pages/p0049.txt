@@ -1,0 +1,70 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+C
+Cuadro 1.30
+EJEMPLO 16
+Intervalos de clase no exactos
+Intervalos de clase exactos
+12-16
+11.-16.5
+17-21
+16.5-21.5
+22-26
+21.5-26.5
+Para construir los intervalos de clase no exactos (ficticios) con longitudes mayores que la unidad, como se aprecia en el cuadro 1.30, al límite inferior se le suma la longitud menos una unidad
+(ti – 1):
+lsup 5 linf + (ti – 1)
+lsup 5 12 + (5 – 1)
+(1.14)
+lsup 5 16
+1. Para construir el segundo intervalo, se sabe que el límite superior del primer intervalo es 16 y
+el límite inferior del segundo intervalo de clase es 17, por lo que hay un salto o interrupción
+de unidad. Como se dijo al límite inferior del segundo intervalo de clase que inicia en 17, se le
+debe de sumar 4 (5 – 1 5 4) para encontrar el valor del límite superior de este intervalo, y se
+continúa procediendo así para encontrar los intervalos de clase siguientes.
+2. En los intervalos de clase exactos, se inicia la construcción del primer intervalo de clase con el
+dato más pequeño de la serie de datos, a este se le resta el error mínimo permitido, con lo que se
+obteniene el límite inferior, y para el límite superior del intervalo se le suma la longitud del intervalo. El límite superior del primer intervalo corresponde al límite inferior del segundo intervalo de clase, a este se le suma la longitud y el resultado corresponde al valor del límite superior.
+Los demás intervalos de clase que conforman el cuadro de distribución de frecuencias se construyen siguiendo este procedimiento. Al utilizar siempre esta técnica de elaboración, el primer
+intervalo contiene al menor de los datos y el último intervalo al mayor.
+3. Una vez establecidos todos los límites reales de clase en el cuadro, se efectúa la clasificación de
+los datos en cada intervalo para determinar así la frecuencia de cada clase ( fi ).
+4. Por último se construye el cuadro de frecuencia definitiva, el cual, en su primera columna contiene, la clase; en la segunda, los intervalos reales de clase; y en la tercera, las frecuencias de
+clase (o frecuencias absolutas).
+Para elaborar un cuadro de distribución de frecuencias de una variable continua se utilizan las
+calificaciones de 27 estudiantes del examen propedéutico de estadística para la maestría en administración.
+EJEMPLO 17
+Número de dato
+Calificación
+6.5
+7.4
+6.4
+7.9
+6.7
+7.3
+7.7
+8.7
+6.8
+Número de dato
+Calificación
+7.0
+5.4
+7.5
+8.1
+8.9
+6.6
+5.8
+7.1
+7.2
+Número de dato
+Calificación
+5.7
+6.1
+8.0
+8.5
+6.9
+7.8
+9.7
+8.2

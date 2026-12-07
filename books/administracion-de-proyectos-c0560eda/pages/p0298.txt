@@ -1,0 +1,83 @@
+274 Administración de proyectos
+LOS COSTOS (IRC)
+COSTO (VC)
+(CPTR-CRTR)
+PREVISTO (CPTP)
+(CRTR)
+(CPTR)
+TAREA
+1. Iniciación
+$10 200.00
+$10 200.00
+$10 000.00
+$200.00
+1.02
+1.1 Junta de inicio
+con el rector
+$1 400.00
+$1 400.00
+$2 100.00
+($700.00)
+0.67
+1.2 Elaborar Enunciado
+del trabajo
+$4 200.00
+$4 200.00
+$4 200.00
+$0.00
+1.00
+1.3 Aprobar proyecto
+$1 400.00
+$1 400.00
+$2 100.00
+1.4 Elaborar Acta
+del proyecto
+$3 200.00
+$3 200.00
+$1 600.00
+2. Convocatoria
+$9 106.67
+$9 106.67
+$9 536.67
+2.1 Proponer y aprobar
+a los miembros
+del jurado
+$550.00
+$550.00
+$550.00
+2.2 Adquirir materiales
+$2 190.00
+$2 190.00
+$2 500.00
+2.3 Arrendar computadora
+e impresora
+$2 066.67
+$2 066.67
+$2 066.67
+2.4 Elaborar convocatoria
+de la feria
+$1 500.00
+$1 500.00
+$900.00
+2.5 Revisar y aprobar
+convocatoria
+$400.00
+$400.00
+$400.00
+2.6 Divulgar
+convocatoria
+$2 400.00
+$2 400.00
+$1 920.00
+2.7 Convocatoria
+divulgada
+$0.00
+$0.00
+$1 200.00
+Tabla 5.7 Tabla de indicadores de costo
+2) Se ha implementado un sistema para evaluar el grado de satisfacción de los visitantes a la Feria Estudiantil de Nuevos Productos. Para ello, a la salida hay un
+touch screen con cinco caritas —desde la más sonriente (5) hasta la más triste (1)—.
+Además, un miembro del equipo de atención a visitantes les pide a éstos que llenen
+un pequeño formulario anónimo donde pueden anotar sus críticas y elogios. Se
+ha planeado que el promedio sea de 4.5. Los valores tomados se muestran en la
+siguiente tabla.

@@ -1,0 +1,49 @@
+Planifi cación del proyecto 133
+c) Matriz de requisitos vs. características de los paquetes de software a considerar
+d) Reporte de selección del software
+e) Contrato de adquisición del software
+f) Manual de los procesos de producción actualizados
+g) Reporte del entrenamiento del usuario fi nal
+h) El software instalado y operando
+i) Los manuales del usuario y técnico del software
+j) Reporte de evaluación del proyecto
+5. Criterios de éxito
+Al terminar el proyecto, éste habrá sido exitoso si:
+Se han automatizado todos los procesos de la empresa al término de un año.
+El usuario fi nal cuenta con la información necesaria para realizar su trabajo de acuerdo con los requisitos previamente especifi cados.
+•
+•
+6. Factores de éxito
+Será determinante para lograr los objetivos del proyecto:
+El involucramiento directo de la presidencia y de la dirección general en el proyecto.
+La autoridad real con la que cuente la administradora del proyecto para convocar al equipo de trabajo de la
+empresa e involucrarlo en las actividades respectivas.
+La actitud de colaboración muy activa del equipo de trabajo de los diferentes procesos.
+Que el equipo de trabajo seleccionado que labora en los diversos procesos de la empresa disponga de tiempo
+sufi ciente para participar, del orden de 25% de su jornada laboral, durante el periodo en que se trabajará su
+proceso.
+Que el equipo de trabajo , que será la fuerza laboral, esté dedicado de tiempo completo al proyecto.
+La selección que hagan los consultores del equipo de trabajo participante y su administración.
+•
+•
+•
+•
+•
+•
+7. Matriz de fl exibilidad
+VARIABLE
+FLEXIBLE
+RÍGIDO
+Alcance
+X
+Se deben automatizar todos los procesos considerados.
+Tiempo
+x
+Se desea terminar en 12 meses, con una tolerancia de un mes.
+Costo
+X
+No pasar de 500 mil pesos.
+Calidad
+x
+Se usan normas de calidad sólo como referencia.
+Proyecto. Selección e implantación de un software

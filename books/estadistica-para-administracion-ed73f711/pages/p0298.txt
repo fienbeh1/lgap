@@ -1,0 +1,90 @@
+Capítulo 7 Estadística inferencial
+Z 5 nivel de confianza (valor estandarizado a una distribución de probabilidad normal o a
+la distribución de probabilidad seleccionada).
+S 5 desviación estándar muestral.
+n 5 número de observaciones (datos) que forman la muestra.
+Con base en la ecuación (7.3) puede establecerse un intervalo de confianza para la media de 90%,
+95%, 99% u otro porcentaje únicamente con los datos de una muestra tomada de la población de
+estudio.
+Se desea estimar el gasto ($) semestral en fotocopias de los alumnos de una universidad en Monterrey, Nuevo León, para lo cual se toma una muestra de gasto de 35 alumnos.
+EJEMPLO 5
+1 151.25
+1 352.65
+983.45
+1 365.10
+942.70
+1 577.75
+335.50
+862.30
+1 126.55
+1 184.10
+1 046.35
+1 110.50
+1 050.85
+851.60
+1 459.55
+1 252.00
+373.90
+1 057.40
+1 064.45
+1 018.25
+996.90
+941.95
+767.35
+1 598.55
+1 598.65
+1 343.25
+1 617.70
+1 300.75
+1 013.25
+1 402.55
+1 069.35
+1 108.95
+1 326.15
+1 074.85
+975.85
+La estimación deberá incluir un intervalo de confianza de 95% del gasto promedio en fotocopias
+de esa población estudiantil.
+Solución
+Con base en la información proporcionada se observa que no se tiene idea del valor de la media
+poblacional de gasto, así como tampoco de la desviación estándar de ese gasto. Por tanto, solo
+queda elaborar una estimación puntual para ambos parámetros con los datos de la muestra.
+Media aritmética de la muestra 5 $1 122.92
+Desviación estándar de la muestra 5 $295.47
+Error estándar 5
+$295.47
+$49.94
+Con base en la ecuación (7.3), y si consideramos que la distribución del gasto se comporta como
+una normal, entonces se establece el intervalo de confianza para 95% como:
+⎛
+⎝⎜
+⎞
+⎠⎟
+X
+Z
+S
+n
+⎛
+⎝⎜
+⎞
+⎠⎟
+$1122.92
+1.96 $295.47
+$1122.92 6 $97.88
+$1 025.04 d $1 122.92 S $1 220.80
+$1 025.04 # m # $1 220.80
+Pero si se considera que el gasto se comporta con una distribución de probabilidad t (la cual se
+revisa más adelante), el intervalo de confianza para 95% sería:
+⎛
+⎝⎜
+⎞
+⎠⎟
+α
+6 ( ,
+)
+X
+t
+S
+n
+gl
+t(~,gt) 5 valor crítico de la distribución t (estandarizado) con:

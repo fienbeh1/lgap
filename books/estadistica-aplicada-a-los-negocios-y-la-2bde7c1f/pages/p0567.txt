@@ -1,0 +1,42 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Hay otras situaciones que pueden tener lugar cuando se estudia la interacción entre variables
+independientes.
+1.
+Es posible tener una interacción de tres vías entre las variables independientes. En el
+ejemplo del costo de la calefacción, podría haber considerado la interacción de tres vías
+entre temperatura, aislamiento y antigüedad del calentador.
+2.
+Es posible que exista interacción donde una de las variables independientes esté en escala nominal. En el ejemplo del costo de calefacción, podría haber estudiado la interacción
+entre temperatura y garaje.
+Estudiar todas las interacciones posibles puede ser muy complejo. Sin embargo, con frecuencia una consideración cuidadosa de todas ellas proporciona una visión útil de los modelos de
+regresión.
+14.8 Regresión por pasos
+En el ejemplo del costo de calefacción (vea la información muestral en las tablas 14-1 y 14-2)
+se consideraron cuatro variables independientes: temperatura externa media, cantidad de aislamiento en la casa, antigüedad del calentador, y si había garaje o no. Para elaborar la ecuación, primero realizó una prueba global o “todo de una vez” para determinar si alguno de los
+coeficientes de regresión era significativo. Cuando determinó que al menos uno era significativo, probó los coeficientes de regresión de manera individual para ver cuáles eran importantes. No incorporó las variables independientes que no tenían coeficientes de regresión
+significativos, e incorporó las otras. Al retener las variables independientes con coeficientes significativos, determinó la ecuación de regresión en la que se empleó el número menor de
+variables independientes. Esto facilitó interpretar la ecuación de regresión y explicó tanta variación como fue posible de la variable dependiente.
+OA10 Explicar la regresión
+por pasos.
+Ahora se describe la técnica denominada regresión por pasos, más eficiente para determinar la ecuación de regresión.
+REGRESIÓN POR PASOS Método paso por paso para determinar la ecuación de regresión que
+se inicia con una sola variable independiente y agrega o elimina variables independientes
+una por una. En la ecuación de regresión sólo se incluyen las variables independientes con
+coeficientes de regresión distintos de cero.
+En el método por pasos se desarrolla una secuencia de ecuaciones. La primera de ellas sólo
+contiene una variable independiente. Sin embargo, ésta proviene del conjunto propuesto de
+variables independientes que explica la mayoría de la variación de la variable dependiente. En
+otras palabras, si calcula todas las correlaciones simples entre cada una de las variables independientes y la variable dependiente, en el método por pasos primero se selecciona la variable independiente que tiene la correlación más fuerte con la variable dependiente.
+Luego, en este método se analizan las variables independientes y después se selecciona
+la que explicará el porcentaje mayor de la variación aún no explicada. Este proceso continúa
+hasta incluir en la ecuación de regresión todas las variables independientes con coeficientes
+de regresión significativos. Las ventajas del método por pasos son:
+1.
+Sólo se ingresan en la ecuación las variables independientes con coeficientes de regresión significativos.
+2.
+Los pasos comprendidos en el desarrollo de la ecuación de regresión son claros.
+3.
+Es eficaz para determinar la ecuación de regresión sólo con coeficientes de regresión significativos.
+4.
+Se muestran los cambios del error estándar de estimación múltiple y el coeficiente de
+determinación.

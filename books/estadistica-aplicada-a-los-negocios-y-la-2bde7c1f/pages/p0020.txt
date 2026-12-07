@@ -1,0 +1,88 @@
+Contenido
+xix
+7.5 Aproximación de la distribución normal
+a la binomial
+6.3 Variables aleatorias
+Variable aleatoria discreta
+Variable aleatoria continua
+Factor de corrección de continuidad
+Cómo aplicar el factor de corrección
+6.4 Media, varianza y desviación estándar
+de una distribución de probabilidad discreta
+Ejercicios
+7.6 La familia de distribuciones exponenciales
+Media
+Varianza y desviación estándar
+Ejercicios
+Ejercicios
+Resumen del capítulo
+6.5 Distribución de probabilidad binomial
+Ejercicios del capítulo
+¿Cómo se calcula una probabilidad binomial?
+Tablas de probabilidad binomial
+Ejercicios de la base de datos
+Comandos de software
+Ejercicios
+Respuestas a las autoevaluaciones
+Distribuciones de probabilidad binomial
+acumulada
+Ejercicios
+Repaso de los capítulos 5 a 7
+6.6 Distribución de probabilidad
+hipergeométrica
+Glosario
+Problemas
+Ejercicios
+Casos
+6.7 Distribución de probabilidad de Poisson
+Test de práctica
+Ejercicios
+Resumen del capítulo
+Capítulo
+Ejercicios del capítulo
+8 Métodos de muestreo y teorema
+central del límite
+Ejercicios de la base de datos
+Comandos de software
+8.1 Introducción
+Respuestas a las autoevaluaciones
+8.2 Métodos de muestreo
+Razones para muestrear
+Muestreo aleatorio simple
+Muestreo aleatorio sistemático
+Muestreo aleatorio estratificado
+Muestreo por conglomerados
+Capítulo
+7 Distribuciones de probabilidad
+continua
+Ejercicios
+7.1 Introducción
+8.3 “Error” de muestreo
+7.2 La familia de distribuciones de probabilidad
+uniforme
+8.4 Distribución muestral de la media
+Ejercicios
+Ejercicios
+7.3 La familia de distribuciones de probabilidad
+normal
+8.5 Teorema central del límite
+Ejercicios
+7.4 Distribución de probabilidad normal
+estándar
+8.6 Uso de la distribución muestral
+de la media
+Aplicaciones de la distribución normal
+estándar
+Regla empírica
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios
+Ejercicios del capítulo
+Determinación de áreas bajo la curva normal
+Ejercicios de la base de datos
+Ejercicios
+Comandos de software
+Ejercicios
+Respuestas a las autoevaluaciones
+Ejercicios

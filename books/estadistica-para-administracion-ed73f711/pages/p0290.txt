@@ -1,0 +1,39 @@
+Capítulo 7 Estadística inferencial
+Estadística inferencial
+La inferencia estadística tiene como objetivo generalizar o inferir conclusiones útiles acerca de la
+totalidad de las observaciones, es decir, conclusiones que sean válidas para toda una población a
+partir del análisis de los datos coleccionados de una muestra de ella. La inferencia estadística
+constituye la base teórica del muestreo, esto es, permite conocer el todo (la población de interés)
+con cierta aproximación a partir del estudio de una parte, que es precisamente la muestra que se
+obtiene de esa población.
+Es importante mencionar que la descripción de un todo o población con base en los principios
+de la estadística inferencial no da una certeza completa de las medidas que se desea conocer de
+ella, ya que están sujetas a un posible error, a causa de que las unidades seleccionadas (muestra),
+más o menos numerosas, no hayan sido escogidas de acuerdo con ciertos procedimientos y que la
+variabilidad de las características de estudio sea más o menos grande. Sin embargo, la aproximación de las medidas de la población que se estudia, a partir de los datos de la muestra, es muy
+cercana a las medidas que se obtendrían si se estudiara toda la población.
+Obsérvese que estudiar toda una población es, en muchos casos, muy difícil, si no es que imposible. Por ejemplo, suponga que la compañía que lanzará el producto novedoso, el cual puede
+adquirirse por cualquier individuo (niño, joven, adulto o adulto mayor), desea venderlo en México. ¿Cuántos clientes potenciales tiene? (a la fecha hay más de 100 millones de estos) y ¿cuántos de
+ellos lo comprarán? Estas serían las dos primeras preguntas que se haría la compañía. Responderlas, como puede observarse, no es fácil, y para ello se requiere recurrir a la inferencia estadística.
+Estimación
+Una de las primeras herramientas de análisis de una población que emplea la inferencia estadística es la estimación, la cual consiste en determinar los parámetros1 desconocidos de una población
+a partir de los datos de una muestra que ha sido obtenida de ella.
+Los datos de la muestra permiten obtener estadísticos (media, mediana, desviación estándar,
+etc.), los cuales se utilizan como estimadores de los parámetros de la población. Por ejemplo, la
+media aritmética de una muestra es un estimador de la media de la población m, de donde ha sido
+obtenida esta muestra.
+La estimación se divide en:
+Estimación puntual.
+Estimación por intervalos.
+Estimación puntual
+Esta es la herramienta de inferencia estadística más sencilla, ya que con ella solo es necesario
+calcular un único valor o estadístico de los datos que se han obtenido de la muestra de una población. Este valor único o estadístico se convierte en el estimador del parámetro poblacional.
+Este tipo de estimación se conoce como estimación puntual o de punto, ya que mediante un solo
+valor o punto se caracteriza el parámetro de la población en estudio.
+Para poder utilizar este tipo de estimación es necesario suponer que la población de estudio se
+comporta como una distribución normal, de aquí que la media aritmética de una muestra será el
+estimador de la media poblacional, la mediana muestral será un estimador de la mediana poblacional, la desviación estándar muestral será un estimador de la desviación estándar poblacional y
+la proporción en una muestra podrá utilizarse como un estimador de la proporción de la población.
+Un valor específico calculado para una muestra (es decir, un estadístico de la muestra) constituye una estimación del parámetro de la población.
+1 Recuérdese que un parámetro es una estadística que se obtiene de una característica particular de una población, al estudiar
+todos los elementos que la forman.

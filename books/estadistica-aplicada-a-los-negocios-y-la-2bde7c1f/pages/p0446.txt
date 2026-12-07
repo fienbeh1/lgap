@@ -1,0 +1,67 @@
+12.5 La prueba ANOVA
+Consulte el apéndice B.4 y el nivel de significancia de 0.01. Muévase horizontalmente por la parte superior de la página a tres grados de libertad del numerador.
+Después vaya hacia abajo por esa columna hasta la fila con 18 grados de libertad. El valor en esta intersección es 5.09. Por lo tanto, la regla de decisión es
+rechazar H0 si el valor calculado de F es mayor que 5.09.
+Paso 5: Seleccione la muestra, realice los cálculos y tome una decisión. Es convenienOA4 Organizar datos en
+una tabla ANOVA para su
+análisis.
+te resumir los cálculos del estadístico F en una tabla ANOVA. El formato de una
+tabla ANOVA es como sigue. En los paquetes de software estadístico también se
+emplea este formato.
+Tabla ANOVA
+Fuente de variación
+Suma de cuadrados
+Grados de libertad
+Media cuadrática
+F
+Tratamientos
+SST
+k  1
+SST(k  1)  MST
+MSTMSE
+Error
+SSE
+n  k
+SSE(n  k)  MSE
+Total
+SS total
+n  1
+Hay tres valores, o suma de cuadrados, para calcular el estadístico de prueba F. Estos
+valores se determinan al obtener SS total y SSE, después SST mediante una resta. El término
+SS total es la variación total, SST es la variación debida a los tratamientos, y SSE es la variación dentro de los tratamientos o el error aleatorio.
+En general, el proceso se inicia al determinar SST total: la suma de las diferencias elevadas al cuadrado entre cada observación y la media global. La fórmula para determinar SS total
+es:
+SS total  ©(X  XG)2
+(12-2)
+donde:
+X es cada observación de la muestra.
+XG
+es la media global o total.
+En seguida se determina SSE o la suma de los errores elevados al cuadrado: la suma de
+las diferencias elevadas al cuadrado entre cada observación y su respectiva media de tratamiento. La fórmula para encontrar SSE es:
+SSE  ©(X  Xc)2
+(12-3)
+donde:
+Xc
+es la media muestral del tratamiento c.
+A continuación se presentan los cálculos detallados de SS total y SSE de este ejemplo.
+Para determinar los valores de SS total y SSE se comienza por calcular la media global o total.
+Hay 22 observaciones y el total es 1 664, por lo cual la media total es 75.64.
+1 664
+75.64
+XG
+Northern
+WTA
+Pocono
+Branson
+Total
+Total de
+la columna
+1 664
+n
+Media
+87.25
+78.20
+72.86
+69.00
+75.64

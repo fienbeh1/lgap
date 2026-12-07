@@ -1,0 +1,74 @@
+Solución
+A  600 000
+i  10% anual  5% semestral  0.05 por semestre
+n  10 retiros semestrales
+⎡
+⎤
+(0.05)(10)
+−
+P
+e
+e
+600 000
+$4 604 575
+=
+−
+⎢⎢⎢
+⎥⎥⎥
+0.05
+■
+=
+−
+⎣
+⎦
+Ejemplo 3
+Una persona compra una camioneta cuyo precio de contado es de $385 000. Da un
+enganche de $50 000 y el resto a pagar en 36 mensualidades. Si la tasa de interés es
+del 1.12% mensual capitalizable en forma continua, ¿cuál es el valor de los pagos
+mensuales?
+Solución
+Despejando A de la fórmula de valor presente y sustituyendo las variables por los
+valores numéricos, se tiene:
+(
+)
+(
+)
+=
+i
+0.0112
+P e
+e
+335 000
+−
+−
+−
+−
+−
+A
+=
+i n
+(0.0112)(36)
+e
+e
+−
+A
+$11 370.84
+Ejercicios
+1. Un trabajador crea un fondo de ahorro a fin de tener un ingreso extra al jubilarse.
+En este momento el trabajador tiene 38 años cumplidos y piensa depositar $1500
+cada bimestre hasta que cumpla los 65 años. Si el fondo produce un interés del
+10% anual capitalizable continuamente, calcule el monto que tendrá al momento de retirarse.
+2. Durante dos años, Lucila depositó $410 cada quincena en una alcancía. Si el banco paga el 0.4% mensual capitalizable continuamente en las cuentas de ahorro,
+¿cuánto dejó de ganar Lucila por los intereses que no recibió?
+3. El ganador del premio mayor de la lotería recibirá $200 000 trimestrales durante
+15 años. Sin embargo, si él así lo desea, puede recibir $7 000 000 en este momento como pago total. ¿Qué le conviene hacer si puede invertir el dinero y ganar el
+10% anual capitalizable en forma continua?
+4. Obtenga el precio de contado de un electrodoméstico por el cual se pagó un enganche del 15% del precio de contado y 18 pagos quincenales de $175 si la tasa
+de interés fue del 28.4% anual capitalizable continuamente.
+5. Ofelia compra un terreno que cuesta $450 000. Paga un enganche del 10% y obtiene un crédito a 5 años de plazo para pagar el resto en mensualidades. Si la tasa
+de interés es del 13% capitalizable continuamente, ¿cuál será el valor del pago
+mensual? ¿A cuánto asciende el total de los intereses que pagará?
+6. ¿Cuánto deberá depositar una persona cada fin de quincena en una cuenta bancaria si desea acumular $300 000 en tres años? ¿Cuál es el interés total ganado?
+La tasa de interés es del 9% con capitalización continua.
+7. ¿Cuántos retiros mensuales de $7500 podrá hacer el señor Morales de una cuenta bancaria cuyo monto es de $532 513 y la tasa de interés es del 8.65% capitalizable en forma continua?
+Matemáticas financieras

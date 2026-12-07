@@ -1,0 +1,64 @@
+Concepto de diario general
+de contabilidad y en función del efecto que estas hayan tenido en las cinco cuentas básicas de activo,
+pasivo, capital, ingreso y gasto. Con este paso, el proceso contable del negocio adquiere un historial o
+registro completo de los sucesos, en orden cronológico y en un solo lugar. Cada operación registrada
+debe tener, por lo menos, un cargo y un abono compensatorio igual.
+Cuando existen dudas sobre cuál es la cuenta contable correcta que debe utilizarse para registrar una transacción
+de negocios, debe consultarse el catálogo de cuentas , el manual contable o ambos.
+En la página electrónica del libro se presenta un ejemplo del manual contable en el que se incluyen las cuentas más importantes que forman parte del sistema de contabilidad de una empresa y los motivos principales por
+los cuales debe afectarse cada una. Consulta dicho manual todas las veces que lo consideres necesario durante
+el estudio de este libro.
+En cada transacción registrada, la suma de los cargos debe ser igual a la suma de los abonos, mecanismo que se conoce como contabilidad por partida doble . En otras palabras, para que el asiento sea
+correcto tiene que estar balanceado.
+Al proceso de registrar las operaciones o transacciones de negocios en el diario
+general se le denomina asentar. Las siete partes básicas de un asiento de diario son:
+1. Fecha.
+2. Nombre de la(s) cuenta(s) a cargar.
+3. Nombre de la(s) cuenta(s) a abonar.
+4. Cantidad(es) a cargar.
+5. Cantidad(es) a abonar.
+6. Explicación.
+7. Referencia.
+Los asientos deben prepararse de manera clara y exacta, y siempre debe recordarse que después de
+determinado tiempo, tanto quien efectúa el asiento como otras personas, tendrán necesidad de leerlo y
+entenderlo; por tanto, es necesario utilizar un formato estándar en las empresas.
+Asentar
+Registro de las operaciones o transacciones de negocios en el diario general.
+Registro de las operaciones en el diario general
+A continuación se presenta un ejemplo sobre cómo realizar el proceso de registro de transacciones en
+el diario general.
+El 10 de junio del 2014, Offi ce Clean, S.A., que se dedica al servicio de limpieza de ofi cinas, compró a una
+agencia de automóviles una camioneta tipo pick-up para integrarla a su equipo de transporte. La camioneta
+tuvo un costo de $180 000 y para ello se expidió el cheque número 2610 de BBVA-Bancomer. En seguida se
+presenta el registro de esta operación en el diario de Offi ce Clean, S.A. (fi gura 3.3).
+Es importante registrar la fecha
+de la transacción
+Cantidad que se
+carga (aumenta)
+Cuenta que se carga
+(aumenta)
+Offi ce Clean, S.A.
+Diario general
+Hoja 1
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 10, 2014
+Equipo de transporte
+1070-4
+$180 000
+Bancos
+1010-3
+$180 000
+Compra de camioneta pick-up para renovación de equipo de reparto, se emitió cheque número 2610 de BBVABancomer
+Cuenta que se abona
+Número de referencia según
+Breve explicación de
+Cantidad que se
+abona (disminuye)
+(disminuye)
+catálogo de cuentas
+la transacción
+Figura 3.3 Registro de operaciones en el diario general.

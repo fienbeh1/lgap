@@ -1,0 +1,34 @@
+6.5 Producción
+El diseño y manufactura del producto han cambiado drásticamente
+en los últimos años, en gran medida debido a la aplicación de la tecnología informática.
+Una de las aplicaciones más útiles en el diseño y desarrollo del
+producto es el diseño asistido por computadora (CAD, por sus siglas
+en inglés). En estos sistemas, a través de la computadora se diseñan
+y manipulan los factores de la producción. Mediante el CAD es posible preparar el diseño del producto y las instrucciones para la fabricación se envían directo a la fábrica; con la manufactura asistida por
+computadora (CAM, por sus sigla en inglés) se planifica el proceso y
+las trayectorias de la maquinaria y de la herramienta, ya que éstas
+son controladas a través de la computadora.
+El diseño asistido por computadora (CAD), la manufactura asistida por computadora (CAM) y el protocolo de automatización de la
+manufactura (MAP) son solamente algunas de las piedras angulares
+de la modernización del proceso de manufactura.
+El sistema CAM incluye el uso de la computadora para ayudar a
+vigilar y controlar el equipo en las diversas fases de la producción.
+Cuando está unido al CAD se convierte en una manufactura integrada por computadora (CIM), el cual recibe también el nombre de CAD/
+CAM; quien, a su vez, funciona dentro de los límites del rediseño de CAM
+y las capacidades de producción.
+Los sistemas CAD/CAM ayudan a diseñar productos mucho más
+rápido que con el enfoque tradicional de papel y lápiz. Éstos son cada vez más importantes y usuales, ya que el ciclo de vida de los productos se está reduciendo, y la calidad y oportunidad para capturar
+el mercado rápidamente es crucial en la globalización.
+Control de la producción
+Una de las técnicas más utilizadas en el control de la producción es el
+MRP y los presupuestos, ambos instrumentos de planeación y control
+para las operaciones, y comprenden la estimación de gastos, ingresos, ventas y costos de distribución, así como la cantidad de materia
+prima necesaria y las unidades producidas al concluir determinado
+periodo. Los distintos presupuestos de producción controlan la materia prima, las compras, la mano de obra directa, los gastos de los departamentos de servicio, los inventarios y otros gastos.
+Control de calidad
+En la actualidad, el control total de la calidad es indispensable para
+lograr la competitividad.
+La calidad es el cumplimiento de los requisitos para la satisfacción
+de las necesidades del cliente.
+Tradicionalmente se considera al control de calidad como una función
+específica del área de producción cuyo objetivo es verificar la calidad

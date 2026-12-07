@@ -1,0 +1,91 @@
+Coeficiente de determinación
+En el numerador, la variación de valores de Yi alrededor de la recta de regresión (en este caso
+la diferencia entre Yi y Yi ) es cero, por lo que en el numerador tiene como resultado una sumatoria
+igual a cero:
+n
+(
+)
+∑
+ˆ
+Y
+Y
+i
+i
+i
+5 2
+5 2 5
+r
+(
+)
+n
+∑
+Y
+Y
+i
+i
+Al sustituir valores en la ecuación (9.16) se obtiene como valor del coeficiente de determinación 11. Este resultado siempre se encuentra si la línea de regresión es un estimador perfecto.
+En el segundo caso, las variables X y Y no pueden relacionarse, lo que puede observarse al
+revisar los puntos muestrales. En este caso los puntos caen a la misma distancia de ambos lados
+de la línea de regresión y esta se encuentra en una posición horizontal, lo que indica que su pendiente es cero, ya que el mismo valor de Y aparece para todos los valores de X (figura 9.25).
+n
+Núm.
+X
+Y
+∑
+(
+)2
+Y
+Y
+i
+i
+(4 2 6)2 5
+(8 2 6)2 5
+(4 2 6)2 5
+(8 2 6)2 5
+(4 2 6)2 5
+(8 2 6)2 5
+(4 2 6)2 5
+(8 2 6)2 5
+(4 2 6)2 5
+(8 2 6)2 5
+n
+n
+∑
+(
+ˆ )
+Y
+Y
+i
+i
+i
+n
+∑
+(
+)2
+r2 5 0
+5 2
+y 5 6
+Y
+Y
+i
+i
+r
+∑
+(
+)
+Y
+Y
+i
+i
+i
+Correlación cero entre dos variables X y Y
+Y
+y
+ˆ
+y
+X
+−1
+F   Figura 9.25  Correlación cero entre las variables X y Y.
+En la figura 9.25 se observa que tanto la ordenada Y como la media de los valores de Y tienen
+valor de 6; con base en estos valores se calcula el coeficiente de determinación de la muestra para
+la línea de regresión mediante la ecuación 9.16.

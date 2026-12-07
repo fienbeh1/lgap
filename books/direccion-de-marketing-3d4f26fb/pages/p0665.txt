@@ -1,0 +1,45 @@
+ADMINISTRACIÓN DE LAS COMUNICACIONES PERSONALES | CAPÍTULO 22
+de Dunnhumby destacan Coca-Cola, Kroger, Macy’s y Home Depot. Con base en datos de 350 millones de personas de
+28 países, los conocimientos de Dunnhumby han ayudado a tomar decisiones acerca del rango de productos, disponibilidad,
+planeación de espacio y lanzamiento de nuevos productos. En el caso de una empresa de venta por catálogo muy importante
+con sede en Europa, Dunnhumby encontró que los compradores con diferentes tipos de cuerpo no solamente prefieren distintos estilos de ropa, sino que también compran en distintos momentos del año: los compradores delgados tienden a adquirir
+ropa al inicio de temporada, mientras que los más corpulentos se inclinan por arriesgarse menos, de manera que esperan
+hasta que la temporada avance para ver qué estilos son los que se imponen.
+Mediante la minería de datos, los especialistas en estadística de marketing pueden extraer de la masa de datos información
+útil acerca de individuos, tendencias y segmentos. En la minería de datos se utilizan sofisticadas técnicas estadísticas y matemáticas, como el análisis de grupos, la detección automática de interacciones, los modelos de predicción y las redes neurales.
+Algunos observadores creen que contar con una base de datos propia puede otorgar una significativa ventaja competitiva a las empresas.19 En general, las compañías pueden usar sus bases de datos con cinco propósitos:
+1.
+Para identificar prospectos. Muchas compañías generan prospectos de ventas al anunciar su producto o servicio
+incluyendo una opción para responder; por ejemplo, un vínculo a la página de inicio del sitio web, una tarjeta de
+respuesta o un número telefónico gratuito. A partir de las respuestas de los clientes, las empresas conforman una
+base de datos. Luego, la revisan para identificar a los mejores prospectos y se ponen en contacto con ellos por correo directo, por correo electrónico o por teléfono para intentar convertirlos en clientes.
+2.
+Para decidir qué clientes deberían recibir una oferta determinada. Las empresas interesadas en hacer ventas de
+productos más costosos o ventas cruzadas establecen criterios que describen el cliente meta ideal para una oferta
+determinada. Luego, buscan en sus bases de datos de clientes aquellos que más se parezcan a ese ideal. Analizando
+las tasas de respuesta, una compañía puede mejorar su precisión al seleccionar a los mejores prospectos. Además,
+después de cerrar la venta, tiene oportunidad de organizar una secuencia de actividades: una semana después envía
+por correo electrónico una nota de agradecimiento; cinco semanas más tarde manda una nueva oferta; 10 semanas
+después (si el cliente no ha respondido) podría llamar por teléfono y ofrecer un descuento especial.
+3.
+Para aumentar la lealtad del cliente. Las empresas pueden generar interés y entusiasmo al recordar las preferencias de los clientes y enviarles obsequios, cupones de descuento y material interesante de lectura.
+4.
+Para reactivar las compras del cliente. Los programas de envíos automáticos (marketing automático) pueden hacer
+llegar tarjetas de cumpleaños o de aniversario, recordatorios de compras para fiestas específicas o promociones fuera
+de temporada. De esta manera, las bases de datos contribuyen a que la empresa realice ofertas atractivas u oportunas.
+5.
+Para evitar cometer errores serios con el cliente. Un importante banco reconoció que había cometido una serie de
+errores por no usar adecuadamente su base de datos de clientes. En un caso, el banco le cobró a un cliente una comisión por retrasarse en el pago de una hipoteca, sin percatarse de que era el director de una empresa que realizaba
+fuertes depósitos en esa institución bancaria; como resultado, el cliente cambió de banco. En otra ocasión, dos de
+sus empleados llamaron en distintos momentos al mismo cliente ofreciéndole un crédito con garantía hipotecaria
+a una tasa diferente en cada caso. Ninguno de los empleados sabía que el compañero también haría la llamada. En
+un tercer caso, el banco dio servicio estándar en otro país a alguien que era cliente distinguido en su propia nación.
+Tesco utiliza el
+conocimiento obtenido
+a partir de una enorme
+base de datos de
+clientes para ayudarse
+a realizar distintos tipos
+de negocios y a tomar
+decisiones de marketing.
+Fuente: © Alex Segre/Alamy

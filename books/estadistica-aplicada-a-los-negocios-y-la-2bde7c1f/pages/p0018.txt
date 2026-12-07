@@ -1,0 +1,78 @@
+Contenido
+Nota de los autores
+vi
+Capítulo
+1 ¿Qué es la estadística?
+1.1 Introducción
+1.2 ¿Por qué se debe estudiar estadística?
+1.3 ¿Qué se entiende por estadística?
+1.4 Tipos de estadística
+Estadística descriptiva
+Estadística inferencial
+1.5 Tipos de variables
+1.6 Niveles de medición
+Datos de nivel nominal
+Datos de nivel ordinal
+Datos de nivel de intervalo
+Datos de nivel de razón
+Ejercicios
+1.7 Ética y estadística
+1.8 Aplicaciones de la computadora
+Resumen del capítulo
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Respuestas a las autoevaluaciones
+Capítulo
+2 Descripción de datos:
+tablas de frecuencias,
+distribuciones de frecuencias
+y su representación gráfica
+2.1 Introducción
+2.2 Construcción de una tabla de frecuencias
+Frecuencias relativas de clase
+Representación gráfica de datos cualitativos
+Ejercicios
+2.3 Construcción de distribuciones de frecuencias:
+datos cuantitativos
+2.4 Ejemplo con asistencia de software
+2.5 Distribución de frecuencias relativas
+Ejercicios
+2.6 Representación gráfica de una distribución
+de frecuencias
+Histograma
+Polígono de frecuencias
+Ejercicios
+Distribuciones de frecuencia acumulativas
+Ejercicios
+Resumen del capítulo
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+3 Descripción de datos:
+medidas numéricas
+3.1 Introducción
+3.2 La media poblacional
+3.3 Media de una muestra
+3.4 Propiedades de la media
+aritmética
+Ejercicios
+3.5 Media ponderada
+Ejercicios
+3.6 Mediana
+3.7 Moda
+Ejercicios
+3.8 Solución con software
+3.9 Posiciones relativas de la media,
+la mediana y la moda
+Ejercicios
+3.10 Media geométrica
+Ejercicios
+3.11 ¿Por qué estudiar la dispersión?
+3.12 Medidas de dispersión
+Rango
+Desviación media
+Ejercicios
+Varianza y desviación estándar
+xvii

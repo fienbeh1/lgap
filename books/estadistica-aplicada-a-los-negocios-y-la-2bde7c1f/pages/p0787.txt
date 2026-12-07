@@ -1,0 +1,24 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+ción, el inversionista tendría seguridad de un pago de $1 860, determinado mediante $1 900
+ $40. Por ello, valdría la pena que el inversionista aceptara esta tarifa ($40) debido a que el
+resultado esperado ($1 860) sería mayor que el valor esperado en condiciones de incertidumbre ($1 840). Sin embargo, si su conocido pidiera honorarios de $100 por su servicio, el inversionista sólo obtendría $1 800 en promedio, determinados mediante $1 900  $100. Es lógico
+que el servicio no valdría $100, porque el inversionista esperaría $1 840 en promedio sin aceptar este acuerdo económico. Observe que el valor esperado de la información perfecta ($60) es
+el mismo que el mínimo de los arrepentimientos esperados (tabla 20-6). Eso no sucede al azar.
+La anterior es la captura de pantalla del ejemplo del inversionista con Excel. El pago esperado y la pérdida de oportunidad esperada son iguales, como se reporta en las tablas 20-3 y
+20-6, respectivamente. Utilice la fórmula de la barra de Excel (la tecla fx) para encontrar los
+valores esperados. En un problema más grande esto sería útil. Los cálculos en el ejemplo anterior de una inversión se mantuvieron al mínimo para destacar los términos nuevos y los procedimientos de la toma de decisión. Cuando son grandes los números de alternativas de
+decisión y de estados de la naturaleza, se recomienda utilizar un paquete estadístico o una
+hoja de cálculo.
+20.6 Análisis de sensibilidad
+En la situación anterior sobre la selección de las acciones, el conjunto de probabilidades aplicadas a los valores de los pagos se derivó de la experiencia histórica con condiciones similares del mercado. No obstante, tal vez se escuche la objeción de que el comportamiento futuro
+del mercado puede ser diferente de las experiencias anteriores. A pesar de estas diferencias,
+las categorías de las alternativas de decisión con frecuencia no son muy sensibles a los cambios dentro de un rango posible. Como ejemplo, suponga que el hermano del inversionista
+considera que, en vez de una posibilidad de 60% de un alza del mercado y una posibilidad de
+0.40 de que baje, lo contrario es cierto, es decir, hay una probabilidad de 0.40 de que suba y
+una de 0.60 de que baje. Además, el primo del inversionista piensa que la probabilidad de un
+alza del mercado es 0.50, y la de una baja, 0.50. Una comparación de los pagos esperados
+originales (columna izquierda) los rendimientos esperados para el grupo de probabilidades
+sugerido por el hermano del inversionista (columna central), y los citados por el primo (columna derecha) aparece en la tabla 20-8. La decisión es la misma en los tres casos: comprar
+acciones de Kayser Chemicals.
+Los pagos esperados no son
+muy sensibles.

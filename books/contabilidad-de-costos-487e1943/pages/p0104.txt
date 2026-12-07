@@ -1,0 +1,34 @@
+de producto semiterminado X se convierte en una unidad de producto terminado X, una unidad
+de producto semiterminado Y se convierte en una unidad de producto terminado Y.
+En enero, el proceso 3 estaba destinado íntegramente al procesamiento del producto
+Semiterminado X para convertirlo en producto terminado X. La producción del producto
+Semiterminado Y estaba almacenada como inventario entre procesos. El conteo de producción
+de cada proceso se hace a medida que sale del proceso.
+Las actividades durante el mes de enero fueron las siguientes:
+Materiales empleados:
+Material A
+$140 000
+Material B
+220 000
+Material C
+180 000
+Material D
+160 000
+Mano de obra directa utilizada:
+En el proceso 1
+800.000
+En el proceso 2
+600 000
+En el proceso 3
+1 200 000
+Gastos generales de fábrica incurridos: Directos:
+Proceso 1................................................... 160 000
+Proceso 2..................................................... 200 000
+Proceso 3..................................................... 400 000
+Indirectos (asignados a los procesos):
+Proceso 1.................................................... 600.000
+Proceso 2
+600.000
+Proceso 3
+1 600.000
+Unidades de producto semiterminado X producidas

@@ -1,0 +1,49 @@
+Teorema de Bayes
+El suceso D asociado con el espacio muestral representa las tabletas defectuosas manufacturadas por las tres fábricas.
+P(A) 5 1/4
+P(SA ) 5 1/2
+D
+P(D/A )
+P(D/E )
+P(D/SA )
+P(E) 5 1/4
+F
+Figura 3.4 Espacio muestral.
+La probabilidad de seleccionar una tableta defectuosa dado que se produjo por una fábrica
+determinada es (cuadro 3.26):
+C
+Cuadro 3.26
+Tableta defectuosa fabricada en la planta de:
+Probabilidad condicional
+Sudamérica
+P (D/SA) 5 0.01
+África
+P (D/A) 5 0.01
+Asia
+P (D/E ) 5 0.02
+Calcular la probabilidad total; en este ejemplo, está representada por el suceso D:
+P(D) 5 P(SA) P(D/SA) 1 P(A) P(D/A) 1 P(E) P(D/E)
+P(D) 5 P(0.5)(0.01) 1 (0.25)(0.01) 1 (0.25)(0.02)
+P(D) 5 0.005 1 0.0025 1 0.005
+P(D) 5 0.0125
+Teorema de Bayes
+Este teorema también es conocido como fórmula para la probabilidad de causas, y se desarrolla a
+partir de la probabilidad condicional y la probabilidad simple (o marginal).
+Para encontrar el modelo para calcular el Teorema de Bayes se parte de las ecuaciones siguientes:
+P(A y B) 5 P(B/A) P(A)
+(3.4)
+P(B y A) 5 P(A/B) P(B)
+(3.5)
+Al igualar las dos ecuaciones se tiene:
+P(B/A) P(A) 5 P(A/B) P(B)
+(3.6)
+Al despejar en la ecuación (3.6) la probabilidad P(B/A) queda como:
+( / )
+( / ) (
+)
+( )
+P B A
+P A
+(3.7)
+Si se aplica el teorema de probabilidad total a la ecuación (3.7), esta queda expresada de la
+siguiente manera:

@@ -1,0 +1,33 @@
+Capítulo 1 Estadística descriptiva Parte 1
+Muestra (n). Es cualquier subconjunto seleccionado de una población, que sigue ciertos criterios establecidos en la teoría del muestreo. La muestra es el elemento básico en el cual se fundamenta la posterior inferencia acerca de la población de donde procede.
+A los investigadores les resulta difícil levantar un censo para conocer los parámetros de una
+población, ya que se emplea demasiado tiempo y su costo es alto por la gran cantidad de datos a
+recolectar y presentar; por lo regular, es necesario contratar personal o equipo altamente capacitado. Al investigador le resulta más fácil tomar una muestra, pero para él es muy importante conocer el tamaño de la muestra (n), porque de ello depende la buena estimación de los parámetros
+de la población.
+La muestra está formada por una parte de los elementos de la población (N) en estudio. Esta
+debe cumplir ciertas condiciones como: los elementos que la forman deben tomarse de la población en estudio mediante una técnica de muestreo y con base en el cálculo la más pequeña (de ser
+posible), pero al mismo tiempo representativa de la población, por ejemplo la investigación: Modelamiento estructural del perfil de clima organizacional de una empresa mexicana de clase mundial del sector primario.3 El total de la muestra se integró de n 5 5,259 trabajadores de una empresa de clase mundial en México del sector primario de 17 sedes a nivel nacional, los trabajadores
+se clasificaron como sindicalizados n 5 3,526 (67%) y no sindicalizados 1,659, no contestaron el
+n 5 74 (1.5%); siendo personal administrativo y operativo de la empresa. Otro ejemplo es la investigación: Recursos y capacidades determinantes del éxito competitivo de las Pymes en Cd. Victoria, Tamaulipas, México.4 Se obtuvo una muestra de 84 empresas que indican una muestra representativa con un 95% de confianza y margen de error del 6 8.35%. La muestra estuvo conformada
+por 47 empresas comerciales que representan el 56% del total y 37 empresas de servicios que representó el 44% de la muestra.
+Calcular X para estimar m
+MUESTRA estimador X
+Población parámetro m
+Seleccionar una muestra
+n en forma aleatoria
+F
+Figura 1.1 Ciclo para estimar la media poblacional.
+Estadígrafo o estadístico. Medida que cuantifica una característica estudiada en una muestra.
+Se acostumbra denotarlas de la siguiente manera: la media de la muestra ( X ), la varianza de
+la muestra (s2), la desviación estándar de la muestra (s).
+La diferencia entre parámetro y estadístico solo es importante en la Estadística inferencial;
+por ejemplo, cuando un investigador de mercado toma una muestra al azar de una población y
+calcula un estadístico de la muestra ( X ) para estimar un parámetro (m 6 e).
+En una muestra que lista a 100 posibles clientes de un producto (jugos en lata), y a estos se les
+pregunta su opinión acerca del mismo. Si 55 de estos lo prefieren, entonces tendremos, que la
+proporción muestral será 0.55, y esta será, en consecuencia, un estadístico.
+EJEMPLO 2
+3 Revista Ciencias Administrativas Teoría y Praxis, Academia de Ciencias Administrativas A.C., enero-junio, 2015, Núm. 1
+Año 11, México, p. 62.
+4 Revista Ciencias Administrativas Teoría y Praxis, Academia de Ciencias Administrativas A.C., enero-junio, 2015, Núm. 1
+Año 11, México, p. 117.

@@ -1,0 +1,37 @@
+4. En la agencia automotriz Automotores Zebra, S. A. se puede comprar un automóvil a crédito bajo las siguientes condiciones:
+r EFFOHBODIF
+r NFOTVBMJEBEFTWFODJEBTEF
+r VOQBHPFYUSBPSEJOBSJPEFQBSBFGFDUVBSTFFOFMNFT
+JOEFpendiente de la mensualidad normal,
+r VO QBHP FYUSBPSEJOBSJP EF   QBSB FGFDUVBSTF FO FM NFT 
+
+independiente de la mensualidad normal.
+Si el precio de contado del automóvil es de $215 000, encuentre la tasa de
+interés anual capitalizable cada mes y el interés total que se paga por el
+financiamiento.
+5. Claudia solicita un préstamo de $20 000, el cual deberá empezar a pagar
+dentro de 3 meses. Si realiza 12 pagos mensuales de $1513.35 y posteriormente 6 pagos mensuales de $1210.68, ¿qué tasa de interés nominal
+capitalizable cada mes y qué tasa efectiva paga por el préstamo?
+Uso de Excel
+Las funciones predefinidas de Excel permiten resolver de una manera muy sencilla
+problemas de anualidades. Veamos algunos ejemplos.
+Ejemplo 1
+Verónica compró un teléfono celular a crédito en una tienda departamental. No dio
+enganche y el teléfono se pagará mediante 13 pagos mensuales de $410.82. Si la tasa
+de interés es del 39% anual capitalizable cada mes, encuentre el precio de contado
+del teléfono.
+Solución
+Para calcular el precio de contado se utiliza la función VA, la cual calcula el valor
+presente de una anualidad. Como se mencionó en el capítulo 5, para ingresar a las
+funciones financieras se hace clic en la pestaña Fórmulas de la cinta de opciones y
+luego en el botón Insertar función (el botón marcado con el símbolo fx) en el grupo
+Biblioteca de funciones, o bien, se hace clic en el botón fx, que se encuentra en la
+barra de fórmulas. Posteriormente se selecciona la categoría Financieras del cuadro
+de dialogo y luego la función VA.
+Una vez que aparece el cuadro de diálogo con los argumentos de la función escogida, se introducen los datos. En el cuadro Tasa se indica la tasa de interés por período de capitalización, la cual se escribe en la forma 39%/12, en donde el 12 indica la
+frecuencia de capitalización. En el cuadro Nper se indica el número total de períodos,
+esto es, 13 meses. En el cuadro Pago se indica el valor de la anualidad, 410.82, en forma
+de número negativo, ya que representa un desembolso para Verónica, y en el cuadro
+Tipo se introduce un 0 para indicar que se trata de una anualidad vencida. El resultado
+se muestra en la parte inferior de los cuadros de datos: $4300. Vea la figura 7.1.
+Matemáticas financieras

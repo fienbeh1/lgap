@@ -1,0 +1,44 @@
+19.8 Muestreo de aceptación
+La posibilidad de aceptar un lote que en realidad tiene 10% de defectos es 0.677. Es decir,
+P(x
+2 ƒ
+.10 y n
+20)
+.122
+.270
+.285
+.677
+La curva CO completa en la gráfica 19-8 muestra la curva uniformizada para todos los valores
+de  entre 0 y casi 30%. No hay necesidad de mostrar los valores mayores que 30% debido a
+que su probabilidad es muy cercana a 0. La posibilidad de aceptar lotes con niveles de calidad
+seleccionados aparece en forma de tabla a la derecha de la gráfica 19-8. Con la curva CO, la
+gerencia de Sims Software podrá evaluar con rapidez las probabilidades de varios niveles de
+calidad.
+Porcentaje
+defectuoso
+Probabilidad
+1.00
+de aceptar
+La probabilidad
+del lote
+el lote
+de aceptar
+un lote 10%
+de aceptar el lote
+.80
+1.000
+.924
+.677
+.207
+.036
+Probabilidad
+defectuoso
+.60
+es 0.677
+.40
+.20
+Porcentaje defectuoso del lote de entrada
+GRÁFICA 19-8 Curva CO del plan de muestreo (n  20, c  2)
+Autoevaluación 19-4
+Calcule la probabilidad de aceptar un lote de DVD con 30% de artículos defectuosos, con el plan
+de muestreo de Sims Software.

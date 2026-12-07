@@ -1,0 +1,63 @@
+Experimentos, reglas de conteo y asignación de probabilidades
+S 5 {380 pantalones de hombre, 313 pantalones de mujer}
+N 5 693
+A: Pantalón corto de hombre en promoción
+B: Pantalón corto de mujer
+A y B 5 f.
+Al pasar las etiquetas de los dos pantalones por el escáner, la pantalla de la caja indica que esa
+operación no es posible porque es uno de hombre y otro de mujer. Por esta razón, puede afirmar
+que los sucesos A y B son mutuamente excluyentes.
+Sucesos mutuamente no excluyentes o exclusivos. Este suceso se define al considerar dos sucesos: A
+y B, los cuales ocurren o se presentan al mismo tiempo (en forma simultánea). Matemáticamente
+se representan como: A y B Z f. (La intersección de A y B no es el conjunto vacío.)
+1. Sea el experimento lanzar un dado
+EJEMPLOS
+S 5 {1, 2, 3, 4, 5, 6}
+Los sucesos:
+A: salga un número primo
+A 5 {1, 2, 3, 5}
+B: salga el número dos
+B 5 {2}
+A y B 5 {2}.
+entonces: A y B Z f.
+Los sucesos A y B no son mutuamente excluyentes, ya que tienen en común el número 2.
+2. Un tema importante es el relacionado con la percepción que tienen los ciudadanos del estado
+de Morelos acerca de los jueces y el sistema de impartición de justicia. Se realizó una encuesta
+en el estado para conocer el indicador de cultura cívica y la percepción que se tiene del tema
+mencionado.
+Sucesos:
+A: cultura cívica del ciudadano.
+B: valoración de los jueces y la impartición de justicia.
+A y B: Opinión que tienen los ciudadanos con respecto a los jueces y la impartición de justicia.
+C
+Cuadro 3.3 Indicador de cultura cívica por estratos y la percepción que tienen sobre los
+jueces y el sistema de impartición de justicia
+Valoración de los jueces
+Muy baja
+Baja
+y la justicia
+(%)
+(%)
+Alta
+(%)
+Muy alta
+(%)
+Negativa
+53.45
+51.64
+43.62
+50.00
+Positiva
+34.48
+44.26
+53.69
+45.71
+No contestó
+12.07
+4.10
+2.68
+4.29
+Fuente: Base de datos del proyecto de investigación “Percepción ciudadana en el estado de Morelos”, 2000.
+De la encuesta (cuadro 3.3) se puede afirmar y cuantificar la percepción negativa que los ciudadanos tienen en relación con los jueces y el sistema de impartición de justicia, ya que los porcentajes
+van desde 53.45 en el estrato más bajo hasta 50 en el más alto; es decir, 50% o más de la mitad de
+los ciudadanos hacen una valoración negativa. Con base en la información anterior puede señalarse que los sucesos A y el B son mutuamente no excluyentes.

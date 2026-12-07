@@ -1,0 +1,61 @@
+DESARROLLO DE ESTRATEGIAS Y PROGRAMAS DE PRECIOS | CAPÍTULO 16
+ESTIMACIÓN DE CURVAS DE DEMANDA Casi todas las empresas intentan medir sus curvas de demanda
+utilizando varios métodos.
+t
+-BTencuestas pueden explorar cuántas unidades comprarían los consumidores a diferentes precios propuestos. Si
+bien los consumidores podrían disfrazar sus intenciones de compra a precios más altos para desanimar a la empresa
+de fijar precios elevados, también tienden a exagerar su disposición a pagar por nuevos productos o servicios.36
+t
+&OMPTexperimentos de precios pueden variarse los precios de diferentes productos en una tienda o cobrar diferentes
+precios por los mismos productos en territorios similares para ver cómo afecta el cambio a las ventas. En el caso de
+utilizar internet, un sitio de e-commerce podría probar el impacto de un aumento de precio del 5 por ciento cotizando
+un precio mayor a cada visitante número cuarenta para comparar su respuesta de compra. Sin embargo, esto debe hacerse con cuidado, evitando enajenar a los clientes o que se perciba como una estrategia para reducir de alguna forma
+la competencia (con lo cual se podría violar la Ley Sherman estadounidense contra los monopolios).37
+t
+&Manálisis estadístico de los precios previos, las cantidades vendidas y otros factores puede revelar las relaciones
+entre ellos. Los datos pueden ser longitudinales (a lo largo del tiempo) o transversales (de diferentes ubicaciones al
+mismo tiempo). Crear el modelo adecuado y ajustar los datos con las técnicas estadísticas apropiadas requiere de
+una gran pericia, pero el software de optimización de precios y los avances en administración de bases de datos han
+mejorado las capacidades de los especialistas en marketing para optimizar la fijación de precios.
+Una gran cadena detallista vendía una línea de taladros eléctricos en modelos calificados como “bueno-mejor-excelente”, en $90, $120 y $130, respectivamente. Las ventas de los taladros más y menos costosos marchaban bien, pero
+no las de los taladros de precio medio. Con base en un análisis de optimización de precios, el detallista redujo el precio
+del taladro de precio medio a $110. Las ventas del taladro más barato cayeron 4 por ciento porque dejó de parecer una
+ganga, pero las del taladro de precio medio aumentaron 11 por ciento. Como resultado, las utilidades aumentaron.38
+Al medir la relación precio-demanda, el investigador de mercado debe controlar varios factores que influirán en la
+demanda.39 En todo caso, la respuesta del competidor hará la diferencia. Asimismo, si la empresa cambia otros aspectos
+del programa de marketing además del precio, el efecto de la modificación de este último será difícil de aislar.
+ELASTICIDAD PRECIO DE LA DEMANDA Los especialistas en marketing deben saber cuán elástica o
+susceptible es la demanda ante un cambio de precio. Consideremos las dos curvas de demanda de la figura 16.1. En la
+curva de demanda (a), un aumento de precio de $10 a $15 conduce a una disminución relativamente pequeña de
+la demanda, de 105 a 100. En la curva de demanda (b), el mismo aumento de precio conduce a una caída significativa
+de la demanda, de 150 a 50. Si la demanda se mantiene casi igual ante un pequeño cambio de precio, se dice que es
+inelástica. Si la demanda cambia de manera considerable se dice que es elástica.
+A mayor elasticidad, mayor será el crecimiento en volumen provocado por una reducción de precios del 1 por ciento.
+Si la demanda es elástica, los vendedores considerarán bajar el precio para obtener mayores ingresos totales. Esto tiene
+sentido, siempre y cuando los costos de producción y venta de más unidades no aumenten de manera desproporcionada.
+La elasticidad del precio depende de la magnitud y la dirección del cambio de precio contemplado. Puede ser mínima con un pequeño cambio de precio y significativa con un cambio de precio mayor; puede ser diferente para un
+recorte de precio que para un aumento, y podría existir un rango de indiferencia de precio dentro del cual los cambios de
+precio tengan un efecto muy leve o ninguno en absoluto.
+Por último, la elasticidad del precio de largo plazo puede diferir de la elasticidad de corto plazo. Los compradores podrían seguir comprando al proveedor actual después de un aumento de precio, pero quizá llegue un momento en que lo
+cambien por otro; en este caso, la demanda es más elástica en el largo plazo que en el corto plazo, o bien podría ocurrir
+lo contrario: los compradores dejan de comprar a un proveedor después de un aumento en los precios, pero vuelven a
+hacer negocios con él más adelante. La diferencia entre la elasticidad de corto y largo plazos implica que los vendedores
+no conocerán el efecto total de un cambio de precios sino hasta que pase el tiempo.
+Las investigaciones han demostrado que los consumidores tienden a ser más sensibles al precio durante las crisis
+económicas, aunque esto no ocurre en todas las categorías de productos.40 Un estudio exhaustivo que revisó las investigaciones académicas realizadas durante un periodo de 40 años respecto a la elasticidad del precio produjo hallazgos
+interesantes:41
+t
+-BFMBTUJDJEBEEFMQSFDJPQSPNFEJPQBSBUPEPTMPTQSPEVDUPT
+NFSDBEPTZQFSJPEPTFTUVEJBEPTGVFEF2.62. En otras
+palabras, una disminución del 1 por ciento en los precios condujo a un aumento de 2.62 por ciento en las ventas.
+t
+-BTNBHOJUVEFTEFFMBTUJDJEBEEFMQSFDJPGVFSPONBZPSFTQBSBMPTCJFOFTEVSBEFSPTRVFQBSBPUSPTCJFOFTZNBZPres para los productos que estaban en las etapas de lanzamiento/crecimiento de su ciclo de vida que para los que se
+encontraban en las etapas de madurez o decadencia.
+t
+-BJOGMBDJØODPOEVKPBFMBTUJDJEBEFTEFMQSFDJPNVDIPNÈTBMUBT
+TPCSFUPEPFOFMDPSUPQMB[P
+t
+-BTFMBTUJDJEBEFTEFMQSFDJPQSPNPDJPOBMFTGVFSPONÈTBMUBTRVFMBTFMBTUJDJEBEFTEFMQSFDJPSFBMFTFOFMDPSUPQMB[P
+(aunque ocurría lo contrario en el largo plazo).
+t
+Las elasticidades del precio fueron más altas al nivel de cada artículo individual (o SKU) que al nivel general de la marca.

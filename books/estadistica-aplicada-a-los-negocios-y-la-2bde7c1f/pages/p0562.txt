@@ -1,0 +1,42 @@
+14.6 Variables independientes cualitativas
+Observaciones independientes
+La quinta suposición respecto del análisis de regresión y correlación es que los residuos sucesivos deberán ser independientes. Esto significa que los residuos no tienen un patrón, que no
+están muy correlacionados, y que no hay corridas largas de residuos positivos o negativos.
+Cuando los residuos sucesivos están correlacionados, a esta condición se le conoce como
+autocorrelación.
+La autocorrelación se presenta con frecuencia cuando los datos se colectan durante un
+periodo. Por ejemplo, se desea predecir las ventas anuales de Ages Software, Inc., con base
+en el tiempo y la cantidad gastada en publicidad. La variable dependiente son las ventas anuales, y las variables independientes son el tiempo y la cantidad gastada en publicidad. Es probable que, en un periodo, los puntos actuales estén arriba del plano de regresión (recuerde
+que hay dos variables independientes), y después, en otro periodo, los puntos estén debajo
+del plano de regresión. En la gráfica siguiente se muestran los residuos graficados en el eje
+vertical, y los valores ajustados , en el horizontal. Observe la corrida de residuos arriba de la
+media de los residuos, seguida por una corrida debajo de la media. Este diagrama de dispersión indica una posible autocorrelación.
+Yˆ
+Residuos (Y – Y )
+^
+Valores ajustados ^Y
+Existe una prueba para la autocorrelación, denominada Durbin-Watson. En el capítulo 16, sección 16-10, se presentan los detalles de esta prueba.
+14.6 Variables independientes cualitativas
+En el ejemplo anterior respecto del costo de calefacción, las dos variables independientes,
+temperatura externa y aislamiento, fueron cuantitativas; es decir, de naturaleza numérica. Con
+frecuencia, en el análisis se desea emplear variables de escala nominal, como género, si la
+casa tiene alberca, o si el equipo fue local o visitante. Estas variables se denominan variables
+cualitativas, debido a que describen una cualidad particular, como masculino o femenino.
+Para utilizar una variable cualitativa en el análisis de regresión, se emplea un esquema de
+variables ficticias, en el cual una de las dos condiciones posibles se codifica con un 0 o un 1.
+OA8 Evaluar y utilizar
+variables independientes
+cualitativas.
+VARIABLE FICTICIA Variable en la que sólo existen dos resultados posibles. Para el análisis,
+uno de los resultados se codifica con un 1 y el otro con un 0.
+Estadística en acción
+Por ejemplo, tiene interés en estimar el salario de un ejecutivo con base en los años de su
+experiencia laboral y si él o ella se graduó o no de la universidad. “Graduación de la universidad” sólo puede adoptar una de dos condiciones: sí o no. Por lo tanto, se considera una variable cualitativa.
+Suponga que en el ejemplo de Salsberry Realty se agrega la variable independiente “garaje”. Para las casas sin garaje, se utiliza 0; para las que sí tienen se emplea 1. A la variable
+“garaje” se le designará X4. Los datos de la tabla 14-2 se ingresan en el sistema Minitab.
+En años recientes se ha
+empleado la regresión
+múltiple en diversos procesos legales. Es particularmente útil en casos
+contra la discriminación
+por género o raza. Por
+(continúa)

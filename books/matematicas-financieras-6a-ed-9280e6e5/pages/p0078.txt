@@ -1,0 +1,78 @@
+Sustituyendo las ecuaciones (2), (3) y (4) en la ecuación (1), se tiene:
++
++
+=
+k
+k
+k
+260 000
+310 000
+415 000
+830 000
+k
+985 000
+830 000
+k
+0.8426395939
+Por lo tanto,
+Hugo recibe:
+(260 000)(0.8426395939)
+$219 086.30
+Paco recibe:
+(310 000)(0.8426395939)
+$261 218.27
+Para
+saber
+más
+P
+s
+m
+Para aprender más
+sobre la variación
+proporcional directa,
+visite las siguientes
+páginas de Internet:
+r http://quiz.uprm.
+Luis recibe:
+(415 000)(0.8426395939)
+$349 695.43
+■
+edu/tutorial_es/
+direct_var/direct_
+var_right.xhtml
+r https://www.
+youtube.com/
+watch?
+vYyczv7U2a04
+r https://www.
+youtube.com/
+watch?
+v9QjVXWqS8Q4
+Ejercicios 3.1
+1. Si y es directamente proporcional a x y, además, se sabe que y  25
+cuando x  4, encuentre el valor de y cuando x  52.
+2. Se sabe que x es directamente proporcional a la raíz cúbica de y.
+También se sabe que y  64 cuando x  20. Calcule el valor de y cuando
+x  5.5.
+3. Si p varía en forma directamente proporcional al logaritmo decimal de
+q, y si q  100 cuando p  30, calcule p cuando q  80.
+4. Si a varía en forma directamente proporcional al binomio (b  c), y si
+a  300 cuando b  55 y c  25, calcule b cuando a  120 y c  12.
+5. Si el cuadrado de p es directamente proporcional al cubo de t, y además, t  2 cuando p  8, encuentre el valor de p cuando t  5.
+6. El volumen de una esfera es directamente proporcional al cubo de su
+radio. Si el volumen de una esfera de 15 cm de radio es de 14 137.17 cm3,
+¿cuál será el volumen de otra esfera cuyo radio mide 18 cm?
+7. La estatura ideal de una persona varía, aproximadamente, en forma
+directamente proporcional a la raíz cúbica de su peso ideal. A los seis
+años, un niño debe pesar 21 kg y medir 113 cm. ¿Cuál será la estatura
+ideal de un niño de 10 años cuyo peso ideal debe ser de 32 kg?
+8. La distancia recorrida por un automóvil es directamente proporcional a la cantidad de gasolina que consume. Si un automóvil recorre
+207 km con 18 litros de gasolina, ¿cuánto litros necesitará para recorrer
+520 km?
+9. La masa de un disco es directamente proporcional al cuadrado de su
+radio. Si un disco de plástico mide 8 cm de diámetro y tiene una masa
+de 25 gramos, ¿cuál será el diámetro de otro disco del mismo plástico y
+mismo espesor cuya masa es de 33 gramos?
+10. En ciertas condiciones, la distancia recorrida por un automóvil antes
+de detenerse totalmente al aplicar bruscamente los frenos es directamente proporcional al cuadrado de la velocidad.
+Variación proporcional

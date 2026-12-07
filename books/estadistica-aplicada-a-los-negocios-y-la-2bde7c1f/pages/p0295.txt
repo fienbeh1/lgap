@@ -1,0 +1,59 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+Muestreo aleatorio sistemático
+En algunos estudios, el procedimiento de muestreo aleatorio simple resulta complicado. Por
+ejemplo, suponga que la división de ventas de Computer Graphic, Inc., necesita calcular rápidamente el ingreso medio en dólares por venta del mes pasado. La división confirmó que se
+registraron 2 000 ventas y se almacenaron en cajones de archivo, y se decidió seleccionar 100
+recibos para calcular el ingreso medio en dólares. El muestreo aleatorio simple requiere la
+numeración de cada recibo antes de utilizar la tabla de números aleatorios para seleccionar
+los 100 recibos. Dicho proceso de numeración puede tardar mucho tiempo. En su lugar, es
+posible aplicar el muestreo aleatorio sistemático.
+MUESTREO ALEATORIO SISTEMÁTICO Se selecciona un punto aleatorio de inicio y posteriormente se elige cada k-ésimo miembro de la población.
+Primero se calcula k, que es el resultado de dividir el tamaño de la población entre el tamaño de la muestra. En el caso de Computers Graphic, Inc., seleccione cada vigésimo recibo
+(2 000/100) de los cajones del archivo; al hacerlo evita el proceso de numeración. Si k no es
+un número entero, hay que redondearlo.
+Estadística en acción
+Para seleccionar el primer recibo emplee el muestreo aleatorio simple. Por ejemplo, seleccione un número de la tabla de números aleatorios entre 1 y k, en este caso, 20. Suponga que
+el número aleatorio resultó ser 18. Entonces, a partir del recibo 18, se seleccionará cada vigésimo recibo (18, 38, 58, etc.) como muestra.
+Antes de aplicar el muestreo aleatorio sistemático, debe observar con cuidado el orden
+físico de la población. Cuando el orden físico se relaciona con la característica de la población,
+no debe aplicar el muestreo aleatorio sistemático. Por ejemplo, si los recibos se archivan en
+orden creciente de ventas, el muestreo aleatorio sistemático no garantiza una muestra aleatoria. Debe aplicar otros métodos de muestreo.
+Muestreo aleatorio estratificado
+Cuando una población se divide en grupos a partir de ciertas características, se aplica el muestreo aleatorio estratificado con el fin de garantizar que cada grupo se encuentre representado en la muestra. A los grupos también se les denomina estratos. Por ejemplo, los estudiantes
+universitarios se pueden agrupar en estudiantes de tiempo completo o de medio tiempo, por
+sexo, masculino o femenino, tradicionales o no tradicionales. Una vez definidos los estratos, se
+aplica el muestreo aleatorio simple en cada grupo o estrato con el fin de formar la muestra.
+MUESTRA ALEATORIA ESTRATIFICADA Una población se divide en subgrupos, denominados
+estratos, y se selecciona al azar una muestra de cada estrato.
+Por ejemplo, puede estudiar los gastos en publicidad de las 352 empresas más grandes
+de Estados Unidos. Suponga que el objetivo del estudio consiste en determinar si las empresas con altos rendimientos sobre el capital (una medida de rentabilidad) gastan en publicidad
+la mayor parte del dinero ganado que las empresas con un registro de bajo rendimiento o déficit. Para asegurar que la muestra sea una representación imparcial de las 352 empresas, éstas
+se deben agrupar de acuerdo con su rendimiento porcentual sobre el capital. La tabla 8-1
+incluye los estratos y las frecuencias relativas. Si aplicara el muestreo aleatorio simple, observe que las empresas del tercero y cuarto estratos tienen una probabilidad alta de que se les
+seleccione (0.87), mientras que las empresas de los demás estratos tienen menos (0.13).
+Podría no seleccionar ninguna de las empresas que aparecen en los estratos 1 o 5 sencillamente por azar. No obstante, el muestreo aleatorio estratificado garantizará que por lo menos
+una empresa de los estratos 1 o 5 aparezca en la muestra. Considere una selección de 50
+compañías para llevar a cabo un estudio minucioso. Entonces se seleccionará de forma aleatoria 1 (0.02  50) empresas del estrato 1; 5 (0.10  50), del estrato 2, etc. En este caso, el
+número de empresas en cada estrato es proporcional a la frecuencia relativa del estrato en la
+población. El muestreo estratificado ofrece la ventaja de que, en algunos casos, refleja con
+Los métodos de muestreo
+aleatorio y sin sesgos son
+muy importantes para
+realizar inferencias estadísticas válidas. En 1936
+se efectuó un sondeo de
+opinión para predecir el
+resultado de la carrera
+presidencial entre
+Franklin Roosevelt y
+Alfred Landon. Se enviaron diez millones de
+papeletas en forma de
+postales retornables gratuitas a domicilios tomados de directorios telefónicos y registros de automóviles. Se contestó una
+alta proporción de papeletas, con 59% en favor
+de Landon y 41% de
+Roosevelt. El día de la
+elección, Roosevelt ganó
+con 61% de los votos.
+Landon obtuvo 39%. Sin
+duda, a mediados de la
+década de 1930, la gente
+que tenía teléfono y automóvil no era representativa de los votantes estadounidenses.

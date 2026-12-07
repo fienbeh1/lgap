@@ -1,0 +1,199 @@
+salario, es decir, el 4%. Por lo tanto, la aportación a la afore durante los seis bimestres
+del segundo año será de
+(1170)(1.04)
+1216.80
+En cada uno de los seis bimestres del tercer año, se tendrá una aportación de:
+(1170)(1.04)
+1265.472
+Y así sucesivamente. Por lo tanto, los depósitos que se hacen a la Afore se incrementan en forma geométrica en 40 grupos de 6 elementos cada uno. A continuación
+se muestra el diagrama de tiempo.
+F40
+F1
+F2
+F3
+F39
+años
+…
+F
+Donde
+…
+F
+F
+F
+F
+,
+,
+,
+,
+40 son los montos de las aportaciones bimestrales que se
+mantienen constantes cada año y F es el monto final al cabo de 40 años de aportaciones, es decir, 240 aportaciones bimestrales.
+Como
+}
+F
+F
+F
+F
+,
+,
+,
+,
+40 son los montos de una anualidad vencida, entonces
+⎤
+⎡
+0.05
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+F
+$7167.88519
+=
+=
+0.05
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+⎡
+⎤
+0.05
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+F
+1170 1.04
+$7167.88519 1.04
+(
+)
+(
+)
+=
+=
+0.05
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+⎡
+⎤
+0.05
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+$7167.88519 1.04
+(
+)
+(
+)
+=
+F
+1170 1.04
+=
+0.05
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+Y así sucesivamente hasta llegar a:
+⎤
+⎡
+0.05
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+$7167.88519 1.04
+(
+)
+(
+)
+=
+F
+1170 1.04
+=
+0.05
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Como se ve,
+}
+F
+F
+F
+F
+,
+,
+,
+,
+40 forman una serie de gradiente geométrico; entonces,
+por la ecuación (9.7), se tiene que:
+⎡
+⎤
+(
+)
+(
+)
+=
+−
+−
+F
+7167.88519
+1.04
+1.0510533
+0.04
+0.0510533
+$1638 750.35
+⎢⎢⎢
+⎥⎥⎥=
+⎦
+⎣
+En esta última fórmula se utilizó la tasa efectiva, ya que los montos parciales se
+capitalizan cada año.
+Al final de su vida laboral, Daniel tendrá un monto de $1 638 750.35 en su afore.
+¿Será esta cantidad suficiente para llevar un nivel de vida semejante al que llevaba
+en su etapa productiva? Para contestar, supongamos que:
+Matemáticas financieras
+Matemáticas financieras

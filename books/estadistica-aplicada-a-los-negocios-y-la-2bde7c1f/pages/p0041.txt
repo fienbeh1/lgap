@@ -1,0 +1,42 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+Además, la posibilidad de cometer un error aritmético es alta cuando se maneja una gran cantidad de valores. Por otra parte, los paquetes de software de estadística y las hojas de cálculo proporcionan información exacta en segundos.
+Según el criterio de su instructor y dependiendo del sistema de software disponible, instamos al lector a utilizar un paquete de computadora para resolver los ejercicios en los Ejercicios de la base de datos. Ello le evitará tediosos cálculos y le permitirá concentrarse en el
+análisis de datos.
+Resumen del capítulo
+I. La estadística es la ciencia que recoge, organiza, presenta, analiza e interpreta datos con el fin de
+facilitar la toma de decisiones más eficaces.
+II. Existen dos clases de estadística.
+A. La estadística descriptiva que consiste en un conjunto de procedimientos para organizar y resumir datos.
+B. La estadística inferencial implica tomar una muestra de una población y llevar a cabo cálculos
+relativos a ésta sobre la base de los resultados de la muestra.
+1. Una población es un conjunto de individuos u objetos de interés o las medidas que se obtienen de todos los individuos u objetos de interés.
+2. Una muestra es una parte de la población.
+III. Existen dos tipos de variables.
+A. Una variable cualitativa es de naturaleza no numérica.
+1. Por lo común, lo que interesa es el número o porcentaje de observaciones en cada categoría.
+2. Los datos cualitativos se reúnen en gráficas y diagramas de barras.
+B. Existen dos tipos de variables cuantitativas, que se presentan de forma numérica.
+1. Las variables discretas toman ciertos valores, y existen vacíos entre éstos.
+2. Una variable continua adopta cualquier valor dentro de un intervalo específico.
+IV. Existen cuatro niveles de medición.
+A. En el caso del nivel nominal, los datos se distribuyen en categorías sin un orden particular.
+B. El nivel ordinal de medición supone que una clasificación se encuentra en un nivel superior a
+otra.
+C. El nivel de medición de intervalo posee la característica de clasificación correspondiente al nivel
+ordinal de medición, además de que la distancia entre valores es constante.
+D. El nivel de medición de razón cuenta con todas las características del nivel de intervalo, además
+de que existe un punto 0 y que la razón entre dos valores resulta significativa.
+Ejercicios del capítulo
+5. Explique la diferencia entre variables cualitativas y cuantitativas. Proporcione un ejemplo de variable cuantitativa y otro de variable cualitativa.
+6. Explique la diferencia entre muestra y población.
+7. Explique la diferencia entre variable discreta y continua. Proporcione un ejemplo de cada una que
+no aparezca en el texto.
+8. En los siguientes problemas indique si recogería información utilizando una muestra o una población y por qué lo haría.
+a) Estadística 201 es un curso que se imparte en la universidad. El profesor A. Verage ha enseñado a alrededor de 1 500 estudiantes los pasados cinco años. Usted quiere conocer el grado
+promedio de los estudiantes que toman el curso.
+b) Como parte del proyecto de investigación, usted necesita dar a conocer la rentabilidad de la
+compañía líder en Fortune 500 durante los pasados diez años.
+c) Usted espera graduarse y conseguir su primer empleo como vendedor en una de las cinco principales compañías farmacéuticas. Al hacer planes para sus entrevistas, necesitará conocer la
+misión de la empresa, rentabilidad, productos y mercados.
+d) Usted se encuentra comprando un nuevo reproductor de música MP3, como el iPod de Apple.
+El fabricante anuncia la cantidad de pistas que almacena la memoria. Considere que los anunciantes toman en cuenta piezas de música popular cortas para calcular la cantidad de pistas

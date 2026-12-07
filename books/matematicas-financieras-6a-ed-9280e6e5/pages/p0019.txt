@@ -1,0 +1,66 @@
+10 o 12 dígitos. Por ejemplo, con una calculadora de 10 dígitos, si tecleamos 18 500 000
+y le sumamos 0.08, obtenemos 18 500 000.08 en la pantalla, pero con una calculadora
+de 8 dígitos se obtiene una respuesta de 18 500 000.
+Ejemplo 1.7
+Evalúe la expresión
+
+2 utilizando una calculadora.
+Solución
+La expresión anterior significa que al resultado de
+
+2 se le sacará raíz cuadrada. Por lo tanto, la secuencia de tecleo es:
+70.23531875
+En algunos modelos de calculadora, la secuencia de tecleo sería la siguiente:
+Obsérvese que en este caso la tecla
+no se utiliza.
+■
+, llamada tecla de potencias. En algunas calculadoras, esta tecla viene marcada con el símbolo
+Las elevaciones a potencia se obtienen mediante la tecla
+. Para llevar a cabo la elevación de potencia, en la mayoría de las calculadoras la
+base se teclea antes y el exponente después de oprimir la tecla de potencias. Por ejemplo, el resultado de 7.845 se obtiene de la siguiente forma:
+7.84
+29 619.67667
+Ejemplo 1.8
+(102.5) (6.75)
+(432)
+(15.3)
+Calcule
+1.48
+2.7 utilizando una calculadora.
+Solución
+102.5
+6.75
+1.48
+15.3
+2.7
+, o bien
+3.90477787 ■
+x
+(en algunas calculadoras viene marcada como
+y
+y
+y
+x
+x
+x
+), que por lo general viene
+como función secundaria de la tecla de potencias. En la mayoría de las calculadoras,
+para obtener la raíz de un número, el índice de la raíz se teclea antes y el radicando
+después de oprimir la tecla de raíces. Por ejemplo,
+200 476.1223
+se obtiene de la
+siguiente manera:
+Las raíces con índice superior a dos se obtienen usando la tecla de raíces
+, o bien
+y
+y
+y
+x
+x
+x
+200 476.1223
+4.6
+Ejemplo 1.9
+utilizando una calculadora.
+Calcule (8 ) 1331
+Matemáticas financieras

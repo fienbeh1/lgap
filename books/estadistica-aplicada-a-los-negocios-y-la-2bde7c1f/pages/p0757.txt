@@ -1,0 +1,67 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+es la media de los rangos de la muestra, que es Rk. Recuerde que el rango es la diferencia entre el valor mayor y el menor de cada muestra, y describe la variabilidad que
+ocurre en esa muestra. (Consulte la tabla 19-1.)
+©
+R
+TABLA 19-1 Duración de 16 muestras de cinco sesiones de ayuda
+Hora
+Media
+Rango
+a.m.
+9.4
+7.6
+10.4
+9.4
+10.4
+p.m. 12
+7.8
+8.2
+8.8
+10.6
+12.2
+10.6
+7.4
+11.6
+8.4
+9.0
+8.8
+Total
+150.6
+El valor de la media total
+en la tabla es 9.413 minutos, determinado mediante 150.6/16.
+La media de los rangos ( ) es 6.375 minutos, que se determinó mediante 102/16. Por lo tanto,
+el límite de control superior es:
+X
+R
+LCS
+X
+A2R
+9.413
+0.577(6.375)
+13.091
+El límite de control inferior es:
+LCI
+X
+A2R
+9.413
+0.577(6.375)
+5.735
+X,
+X,
+LCS y LCI y las medias de las muestras se presentan en la gráfica 19-4. La media,
+es
+9.413 minutos, el límite de control superior se ubica en 13.091 minutos, y el límite de control
+inferior, en 5.735 minutos. Hay una variación en la duración de las llamadas, pero todas las
+medias de la muestra están dentro de los límites de control. Por lo tanto, con base en 16 muestras de 5 llamadas, la conclusión es que 99.74% de las veces, la duración media de una muestra de 5 llamadas estará entre 5.735 minutos y 13.091 minutos.
+LCS
+llamada (en minutos)
+Duración de la
+X
+LCI
+9 10 11 12 1
+9 10
+a.m.
+p.m.
+Hora
+GRÁFICA 19-4 Diagrama de control de la duración media de las llamadas de clientes a Statistical
+Software, Inc.

@@ -1,0 +1,57 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+tanto, un entrevistado solo puede responder a una de ellas; es decir, las respuestas se excluyen
+mutuamente.
+Los resultados de este tipo de experimentos reciben normalmente los nombres de éxito y fracaso. Sin embargo, un éxito no significa necesariamente un resultado deseable, como se muestra
+en los ejemplos del cuadro 4.12.
+C
+Cuadro 4.12
+Experimento
+Resultados
+El producto trabaja de manera correcta (éxito).
+El producto no trabaja de manera correcta
+Seleccionar un producto de una línea de producción.
+(fracaso).
+¿Piensa usted casarse pronto?
+No (éxito)
+Sí (fracaso)
+¿Le gustó nuestro café orgánico?
+Sí (éxito)
+No (fracaso)
+El nivel académico de esta universidad es bueno o malo.
+Si la respuesta es bueno (éxito)
+Si la respuesta es malo (fracaso)
+Producir un artículo en color azul o rojo.
+Si se produce en azul (éxito)
+Si se produce en rojo (fracaso)
+Un proceso de Bernoulli presenta las propiedades siguientes:
+1. Cada experimento tiene solamente dos resultados posibles (éxito o fracaso). Estos resultados
+son, como ya se observó, mutuamente excluyentes.
+2. Los resultados de cada experimento pueden obtenerse mediante dos métodos de muestreo.
+Cada observación puede seleccionarse, ya sea a partir de una población infinita sin reemplazo,
+o bien a partir de una población finita con reemplazo.
+3. La probabilidad de que un resultado se clasifique como éxito recibe el nombre de p. Este valor
+de probabilidad es el mismo entre una observación y otra (población finita con reemplazo).
+Por tanto, 12 p, llamada probabilidad de fracaso (q), también es constante en todas las observaciones.
+4. Un resultado particular, ya sea éxito o fracaso, de cualquier experimento es independiente del
+resultado que se dé en cualquier otro experimento.
+Cálculo de probabilidades en una distribución binomial
+Si se conoce la probabilidad de que en un experimento determinado se producirá un éxito, entonces es posible determinar cuántos éxitos habrá en un número determinado de experimentos.
+Matemáticamente, un experimento que presenta un proceso de Bernoulli puede definirse mediante los siguientes símbolos:
+p 5 probabilidad de tener un éxito.
+q 5 (1 2 p) 5 probabilidad de tener un fracaso.
+r 5 número de éxitos deseados al realizar un proceso de Bernoulli.
+n 5 número total de ensayos o intentos utilizados (este número es fijo durante el experimento).
+y calcularse con la siguiente relación:
+,
+!
+!(
+)!
+Pn r
+n
+r n
+r
+p q
+r
+n
+r
+(4.1)

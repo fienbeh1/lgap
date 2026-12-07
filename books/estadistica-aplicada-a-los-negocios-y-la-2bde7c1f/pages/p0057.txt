@@ -1,0 +1,86 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+Paso 3: Establezca los límites de cada clase. Este paso es importante para que sea posible
+incluir cada observación en una sola categoría. Esto significa que debe evitar la superposición de límites de clase confusos. Por ejemplo, clases como $1 300-$1 400 y
+$1 400-$1 500 no deberían emplearse porque no resulta claro si el valor de $1 400 pertenece a la primera o a la segunda clases. Las clases como $1 300-$1 400 y $1 500-
+$1 600 se emplean con frecuencia, aunque también pueden resultar confusas si no se
+conviene en redondear todos los datos de $1 450 o por arriba de esta cantidad a la
+segunda clase y los datos por debajo de $1 400 a la primera clase. En este libro se
+emplea el formato de $1 300 hasta $1 400 y de $1 400 hasta $1 500 y así sucesivamente. Con este formato resulta claro que $1 399 pertenece a la primera clase y
+$1 400 a la segunda.
+Al redondear el intervalo de clase hacia arriba con el fin de obtener un tamaño
+conveniente de clase, se cubre un rango más amplio que el necesario. Por ejemplo, 8
+clases de $400 de amplitud en el caso de Applewood Auto Group dan como resultado un rango de 8($400) = $3 200. El rango real es de $2 998, calculado mediante la
+operación $3 292  $294. Al comparar este valor con $3 200, hay un excedente de
+$202. Como sólo necesita abarcar la distancia (H  L), resulta natural poner cantidades aproximadamente iguales al excedente en cada una de las dos colas. Por supuesto, también se deberían elegir límites convenientes de clase. Una directriz consiste en
+convertir el límite inferior de la primera clase en un múltiplo del intervalo de clase. A
+veces esto no es posible, pero el límite inferior por lo menos debe redondearse. Ahora
+bien, éstas son las clases que podría utilizar para estos datos:
+Clases
+$ 200 a $ 600
+600 a 1 000
+1 000 a 1 400
+1 400 a 1,800
+1 800 a 2 200
+2 200 a 2 600
+2 600 a 3 000
+3 000 a 3 400
+Paso 4: Anote las ganancias de venta en las clases. Para comenzar, la ganancia de venta
+del primer vehículo en la tabla 2-4 es de $1 387, cifra que se debe anotar en la clase
+de $1 000 a $1 400. La segunda ganancia de la primera columna de la tabla 2-4 es de
+$2 148. Se anota en la clase de $1 800 a $2 200. El resto de las ganancias se cuadran
+de forma similar. Cuando todas las ganancias se hayan registrado, la tabla tendrá la
+siguiente apariencia:
+Ganancia
+Frecuencia
+||||
+||||
+||||
+$ 200 a $ 600
+|||
+600 a 1 000
+|
+1 000 a 1 400
+|||
+1 400 a 1 800
+|||
+1 800 a 2 200
+2 200 a 2 600
+||
+2 600 a 3 000
+||||
+3 000 a 3 400
+||||
+Total
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+||||
+Paso 5: Cuente el número de elementos de cada clase. El número de elementos que hay en
+cada clase recibe el nombre de frecuencia de clase. En la clase de $200 a $600 hay
+8 observaciones, y en la clase de $600 a $1 000 hay 11 observaciones. Por lo tanto,
+la frecuencia de clase de la primera clase es de 8, mientras que en la segunda es de

@@ -1,0 +1,58 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+e)
+Para determinar la distribución de probabilidad completa, haga doble clic en la celda B2. Aparecerá la función
+hipergeométrica. Reemplace el 0 a la derecha del paréntesis abierto con la referencia de la celda A2.
+f)
+Arrastre el ratón a la esquina inferior derecha de la celda
+F9 hasta que aparezca el símbolo  en líneas negras
+sólidas; en seguida haga clic, seleccione y resalte la
+columna F, celda F14. Aparecerá la probabilidad de un
+éxito para los diversos resultados.
+d)
+En el segundo cuadro de diálogo introduzca los cuatro
+elementos necesarios para calcular una probabilidad
+hipergeométrica.
+1. Introduzca 0 como número de éxitos.
+2. Introduzca 5 como número de ensayos.
+3. Introduzca 40 como número de éxitos en la población.
+4. Introduzca 50 como tamaño de la población y haga
+clic en OK.
+5. Excel calculará la probabilidad de 0 éxitos en 5 ensayos (0.000118937) y almacenará el resultado en la
+celda F9.
+Argumentos de función
+Muestra_éxito
+Núm_de_muestra
+Población_éxito
+Núm_de_población
+Devuelve la probabilidad de una variable aleatoria discreta siguiendo una distribución hipergeométrica.
+Núm_de_población es el tamaño de la población.
+Resultado de la fórmula
+Ayuda sobre esta función
+Aceptar
+Cancelar
+4. Los comandos de Minitab para generar la distribución de
+Poisson de la página 209 son los siguientes:
+Distribución de Poisson
+Probabilidad
+a)
+En la columna C1 coloque el encabezado Éxitos, y en
+C2, Probabilidad. Introduzca los enteros 0 a 5 en la primera columna.
+b)
+Seleccione Calc; en seguida Probability Distributions y
+Poisson.
+c)
+En el cuadro de diálogo, haga clic en Probability; iguale la media a 0.3 y seleccione C1 como columna de
+entrada de datos. Designe C2 como memoria opcional y
+en seguida haga clic en OK.
+Probabilidad acumulada
+Probabilidad acumulada inversa
+Media:
+Columna de ingreso:
+Éxito
+Almacenamiento opcional:
+Probabilidad
+Ponderación de ingreso:
+Almacenamiento opcional:
+Ayuda
+Aceptar
+Cancelar

@@ -1,0 +1,138 @@
+Al sustituir los valores, se obtiene:
+⎛
+⎞
+(2 500 000)
+0.18
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+$37 935.75
+=
+=
+−
+−
++
+⎛
+⎞
+0.18
+⎝
+⎜⎜
+⎠
+⎟⎟
+La señora Aguilar recibirá $37 935.75 cada mes, durante 25 años, en lugar de $2 500 000
+al contado.
+■
+Ejemplo 7.11
+¿Cuántos depósitos quincenales de $1602.77 cada uno se deben realizar para acumular un total de $100 000 si se ganan intereses del 11% capitalizable cada quincena?
+Solución
+En este caso se conoce la anualidad y el monto de la anualidad, y se pide calcular n, la
+cual deberá ser despejada de la ecuación (7.1).
+Si
+i
+(1
+)
+n
+=
++
+−
+⎡
+⎤
+F
+A
+i
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+Entonces,
+=
++
+−
+F i
+A
+i
+(1
+)
+n
+Por lo tanto,
++
+=
++
+F i
+A
+i
+(1
+)n
+Tomando logaritmos a ambos lados de la igualdad anterior, se tiene:
+A
+n
+i
+log
+log(1
+)
++
+⎡
+⎤
+F i
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+=
++
+Entonces,
++
+⎡
+⎤
+F i
+⎣
+⎢⎢
+⎦
+⎥⎥
+log
+A
+n
+log(1
+)
+=
+i
++
+Por lo tanto,
+⎡
+⎤
+⎞
+⎛
+(100 000)
+0.11
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢
+⎢⎢⎢⎢
+⎥
+⎥⎥⎥⎥
++
+log
+1602.77
+log 1.285963259
+log 1.004583333
+=
+⎣
+⎦
+n
+=
+⎞
++
+⎛
+log 1
+0.11
+⎝
+⎜⎜
+⎠
+⎟⎟
+n  55 depósitos quincenales
+■
+Matemáticas financieras

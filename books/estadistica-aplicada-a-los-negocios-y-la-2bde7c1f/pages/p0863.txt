@@ -1,0 +1,151 @@
+A
+b)
+158.5  12(12  10  1)
+Hombre
+Mujer
+d
+d 2
+z 
+ 1.35
+1
+1
+5
+6
+4
+2
+3
+12(10)(12  10  1)
+No se rechaza H0. No hay diferencia en las distribuciones.
+19.
+ANOVA requiere que tenga dos o más poblaciones. Los datos están
+a nivel de intervalo o de razón, las poblaciones están normalmente
+distribuidas, y las desviaciones estándar de las poblaciones son
+iguales. Kruskal-Wallis sólo requiere datos a nivel ordinal, y no se
+hacen suposiciones respecto a la forma de las poblaciones.
+21. a)
+H0: Las tres distribuciones de la población son iguales. H1: No
+todas las distribuciones son iguales.
+b)
+Rechace H0 si H > 5.991
+c)
+Rango
+Rango
+Rango
+6.5
+14.5
+6.5
+14.5
+Total
+rs  1 
+6(242)
+14(142  1)  0.47
+c)
+H0: No hay correlación entre los rangos.
+H1: Hay una correlación positiva entre los rangos.
+Rechace H0 si t > 1.782.
+t  0.47A
+14  2
+1  (0.47)2  1.84
+H 
+16(16  1) c (64)2
+ (53)2
+ (19)2
+d  3(16  1)
+Se rechaza H0. Concluya que la correlación de rangos entre la
+población es positiva. A los maridos y a las esposas en general
+les gustan los mismos programas.
+27.
+ 59.98  51  8.98
+d) Rechace H0 debido a que 8.98 > 5.991. Las tres distribuciones
+no son iguales.
+23.
+H0: Las distribuciones de las duraciones de vida son iguales.
+H1: Las distribuciones de las duraciones de vida no son iguales.
+Se rechaza H0 si H > 9.210.
+Rango de
+Representante
+Ventas Rango entrenamiento
+d
+d 2
+2
+4.5
+5.5
+30.25
+4.5
+3.5
+12.25
+Sal
+Dulce
+Otros
+Horas
+Rango
+Horas
+Rango
+Horas
+Rango
+167.3
+160.6
+182.7
+189.6
+177.6
+165.4
+177.2
+185.3
+172.9
+169.4
+168.6
+169.2
+180.3
+176.6
+174.7
+83.50
+rs  1 
+6(83.5)
+10(102  1)  0.494
+H 
+15(16) c (46)2
+ (39)2
+ (35)2
+d  3(16)  0.62
+a)
+Una correlación positiva moderada.
+b) H0: No hay correlación entre los rangos. H1: Hay correlación
+No se rechaza H0. No hay diferencia entre las tres distribuciones.
+25.
+a)
+t  0.494A
+positiva entre los rangos. Rechace H0 si t > 1.860.
+Diagrama de dispersión de mujeres versus hombres
+10  2
+1  (0.494)2  1.607
+No se rechaza H0. La correlación de los rangos entre la
+población podría ser 0.
+29.
+  .50;
+  .50; Utilice un paquete de software para
+desarrollar la distribución de probabilidad normal para n  19 y
+  0.50. Se rechaza H0 si hay 5 o menos signos “” o bien 14 o
+más. El total de 12 signos “” cae en la región de aceptación. No
+se rechaza H0. No hay preferencia entre los dos programas.
+31.
+  .50
+  .50
+Se rechaza H0 si hay 12 o más o 3 o menos signos de menos.
+Como sólo hay 8 signos de más, no se rechaza H0. No hay
+preferencia con respecto a las dos marcas de componentes.
+33.
+  .50;
+  .50. Rechace H0 si z > 1.96 o bien z < 1.96.
+H1:
+H0:
+Mujer
+H1:
+H0:
+H1:
+H0:
+z  159.5  100
+7.071
+ 8.415
+Hombre
+Rechace H0. Hay una diferencia entre las preferencias por los dos
+tipos de jugo de naranja.

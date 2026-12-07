@@ -1,0 +1,83 @@
+Problemas
+P
+Problemas
+10. Determinar la probabilidad de obtener un as en una extracción de una carta de una baraja de 52 cartas (un as
+de corazones, de espadas, de trébol y de diamantes).
+1. Se lanza un dado normal. Calcular la probabilidad de los
+siguientes eventos:
+a) Salga un número par.
+11. Sean los dígitos del 0 al 9; calcular la probabilidad de los
+siguientes sucesos:
+b) Aparezca el número 1.
+2. Se lanza un dado. Encontrar la probabilidad de que resulte
+el número 2 o 5.
+A: Seleccionar al azar un dígito, que resulte 0 o múltiplo
+de 3.
+3. Se lanza un dado normal dos veces. Encontrar la probabilidad de que aparezca el número (4, 5 o 6) en el primer
+lanzamiento; y en el segundo lanzamiento, el número (1,
+2, 3) o 4.
+B: Seleccionar al azar un dígito, que resulte par o número primo.
+12. Se extrae una ficha de una caja que contiene 20 fichas
+numeradas del 1 al 20; calcular la probabilidad del suceso A.
+4. Se lanzan dos dados en forma simultánea. Calcular la
+probabilidad de los siguientes eventos:
+A: El número extraído es divisible entre 3 o entre 4.
+a) La suma de las dos caras sea mayor que seis.
+13. Un experimento tiene cuatro sucesos simples con probabilidades de: P(A) 5 P(B) 5 P(C) 5 0.2; ¿cuál es la
+probabilidad de suceso D?
+b) La suma de las dos caras sea menor o igual que seis.
+c) Las dos caras tengan el mismo número.
+5. El experimento consiste en lanzar dos monedas; calcular
+la probabilidad de los siguientes sucesos:
+14. Un experimento tiene cuatro sucesos simples: P(A) 5 0.2;
+P(B) 5 0.15; P(C) 5 0.6 y P(D) 5 0.15. Es posible esta
+asignación de probabilidades, explique por qué.
+a) Las monedas tengan la misma cara.
+b) Salgan dos soles.
+15. Un experimento tiene cuatro sucesos simples con probabilidades de: P(A) 5 0.4; P(B) 5 0.2; P(C) 5 2P(D);
+encontrar la probabilidad de P(C) y P(D).
+6. El experimento es lanzar una moneda y un dado normales, los sucesos son:
+16. Un dado está cargado de tal manera que la probabilidad
+de que aparezca la cara con el número uno es el doble de
+cualquiera de las demás caras; calcular la probabilidad
+de los sucesos:
+A: Salga un sol y un número par.
+B: Salga águila y un número primo.
+C: Salga un número impar, sin importar el resultado de la
+moneda.
+A: Aparezca el número 1.
+a) Calcular la probabilidad de (A o C).
+B: Salga el número 6.
+b) Calcular la probabilidad de (B y C).
+17. Se lanza un dado cargado, además suponemos que las
+caras con el número 3 y 4 tienen el doble de probabilidades de ocurrir que cualquiera de las demás caras. Encontrar la probabilidad de los siguientes sucesos:
+7. El experimento es lanzar tres monedas simultáneamente,
+y sean los sucesos:
+A: Dos águilas aparezcan consecutivamente.
+B: Las tres caras tengan el mismo resultado.
+A: Aparezca el número 4.
+8. Se extrae una bola en forma aleatoria de una caja que
+contiene:
+B: Aparezca un número mayor que 4.
+C: Salga un número menor que 4.
+S 5 { 10 rojas, 20 azules, 30 blancas y 15 de color na18. De 1250 robos a mano armada en una ciudad, 213 fueron resueltos. Estimar la probabilidad de que un robo
+quede resuelto.
+ranja} N 5 75
+Encontrar la probabilidad de los siguientes sucesos:
+A: Extraer una bola de color naranja o roja.
+19. De 842 robos a pequeños comercios, 143 fueron resueltos. Calcular la probabilidad de que un robo quede resuelto.
+B: Extraer una bola que no sea roja ni naranja.
+C: Extraer una bola que no sea blanca.
+20. En una inspección realizada a 446 autos detenidos en un
+bloqueo de una calle del centro de la Ciudad de México,
+solamente 67 de los conductores llevaban puesto el cinturón de seguridad. Calcular la probabilidad de que un
+conductor llevará puesto el cinturón de seguridad.
+D: Extraer una bola de color rojo, blanco o azul.
+E: Extraer una bola de color naranja.
+9. Calcular la probabilidad de los siguientes sucesos:
+a) Aparezca un as de espadas al sacar una carta de una
+baraja de 40 (diez por clase; un as de espadas, de oro,
+de bastos y de copas).
+21. De acuerdo con las estadísticas del departamento de
+tránsito, durante el año de 2015 hubo 12 005 accidentes viales, de los cuales 686 se debieron a exceso de
+velocidad. Si durante el primer mes de este año se reporb) Salga un as al sacar una carta de la baraja de 40 cartas.

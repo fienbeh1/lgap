@@ -1,0 +1,80 @@
+3.14 Interpretación y usos de la desviación estándar
+49. Dave’s Automatic Door, que se mencionó en el ejercicio 37, instala puertas automáticas para
+cocheras. Sobre la base de una muestra, los siguientes son los tiempos, en minutos, que se
+requieren para instalar 10 puertas automáticas: 28, 32, 24, 46, 44, 40, 54, 38, 32 y 42.
+50. A la muestra de ocho compañías en la industria aeronáutica (ejercicio 38), se le aplicó una encuesta referente a su recuperación de inversión del año pasado. Los resultados son los siguientes: 10.6,
+12.6, 14.8, 18.2, 12.0, 14.8, 12.2 y 15.6.
+51. La Asociación de Propietarios de Moteles de Houston, Texas, llevó a cabo una encuesta relativa a
+las tarifas de motel entre semana en el área. En seguida aparece la tarifa por cuarto para huéspedes de negocios en una muestra de 10 moteles.
+Estadística en acción
+$101
+$97
+$103
+$110
+$78
+$87
+$101
+$80
+$106
+$88
+52. Una organización de protección al consumidor se ocupa de las deudas de las tarjetas de crédito.
+Una encuesta entre 10 adultos jóvenes con una deuda con la tarjeta de crédito de más de $2 000
+mostró que éstos pagan en promedio un poco más de $100 mensuales como abono a sus saldos.
+En la siguiente lista aparecen las sumas que cada adulto joven pagó el mes pasado.
+$110
+$126
+$103
+$93
+$99
+$113
+$87
+$101
+$109
+$100
+3.14 Interpretación y usos
+de la desviación estándar
+La desviación estándar normalmente se utiliza como medida para comparar la dispersión de
+dos o más conjuntos de observaciones. Por ejemplo, se calcula que la desviación estándar
+de las sumas quincenales invertidas en el plan de reparto de utilidades Dupree Saint Company
+es de $7.51. Suponga que estos empleados se ubican en Georgia. Si la desviación estándar
+de un grupo de empleados en Texas es de $10.47 y las medias son casi las mismas, esto indica que las sumas invertidas por los empleados de Georgia no se encuentran tan dispersas
+como las de los empleados en Texas (ya que $7.51 < $10.47). Como las sumas invertidas por
+los empleados de Georgia se acumulan más cerca de la media, su media es una medida más
+confiable que la media del grupo de Texas.
+La mayoría de las universidades informan el tamaño promedio de los grupos. Esta información
+puede inducir a error, ya
+que el tamaño promedio
+se determina de diversas
+formas. Si calcula la cantidad de estudiantes en
+cada clase en cierta universidad, el resultado es
+la cantidad promedio de
+estudiantes por clase. Si
+recaba una lista de tamaños de grupos y calcula el
+tamaño de grupo promedio, podría hallar que la
+media es muy diferente.
+Una escuela descubrió
+que el promedio de estudiantes en cada una de
+sus 747 clases era de 40.
+Pero cuando calculó la
+media a partir de una
+lista de tamaños de
+grupo, ésta resultó ser de
+147. ¿Por qué la discrepancia? Hay menos estudiantes en los grupos
+pequeños y una gran cantidad de estudiantes en
+los grupos grandes, lo
+cual tiene el efecto de
+Teorema de Chebyshev
+(continúa)
+Ya se ha insistido en el hecho de que una desviación estándar pequeña de un conjunto de
+valores indica que éstos se localizan cerca de la media. Por lo contrario, una desviación grande revela que las observaciones se encuentran muy dispersas con respecto a la media. El
+matemático ruso P. L. Chebyshev (1821-1894) estableció un teorema que nos permite determinar la mínima porción de valores que se encuentran a cierta cantidad de desviaciones estándares de la media. Por ejemplo, de acuerdo con el teorema de Chebyshev, por lo menos tres
+de cuatro valores, o 75%, deben encontrarse entre la media más dos desviaciones estándares y la media menos dos desviaciones estándares. Esta relación se cumple con independencia de la forma de la distribución. Además, por lo menos ocho de los nueve valores, 88.9%,
+se encontrarán más de tres desviaciones estándares y menos tres desviaciones estándares de
+la media. Por lo menos 24 de 25 valores, o 96%, se encontrará entre más y menos cinco desviaciones estándares de la media.
+OA9 Explicar el teorema de
+Chebyshev y la regla
+empírica.
+El teorema de Chebyshev establece lo siguiente:
+TEOREMA DE CHEBYSHEV En cualquier conjunto de observaciones (muestra o población), la
+proporción de valores que se encuentran a k desviaciones estándares de la media es de
+por lo menos 1  1/k2, siendo k cualquier constante mayor que 1.

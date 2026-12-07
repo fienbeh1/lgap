@@ -1,0 +1,59 @@
+480 Apéndice B
+Figura B–11
+Datos de producción de los
+productos de esencias de
+manzanilla
+Número de horas requeridas (por unidad)
+Capacidad mensual de
+Departamento
+producción (en horas)
+Bolsas de pebete
+Velas con esencia
+Manufactura
+1,200
+Ensamble
+Utilidad por unidad (en dólares)
+número de bolsas de pebetes producidas y S es el número de velas con esencia producidas. La función objetivo es sencillamente una ecuación matemática que puede predecir
+el resultado de todas las alternativas posibles. Además, María sabe cuánto tiempo tarda en
+producir una fragancia y la capacidad mensual de producción para la fabricación y el
+ensamblado (1,200 horas en fabricación y 900 horas en ensamble). (Vea la figura B-11).
+Las cifras de la capacidad de producción actúan como una restricción de la capacidad total.
+Ahora María puede establecer sus ecuaciones de restricción:
+2P + 4S  1,200
+2P + 2S  900
+Por supuesto, María puede también establecer que P  0 y S  0 debido a que ninguna
+fragancia puede producir un volumen menor a cero.
+En la figura B-12, María graficó su solución. El área sombreada representa las opciones
+en las que no se excede la capacidad de cada departamento. ¿Qué significa esto? Bien, primero revisemos la línea de restricción de fabricación, BE. Sabemos que la capacidad total
+de fabricación es de 1,200 horas; así, si María decide producir todas las bolsas de pebete,
+lo máximo que puede producir son 600 (1,200 horas ÷ 2 horas requeridas para producir
+una bolsa de pebete). Si decide producir todas las velas con esencia, el máximo que puede
+producir es de 300 (1,200 horas ÷ 4 horas necesarias para producir la vela con esencia).
+La otra restricción a que se enfrenta María es el ensamblado, representado por la línea
+DF. Si María decide producir todas las bolsas de pebete, lo máximo que puede ensamblar
+son 450 (900 horas de capacidad de producción ÷ 2 horas necesarias para ensamblar). Del
+mismo modo, si decide producir todas las velas con esencia, lo máximo que puede ensamblar también es de 450 debido a que las velas con esencia requieren también 2 horas de
+ensamblado. Las restricciones impuestas por estas limitaciones de capacidad establecen
+la región de factibilidad de María. Su asignación óptima de recursos estará definida en una
+de las esquinas dentro de la región de factibilidad. El punto C proporciona las ganancias
+máximas con las restricciones establecidas. ¿Cómo lo sabemos? En el punto A, las ganancias serán igual a 0 (sin producción de pebete como de velas con esencia). En el punto
+B, las ganancias serán de 5,400 dólares (300 velas con esencia X 18 de ganancia y 0 bolsas
+de pebete producidas = 5,400 dólares). En el punto D, los ingresos serán de 4,500 dólares
+(450 bolsas de pebete producidas × 10 dólares de ganancia y 0 velas con esencia producidas = 4,500 dólares). Sin embargo, en el punto C, las ganancias serán de 5,700 dólares (150
+velas con esencia producidas × 18 dólares de ganancia y 300 bolsas de pebete producidas
+X 10 dólares de ganancia = 5,700 dólares).
+Figura B–12
+Solución gráfica al problema de
+programación lineal
+Cantidad de velas con esencia
+F
+B
+C
+Región de
+factibilidad
+400 500 600
+A
+D
+E
+200 300
+Cantidad de bolsas de pebete

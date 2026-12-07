@@ -1,0 +1,50 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+ta de Chicago a Jackson Hole reveló que 160 boletos costaban menos de $503. Ninguno de los
+boletos costaba exactamente $503. Sea  0.05.
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es su decisión respecto de H0? Haga un comentario sobre su decisión.
+18.3 Prueba de rangos con signo
+de Wilcoxon para muestras dependientes
+La prueba t por pares (o apareada) (página 392), que se describió en el capítulo 11, tiene dos
+requisitos. Primero, las muestras deben ser dependientes. Recuerde que las muestras dependientes se caracterizan por una medición, algún tipo de intervención y luego otra medición.
+Por ejemplo, una compañía inició un programa de “bienestar” al inicio del año. Se inscribieron
+20 personas en la parte de reducción de peso del programa. Para comenzar, se pesaron todos
+los participantes. Luego se pusieron a dieta, hicieron ejercicio, etc., para reducir de peso. Al
+final del programa, que duró seis meses, todos los participantes se pesaron de nuevo. La diferencia entre sus pesos al inicio y al final del programa es la variable de interés. Observe que
+hay una medición, una intervención y luego otra medición.
+OA3 Realizar una prueba
+de hipótesis de muestras
+dependientes mediante la
+prueba de los rangos con
+signo de Wilcoxon.
+El segundo requisito de la prueba t por pares es que la distribución de las diferencias siga
+la distribución normal de probabilidad. En el ejemplo sobre el bienestar de la compañía, esto
+requiere que las diferencias entre los pesos de
+los 20 participantes sigan la distribución normal
+de probabilidad. En ese caso, dicha suposición
+es razonable. Sin embargo, hay casos en que
+interesarán las diferencias entre observaciones
+independientes y no se podrá suponer que la
+distribución de las diferencias se aproxima a
+una distribución normal. Con frecuencia,
+encontrará problemas con la suposición de normalidad cuando el nivel de medición en las
+muestras sea ordinal, en lugar de intervalo o de
+razón. Por ejemplo, suponga que hoy, en la clínica 3, hay 10 pacientes en cirugía. La supervisora de enfermería pide a las enfermeras
+Benner y Jurris que califiquen a cada uno de los pacientes en una escala de 1 a 10 de acuerdo con la dificultad de los cuidados que deben recibir. La distribución de las diferencias entre
+las calificaciones quizá no se aproxime a la distribución normal, por lo que no sería adecuada
+la prueba t por pares.
+En 1945, Frank Wilcoxon desarrolló una prueba no paramétrica, con base en las diferencias entre muestras dependientes, que no requiere la suposición de normalidad. Esta prueba
+se denomina prueba de rangos con signo de Wilcoxon. En el siguiente ejemplo se dan los
+detalles de su aplicación.
+Ejemplo
+Fricker’s es una cadena de restaurantes familiares ubicada sobre todo en el sureste de Estados
+Unidos, que ofrece un menú muy completo, pero su especialidad es el pollo. Hace poco, Bernie
+Frick, propietario y fundador, elaboró un nuevo sabor con especias para la salsa en la que se
+cocina el pollo. Antes de reemplazar el sabor actual, quiere realizar algunas pruebas para estar
+seguro de que a los comensales les gusta más este nuevo sabor.
+Para iniciar, Bernie selecciona una muestra aleatoria de 15 clientes. A cada cliente de la
+muestra le da una pieza de pollo actual y le pide que califique su sabor en una escala de 1 a
+20. Un valor cercano a 20 indica que al participante le gustó el sabor, en tanto que una calificación cerca de 1 indica que no le gustó el sabor. Luego, a los mismos 15 participantes les da
+una muestra del pollo con el nuevo sabor a especias y una vez más les pide calificar su sabor
+en una escala de 1 a 20. Los resultados aparecen en la siguiente tabla. ¿Es razonable concluir
+que el sabor a especias es el preferido? Utilice un nivel de significancia de .05.

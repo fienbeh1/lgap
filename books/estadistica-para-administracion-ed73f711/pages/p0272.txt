@@ -1,0 +1,104 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+por lo que la expresión para una población infinita queda de la siguiente manera:
+Z
+p
+P
+P
+P
+n
+(1
+)
+Para una población finita se utiliza el multiplicador de población finita:
+np
+P
+n
+P
+P
+npq
+s 5
+(1
+)
+(1
+)
+x
+n
+n
+n
+(1
+)
+(1
+)
+(1
+)
+n
+P
+P
+p
+P
+n
+n
+P
+P
+n
+s 5
+x
+Multiplicando a la expresión de desviación estándar por el multiplicador de población finita se
+tiene la siguiente expresión:
+N
+n
+N
+x
+s 5
+(1
+)
+P
+P
+n
+Sustituyendo la expresión anterior en la de Z, esta queda expresada de la siguiente manera:
+Z
+p
+P
+P
+P
+n
+(1
+)
+N
+n
+N
+Si la distribución muestral de proporciones se puede calcular con la aproximación a una distribución normal de probabilidades, hay que realizar una corrección por continuidad, que dará un resultado más exacto. Lo anterior tiene la finalidad de compensar la estimación de una distribución de
+variable discreta con una de variable continua. El factor de corrección de continuidad es
+⎝⎜
+⎞
+⎠⎟
+n
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+Sustituyendo el factor de corrección en Z se tiene:
+⎝⎜
+⎞
+⎠⎟
+(
+)
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+p
+P
+n
+p
+Z
+s
+Este factor de corrección se sumará o restará, según sea el caso.
+I. Ante la probabilidad de que al menos ($) x ocurra, se resta el factor.
+II. Ante la probabilidad de que ocurra más que x, se suma el factor. (.)
+III. Ante la probabilidad de que x o menos ocurra, se suma el factor. (#)
+IV. Ante la probabilidad de que ocurra menos de x, se resta el factor. ($)
+De una población de 2 000 vendedores de aparatos electrodomésticos, 40% piensa aumentar sus
+pedidos de máquinas lavavajillas. ¿Cuál es la probabilidad de seleccionar una muestra aleatoria de
+400 vendedores con una proporción muestral de 46% o mayor que desea incrementar sus pedidos
+de máquinas lavavajillas?
+EJEMPLO 8

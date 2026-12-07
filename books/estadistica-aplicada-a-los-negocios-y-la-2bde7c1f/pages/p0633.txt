@@ -1,0 +1,43 @@
+CAPÍTULO 16 Series de tiempo y proyección
+20.0
+Ventas (millones de $)
+10.0
+Q1 Q2 Q3 Q4
+Q1 Q2 Q3 Q4
+Q1 Q2 Q3 Q4
+GRÁFICA 16-2 Ventas de equipo de béisbol y softbol, Hercher Sporting Goods, 2008-2010,
+por trimestre
+para la próxima temporada. Durante el verano se mantiene ocupada con la venta de equipo de
+reemplazo. Hace algunos negocios durante la temporada navideña (cuarto trimestre), mientras
+que las últimas semanas del verano (tercer trimestre) conforman su temporada baja.
+Variación irregular
+Muchos analistas prefieren subdividir la variación irregular en variaciones episódicas y residuales. Las fluctuaciones episódicas son impredecibles, pero es posible identificarlas: por
+ejemplo, el efecto inicial de una huelga importante o de una guerra en la economía no se pueden predecir. Después de eliminar las fluctuaciones episódicas, la variación restante se denomina variación residual. Las fluctuaciones residuales, con frecuencia denominadas
+fluctuaciones azarosas, son impredecibles y no se pueden identificar. Por supuesto, no es
+posible proyectar a futuro ni la variación episódica ni la residual.
+16.3 Promedio móvil
+Un promedio móvil es útil para suavizar una serie de tiempo y apreciar su tendencia. Además,
+es el método básico para medir la fluctuación estacional, que se describe más adelante en el
+capítulo. En contraste con el método de mínimos cuadrados, que expresa la tendencia en términos de una ecuación matemática (
+ a  bt), el método del promedio móvil sólo suaviza
+las fluctuaciones de los datos. Este objetivo se logra al “desplazar” los valores medios aritméticos en la serie de tiempo.
+El método del promedio móvil
+uniformiza las fluctuaciones.
+Yˆ
+OA2 Calcular un promedio
+móvil.
+Para aplicar el promedio móvil a una serie de tiempo, los datos deben seguir una tendencia muy lineal y tener un patrón rítmico definido de las fluctuaciones (que se repita, por ejemplo, cada tres años). Los datos del siguiente ejemplo tienen tres componentes: tendencia, ciclo
+e irregularidad, abreviadas T, C e I. No hay variación estacional debido a que los datos se
+registran cada año. Lo que logra el promedio móvil es promediar C e I. Lo que queda es la tendencia.
+Si la duración de los ciclos es constante y las amplitudes de los ciclos son iguales, las
+fluctuaciones cíclica e irregular se eliminan por completo con el promedio móvil. El resultado
+es una recta. Por ejemplo, en la siguiente serie de tiempo, el ciclo se repite cada siete años y
+la amplitud de cada ciclo es 4; es decir, hay exactamente cuatro unidades desde el valle (el
+periodo más bajo) hasta el pico. Por lo tanto, el promedio móvil de siete años promedia a la
+perfección las fluctuaciones cíclicas e irregulares, y el residuo es una tendencia lineal.
+El primer paso para calcular el promedio móvil de siete años es determinar los totales
+móviles de siete años. Las ventas totales de los primeros siete años (1984-1990 inclusive) son
+$22 millones, determinadas por 1  2  3  4  5  4  3. (Consulte la tabla 16-1.) El total
+de $22 millones se divide entre 7 para determinar la media aritmética de las ventas anuales. El
+total de la suma de siete años (22) y la media de siete años (3.143) se colocan opuestos al año
+Calcule la media de los primeros siete años.

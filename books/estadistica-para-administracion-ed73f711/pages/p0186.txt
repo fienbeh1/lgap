@@ -1,0 +1,44 @@
+Capítulo 3 Probabilidad
+C
+Cuadro 3.17 Cuadro de valores o de contingencia
+Calidad del servicio
+Cliente
+Bueno
+Regular
+Malo
+Total
+Hombre (H)
+Mujer (M)
+Niño (Ñ)
+Total
+A partir del cuadro de valores se construye el cuadro de probabilidad.
+C
+Cuadro 3.18 Probabilidades
+Calidad del servicio
+Cliente
+Bueno (B )
+Regular (R )
+Malo (M )
+Total
+Hombre (H )
+Mujer (M )
+Niño (Ñ )
+Total
+¿Cuál es la probabilidad de que sea hombre?
+Del cuadro 3.18 de probabilidades se busca en el renglón hombre, y en el margen del cuadro se encuentra el valor de la probabilidad de ser hombre
+(
+)
+0.47
+P H 5
+¿Cuál es la probabilidad de que indique que el servicio es bueno dado que sea hombre?
+En el cuadro de probabilidades se conoce la probabilidad conjunta en la celda donde se
+cruza “hombre” y el servicio “bueno”.
+0.46
+P B H 5
+(
+/
+)
+3. Se tiene un lote de computadoras personales, el cual contiene 80 con tipo con reproductor de
+CD y 20 del tipo sin reproductor. Si elegimos dos computadoras del lote:
+a) Con sustitución.
+b) Sin sustitución.

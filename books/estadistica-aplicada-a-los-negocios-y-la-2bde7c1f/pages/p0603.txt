@@ -1,0 +1,72 @@
+CAPÍTULO 15 Números índice
+que, cuando 2000-2002  100, los números índice de 2000, 2001 y 2002 promedian 100.0,
+como cabría esperar.) Como es lógico, los números índice de 2010 con las tres bases distintas no son iguales.
+TABLA 15-1 Precios de una engrapadora automática Benson, modelo 3, convertidos en índices con
+tres periodos bases distintos
+Precio
+Índice de
+Índice de
+Índice de
+de la
+precios
+precios
+precios
+Año
+engrapadora
+(2000  100)
+(2000-2001  100)
+(2000-2002  100)
+21.67  100  83.1
+21  100  85.7
+$18
+90.0
+21.67  100  92.3
+21  100  95.2
+100.0
+21.67  100  101.5
+21  100  104.8
+110.0
+21.67  100  106.1
+21  100  109.5
+115.0
+190.0
+21.67  100  175.4
+21  100  181.0
+Autoevaluación 15-1
+1.
+A continuación se presentan las principales naciones productoras de acero, en millones de
+toneladas, durante 2009. Exprese la cantidad que produjo China, la Comunidad Europea,
+Japón y Rusia como índice, y utilice a Estados Unidos como base. ¿Qué porcentaje produce
+China más que Estados Unidos?
+Cantidad (millones
+Nación
+de toneladas)
+República popular de China
+500.5
+Comunidad Europea
+198.0
+Japón
+118.7
+Estados Unidos
+91.4
+Rusia
+68.5
+2.
+A continuación se presentan los salarios por hora promedio de obreros durante enero de años
+seleccionados.
+Año
+Salarios por hora promedio
+$11.65
+14.02
+16.13
+2010 (May)
+19.01
+a) Con 1995 como periodo base y 100 como valor base, determine los índices de otros años.
+Interprete el índice.
+b) Utilice el promedio de 1995 y 2000 como base y determine los índices de los demás años.
+Interprete el índice.
+Ejercicios
+1.
+PNC Bank, Inc., con sede en Pittsburgh, Pennsylvania, reportó $17 446 (millones) en concepto de
+préstamos comerciales en 1995, $19 989 en 1997, $21 468 en 1999, $21 685 en 2000, $15 922 en
+2002, $18 375 en 2004 y $54 818 en 2009. Utilice 1995 como base y desarrolle un índice simple

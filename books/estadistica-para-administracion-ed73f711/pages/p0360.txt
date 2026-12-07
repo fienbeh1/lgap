@@ -1,0 +1,43 @@
+Capítulo 8 Pruebas de hipótesis
+es decir,
+(1.152
+0.09)
+(0)
+Z
+[(0.1182)(1
+0.1182)]
+⎡
+⎣⎢
+⎤
+⎦⎥
+Z 5 2.2425
+Paso 4: Establecer la regla de decisión. En las tablas de la distribución Z se debe buscar el valor
+correspondiente a 0.45 (Z 5 1.6448), dado que a 5 0.05. Se calcula en Excel con:
+5DISTR.NORM.ESTAND.INV(0.5 1 0.45) (figura 8.16).
+La región de rechazo será Z . 1.645.
+0.95
+Zona de
+rechazo
+Zona de
+aceptación
+0.05
+2.2425
+1.645
+F
+Figura 8.16
+Paso 5: Tomar la decisión. Como el valor de prueba (2.2425) se encuentra dentro de la zona de
+rechazo, el jefe de auditoría debe rechazar la hipótesis nula, ya que hay suficiente evidencia de que la proporción de errores en el llenado de las declaraciones anuales son
+mayores en la oficina regional que las que se llenan en la oficina central.
+Distribución ji-cuadrada (x2)
+La distribución x2 es la segunda distribución más usada después de la distribución normal, esta se
+utiliza para tres tipos de pruebas:
+a) Para determinar si una sola varianza poblacional es igual a un cierto valor.
+b) Si una distribución observada de frecuencias es significativamente diferente de la distribución
+esperada o teórica.
+c) Si la distribución de una variable es independiente de la clasificación de otra.
+La diferencia que existe entre la distribución x2 y la distribución t es la siguiente: la distribución t es siempre simétrica con respecto al centro situado en t 5 0 y toma valores desde 2q (negativos) hasta 1q (positivos), mientras que la distribución x2 presenta un sesgo a la derecha o
+positivo con una media igual a s2 este es más marcado cuando el número de grados de libertad es
+pequeño (g), los valores de x2 nunca son negativos. La distribución x2 y la distribución t presentan
+una similitud, solo tienen un parámetro los grados de libertad (f 5 g 5 n 2 1).
+Propiedades más importantes de la x2
+La función x2, tiene un solo parámetro que es el número de grados de libertad y este se calcula con la siguiente expresión g 5 n 2 1.

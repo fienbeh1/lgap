@@ -1,0 +1,57 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+83. La contraseña de una computadora consta de cuatro caracteres. Los caracteres pueden ser una
+de las 26 letras del alfabeto. Cada carácter se puede incluir más de una vez. ¿Cuántas diferentes
+contraseñas puede haber?
+84. Una caja con 24 latas contiene 1 lata contaminada. Tres latas se van a elegir al azar para probarlas.
+a) ¿Cuántas diferentes combinaciones de 3 latas podrían seleccionarse?
+b) ¿Cuál es la probabilidad de que la lata contaminada se seleccione para la prueba?
+85. El acertijo de un periódico presenta un problema de comparación. Los nombres de los 10 presidentes de Estados Unidos aparecen en una columna, y los vicepresidentes se colocan en la
+segunda columna en lista aleatoria. En el acertijo se pide al lector que ponga en correspondencia
+a cada presidente con su vicepresidente. Si usted realiza las correspondencias al azar, ¿cuántas
+correspondencias son posibles? ¿Cuál es la probabilidad de que las 10 correspondencias sean
+correctas?
+86. Dos componentes, A y B, operan en serie. (Dos componentes A y B están en serie si ambos deben
+trabajar para que el sistema funcione.) Suponga que los dos componentes son independientes.
+¿Cuál es la probabilidad de que el sistema funcione en estas condiciones? La probabilidad de que
+A funcione es de 0.90, igual que la de B.
+87. Horwege Electronics, Inc., compra tubos de televisión a cuatro proveedores. Tyson Wholesale proporciona 20% de los tubos; Fuji Importers, 30%; Kirkpatricks 25%, y Parts, Inc., 25%. Tyson
+Wholesale normalmente tiene la mejor calidad, ya que sólo 3% de sus tubos llegan defectuosos.
+Cuatro por ciento de los tubos de Fuji Importers están defectuosos; 7% de los tubos de
+Kirkpatricks y 6.5% de los tubos de Parts, Inc., tienen defectos.
+a) ¿Cuál es el porcentaje total de tubos defectuosos?
+b) Un tubo de televisión defectuoso fue descubierto en el último envío. ¿Cuál es la probabilidad
+de que proviniera de Tyson Wholesale?
+88. ABC Auto Insurance clasifica a los conductores en buenos, de riesgo medio o malos. Los conductores que solicitan un seguro caen dentro de estos tres grupos en porcentajes de 30, 50 y 20%,
+respectivamente. La probabilidad de que un buen conductor tenga un accidente es de 0.01; la probabilidad de un conductor de riesgo medio es de 0.03 y la probabilidad de que un mal conductor
+tenga un accidente es de 0.10. La compañía le vende al señor Brophy una póliza de seguro y él
+tiene un accidente. ¿Cuál es la probabilidad de que el señor Brophy sea:
+a) un buen conductor?
+b) un conductor de riesgo medio?
+c) un mal conductor?
+89. Usted hace un viaje aéreo que involucra tomar tres vuelos independientes. Si existe 80% de probabilidades de que cada etapa específica del viaje se realice a tiempo, ¿cuál es la probabilidad de
+que los tres vuelos lleguen a tiempo?
+90. La probabilidad de que un servidor de red HP se caiga es de 0.05. Si usted tiene tres servidores
+independientes, ¿cuál es la probabilidad de que al menos uno de ellos sea funcional?
+91. Veintidós por ciento de todas las pantallas de cristal líquido (LCD) es fabricado por Samsung.
+¿Cuál es la probabilidad de que en un conjunto de tres compras independientes de LCD, cuando
+menos una sea Samsung?
+Ejercicios de la base de datos
+92. Consulte los datos Real Estate, que contienen información sobre casas que se vendieron en el área
+de Goodyear, Arizona, durante el año pasado.
+a) Distribuya los datos en una tabla que muestre el número de casas con alberca frente al número de casas sin alberca en cada uno de los cinco municipios. Si selecciona una casa al azar,
+calcule las siguientes probabilidades:
+1. La casa se localiza en Township 1 o tiene alberca.
+2. Dado que la casa se encuentra en Township 3, que tenga alberca.
+3. Tiene alberca y se localiza en Township 3.
+b) Distribuya los datos en una tabla que muestre el número de casas con cochera frente a las que
+no la tienen en cada uno de los cinco municipios. Se elige una casa al azar y calcule las siguientes probabilidades.
+1. La casa tiene cochera.
+2. Si la casa se localiza en Township 5, que no tenga cochera.
+3. La casa tiene cochera y se localiza en Township 3.
+4. No tiene cochera o se localiza en Township 2.
+93. Consulte los datos Béisbol 2009, que contienen información sobre los 30 equipos de la Liga Mayor
+de Béisbol durante la temporada 2009. Establezca tres variables:
+•
+Divida a los equipos en dos grupos, los que ganaron en la temporada y los que no lo hicieron.
+Es decir, cree una variable para contar los equipos que ganaron 81 juegos o más y los que
+ganaron 80 juegos o menos.

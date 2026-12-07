@@ -1,0 +1,59 @@
+Gradiente geométrico
+gn(1 + i)−n −1
+P = A
+(9.5)
+g-i-1
+(1+j)n(1 +i)−n −1]
+P = A
+donde i≠j
+(9.6)
+j-i
+(1 + j)n − (1 +i)n
+F = A
+dondei≠j
+(9.7)
+j-i
+gⁿ −(1 +i)n
+F = A
+(9.8)
+g-i-1
+P
+A
+G
+(9.9)
+i
+×
+i2
+A
+P
+(9.10)
+i-j
+Capítulo 10 - Bonos
+1−(1+r)-n
+PM = F(1 + r)−ⁿ + I|
+(10.1)
+r
+2[(I)(n) + F − PM]
+(10.2)
+r =
+n (F + PM)
+Capítulo 11 - Depreciación
+Método de línea recta
+DT
+D =
+(11.1)
+n
+DT = C − S
+(11.2)
+C-S
+D =
+(11.3)
+n
+(1+λ)ⁿ −1
+S = C(1 + λ)ⁿ − D
+(11.4)
+λ
+Método de la suma de dígitos
+D = (DT)(F)
+(11.5)
+Formulario 537

@@ -1,0 +1,91 @@
+Resumen
+El valor actualizado del inventario será:
+$30 000 × 1.0125 = $30 374.28
+El ajuste por actualización resulta de la diferencia entre el valor actualizado y el valor anterior.
+Dicha diferencia debe cargarse a una cuenta llamada revaluación de inventario o al propio inventario,
+para incrementar su valor y abonarse a una cuenta de actualización de capital.
+Valor actualizado – Valor histórico = Actualización
+$30 374 – $30 000 = $374
+El asiento de diario quedaría de la siguiente manera:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2014
+Inventario
+$374
+Actualización por infl ación
+$374
+Registro de la actualización del inventario.
+• Valor actual , costo de reposición o método de índices específi cos . Representa el costo en que incurriría la empresa en la fecha de elaboración de los estados fi nancieros para adquirir o producir un
+artículo igual al que integra su inventario. Este método se utiliza cuando la empresa decide que el IGP
+no representa el incremento que han sufrido los artículos de su inventario.
+La compañía Harinera La Providencia, S. A., posee la siguiente información en sus registros de
+inventarios:
+Valor
+total del
+inventario
+Valor
+total del
+inventario
+Valor de
+adquisición
+Monto de la
+actualización
+Costo de
+reposición
+unitario
+Artículo
+Unidades
+Harina integral
+$120.00
+$24 000.00
+$122.50
+$24 500.00
+$500.00
+Harina blanca
+105.00
+26 250.00
+108.00
+27 000.00
+750.00
+Harina de maíz
+100.00
+10 000.00
+110.00
+11 000.00
+1 000.00
+Total
+$60 250.00
+$62 500.00
+$2 250.00
+El asiento de diario quedaría de la siguiente manera:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31,
+Inventario
+$2 250.00
+Actualización
+$2 250.00
+Registro de la actualización del inventario.
+Las normas internacionales de información fi nanciera contemplan el procedimiento para actualizar
+estados fi nancieros, pero solamente en países con escenarios de hiperinfl ación. En la mayoría de los
+países este procedimiento ha dejado de ser obligatorio debido a la reducida infl ación, y en el caso de
+México se han planteado esquemas de aplicación o no aplicación de este procedimiento en función
+de los niveles de infl ación.
+Resumen
+Los inventarios representan los productos que posee una empresa y que destina a la venta o producción para su posterior
+venta. La partida de inventarios debe presentarse en la sección de activo circulante , en el balance general . El estudio de
+esta partida se ha realizado en tres partes:
+Para registrar los inventarios contablemente existen dos
+sistemas: el perpetuo y el periódico . Mediante estos métodos
+se pretende conocer el saldo del importe de la mercancía disponible para la venta, la diferencia entre ellos radica en si se
+mantiene o no actualizado dicho importe.
+Los métodos que se utilizan para la valuación de los inventarios son cuatro:
+a ) Sistemas de registro .
+b ) Métodos de valuación .
+c ) Sistemas de estimación .
+a ) De costos identifi cados .
+b ) Primeras entradas, primeras salidas (PEPS ).

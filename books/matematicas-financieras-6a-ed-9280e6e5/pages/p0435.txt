@@ -1,0 +1,42 @@
+semestralmente, ¿cuánto dinero deberá invertir la compañía en un fondo
+de mantenimiento para pagar los costos de mantenimiento de la máquina? ¿Cuál será el costo de mantenimiento del último semestre?
+15. En una cuenta bancaria que paga un interés del 2% bimestral capitalizable
+cada bimestre, se realiza una serie de depósitos al final de cada bimestre.
+El depósito inicial al término del primer bimestre es de 5000 dólares. Si
+los depósitos posteriores aumentan en 800 dólares cada fin de bimestre,
+¿cuánto se tendrá al cabo de 7 años? ¿Cuál es el valor del último depósito?
+¿Cuánto se gana de intereses?
+16. Encuentre el valor futuro y el interés ganado del siguiente diagrama de
+flujo de efectivo.
+…
+meses
+i = 16% capitalizable cada mes
+17. Se realizan 50 depósitos bimestrales vencidos en un fondo que paga intereses a una tasa del 11.9406% compuesto cada mes. El primer depósito es
+por $12 000; el segundo, por $13 000; el tercero, por $14 000; el cuarto, por
+$15 000, y así sucesivamente. Calcule el monto y el interés ganado.
+18. Resuelva el ejercicio anterior si los depósitos bimestrales se llevan a cabo
+de manera anticipada.
+19. El dueño de una pizzería tiene pensado ampliar y remodelar el local. Para
+este fin, constituye un fondo de ahorro con depósitos mensuales anticipados que crecen en $5000 cada mes, siendo el primer depósito por $30 000.
+Si la tasa de interés ganada por el fondo es del 13.8% capitalizable cada
+mes, ¿cuánto se acumula al cabo de un año?
+20. Una persona desea comprar un reproductor Blu-ray cuyo precio de contado es de $3000. Lo puede adquirir sin enganche a 6 meses de plazo y una
+tasa de interés del 33% capitalizable cada mes. ¿Cuál debe ser el valor de
+la primera mensualidad si cada uno de los siguientes pagos se incrementará en $70? Elabore la tabla de amortización.
+21. Una persona desea comprar una casa que cuesta $756 000, precio de contado. Ofrece un pago inmediato de $150 000 y el resto lo va a pagar mediante
+abonos mensuales por 15 años. ¿Cuál debe ser el valor de los primeros
+cuatro abonos mensuales y el valor del último abono si cada uno de los
+abonos, después del primero, decrece en $50? La tasa de interés es del 12%
+compuesto cada mes.
+22. La señora Aguirre desea acumular $500 000 en tres años, realizando depósitos quincenales vencidos. Si la tasa de interés es del 0.68% mensual
+compuesto cada quincena, ¿cuál debe ser el valor del primero y del último
+depósitos si cada uno de los siguientes depósitos aumenta en $120?
+23. Encuentre el valor del gradiente en el siguiente diagrama de flujo de efectivo. Considere una tasa de interés del 26.5% compuesto mensualmente.
+100 + 49G
+100 + G
+100 + 2G
+100 + 48G
+meses
+…
+F = 188 702.67
+Matemáticas financieras

@@ -1,0 +1,108 @@
+y el valor efectivo es:
+=
+−
+=
+−
+VE
+F
+D
+F
+F dt
+Por la ecuación (5.7), se tiene:
+F
+F
+F dt
+F
+F dt t
+(
+)
+(
+)( )
+(1
+)
+(1
+)
+=
+−
+=
+−
+−
+−
+=
+−
++
+−
+=
+−
+=
+−
+r
+F
+VE
+VE t
+F
+F
+F dt
+F t
+dt
+F dt
+F t
+dt
+d
+dt
+(
+)( )
+Por lo tanto,
+r
+d
+dt
+=
+−
+
+Observe que la tasa de rendimiento depende únicamente de la tasa de descuento y
+del tiempo que dura el préstamo, siendo independiente de la cantidad solicitada.
+■
+&KFNQMP
+Una persona solicita un préstamo por una determinada cantidad de dinero. Si el plazo
+es a dos meses y la tasa de descuento es del 35%, ¿cuál es la tasa de rendimiento?
+4PMVDJÓO
+Utilizando la ecuación (5.8) se tiene:
+0.35
+⎛
+⎞
+⎝⎜
+⎠⎟
+=
+r
+0.030973451 por mes
+=
+0.35
+(2)
+−⎛
+⎞
+⎠
+⎟⎟
+⎝⎜
+r
+3.0973451% mensual
+37.1681% anual
+■
+El tenedor de un pagaré no puede exigir el cobro del mismo antes de la fecha de
+vencimiento; por lo tanto, si desea hacerlo efectivo antes de dicha fecha lo puede ofrecer a una institución bancaria, empresa de factoraje, o bien, a cualquier persona, física
+o moral, que lo acepte. El nuevo dueño se convierte, entonces, en el beneficiario. Esta
+característica del pagaré lo hace un instrumento valioso en el mundo de los negocios.
+Al comprar un pagaré antes de la fecha de vencimiento, es común que el comprador aplique una tasa de descuento sobre el WBMPSEFWFODJNJFOUP del documento,
+por el tiempo que falta para que el pagaré venza. Esta operación recibe el nombre de
+EFTDVFOUPEFVOQBHBSÊ.
+Descontar un pagaré equivale a un préstamo igual al valor de vencimiento del documento que el banco, u otra persona física o moral, concede al propietario del mismo,
+aceptando como garantía el documento en cuestión.
+Un pagaré puede ser descontado una o más veces antes de la fecha de vencimiento, y cada comprador descuenta el pagaré por el tiempo que falta para su vencimiento.
+Por lo general, la tasa de interés aplicada en el préstamo original y la(s) tasa(s) de
+descuento aplicada(s) al venderlo no son iguales.
+Se llama WBMPSFGFDUJWPEFMQBHBSÊ a la cantidad que resulta después de restar el
+descuento del valor de vencimiento. Esto es, valor efectivo de un pagaré es el valor que
+éste tiene en la fecha en que se descuenta.
+Hay dos formas para calcular el descuento:
+1) descuento racional, o real y
+2) descuento simple o bancario.
+Interés simple y descuento simple

@@ -1,0 +1,89 @@
+CAPÍTULO 10 Organización de la producción
+La competencia perfecta es la forma más extrema de
+competencia. El monopolio es la ausencia absoluta
+de competencia. Los otros dos tipos de mercado se
+ubican entre ambos extremos.
+Es preciso tomar en cuenta muchos factores para determinar cuál estructura de mercado es la que mejor
+describe un mercado particular del mundo real. Uno de
+estos factores es el grado en que el mercado se encuentra
+dominado por un pequeño número de empresas. Para
+medir esta característica de los mercados, los economistas usan índices llamados medidas de concentración.
+Analicemos estas medidas.
+Medidas de concentración
+Los economistas utilizan dos medidas de concentración:
+■El coeficiente de concentración de cuatro empresas.
+■El Índice Herfindahl-Hirschman.
+El coeficiente de concentración de cuatro empresas
+Es el porcentaje del valor de las ventas que corresponde
+a las cuatro empresas más grandes de una industria.
+El rango del coeficiente de concentración va desde casi
+cero, en el caso de competencia perfecta, hasta 100 por
+ciento, en el caso del monopolio. Este coeficiente es la
+principal medida utilizada para evaluar la estructura
+del mercado.
+La tabla 10.5 muestra dos cálculos hipotéticos del
+coeficiente de concentración de cuatro empresas: uno
+para los fabricantes de llantas y otro para servicios de
+impresión. En este ejemplo, 14 empresas producen
+llantas. Las cuatro más grandes abarcan 80 por ciento de las ventas, así que su coeficiente de concentración
+de cuatro empresas es igual a 80 por ciento. En la
+industria de la impresión hay 1 004 empresas; las
+cuatro más grandes abarcan sólo 0.5 por ciento de
+las ventas, así que su coeficiente de concentración
+de cuatro empresas es igual a 0.5 por ciento.
+Un coeficiente de concentración bajo indica un alto
+grado de competencia, mientras que un coeficiente de
+concentración alto indica la ausencia de competencia.
+Un monopolio tiene un coeficiente de concentración
+de 100 por ciento: la empresa más grande (y la única)
+es responsable del 100 por ciento de las ventas. Un coeficiente de concentración de cuatro empresas que excede
+60 por ciento se considera evidencia de un mercado
+altamente concentrado y dominado por pocas empresas
+en un oligopolio. Un coeficiente menor que 60 por
+ciento se considera señal de un mercado competitivo.
+El Índice Herfindahl-Hirschman También conocido
+como IHH, el Índice Herfindahl-Hirschman es la suma del
+cuadrado de las participaciones porcentuales de mercado
+de las 50 empresas más grandes (o de todas las empresas
+si hay menos de 50) en un mercado. Por ejemplo, si hay
+cuatro empresas en un mercado y sus participaciones
+porcentuales de mercado son 50 por ciento, 25 por
+ciento, 15 por ciento y 10 por ciento, respectivamente,
+el Índice de Herfindahl-Hirschman es
+IHH  502  252  152  102  3 450.
+TABLA 10.5
+Cálculo del coeficiente de concentración de cuatro empresas
+Fabricantes de llantas
+Servicios de impresión
+Ventas
+Ventas
+Empresa
+(millones de dólares)
+Empresa
+(millones de dólares)
+Top, Inc.
+de Francisco
+2.5
+ABC, Inc.
+de Eduardo
+2.0
+Big, Inc.
+de Tomás
+1.8
+XYZ, Inc.
+de Julia
+1.7
+Las cuatro empresas más grandes
+Las cuatro empresas más grandes
+8.0
+Otras 10 empresas
+Otras 1 000 empresas
+1 592.0
+Industria
+Industria
+1 600.0
+Coeficientes de concentración de cuatro empresas:
+Fabricantes de llantas:
+Servicios de impresión:
+1 600 * 100 = 0.5 por ciento
+875 * 100 = 80 por ciento

@@ -1,0 +1,69 @@
+Capítulo 3  Probabilidad
+Como los sucesos A y B son mutuamente excluyentes, la frecuencia relativa del suceso
+A o B es:
+ƒ (A x B) 5 ƒ (A) 1 ƒ (B)
+f  (A x B) 5 0.4 1 0.6
+ƒ (A x B) 5 1
+Método subjetivo
+Este método se emplea cuando el método de frecuencia relativa y el método clásico no se pueden
+aplicar en los casos donde se quiere evaluar probabilidades.
+En donde los resultados experimentales no son equiprobables. En un juego de ajedrez, se tienen tres resultados posibles: ganar, perder o empatar; cada uno de los resultados no debe tener
+la misma probabilidad de ocurrencia.
+En los casos en que no es posible tener datos de frecuencia relativa. En el juego de ajedrez los
+dos jugadores nunca antes se habían enfrentado, por lo que no se tienen antecedentes (no hay
+datos de frecuencia relativa).
+En los casos anteriores debe recurrirse a una opinión subjetiva para estimar el valor de probabilidad.
+Matriz de probabilidad
+Esta matriz es una herramienta muy utilizada en la solución de problemas de probabilidad; muestra las probabilidades marginales y las probabilidades conjuntas y se construye como una tabla o
+cuadro de dos dimensiones con una variable en cada lado del cuadro. A su vez, cada variable se
+divide en el número necesario de estratos o categorías que forman la investigación, y después se
+sustituyen los valores reales correspondientes a la intersección de las dos variables para, finalmente, realizar la sumatoria de columna y renglón de cada estrato o categoría, dando como resultados
+los valores marginales (cuadro 3.5)
+C
+Cuadro 3.5  Matriz de valores
+Zona geográfica
+Planta automotriz
+América
+África
+Europa
+Asia
+Total
+Planta A
+Planta B
+Planta C
+Total
+A partir de la matriz de valores se encuentra el valor de probabilidad correspondiente a cada
+celda (cuadro 3.6).
+C
+Cuadro 3.6  Matriz de probabilidad
+Zona geográfica
+Planta automotriz
+América
+África
+Europa
+Asia
+Total
+Planta “A”
+0.17
+0.05
+0.03
+0.10
+0.35
+Planta “B”
+0.16
+0.03
+0.10
+0.08
+0.37
+Planta “C”
+0.07
+0.05
+0.07
+0.09
+0.28
+Total
+0.40
+0.13
+0.20
+0.27
+1.00

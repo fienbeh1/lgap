@@ -1,0 +1,23 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+Muestreo aleatorio simple (MAS)
+Su uso es el más sencillo y generalizado. El muestreo aleatorio simple utiliza dos técnicas básicas
+de selección de elementos: la urna y la tabla de números aleatorios.
+Urna
+Todos los elementos de la población son identificados con un código establecido por el investigador. Se pueden utilizar objetos como esferas o tarjetas, entre otros. Estos objetos tienen que ser
+físicamente idénticos a fin de que todos los elementos tengan la misma probabilidad de ser seleccionados. De este modo se dice que todos los objetos son equiprobables (es decir, tienen la misma
+probabilidad) al ser seleccionados para formar una muestra. Los objetos que formarán la muestra
+se extraen de la urna.
+Tabla de números aleatorios
+Esta se obtiene mediante programas específicos (hojas de cálculo, programas JMP; SPSS,
+MATHEMATICA y otros), los cuales, al generar los números aleatorios, garantizan estadísticamente la aleatoriedad de los números encontrados. En estos programas es necesario indicar el tamaño elegido de la muestra a fin de que la selección se realice de forma aleatoria por medio de
+funciones ya establecidas y se obtengan los elementos que la conformarán.
+En la hoja electrónica de Excel se puede generar una tabla de números aleatorios usando la
+función 5 Aleatorio.Entre(inferior, superior). Por ejemplo, imagine que una empresa cuenta con
+378 empleados y que un investigador desea formar una muestra solo con 15 empleados. Si asigna
+un número a cada uno de ellos, desde el trabajador 1 hasta el 378, y después se genera una tabla
+de números aleatorios con la mencionada función de Excel, los empleados en la muestra serían los
+que se incluyen en la tabla que se muestra en la figura 6.1.
+F
+Figura 6.1 Ejemplo de tabla de números aleatorios.
+Si usted genera su propia tabla, obtendrá empleados diferentes para su muestra.
+Si utiliza el SPSS, el investigador deberá tener un archivo con los 378 empleados. Posteriormente, en el menú Data deberá seleccionar el submenú Select Cases, y en este la opción de selección de una muestra aleatoria, Random sample of cases, como se muestra en la figura 6.2.

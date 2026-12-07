@@ -1,0 +1,73 @@
+Apéndice A
+A.5 Conjunto de datos b
+bancarios: caso del Century National Bank
+(secciones de repaso)
+Variables
+Xx1 = Saldo en cuenta
+x2 = Número de operaciones en cajero automático en el mes
+x3 = Número de otros servicios bancarios utilizados
+x4 = Tiene tarjeta de débito (1 = sí, 0 = no)
+x5 = Recibe intereses sobre ia cuenta (1 = sí, 0 = no)
+x6 = Ciudad donde se abrió la cuenta
+60 cuentas
+x1
+x2
+X3
+x4
+Xx5
+X6
+x1
+x2
+x3
+x4
+x5
+x6
+1,756
+1,958
+1,501
+1,831
+1,320
+1,622
+1,675
+1,886
+1,735
+1,593
+1,784
+1,169
+1,326
+2,125
+2,051
+1,554
+1,044
+1,474
+1,885
+1,913
+1,790
+1,218
+1,006
+1,645
+2,215
+1,266
+2,204
+2,557
+2,409
+2,276
+1,338
+1,494
+2,076
+2,144
+1,708
+1,995
+2,138
+1,053
+2,375
+1,526
+1,455
+1,120
+1,487
+1,838
+1,125
+1,746
+1,989
+1,616
+2,156

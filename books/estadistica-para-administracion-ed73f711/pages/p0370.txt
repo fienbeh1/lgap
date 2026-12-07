@@ -1,0 +1,34 @@
+Capítulo 8 Pruebas de hipótesis
+de que la varianza de las estaturas de los estudiantes de
+nuevo ingreso de las universidades particulares del estado de Chihuahua es la misma que la del resto de los
+estudiantes de universidades particulares del país contra la hipótesis alternativa que son diferentes, con una
+a 5 0.05?
+R
+Respuestas
+1. H0 : m 5 980; H1 : m Z 980; Z 5 23.03. En tablas: ±1.96. No aceptar la hipótesis nula.
+2. H0 : m # 20; H1 : m . 20; Z 5 2.188. En tablas: 1.645. No aceptar la hipótesis nula. Deberá
+ajustar la máquina.
+3. H0 : m $ 16; H1 : m , 16; Z 5 21.793. En tablas: 21.282. No aceptar la hipótesis nula. El
+economista tiene razón.
+4. H0 : m $ 100; H1 : m , 100; Z 5 20.884. En tablas: 21.282. Aceptar la hipótesis nula. El
+medicamento está dentro de la norma.
+5. H0 : m # 31 000; H1: m . 31 000; Z 5 1.93. En tablas: 1.645. No aceptar la hipótesis nula. Los
+ahorros de los empleados parecen tener promedios mayores que el estimado por el director.
+6. H0 : m 5 5; H1 : m . 5; t 5 1.316. En tablas: 2.015. Aceptar la hipótesis nula. No hay suficiente evidencia de que los paquetes contengan más de 5 kilogramos.
+7. H0 : m $ 3 000; H1 : m , 3 000; X 5 2858.75, S 5 150.09, t 5 22.662. En tablas: 1.895. No
+aceptar la hipótesis nula. El encargado de almacén tiene razón.
+8. H0 : m 5 250; H1 : m Z 250; t 5 21.667. En tablas: 6 2.064. Aceptar la hipótesis nula. El contenido promedio de los envases de refrescos es de 250 mililitros.
+9. H0 : pp 5 0.60, H1 : pp Z 0.60; Z 5 0.866. En tablas: 6 1.96. Aceptar la hipótesis nula. La proporción estimada de clientes es correcta.
+10. H0 : pp $ 0.75; H1 : pp , 0.75; Z 5 21.667. En tablas: 21.645. No aceptar la hipótesis nula. La
+proporción estimada de empleados capacitados es menor.
+11. H0 : pp $ 0.60; H1 : pp , 0.60; Z 5 20.791. En tablas: 22.054. Aceptar la hipótesis nula. La
+proporción estimada por Greenpeace está equivocada.
+12. H0 : pp 5 80; H1 : pp Z 80; Z 5 23.062. En tablas: 6 1.96.No aceptar la hipótesis nula. La
+proporción estimada para el ascenso de empleados no es de 80%; está equivocada.
+13. Valor p 5 0.002445. Dado que p , a se debe no aceptar H0.
+14. Valor p 5 0.1085. Dado que p . a se debe aceptar H0.
+15. Valor p 5 0.04775. Dado que p , a se debe no acepta H0.
+16. H0 : mQ $ mG; H1 : mQ , mG. Valor Z 5 23.026. En tablas: 21.645. No aceptar la hipótesis
+nula. Se está 95% seguros de que la ruta de Querétaro requiere menos tiempo de transporte.
+17. H0 : m1 5 m2; H1 : m1 Z m2. Valor Z 5 20.7964. En tablas: ±2.576. Aceptar la hipótesis nula.
+No hay diferencia entre los programas de postgrado de ambos campus. El director del programa tiene razón.

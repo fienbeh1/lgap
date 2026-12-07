@@ -1,0 +1,29 @@
+.SQ@RQDOQDRDMS@BHNMDRFQƥB@R
+Gráficas de barras de desviaciones
+Este tipo de gráficas permite la representación de una variable que contiene variaciones positivas
+y negativas; por ejemplo, en una empresa pueden analizarse las pérdidas y ganancias en el tiempo,
+los incrementos y decrementos de la producción, etcétera. El gráfico de barras se puede elaborar
+con la barra en forma vertical u horizontalmente. Este tipo de gráfico siempre tiene como referencia el valor cero, a partir del cual se construyen las barras hacia arriba o hacia abajo, si el eje
+considerado es el vertical o hacia la derecha o izquierda si el eje es horizontal.
+La información del crecimiento promedio anual en el primer semestre, para la industria minerometalúrgica mexicana de los años 1985 a 1995, es proporcionada por el Instituto Nacional de
+Estadística y, Geografía (cuadro 1.42).
+EJEMPLO 26
+C
+Cuadro 1.42 Crecimiento promedio anual del primer semestre de la industria minero-metalúrgica
+mexicana (%)
+0.5
+10.2
+Fuente: INEGI. A. Pierdant, J. Rodríguez (2011), Elementos básicos de estadística y probabilidad para ciencias sociales, México,
+UAM-X, p. 81.
+La figura 1.42 es un ejemplo de gráfico de desviaciones, en el cual se muestra el crecimiento
+promedio anual del primer semestre de la industria minero-metalúrgica mexicana de 1985 a 1995.
+Gráfica 24
+Crecimiento promedio anual del primer semestre de la industria minero-metalúrgica mexicana
+% 5
+Fuente: Elaboración propia con datos del INEGI, cuadro 1.42.
+F
+Figura 1.42
+El siguiente artículo y gráfica se tomaron de la revista Expansión,18 y en él se muestra una aplicación del gráfico de barra de desviaciones (figura 1.43).
+EJEMPLO 27
+18 Parte del reportaje “Deteriorada la confianza en sus negocios, se anticipa un proceso más largo de la economía japonesa”, en
+revista Expansión, 20 de enero a 3 de febrero de 1999, p. 35.

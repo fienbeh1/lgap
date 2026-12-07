@@ -1,0 +1,92 @@
+Planifi cación del proyecto 129
+ID
+FUENTE
+Gerente de recursos
+humanos
+Media
+N01
+El sistema debe tener interfaz con un programa de software de recursos
+humanos que actualmente permite administración de personal y nómina, y control de capacitación.
+N02
+Que el software corra en el hardware existente, salvo que se requiera
+ampliación de memoria RAM o de disco duro.
+Administrador de sistemas
+Media
+N03
+Que el software corra en servidores Windows.
+Administrador de sistemas
+Media
+N04
+Que el software corra en servidores de bases de datos abiertos.
+Administrador de sistemas
+Alta
+N05
+El sistema debe ser capaz de tener interfaz con un programa de información que actualmente toma datos de los archivos de MS Excel® de
+la empresa para elaborar los reportes fi nancieros.
+Director de fi nanzas
+Media
+N06
+Que a los usuarios no les tome más de una semana (medio tiempo)
+aprender a operar sus actividades con el software.
+Director general
+Media
+Administrador de sistemas
+Media
+N07
+Que la licencia permita al cliente hacer adiciones y otras modifi caciones a la funcionalidad para adaptarse a los procesos de la organización
+y a otros sistemas legados de software que no se desinstalarán.
+Director general
+N08
+Que las bases de datos se puedan poblar inicialmente mediante conversión automatizada de los archivos de MS Excel®.
+Administrador de sistemas
+Media
+Director general
+Alta
+N09
+Que el actual administrador de sistemas pueda encargarse de la operación y mantenimiento. Se le deberá entrenar y hacer entrega de los
+respectivos manuales.
+N10
+El sistema deberá permitir la autentifi cación y el control de accesos
+restringidos a operaciones por tipos de usuarios.
+Administrador de sistemas
+Alta
+N11
+El sistema deberá permitir trabajar desde Internet, de manera que no
+sea necesaria la presencia física en la empresa.
+Director general
+Alta
+N12
+………………..
+……
+……
+La mayoría de los requisitos del proyecto fueron plasmados en el contrato. A continuación se muestra un subconjunto
+de ellos.
+ID
+FUENTE
+P01
+Los pagos al cliente se realizarán a través de depósitos bancarios en
+los plazos pactados en el contrato y con previa entrega y aprobación
+de los avances planeados.
+Proveedor
+Media
+P02
+Se debe realizar una revisión administrativa semanal del avance del
+proyecto con la participación de al menos el representante del cliente
+y del proveedor (lo especifi ca el contrato).
+Cliente
+Alta
+P03
+Se debe realizar una revisión técnica de cada hito del cronograma de
+trabajo y los problemas se refl ejarán en un reporte.
+Personal de calidad de la
+empresa cliente
+Alta
+P04
+Los trabajos de ingeniería de software requeridos se tendrán que
+desarrollar sin que el cliente deba adquirir licencias para tal fi n.
+Director
+Administrador de sistemas
+P05
+Cualquier cambio de consultor deberá ser aprobado por el cliente.
+Cliente
+Alta

@@ -1,0 +1,104 @@
+Capítulo 5 Estados fi nancieros y cierre
+(continuación)
+Servi-Mant, S.A.
+Nombre: ISR
+Cuenta núm. 5050-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+16 D-2
+$10 500
+$10 500
+Saldo ajustado
+10 500
+Mayo 31, 2014
+2 C-6
+$10 500
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: pérdidas y ganancias
+Cuenta núm. 5060-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+1 C-6
+$164 000
+$164 000
+Saldo al cierre a)
+164 000
+Mayo 31, 2014
+2 C-6
+$115 650
+115 650
+Saldo al cierre b)
+48 350
+Mayo 31, 2014
+3 C-6
+48 350
+Saldo al cierre c)
+Servi-Mant, S.A.
+Nombre: dividendos
+Cuenta núm. 3030-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 1, 2014
+15 D-2
+$8 000
+$8 000
+Saldo ajustado
+8 000
+Mayo 31, 2014
+4 C-6
+$8 000
+Saldo al cierre
+Servi-Mant, S.A.
+Nombre: utilidades retenidas
+Cuenta núm. 3020-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Mayo 31, 2014
+3 C-6
+$48 350
+$48 350
+Saldo al cierre a)
+48 350
+Mayo 31, 2014
+4 C-6
+$8 000
+40 350
+Saldo al cierre b)
+40 350
+Balanza de comprobación al cierre
+Una vez que se realizan los cierres de las cuentas de ingresos, gastos, dividendos y de
+la cuenta de pérdidas y ganancias, debe prepararse una balanza de comprobación al
+cierre , que sirve para verifi car que el proceso de cierre se ha elaborado correctamente,
+puesto que se verifi ca que los saldos deudor y acreedor sean iguales. En seguida se
+presenta la balanza de comprobación al cierre de la empresa Servi-Mant, S.A.
+Balanza de comprobación al cierre
+Sirve para verificar que el proceso de
+cierre se ha elaborado correctamente.
+Servi-Mant, S.A.
+Balanza de comprobación después del cierre
+Al 31 de mayo de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$74 800
+1030-1
+Clientes
+100 000
+(continúa)

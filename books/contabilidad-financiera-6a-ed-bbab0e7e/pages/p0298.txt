@@ -1,0 +1,47 @@
+Fecha de vencimiento del documento
+Tasa (i): Es el interés, expresado en términos de un porcentaje, que se aplica al monto del dinero
+recibido como préstamo, o sea, al principal.
+Tiempo (t): Es el número de días o meses que transcurrirán hasta el vencimiento del préstamo. Es
+importante para determinar la suma de intereses adeudados.
+Cuando se menciona una tasa de interés, se supone que se refi ere a un periodo de un año; es decir,
+anual. Para mayor facilidad, el año o periodo anual se considera de 360 días o 12 meses de treinta días
+cada uno. Por ejemplo, un pagaré de $100 000 con una tasa de 12% sin que se mencione un periodo
+específi co, se entiende que es anual, o sea, $12 000 (100 000 × 0.12). Si la tasa de interés corresponde
+a un periodo menor de un año, se señala que el interés es de 2% mensual, 4% trimestral, 9% semestral,
+etcétera.
+El interés simple es el costo de tomar dinero prestado a una tasa simple determinada por un periodo específi co. En los siguientes ejemplos se utiliza la fórmula
+principal × tasa × tiempo para determinar el interés:
+Interés simple
+Costo de tomar dinero prestado a una
+tasa simple determinada por un periodo
+específico.
+Ejemplo 1
+Préstamo de $200 000 a un año con una tasa de 14% anual.
+$200 000 × 0.14 = $28 000 de interés por un año.
+Ejemplo 2
+Préstamo de $300 000 por seis meses con una tasa de 12% anual.
+$300 000 × 0.12 × 180/360 días = $18 000 de interés por seis meses: 180/360 días = 6/12 meses.
+Ejemplo 3
+Préstamo de $720 000 a un mes con tasa de interés de 10% anual.
+$720 000 × 0.10 × 30/360 = $6 000 de interés por un mes.
+Ejemplo 4
+Préstamo de $1 000 000 por 4 años (documento por pagar a largo plazo) con tasa de interés de 18%
+anual: $1 000 000 × 0.18 = $180 000 de interés anual × 4 años = $720 000 de interés total.
+Fecha de vencimiento del documento
+La fecha de vencimiento es el último día del periodo que aparece en el pagaré, en el cual vencen el principal y el interés. Cuando el pagaré está extendido por un número de días específi co, la fecha de vencimiento se determina de acuerdo con el número de días exacto que tiene el mes. Si se toma en cuenta la
+información de la fi gura 8.6, la fecha de vencimiento se determina de la forma siguiente:
+Fecha de emisión: 15 de julio de 2014.
+Pagaré a: 60 días.
+1. Comience con la fecha en que fue extendido el pagaré, en el ejemplo es julio: 31
+2. Reste el día en que está fechado el pagaré: 15
+3. Esta diferencia equivale al número de días restantes de julio, el primer mes del pagaré: 16
+4. Sume el número de días de agosto, el segundo mes: 31
+5. Número total de días del 15 de julio al 31 de agosto: 47
+6. Sume el número de días de septiembre que se necesitan para obtener el número de días del préstamo (60-47). Este número representa la fecha de vencimiento, es decir, cuando se debe pagar el
+documento (13 de septiembre): 13
+7. Número total de días señalados en el pagaré: 60
+La fecha de vencimiento será el 13 de septiembre de 2014.
+Si el pagaré se extendió por un número específi co de meses, la fecha de vencimiento se determina
+contando el número de meses que precisa el documento. La fecha de vencimiento del documento es
+la misma que muestra el pagaré, solo que varios meses después; por ejemplo, un pagaré a dos meses
+extendido el 15 de julio vence dos meses después, el 15 de septiembre.

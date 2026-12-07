@@ -1,0 +1,84 @@
+Solución
+Valor de contado  Pago inicial  Valor presente de los abonos quincenales
+Como
+A  3192.62
+i  13% anual
+n  96 quincenas
+Entonces,
+−
++
+⎛
+−
+⎤
+⎡
+0.13
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+Valor de contado  79 500  3192.62
+0.13
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Valor de contado  79 500  238 500  $318 000
+■
+Ejemplo 7.8
+El señor Jiménez desea vender su casa ubicada en la ciudad de Seattle, Washington, y
+recibe las siguientes ofertas de tres personas distintas:
+1ª oferta: 350 000 dólares de contado.
+2ª oferta: 100 000 dólares de contado y 10 200 dólares al mes durante 30 meses.
+3ª oferta: Sin pago inicial y 11 000 dólares al mes durante 3 años.
+Tomando como base una tasa de interés del 0.6% mensual convertible cada mes,
+¿cuál de estas ofertas es la más ventajosa para el señor Jiménez?
+Solución
+Para poder comparar las ofertas recibidas es necesario determinar los valores presentes, o precio de contado, de cada oferta.
+1ª oferta
+Precio de contado  350 000 dólares
+2ª oferta
+Precio de contado  100 000 
+−
++
+⎡
+⎤
+dólares
+−
+10 200
+(1
+0.006)
+0.006
+379 276.71
+⎢⎢⎢
+⎥⎥⎥
+=
+⎣
+⎦
+3ª oferta
+Precio de contado 
+−
++
+⎡
+⎤
+dólares
+−
+11 000
+(1
+0.006)
+0.006
+355 198.24
+⎢⎢⎢
+⎥⎥⎥
+=
+⎣
+⎦
+Como el valor presente de la segunda oferta es el mayor de las tres, ésta es la mejor.
+■
+Matemáticas financieras

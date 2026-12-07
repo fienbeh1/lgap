@@ -1,0 +1,45 @@
+8.5 Teorema central del límite
+Socio
+Número de casos
+Ruud
+Wu
+Sass
+Flores
+Wilhelms
+Schueller
+a) ¿Cuántas muestras de 3 son posibles?
+b) Enumere todas las muestras posibles de 3 y calcule el número medio de casos en cada muestra.
+c) Compare la media de la distribución muestral de las medias con la de la media poblacional.
+d ) En una gráfica similar a la 8-1, compare la dispersión en la población con la de las medias
+muestrales.
+10. Mid-Motors Ford tiene cinco vendedores. Los cinco representantes de ventas y el número de automóviles que vendieron la semana pasada son los siguientes:
+Representantes
+Autos
+de ventas
+vendidos
+Peter Hankish
+Connie Stallter
+Juan López
+Ted Barnes
+Peggy Chu
+a) ¿Cuántas muestras de tamaño 2 son posibles?
+b) Enumere todas las muestras posibles de tamaño 2 y calcule la media en cada muestra.
+c) Compare la media de la distribución muestral de la media con la de la media poblacional.
+d ) En una gráfica similar a la 8-1, compare la dispersión de la población con la de la media de la
+muestra.
+8.5 Teorema central del límite
+En esta sección se estudia el teorema central del límite. Su aplicación a la distribución muestral de medias, introducida en la sección anterior, permite utilizar la distribución de probabilidad normal para crear intervalos de confianza de la media poblacional (que se describe en el
+capítulo 9) y llevar a cabo pruebas de hipótesis (descritas en el capítulo 10). El teorema central del límite hace hincapié en que, en el caso de muestras aleatorias grandes, la forma de la
+distribución muestral de la media se aproxima a la distribución de probabilidad normal. La
+aproximación es más exacta en el caso de muestras grandes que en el de muestras pequeñas. Ésta es una de las conclusiones más útiles de la estadística. Permite razonar sobre la distribución de las medias muestrales sin ninguna información acerca de la forma de la distribución de la población de la que se toma la muestra. En otras palabras, el teorema central del
+límite se cumple en el caso de todas las distribuciones.
+OA5 Comprender y explicar
+el teorema central del límite.
+En seguida aparece el enunciado formal del teorema central del límite.
+TEOREMA CENTRAL DEL LÍMITE Si todas las muestras de un tamaño en particular se seleccionan de cualquier población, la distribución muestral de la media se aproxima a una distribución normal. Esta aproximación mejora con muestras más grandes.
+Si la población obedece a una distribución normal, entonces, en el caso de cualquier
+tamaño de muestra, la distribución muestral de las medias también será de naturaleza normal.
+Si la distribución poblacional es simétrica (pero no normal), se verá que la forma normal de la
+distribución muestral de las medias se presenta con muestras tan pequeñas como 10. Por otra
+parte, si se comienza con una distribución sesgada o con colas anchas, quizá se requieran
+muestras de 30 o más para observar la característica de normalidad. Este concepto se resume en la gráfica 8-2 para diversas formas de población. Observe la convergencia hacia una

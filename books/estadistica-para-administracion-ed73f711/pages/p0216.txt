@@ -1,0 +1,60 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+C
+Cuadro 4.9
+Número de helados de mandarina por día
+Número de días en que se observó esta venta
+Total
+Con base en la información anterior, se calcula el valor esperado de ventas para los próximos días
+en la siguiente forma (cuadro 4.10):
+C
+Cuadro 4.10
+Número de helados de
+mandarina por día X i
+Número de días en que se
+Probabilidad de que la variable
+aleatoria X i se presente
+X i P (X i )
+observó esta venta
+0.120
+3.60
+0.160
+4.96
+0.240
+7.68
+0.220
+7.26
+0.140
+4.76
+0.120
+4.20
+Total
+1.00
+32.5
+Lo anterior indica que el administrador de la franquicia esperará una venta de entre 32 y 33 helados de mandarina por día en los próximos días.
+Varianza y desviación estándar de una variable aleatoria discreta
+La dispersión en el comportamiento de una variable aleatoria discreta puede medirse también
+mediante dos estadísticos de dispersión ya conocidos: la varianza y la desviación estándar.
+La varianza (s2) de una variable aleatoria discreta puede definirse como la media ponderada
+de los cuadrados de la diferencia entre cada valor numérico que toma la variable aleatoria (Xi ) y
+su valor esperado [E(X)], en donde los ponderadores de esta diferencia son precisamente los valores de probabilidad asociados con cada valor numérico de la variable aleatoria.
+Matemáticamente, la varianza de una variable aleatoria discreta puede expresarse como
+n
+s 5
+5∑[
+]
+(
+)
+(
+) para toda
+1, 2, 3,...,
+X
+E X
+P X
+i
+n
+i
+i
+i
+donde:
+Xi 5 i-ésimo valor numérico de la variable aleatoria discreta X.
+E(X) 5 media o valor esperado de la variable aleatoria discreta X.

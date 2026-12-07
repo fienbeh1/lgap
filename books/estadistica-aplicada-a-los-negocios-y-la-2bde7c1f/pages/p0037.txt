@@ -1,0 +1,36 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+diferencia entre 50 y 55 grados también es de 5. Es importante destacar que 0 es un punto
+más en la escala. No representa la ausencia de estado. Cero grados Fahrenheit no representa la ausencia de calor, sino sencillamente el hecho de que hace frío. De hecho, 0 grados
+Fahrenheit equivale aproximadamente a –18 grados en la escala Celsius.
+Otro ejemplo de escala de intervalo de medición consiste en las tallas de ropa para dama.
+En seguida se muestran datos referentes a diversas medidas de una prenda de una mujer caucásica típica.
+Talla
+Busto (pulgadas)
+Cintura (pulgadas)
+Cadera (pulgadas)
+¿Por qué razón la talla es una medición de intervalo? Observe que conforme la talla cambia 2
+unidades (de la talla 10 a la 12, o de la talla 24 a la 26), cada medida aumenta 2 pulgadas. En
+otras palabras, los intervalos son los mismos.
+No existe un punto cero natural que represente una talla. Una prenda talla cero no está
+hecha de cero material. Más bien, se trata de una prenda con 24 pulgadas de busto, 16 pulgadas de cintura y 27 de cadera. Además, las razones no tienen significado alguno. Si divide
+una talla 28 entre una talla 14, no obtiene la misma respuesta que si divide una talla 20 entre
+una 10. Ninguna razón es igual a dos, como sugeriría el número de talla. En resumen, si las
+distancias entre los números tienen sentido, aunque las razones no, entonces tiene una escala de intervalo de medición.
+Las propiedades de los datos de nivel de intervalo son las siguientes:
+1.
+Las clasificaciones de datos se ordenan de acuerdo con el grado que posea de la característica en cuestión.
+2.
+Diferencias iguales en la característica representan diferencias iguales en las mediciones.
+Datos de nivel de razón
+Todos los datos cuantitativos son registrados en el nivel de razón de la medición. El nivel de
+razón es el más alto. Posee todas las características del nivel de intervalo, aunque, además,
+el punto 0 tiene sentido y la razón entre dos números es significativa. Ejemplos de la escala de
+razón de medición incluyen salarios, unidades de producción, peso, cambios en los precios
+de las acciones, la distancia entre sucursales y la altura. El dinero ilustra bien el caso. Si tiene
+cero dólares, entonces no tiene dinero. El peso constituye otro ejemplo. Si el cuadrante de la
+escala de un dispositivo correctamente calibrado se ubica en 0, entonces hay una ausencia
+total de peso. La razón entre dos números también resulta significativa. Si Jim gana 40 000
+anuales vendiendo seguros y Rob gana $80 000 al año en el negocio de los automóviles,
+entonces Rob gana el doble de lo que gana Jim.
+La tabla 1-2, que ilustra el uso de la escala de razón de medición, muestra los ingresos de
+cuatro parejas de padre e hijo.

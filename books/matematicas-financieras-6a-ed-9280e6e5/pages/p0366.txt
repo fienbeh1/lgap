@@ -1,0 +1,96 @@
+Solución
+El problema puede resolverse de dos maneras: mediante una tabla de amortización
+o mediante una fórmula. Primero se resolverá mediante una tabla de amortización.
+Una tabla de amortización muestra la forma en que va evolucionando la deuda
+hasta su liquidación, período a período.
+En primer lugar se calcula la amortización constante mediante la ecuación (8.1):
+a
+12 000
+$2000
+Los intereses mensuales se deben calcular sobre la parte no pagada del capital
+(saldo insoluto) que queda después de cada amortización. Desde el inicio del crédito y
+hasta el final del primer mes, el saldo insoluto es de $12 000. Por lo tanto, el interés a
+pagar al efectuar la primera amortización será:
+⎠
+⎟⎟
+=
+I
+(12 000)
+0.36
+(1)
+$360
+⎞
+⎛
+⎝
+⎜⎜
+=
+Al final del primer mes se tendrá que pagar $2000 de amortización más $360 de
+intereses; es decir, se tendrá que dar un abono de $2360.
+El saldo insoluto al inicio del segundo mes es de $12 000  $2000  $10 000. El interés a pagar al final del segundo mes es:
+⎠
+⎟⎟
+=
+I
+(10 000)
+0.36
+(1)
+$300
+⎞
+⎛
+⎝
+⎜⎜
+=
+El segundo abono será de $2000  $300  $2,300
+Al pagar el segundo abono, el saldo insoluto es de $10 000  $2000  $8000. El interés a pagar al final del tercer mes es:
+⎠
+⎟⎟
+=
+I
+(8000)
+0.36
+(1)
+$240
+⎞
+⎛
+⎝
+⎜⎜
+=
+El tercer abono será de $2000  $240  $2240.
+Continuando de esta manera, se tiene la siguiente tabla de amortización:
+Mes
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+12 000.00
+2000.00
+360.00
+2360.00
+10 000.00
+2000.00
+300.00
+2300.00
+8000.00
+2000.00
+240.00
+2240.00
+6000.00
+2000.00
+180.00
+2180.00
+4000.00
+2000.00
+120.00
+2120.00
+2000.00
+2000.00
+60.00
+2060.00
+0.00
+Total
+12 000.00
+1260.00
+13 260.00
+El precio total pagado por la lavadora es de $13 260, de los cuales $12 000 corresponden al capital y $1260 a los intereses. Como se observa, el inte rés cobrado sobre
+saldos insolutos es menor que el cobrado mediante el interés global. También se
+Amortización y fondos de amortización

@@ -1,0 +1,55 @@
+Prueba tO@Q@DKBNDƥBHDMSDCDBNQQDK@BH®MRHLOKD
+F Figura 9.42 Selección de la opción intervalos de confianza.
+En la figura 9.42a se solicita el cálculo de la regresión al oprimir el botón Aceptar.
+El resultado del intervalo de confianza (951.968 # b1 # 2194.032) se muestra en la sección de
+coeficientes, variable Años de antigüedad (figura 9.43).
+Coeficientesa
+Coeficientes no
+Coeficientes
+Intervalo de confianza de
+estandarizados
+tipificados
+95.0% para B
+Modelo
+t
+Sig.
+B
+Error típ.
+Beta
+Límite
+inferior
+Límite
+superior
+(Constante)
+1453.250
+1061.732
+1.369
+.220
+21144.715
+4051.215
+Años de
+antigüedad
+1573.000
+253.803
+.930
+6.198
+.001
+951.968
+2194.032
+a. Variable dependiente: Gastos.
+F Figura 9.43 Resultado del intervalo de confianza (951.968 # b # 2194.032).
+Prueba t para el coeficiente de correlación simple8
+El coeficiente de correlación simple se utiliza para determinar la existencia de una relación significativa entre dos variables (X y Y), y para probar esta relación se plantea la hipótesis de que el
+coeficiente de correlación de la población (r) es cero. Este concepto se conoce como hipótesis nula
+H0. En esta hipótesis no existe relación entre variables, mientras que en H1, la hipótesis alternativa, indica que sí existe correlación entre las variables estudiadas.
+H0: r 5 0, no existe una correlación.
+H1: r Z 0, existe correlación.
+La ecuación (9.29) representa al estadístico de prueba t con el que se puede conocer la existencia
+de una correlación significativa:
+ρ
+t
+r
+(9.29)
+r
+n
+8 Este estadístico t es equivalente al estadístico t calculado cuando se prueba si la pendiente de la población b1 es igual a cero.

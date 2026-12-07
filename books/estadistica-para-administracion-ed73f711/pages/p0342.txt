@@ -1,0 +1,53 @@
+Capítulo 8 Pruebas de hipótesis
+4. Establecer la regla de decisión. Es conveniente recordar que una regla de decisión simplemente es una afirmación acerca de las condiciones en que se acepta o no se acepta la hipótesis nula.
+5. Tomar una decisión. El último paso en una prueba de hipótesis es tomar la decisión de aceptar
+o no aceptar la hipótesis nula.
+Una compañía que renta vehículos en el aeropuerto internacional de Cancún, México, observa
+que en los últimos meses 20% de sus clientes son mujeres. La compañía elabora una promoción de
+vehículos de renta con la finalidad de aumentar el número de mujeres que renten automóvil en esta
+plaza. Después de un periodo de esta promoción, se toma una muestra de 500 clientes, y se observa que 375 son hombres y 125 mujeres. La gerencia cree que la proporción de mujeres que rentan
+automóvil ha crecido con la promoción, por lo que para probarlo decide realizar una prueba de
+hipótesis para la proporción de clientes mujeres, con un nivel de significancia de 0.05.
+EJEMPLO 7
+Solución
+Paso 1: px 5 0.20 son clientes mujeres (valor supuesto de la proporción poblacional).
+H0 : pp # 0.20 (20% o menos es cliente mujer).
+H1 : pp . 0.20 (más de 20% de los clientes es mujer).
+Prueba de hipótesis de un extremo, unilateral o de una cola.
+Paso 2: a 5 0.05, para la muestra: pm 5 125/500 5 0.25, n 5 500 y
+s 5
+(1
+)
+0.20(1
+20)
+0.0179
+p
+p
+n
+m
+x
+x
+Paso 3: Dado que n . 30, npx 5 100 y n(1 2 px) 5 400 mayor o igual que cinco, se puede suponer normalidad.
+s
+0.25
+0.0179
+2.79
+Z
+p
+p
+m
+x
+m
+Paso 4: Establecer la regla de decisión. Con a 5 0.05 se busca el valor Z en las tablas de la
+distribución normal estandarizada para una probabilidad de 0.95. La región de rechazo será Z . 1.645. Se calcula en Excel con:
+5DISTR.NORM.ESTAND.INV(0.510.45).
+0.95
+Zona de
+rechazo
+Zona de
+aceptación
+0.05
+2.79
+1.645
+F
+Figura 8.6

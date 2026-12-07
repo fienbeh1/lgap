@@ -1,0 +1,57 @@
+20.5 Valor de la información perfecta
+20.5 Valor de la información perfecta
+Antes de decidir comprar acciones, el inversionista tal vez quiera considerar maneras para predecir el movimiento del mercado de valores. Si supiera con precisión qué sucedería en el mercado, podría maximizar las ganancias al comprar siempre las acciones adecuadas. La pregunta es: ¿cuánto vale esta información anticipada? El valor de esta información se denomina
+valor esperado de la información perfecta, que se escribe EVPI (por sus siglas en inglés).
+En este ejemplo, significaría que Bob Hill sabría de antemano si el mercado de valores estaría
+al alza o a la baja en un futuro cercano.
+¿Cuánto vale la información
+“perfecta”?
+Un analista en una empresa grande de correduría, conocido de Bob, le dijo que estaría
+dispuesto a proporcionarle información sobre lo que considera importante para predecir alzas
+y bajas del mercado. Desde luego que esta información causaría honorarios, aún indeterminados, sin importar si el inversionista la usa o no. ¿Cuál es la cantidad máxima que Bob debe
+pagar por este servicio especial? ¿$10? ¿$100? ¿$500?
+OA5 Calcular y describir el
+valor esperado de la
+información perfecta.
+El valor de la información del analista es, en esencia, el valor esperado de la información
+perfecta, debido a que el inversionista entonces estaría seguro de comprar las acciones más
+rentables.
+VALOR DE LA INFORMACIÓN PERFECTA Diferencia entre el pago máximo en condiciones de certidumbre y el pago máximo en condiciones de incertidumbre.
+En el ejemplo anterior, este valor es la diferencia entre el valor máximo de las acciones al final
+del año en condiciones de certidumbre y el valor asociado con la decisión óptima con el criterio del valor esperado.
+Desde un punto de vista práctico, el valor esperado máximo en condiciones de certidumbre significa que el inversionista compraría acciones de Kayser Chemicals si se anticipara un
+mercado al alza, y de Texas Electronics si fuera inminente un mercado a la baja. El pago esperado en condiciones de certidumbre es $1 900. (Consulte la tabla 20-7.)
+TABLA 20-7 Cálculos del pago esperado en condiciones de certidumbre
+Probabilidad
+Estado de la
+del estado de
+Pago
+naturaleza
+Decisión
+Pago
+la naturaleza
+esperado
+Mercado al alza, S1
+Comprar acciones de Kayser
+$2 400
+.60
+$1 440
+Mercado a la baja, S2
+Comprar acciones de Texas Electronics
+1 150
+.40
+$1 900
+Recuerde que si no conociera el comportamiento actual del mercado bursátil (condiciones de incertidumbre), las acciones que debería comprar serían las de Kayser Chemicals; su
+valor esperado al final del periodo se calculó en $1 840 (de la tabla 20-3). Por lo tanto, el valor
+de la información perfecta es de $60, determinado mediante:
+$1 900
+Valor esperado de las acciones compradas en condiciones de certidumbre
+1 840
+Valor esperado de la compra (Kayser) en condiciones de incertidumbre
+$
+Valor esperado de la información perfecta
+En general, el valor esperado de la información perfecta se calcula como sigue:
+(20-3)
+EVPI  Valor esperado en condiciones de certidumbre
+ Valor esperado en condiciones de incertidumbre
+La información del analista financiero valdría hasta $60. En esencia, el analista “garantizaría” un precio de venta en promedio de $1 900, y si el analista pidiera $40 por la informa-

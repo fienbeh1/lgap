@@ -1,0 +1,73 @@
+Obligaciones por pagar
+Fecha
+Detalle
+Debe
+Haber
+Enero 01
+Bancos
+$1 200 000
+Obligaciones por pagar
+$1 000 000
+Prima en emisión de obligaciones
+200 000
+Emisión de obligaciones con prima.
+En el caso contrario, si las obligaciones se hubieran vendido a un precio de $8 cada una, es decir, $2
+por debajo de su valor nominal, la cuenta bancos se cargaría por $800 000; la de descuento en la emisión
+de obligaciones se cargaría por $200 000 y la de obligaciones por pagar se abonaría por $1 000 000.
+Fecha
+Detalle
+Debe
+Haber
+Enero 01
+Bancos
+$800 000
+Descuento en emisión de obligaciones
+200 000
+Obligaciones por pagar
+$1 000 000
+Emisión de obligaciones con descuento.
+Para comprender mejor este ejemplo se presenta el siguiente cuadro:
+Tipo de emisión
+A valor nominal
+Con prima
+Con descuento
+Precio
+$10
+$12
+$8
+Diferencia respecto al valor
+nominal
+$2 arriba del valor nominal
+(prima)
+$2 abajo del valor nominal
+(descuento)
+Por lo general, el interés que generan las obligaciones se paga semestralmente y se basa en el valor
+nominal de las obligaciones , no en su costo de emisión . Cuando los intereses de la emisión de las obligaciones se pagan, la cuenta gastos por intereses en obligaciones se carga, mientras que la cuenta bancos
+se abona. En el ejemplo, en junio 30 de 2014 el gasto por interés para la compañía emisora es de $75 000
+($1 000 000 × 0.15 = $150 000 × 6/12).
+Fecha
+Detalle
+Debe
+Haber
+Junio 30
+Gasto por intereses
+$75 000
+Bancos
+$75 000
+Pago de intereses semestrales de la emisión de obligaciones.
+La tasa de interés se expresa anualmente y debe calcularse el equivalente a un semestre. La tasa de
+interés se aplica sobre el valor nominal de las obligaciones , independientemente de que los títulos se
+hayan vendido a su valor nominal , con prima o descuento . La cuenta gasto por intereses en obligaciones
+se clasifi ca en el estado de resultados , en el resultado integral de fi nanciamiento.
+Registro contable de la amortización de la prima
+o descuento en la emisión de obligaciones
+La emisión de obligaciones por arriba o abajo de su valor nominal requiere que la prima o el descuento
+respectivo sean amortizados a través del plazo de vencimiento de la obligación , cuando los intereses
+pagados a los obligacionistas se registren.
+Existen dos formas de efectuar este proceso de amortización, ya sea de la prima o del descuento.
+1. Método de línea recta .
+2. Método de tasa efectiva de interés .
+En el presente capítulo se analizará el procedimiento que debe seguirse para aplicar el método de
+línea recta.
+Visita la página electrónica del libro para conocer con más detalle y aplicar el método de tasa efectiva de interés
+en la amortización de la prima o el descuento en la emisión de obligaciones.

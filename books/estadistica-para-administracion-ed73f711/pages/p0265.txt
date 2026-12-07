@@ -1,0 +1,38 @@
+Distribución muestral de la media aritmética (x)
+b) Luego, calcule la desviación estándar de la población con la siguiente ecuación:
+译=xP(x)−[2)()+(4)()+(6)()+(8)()]−(5)=5
+x
+i=1
+σx =√5 = 2.236
+c) En seguida, liste los elementos que forman las posibles muestras de tamaño 2 que se pueden
+tomar con reemplazo, a fin de elaborar la distribución muestral de la media y la correspondiente distribución probabilística de las medias muestrales.
+Muestra
+x
+(2,2)
+(2, 4)
+(2,6)
+(2,8)
+(4,2)
+(4,4)
+(4, 6)
+(4,8)
+(6,2)
+(6,4)
+(6, 6)
+(6,8)
+(8,2)
+(8,4)
+(8,6)
+(8,8)
+Distribución probabilística de las medias muestrales (media de cada muestra).
+x
+Frecuencia
+P(x)
+1/16
+2/16
+3/16
+4/16
+3/16
+2/16
+1/16
+Total

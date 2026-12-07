@@ -1,0 +1,61 @@
+de la tabla de capitalización, diga cuál será el monto del fondo al cabo de un año si la
+tasa de interés en el primer semestre del año fue del 11% capitalizable cada bimestre
+y del 12.4% capitalizable cada bimestre en el segundo semestre.
+Solución
+Semestre
+Cantidad en el
+fondo al inicio
+del semestre ($)
+Interés
+ganado en el
+Depósito
+hecho al final
+del semestre ($)
+Monto
+al final del
+semestre ($)
+semestre ($)
+5000.00
+5000.00
+5000.00
+91.67
+5000.00
+10 091.67
+10 091.67
+185.01
+5000.00
+15 276.68
+15 276.68
+315.72
+5000.00
+20 592.40
+20 592.40
+425.58
+5000.00
+26 017.98
+26 017.98
+537.70
+5000.00
+31 555.68
+Total
+1555.68
+30 000.00
+El monto al cabo de un año es de $31 555.68. Usted puede comprobar el resultado
+anterior planteando una ecuación de valor.
+■
+Ejercicios 8.4
+1. ¿Qué diferencia hay entre amortización y fondo de amortización?
+2. Si se depositan $4000 cada fin de mes en un fondo de amortización que
+gana el 1.0% mensual capitalizable cada mes, ¿cuál será el monto del fondo al cabo de 5 meses? Elabore la tabla de capitalización.
+3. ¿Cuánto se logrará acumular a lo largo de un año en un fondo de amortización si el señor Mejía deposita en el fondo $46 250 al inicio de cada
+bimestre? La tasa de interés es del 13.4% capitalizable cada bimestre.
+Elabore la tabla de capitalización.
+4. Una persona abre un fondo de ahorro a fin de acumular $375 000 en un
+año y medio. Si el fondo gana un interés del 10% capitalizable cada mes,
+¿de cuánto deberá ser el depósito mensual si éste se realiza de manera
+anticipada?
+5. Armando desea reunir $12 600 para comprar una cámara fotográfica digital dentro de 4 meses. ¿Cuánto deberá depositar cada fin de mes en una
+cuenta bancaria que paga el 11.7% de interés capitalizable mensualmente? Elabore la tabla de capitalización.
+6. Diego necesitará $100 000 dentro de un año. ¿Qué cantidad deberá depositar en un fondo de ahorro al inicio de cada trimestre para lograr su
+objetivo? El fondo gana una tasa de interés del 12% capitalizable trimestralmente. Elabore la tabla de capitalización.
+Amortización y fondos de amortización

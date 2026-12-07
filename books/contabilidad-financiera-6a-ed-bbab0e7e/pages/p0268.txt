@@ -1,0 +1,64 @@
+Registro de acciones en sociedades de inversión
+Asiento de diario para registrar la compra de acciones de la sociedad de inversión:
+Fecha
+Detalle
+Debe
+Haber
+Inversiones temporales
+$226 125
+Bancos
+$226 125
+Para registrar la compra de acciones de Inverax con comisión de 0.5%.
+Si al retirar su inversión recibe $284 000 menos la comisión de 0.5%, el asiento de diario correspondiente es:
+Monto recibido = 248 000 – (248 000 × 0.005) = 246 760
+Asiento de diario:
+Fecha
+Detalle
+Debe
+Haber
+Bancos
+$246 760
+Inversiones temporales
+$226 125
+Ingreso por intereses
+20 635
+Inversión en acciones
+Cuando se adquiere un portafolio de acciones , es decir, una combinación de acciones
+de diferentes empresas, se debe calcular el precio de compra de cada acción adquirida
+para determinar en su momento la ganancia o pérdida correspondiente a la venta de
+dichas acciones. Por ejemplo, una empresa adquiere tres tipos de acciones diferentes:
+Portafolio de acciones
+Combinación de acciones de diferentes
+empresas.
+1. 850 acciones de Compañía Beta en $277 500
+2. 500 acciones de Compañía Eme en $218 750
+3. 500 acciones de Compañía Sigma en $437 500
+y por cada operación de compra y venta paga una comisión de 0.3%.
+El monto total invertido = (277 500 + 218 750 + 437 500) + comisión
+= 278 322.50 + 219 406.25 + 438 812.50
+= 936 551.25
+El registro de la compra de las acciones es el siguiente:
+Inversiones temporales
+$936 551.25
+Bancos
+$936 551.25
+Supongamos ahora que la empresa vende algunas de las acciones:
+1 500 acciones de la Compañía Beta a un precio por acción de $175; 1 800 acciones de la Compañía
+Eme a un precio por acción de $92 y 2 000 acciones de la Compañía Sigma a un precio por acción de
+$130.
+El monto total recibido:
+Precio venta/acción
+De acciones de la Compañía Beta
+1 500 × 175 – comisión = 261 712.50
+174.475
+De acciones de la Compañía Eme
+1 800 × 92 – comisión = 165 103.20
+91.724
+De acciones de la Compañía Sigma
+2 000 × 130 – comisión = 259 220.00
+129.61
+686 035.70
+Para determinar los intereses ganados se debe comparar el monto total recibido por la venta contra
+el precio de compra de las acciones vendidas:
+Compañía Beta = 277 500 + comisión = 278 332.50
+Precio de compra por acción = 278 332.50/ 1 850 acciones = 150.45

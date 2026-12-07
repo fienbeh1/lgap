@@ -1,0 +1,44 @@
+Comandos de software
+44. El Oil Price Information Center informa que el precio medio por galón de gasolina normal es de
+$3.00, con una desviación estándar de población de $0.18. Suponga que se selecciona una muestra aleatoria de 40 estaciones de gasolina, cuyo costo medio de combustible normal se calcula.
+a) ¿Cuál es el error estándar de la media de este experimento?
+b) ¿Cuál es la probabilidad de que la media de la muestra oscile entre $2.98 y $3.02?
+c) ¿Cuál es la probabilidad de que la diferencia entre la media muestral y la media poblacional sea
+inferior a 0.01?
+d) ¿Cuál es la probabilidad de que la media de la muestra sea superior a $3.08?
+45. El informe anual de Nike indica que el estadounidense promedio compra 6.5 pares de zapatos
+deportivos cada año. Suponga que la desviación estándar de la población es de 2.1 y que se estudiará una muestra de 81 clientes el próximo año.
+a) ¿Cuál es el error estándar de la media en este experimento?
+b) ¿Cuál es la probabilidad de que la media de la muestra se encuentre entre 6 y 7 pares de zapatos deportivos?
+c) ¿Cuál es la probabilidad de que la diferencia entre la media muestral y la media poblacional sea
+inferior a 0.25 pares?
+d) ¿Cuál es la probabilidad de que la media muestral sea superior a 7 pares?
+Ejercicios de la base de datos
+46. Consulte los datos de Real Estate, con información sobre las casas que se vendieron el año pasado en el área de Goodyear, Arizona. Utilice software estadístico para calcular la media y la desviación estándar de la distribución de los precios de venta de las casas. Suponga que ésta es la
+población. Calcule la media y la desviación estándar de la muestra. Determine la probabilidad de
+encontrar una media de la muestra de este tamaño o más grande de la población.
+47. Consulte los datos de Baseball 2009, que incluyen información sobre los 30 equipos de la Liga
+Mayor de Béisbol de la temporada 2009. En la última década, la asistencia media por equipo siguió
+una distribución normal, con una media de 2.25 millones por equipo y una desviación estándar de
+0.70 millones. Utilice un software estadístico para calcular la asistencia media por equipo durante
+la temporada 2009. Determine la probabilidad de una media muestral de este tamaño o mayor
+de la población.
+48. Consulte los datos del Distrito Escolar Buena. La información que proporcionan los fabricantes de
+autobuses escolares sugiere que el costo medio de mantenimiento mensual es de $455 por unidad. Utilice un software estadístico para encontrar la media y la desviación estándar de los autobuses de buena. ¿Los datos de Buena parecen estar alineados con los reportados por el fabricante? Específicamente, ¿cuál es la probabilidad de que la media muestral sea menor que la de
+Buena, dados los datos del fabricante?
+Comandos de software
+1. Los comandos de Excel que se requieren en la página 269
+para seleccionar una muestra aleatoria simple son los siguientes:
+a)
+Seleccione Data en la barra de herramientas. En el extremo derecho seleccione Data Analysis y en seguida Sampling, y haga clic en OK.
+b)
+En el caso de Input Range, introduzca B1:B31. Como la
+columna tiene nombre, haga clic en el recuadro de
+Labels. Seleccione Random e introduzca el tamaño de la
+muestra como Number of samples, en este caso, 5.
+Haga clic en Output Range e indique el lugar de la hoja
+de cálculo en el que desea la información de la muestra.
+Observe que los resultados de su muestra diferirán de los
+del texto. Asimismo, recuerde que Excel toma muestras
+con reemplazo, así que es posible que el valor de una
+población aparezca más de una vez en la muestra.

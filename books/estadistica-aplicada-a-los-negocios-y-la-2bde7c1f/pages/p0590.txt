@@ -1,0 +1,48 @@
+Ejercicios de la base de datos
+a) Realice la prueba global de hipótesis para verificar si algunos de los coeficientes de regresión
+son diferentes de cero.
+b) Realice la prueba individual de las variables independientes. ¿Eliminaría alguna variable?
+c) Si parece que una o más de las variables independientes no son necesarias, elimínela y resuelva la nueva ecuación de regresión.
+32. Considere las cifras del ejercicio anterior. Agregue una variable nueva que describa la interacción
+potencial entre la cantidad del préstamo y el número de pagos hechos. Después haga una prueba de hipótesis para verificar si la interacción es significativa.
+Ejercicios de la base de datos
+33. Consulte los datos de Real State, donde se reporta información sobre casas vendidas en el área
+de Goodyear, Arizona, durante el año pasado. Utilice el precio de venta de la casa como variable
+dependiente y determine la ecuación de regresión con el número de recámaras, tamaño de la casa,
+si tiene alberca, si tiene garaje, distancia desde el centro de la ciudad, y el número de baños como
+variables independientes.
+a) Escriba la ecuación de regresión. Analice cada una de las variables. Por ejemplo, ¿le sorprende que el coeficiente de regresión de la distancia desde el centro de la ciudad sea negativo?
+¿Cuánto agrega un garaje o una alberca al precio de una casa?
+b) Determine el valor de la intersección.
+c) Desarrolle una matriz de correlación. ¿Cuáles variables independientes tienen correlaciones
+fuertes o débiles con la variable dependiente? ¿Detecta algunos problemas con la multicolinealidad?
+d) Realice la prueba global en el conjunto de variables independientes. Interprétela.
+e) Realice la prueba de hipótesis de cada una de las variables independientes. ¿Consideraría eliminar algunas de las variables? Si es así, ¿cuáles?
+f) Efectúe de nuevo el análisis hasta que sólo permanezcan en él coeficientes de regresión significativos. Identifique estas variables.
+g) Elabore un histograma o bien un diagrama de tallo y hojas de los residuos a partir de la ecuación de regresión final desarrollada en el inciso f). ¿Es razonable concluir que se cumplió la
+suposición de normalidad?
+h) Trace los residuos contra los valores ajustados a partir de la ecuación de regresión final desarrollada en el inciso f) contra los valores ajustados de Y. Trace los residuos en el eje vertical,
+y los valores ajustados, en el eje horizontal.
+34. Consulte los datos Baseball 2009, donde se reporta información sobre los 30 equipos de la Liga
+Mayor de Béisbol de la temporada 2009. Sea el número de juegos ganados la variable dependiente, y las siguientes variables, las independientes: promedio de bateo del equipo, número de bases
+robadas, número de errores cometidos, promedio de carreras del equipo, número de jonrones, y
+si el equipo juega en la liga Nacional o en la Americana.
+a) Utilice un software estadístico para determinar la ecuación de regresión. Comente sobre cada
+una de las variables. Por ejemplo, ¿le sorprende que el coeficiente de regresión del promedio
+de carreras sea negativo? ¿El número de victorias se ve afectado si el equipo juega en la liga
+Nacional o en la Americana?
+b) Encuentre el coeficiente de determinación de este grupo de variables independientes.
+c) Formule una matriz de correlación. ¿Qué variables independientes tienen correlaciones fuertes
+o débiles con la variable dependiente? ¿Detecta algunos problemas con la multicolinealidad?
+d) Realice una prueba global en el conjunto de variables independientes. Interprétela.
+e) Realice una prueba de hipótesis en cada una de las variables independientes. ¿Consideraría
+eliminar algunas de las variables? Si es así, ¿cuáles?
+f) Vuelva a efectuar el análisis hasta que sólo permanezcan coeficientes de regresión netos significativos. Identifique estas variables.
+g) Elabore un histograma o bien un diagrama de tallo y hojas de los residuos a partir de la ecuación de regresión final desarrollada en el inciso f). ¿Es razonable concluir que se cumplió la
+suposición de normalidad?
+h) Trace los residuos contra los valores ajustados a partir de la ecuación de regresión final desarrollada en el inciso f) contra los valores de los valores ajustados de Y. Trace los residuos en
+el eje vertical, y los valores ajustados, en el eje horizontal.
+35. Consulte los datos de los autobuses escolares del Distrito Escolar Buena. Primero, añada una
+variable para cambiar el tipo de autobús (diesel o gasolina) a una variable cualitativa. Si el tipo de
+autobús es diesel, establezca la variable cualitativa a 0; si es de gasolina, establezca la variable
+cualitativa en 1. Desarrolle una ecuación de regresión mediante un software estadístico, con el

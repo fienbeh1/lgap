@@ -1,0 +1,43 @@
+6.1 Interés compuesto
+En el interés simple, el capital que genera el interés permanece constante durante
+todo el préstamo. En cambio, en el interés compuesto, el interés generado en un período dado se convierte en capital para el siguiente período; es decir, el interés simple
+generado al final del primer período se suma al capital original, formándose un nuevo
+capital. Con este nuevo capital se calcula el interés simple generado en el segundo
+período y el interés se suma al capital, y así sucesivamente. La suma total obtenida al
+final del proceso se conoce como monto compuesto, o valor futuro. A la diferencia
+entre el monto compuesto y el capital original se le llama interés compuesto; esto es
+I  F  P
+(6.1)
+en donde I representa el interés compuesto; F, el monto compuesto y P, el capital original.
+El interés compuesto se puede definir como la operación financiera en la cual el
+capital aumenta al final de cada período por adición de los intereses vencidos.
+El período convenido para convertir el interés en capital se llama período de capitalización, o período de conversión. Así, por ejemplo, la expresión período de capitalización semestral (o período de conversión semestral) significa que el interés ganado por un
+cierto capital se capitaliza, es decir, se suma al capital al término de cada semestre. De
+igual forma, al decir que un período de capitalización es mensual, se está indicando
+que al final de cada mes se capitaliza (se suma al capital) el interés ganado en el mes.
+El período de capitalización se define como el intervalo de tiempo al final del cual se
+capitalizan los intereses generados en dicho intervalo.
+El interés puede capitalizarse anual, semestral, mensual, semanal o diariamente.
+El número de veces que el interés se capitaliza en un año se conoce como frecuencia
+de capitalización, o frecuencia de conversión. Así, la frecuencia de capitalización para
+una inversión con capitalización de intereses cada mes es 12; si la capitalización de los
+intereses es bimestral, la frecuencia de capitalización es 6, y si los intereses se capitalizan
+trimestralmente, la frecuencia de capitalización es 4.
+A continuación se presenta una tabla que muestra las frecuencias de capitalización más comunes.
+Si los intereses se capitalizan cada:
+La frecuencia de capitalización es:
+Año
+Semestre
+Cuatrimestre
+Trimestre
+Bimestre
+Mes
+Quincena
+Semana
+Día
+En todo problema de interés compuesto, al dar la tasa de interés se debe mencionar en seguida el período de capitalización. Por ejemplo:
+r 24% anual capitalizable cada semestre
+r 33% capitalizable mensualmente1
+De acuerdo con lo mencionado en el capítulo 5, se entiende que se trata de una tasa de interés
+anual con capitalización de intereses en forma mensual.
+Matemáticas financieras

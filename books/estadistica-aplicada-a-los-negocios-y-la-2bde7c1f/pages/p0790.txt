@@ -1,0 +1,56 @@
+Resumen del capítulo
+Electronics en un mercado a la baja, y el pago esperado sería $1 900, que se obtiene de
+2 400(.60) 1 150(.40). Una vez más, se utiliza la inducción inversa para llegar al pago esperado de $1 900.
+Si se dispone de información
+perfecta: comprar acciones de
+Kayser Chemicals en un mercado al alza; comprar acciones de Texas Electronics en
+un mercado a la baja.
+Comprar acciones
+de Kayser Chemicals
+$2 400
+$2 400
+Comprar acciones de Rim Homes
+Mercado al alza (0.60)
+$2 200
+Comprar acciones
+de Texas Electronics
+$1 900
+$1 900
+Comprar acciones
+de Kayser Chemicals
+Mercado a la baja (0.40)
+$1 000
+Comprar acciones de Rim Homes
+$1 100
+Comprar acciones
+de Texas Electronics
+$1 150
+$1 150
+GRÁFICA 20-2 Árbol de decisión con información perfecta
+La diferencia monetaria con base en la información perfecta de la gráfica 20-2 y la decisión basada en la información perfecta de la gráfica 20-1 es de $60, cantidad determinada
+mediante la resta $1 900  $1 840. Recuerde que $60 es el valor esperado de la información
+perfecta.
+El análisis del árbol de decisión ofrece otra forma de realizar los cálculos que se presentaron antes en este capítulo. Algunos administradores consideran útiles estos bocetos gráficos para seguir la lógica de decisión.
+Resumen del capítulo
+I. La teoría de las decisiones estadísticas se enfoca en la toma de decisiones ante un conjunto de
+opciones.
+A. Los diversos cursos de acción se denominan acciones o alternativas.
+B. Los sucesos futuros incontrolables se denominan estados de la naturaleza. En general, las probabilidades se asignan a los estados de la naturaleza.
+C. La consecuencia de una alternativa de decisión particular y del estado de la naturaleza se denomina pago.
+D. Todas las combinaciones posibles de las alternativas de decisión y de los estados de la naturaleza generan una tabla de pagos.
+II. Existen varios criterios para seleccionar la mejor alternativa de decisión.
+A. En el criterio del valor monetario esperado (EMV), se calcula el valor esperado de cada alternativa de decisión y se selecciona el óptimo (el mayor si son ganancias, el menor si son costos).
+B. Se puede elaborar una tabla de pérdida de oportunidad.
+1. Una tabla de pérdida de oportunidad se elabora con la diferencia entre la decisión óptima
+de cada estado de la naturaleza y las demás alternativas de decisión.
+2. La diferencia entre la decisión óptima y cualquier otra decisión es la pérdida de oportunidad
+o arrepentimiento a causa de una decisión distinta a la óptima.
+3. La pérdida de oportunidad esperada (EOL) es similar al valor monetario esperado. La pérdida de oportunidad se combina con las probabilidades de los diversos estados de la naturaleza en cada alternativa de decisión para determinar la pérdida de oportunidad esperada.
+C. A la estrategia de maximizar la ganancia mínima se le conoce como maxi-min.
+D. A la estrategia de maximizar la ganancia máxima se le denomina maxi-max.
+E. La estrategia que minimiza la pérdida máxima se designa arrepentimiento mini-max.
+III. El valor esperado de la información perfecta (EVPI) es la diferencia entre el mejor pago esperado en
+condiciones de certidumbre y el mejor pago esperado en condiciones de incertidumbre.
+IV. El análisis de sensibilidad examina los efectos de varias probabilidades de los estados de la naturaleza sobre los valores esperados.
+V. Los árboles de decisión son útiles para estructurar las diversas opciones. Son representaciones de
+los cursos de acción y estados de la naturaleza posibles.

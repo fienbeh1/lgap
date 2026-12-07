@@ -1,0 +1,108 @@
+Índice
+estadístico de Durbin-Watson,
+632-636
+factor de corrección para ajustar
+medias trimestrales, 625
+índices estacionales, 621-622
+método de la razón con el promedio
+móvil, 621-622
+método de los mínimos cuadrados,
+616-618
+promedio móvil, 608-611
+promedio móvil ponderado, 611-614
+proyecciones estacionalmente
+ajustadas, 628-631
+tendencia secular, 605-606
+tendencia lineal, 615-616
+tendencia no lineal, 618-620
+variación cíclica, 606-607, 646
+variación episódica, 646
+variación estacional, 607, 621-627,
+variación irregular, 608
+variación residual, 646
+variación secular, 646
+Series con diferentes periodos base,
+595-598
+Sensibilidad, análisis de, 762-763
+Sesgo, 330
+coeficiente de, 119-123, 138
+coeficiente de, de Pearson, 120
+Significancia de la pendiente, 483-486
+Six Sigma, 724
+SPC. Véase Control estadístico del
+proceso
+Suma de errores cuadráticos, 432
+Suposición(es)
+de la regresión lineal, 490-491
+de la regresión múltiple, 531-532
+de linealidad, 532
+en el análisis de la varianza, 416
+T
+Tabla(s)
+ANOVA, 421, 519
+de frecuencias, 23
+de contingencia(s), 126-127, 138,
+162-164
+de números aleatorios, 267-268
+de pagos, 755
+de probabilidad binomial, 198-202
+Tamaño de la muestra, 316-320
+Teorema
+de Bayes, 167-171
+de Chebyshev, 85-86
+Teorema central del límite, 279-286, 300,
+302, 330
+Teoría
+de la probabilidad, 145
+estadística de decisiones, 754
+Término de interacción, 541
+Tipos de estadística, 6-8
+Tipos de nivel de datos
+de intervalo, 11-12
+de razón de la medición, 12-13
+nominal, 10
+ordinal, 11
+V
+Valor crítico, 339
+de F, 413
+Valor de la información perfecta,
+761-762
+Valor monetario esperado, 756-757.
+Véase también Pago esperado
+Valor p, 346-348
+Valor z, 229, 260
+Variable(s)
+aleatoria, 189, 260
+aleatoria continua, 190, 260
+aleatoria discreta, 190, 260
+continuas, 9
+cualitativas, 8, 23, 537
+cuantitativas, 9, 23
+de bloqueo, 431
+discretas, 9
+ficticia, 537
+Variación, 724. Véase también
+Dispersión
+aleatoria, 419, 725
+asignable, 725
+cíclica, 606-607, 646
+episódica, 646
+estacional, 607, 621-627, 646
+irregular, 608
+residual, 646
+secular, 646
+total, 418
+de tratamiento, 419
+Varianza(s), 79-80, 138, 191
+análisis de la, 411
+análisis de la, de dos vías, 430-435
+análisis de la, de dos vías con
+interacción, 435-437
+comparación de, 412-416
+conjunta, 383
+de la diferencia entre medias
+muestrales, 373-378
+de la población, 80-81
+desiguales, 388
+muestral, 83
+suposiciones en el análisis de la, 416

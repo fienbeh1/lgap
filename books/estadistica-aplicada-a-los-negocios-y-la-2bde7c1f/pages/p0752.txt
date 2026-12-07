@@ -1,0 +1,26 @@
+19.4 Diagramas de diagnóstico
+GRÁFICA 19-1 Diagrama de Pareto del consumo de agua en Grove City, Utah
+de Grove City, las actividades de riego, baño personal y albercas representan 82.1% del consumo de agua. La administradora de la ciudad puede lograr una mayor ganancia si reduce el
+uso del agua en estas tres áreas.
+Diagramas de esqueleto de pez
+Otra tabla de diagnóstico es un diagrama de causa y efecto o diagrama de esqueleto de
+pez. Se llama diagrama de causa y efecto para destacar la relación entre un efecto particular
+y un conjunto de causas posibles que lo producen. Este diagrama es útil para organizar ideas
+e identificar relaciones. Es una herramienta que fomenta la generación de ideas. Identificar
+estas relaciones permite determinar factores que son causa de variabilidad en algún proceso.
+El nombre esqueleto de pez proviene de la manera en que se organizan las diversas causas y
+efectos en el diagrama. El efecto, por lo general un problema particular, o tal vez un objetivo,
+se muestra a la derecha del diagrama. Las causas principales se enumeran del lado izquierdo
+del diagrama.
+OA4 Construir e interpretar
+un diagrama de esqueleto de
+pez.
+El enfoque habitual de un diagrama de esqueleto de pez es que permite considerar cuatro áreas del problema: métodos, materiales, equipamiento y personal. El problema, o el efecto, es la cabeza del pez. Consulte la gráfica 19-2.
+Métodos
+Materiales
+Equipamiento
+Personal
+GRÁFICA 19-2 Diagrama de esqueleto de pez
+Problema
+o
+efecto

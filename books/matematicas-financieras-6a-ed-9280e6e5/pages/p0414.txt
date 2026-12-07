@@ -1,0 +1,86 @@
+$750 000 invertidos al 10% capitalizable cada mes generan un interés de $6250
+mensuales, el cual no es reinvertido, sino que se retiran para ser utilizados en alguna
+otra forma. Mientras permanezca el dinero invertido al 10%, el retiro de los $6250
+mensuales seguirá por tiempo indefinido.
+■
+Ejemplo 9.7
+El testamento de una persona establece que parte de sus bienes serán invertidos
+de tal modo que el Centro de Investigación Biológica reciba, a perpetuidad, una renta de
+$1 000 000 al inicio de cada semestre. Si la tasa de interés es del 12.6% anual, encuentre el valor presente de la donación.
+Solución
+El diagrama de tiempo de la perpetuidad es el siguiente:
+1 000 000
+1 000 000
+1 000 000
+1 000 000
+3 semestres
+…
+P
+Para calcular el valor presente de una perpetuidad anticipada, se establece la siguiente ecuación de valor:
+P
+1 000 000
+1 000 000
+=
++ ⎛
+0.126
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+P
+$16 873 015.87
+■
+Si en lugar de retirar el interés a medida que se gana, se deja capitalizar por
+cierto número de períodos, al final de los cuales se retira el interés compuesto ganado, dejando intacto el capital inicial, ahora el problema sería obtener el valor presente de una renta perpetua para pagar al final de cada cierto número de períodos
+de capitalización.
+Sea n el número de períodos de capitalización que transcurrirán entre la fecha
+actual y la fecha en que el interés compuesto se retire. Si P es el capital inicial,
+entonces
+=
++
+F
+P
+i
+(1
+)n
+Si al monto anterior se le resta el capital inicial, el resultado será el interés compuesto generado en n períodos de capitalización; en otras palabras, el resultado de la
+resta es el valor de la renta perpetua. Esto es,
+Factorizando,
+Por lo tanto,
+−
+=
+F
+P
+A
++
+−
+=
+P
+i
+P
+A
+(1
+)n
+A
+P
+i
+(1
+)
+n
+=
++
+−
+⎡⎣⎢
+⎤⎦⎥
+=
++
+−
+P
+A
+i
+(1
+)
+n
+(9.2) ■
+Otras anualidades

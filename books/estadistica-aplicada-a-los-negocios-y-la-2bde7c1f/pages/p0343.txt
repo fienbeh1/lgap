@@ -1,0 +1,56 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+el margen de error que se utiliza para calcular los puntos extremos de los intervalos de confianza para estimar una media poblacional.
+1n
+E  z 
+Al despejar n en esta ecuación se obtiene el siguiente resultado:
+(9-5)
+n  az
+E b
+donde:
+n es el tamaño de la muestra.
+z es el valor normal estándar correspondiente al nivel de confianza deseado.
+ es la desviación estándar de la población.
+E es el error máximo admisible.
+El resultado de este cálculo no siempre es un número entero. Cuando el resultado no es
+un entero, se acostumbra redondear cualquier resultado fraccionario. Por ejemplo, 201.21 se
+redondearía a 202.
+Ejemplo
+Un estudiante de administración pública desea determinar la cantidad media que ganan al mes
+los miembros de los consejos ciudadanos de las grandes ciudades. El error al calcular la media
+debe ser inferior a $100, con un nivel de confianza de 95%. El estudiante encontró un informe
+del Departamento del Trabajo en el que la desviación estándar es de $1 000. ¿Cuál es el tamaño de la muestra que se requiere?
+Solución
+El error máximo admisible, E, es de $100. El valor z de un nivel de confianza de 95% es de
+1.96, y el estimador de la desviación estándar, $1 000. Al sustituir estos valores en la fórmula
+(9-5) se obtiene el tamaño de la muestra que se requiere:
+a(1.96)($1 000)
+(19.6)2
+384.16
+n
+az
+E b
+$100
+b
+El valor calculado de 384.16 se redondea a 385. Se requiere una muestra de 385 para satisfacer las especificaciones. Si el estudiante desea incrementar el nivel de confianza, por ejemplo,
+a 99%, se requerirá una muestra más grande. El valor z correspondiente al nivel de confianza
+de 99% es 2.58.
+a(2.58)($1 000)
+(25.8)2
+665.64
+n
+az
+E b
+$100
+b
+Se recomienda una muestra de 666. Observe cuánto modificó el tamaño de la muestra el cambio en el nivel de confianza. Un incremento del nivel de confianza de 95% al de 99% dio como
+resultado un incremento de 281 observaciones o 73% [(666/385)*100]. Esto puede incrementar mucho el costo del estudio, en términos de tiempo y dinero. De ahí que deba considerarse
+con cuidado el nivel de confianza.
+Tamaño de la muestra para calcular
+la proporción de una población
+Para determinar el tamaño de la muestra en el caso de una proporción, es necesario especificar estas mismas tres variables:
+1.
+El margen de error.
+2.
+El nivel de confianza deseado.
+3.
+La variación o dispersión de la población a estudiar.

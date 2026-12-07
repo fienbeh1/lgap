@@ -1,0 +1,52 @@
+CREACIÓN DE RELACIONES DE LEALTAD DE LARGO PLAZO | CAPÍTULO 5
+Harrah´s utiliza análisis
+sofisticados de los
+clientes para dirigir
+sus actividades de
+marketing, incluyendo
+la ocupación de sus
+habitaciones en su hotel
+y casino París
+Las Vegas.
+Fuente: AFP/Getty Images
+Apuntes de
+marketing
+Cálculo del valor de vida del cliente
+Investigadores y profesionales han empleado muchos métodos diferentes para hacer modelos y calcular el valor de vida del cliente. Don Lehmann, de
+Columbia, y Sunil Gupta, de Harvard, recomiendan la siguiente fórmula para calcular el VVC de un cliente potencial:
+( pt  ct ) rt
+T
+VVC  Σ
+( 1  i ) t  AC
+t 0
+donde p t = precio pagado por el consumidor en el momento t,
+c t = costo directo de dar servicio al cliente en el momento t,
+i = tasa de descuento o costo del capital para la empresa,
+r t = probabilidad de que el cliente repita la compra o siga “vivo” en el momento t,
+AC = costo de adquisición y
+T = horizonte de tiempo para estimar el VVC.
+Una decisión fundamental es el horizonte de tiempo que se utilizará para estimar el valor de vida del cliente. Por lo general, es razonable considerar un
+horizonte de tres a cinco años. Con esta información y el cálculo de otras variables es posible calcular el VVC mediante un análisis de hoja de cálculo.
+Gupta y Lehmann ilustran su método al calcular el VVC de 100 clientes durante un periodo de 10 años (vea la tabla 5.3). En este ejemplo, la empresa
+consigue 100 clientes con un costo de adquisición por cliente de $40. Por lo tanto, en el año cero gasta $4000. Algunos de estos clientes desertan cada año.
+El valor presente de las ganancias producidas por esta cohorte de clientes a lo largo de los 10 años es de $13 286.52. El VVC neto (después de restar los
+costos de adquisición) es de $9286.52 o $92.87 por cliente.
+El uso de un horizonte de tiempo infinito evita tener que elegir un horizonte arbitrario para calcular el valor de vida del cliente. En caso de utilizar un
+horizonte de tiempo infinito, si los márgenes (precio menos costo) y las tasas de retención se mantienen constantes en el tiempo, el VVC futuro de un cliente
+existente se simplifica como sigue:
+∞
+mr t
+( 1  i ) t  m
+r
+( 1  i  r )
+VVC  Σ
+t 1
+En otras palabras, el VVC simplemente se convierte en el margen (m) multiplicado por un múltiplo del margen [r/(1 + i  r)].
+La tabla 5.4 muestra el múltiplo del margen para varias combinaciones de r e i, además de una manera sencilla de estimar el VVC del cliente. Cuando la
+tasa de retención es de 80 por ciento y la tasa de descuento de 12 por ciento, el múltiplo del margen es aproximadamente dos y medio. Por lo tanto, en este
+escenario, el futuro valor de vida del cliente de un cliente existente es simplemente su margen anual multiplicado por 2.5.
+Fuentes: Sunil Gupta y Donald. R. Lehmann, “Models of Customer Value”, Berend Wierenga, ed., Handbook of Marketing Decision Models (Berlín, Alemania: Springer
+Science and Business Media, 2007); Sunil Gupta y Donald. R. Lehmann, “Customers as Assets”, Journal of Interactive Marketing 17, núm. 1 (invierno de 2006), pp. 9-24;
+Sunil Gupta y Donald. R. Lehmann, Managing Customers as Investments (Upper Saddle River, NJ: Wharton School Publishing, 2005); Peter Fader, Bruce Hardie y Ka Lee,
+“RMF and CLV: Using Iso-Value Curves for Customer Base Analysis”, Journal of Marketing Research 42, núm. 4 (noviembre de 2005), pp. 415-430; Sunil Gupta, Donald.
+R. Lehmann y Jennifer Ames Stuart, “Valuing Customers”, Journal of Marketing Research 41, núm. 1 (febrero de 2004), pp. 7-18.

@@ -1,0 +1,103 @@
+10.4 Cálculo de la tasa de rendimiento
+En todos los ejemplos y ejercicios que se han realizado hasta ahora, se ha indicado
+la tasa de rendimiento que se desea obtener al comprar un bono. En la práctica, sin
+embargo, es común que al inversionista sólo se le diga el precio que deberá pagar por
+un bono, sin que en ningún momento se le dé a conocer la tasa de rendimiento que
+obtendrá de su inversión. Por lo tanto, la tasa de rendimiento tendrá que calcularse
+si se desea comparar la inversión hecha en bonos con otras alternativas de inversión.
+Es imposible obtener una fórmula que proporcione de manera directa la tasa de
+rendimiento; ésta se obtiene mediante prueba y error. Usted recordará que este método fue utilizado para el cálculo de la tasa de interés en las anualidades, y consiste
+en obtener la tasa de rendimiento mediante tanteos hasta lograr el grado de precisión
+deseado. También es posible obtener la tasa de rendimiento utilizando una calculadora graficadora, una calculadora financiera o bien una computadora.
+Ejemplo 10.16
+’
+Un bono corporativo de $500 se redime a la par dentro de un año y medio. Los intereses se pagan mediante cupones trimestrales a la tasa del 10% anual. Si el bono se
+cotiza en este momento en $483.80, ¿cuál será la tasa anual de rendimiento?
+Solución
+El interés trimestral del cupón es:
+I
+(500)
+0.10
+(1)
+$12.50
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+El diagrama de tiempo es:
+12.50
+12.50
+12.50
+12.50
+12.50
+483.80
+12.50
+6 trimestres
+Si el precio de mercado de la obligación es de $483.80, entonces utilizando la ecuación (10.1), se tiene que:
+r
+r
+r
+483.80
+500 1
+12.50
+(
+)
+(
+)
+=
++
++
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
+−
+⎣
+⎦
+Como el problema se va a resolver mediante el método de prueba y error, se comienza suponiendo una tasa de rendimiento. Se puede comenzar utilizando un valor
+cercano a la tasa de interés de los cupones; por ejemplo, supongamos el valor del 12%
+anual. Al sustituir este valor en la ecuación anterior se tiene:
+donde r es la tasa de rendimiento trimestral.
+−
+⎡
+⎤
+0.12
+−
++
+⎛
+⎞
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎝⎜
+⎠⎟
+?
+−
+483.80
+500 1
+0.12
+12.50
+=
++
+⎛
+⎞
+⎠⎟
++
+⎝⎜
+0.12
+⎞
+⎛
+⎠⎟
+⎝⎜
+⎣
+⎦
+z
+483.80
+486.457021
+Bonos y obligaciones

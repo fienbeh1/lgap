@@ -1,0 +1,77 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+Introducción
+Hasta ahora se han explicado los pasos que integran el ciclo contable que realizan las empresas
+prestadoras de servicios. Este ciclo comienza con el registro de transacciones , continúa con la elaboración de los asientos de ajuste y de los estados fi nancieros, y fi naliza con el procedimiento de cierre
+contable . En este capítulo se analizarán las particularidades que caracterizan el ciclo contable de las
+empresas comercializadoras de mercancías.
+Principales diferencias entre una empresa
+de servicios y una comercializadora de mercancías
+En el mundo de los negocios hay dos tipos de organizaciones económicas lucrativas que sobresalen de
+las demás: las prestadoras de servicios y las comercializadoras de mercancías , que poseen características muy notables en su forma de operar, las cuales se refl ejan contablemente en su información fi nanciera. A continuación se presentan las principales diferencias contables entre ellas, y cómo se refl ejan
+en el estado de resultados y el balance general.
+Diferencias principales en el estado de resultados
+Cuentas
+Empresa de servicios
+Empre sa comercial
+1. Ingresos
+Se utiliza la cuenta de ingresos por servicios cada vez que
+se brinda un servicio a algún
+cliente.
+Se utiliza la cuenta de ventas para registrar las transacciones
+de venta de mercancías. Asimismo, estas operaciones están
+sujetas a que se presenten situaciones como devoluciones,
+descuentos o bonifi caciones. Por ello, las cuentas relacionadas
+con las operaciones de ventas de una empresa comercial son:
+• Ventas.
+• Descuentos sobre ventas.
+• Devoluciones o bonifi caciones sobre ventas.
+Al restar a las ventas las cuentas de descuentos, devoluciones
+y bonifi caciones sobre ventas, se obtienen las ventas netas .
+No existe la cuenta de costo de
+ventas, ya que no se vende ningún producto tangible, además
+de que el servicio prestado no
+se identifi ca directamente con
+algún costo específi co.
+En las empresas comercializadoras existe la cuenta de costo
+de ventas, ya que la operación de estos negocios requiere de
+cuantifi car el costo de los productos vendidos.
+2. Costos y
+gastos
+• Costo de
+ventas
+3. Costos y
+gastos
+• Compras
+Debido a que en este tipo de
+negocios no se compran mercancías porque su objetivo es
+brindar un servicio, no existe la
+cuenta de compras.
+En una empresa dedicada a la compraventa de mercancías se
+deben efectuar compras, por tanto se requiere del empleo de
+cuentas como:
+• Compras.
+• Fletes sobre compras.
+• Descuentos sobre compras.
+• Devoluciones y bonifi caciones sobre compras.
+A la suma de los conceptos anteriores se le conoce como
+compras netas.
+4. Costos y
+gastos
+• Gastos
+En el estado de resultados de
+una empresa de servicios, las
+diferentes cuentas de gastos
+se presentan inmediatamente
+después de la cuenta de ingresos
+por servicios para calcular el
+monto de la utilidad neta del
+periodo.
+En el estado de resultados de una empresa comercializadora
+es necesario calcular la utilidad bruta, que es la diferencia
+entre las ventas netas y el costo de ventas. Una vez calculada,
+se restan los gastos, que se clasifi can en tres apartados:
+• Gastos de venta.
+• Gastos de administración.
+• Gastos fi nancieros.
+A los dos primeros conceptos se les conoce también como
+gastos de operación.

@@ -1,0 +1,44 @@
+14.6 Variables independientes cualitativas
+garaje, 0 se sustituye por X4 en la ecuación de regresión. El costo estimado de la calefacción
+es de $280.90, determinado por:
+Yˆ  394  3.96X1  11.3X2  77.4X4
+ 394  3.96(20)  11.3(3)  77.4(0)  280.90
+En la casa con garaje, 1 se sustituye por X4 en la ecuación de regresión. El costo estimado de
+la calefacción es de $358.30, determinado por:
+Yˆ  394  3.96X1  11.3X2  77.4X4
+ 394  3.96(20)  11.3(3)  77.4(1)  358.30
+La diferencia entre los dos costos de calefacción estimados es de $77.40 ($358.30  $280.90).
+Por lo tanto, es de esperar que el costo para calentar la casa con un garaje sea $77.40 más
+alto que el de una casa equivalente sin garaje.
+Se demostró que la diferencia entre los dos tipos de casas es de $77.40, pero, ¿es significativa la diferencia? Para responder, realice la siguiente prueba de hipótesis.
+H0: 4  0
+H1: 4  0
+La información necesaria para responder esta pregunta se encuentra en la captura de pantalla de Minitab anterior. El coeficiente de regresión de la variable independiente, garaje, es
+77.43, y la desviación estándar de la distribución de muestreo es 22.78. Ésta se identifica
+como la cuarta variable independiente, por lo que se emplea un subíndice de 4. Por último,
+estos valores se sustituyen en la fórmula (14-6).
+t  b4  0
+ 77.43  0
+22.78
+ 3.40
+sb4
+Hay tres variables independientes en el análisis, por lo cual hay n  (k  1)  20 – (3  1)
+ 16 grados de libertad. El valor crítico del apéndice B.2 es 2.120. La regla de decisión, con
+una prueba de dos colas y un nivel de significancia de 0.05, es rechazar H0 si la t calculada se
+encuentra a la izquierda de 2.120 o bien a la derecha de 2.120. Como el valor calculado de
+3.40 se encuentra a la derecha, se rechaza la hipótesis nula. Se concluye que el coeficiente
+de regresión no es cero. La variable independiente, garaje, se debe incluir en el análisis.
+Utilizando el método del valor p, el valor t calculado de 3.40 tiene un valor p de 0.004. Este
+valor es menor que el nivel de significancia 0.05. Por lo tanto, se rechaza la hipótesis nula. Se
+concluye que el coeficiente de regresión no es cero, y que la variable independiente garaje
+debe ser incluida en el análisis.
+¿Puede emplear una variable cualitativa con más de dos resultados posibles? Sí, pero el
+esquema de codificación se complica y requiere una serie de variables ficticias. Para explicar
+esto, suponga que una compañía estudia sus ventas, pues se relacionan con el gasto en publicidad trimestral durante los últimos 5 años. Suponga que las ventas son la variable dependiente, y el gasto en publicidad, la primera variable independiente, X1. Para incluir la información
+cualitativa respecto del trimestre, se utilizan tres variables independientes adicionales. En el
+caso de la variable X2, las cinco observaciones que se refieren al primer trimestre de cada uno
+de los 5 años se codifican 1, y los otros trimestres, 0. De manera similar, en el de X3 las cinco
+primeras observaciones referentes al segundo trimestre se codifican 1, y los otros trimestres,
+0. En el de X4, las cinco observaciones referentes al tercer trimestre se codifican 1, y los otros
+trimestres, 0. Una observación que no se refiera a ninguno de los primeros trimestres se debe
+referir al cuarto trimestre, por lo que no es necesaria una variable independiente distinta concerniente a este trimestre.

@@ -1,0 +1,38 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+Para interpretar los datos anteriores, hubo 50 días en los que no se recibieron solicitudes de crédito, 77 en los que sólo se recibió una solicitud, etc. ¿Es razonable concluir que la distribución de
+población tiene una distribución de Poisson con una media de 2.0? Utilice el nivel de significancia
+0.05. Sugerencia: Para determinar las frecuencias esperadas utilice la distribución de Poisson con
+una media de 2.0. Encuentre la probabilidad exacta de un éxito dada una distribución de Poisson
+con una media de 2.0. Multiplique esta probabilidad por 300 para encontrar la frecuencia esperada del número de días en que hubo exactamente una solicitud. De manera similar, determine la frecuencia esperada de los demás días.
+27. Se piensa que cada uno de los dígitos de una rifa tiene la misma probabilidad de salir. La siguiente tabla muestra la frecuencia de cada dígito al ser elegido al azar y consecutivamente en la lotería de California. Realice la prueba de ji cuadrada para ver si rechaza la hipótesis de que los dígitos
+provienen de una población uniforme, a un nivel de significancia de 0.05.
+Dígito
+Frecuencia
+Dígito
+Frecuencia
+28. John Isaac Inc., un diseñador e instalador de señalamientos industriales, tiene 60 empleados. La
+compañía registró el tipo de la más reciente visita al médico de cada empleado. Una evaluación
+nacional que se realizó en Estados Unidos en 2004 reveló que 53% de todas las visitas al médico
+eran a profesionales de atención primaria, 19% a especialistas, 17% a cirujanos y 11% a atención
+de emergencia. A un nivel de significancia de 0.01, pruebe si los empleados de Isaac difieren significativamente de la distribución derivada de la encuesta. Aquí están los resultados:
+Tipo de visita
+Número de visitas
+Atención primaria
+Especialista
+Cirujano
+Emergencia
+29. La Eckel Manufacturing Company piensa que sus salarios por hora siguen una distribución de probabilidad normal. Para confirmarlo se eligió una muestra de 300 empleados, organizados en la
+siguiente distribución de frecuencia. Utilice los métodos de la sección 3.15, capítulo 3, para encontrar la media y la desviación estándar de estos datos agrupados en una distribución de frecuencia. A un nivel de significancia de 0.10, ¿es razonable concluir que la distribución de los salarios
+mensuales sigue una distribución normal?
+Salario por hora
+Frecuencia
+$5.50 a $ 6.50
+6.50 a
+7.50
+7.50 a
+8.50
+8.50 a
+9.50
+9.50 a 10.50
+Total
+30. La Asociación Nacional de Cable y Telecomunicaciones reportó que el número medio de televisores de alta definición (HD) por hogar en Estados Unidos es 2.30, con una desviación estándar de

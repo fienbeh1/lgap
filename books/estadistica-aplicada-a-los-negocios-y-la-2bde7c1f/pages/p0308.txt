@@ -1,0 +1,67 @@
+8.5 Teorema central del límite
+Frecuencia
+Tiempo medio de servicio
+GRÁFICA 8-4 Histograma de tiempos de servicio medio de 25 muestras de cinco empleados
+poblacional y muestral de medias. La población de tiempos de servicio de los empleados (gráfica 8-3) tiene un sesgo positivo, y la distribución de estas 25 medias muestrales no refleja el
+mismo sesgo positivo. También existe una diferencia en el rango de las medias muestrales en
+comparación con el rango de la población. La población varía de 0 a 19 años, mientras que las
+medias muestrales varían de 1.6 a 8.6 años.
+La tabla 8-6 contiene los resultados de seleccionar 25 muestras de 20 empleados cada
+una y el cálculo de las medias muestrales. Estas medias muestrales aparecen en la gráfica 8-5.
+Compare la forma de esta distribución con la población (gráfica 8-3) y con la distribución muestral de medias si la muestra es de n  5 (gráfica 8-4). Observe dos importantes características:
+TABLA 8-6 Muestras aleatorias y medias muestrales de 25 muestras de 20 empleados de Spence Sprockets, Inc.
+Número de
+Media
+muestra
+Datos de la muestra (tiempo de servicio)
+muestral
+A
+3.95
+B
+3.25
+C
+5.95
+D
+4.35
+E
+5.35
+F
+4.00
+G
+6.55
+H
+4.25
+I
+4.00
+J
+4.05
+K
+4.20
+L
+4.05
+M
+4.40
+N
+4.75
+O
+5.10
+P
+5.00
+Q
+5.10
+R
+3.65
+S
+7.10
+T
+3.05
+U
+3.25
+V
+6.85
+W
+5.35
+X
+4.30
+Y
+5.05

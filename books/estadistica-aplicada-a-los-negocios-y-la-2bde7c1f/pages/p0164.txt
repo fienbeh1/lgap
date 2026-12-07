@@ -1,0 +1,79 @@
+Problemas
+Problemas
+1. Una muestra de fondos depositados en la cuenta de cheques miniatura del First Federal Savings
+Bank, reveló las siguientes cantidades:
+$124
+$14
+$150
+$289
+$52
+$156
+$203
+$82
+$27
+$248
+Utilice un paquete de software estadístico como Excel o Minitab para ayudarse a contestar las
+siguientes preguntas.
+a) Determine la media, la mediana y la desviación estándar.
+b) Determine el primer y tercer cuartiles.
+c) Desarrolle un diagrama de puntos. ¿Hay datos atípicos? ¿Las cantidades siguen una distribución simétrica o están sesgadas? Sustente su respuesta.
+d ) Organice la distribución de fondos en una distribución de frecuencia.
+e) Redacte un breve resumen de los resultados que obtuvo en los incisos a) a d).
+2. A continuación se presenta una lista de los 44 presidentes de Estados Unidos y sus edades cuando comenzaron sus respectivos periodos.
+Número
+Nombre
+Edad
+Washington
+J. Adams
+Jefferson
+Madison
+Monroe
+J.Q. Adams
+Jackson
+Van Buren
+W.H. Harrison
+Tyler
+Polk
+Taylor
+Fillmore
+Pierce
+Buchanan
+Lincoln
+A. Johnson
+Grant
+Hayes
+Garfield
+Arthur
+Cleveland
+Número
+Nombre
+Edad
+B. Harrison
+Cleveland
+McKinley
+T. Roosevelt
+Taft
+Wilson
+Harding
+Coolidge
+Hoover
+F.D. Roosevelt
+Truman
+Eisenhower
+Kennedy
+L.B. Johnson
+Nixon
+Ford
+Carter
+Reagan
+G.H.W. Bush
+Clinton
+G.W. Bush
+Obama
+Utilice un paquete de software estadístico como Excel o Minitab para ayudarse a contestar las
+siguientes preguntas.
+a) Determine la media, la mediana y la desviación estándar.
+b) Determine el primer y tercer cuartiles.
+c) Desarrolle un diagrama de puntos. ¿Hay datos atípicos? ¿Las cantidades siguen una distribución simétrica o están sesgadas? Sustente su respuesta.
+d ) Organice la distribución de fondos en una distribución de frecuencia.
+e) Redacte un breve resumen de los resultados que obtuvo en los incisos a) a d).

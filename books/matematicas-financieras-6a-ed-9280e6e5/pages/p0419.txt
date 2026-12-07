@@ -1,0 +1,212 @@
+9.3 Anualidades variables y gradientes aritmético
+y geométrico
+Una anualidad variable es aquella cuyos pagos son diferentes entre sí. Si A1, A2, A3,. . ., An
+son los pagos hechos al final de cada período, se tiene el siguiente diagrama de tiempo
+An
+A1
+A2
+A3
+An – 1
+n
+…
+n – 1
+Si A1 < A2 < A3 <. . .< An, entonces se dice que la anualidad es creciente. Si
+A1 > A2 > A3 >. . .> An, se tiene una anualidad decreciente. Si la anualidad es
+variable y no corresponde a ninguno de los tipos anteriores, entonces se tiene una
+anualidad variable sin dirección.
+Cualquiera que sea el tipo de problema de anualidad variable, éste se resuelve utilizando ecuaciones de valor, como se muestra en los siguientes ejemplos.
+Ejemplo 9.9
+El Banco Nacional ofrece un interés del 10% capitalizable cada mes en las cuentas
+de ahorro. Ricardo planea depositar $1000 cada fin de mes, durante 3 meses, en una
+cuenta de ahorro de dicho banco. Los siguientes 3 meses piensa depositar $2000 cada
+mes y, posteriormente, depositar $2500 mensuales durante 4 meses. Calcule el monto
+de lo ahorrado, así como el interés ganado.
+Solución
+De acuerdo con los datos se tiene el siguiente diagrama de tiempo:
+F
+meses
+Si se toma el mes 10 como fecha focal, se obtiene
+F
+1000 1
+0.10
+1000 1
+0.10
++1000 1
+0.10
+2000 1
+0.10
+=
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎠
+⎟⎟
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+2000 1
+0.10
+2000 1
+0.10
+2500 1
+0.10
+2500 1
+0.10
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+2500 1
+0.10
+⎞
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+F
+$19 586.05
+Otra forma de calcular el monto es mediante el planteamiento de la siguiente
+ecuación de valor, cuya fecha focal es el mes 10:
+⎛
+⎞
+⎞
+⎞
+⎛
+⎛
+⎤
+⎤
+⎤
+⎡
+⎡
+⎡
+0.10
+0.10
+0.10
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥
+⎥⎥⎥⎥⎥⎥⎥
+⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢
+⎢⎢⎢⎢⎢⎢⎢
+⎢⎢⎢⎢⎢⎢⎢
++
+−
++
+−
++
+−
+⎛
+⎛
+⎞
+⎞
+0.10
+0.10
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎠
+⎟⎟
+F
+=
++
++
++
++
+⎛
+⎞
+⎛
+⎞
+⎛
+⎞
+0.10
+0.10
+0.10
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎣
+⎦
+⎣
+⎦
+⎣
+⎦
+F
+$19 586.05
+Matemáticas financieras

@@ -1,0 +1,81 @@
+Problemas
+P
+Problemas
+b) ¿Cuál es la probabilidad de que la proporción muestral
+1. Las utilidades de las cajas de ahorro presentan una distribución de la población, con una media de $25 000.00
+y una desviación estándar de $3 000.00. Si se obtiene
+una muestra aleatoria de 40 cajas de ahorro, ¿cuál es la
+probabilidad de que sus utilidades promedien más de
+$25 750.00 al año?
+de clientes que pagan al contado esté entre 0.35 y
+0.37, inclusive?
+8. Según estudios estadísticos, 38% de una población ha
+recurrido a la medicina homeopática por los altos costos
+de la medicina alópata, además de que brinda mayores
+beneficios a la salud. Se toma una muestra aleatoria de
+400 personas.
+2. Banmex estima que sus cuentas individuales de inversión presentan una distribución normal, con una media
+de $4 000.00 y una desviación estándar de $1 200.00.
+Si un empleado selecciona una muestra aleatoria de 200
+cuentas, ¿cuál es la probabilidad de que el promedio esté
+entre $3 900.00 y $4 050.00?
+a) ¿Cuál es la probabilidad de que la proporción muestral
+de las personas que recurren a la medicina homeopática esté entre 0.32 y 0.41, inclusive?
+b) ¿Cuál es la probabilidad de que la proporción muestral
+3. Se selecciona una muestra de 36 vendedores ambulantes y se determinan sus ingresos semanales. Si dichos
+ingresos tienen una media poblacional de $3 500.00 y
+una desviación estándar de $1 020.00,
+de personas que recurren a la medicina homeopática
+sea menor o igual que 0.45?
+9. La distribuidora Equipo de Computo S.A. de C.V. realiza
+pedidos grandes de USB, históricamente ha detectado
+que el embalaje de la USB en un 10% llega dañado. El
+encargado de control de calidad de la distribuidora selecciona una muestra de 400 embalajes del último pedido
+que se recibió. ¿Cuál es la probabilidad de que la proporción muestral tenga entre 9% y 12% del embalaje de la
+USB dañado, menos del 8% del embalaje de la USB dañado?
+a) ¿cuál es la probabilidad de que la media muestral sea
+menor que $3 150.00?
+b) ¿cuál es la probabilidad de que la media muestral sea
+mayor que $2 950.00 pero menor que $3 080.00?
+4. Las puntuaciones de un examen se distribuyen normalmente con un promedio de 70 y una desviación estándar
+de 16. Si se selecciona una muestra aleatoria de 35 puntuaciones, ¿cuál es la probabilidad de que el promedio
+muestral sea menor de 75?
+10. En la colonia Campestre, en Puebla, se sabe por experiencia que la desviación estándar de los ingresos de
+1 000 familias es de $1 500.00 al mes. ¿Qué tan grande
+debe ser la muestra que el Ayuntamiento debe seleccionar para estimar el ingreso medio mensual de las familias, si este debe ser, más o menos, de $500.00? Se desea que el estudio tenga un nivel de confianza de 95%.
+5. En Banmex se autorizaron 35% de las solicitudes de crédito hipotecario para la compra de nuevas casas, y para
+el efecto se seleccionó una muestra aleatoria de 400
+clientes.
+a) ¿Cuál es la probabilidad de que la proporción muestral
+de las solicitudes autorizadas sea mayor que 0.3?
+11. En Guadalajara se propone una ley que prohíbe fumar en
+edificios públicos (restaurantes, cantinas y teatros). Solo
+estará exenta la vivienda privada. El Ayuntamiento desea
+estimar la proporción de residentes que estarían de
+acuerdo con dicha ley. De inicio, se busca estimar el tamaño muestral adecuado para la consulta. Al encargado
+del estudio se le indica que el error no debe exceder de
+2% y el nivel de confianza esperado debe ser de 95%.
+b) ¿Cuál es la probabilidad de que la proporción muestral
+esté entre 0.32 y 0.38, inclusive?
+6. De acuerdo con las estadísticas, 20% de los tarjetahabientes de la compañía Hermanos Vázquez incrementaron sus compras en el mes de agosto, durante la venta
+promocional “Agosto al costo”. Se tomó una muestra
+aleatoria de 450 clientes.
+12. El ingeniero de control de calidad de una fábrica de pilas
+AAA, desea estimar la duración promedio del pedido que
+se enviará para exportación. Se sabe por estudios anteriores que la desviación estándar es de 100 horas, el ingeniero estima para el proceso una duración promedio aproximada de 620 horas del promedio real, con una confianza
+de 90%. ¿Cuál es el tamaño de muestra requerida?
+a) ¿Cuál es la probabilidad de que la proporción muestral
+de los tarjetahabientes de Hermanos Vázquez que incrementaron sus compras esté entre 0.24 y 0.26 en el
+mes de agosto?
+b) ¿Cuál es la probabilidad de que la proporción muestral
+de tarjetahabientes de Hermanos Vázquez haya incrementado sus compras en el mes de agosto sea menor
+o igual a 0.18?
+13. Un partido político en el estado de Tlaxcala desea conocer la proporción de votantes que están a favor de su
+partido en las elecciones del mes de julio para elegir gobernador, la encuesta que se piensa realizar tiene un
+98% de confianza de que la predicción sea correcta con
+una aproximación de 60.04 de la proporción real, ¿de
+qué tamaño debe ser la muestra?
+7. Se estima que, de una población de 5 000 clientes de la
+empresa Salinas y Rocha, 40% de ellos pagan al contado. Se tomó una muestra aleatoria de 500 clientes.
+a) ¿Cuál es la probabilidad de que la proporción muestral
+de clientes que pagan al contado sea mayor que 0.42?

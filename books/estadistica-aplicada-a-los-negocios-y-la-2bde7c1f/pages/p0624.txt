@@ -1,0 +1,97 @@
+Ejercicios del capítulo
+3. El índice de precios ideal de Fisher es la media geométrica del índice de Laspeyres y del
+índice de Paasche.
+Índice ideal de Fisher
+2(Índice de Laspeyres)(Índice de Paasche)
+(15-6)
+C. En el índice de valores se contemplan los precios y las cantidades del periodo base y del periodo actual.
+V  ©ptqt
+ 100
+(15-7)
+©p0q0
+III. El índice que se reporta con más frecuencia es el Índice de Precios al Consumidor (IPC).
+A. Se utiliza con frecuencia para mostrar la tasa de inflación en Estados Unidos.
+B. Lo elabora mensualmente el U.S. Bureau of Labor Statistics.
+C. El periodo base actual es 1982-1984.
+D. Se utiliza por el sistema de seguridad social, por lo que, cuando el IPC cambia, también lo hace
+el monto de las pensiones.
+Ejercicios del capítulo
+La siguiente información se obtuvo de los reportes anuales de Johnson & Johnson. La oficina matriz de
+la empresa se encuentra en New Brunswick, Nueva Jersey. Sus acciones comunes se cotizan en la
+Bolsa de Valores de Nueva York, con el símbolo JNJ.
+Ventas
+Ventas
+nacionales
+internacionales
+Ventas totales
+(en millones
+(en millones
+(en millones
+Empleados
+Año
+de dólares)
+de dólares)
+de dólares)
+(en miles)
+17 316
+11 856
+29 172
+100.9
+19 825
+12 492
+32 317
+101.8
+22 455
+13 843
+36 298
+108.3
+25 274
+16 588
+41 862
+110.6
+27 770
+19 578
+47 348
+109.9
+28 377
+22 137
+50 514
+115.6
+29 775
+23 549
+53 324
+122.2
+32 444
+28 651
+61 095
+119.2
+32 309
+31 438
+63 747
+118.7
+30 889
+31 008
+61 897
+115.5
+17. Consulte los datos de Johnson & Johnson. Utilice 2000 como periodo base y calcule un índice
+simple de las ventas nacionales de cada año desde 2000 hasta 2009. Interprete la tendencia de
+las ventas nacionales.
+18. Consulte los datos de Johnson & Johnson. Utilice el periodo 2000-2002 como periodo base y calcule un índice simple de las ventas nacionales de cada año de 2003 a 2009.
+19. Consulte los datos de Johnson & Johnson. Utilice 2000 como periodo base y calcule un índice
+simple de las ventas internacionales de cada año de 2001 a 2009. Interprete la tendencia de las
+ventas internacionales.
+20. Consulte los datos de Johnson & Johnson. Utilice el periodo 2000-2002 como periodo base y calcule un índice simple de las ventas internacionales de cada año de 2003 a 2009.
+21. Consulte los datos de Johnson & Johnson. Utilice 2000 como periodo base y calcule un índice
+simple del número de empleados de cada año de 2001 a 2009. Interprete la tendencia del número de empleados.
+22. Consulte los datos de Johnson & Johnson. Utilice el periodo 2000-2002 como periodo base y calcule un índice simple del número de empleados de cada año de 2003 a 2009.
+La siguiente información proviene de los reportes anuales de la General Electric Corporation (GE).
+Ingreso (en millones
+Empleados
+Año
+de dólares)
+(en miles)
+Ingreso (en millones
+Empleados
+Año
+de dólares)
+(en miles)

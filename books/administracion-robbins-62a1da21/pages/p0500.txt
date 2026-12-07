@@ -1,0 +1,66 @@
+Apéndice B 481
+• Enliste las cuatro técnicas para la localización de recursos.
+• Describa los diferentes tipos de presupuestos.
+•
+Diga qué hace una gráfica de Gantt y una gráfica de carga.
+• Describa cómo funciona el análisis PERT.
+• Entienda de qué manera calcular el umbral de
+rentabilidad.
+• Describa la manera en que los gerentes utilizan la
+programación lineal.
+Aplicaciones Wi-Fi y WiMAX. Registro de precios de petróleo. Pandemia de gripe aviar.
+Ataques químico-biológicos. Preocupaciones por la recesión y la inflación. Huracanes de
+categoría 4 o 5. Cambio de competencias. En la actualidad, los gerentes enfrentan los
+desafíos de la planeación en un entorno que es dinámico y complejo. Dos técnicas de
+planeación apropiadas para este tipo de entorno son la administración de proyectos y los
+escenarios. Ambas técnicas hacen énfasis en la flexibilidad, algo que es importante para que
+la planeación sea más efectiva y eficiente en este tipo de entorno organizacional.
+Administración de proyectos
+Diferentes tipos de organizaciones, desde fabricantes como Coleman y Boeing hasta firmas de diseño de software como SAS y Microsoft, llevan a cabo proyectos. Un proyecto es
+un conjunto de actividades que se llevan a cabo una sola vez y que tienen un tiempo de inicio y fin definido26. Los proyectos varían en tamaño y en tiempo, desde el túnel de tráfico
+“Big Dig” de Boston hasta las vacaciones formales de una hermandad. La administración
+de proyectos es la tarea de realizar las actividades de un proyecto en tiempo, con el presupuesto disponible, y de acuerdo con las especificaciones27.
+Cada vez más y más organizaciones utilizan la administración de proyectos debido a que
+el método encaja bien con la necesidad de flexibilidad y rapidez de respuesta para percibir las oportunidades del mercado. Con frecuencia, cuando las organizaciones emprenden
+proyectos que son únicos, tienen definición específica de tiempos, contienen tareas complejas interrelacionadas que requieren habilidades específicas, y son de naturaleza temporal,
+estos proyectos no encajan en los procedimientos estandarizados de planeación que guían
+a las demás rutinas de trabajo de la organización. En vez de eso, los gerentes pueden utilizar las técnicas de administración de proyectos para cumplir los objetivos de proyecto de
+manera efectiva y eficiente. ¿Qué involucra el proceso de administración de proyectos?
+El proceso de la administración de proyecto. En un proyecto típico, el trabajo lo realiza un
+equipo de proyecto cuyos miembros son asignados al proyecto desde sus respectivas áreas de
+trabajo y reportan a un gerente de proyecto. El gerente de proyecto coordina las actividades
+de proyecto con otros departamentos. Cuando el equipo de proyecto cumple sus objetivos, se
+deshace, y los miembros se mueven hacia otros proyectos en sus respectivas áreas de trabajo.
+En la figura B-13 aparecen las características esenciales del proceso de planeación de
+proyecto. El proceso comienza con la definición clara de sus objetivos. Este paso es necesario
+debido a que el gerente y los miembros del equipo necesitan saber qué esperar. Entonces,
+se deben identificar todas las actividades y recursos necesarios para el proyecto. ¿Qué materiales y trabajo se requieren para completar el proyecto? Esta etapa puede ser compleja y
+consumir mucho tiempo, en particular si el proyecto es único y los gerentes no cuentan con
+Figura B–13 Proceso de planeación de proyecto
+Determinación
+Determinación
+de requerimientos
+Estimación
+de tiempo para
+Identificación
+de actividades
+Comparación
+con objetivos.
+Definición
+de objetivos.
+Establecimiento
+de la fecha de
+realización del
+de secuencias.
+adicionales
+de recursos.
+las actividades.
+y recursos.
+proyecto.
+Fuente: Basado en R.S. Russell y B.W. Taylor III, Production and Operations Management (Upper Saddle River, NJ: Prentice-Hall, 1995), p. 287.
+proyecto
+Conjunto de actividades que se llevan a cabo una sola
+vez y que tienen un tiempo de inicio y fin definido.
+administración de proyecto
+Tarea de realizar las actividades de un proyecto en tiempo, con el
+presupuesto disponible, y de acuerdo con las especificaciones.

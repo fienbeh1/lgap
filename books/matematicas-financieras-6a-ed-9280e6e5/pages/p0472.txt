@@ -1,0 +1,47 @@
+27. El ingeniero Rodríguez invirtió $796 575 en la compra de 750 bonos de una
+compañía minera. El valor nominal es de $1000, se redime a la par y paga
+intereses del 14% anual los días 10 de marzo y 10 de septiembre. Si la tasa
+de rendimiento es del 12% capitalizable semestralmente, ¿cuándo tiempo
+falta para la redención de los títulos?
+28. La compañía Televisora del Anáhuac, S.A. emitió bonos con valor nominal de
+$500, los cuales se adquieren con un descuento (no tasa de descuento) del
+5.23% de su valor nominal, 5 años antes de su vencimiento. Si los bonos
+se redimen a la par y los intereses se pagan cada bimestre, encuentre la
+tasa de interés nominal, suponiendo un rendimiento del 15% capitalizable
+bimestralmente.
+29. Un inversionista le ha ofrecido a Jesús parte de sus bonos a $100 cada
+uno. Estos bonos pagarán dentro de un año un interés de $6.30 cada uno
+y estará aumentando en 2.5% anual de forma indefinida. ¿Qué tasa de
+rendimiento anual obtendría Jesús con esta inversión?
+30. ¿En cuánto se puede negociar hoy un bono que dentro de 3 meses empezará a pagar intereses de $75 cada mes, durante 3 años y, al final de este
+plazo, se recupera el valor nominal del bono, que es de $2000? La tasa de
+interés para el inversionista es del 13.5% anual capitalizable cada mes.
+10.3 Precio entre fechas de pago de cupones
+Todos los ejemplos y ejercicios de la sección anterior se resolvieron bajo el supuesto
+de que los bonos se negociaron exactamente el día del vencimiento de un cupón. Sin
+embargo, los bonos también se pueden negociar entre fechas de pago de cupones y, en
+este caso, se habrá acumulado cierta cantidad de interés devengado por el cupón. Por
+lo tanto, una parte del interés del cupón que está por vencerse pertenece al vendedor
+del bono y la otra pertenece al comprador. El interés que se ha ido devengando desde
+que se pagó el último cupón y hasta el momento en que se vende el bono pertenece al
+vendedor del mismo y se llama interés acumulado, el resto pertenece al comprador.
+Por ejemplo, suponga que los cupones de un bono se pagan los días 3 de cada mes y el
+bono se vende el día 20 de marzo. Por lo tanto, el interés acumulado en el período que
+va del 3 al 20 de marzo pertenece al vendedor del bono, y el resto, al comprador, tal
+como se muestra en el siguiente diagrama de tiempo.
+Interés acumulado
+Interés
+que pertenece
+que pertenece
+al vendedor
+al comprador
+3 de marzo
+Pago de cupón
+20 de marzo
+Se vende el bono
+3 de abril
+Pago de cupón
+Ejemplo 10.11
+Suponga que el interés del cupón que se pagará el 3 de abril es de $110. ¿Qué cantidad
+de este dinero le pertenece al vendedor del bono?
+Bonos y obligaciones

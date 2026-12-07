@@ -1,0 +1,25 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Elaborar e interpretar un
+diagrama de puntos.
+OA2 Crear e interpretar una
+gráfica de tallo y hojas.
+OA3 Identificar y calcular
+medidas de posición.
+OA4 Construir e interpretar
+diagramas de caja.
+OA5 Calcular y entender el
+coeficiente de sesgo.
+OA6 Trazar e interpretar un
+diagrama de dispersión.
+OA7 Construir e interpretar
+una tabla de contingencia.
+Descripción de datos:
+Presentación y análisis de datos
+Recientemente, McGivern Jewelers colocó un anuncio en el periódico
+local en el que informaba la forma, tamaño, precio y grado de corte de
+33 de los diamantes que tenía en su inventario. Elabore el diagrama
+de caja de la variable precio y comente el resultado (vea ejercicio 37,
+objetivo 4).

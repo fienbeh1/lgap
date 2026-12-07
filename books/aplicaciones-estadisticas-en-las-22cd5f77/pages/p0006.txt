@@ -1,0 +1,39 @@
+Módulo 1: Matemáticas y Sociedad Aplicaciones estadísticas en las Ciencias Sociales
+relación entre variables mediante las técnicas ya mencionadas: correlación de Pearson, regresión
+múltiple o correlación canónica. En la regresión múltiple se halla la relación entre una variable
+(la variable predicha o variable dependiente) y una o más variables (las variables predictoras o
+variables independientes). La regresión múltiple ofrece no sólo un índice numérico global de la
+relación, sino un estudio pormenorizado de la importancia de cada una de las variables
+predictoras. La cuestión práctica en el estudio de la relación entre variables consiste en poder
+realizar predicciones del valor de la variable predicha. Es decir, una vez establecido que existe
+una relación significativa y substantiva entre la variable predicha y las variables predictoras,
+basta con aplicar una fórmula con los valores de las variables predictoras para obtener un valor
+en la variable predicha sin necesidad de medirla de antemano.
+El problema de la estructura de los datos se estudia básicamente con una técnica
+estadística multivariada: el análisis de componentes principales. Esta técnica permite reducir un
+conjunto de variables relacionadas a un número de componentes (variables también)
+independientes entre sí. Con ello se consigue agrupar las variables originales en subconjuntos de
+variables que están relacionadas entre sí y no están relacionadas con las variables de los otros
+subconjuntos. Por ejemplo, en Psicología está técnica ha servido para constatar la existencia de
+distintos tipos de inteligencia: espacial, verbal, manual, etcétera.
+En el problema de la separación entre grupos se aplican dos tipos de técnicas. Con la
+primera se trata de establecer la existencia de grupos que no son evidentes a priori; para ello se
+utiliza el análisis de conglomerados. Con esta técnica no sólo es posible descubrir estos grupos,
+sino fijar de antemano el número de ellos. Con la segunda técnica, el análisis discriminante, se
+estudia la estructura de la diferencia entre los grupos; puede ocurrir que la diferencia entre los
+grupos se explique por subconjuntos de distintas variables. Y tal como ocurre en la regresión
+múltiple, también se puede utilizar para predecir la pertenencia a grupos.
+Bibliografía
+J. Amón: Estadística para Psicólogos: 1 Estadística Descriptiva. Pirámide, Madrid, 1980.
+J. Arnau: Técnicas de Análisis Avanzadas y Diseño de Investigación: Tendencias Actuales y
+Líneas Futuras de Desarrollo. En J. Arnau (editor): Métodos y Técnicas
+Avanzadas de Análisis de Datos en Ciencias del Comportamiento. EUB, Barcelona,
+1996.
+G. Glass, J. Stanley: Métodos Estadísticos aplicados a las Ciencias Sociales. Prentice Hall,
+Madrid, 1980.
+W. Hays: Statistics for the Social Sciences. Holt, Rinehart & Winston, London, 1973.
+D. Peña, J. Romo: Introducción a la Estadística para las Ciencias Sociales. McGraw-Hill,
+Madrid, 1997.
+A. Solanas et al.: La Enseñanza de la Estadística en las Ciencias del Comportamiento a Inicios
+del Siglo XXI. Metodología de las Ciencias del Comportamiento 4, no. 2 (2002), 157183.
+Curso Universitario Interdisciplinar “Sociedad, Ciencia, Tecnología y Matemáticas” 2003

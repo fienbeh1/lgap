@@ -1,0 +1,50 @@
+12.6 Tratamiento e inferencia sobre pares de medias
+Ejercicios
+11. Con la siguiente información muestral, compruebe la hipótesis de que las medias de tratamiento
+son iguales con un nivel de significancia de 0.05.
+Tratamiento 1
+Tratamiento 2
+Tratamiento 3
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión?
+c) Calcule SST, SSE y SS total.
+d) Elabore una tabla ANOVA.
+e) Declare su decisión respecto de la hipótesis nula.
+f) Si se rechaza H0, ¿puede concluir que el tratamiento 1 y el 2 difieren? Utilice el nivel de confianza de 95%.
+12. Con la siguiente información muestral, compruebe la hipótesis de que las medias de tratamiento
+son iguales con un nivel de significancia 0.05.
+Tratamiento 1
+Tratamiento 2
+Tratamiento 3
+a) Formule las hipótesis nula y alternativa.
+b) ¿Cuál es la regla de decisión?
+c) Calcule SST, SSE y SS total.
+d) Elabore una tabla ANOVA.
+e) Declare su decisión respecto de la hipótesis nula.
+f) Si rechaza H0, ¿puede concluir que el tratamiento 2 y el 3 difieren? Utilice el nivel de confianza de 95%.
+13. Una alumna en su último año en la carrera de contabilidad de la Midsouth State University tiene
+ofertas de trabajo de cuatro empresas de contabilidad pública. Para estudiar las ofertas a fondo,
+preguntó a una muestra de personas recién capacitadas cuántos meses trabajó cada una en la
+empresa antes de recibir un aumento salarial. La información muestral se corrió en Minitab con los
+siguientes resultados:
+Análisis de la varianza
+Fuente
+DF
+SS
+MS
+F
+P
+Factor
+32.33
+10.78
+2.36
+0.133
+Error
+45.67
+4.57
+Total
+78.00
+A un nivel de significancia de 0.05, ¿hay una diferencia entre los números medios de meses antes
+de que las empresas de contabilidad otorgaran un aumento a sus empleados?
+14. Un analista de la bolsa de valores desea determinar si hay una diferencia entre las tasas de rendimiento medias de tres tipos de acciones: de compañías de servicios, detallistas y bancarias.
+Obtuvo los siguientes resultados:

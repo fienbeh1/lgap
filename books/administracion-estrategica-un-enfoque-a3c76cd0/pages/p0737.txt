@@ -1,0 +1,76 @@
+C257
+Caso 18 General Motors: del nacimiento hasta la quiebra en 2009
+mos. Su meta era lograr economías de escala gracias a la
+integración y coordinación de sus actividades funcionales en el desarrollo de producto, ingeniería, manufactura
+y marketing en todo el mundo. De esta forma, pudo evitar la duplicidad de actividades entre divisiones y facilitó
+el aprendizaje y la transmisión de conocimientos acerca
+de los procesos ahorradores de costos e innovaciones de
+calidad entre divisiones y países.
+el precio, no invertirían dinero para mejorar los componentes que GM quería que produjeran y le venderían
+a Ford, Chrysler y empresas japonesas con operaciones
+en Estados Unidos. Como consecuencia, GM tuvo que
+replantear su agresiva estrategia.
+GM también extendió su programa de cadena de
+suministro a nivel global y comenzó a desarrollar cientos de alianzas con fabricantes extranjeros de partes
+para producir componentes que se podrían usar en sus
+automóviles armados alrededor del mundo. Por ejemplo,
+formó una joint venture con la empresa húngara para
+construir ejes y motores diesel a in de ensamblarlos en
+automóviles que se vendían bajo el nombre de Opel
+en Europa occidental. El siguiente desarrollo importante en el proceso de administración de la cadena de
+suministro sucedió en 2000, cuando GM, Ford y Chrysler anunciaron que formarían una organización llamada
+Covisint para coordinar su compra de componentes automotrices estandarizados por internet. Conocido como el
+mercado virtual más grande del mundo, Covisint daba a
+los grandes fabricantes de automóviles un poder considerable sobre los proveedores globales, que en esencia se
+vieron obligados a competir para obtener los negocios de
+los tres grandes. Sin embargo, al mismo tiempo, se tuvo
+la oportunidad de crear economías de escala al producir muchas clases de componentes. Durante este mismo
+periodo, los fabricantes japoneses de automóviles establecieron numerosas plantas dentro de Estados Unidos
+y también crearon redes de proveedores eicientes y de
+componentes de alta calidad, lo cual les permitió mantener su ventaja en productividad y calidad. Toyota, por
+ejemplo, fue el primero en lanzar un programa conjunto
+con sus proveedores para reducir de manera radical el
+número de pasos necesarios en la fabricación de componentes y autopartes; con lo que pudo reducir sus costos
+$2 600 millones.
+Dada su incapacidad para reducir de manera signiicativa su estructura de costos, promover la innovación
+se convirtió en un elemento clave de la estrategia de GM.
+Ésta consistió en mejorar el diseño e ingeniería de los
+vehículos para desarrollar nuevos modelos orientados
+a las necesidades del cliente en segmentos de mercado
+rentables, como el de SUV y camiones, y ofrecer accesorios complementarios de altos márgenes, como su servicio OnStar, para incrementar las utilidades obtenidas
+de cada venta. En la década de los noventa, la cooperación global se volvió vital para alcanzar estas metas
+debido a que los ingenieros de GM necesitaban compartir recursos y mejores prácticas para desarrollar a partir
+de las seis plataformas restantes de vehículos de GM una
+amplia gama de automóviles para las diferentes necesidades de los clientes.
+Para promover tal cooperación, GM cambió su estructura organizacional global y adoptó la estructura
+matricial global que se muestra en la igura 1. El eje vertical consiste en las cinco unidades de negocio principales de GM y las cuatro regiones del mundo en las que la
+empresa opera: Norteamérica; Europa; Asia-Pacíico y
+Latinoamérica, África y Medio-Oriente. La quinta unidad de negocios de GM es su división de servicios inancieros, responsable de inanciar la venta sus automóviles
+en todo el mundo. En el eje horizontal se encuentran las
+principales actividades de la cadena de valor requeridas
+para orquestar de manera eiciente su producción global:
+la administración de la cadena de suministro, desarrollo
+de productos, producción, marketing y servicios comerciales. Donde los ejes se encuentran, están los cientos
+de plantas e instalaciones de ingeniería que pertenecen a
+una división automotriz especíica de GM, como Cadillac, Buick, etcétera. Aunque cada división automotriz
+opera como entidad independiente, también está inserta
+en la organización de la cadena de valor global que GM
+necesitaba para competir contra sus rivales globales más
+eicientes.
+Cambios estructurales
+Además de los cambios en sus operaciones de cadena de
+suministro y producción, GM también alteró de manera
+radical su estructura corporativa. A partir de 1990 se dio
+cuenta de la necesidad de agilizar sus operaciones, descentralizar su toma de decisiones e integrar sus operaciones
+de manufactura y diseño. En 1992 consolidó sus nueve
+grupos de motores en cinco y combinó todas sus unidades
+de diseño y manufactura para eliminar redundancias.
+Por otra parte, cinco departamentos de diseño y tecnología en su Technical Center se combinaron en tres para
+acelerar el desarrollo de productos. GM creó un nuevo
+sistema de diseño de productos para proporcionar un
+solo punto de administración fuerte de un programa de
+vehículos y acelerar el proceso de desarrollo de los misGM también realizó grandes inversiones en TI para
+implementar su nueva estructura global y lograr la integración necesaria para administrar las transacciones tan
+complejas requeridas para operar las actividades globales de ensamblaje y de la cadena de valor mediante una
+estructura matricial. Con la ayuda de los servicios de
+consultoría y el software de IBM, GM armonizó todos

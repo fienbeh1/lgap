@@ -1,0 +1,91 @@
+CAPÍTULO 11 Producción y costos
+automóviles por semana, cada trabajador debe desempeñar diferentes tareas y el capital debe consistir en máquinas y herramientas para propósitos generales. Pero si
+produce 10 000 automóviles a la semana, cada trabajador se especializa y adquiere una alta eficiencia en un
+pequeño número de tareas y utiliza herramientas específicas para realizarlas.
+Curva de costo medio a largo plazo
+La figura 11.8 muestra como se obtiene una curva de
+costo medio a largo plazo, CMeLP. Esta curva está formada por segmentos de las cuatro curvas CTM a corto
+plazo. Para tasas de producción de hasta 10 camisas por
+día, el costo total medio en CTM1. es el menor. Para
+tasas de producción entre 10 y 18 camisas por día, el
+costo total medio a lo largo de la curva CTM2 es el más
+bajo. Para tasas de producción de entre 18 y 24 camisas
+por día, el costo total medio a lo largo de la curva CTM3.
+Es el más bajo, y para tasas de producción superiores a
+24 camisas por día, el costo total medio a lo largo de la
+curva CTM4 es el más bajo. En la figura 11.8, el segmento de cada una de las curvas de costo total medio a lo largo
+del cual el costo total medio es el más bajo está resaltado
+en color azul oscuro. Esta curva de color azul oscuro con
+forma de concha, compuesta por los cuatro segmentos
+de las curvas de costo total medio, es la curva CMeLP.
+Las deseconomías de escala son atributos de la tecnología de una empresa que conducen a un aumento del
+costo total medio conforme la producción aumenta.
+Cuando hay deseconomías de escala presentes, la curva
+CMeLP muestra una pendiente ascendente. En la figura
+11.8, Camisas Don Carlos experimenta deseconomías
+de escala a producciones mayores a 15 camisas por día.
+La principal causa de deseconomías de escala es la dificultad de administrar una empresa muy grande.
+Los rendimientos constantes a escala son atributos de
+la tecnología de una empresa que mantienen un costo
+total medio constante conforme aumenta la producción.
+Cuando se presentan rendimientos constantes a escala,
+la curva CMeLP es horizontal.
+Economías y deseconomías de escala
+Las economías de escala son atributos de la tecnología de
+una empresa que provocan una disminución en el costo
+total medio a medida que la producción aumenta. Cuando
+hay economías de escala presentes, la curva CMeLP describe una pendiente descendente. En la figura 11.8,
+Camisas Don Carlos experimenta economías de escala
+en las producciones superiores a 15 camisas por día.
+Economías de escala en Camisas Don Carlos Surgen
+economías y deseconomías de escala de la función de
+producción de la empresa en Camisas Don Carlos, mostrada en la tabla 11.3. Con 1 máquina y 1 trabajador,
+la empresa produce 4 camisas por día. Con 2 máquinas
+y 2 trabajadores, el costo total se duplica, pero la producción aumenta a más del doble, a 15 camisas por día.
+Camisas Don Carlos experimenta economías de escala
+y su costo medio disminuye. Pero si luego Camisas
+La principal causa de las economías de escala es la
+mayor especialización tanto del trabajo como del
+capital. Por ejemplo, si General Motors produce 100
+FIGURA 11.8
+Curva de costo medio a largo plazo
+Costo medio (dólares por camisa)
+La curva de costo promedio a
+largo plazo indica el costo total
+medio más bajo posible cuando
+tanto el trabajo como el capital
+cambian. Las flechas verdes
+señalan el rango de producción
+en el que cada planta logra
+el costo total medio más bajo
+posible. Dentro de cada rango,
+para cambiar la cantidad producida, la empresa cambia la cantidad de trabajo que emplea.
+Economías de escala
+Deseconomías de escala
+La planta de menor costo es 1
+La planta de menor costo es 2
+La planta de menor costo es 3
+La planta de menor costo es 4
+12.00
+10.00
+CTM1
+CTM2
+CTM3
+CTM4
+8.00
+A lo largo de la curva
+CMeLP, surgen economías de
+escala si el costo medio disminuye a medida que la producción
+aumenta, y surgen deseconomías de escala si el costo medio
+sube conforme la producción
+aumenta. La escala eficiente
+mínima es la cantidad de producción a la que el costo medio
+alcanza su nivel más bajo, es
+decir, 15 camisas por día.
+Curva CMeLP
+Escala
+eficiente
+mínima
+6.00
+Producción (camisas por día)
+animación

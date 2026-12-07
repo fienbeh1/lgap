@@ -1,0 +1,114 @@
+(1 600 000)
+0.098
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+−
+A
+P i
+=
+−
++
+=
+n
+i
+(1
+)
+0.098
+−
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+$15 228.93
+b) Cantidad total pagada por la casa 
++
+=
+(15 228.93)(240)
+200 000
+$3 854 943.20
+c) Interés total cobrado 
+−
+=
+3 854 943.20
+1 800 000
+$2 054 943.20
+d) Tabla de amortización para los primeros 8 meses.
+Mes
+Amortización ($)
+Intereses ($)
+Abono ($)
+Saldo insoluto ($)
+1 600 000.00
+2162.27
+13 066.66
+15 228.93
+1 597 837.73
+2179.93
+13 049.00
+15 228.93
+1 595 657.80
+2197.73
+13 031.20
+15 228.93
+1 593 460.07
+2215.68
+13 013.25
+15 228.93
+1 591 244.39
+2233.77
+12 995.16
+15 228.93
+1 589 010.62
+2252.01
+12 976.92
+15 228.93
+1 586 758.61
+2270.40
+12 958.53
+15 228.93
+1 584 488.21
+2288.95
+12 939.98
+15 228.93
+1 582 199.26
+Observe que la mayor parte del pago mensual se destina al pago de intereses; en
+cambio, la amortización al capital es muy pequeña. En una deuda que se amortiza a
+largo plazo ocurre que, durante algunos años, la mayor parte del abono es para pagar los
+intereses del saldo insoluto. Se observa que al cabo de 8 meses se ha pagado un total de
+(15 228.93) (8)  $121 831.44 y solamente se han amortizado $17 800.74 en ese tiempo. ■
+Un problema muy común que se presenta en la amortización de una deuda es conocer
+de qué manera se distribuye un determinado abono o cuota sin necesidad de elaborar
+la tabla de amortización. Es decir, se desea saber cuánto de uno o más de los abonos
+realizados se destina a la disminución del saldo insoluto de la deuda y cuánto se destina
+para pagar el interés del saldo insoluto. El ejemplo 8.11 muestra esta situación.
+Ejemplo 8.11
+Utilizando el ejemplo 8.10, haga la distribución de los abonos número 7 y 120.
+Asimismo, calcule el saldo insoluto que se tiene una vez efectuado dicho abono.
+Solución
+Los intereses que se deben pagar al efectuar el abono número 7 se calculan utilizando
+el saldo insoluto que se tiene al final del mes 6, después de realizado el abono número 6.
+Este saldo insoluto ya se conoce, a partir de la tabla de amortización. Por lo tanto, el
+interés correspondiente al abono número 7 es:
+⎠
+⎟⎟
+=
+I
+(1 586 758.61)
+0.098
+(1)
+$12 958.53
+⎛
+⎞
+⎝
+⎜⎜
+=
+Matemáticas financieras

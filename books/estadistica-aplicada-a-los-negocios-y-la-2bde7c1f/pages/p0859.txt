@@ -1,0 +1,241 @@
+b) La producción es mayor en el tercer trimestre, pues es 77.5%
+Yˆ  22.2939
+d)
+En 2009,
+e)
+El número de empleados disminuyó a una tasa de 2 983 por
+año.
+23.
+a)
+Log
+b)
+Log
+calculado por 0.790231  0.113669(0), el
+antilogaritmo es 6.169.
+Log
+calculado por 0.790231  0.113669(9), el
+antilogaritmo es 65.051.
+c)
+29.92, que es el antilogaritmo de 0.113669 menos 1.
+d)
+Log
+antilogaritmo es 142.65.
+25.
+a)
+superior a la del trimestre promedio. El segundo trimestre
+también está arriba del promedio, el primero y el cuarto
+trimestres están muy abajo del promedio, con el primer
+trimestre en casi 50% de un trimestre típico.
+31.
+a) Los índices estacionales de un juego en paquete son los
+Yˆ  0.790231,
+Yˆ  0.790231  .113669t
+siguientes. Recuerde que el periodo 1 en realidad es julio, ya
+que los datos inician ese mes.
+Yˆ  1.813252,
+Periodo
+Índice
+Periodo
+Índice
+Yˆ  2.154258,
+0.19792
+0.26874
+0.25663
+0.63189
+0.87840
+1.67943
+2.10481
+2.73547
+0.77747
+1.67903
+0.18388
+0.60633
+Precio de Oracle
+Precio
+Observe que el 4o. periodo (octubre) y el 10o. periodo (abril) son
+más del doble que el promedio.
+b)
+Los índices estacionales del juego sin paquete son:
+Periodo
+Índice
+Periodo
+Índice
+Año
+1.73270
+0.23673
+1.53389
+0.69732
+0.94145
+1.00695
+1.29183
+1.13226
+0.66928
+0.98282
+0.52991
+1.24486
+ 1.35  1.20 t
+Yˆ
+b)
+Las ecuaciones son
+y/o
+log
+La ecuación utilizando el logaritmo
+parece mejor porque R2 es mayor.
+c) log
+, el antilogaritmo es
+1.4355.
+log
+, el antilogaritmo es
+1.8767.
+d) log
+, el antilogaritmo es
+7.0463. ¡Razonable si el precio se eleva a nivel histórico!
+e) La tasa anual de incremento es 9.91%, calculado por el
+ 0.221  0.0945t.
+Yˆ
+ 0.221  0.0945(4)  0.157
+Yˆ
+Estos índices son más constantes. Observe los valores muy
+bajos en los periodos 6o. (diciembre) y 7o. (enero).
+c)
+Los índices estacionales del juego total son:
+ 0.221  0.0945(9)  0.6295
+Yˆ
+Periodo
+Índice
+Periodo
+Índice
+ 0.221  0.0945(23)  1.9525
+Yˆ
+0.63371
+0.25908
+0.61870
+0.65069
+0.89655
+1.49028
+1.86415
+2.28041
+0.74353
+1.48235
+0.29180
+0.78876
+antilogaritmo de 0.0945 menos 1.
+27.
+a) Julio 87.5; agosto 92.9; septiembre 99.3; octubre 109.1
+b)
+Mes
+Total
+Media
+Corregida
+Jul
+348.9
+87.225
+86.777
+Ago
+368.1
+92.025
+91.552
+Sep.
+395.0
+98.750
+98.242
+Oct.
+420.4
+105.100
+104.560
+Nov
+496.2
+124.050
+123.412
+Dic
+572.3
+143.075
+142.340
+Ene
+333.5
+83.375
+82.946
+Feb
+297.5
+74.375
+73.993
+Mar
+347.3
+86.825
+86.379
+Abr
+481.3
+120.325
+119.707
+May
+396.2
+99.050
+98.541
+Jun
+368.1
+92.025
+91.552
+Estos índices muestran tanto los picos en octubre (4o. periodo)
+y abril (10o. periodo) como los valles en diciembre (6o. periodo)
+y enero (7o. periodo).
+d)
+El juego en paquete es relativamente más alto en abril. El juego
+que no está en paquete es relativamente alto en julio. Como
+70% del juego total proviene del juego en paquete, el juego
+total es muy similar al juego en paquete.
+33.
+Índice estacional por trimestre
+Componente
+Índice
+Trimestre promedio del IE
+estacional
+1 206.200
+1.1962
+1.2053
+1.0135
+1.0212
+0.6253
+0.6301
+1.1371
+1.1457
+Corrección  1 200/1 206.2  0.99486
+c) Abril, noviembre y diciembre son periodos de ventas altas, en
+tanto que las ventas de febrero son las más bajas.
+Nota: La solución de los ejercicios 29 a 33 puede variar debido al
+redondeo y al paquete de software empleado.
+29.
+a)
+Yˆ  43.611  7.21153t
+La ecuación de regresión es:
+Periodo
+Visitantes
+Índice
+Predicción
+Índice estacional por trimestre
+252.86
+1.2053
+304.77
+260.07
+1.0212
+265.58
+267.29
+0.6301
+168.42
+274.50
+1.1457
+314.50
+Componente
+Índice
+Trimestre promedio del IE
+estacional
+0.5014
+0.5027
+1.0909
+1.0936
+1.7709
+1.7753
+0.6354
+0.6370
+En 2010 hubo 928 visitantes. Un aumento de 10% en 2011 significa
+que habrá 1 021 visitantes. Las estimaciones trimestrales son
+1 021/4  255.25 visitantes por trimestre.

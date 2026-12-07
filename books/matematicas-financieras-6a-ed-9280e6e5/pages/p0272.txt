@@ -1,0 +1,65 @@
+negocio vendiéndolas o bien invertir el dinero, durante un año, en un fondo de inversión que paga un interés del 4.4% anual capitalizable cada mes. Si la inflación para
+los próximos 12 meses se estima en 9% anual, ¿cuántas sillas podrá comprar en este
+momento y cuántas al cabo de un año?
+Solución
+Si utiliza el dinero en comprar las sillas, usted puede comprar:
+11 660
+22 sillas
+Si se invierte el dinero, el monto al cabo de un año será:
+⎠
+⎟⎟
+=
+F
+11 660 1
+0.044
+$12 183.51
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+En ese mismo año, las sillas subirán de precio en un porcentaje igual a la inflación;
+por lo tanto, el precio de cada silla al cabo de un año será:
+Precio =
++
+=
+530(1
+0.09)
+$577.70
+El número de sillas que se podrán comprar dentro de un año será:
+12 183.51
+577.70
+21 sillas
+Como se puede observar, el interés ganado no alcanza para cubrir el incremento
+en el precio que genera la inflación y, por lo tanto, no mantiene el poder de compra del
+dinero invertido.
+■
+Ejemplo 6.49
+Con respecto al ejemplo anterior, ¿qué porcentaje del poder adquisitivo se perdió?
+Solución
+Para calcular el porcentaje de pérdida en el poder adquisitivo, o poder de compra, del
+dinero, se razona de la siguiente forma:
+Una silla se podía comprar con $530 hace un año y, actualmente, se compra con
+$577.70. Entonces, actualmente con $530 sólo se podrá comprar una fracción de silla;
+específicamente, se podrá comprar
+577.70
+0.91743 de silla 91.743% de una silla
+Así, los $530 perdieron el
+−
+=
+91.743
+8.257% de su poder adquisitivo en un
+año.
+■
+El valor del dinero (poder
+adquisitivo) es inversamente
+proporcional al índice
+nacional de precios al
+consumidor.
+Lo mencionado antes para el caso de las inversiones es válido aplicarlo a los salarios.
+En una economía inflacionaria, el asalariado que no recibe aumentos de sueldo, o bien
+recibe un aumento en un porcentaje de su salario inferior a la tasa de inflación, se está
+empobreciendo, ya que el poder de compra de su salario se reduce en forma tal que
+termina por ser insuficiente para mantener el nivel de vida acostumbrado. Por ejemplo, el 1 de enero del 2000 el salario mínimo general promedio en México se estableció
+Interés compuesto e inflación

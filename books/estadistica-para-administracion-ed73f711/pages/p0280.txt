@@ -1,0 +1,51 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+Una candidata a diputada federal desea determinar el ingreso medio de los miembros de los consejeros ciudadanos. El error al estimar la media es menor que $100 con un nivel de confianza de
+92%. La candidata encontró un informe en el INEGI, que estima una desviación estándar en
+$1 000. ¿Determine el tamaño de la muestra?
+EJEMPLO 17
+Datos
+1 2 a 5 0.92
+e 5 6100 pesos
+s 5 $1 000
+Solución
+n
+Z
+E
+≅
+s 5
+(1.751) (1000)
+3 066 001
+10 000
+306.6
+Se requiere una muestra de 307 salarios de los consejeros ciudadanos.
+En el último proceso de empaque en una fábrica de pilas AAA, la máquina coloca 60 paquetes de
+pilas en cada caja para su envío por mensajería. El ingeniero de control decide seleccionar algunas
+cajas para conocer su peso. Como resultado de lo anterior se encontró que el peso promedio de las
+cajas es de 20.5 kilogramos y desviación estándar de 0.5 kilogramos. ¿De qué tamaño tiene que ser
+la muestra para tener un 95% de certeza de que la media muestral no difiera de la media poblacional? ¿Será en más de 0.2 kilogramos?
+EJEMPLO 18
+Datos
+1 2 a 5 0.95
+Z 5 1.96
+e 5 60.20 kilogramos
+S 5 0.5 kilogramos
+X 5 20.5 kilogramos
+Solución
+n
+Z
+s 5
+(1.96) (0.5)
+0.20
+0.9604
+0.04
+E
+Se requiere una muestra de 24 cajas de pilas AAA.
+Se desea estimar la media de la población con aproximación de ±$5 del valor real, considerando
+95% de confianza en la estimación correcta de la media real y con base en los estudios efectuados
+el año pasado por empresas del mismo ramo, se estima la desviación estándar en $21. De qué tamaño debe de ser la muestra si se sabe que el tamaño de la población es de 10 000.
+EJEMPLO 19
+Datos
+1 2 a 5 0.95
+Z 5 1.96
+sx 5 $21
+e2 5 6$5

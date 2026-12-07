@@ -1,0 +1,68 @@
+4.5 Sesgo
+consiste en la diferencia entre cada valor y la media en unidades de desviación estándar. Si la
+diferencia es positiva, el valor particular es más grande que la media; si la variación es negativa, la cantidad estandarizada es menor que la media. Cuando eleva al cubo estos valores,
+conserva la información relativa a la diferencia. Recuerde que en la fórmula de la desviación
+estándar [vea fórmula (3-11)], se elevó al cuadrado la diferencia entre cada valor y la media de
+tal manera que, como resultado, todos los valores eran no negativos.
+Si el conjunto de valores de datos que se estudia es simétrico, al elevar al cubo los valores estandarizados y sumar todos los valores, el resultado se aproximaría a cero. Si hay varios
+valores grandes, claramente separados unos de otros, la suma de las diferencias al cubo
+sería un valor positivo grande. Valores mucho menores dan como resultado una suma al
+cubo negativa.
+Un ejemplo ilustrará la idea de sesgo.
+Ejemplo
+En seguida aparecen las utilidades por acción que obtuvo una muestra de 15 compañías de
+software durante el año 2010. Las utilidades por acción se encuentran ordenadas de menor a
+mayor.
+$0.09
+$0.13
+$0.41
+$0.51
+$ 1.12
+$ 1.20
+$ 1.49
+$3.18
+3.50
+6.36
+7.83
+8.92
+10.13
+12.99
+16.40
+Calcule la media, la mediana y la desviación estándar. Determine el coeficiente de sesgo utilizando los métodos de Pearson y de software. ¿Qué concluye respecto de la forma de la distribución?
+Solución
+Éstos son los datos de la muestra, así que aplique la fórmula (3-2) para determinar la media:
+X  ©X
+n  $74.26
+ $4.95
+La mediana es el valor intermedio de un conjunto de datos, ordenados de menor a mayor. En
+este caso, el valor medio es $3.18, así la mediana de las utilidades por acción es $3.18.
+Emplee la fórmula (3-11) de la página 84 para calcular la desviación estándar de la muestra:
+n  1
+ C
+s  C
+($0.09  $4.95)2  . . .  ($16.40  $4.95)2
+©(X  X)2
+15  1
+ $5.22
+El coeficiente de sesgo de Pearson es de 1.017, calculado de la siguiente manera:
+sk
+3(X
+Mediana)
+3($4.95
+$3.18)
+$5.22
+1.017
+s
+Esto indica que existe un sesgo positivo moderado en los datos de las utilidades por acción.
+Cuando se utiliza el método del software resulta un valor similar, aunque no exactamente
+el mismo. Los detalles de los cálculos aparecen en la tabla 4-2. Para comenzar, determine la
+diferencia entre las utilidades por acción, así como la media, y divida el resultado entre la desviación estándar. Recuerde que a esto se llama estandarización. Luego, eleve al cubo, es decir,
+eleve a la tercera potencia el resultado del primer paso. Por último, sume los valores elevados
+al cubo. Los detalles en el caso de la primera compañía, es decir, en la compañía con utilidades de $0.09 por acción, son:
+a X  X
+s
+b
+ a0.09  4.95
+5.22
+b
+ (0.9310)3  0.8070

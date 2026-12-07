@@ -1,0 +1,51 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Ejercicios
+13. En junio, una inversionista compró 300 acciones de Oracle (una compañía de tecnología de la
+información) a $20 cada una. En agosto compró 400 acciones más a $25. En noviembre compró
+otras 400 acciones, pero el precio bajó a $23 cada título. ¿Cuál es el precio promedio ponderado
+de cada acción?
+14. Bookstall, Inc., es una librería especializada que se dedica a la venta de libros usados por internet.
+Los libros de pasta blanda cuestan $1.00 cada uno y los de pasta dura, $3.50 cada uno. De los 50
+libros que se vendieron el pasado martes por la mañana, 40 eran de pasta blanda y el resto de
+pasta dura. ¿Cuál fue el precio promedio ponderado de un libro?
+15. Loris Healthcare System tiene 200 empleados en su personal de enfermería. Cincuenta son auxiliares de enfermería; 50 enfermeras practicantes, y 100 son enfermeras tituladas. Las auxiliares de
+enfermería ganan $8 la hora; las enfermeras practicantes $15 y las tituladas $24 la hora. ¿Cuál es
+el salario promedio ponderado por hora?
+16. Andrews and Associates se especializa en leyes empresariales. Cobran $100 la hora de investigación de un caso; $75 la hora de asesoría y $200 la hora de redacción de un expediente. La semana pasada uno de los socios dedicó 10 horas a dar asesoría a una clienta, 10 horas a investigar el
+caso y 20 horas a la redacción del expediente. ¿Cuál fue el monto medio ponderado por hora de
+honorarios por servicios legales?
+3.6 Mediana
+Ya se ha insistido en que si los datos contienen uno o dos valores muy grandes o muy pequeños, la media aritmética no resulta representativa. Es posible describir el centro de dichos
+datos a partir de una medida de ubicación denominada mediana.
+Para ilustrar la necesidad de una medida de ubicación diferente de la media aritmética,
+suponga que busca un condominio en Palm Aire. Su agente de bienes raíces le dice que el
+precio típico de las unidades disponibles en este momento es de $110 000. ¿Aún insiste en
+seguir buscando? Si usted se ha fijado un presupuesto máximo de $75 000, podría pensar que
+los condominios se encuentran fuera de su presupuesto. Sin embargo, la verificación de los
+precios de las unidades individuales podría hacerle cambiar de parecer. Los costos son de
+$60 000, $65 000, $70 000, $80 000 y de $275 000 en el caso de un lujoso penthouse. El
+importe promedio aritmético es de $110 000, como le informó el agente de bienes raíces, pero
+un precio ($275 000) eleva la media aritmética y lo convierte en un promedio no representativo. Parece que un precio de poco más o menos $70 000 es un promedio más típico o representativo, y así es. En casos como éste, la mediana proporciona una medida de ubicación más
+válida.
+OA4 Determinar la
+mediana.
+MEDIANA Punto medio de los valores una vez que se han ordenado de menor a mayor o de
+mayor a menor.
+El precio mediano de las unidades disponibles es de $70 000. Para determinarlo, ordene
+los precios de menor ($60 000) a mayor ($275 000) y seleccione el valor medio ($70 000). En
+el caso de la mediana los datos deben ser por lo menos de un nivel ordinal de medición.
+Precios ordenados
+Precios ordenados
+de menor a mayor
+de mayor a menor
+$ 60 000
+$275 000
+65 000
+80 000
+70 000
+← Mediana →
+70 000
+80 000
+65 000
+275 000
+60 000

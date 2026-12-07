@@ -1,0 +1,48 @@
+Capítulo 3 Probabilidad
+1. El jefe del Departamento del Servicio de Limpieza de un municipio del Estado de México,
+asignará 10 choferes con sus respectivos camiones a 10 colonias (un chofer por colonia y viceversa). ¿De cuántas formas distintas pueden asignarse 10 choferes a las 10 colonias?
+EJEMPLOS
+r 5 10
+n 5 10
+n Pr 5 n!
+10P10 5 10!
+10P10 5 3 628 800
+Utilizando la función de factorial de Excel:
+5FACT(número)
+5FACT(10) el resultado es 3 628 800
+2. Un psicólogo compró un rompecabezas que consta de cinco piezas para utilizarlo en la terapia de
+niños de dos años. Estas piezas se pueden ensamblar poniéndolas en cualquier orden. El psicólogo considera que es importante estudiar el tiempo de cada uno de los ensamblajes resultantes, al tomar las piezas en distinto orden. ¿Cuántas mediciones tiene que realizar el psicólogo?
+r 5 5
+n 5 5
+n Pr 5 n!
+5P5 5 5!
+5P5 5 120
+En Excel 5FACT(5), el resultado es 120.
+c) Cuando n , r. Este caso no existe.
+Combinaciones
+La combinación es el número de arreglos de n objetos tomados r a la vez. En este arreglo, el orden
+de los objetos no se considera.
+!
+!(
+)!
+C
+n
+r n
+r
+r
+n 5
+De la expresión anterior se tiene r! permutaciones para cada combinación de n objetos tomados r a la vez. Entonces se tienen r! veces más permutaciones que combinaciones.
+1. En el año 2016 se aplicó una encuesta en el estado de Morelos con el objetivo de analizar las
+preferencias electorales de la ciudadanía. El estado tiene 33 municipios, lo cual hace imposible
+estudiarlos a todos, por lo que se seleccionó una muestra de cuatro municipios, que se presentan en la siguiente tabla:
+EJEMPLOS
+Numeral
+Municipios del estado de Morelos
+a
+Cuernavaca
+b
+Jonacatepec
+c
+Puente de Ixtla
+d
+Temixco

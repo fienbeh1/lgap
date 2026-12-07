@@ -1,0 +1,96 @@
+PARTE 5 | CREACIÓN DE VALOR
+TABLA 15.3 Estado del flujo de efectivo proyectado a cinco años (en miles)
+Año 0
+Año 1
+Año 2
+Año 3
+Año 4
+Año 5
+1. Ingresos de ventas
+$ 0
+$11 889
+$15 381
+$19 654
+$28 253
+$32 491
+2. Costo de los bienes vendidos
+3 981
+5 150
+6 581
+9 461
+10 880
+3. Margen bruto
+7 908
+10 231
+13 073
+18 792
+21 611
+4. Costos de desarrollo
+–3 500
+5. Costos de marketing
+8 000
+6 460
+8 255
+11 866
+13 646
+6. Asignación de costos fijos
+1 189
+1 538
+1 965
+2 825
+3 249
+7. Contribución bruta
+–3 500
+–1 281
+2 233
+2 853
+4 101
+4 716
+8. Contribución complementaria
+9. Contribución neta
+–3 500
+–1 281
+2 233
+2 853
+4 101
+4 716
+10. Contribución descontada (15%)
+–3 500
+–1 113
+1 691
+1 877
+2 343
+2 346
+11. Flujo de efectivo acumulado descontado
+–3 500
+–4 613
+–2 922
+–1 045
+1 298
+3 644
+recuperación es de aproximadamente tres años y medio. Los directivos tendrán que decidir si se arriesgan a una pérdida
+máxima de la inversión de $4.6 millones y a un periodo de recuperación de la inversión de tres años y medio. Como parte
+de su análisis financiero, las empresas pueden llevar a cabo un análisis de punto de equilibrio o un análisis de riesgos.
+Administración del proceso de desarrollo:
+del desarrollo a la comercialización
+Hasta ahora, el producto sólo ha existido como una descripción verbal, un boceto o un prototipo. El siguiente paso constituye
+un salto en la inversión que empequeñecen los costos en que se ha incurrido hasta ese punto. La empresa determinará si la idea
+de producto se puede traducir en un producto factible desde el punto de vista técnico y comercial. De no ser así, el costo acumulado del proyecto se perderá, excepto por lo que se refiere a cualquier información útil que se haya obtenido en el proceso.
+La tarea de traducir los requerimientos de los clientes meta en un prototipo funcional consiste en un conjunto de métodos conocidos como despliegue de funciones de calidad. Esta metodología toma la lista de atributos deseados por el
+consumidor que se generó mediante la investigación de mercado y la convierte en una lista de atributos de ingeniería
+que los ingenieros de la empresa puedan utilizar. Por ejemplo, los usuarios de un camión propuesto podrían desear una
+capacidad de aceleración determinada. Los ingenieros pueden convertir este atributo en la potencia necesaria y en otros
+equivalentes de ingeniería. Una de las principales contribuciones del despliegue de funciones de calidad es que mejora
+la comunicación entre los especialistas de marketing, los ingenieros y el personal de producción.92
+PROTOTIPOS FÍSICOS La meta del departamento de investigación y desarrollo consiste en encontrar el prototipo
+que reúna los atributos clave de la descripción del concepto de producto, que tenga un desempeño seguro en
+condiciones de uso normales y que pueda fabricarse sin rebasar los costos de producción establecidos. La sofisticada
+tecnología de realidad virtual y la web permiten hoy en día que el desarrollo del prototipo sea más rápido y que los
+procesos de desarrollo sean más flexibles.
+El departamento de investigación y desarrollo también debe determinar cómo reaccionarán los consumidores ante diferentes colores, tamaños y pesos. En el caso de un enjuague bucal, históricamente el color amarillo es un indicador de “antiséptico” (Listerine), el color rojo da sensación de “frescura” (Lavoris) y los colores verde o azul generan una percepción de
+“modernidad” (Scope). Los especialistas en marketing deben proporcionar al personal de investigación y desarrollo información sobre los atributos que buscan los consumidores y sobre la forma en que determinan si están presentes en el producto.
+Las empresas prueban los prototipos de productos de manera rigurosa a nivel interno. Vibram, que fabrica su propia
+línea FiveFingers y suelas para todo tipo de calzado —para patineta, ciclismo, escalado de rocas y pesca con mosca—
+utiliza un equipo de evaluadores de productos. La empresa somete sus artículos a las condiciones más extremas y realiza pruebas directamente en campo aplicando una serie de procedimientos:93
+Si nuestros químicos crean un nuevo compuesto para aplicarlo en carreras de atletismo, primero realizamos
+una batería de pruebas de laboratorio para entender las propiedades físicas del compuesto. Después, llevamos

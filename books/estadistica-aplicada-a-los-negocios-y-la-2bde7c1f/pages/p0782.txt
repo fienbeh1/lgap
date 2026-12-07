@@ -1,0 +1,56 @@
+20.3 Un caso que supone la toma de decisiones en condiciones de incertidumbre
+donde:
+EMV(Ai) se refiere al valor monetario esperado de la alternativa de decisión i. Puede haber
+muchas decisiones posibles. Se asigna 1 a la primera decisión, 2 a la segunda,
+etc. La letra minúscula i representa todo el conjunto de decisiones.
+P(Sj)
+se refiere a la probabilidad de los estados de la naturaleza. Puede haber un
+número ilimitado, entonces se asigna j a este resultado posible.
+V(Ai, Sj) se refiere al valor de los pagos. Observe que cada pago es el resultado de una
+combinación de una alternativa de decisión y un estado de la naturaleza.
+EMV (A1), el valor monetario esperado de la alternativa de decisión de comprar acciones de
+Kayser Electronics, se calcula mediante:
+EMV(A1)
+[P(S1)
+V(A1, S1)]
+[P(S2)
+V(A1, S2)]
+.60($2 400)
+.40($1 000)
+$1 840
+Comprar estas acciones es sólo una opción posible. Los pagos esperados de los sucesos de comprar acciones de Kayser Chemicals, Rim Homes y Texas Electronics aparecen en
+la tabla 20-3.
+TABLA 20-3 Pagos esperados de tres acciones
+Pago
+Compra
+esperado
+Kayser Chemicals
+$1 840
+Rim Homes
+1 760
+Texas Electronics
+1 600
+Un análisis de los pagos esperados de la tabla 20-3 indica que comprar acciones de
+Kayser producirá la ganancia máxima esperada. Este resultado se basa en 1) el valor futuro
+estimado de las acciones por parte del inversionista y en 2) la experiencia histórica acerca del
+alza y la baja de los precios accionarios. Cabe destacar que, aunque comprar acciones de
+Kayser Chemicals representa la mejor acción con el criterio del valor esperado, el inversionista aún puede decidir comprar acciones de Texas Electronics a fin de minimizar el riesgo de
+perder parte de su inversión de $1 100.
+Autoevaluación 20-1
+Verifique la conclusión de la tabla 20-3, que el pago esperado del suceso de comprar acciones de
+Rim Homes es $1 760.
+Ejercicios
+1.
+Se obtuvo la siguiente tabla de pagos. Sea P (S1)  0.30, P (S2)  0.50 y P (S3)  0.20. Calcule el
+valor monetario esperado de cada alternativa. ¿Qué decisión recomendaría?
+Estado de la naturaleza
+Alternativa
+S1
+S2
+S3
+A1
+$50
+$70
+$100
+A2
+A3

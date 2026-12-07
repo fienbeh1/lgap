@@ -1,0 +1,48 @@
+Eventos y sus probabilidades
+P A
+B
+x
+(
+)
+0.49
+Sucesos mutuamente no excluyentes
+Sean los sucesos A y B mutuamente no excluyentes. Al unir el suceso A y B se forma un nuevo
+suceso A o B que contendrá todos los puntos muestrales que pertenecen a A y a B (se representa
+A x B). Al realizar la unión de los dos sucesos habrá una intersección entre estos, por lo que se
+forma el nuevo suceso A y B.
+En el cálculo de la probabilidad de suceso A x B cuando los sucesos son mutuamente no excluyentes, se obtiene la probabilidad del suceso A y B, pero se incluyen en dos ocasiones los elementos en común; una en la P(A) y otra en la P(B). Por esta situación, la probabilidad de la intersección P(A y B) debe restarse a las probabilidades de P(A) y P(B).
+La probabilidad de suceso mutuamente no excluyente A x B es:
+P(A x B) 5 P(A) 1 P(B) 2 P(A y B)
+En caso de que sean tres sucesos, A, B y C, la probabilidad del suceso A x B x C es:
+P(A x B x C) 5 P(A) 1 P(B) 1 P(C) 2 P(A y B) 2 P(A y C) 2 P(B y C) 1 P(A y B y C)
+Con el caso de la suscripción al periódico El Día, y con la regla de adición, calcule la probabilidad
+de que al seleccionar una persona, esta haya realizado su suscripción pagando con tarjeta de débito o suscripción en módulo.
+EJEMPLO 5
+Sucesos:
+A: suscripción en módulos.
+B: forma de suscripción con tarjeta de débito.
+P(A x B) 5 P(A) 1 P(B) 2 P(A y B)
+P A
+B
+x
+(
+)
+P A
+B
+x
+(
+)
+P A
+B
+x
+(
+)
+0.67
+Probabilidad conjunta
+Cuando los sucesos son mutuamente no excluyentes, a la probabilidad de estos se le denomina
+probabilidad conjunta. La probabilidad conjunta mide la posibilidad de que dos o más sucesos
+ocurran en forma simultánea.
+a) Sean los sucesos A y B mutuamente no excluyentes, la intersección que hay entre ellos se denomina probabilidad conjunta, y se expresa como: P(A y B) 5 P(A y B).
+Del caso de suscripción al periódico El Día, y utilizando la probabilidad conjunta, calcular la probabilidad de que una persona haya realizado su suscripción pagando con tarjeta de crédito y por
+internet.
+EJEMPLO 6

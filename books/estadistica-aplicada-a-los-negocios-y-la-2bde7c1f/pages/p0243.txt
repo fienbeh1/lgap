@@ -1,0 +1,59 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+La tormenta continúa
+hacia el noroeste
+Posición: 27.8 N, 71.4 O
+Movimiento: NNO a 8 mph
+Vientos constantes: 105 mph
+A las 11 de la noche del martes
+Localización del huracán
+Localización de la tormenta
+tropical
+Pa.
+N.J.
+Del.
+Md.
+300 mi
+Va.
+N.C.
+S.C.
+Zona del
+posible
+movimiento
+Océano
+Atlántico
+CUBA
+80 W
+69. Un estudio reciente de CBS News informó que 67% de los adultos cree que el Departamento del
+Tesoro de Estados Unidos debe seguir acuñando monedas de un centavo.
+Un centavo ahorrado es…
+para aquellos que
+siempre piden cambio
+46%
+18-29
+30-44
+40%
+45-64
+56%
+65 o más
+71%
+Suponga que se selecciona una muestra de 15 adultos.
+a) ¿Cuántos de los 15 adultos indicarían que el Departamento del Tesoro debe seguir acuñando
+monedas de un centavo? ¿Cuál es la desviación estándar?
+b) ¿Cuál es la probabilidad de que exactamente 8 adultos indiquen que el Departamento del
+Tesoro debe seguir acuñando monedas de un centavo?
+c) ¿Cuál es la probabilidad de que por lo menos 8 adultos indiquen que el Departamento del
+Tesoro debe seguir acuñando monedas de un centavo?
+Ejercicios de la base de datos
+70. Consulte los datos de Real State, que reporta información de las casas vendidas en el área de
+Goodyear, Arizona, el último año.
+a) Construya una distribución de probabilidad del número de habitaciones. Calcule la media y la
+desviación estándar de la distribución.
+b) Construya la distribución de probabilidad del número de baños. Calcule la media y la desviación estándar de la distribución.
+71. Consulte los datos Baseball 2009. Calcule el número medio de jonrones por juego. Para hacerlo,
+encuentre primero el número medio de jonrones por juego para 2009. Después, divida este valor
+entre 162 (una temporada comprende 162 juegos). En seguida multiplique por 2, dado que hay dos
+equipos en cada juego. Utilice la distribución de Poisson para estimar el número de jonrones que
+se batearán en un juego. Encuentre la probabilidad de que:
+a) No haya jonrones en un juego.
+b) Haya dos jonrones en un juego.
+c) Haya cuando menos cuatro jonrones en un juego.

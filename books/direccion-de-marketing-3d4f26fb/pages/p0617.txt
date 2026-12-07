@@ -1,0 +1,62 @@
+ADMINISTRACIÓN DE LAS COMUNICACIONES MASIVAS | CAPÍTULO 20
+Después de elegir el mensaje, la tarea siguiente del publicista será escoger el medio que lo transmitirá. Los pasos son
+decidir el alcance deseado, la frecuencia y el impacto; elegir entre los principales tipos de medios; seleccionar vehículos
+específicos de los medios y decidir el momento adecuado y la asignación geográfica de los medios. Después, el especialista en marketing evalúa los resultados de estas decisiones.
+ALCANCE, FRECUENCIA E IMPACTO La selección de medios se refiere a encontrar el medio más rentable
+para entregar el número y tipo deseados de exposiciones al público meta. ¿Qué significa el número deseado de exposiciones? Los anunciantes buscan un objetivo específico de publicidad y una respuesta del público meta —por ejemplo, un nivel meta de prueba de producto—. Este nivel depende, entre otras cosas, del nivel de conciencia de marca.
+Supongamos que la tasa de prueba del producto aumenta a una tasa que disminuye de acuerdo con el nivel de conciencia del público, según muestra la figura 20.2(a). Si el anunciante busca una tasa de prueba del producto de T*, será
+necesario lograr un nivel de conciencia de marca de A*.
+La tarea siguiente consiste en averiguar cuántas exposiciones, E*, producirán un nivel A* de conciencia en el público.
+El efecto de las exposiciones en la conciencia del público depende de su alcance, frecuencia e impacto:
+t
+Alcance (R). Número de personas u hogares expuestos a un horario particular de medios al menos una vez durante
+un periodo específico.
+t
+Frecuencia (F). Número de veces dentro del periodo específico que una persona o un hogar promedio están expuestos al mensaje.
+t
+Impacto (I). Valor cualitativo de una exposición a través de un medio determinado (de esta manera, un anuncio de
+comida tendrá mayor impacto en la revista Bon Appetit que en Fortune).
+La figura 20.2(b) muestra la relación que hay entre conciencia del público y alcance. La conciencia del público será mayor cuanto mayores sean el alcance, la frecuencia y el impacto de las exposiciones. En este caso existen compensaciones
+importantes. Supongamos que el planificador tiene un presupuesto de publicidad de $1 millón y que el costo por millar de
+exposiciones de calidad promedio es de $5. Esto significa 200 millones de exposiciones (1 000 000 ÷ [$5/1000]). Si el anunciante busca una frecuencia promedio de exposición de 10, puede llegar a 20 millones de personas (200 000 000 ÷ 10) con el
+presupuesto determinado. Pero si el anunciante desea medios de mayor calidad que cuestan $10 por millar de exposiciones,
+solamente podrá llegar a 10 millones de personas a menos que esté dispuesto a disminuir la frecuencia de exposición deseada.
+La relación entre alcance, frecuencia e impacto se plasma en los siguientes conceptos:
+t
+Número total de exposiciones (E). Es el alcance multiplicado por la frecuencia promedio; es decir, E = R × F, que
+también se conoce como puntuación bruta de audiencia (GRP, por sus siglas en inglés). Si un horario de medios
+determinado llega al 80 por ciento de los hogares con una frecuencia promedio de exposición de tres, ese horario
+tiene una GRP de 240 (80 × 3). Si otro horario de medios tiene una GRP de 300, su peso será mayor pero no es
+posible determinar el peso específico del alcance y de la frecuencia.
+t
+Número ponderado de exposiciones (WE). Es el alcance multiplicado por la frecuencia promedio y cuyo resultado se multiplica por el impacto promedio, es decir, WE = R × F × I.
+El alcance es más importante cuando se lanzan nuevos productos, marcas acompañantes, extensiones de marcas reconocidas y marcas que se compran con poca frecuencia; o cuando la meta es un mercado no definido. La frecuencia es
+más importante donde existen fuertes competidores, cuando es necesario contar una historia compleja, cuando existe
+una alta resistencia del consumidor o en el caso de un ciclo de compra frecuente.24
+Una razón fundamental para la necesidad de repetición es el olvido. Cuanto mayor sea la tasa de olvido asociada con
+una marca, una categoría de productos o un mensaje, mayor será el nivel requerido de repetición. Sin embargo, los anunciantes no deberían insistir en un anuncio agotado, sino recurrir a creaciones nuevas de su agencia de publicidad.25
+| Fig. 20.2 |
+(a) Relación entre tasa de prueba del
+producto y nivel de conciencia
+del público
+(b) Relación entre nivel de conciencia
+del público y alcance y frecuencia
+de exposición
+Relación entre
+prueba, conciencia
+y la función de
+exposición
+Frecuencia = 5,
+Conciencia
+Impacto = 1.5
+Prueba
+Frecuencia = 5,
+Impacto = 1
+Frecuencia = 3,
+T *
+A*
+Impacto = 1
+A*
+E*
+Conciencia
+Alcance

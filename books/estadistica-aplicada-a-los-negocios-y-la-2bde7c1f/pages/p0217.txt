@@ -1,0 +1,61 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+John Ragsdale vende automóviles nuevos en Pelican
+Ford. Por lo general, John vende la mayor cantidad de
+automóviles el sábado. Desarrolló la siguiente distribución de probabilidades de la cantidad de automóviles
+que espera vender un sábado determinado.
+Ejemplo
+Cantidad de
+automóviles
+Probabilidad,
+vendidos, x
+P (x)
+.10
+.20
+.30
+.30
+.10
+Total
+1.00
+1.
+¿De qué tipo de distribución se trata?
+2.
+¿Cuántos automóviles espera vender John un sábado normal?
+3.
+¿Cuál es la varianza de la distribución?
+Solución
+1.
+Se trata de una distribución de probabilidad discreta de la variable aleatoria denominada
+número de automóviles vendidos. Observe que John sólo espera vender cierto rango de
+automóviles; no espera vender 5 automóviles ni 50. Además, no puede vender medio
+vehículo. Sólo puede vender 0, 1, 2, 3 o 4 automóviles. Asimismo, los resultados son
+mutuamente excluyentes: no puede vender un total de 3 y 4 automóviles el mismo
+sábado.
+2.
+La media de la cantidad de automóviles vendidos se calcula al multiplicar el número de
+automóviles que vendió por la probabilidad de vender dicho número, y sumar los productos de acuerdo con la fórmula (6-1):
+  ©[xP(x)]
+ 0(.10)  1(.20)  2(.30)  3(.30)  4(.10)
+ 2.1
+Estos cálculos se resumen en la siguiente tabla.
+Número de
+automóviles
+vendidos,
+Probabilidad,
+x
+P(x)
+x  P(x)
+.10
+0.00
+.20
+0.20
+.30
+0.60
+.30
+0.90
+.10
+0.40
+Total
+1.00
+  2.10
+¿Cómo interpretar una media de 2.1? Este valor indica que, a lo largo de una gran cantidad de sábados, John Ragsdale espera vender un promedio de 2.1 automóviles por día.
+Por supuesto, no es posible vender exactamente 2.1 automóviles un sábado en particular. Sin embargo, el valor esperado se utiliza para predecir la media aritmética de la cantidad de automóviles vendidos a largo plazo. Por ejemplo, si John trabaja 50 sábados en

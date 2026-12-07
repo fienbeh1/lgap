@@ -1,0 +1,41 @@
+Procedimientos de planifi cación del proyecto 317
+No se define una matriz para seguir el avance (estatus) del requisito a través de las
+diferentes etapas del proyecto.
+No hay una matriz que permita identificar, si ocurre un cambio en los requisitos
+(se elimina, se modifica o adiciona alguno), cuáles son los elementos del proyecto
+que se afectan.
+No hay una matriz que permita relacionar cada requisito detallado con los objetivos de alto nivel del proyecto.
+La planificación la realizó una sola persona, en soledad, y los demás participantes
+—miembros del equipo y destinatario— no conocen realmente el proyecto.
+La metodología del proyecto no es clara y sólo se conoce parcialmente la forma
+en que se trabajará, lo que dará una EDT incompleta y estimaciones de tiempo y
+costo inexactas.
+Los productos a entregar del proyecto no están bien definidos.
+Se omitió realizar la EDT, o se hizo a la ligera, y en consecuencia se habrán olvidado
+tareas a realizar, y el cronograma y el presupuesto no serán confiables.
+Los tiempos y costos del proyecto son estimados de manera optimista, incompleta
+o imprecisa, sin considerar todos los factores que intervienen en los costos reales,
+como la adecuada elección de materiales, costos de compra, herramientas, equipos, economías de escala, factores de desplazamiento de los costos en el tiempo,
+y los imprevistos que pudieran aparecer durante la ejecución del proyecto.
+Los miembros del equipo no tienen las competencias necesarias para sacar adelante el proyecto, lo que lo hará más lento y probablemente impedirá el logro de
+resultados.
+Los colaboradores del equipo no disponen del tiempo necesario y/ o su horario disponible no concuerda con el de los demás miembros del equipo ni con el del cliente,
+ya que tienen otras actividades. Lo deseable es que se dediquen 100% a su tarea.
+Toda planificación se hace con base en supuestos y restricciones; si éstos cambian,
+se modifica la planificación del proyecto. Sin embargo, pocas veces se tiene conciencia de cuáles son los supuestos y restricciones en cada proyecto, y rara vez se
+documentan.
+No hay criterios de éxito medibles. Se confunde la entrega de los productos al
+finalizar con el éxito del proyecto.
+Criterio de terminación
+El criterio de finalización aplica “si y sólo si” existe un documento completo y coherente
+entre sus partes que contenga todos los elementos descritos en los formatos anexos.
+IV. Formatos para la planifi cación del proyecto
+Documentación de requisitos
+1. Necesidad de negocio u oportunidad a ser aprovechada
+2. Objetivos del negocio y del proyecto a rastrear
+3. Requisitos funcionales que describan procesos del negocio, información e interacción
+con el producto, de manera que se puedan documentar textualmente o con modelos
+4. Requisitos no funcionales, tales como nivel de servicio, desempeño, seguridad,
+cumplimiento de estándares, etcétera.
+5. Requisitos de calidad
+6. Criterios de aceptación

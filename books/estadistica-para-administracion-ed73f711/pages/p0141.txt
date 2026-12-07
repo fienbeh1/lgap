@@ -1,0 +1,11 @@
+El subprograma estadística descriptiva de Excel
+F
+Figura 2.29
+En la figura 2.29 se observa que la estatura promedio (media aritmética) de los estudiantes ejemplo es de 1.70 m, la desviación estándar es de 0.06 m, es decir, 95.44% de las estaturas se encuentra
+entre: 1.57 m y 1.81 m. También puede observarse que el estudiante de mayor estatura en el grupo
+mide 1.80 m y el de menor 1.56 m. En la figura 2.29 se muestran los estadísticos calculados para
+nuestro ejemplo: una amplitud o rango entre estos datos es de 0.24 m, es decir, la diferencia de
+estatura entre el alumno más alto y el más bajo es de 24 centímetros.
+El coeficiente de asimetría 20.57 indica asimetría negativa. Mientras que el coeficiente de
+curtosis 0.47 indica que la curva de distribución de estos datos está más aplanada que una curva
+normal, es decir, es una curva platocúrtica.

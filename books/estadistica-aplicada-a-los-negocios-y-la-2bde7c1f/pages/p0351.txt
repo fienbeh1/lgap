@@ -1,0 +1,52 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Un total de 560 entrevistados eligió la primera afirmación e indicó que considera que el presidente realiza un buen trabajo.
+a) Construya el intervalo de confianza de 95% de la proporción de entrevistados que piensan que
+el presidente hace un buen trabajo.
+b) Con base en el intervalo del inciso a), ¿es razonable llegar a la conclusión de que la mayoría
+(más de la mitad) de la población considera que el presidente realiza un buen trabajo?
+51. Edward Wilkin, jefe de la policía de River City, informa que hubo 500 infracciones de tránsito el mes
+pasado. Una muestra de 35 de estas infracciones mostró que la suma media de las multas fue de
+$54, con una desviación estándar de $4.50. Construya el intervalo de confianza de 95% de la
+suma media de una infracción en River City.
+52. El First National Bank de Wilson tiene 650 clientes con cuentas de cheques. Una encuesta reciente de 50 de estos clientes mostró que 26 tenían una tarjeta Visa con el banco. Construya el intervalo de confianza de 99% de la proporción de clientes con cuenta de cheques que tienen una
+tarjeta Visa con el banco.
+53. Se estima que 60% de los hogares en Estados Unidos contrata televisión por cable. A usted le
+gustaría verificar esta afirmación para su clase de comunicación masiva. Si desea que su estimador se encuentre a menos de 5 puntos porcentuales con un nivel de confianza de 95%, ¿qué tamaño de muestra requiere?
+54. Usted necesita calcular la cantidad media de días que viajan al año los vendedores. La media de
+un pequeño estudio piloto fue de 150 días, con una desviación estándar de 14 días. Si usted debe
+calcular la media poblacional a menos de 2 días, ¿a cuántos vendedores debe incluir en la muestra? Utilice un intervalo de confianza de 90 por ciento.
+55. Usted va a llevar a cabo el sondeo de una muestra para determinar el ingreso medio familiar en un
+área rural del centro de Florida. La pregunta es: ¿a cuántas familias se debe incluir en la muestra?
+En una muestra piloto de 10 familias, la desviación estándar de la muestra fue de $500. El patrocinador de la encuesta desea que usted utilice un nivel de confianza de 95%. El estimador debe
+estar dentro de un margen de $100. ¿A cuántas familias debe entrevistar?
+56. Families USA, revista mensual que trata temas relacionados con la salud y sus costos, encuestó a
+20 de sus suscriptores. Encontró que las primas anuales de seguros de salud para una familia con
+cobertura de una empresa promediaron $10 979. La desviación estándar de la muestra fue de
+$1 000.
+a) Con base en la información de esta muestra, construya el intervalo de confianza de 90% de la
+prima anual media de la población.
+b) ¿De qué tamaño debe ser la muestra para que la media poblacional se encuentre dentro de un
+margen menor a $250, con 99% de confianza?
+57. La presurización en la cabina del avión influye en la comodidad de los pasajeros. Una presurización más alta permite un ambiente más cercano a lo normal y un vuelo más relajado. Un estudio
+que llevó a cabo un grupo de usuarios de aerolíneas registró la presión de aire correspondiente a
+30 vuelos elegidos de forma aleatoria. El estudio reveló una presión equivalente media de 8 000
+pies, con una desviación estándar de 300 pies.
+a) Establezca un intervalo de confianza de 99% para la presión equivalente de la media poblacional.
+b) ¿De qué tamaño necesita ser la muestra para que la media de la población se encuentre dentro de un margen de 25 pies, con una confianza de 95 por ciento?
+58. Una muestra aleatoria de 25 personas empleadas por las autoridades del estado de Florida estableció que ganaban un salario promedio (con prestaciones) de $65.00 por hora. La desviación
+estándar es de $6.25 por hora.
+a) ¿Cuál es la media de la población? ¿Cuál es el mejor estimador de la media poblacional?
+b) Construya el intervalo de confianza de 99% del salario medio de la población (con prestaciones) de estos empleados.
+c) ¿De qué tamaño debe ser la muestra para calcular la media de la población con un error admisible de $1.00, con una confianza de 95 por ciento?
+59. Una alianza cinematográfica utilizó una muestra aleatoria de 50 ciudadanos estadounidenses para
+calcular que el estadounidense común vio videos y películas en DVD 78 horas el año pasado. La
+desviación estándar de esta muestra fue de 9 horas.
+a) Construya el intervalo de confianza de 95% de la cantidad media poblacional de horas empleadas en ver videos y películas en DVD el año pasado.
+b) ¿De qué tamaño debe ser la muestra para que resulte 90% confiable de que la media de la
+muestra se encuentra dentro de un margen de 1.0 hora de la media de la población?
+60. Dylan Jones lleva registros meticulosos de la eficiencia en el gasto de combustible de su nuevo
+auto. Después de las primeras nueve veces que llenó el tanque, encontró que la media era de 23.4
+millas por galón (mpg) con una desviación estándar muestral de 0.9 mpg.
+a) Calcule el intervalo de confianza del 95% para su mpg.
+b) ¿Cuántas veces debe llenar el tanque de gasolina para obtener un margen de error por debajo
+de 0.1 mpg?

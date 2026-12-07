@@ -1,0 +1,90 @@
+xxii
+Contenido
+14.3 Evaluación de una ecuación de regresión
+múltiple
+La tabla ANOVA
+Error estándar de estimación múltiple
+Coeficiente de determinación múltiple
+Coeficiente ajustado de determinación
+Ejercicios
+14.4 Inferencias en la regresión lineal múltiple
+Prueba global: prueba del modelo de regresión
+múltiple
+Evaluación de los coeficientes de regresión
+individuales
+Ejercicios
+14.5 Evaluación de las suposiciones de la regresión
+múltiple
+Relación lineal
+La variación de los residuos es igual en el caso
+de valores grandes y pequeños de
+Distribución de los residuos
+Multicolinealidad
+Observaciones independientes
+Yˆ
+14.6 Variables independientes cualitativas
+14.7 Modelos de regresión con interacción
+14.8 Regresión por pasos
+Ejercicios
+14.9 Repaso de la regresión múltiple
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Repaso a los capítulos 13 y 14
+Glosario
+Problemas
+Casos
+Test de práctica
+Capítulo
+15 Números índice
+15.1 Introducción
+15.2 Números índice simples
+15.3 ¿Por qué convertir datos en índices?
+15.4 Elaboración de números índice
+Ejercicios
+15.5 Índices no ponderados
+Promedio simple de los índices de precios
+Índice agregado simple
+15.6 Índices ponderados
+Índice de precios de Laspeyres
+Índice de precios de Paasche
+Índice ideal de Fisher
+Ejercicios
+15.7 Índice de valores
+Ejercicios
+15.8 Índices para propósitos especiales
+Índice de Precios al Consumidor
+Índice de Precios al Productor
+Promedio Industrial Dow Jones (DJIA)
+Índice S&P 500
+Ejercicios
+15.9 Índice de precios al consumidor
+Casos especiales del Índice de Precios
+al Consumidor
+15.10 Cambio de base
+Ejercicios
+Resumen del capítulo
+Ejercicios del capítulo
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+16 Series de tiempo y proyección
+16.1 Introducción
+16.2 Componentes de una serie de tiempo
+Tendencia secular
+Variación cíclica
+Variación estacional
+Variación irregular
+16.3 Promedio móvil
+16.4 Promedio móvil ponderado
+Ejercicios
+16.5 Tendencia lineal
+16.6 Método de los mínimos cuadrados
+Ejercicios
+16.7 Tendencias no lineales
+Ejercicios
+16.8 Variación estacional
+Determinación de un índice estacional

@@ -1,0 +1,90 @@
+11.4 Comparación de medias poblacionales con desviaciones estándares desconocidas
+Región
+de rechazo
+.05
+–1.833
+Valor
+crítico
+No se
+rechaza H0
+H0: μ1 = μ2
+H1: μ1 ≠ μ2
+Región
+de rechazo
+.05
+1.833
+Valor
+crítico
+Escala de t
+GRÁFICA 11-3 Regiones de rechazo, prueba de dos colas, gl  9 y nivel de significancia 0.10
+Se emplean tres pasos para calcular el valor de t.
+Paso 1: Calcule las desviaciones estándar de las muestras. Para calcular la desviación
+estándar de la muestra usaremos la fórmula (3-11) de la página 84. Vea los detalles a continuación.
+Método de Welles
+Método de Atkins
+(X2  X 2)2
+(X1  X 1)2
+X1
+X2
+(2  4)2  4
+(3  5)2  4
+(4  4)2  0
+(7  5)2  4
+(9  4)2  25
+(5  5)2  0
+(3  4)2  1
+(8  5)2  9
+(2  4)2  4
+(4  5)2  1
+(3  5)2  4
+s1  C
+n1  1
+ C
+5  1  2.9155 s2  C
+©(X2  X2)2
+n2  1
+ C
+X1  ©X1
+5  4
+X2  ©X2
+ 20
+ 30
+6  5
+n1
+n2
+©(X1  X1)2
+6  1  2.0976
+Paso 2: Agrupe las varianzas de las muestras. Emplee la fórmula (11-5) para agrupar las
+varianzas de las muestras (desviaciones estándares al cuadrado).
+1  (n2  1)s2
+n1  n2  2
+ (5  1)(2.9155)2  (6  1)(2.0976)2
+p  (n1  1)s2
+s2
+5  6  2
+ 6.2222
+Paso 3: Determine el valor de t. El tiempo medio de montaje del método de Welles es de
+4.00 minutos, determinado mediante
+. El tiempo medio de montaje del
+X1  20
+X2  30
+método de Atkins es de 5.00 minutos, que se determinó mediante
+. Se
+utiliza la fórmula (11-6) para calcular el valor de t.
+As2
+A6.2222a
+t 
+X1  X2
+
+4.00  5.00
+ 0.662
+ 1
+5  1
+6b
+n1
+pa
+b
+n2
+La decisión es no rechazar la hipótesis nula, porque 0.662 se encuentra en la región entre
+1.833 y 1.833. Se concluye que no existe diferencia entre los tiempos medios necesarios para
+montar el motor en el chasis con ambos métodos.

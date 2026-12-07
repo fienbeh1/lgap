@@ -1,0 +1,69 @@
+14.8 Regresión por pasos
+Calificación de
+Calificación en el
+Miembro
+Trabajador
+desempeño laboral
+examen de aptitud
+de sindicato
+Householder
+Iori
+Lindstrom
+Mason
+Pierse
+Rohde
+a) Utilice un paquete de software estadístico para desarrollar una ecuación de regresión múltiple
+con la calificación de desempeño laboral como variable dependiente, y la calificación en el
+examen de aptitud y pertenencia a un sindicato como variables independientes.
+b) Comente sobre la ecuación de regresión. Incluya el coeficiente de determinación y el efecto de
+la pertenencia o no a un sindicato. ¿Son eficaces estas dos variables para explicar la variación
+del desempeño laboral?
+c) Realice una prueba de hipótesis para determinar si la pertenencia a un sindicato se debe incluir
+como variable independiente.
+d) Repita el análisis considerando los términos de interacción posibles.
+10. La Cincinnati Paint Company vende marcas de pintura de prestigio en ferreterías en Estados
+Unidos. La compañía mantiene una fuerza laboral numerosa, cuya tarea es atender a clientes
+actuales, así como buscar nuevos compradores. El gerente nacional de ventas investiga la relación entre el número de llamadas de ventas y las millas que recorren los agentes de ventas.
+¿Ganan más en comisiones por ventas los agentes que recorren más millas y hacen más llamadas? Para investigar esta cuestión, el vicepresidente de ventas seleccionó una muestra de 25
+agentes y determinó:
+•
+La cantidad que ganaron por comisiones el mes pasado (Y).
+•
+El número de millas que recorrieron el mes pasado (X1).
+•
+El número de llamadas de ventas del mes pasado (X2).
+La información se reporta en la siguiente tabla:
+Comisiones (en
+Millas
+miles de dólares)
+Llamadas
+recorridas
+2 371
+2 226
+2 731
+o
+o
+o
+2 671
+2 988
+2 829
+Formule una ecuación de regresión que incluya un término de interacción. ¿Hay una interacción
+significativa entre el número de llamadas de ventas y las millas recorridas?
+11. Un coleccionista de arte estudia la relación entre el precio de venta de una pintura y dos variables
+independientes: el número de postores en la subasta particular y la antigüedad de la pintura, en
+años. Una muestra de 25 pinturas reveló la siguiente información muestral.
+Precio en
+Pintura
+la subasta
+Postores
+Edad
+3 470
+3 500
+3 700
+o
+o
+o
+o
+4 660
+4 710
+4 880

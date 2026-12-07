@@ -1,0 +1,131 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+una, y 20 cuestan $8 cada una, el precio medio ponderado es de
+$8.40:
+Mediana
+Valor de la observación media después de que todas
+las observaciones se ordenaron de menor a mayor. Por ejemplo,
+si las observaciones 6, 9 y 4 se ordenan 4, 6 y 9, la mediana es
+6, el valor medio.
+Medida de dispersión
+Valor que muestra la propagación de los
+datos. El rango, la varianza y la desviación estándar son medidas
+de dispersión.
+Medida de ubicación
+Número que indica un solo valor típico
+de los datos. Señala al centro de una distribución. La media aritmética, la media ponderada, la mediana, la moda y la media geométrica son medidas de ubicación central.
+Moda
+Valor que se presenta con mayor frecuencia en un conjunto de datos. En el caso de datos agrupados, es el punto
+medio de la clase que contiene el máximo número de valores.
+Rango
+Medida de dispersión calculada como el valor máximo
+menos el valor mínimo.
+Varianza.
+Medida de dispersión respecto de la media aritmética basada en las diferencias promedios elevadas al cuadrado.
+importante, se trata del nivel nominal de medición. Ejemplos de
+éste son el género (hombre, mujer) y la afiliación política (republicano, demócrata, independiente, todos los demás). Si no hay
+diferencia entre listar primero a un hombre que a una mujer, los
+datos son de nivel nominal.
+Medida ordinal
+Los datos pueden ser ordenados lógicamente
+refiriéndose a un orden. Por ejemplo, la respuesta del consumidor al sonido de una nueva bocina puede ser: excelente, muy
+buena, regular o pobre.
+Muestra
+Porción, o subconjunto, de la población que se estudia.
+Población
+Colección o conjunto de individuos, objetos o medidas cuyas propiedades se estudian.
+[(5  $10)  (20  $8)]/25  $210/25  $8.40.
+Capítulo 2
+Clase
+Intervalo en el que se recopilan los datos. Por ejemplo,
+$4 a $7 constituye una clase; $7 a $11 es otra.
+Distribución de frecuencias
+Agrupación de datos en clases
+que muestra el número de observaciones en cada una de las clases mutuamente excluyentes. Por ejemplo, los datos se organizan en clases como las siguientes: de $1 000 a $2 000; de $2 000
+a $3 000, y así sucesivamente, con el fin de resumir la información.
+Distribución de frecuencias relativas
+Distribución de frecuencias que muestra la fracción o parte del total de observaciones
+de cada clase.
+Exhaustivo
+Cada observación debe caer en alguna de las categorías.
+Frecuencia de clase
+Número de observaciones de cada clase.
+Si se realizan 16 observaciones de la clase de $4 a $6, 16 es la
+frecuencia de clase.
+Gráficas
+Formatos especiales de representación que se utilizan para mostrar una distribución de frecuencias, incluyendo histogramas, polígonos de frecuencias y polígonos de frecuencias
+acumulativas. Otros dispositivos gráficos que se emplean para
+representar datos son las gráficas de líneas, las gráficas de
+barras y las gráficas de pastel.
+Histograma
+Representación gráfica de una frecuencia o una
+distribución de frecuencias relativas. El eje horizontal muestra las
+clases. La altura vertical de barras adyacentes muestra la frecuencia o frecuencia relativa de cada clase.
+Mutuamente excluyente
+Propiedad de un conjunto de categorías que permite incluir a un individuo, objeto o medida en una
+sola categoría.
+Punto medio
+Valor que divide a la clase en dos partes iguales.
+En las clases que van de $10 a $20 y de $20 a $30, los puntos
+medios son $15 y $25, respectivamente.
+Capítulo 4
+Coeficiente de sesgo
+Medida de la falta de simetría de una
+distribución. En el caso de una distribución simétrica, no existe
+sesgo, así que el coeficiente de sesgo es cero. De lo contrario,
+puede ser positivo o negativo, con límites ±3.0.
+Cuartiles
+Valores de un conjunto de datos ordenados (de mínimo a máximo) que dividen los datos en cuatro intervalos de frecuencias aproximadamente iguales.
+Dato atípico
+Dato que suele estar muy lejos de los otros. Una
+regla aceptada es clasificar una observación como dato atípico
+si el rango intercuartil está 1.5 veces por encima del tercer cuartil o por debajo del primer cuartil.
+Deciles
+Valores de un conjunto de datos ordenados (de mínimo
+a máximo), que dividen los datos en diez intervalos de frecuencias aproximadamente iguales.
+Diagrama de caja
+Representación gráfica que muestra la
+forma general de la distribución de una variable. Se basa en
+cinco estadísticos descriptivos: los valores máximo y mínimo, el
+primer y tercer cuartiles y la mediana.
+Diagrama de dispersión
+Técnica gráfica que se emplea para
+mostrar la relación entre dos variables medidas con escalas de
+intervalo o de razón.
+Diagrama de puntos
+Herramienta de investigación que resume la distribución de una variable apilando los puntos sobre una
+línea de puntos que muestra los valores de la variable. Un diagrama de puntos utiliza todos los valores.
+Diagrama de tallo y hojas
+Método para representar la distribución de una variable utilizando todos los valores. Los valores son
+clasificados por el dígito principal de los datos. Por ejemplo, si un
+conjunto de datos contiene valores entre 13 y 84, se utilizarían
+para los tallos ocho clases basadas en los dígitos de las decenas. Las unidades corresponderían a las hojas.
+Percentiles
+Valores de un conjunto de datos ordenados (de
+mínimo a máximo) que dividen los datos en cien intervalos de frecuencias aproximadamente iguales.
+Rango intercuartil
+Valor absoluto de la diferencia numérica
+entre el primer y tercer cuartiles. Cincuenta por ciento de los
+valores de una distribución se presentan en este rango.
+Tabla de contingencia
+Tabla que se utiliza para clasificar observaciones de acuerdo con dos o más características nominales.
+Capítulo 3
+Desviación estándar
+Raíz cuadrada de la varianza.
+Desviación media
+Media de las desviaciones de la media, sin
+tomar en cuenta los signos. Se abrevia DM.
+Media aritmética
+Suma de valores dividida entre el número de
+valores. El símbolo de la media de una muestra es , y el símbolo de una media poblacional es .
+Media geométrica
+Enésima raíz del producto de los valores.
+Es de particular utilidad para promediar razones de cambio y
+números indicadores. Minimiza la importancia de los valores
+extremos. Una segunda aplicación de la media geométrica se
+relaciona con determinar el cambio porcentual anual medio
+durante cierto periodo. Por ejemplo, si las ventas brutas fueron
+de $245 millones en 1990 y de $692 millones en 2010, el incremento porcentual anual promedio es 5.33.
+Media ponderada
+Cada valor se pondera de acuerdo con su
+importancia relativa. Por ejemplo, si 5 camisas cuestan $10 cada
+X

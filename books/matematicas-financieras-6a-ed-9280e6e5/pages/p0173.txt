@@ -1,0 +1,94 @@
+en donde D es el descuento o interés cobrado anticipadamente, F es el monto por pagar; esto es, la cantidad solicitada en préstamo y que nunca se recibe, d es la tasa de
+descuento y t es el plazo.
+Como el valor efectivo (VE) es el monto por pagar menos el descuento, entonces
+VE
+F
+D
+=
+−
+
+Sustituyendo la ecuación (5.4) en la (5.5), se tiene
+=
+−
+VE
+F
+Fdt
+Factorizando la expresión anterior,
+VE
+F
+dt
+(1
+)
+=
+−
+
+&KFNQMP
+Sandra solicita un préstamo quirografario por $172 000 a un plazo de 90 días, siendo
+23% la tasa de descuento. Calcule a cuánto ascenderá el descuento y cuál es el valor
+efectivo.
+Un préstamo quirografario
+es un crédito otorgado por
+una institución bancaria a
+un cliente quien se obliga,
+mediante un pagaré, a devolver la cantidad solicitada
+a la fecha de vencimiento.
+Este tipo de crédito se llama
+“quirografario” debido a que
+no requiere garantías, ya
+que el préstamo se respalda
+solamente con la firma del
+cliente, aunque puede ser
+también con aval. Los plazos
+que se conceden normalmente son de 30, 60 y 90 días.
+4PMVDJÓO
+El descuento se calcula mediante la ecuación (5.4):
+⎠
+⎟⎟
+D
+(172 000)
+0.23
+(90)
+⎞
+⎛
+⎝
+⎜⎜
+=
+D
+$9890
+El valor efectivo se calcula mediante la ecuación (5.5):
+VE
+172 000
+=
+−
+VE
+$162 110
+En resumen, Sandra pide un préstamo bancario por $172 000, a un plazo de 90 días.
+Como el préstamo se realiza a descuento, Sandra paga de manera anticipada los intereses, que son $9890 y recibe $162 110. Sandra firma un pagaré en el que se compromete
+a pagar $172 000 al cabo de 90 días.
+■
+&KFNQMP
+Con respecto al ejemplo 5.24, muestre la diferencia que existe entre el préstamo descontado al 23% y un préstamo de $172 000 con interés simple del 23%, ambos a 90 días
+de plazo.
+4PMVDJÓO
+El valor efectivo y el descuento ya se conocen, del ejemplo 5.24. El interés simple y el
+monto son:
+⎠
+⎟⎟
+=
+I
+(172 000)
+0.23
+(90)
+$9890
+⎞
+⎛
+⎝
+⎜⎜
+=
+F
+172 000
+$181 890
+=
++
+=
+Matemáticas financieras

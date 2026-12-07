@@ -1,0 +1,64 @@
+Normas de información fi nanciera aplicables a las partidas por cobrar
+El 15 de enero Boston Corporation paga el total de su deuda; como se puede apreciar, la deuda se
+cobra al tipo de cambio vigente en el día de la transacción. El asiento de diario a esa fecha es:
+Fecha
+Detalle
+Debe
+Haber
+Enero 15, 2015
+Bancos
+$540 000*
+Pérdida por fl uctuación cambiaria
+6 000**
+Clientes
+$546 000
+Cobro de la cuenta a Boston Corp. por 40 000 dólares.
+*(40 000 dólares × $13.50 = 540 000 pesos).
+**(40 000 dólares × ($13.65 – $13.50) = 6 000 pesos).
+Saldos negativos en clientes
+Un pago excesivo que se recibe de un cliente ocasiona que su cuenta presente un saldo acreedor en los
+mayores auxiliares. Cuando estas cuentas auxiliares tengan un saldo distinto del normal, sus importes
+deben presentarse como anticipo de clientes en el balance general, en lugar de descontarlos de las cuentas de control, como se muestra en el siguiente ejemplo:
+Mayor auxiliar con 50 subcuentas de clientes, de las cuales 48 tienen un saldo deudor de $265 500
+y dos tienen un saldo acreedor total de $25 900.
+Presentación en el balance general
+Activos circulantes:
+Pasivos a corto plazo:
+Clientes 265 500
+Anticipos de clientes 25 900
+(cuentas de clientes con saldos acreedores)
+Normas de información fi nanciera aplicables
+a las partidas por cobrar
+La partida de cuentas por cobrar es un tema de estudio en la normatividad contable, por ello se presenta
+el siguiente cuadro comparativo:
+Normas internacionales
+de información fi nanciera
+Normas mexicanas
+de información fi nanciera
+Normas
+La NIC 1 “Presentación de estados
+fi nancieros” hace referencia a los
+aspectos fundamentales de las cuentas
+por cobrar.
+Boletín C-3 “Cuentas por cobrar”.
+Concepto
+Ídem.
+Las cuentas por cobrar representan derechos exigibles
+originados por ventas, servicios prestados, otorgamiento
+de préstamos o cualquier otro concepto análogo.
+Ídem.
+I. Las cuentas por cobrar a clientes deben computarse
+Reglas
+aplicables
+según el valor pactado originalmente.
+II. Las cuentas por cobrar en moneda extranjera se deben
+valuar al tipo de cambio bancario en vigor a la fecha
+de los estados fi nancieros.
+III. Las cuentas por cobrar pueden clasifi carse de acuerdo
+con su disponibilidad, como de exigencia inmediata, a
+corto y largo plazos.
+IV. Según su origen, las cuentas por cobrar se clasifi can
+como a cargo de clientes o a cargo de otros deudores como accionistas, funcionarios, empleados, etcétera.
+V. Los saldos acreedores en las cuentas por cobrar deben
+clasifi carse como cuentas por pagar, si su importancia
+lo exige.

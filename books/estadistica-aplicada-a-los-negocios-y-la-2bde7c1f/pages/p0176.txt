@@ -1,0 +1,42 @@
+5.3 Enfoques para asignar probabilidades
+Algunos ejemplos de probabilidad subjetiva son los siguientes:
+1.
+Calcular la posibilidad de que los Patriotas de Nueva Inglaterra jueguen el Súper Tazón el
+año que viene.
+2.
+Calcular la posibilidad de que usted contraiga matrimonio antes de los 30 años.
+3.
+Calcular la posibilidad de que el déficit presupuestario de Estados Unidos se reduzca a la
+mitad en los siguientes 10 años.
+En la gráfica 5-1 se resumen los diferentes tipos de probabilidad. Un enunciado probabilístico siempre asigna una posibilidad a un evento que no ha ocurrido aún. Por supuesto, hay
+un amplio grado de incertidumbre en este tipo de probabilidad, la cual se basa, principalmente, en el conocimiento que posee el individuo del proceso que estudia. Dado el amplio conocimiento que el individuo tiene acerca del lanzamiento de dados, puede establecer que la probabilidad de que aparezca un punto en el lanzamiento de un dado no cargado es de un sexto.
+Sin embargo, es escasa la experiencia respecto de la aceptación del mercado de un nuevo
+producto que no ha sido probado. Por ejemplo, aun cuando la directora de investigación de
+mercado prueba un producto recién creado en 40 tiendas minoristas y establece que existe
+70% de posibilidades de que el producto genere ventas por más de un millón de unidades,
+posee un conocimiento limitado sobre cómo reaccionarán los consumidores cuando se comercialice en todo el país. En ambos casos (el de la persona que lanza un dado y en el que se
+prueba un nuevo producto), el individuo asigna un valor probabilístico a un evento de interés,
+y sólo existe una diferencia, la confianza del pronosticador en la precisión de la aproximación.
+No obstante, prescindiendo del punto de vista, se aplicarán las mismas leyes de la probabilidad (que se exponen en las siguientes secciones).
+Enfoques de la probabilidad
+Subjetivo
+Objetivo
+Parte de información
+disponible
+Probabilidad empírica
+Probabilidad clásica
+Se basa en resultados
+igualmente probables
+Se sustenta en las
+frecuencias relativas
+GRÁFICA 5-1 Resumen de enfoques de la probabilidad
+Autoevaluación 5-2
+1.
+Se selecciona al azar una carta de una baraja convencional de 52 cartas. ¿Cuál es la probabilidad de que la carta resulte ser una reina? ¿Qué enfoque de la probabilidad empleó para responder la pregunta?
+2.
+El Center for Child Care publica información sobre 539 niños, así como el estado civil de sus
+padres. Hay 333 casados, 182 divorciados y 24 viudos. ¿Cuál es la probabilidad de que un niño
+elegido al azar tenga un padre divorciado? ¿Qué enfoque utilizó?
+3.
+¿Cuál es la probabilidad de que el Índice Industrial Dow Jones sea mayor que 12 000 durante los
+próximos 12 meses? ¿Qué enfoque de la probabilidad utilizó para responder la pregunta?

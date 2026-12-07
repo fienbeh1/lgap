@@ -1,0 +1,52 @@
+Planifi cación del proyecto 103
+Enunciado del alcance
+•
+El proyecto no está bien delimitado.
+Los productos a entregar no han
+sido defi nidos de manera específi ca
+y de preferencia de forma estandarizada.
+Los criterios de éxito están incompletos o no son medibles.
+•
+•
+Se olvida analizar las diferentes alternativas metodológicas y verifi car que
+la estrategia de trabajo, los métodos
+y las técnicas realmente sean las
+apropiadas, dado que constituyen
+un elemento crítico para el éxito del
+proyecto.
+•
+EDT
+•
+•
+Se mezclan actividades y productos
+de manera indistinta.
+Han sido omitidas de la red las
+actividades de administración del
+proyecto.
+Los productos se nombran como si
+fueran actividades.
+No se desglosa a un nivel adecuado.
+Se confunde con un diagrama de
+fl ujos; en consecuencia, se aprecian
+actividades ligadas a otras sin desglosar.
+Las actividades están pretendidamente secuenciadas en el tiempo.
+El documento refl eja falta de claridad en la metodología del proyecto y
+en los productos a entregar.
+•
+•
+•
+•
+•
+Criterios de terminación
+Los documentos se considerarán terminados si cumplen con las condiciones siguientes:
+Documentación de requisitos
+Existe un documento completo, organizado y correcto. El cliente o destinatario y el patrocinador validan el documento; un miembro del equipo de trabajo lo verifi ca.
+Matriz de rastreo
+Existen matrices que permiten administrar los requisitos durante la ejecución del proyecto (cambios, avances, cobertura de objetivos, etc.). El cliente o destinatario y el patrocinador validan el documento; un miembro del equipo de trabajo lo verifi ca.
+Enunciado del alcance
+Existe un documento completo y coherente entre sus partes que contiene todos los elementos descritos al respecto. El cliente o destinatario y el patrocinador validan el documento; un miembro del equipo de trabajo lo verifi ca.
+EDT
+El gráfi co presenta todos los entregables considerados en el enunciado del alcance, y para
+cada uno de ellos se desglosan las tareas que deben realizarse para obtenerlos. El cliente
+o destinatario y el patrocinador validan el documento; un miembro del equipo de trabajo
+lo verifi ca.

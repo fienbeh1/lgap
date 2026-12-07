@@ -1,0 +1,22 @@
+12.8 ANOVA de dos vías con interacción
+paralelos o se cruzan, esto sugiere una interacción entre los factores. En la gráfica anterior se
+sugiere una interacción porque:
+• Los segmentos de recta de Zollaco y Filbeck se cruzan entre sí.
+• El segmento de recta de Snaverly de la carretera 6 a West End cruza tres segmentos de
+recta.
+Estas observaciones sugieren una interacción entre el conductor y la ruta.
+Prueba de hipótesis para detectar interacción
+El siguiente paso es realizar pruebas estadísticas para investigar aún más los efectos de interacciones posibles. En resumen, el estudio de los tiempos de recorrido plantea varias preguntas:
+• ¿Hay alguna interacción entre rutas y conductores?
+• ¿Los tiempos de recorrido de los conductores son iguales?
+• ¿Los tiempos de recorrido de las rutas son iguales?
+De las tres preguntas, la de mayor interés es sobre la prueba de interacciones.
+Estas preguntas se investigan en forma estadística al ampliar el procedimiento ANOVA de
+dos vías de la sección anterior. Hay que agregar otra fuente de variación, la interacción. Sin
+embargo, a fin de estimar la suma de “error” de los cuadrados, son necesarias al menos dos
+mediciones para cada combinación conductor/ruta. Por ello, suponga que se repite el experimento de la página 430 con la medición de dos o más tiempos de recorrido de cada combinación conductor/ruta. Entonces, se replica el experimento. Ahora hay tres observaciones por
+cada combinación de conductor/ruta. Con la media de tres tiempos de recorrido por cada
+combinación se obtiene una medida más confiable del tiempo de recorrido medio. Los resultados de la duplicación del experimento aparecen en la siguiente tabla de Excel. Observe que,
+para poder emplear este software estadístico, los datos deben ingresar exactamente en este
+formato.
+-

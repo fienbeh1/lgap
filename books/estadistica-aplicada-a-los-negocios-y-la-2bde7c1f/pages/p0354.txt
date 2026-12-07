@@ -1,0 +1,71 @@
+Repaso de los capítulos 8 y 9
+5. Los comandos de Excel para el intervalo de confianza de las
+cantidades que se gastan en el centro comercial de Inlet
+Square de la página 312 son los siguientes:
+a)
+De la barra de menú, seleccione Data. En el extremo
+derecho, seleccione, Data Analysis y Descriptive Statistics, y haga clic en OK.
+b)
+Para el Input Range escriba A1:A21, haga clic en
+Labels in first row, escriba C1 como Output Range,
+haga clic en Summary statistics y Confidence Level
+for Mean, y, en seguida, en OK.
+Capítulo 9
+Respuestas a las autoevaluaciones
+p
+1 400
+.30
+9-1
+a) Desconocido. Se trata del valor que se desea calcular.
+b) $20 000, estimador puntual.
+9-3
+a)
+$20 000
+2.58 $3 000
+$20 000
+$1 224
+b) 30  2.58(.0122)  .30  .03
+c) El intervalo se encuentra entre 0.27 y 0.33. Alrededor
+c)
+de 99% de los intervalos construidos de forma similar
+incluirían la media poblacional.
+d) Los puntos extremos del intervalo de confianza son
+$18 776 y $21 224. Aproximadamente 99% de los
+intervalos construidos de forma similar incluirían la
+media poblacional.
+10  1.8 s  C
+11.6
+10  1  1.1353
+n  a2.58(.279)
+.05
+b
+ 207.26
+9-4
+. La muestra debe redonC
+.375  1.96 C
+dearse a 208.
+X  18
+9-2
+a)
+250  40
+250  1 
+.375(1  .375)
+1.80  2.262 1.1353
+ 1.80  0.81
+9-5
+b) La media poblacional no se conoce. El mejor estima40
+dor es la media de la muestra, 1.8 días.
+.375  1.96(.0765)(.9184)  .375  .138
+c)
+Los puntos extremos son 0.99 y 2.61.
+d) Se utiliza t porque no se conoce la desviación estándar.
+e) El valor de 0 no se encuentra en el intervalo. No es
+razonable concluir que la cantidad media de días de
+ausencias laborales sea de 0 por empleado.
+Repaso de los capítulos 8 y 9
+El capítulo 8 comenzó con la descripción de las razones por las que es necesario el muestreo. Se hacen
+muestreos porque con frecuencia es imposible estudiar cada elemento o individuo que integran algunas poblaciones. Resultaría muy costoso y consumiría demasiado tiempo, por ejemplo, ponerse en
+contacto con todos los ejecutivos de bancos de Estados Unidos y registrar sus ingresos anuales.
+Asimismo, el muestreo con frecuencia destruye el producto. Un fabricante de medicamentos no puede
+probar las propiedades de cada tableta elaborada, pues no le quedaría nada para vender. Por consiguiente, para calcular un parámetro poblacional, se selecciona una muestra de la población. Una muestra forma parte de la población. Debe tenerse cuidado en garantizar que cada miembro de la población
+tenga la misma oportunidad de que se le elija; de otra manera, las conclusiones pueden estar sesga-

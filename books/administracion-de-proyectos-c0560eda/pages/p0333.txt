@@ -1,0 +1,36 @@
+Procedimientos de planifi cación del proyecto 309
+Sinopsis
+La planifi cación constituye la segunda fase de la gestión del proyecto. Consiste en formularlo planifi cando su alcance, tiempo y costo, los cuales permiten obtener el cronograma,
+presupuesto y fl ujo de efectivo correspondientes. Para iniciar la planifi cación es necesario
+disponer del enunciado del trabajo a realizar. Los proyectos pueden ser de cualquier índole
+—consultoría, investigación, desarrollo tecnológico, innovación de productos, procesos o
+servicios—, siempre que ofrezcan en principio un benefi cio de negocios a la organización.
+A continuación describimos el procedimiento a utilizar para la fase de planifi cación,
+haciendo énfasis en las políticas y en la forma de proceder.
+Contenido
+I. Objetivo del procedimiento
+II. Alcance del procedimiento
+III. Planificación del proyecto
+1. Planificación del alcance
+2. Planificación del tiempo
+3. Planificación del costo
+IV. Formatos para la planificación del proyecto
+I. Objetivo del procedimiento
+Sirve para planifi car el proyecto atendiendo los aspectos de negocios, gestión y cumplimiento
+con los criterios institucionales de realización del proyecto, de manera tal que se mejore
+la probabilidad de éxito del esfuerzo a realizar.
+II. Alcance del procedimiento
+Este paso se utiliza para planifi car los proyectos que se realicen en toda la empresa. La propuesta es que sea el director del proyecto el que efectúe este procedimiento. De las nueve
+áreas de conocimiento que contempla el Project Management Institute (PMI), sugerimos trabajar sólo tres: alcance, tiempo y costo. Estos trabajos deberán estar apoyados por el software
+de WBS Chart Pro y MS Project. Los productos obtenidos de esta etapa deben ser puestos a
+consideración del cliente, el patrocinador y otras personas involucradas en el proyecto.
+III. Planifi cación del proyecto
+1. Planificación del alcance
+a) Recolección y documentación de requisitos
+Los requisitos (también conocidos como requerimientos) de un proyecto deben
+ser definidos y documentados. Éstos nos permiten especificar las necesidades y
+expectativas de los involucrados que deben ser cumplidas. Es importante incluir
+tanto los requisitos de los productos a desarrollar como los del proyecto mismo. Los primeros se refieren, por ejemplo, a las capacidades y características
+de los entregables: funciones, aspecto físico, desempeño, facilidad de uso, etc.
+Los segundos detallan los requisitos del negocio, restricciones del cronograma
+de entregas, requisitos de administración del proyecto, etc. Los productos de

@@ -1,0 +1,36 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+Una empresa que cuenta con 50 empleados desea obtener una muestra sistemática de tamaño 5.
+¿Cuáles empleados formarán la muestra?
+EJEMPLO 3
+Solución
+1. Calcular k 5 N/n k 5 50/5 5 10
+2. Elegir un número en forma aleatoria entre 1 y 10 (por ejemplo, 3).
+3. Obtener la muestra.
+primer empleado de la muestra: 3
+segundo empleado: 3 1 k 5 13
+tercer empleado: 3 1 2k 5 23, etcétera.
+Empleados de la compañía
+La muestra se integrará con los empleados 3, 13, 23, 33 y 43.
+Este tipo de muestreo se emplea mucho en secretarías de Estado o en despachos contables (por
+ejemplo, cuando se llevan a cabo auditorías) y en cualquier oficina o despacho (para seleccionar
+expedientes o tarjetas de los archivos).
+Muestreo estratificado
+Este tipo de muestro se efectúa a partir de una población finita, en la cual la mayoría de los elementos son heterogéneos. A la población se le divide en grupos llamados estratos. Cada estrato es
+más homogéneo en su interior con respecto a las características que se estudian, pero heterogéneos entre sí. Su tamaño puede ser igual o diferente al de los otros y son mutuamente excluyentes.
+N
+N1
+N2
+N3
+N4
+…………
+Nj
+N 5 N1 x N2 x … x Ni i 5 1, 2, .... j
+N 5 N1 1 N2 1 … 1 Ni
+Se toma una muestra aleatoria de cada estrato, y al unirse todas las muestras se obtiene la muestra
+representativa de la población.
+n 5 n1 x n2 x … x ni i 5 1, 2, ..... j
+n 5 n1 1 n2 1 … 1 ni
+Al utilizar el muestreo estratificado surge la importante cuestión: ¿de qué tamaño debe ser la
+muestra que se tomará de cada estrato? El tamaño depende de cuán homogéneo o heterogéneo sea
+el estrato; así, entre más homogéneo sea este, menor será el tamaño de la muestra (porque los
+elementos son tan parecidos que no es necesario tomar un gran número de ellos), por lo cual es

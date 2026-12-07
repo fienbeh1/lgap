@@ -1,0 +1,53 @@
+Solución
+Solución 1
+Sea x el precio de los pantalones antes del aumento. Si el aumento fue del 15% sobre
+el precio x, entonces:
+Aumento  15% de x  0.15x
+El precio actual se forma de la siguiente manera:
+Precio anterior  Aumento  Precio actual
+Es decir,
++
+=
+x
+x
+0.15
+Esto es:
+x
+1.15
+x
+1.15
+$480
+Solución 2
+Como se conoce el valor final, que es 552, y el cambio porcentual, que es 15%, entonces
+se utiliza la ecuación (2.1), despejando N1:
+=
++
+=
++
+=
+N
+N
+cp
+0.15
+1.15
+N
+$480
+■
+Ejemplo 2.10
+Un monitor lcd de 20” para computadora cuesta $3000, iva incluido. Calcule:
+a) El precio del monitor antes del iva.
+b) El importe del iva.
+Solución
+a) Sea x  precio del monitor antes del impuesto. Como el iva es el 16% del precio
+del monitor, entonces:
+iva  16% de x  (0.16) (x)  0.16x
+Si al precio del monitor antes de impuesto se le suma el impuesto, se obtiene
+la cantidad total por pagar por él; esto es:
+x  0.16 x  3000
+1.16 x  3000
+Por lo tanto,
+x  $2586.21
+b) El impuesto por pagar es el 16% del precio del monitor; esto es:
+iva por pagar  16% de $2586.21  (0.16) (2586.21)  $413.79
+■
+Porcentaje y sus aplicaciones

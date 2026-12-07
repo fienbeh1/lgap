@@ -1,0 +1,30 @@
+266 Administración de proyectos
+5.1 Propósito de los procesos de ejecución,
+seguimiento y control
+El objetivo primordial del proceso de ejecución es obtener los entregables del proyecto.
+Además, pone intención en el adecuado reclutamiento del recurso humano y su integración. De igual manera, este proceso tiene la fi nalidad de comunicar a los interesados el
+estado de los productos y acerca del trabajo realizado.
+El proceso de seguimiento y control tiene el objetivo de observar los desempeños y
+recomendar acciones correctivas, así como controlar los cambios al alcance del proyecto
+para poder aprobar y formalizar actualizaciones que dan como resultado una nueva línea
+base del proyecto.
+Ejecución
+(Re)
+Planificación
+Seguimiento
+y control
+Figura 5.1 Interacción de los procesos
+De lo anterior se desprende que las fases de ejecución y de seguimiento y control coinciden en el tiempo e interactúan entre sí para obtener los entregables de acuerdo con
+los requerimientos del cliente o destinatario. Por otro lado, el control afecta también el
+proceso de planifi cación, como podemos ver en la fi gura 5.1.
+5.2 Roles principales en los procesos de ejecución,
+seguimiento y control
+ROL
+Administrador del proyecto
+Coordinar los esfuerzos del equipo de trabajo. Asegurar la correcta ejecución
+de los procesos. Administrar el control de cambios. Atender a los involucrados
+y en general operar el plan de comunicación. Gestionar los confl ictos que se
+presenten realizando las consultas que sean necesarias.
+Equipo de trabajo
+Producir los entregables del proyecto. El recurso humano designado para ese fi n
+deberá realizar las tareas de aseguramiento y control de la calidad.

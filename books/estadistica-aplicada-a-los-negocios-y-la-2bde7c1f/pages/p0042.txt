@@ -1,0 +1,48 @@
+Ejercicios del capítulo
+que pueden almacenarse. Sin embargo, usted prefiere las melodías de Broadway, que son más
+largas. Usted desea calcular cuántas melodías de Broadway podrá guardar en su reproductor
+MP3.
+9. Antes, las salidas en las carreteras interestatales se numeraban sucesivamente a partir del borde
+oeste o sur de un estado. Sin embargo, recientemente el Departamento de Transporte cambió
+muchos de estos números para que concordaran con los señalados en los marcadores de millas
+a lo largo de la carretera.
+a) ¿De qué nivel de medición eran los datos sobre los números consecutivos de las salidas?
+b) ¿De qué nivel de medición son los datos sobre los números asentados en los marcadores?
+c) Exponga las ventajas del nuevo sistema.
+10. Un sondeo solicita a un gran número de estudiantes universitarios que den información sobre las
+siguientes variables: el nombre de su proveedor de servicios de telefonía celular (AT&T, Verizon,
+etc.), los números de minutos que utilizaron durante el último mes (200, 400, por ejemplo) y su nivel
+de satisfacción con el servicio (Terrible, Adecuado, Excelente y así sucesivamente). ¿Cuál es la
+escala de datos para cada una de estas tres variables?
+11. Recientemente, las tiendas Barnes & Noble comenzaron a vender la Nook, un dispositivo mediante el cual se pueden descargar electrónicamente más de 1 500 libros, y leerlos en un pequeño
+monitor en vez de comprarlos. Asuma que usted tiene el número de Nook vendidas cada día
+durante el último mes, en la tienda de Barnes & Noble del Market Commons Mall en Riverside,
+California. Describa una condición en la que esta información podría ser considerada una muestra. Ejemplifique una segunda situación en la que los mismos datos podrían ser considerados una
+población.
+12. Utilice los conceptos de muestra y población para describir por qué una elección presidencial no
+es igual a una encuesta “de salida” del electorado.
+13. Ubique las variables en las siguientes tablas de clasificación. Resuma en cada tabla sus observaciones y evalúe si los resultados son verdaderos. Por ejemplo, el salario se presenta como una
+variable cuantitativa continua. También es una variable de escala de razón.
+a) Salario
+b) Género
+c) Volumen de ventas de reproductores MP3
+d) Preferencia por los refrescos
+e) Temperatura
+f) Resultados del Salvation Attitude Test (SAT)*
+g) Lugar que ocupa un estudiante en clase
+h) Calificaciones de un profesor de finanzas
+i)
+Cantidad de computadoras domésticas
+Variable discreta
+Variable continua
+Cualitativa
+Cuantitativa
+a) Salario
+Discreta
+Continua
+Nominal
+Ordinal
+Intervalo
+Razón
+a) Salario
+* N. del E. El SAT es un examen propuesto por E.D. Hirsch, quien argumentaba que de nada servían las técnicas pedagógicas en boga si los estudiantes no contaban con un bagaje de conocimientos que fundamentaran su aprendizaje.

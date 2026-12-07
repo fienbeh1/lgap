@@ -1,0 +1,51 @@
+4.4 Otras medidas de posición
+Cuartil 1
+Cuartil 3
+Autoevaluación 4-2
+El departamento de control de calidad de Plainsville Peanut Company verifica el peso de un frasco
+de crema de cacahuate de ocho onzas. Los pesos de la muestra de nueve frascos fabricados la
+hora pasada son los siguientes:
+7.69
+7.72
+7.8
+7.86
+7.90
+7.94
+7.97
+8.06
+8.09
+a)
+¿Cuál es el peso mediano?
+b)
+Determine los pesos correspondientes del primer y tercer cuartiles.
+Ejercicios
+11. Determine la mediana y los valores correspondientes al primer y tercer cuartiles en los siguientes
+datos.
+12. Determine la mediana y los valores correspondientes al primer y tercer cuartiles en los siguientes
+datos.
+5.24
+6.02
+6.67
+7.30
+7.59
+7.99
+8.03
+8.35
+8.81
+9.45
+9.61
+10.37
+10.39
+11.86
+12.22
+12.71
+13.07
+13.59
+13.89
+15.42
+13. Thomas Supply Company, Inc., es un distribuidor de generadores de gas. Como en cualquier
+negocio, el tiempo que emplean los clientes para pagar sus recibos es importante. En la siguiente lista, en orden de menor a mayor, aparece el tiempo, en días, de una muestra de facturas de
+Thomas Supply Company, Inc.
+a) Determine el primer y tercer cuartiles.
+b) Determine el segundo y el octavo deciles.
+c) Determine el 67o. percentil.

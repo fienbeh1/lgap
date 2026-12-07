@@ -1,0 +1,66 @@
+Capítulo 3 Probabilidad
+d) ¿Cuál es la probabilidad de que el pedido sea de la lía) ¿Cuál es la probabilidad de que una bomba instalada
+nea económica, dado que el comprador es una mujer?
+en la unidad habitacional trabaje el tiempo promedio
+marcado en el instructivo de las bombas?
+e) Demostrar que ser comprador mujer y hacer un pedido
+b) ¿Cuál es la probabilidad de que sea producida por la
+de ropa económica son sucesos independientes.
+fábrica B, dado que trabaja el tiempo promedio indicado en el instructivo?
+38. ¿Cuál es la probabilidad de obtener en la extracción de
+una carta de una baraja de 52 cartas
+43. El ingeniero de control de calidad de una fábrica de juegos inflables desea determinar en qué turno de producción se fabricó un juguete inflable que posteriormente se
+reventó. La fábrica tiene tres turnos: matutino, vespertino y nocturno. Al revisar las estadísticas anteriores, de
+los juguetes inflables producidos por la fábrica 40% salió del turno matutino, 40% del vespertino y 20% del
+nocturno. Cinco por ciento de los juguetes inflables producidos en el turno matutino se reventó, 10% del turno
+vespertino y 20% del nocturno. Encontrar la probabilidad de que el juguete inflable que se reventó haya sido
+producido en el turno matutino.
+a) un as?
+b) ¿qué en dos extracciones consecutivas, salgan dos
+ases?
+39. ¿Cuál es la probabilidad de obtener en las dos primeras
+extracciones una carta que no sea as de una baraja de 52
+cartas?
+40. Se tiene un lote de automóviles que consta de 25 de dos
+puertas y 35 de cuatro puertas. El encargado de servicio
+toma al azar dos juegos de llaves y se las da al chofer
+para traer dos carros de dos puertas al servicio para entregarlos a sus dueños a las cinco de la tarde; la forma de
+seleccionar las llaves fue sin sustitución. ¿Cuál es la probabilidad de que el segundo juego de llaves también sea
+de un automóvil de dos puertas?
+44. La constructora Urbitec, S.A. de C.V. quiere determinar si
+debería presentar una oferta para una licitación de un
+centro plaza comercial. En el pasado, la principal competidora de Urbitec, la constructora Zab, S.A. de C.V., ha
+presentado ofertas 10% del tiempo. Si la compañía Zab,
+S.A. de C.V. no cotiza en esta ocasión, la probabilidad de
+que Urbitec, S.A. de C.V., obtenga la obra es de 50%; si
+Zab cotiza la obra, la probabilidad de que Urbitec obtenga la obra es de 25%. Encontrar las siguientes probabilidades:
+41. En la frontera sur del país se instalaron hace dos años
+tres compañías maquiladoras de camisas de vestir para
+hombre; las cuales se denominan fábricas A, B y C. Se
+sabe que la fábrica A produce el doble de artículos que la
+B, y que esta y la C producen el mismo número de camisas. Con base en datos estadísticos de control de calidad
+se sabe que la producción de camisas defectuosas de la
+fábrica A es de 1.5%, de la B también 1.5% y la C 2%.
+El lote total de camisas producidas por mes por las tres
+fábricas es vendido a la cadena de tiendas departamentales Puerto de Progreso, cuyo encargado de recibir la
+mercancía selecciona una camisa en forma aleatoria.
+a) Si la constructora Urbitec, S.A. de C.V., gana el contrato, ¿cuál es la probabilidad de que la constructora
+Zab, S.A. de C.V., no haya cotizado?
+b) ¿Cuál es la probabilidad de que la constructora Urbitec
+S.A. de C.V., gane el contrato?
+a) ¿Cuál es la probabilidad de que sea defectuosa (D)?
+45. Una fábrica maquiladora tiene tres máquinas, A, B y C.
+Todas producen al mismo tipo plumas PX y CX. De todas
+las plumas producidas, la máquina A produce 60%, la B
+30% y la C 10%; además, 40% de todas las plumas hechas por la máquina A es pluma PX, 50% por la B es PX,
+70% por la C es PX. Una pluma producida por esta fábrica es seleccionada aleatoriamente y se determina que es
+una PX. Con el conocimiento de que es una pieza PX,
+encuentre la probabilidad de que la pluma haya sido fabricada por la máquina A.
+b) ¿Cuál es la probabilidad de que sea producida por la
+fábrica B, dado que es defectuosa?
+42. A una compañía de mantenimiento le interesa conocer
+cómo trabajan las bombas de agua instaladas en una unidad habitacional de 60 edificios. Las bombas han sido
+vendidas por dos compañías, B1 y B2; instaladas en proporción cuatro a dos por B1 y B2. Se sabe que 85% de las
+bombas de la compañía B1 y 95% de la compañía B2,
+permanecen trabajando el tiempo promedio indicado en
+el instructivo antes de recibir su primer mantenimiento.

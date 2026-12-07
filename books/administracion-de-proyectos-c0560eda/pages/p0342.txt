@@ -1,0 +1,54 @@
+318 Administración de proyectos
+7. Reglas de negocio
+8. Impacto en otras áreas organizacionales
+9. Requisitos de soporte y entrenamiento
+10. Supuestos y restricciones
+Matriz de rastreo
+1. Necesidades, oportunidades, metas y objetivos
+2. Alcance/entregables de la EDT
+3. Diseño del producto
+4. Desarrollo del producto
+5. Estrategias y escenarios de prueba
+Enunciado del alcance
+1. Justificación
+2. Metodología
+3. Alcance
+4. Productos a entregar
+5. Criterios de éxito
+6. Factores de éxito
+Opcional
+7. Organización inicial del proyecto
+8. Riesgos inicialmente identificados
+9. Cronograma con hitos del proyecto
+10. EDT inicial
+11. Estimado inicial del costo del proyecto; orden de magnitud
+12. Requisitos de administración de la configuración del proyecto
+13. Requisitos de aprobación
+14. Matriz de flexibilidad
+EDT del proyecto
+Nombre del
+proyecto PAP
+Producto a
+Producto a
+Producto a
+Producto a
+entregar 1
+entregar 2
+entregar 3
+entregar n
+Tarea a)
+Tarea a)
+Tarea a)
+Tarea a)
+Tarea b)
+Tarea b)
+Tarea b)
+Tarea b)
+Tarea c)
+Tarea c)
+Tarea c)
+Tarea c)
+Tarea m)
+Tarea o)
+Tarea p)
+Tarea q)

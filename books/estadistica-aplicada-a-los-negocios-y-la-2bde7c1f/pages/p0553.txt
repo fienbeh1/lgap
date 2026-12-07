@@ -1,0 +1,28 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+caso del aislamiento, el rango t es 3.119 y tiene un valor p de 0.007. Como en el caso de la
+temperatura, el valor p es menor a 0.05, así que se concluye que el coeficiente de regresión
+del aislamiento no es igual a cero y debe ser incluido en la ecuación para pronosticar el costo
+de calefacción. En contraste a estas dos variables, el valor p para probar el coeficiente de
+regresión de la “antigüedad del calefactor” es 0.148. Claramente es mayor que 0.05, por lo que
+podemos concluir que el coeficiente de regresión de la “antigüedad del calefactor” podría
+igualar a 0. Además, como variable independiente no es un factor de predicción significativo
+del costo de calefacción. De esta forma, la antigüedad del calefactor no debe ser incluida en
+la ecuación para pronosticar los costos de calefacción.
+En este punto, es necesario elaborar una estrategia para eliminar variables independientes. En el caso de Salsberry Realty había tres variables independientes, una de las cuales (la
+antigüedad del calentador) tenía un coeficiente de regresión que no fue distinto de 0. Es obvio
+que se debe omitir esa variable y volver a efectuar la ecuación de regresión. La siguiente es
+la captura de pantalla de Minitab, donde el costo de calefacción es la variable dependiente,
+y la temperatura externa y la cantidad de aislamiento, las variables independientes.
+A continuación se resumen los resultados de esta nueva captura de pantalla de Minitab:
+1.
+La nueva ecuación de regresión es:
+Yˆ  490.29  5.1499X1  14.718X2
+Observe que los coeficientes de regresión de la temperatura externa (X1) y la cantidad de
+aislamiento (X2) son similares, pero no iguales, cuando se incluyó la variable independiente, antigüedad del calentador. Compare la ecuación anterior con la de la captura de pantalla de Excel de la página 525. Los dos coeficientes de regresión son negativos, como en
+la ecuación anterior.
+2.
+Los detalles de la prueba global son los siguientes:
+H1:
+H0: 1  2  0
+No todas las i  0
+La distribución F es el estadístico de prueba, y hay k  2 grados de libertad en el numerador y n  (k  1)  20  (2  1)  17 grados de libertad en el denominador. Con el nivel

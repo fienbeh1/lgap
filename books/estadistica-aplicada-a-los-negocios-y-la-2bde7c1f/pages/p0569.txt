@@ -1,0 +1,48 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Hasta aquí, 86.98% de la variación del costo de calefacción se explica por las tres variables independientes, temperatura, garaje e aislamiento. Éste es el mismo valor R2 y la
+misma ecuación de regresión determinados en la página 538, excepto por diferencias de
+redondeo.
+4.
+En esta etapa se detiene el procedimiento por pasos. Esto significa que la variable independiente, antigüedad, no contribuye de manera significativa al coeficiente de determinación.
+En el método por pasos se desarrolló la misma ecuación de regresión, seleccionó las mismas
+variables independientes y determinó el mismo coeficiente de determinación que en las pruebas global e individual descritas antes en este capítulo. Las ventajas del método por pasos es
+que es más directo que una combinación de los procedimientos global e individual.
+También hay otros métodos para seleccionar variables. Al método por pasos también se
+le denomina método de selección hacia adelante, debido a que se inicia sin variables independientes y agrega una variable independiente a la ecuación de regresión en cada iteración.
+Asimismo existe el método de eliminación hacia atrás, que comienza con todo el conjunto
+de variables y elimina una variable independiente en cada iteración.
+En los métodos descritos hasta aquí se considera una variable a la vez, y se decide si se
+incluye o se elimina esa variable. Otro enfoque es la regresión del mejor subconjunto. En
+este método se considera el mejor modelo con una variable independiente, el mejor modelo
+con dos variables independientes, el mejor modelo con tres, y así sucesivamente. El criterio es
+encontrar el modelo con el valor R2 mayor, sin que importe el número de variables independientes. Asimismo, no es necesario que cada una de ellas tenga un coeficiente de regresión
+distinto de cero. Como cada variable independiente puede incluirse o no, hay 2k  1 modelos posibles, donde k se refiere al número de variables independientes. En el ejemplo del costo
+de calefacción hay cuatro variables independientes, por lo que hay 15 modelos de regresión
+posibles, determinados por 24  1  16  1  15. Todos los modelos de regresión se examinarían con una variable independiente, todas las combinaciones con dos variables independientes, todas las combinaciones con tres variables independientes, y la posibilidad de utilizar
+las cuatro variables independientes. La ventaja del método del mejor subconjunto es que
+ayuda a examinar combinaciones de variables independientes no consideradas en el método
+por pasos. Este proceso se encuentra disponible en Minitab y MegaStat.
+Ejercicios
+9.
+El gerente de producción de High Point Sofa and Chair, importante fabricante de muebles ubicado en Carolina del Norte, estudia las calificaciones de desempeño laboral de una muestra de 15
+electricistas de mantenimiento empleados en la compañía. Para ingresar al departamento de mantenimiento eléctrico, el departamento de recursos humanos les aplica un examen de aptitud. El
+gerente de producción obtuvo la calificación de cada electricista incluido en la muestra. Además,
+determinó cuáles electricistas eran miembros de un sindicato (código  1) y cuáles no lo eran
+(código  0). La información muestral es la siguiente.
+Calificación de
+Calificación en el
+Miembro
+Trabajador
+desempeño laboral
+examen de aptitud
+de sindicato
+Abbott
+Anderson
+Bender
+Bush
+Center
+Coombs
+Eckstine
+Gloss
+Herd
+(continúa)

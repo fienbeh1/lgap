@@ -1,0 +1,23 @@
+toma en consideración en el análisis de las variaciones de eficiencia de mano de obra directa
+mediante el uso de las unidades equivalentes como medida de producción. También se preparan
+informes semanales y mensuales de las variaciones de la eficiencia de la mano de obra directa
+para información de la gerencia.
+Contabilidad de los Costos Indirectos de Fabricación
+Los costos indirectos reales incurridos durante enero ascendieron a $380 000 de los cuales $170
+000 eran variables y $210 000 eran fijos. Los costos indirectos reales variables estaban
+formados por materiales indirectos por valor de $19 600, sueldos de supervisión que totalizaban
+$132 000, y reparaciones de máquinas por un total de $18 400. El asiento
+5 registra el incurrimiento de los costos indirectos de fabricación reales. Los créditos se hacen
+a cuentas tales como caja, cuentas por pagar, pasivo acumulado, activo pa- gado por adelantado
+y asignación para depreciación. Asiento 5:
+Control de costos indirectos de fabricación 380 000
+Cuentas varias.
+380 000
+Los costos indirectos de fabricación se aplican a la producción al final de cada mes. A fines de
+enero, los costos indirectos estándar que ascendían a $267 300, se aplicaron a la producción,
+resultado que se obtiene multiplicando las horas estándar de mano de obra de grado A (891)
+por la tasa estándar de costos indirectos de fabricación ($300). El asiento 6 registra la aplicación
+de los costos indirectos de fabricación a la producción.
+Asiento 6:
+Trabajos en proceso 267 300
+Costos indirectos de fabricación aplicados. 267 300

@@ -1,0 +1,94 @@
+Demanda de un factor de producción
+◆Demanda de un factor de
+meras dos columnas indican el plan de producto total
+para la panadería. La tercera muestra el producto marginal del trabajo, es decir, el cambio en el producto total
+que resulta del aumento en una unidad de la cantidad
+de trabajo empleada. (Para un rápido repaso de estos
+conceptos, consulte el capítulo 11, páginas 253-256.)
+producción
+La demanda de un factor de producción se denomina
+demanda derivada, porque se deriva de la demanda de los
+bienes y servicios que produce el factor. Hemos visto, en
+los capítulos 10 a 15, cómo una empresa determina la
+producción que maximiza sus utilidades. Las cantidades
+demandadas de los factores de producción son una consecuencia de las decisiones de producción de las empresas. Una empresa contrata las cantidades de factores de
+producción que maximizan sus utilidades.
+Angelo vende pan al precio de mercado corriente de
+2 dólares por hogaza. Teniendo en cuenta esta información, podemos calcular el valor del producto marginal
+(la cuarta columna), el cual es igual al precio multiplicado por el producto marginal. Por ejemplo, el producto
+marginal de contratar un segundo trabajador es de 6 hogazas por hora. Cada hogaza vendida aporta 2 dólares,
+por lo que el valor del producto marginal del segundo
+trabajador es de 12 dólares (6 hogazas a 2 dólares
+cada una).
+Para decidir la cantidad de un factor de producción
+que debe contratar, una empresa compara el costo de
+contratar una unidad adicional del factor con el valor
+que éste tiene para la empresa. El costo de contratar una
+unidad adicional de un factor de producción es el precio
+del factor. El valor para la empresa de contratar una unidad más de un factor de producción se conoce como el
+valor del producto marginal del factor. El valor del producto marginal es igual al precio de una unidad de producción multiplicado por el producto marginal del factor
+de producción.
+Demanda de trabajo de una empresa
+El valor del producto marginal del trabajo nos indica lo
+que vale un trabajador adicional para una empresa, esto
+es, el ingreso que la empresa obtiene al contratar un trabajador más. La tasa salarial nos dice lo que un trabajador
+adicional le cuesta a la empresa.
+Para estudiar la demanda de un factor de producción,
+usaremos el trabajo como ejemplo. No obstante, lo que
+aquí aprenderemos acerca de la demanda de trabajo se
+aplica también a la demanda de todos los factores de
+producción.
+El valor del producto marginal del trabajo junto con
+la tasa salarial determina la cantidad de trabajo que demanda una empresa. Como el valor del producto marginal disminuye a medida que la cantidad de trabajo
+empleado aumenta, podemos aplicar una regla sencilla
+para maximizar las utilidades: contratar la cantidad de
+trabajo a la que el valor del producto marginal es igual
+a la tasa salarial.
+Valor del producto marginal
+La tabla 18.1 muestra cómo calcular el valor del producto
+marginal del trabajo de la Panadería de Angelo. Las priSi el valor del producto marginal del trabajo excede
+la tasa salarial, una empresa puede aumentar sus
+TABLA 18.1
+Valor del producto marginal en la Panadería de Angelo
+Valor del
+Cantidad
+Producto
+Producto
+producto
+de trabajo
+total
+marginal
+marginal
+(T )
+(PT )
+(PM = ΔPT/ΔT)
+(VPM = PM × P)
+(trabajadores)
+(hogazas por hora)
+(hogazas por trabajador)
+(dólares por trabajador)
+El valor del producto marginal
+del trabajo es igual al precio del
+producto multiplicado por el producto marginal del trabajo. Si
+Angelo contrata a 2 trabajadores,
+el producto marginal del segundo
+trabajador es de 6 hogazas por
+hora (en la tercera columna).
+El precio de una hogaza es de
+2 dólares, así que el valor del
+producto marginal del segundo
+trabajador es de 2 dólares por
+hogaza multiplicados por 6 hogazas por hora, lo que equivale
+a 12 dólares por hora (en la
+cuarta columna).
+A
+0 . . . . . . . . . . . . 7
+B
+7 . . . . . . . . . . . . 6
+C
+13 . . . . . . . . . . . . 5
+D
+18 . . . . . . . . . . . . 4
+E
+22 . . . . . . . . . . . . 3
+F

@@ -1,0 +1,54 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+De regreso a la distribución del ingreso semanal de los supervisores de turno de la industria del
+vidrio (  $1 000,   $100), ¿cuál es el área bajo la curva normal entre $1 150 y $1 250?
+Ejemplo
+De nuevo, el caso se divide en dos partes, por lo que se aplica la fórmula (7-5). Primero halle
+el valor z relacionado con un salario semanal de $1 250:
+Solución
+z
+$1 250
+$1 000
+$100
+2.50
+En seguida determine el valor z de un salario semanal de $1 150:
+z
+$1 150
+$1 000
+$100
+1.50
+De acuerdo con el apéndice B.1, el área relacionada con un valor z de 2.50 es de 0.4938.
+Así, la probabilidad de un salario semanal entre $1 000 y $1 250 es de 0.4938. De manera similar, el área asociada con un valor z de 1.50 es 0.4332; de este modo, la probabilidad de un salario semanal entre $1 000 y $1 150 es de 0.4332. La probabilidad de un salario semanal entre
+$1 150 y $1 250 se calcula al restar el área asociada con un valor z de 1.50 (0.4332) de la probabilidad asociada con un valor z de 2.50 (0.4938). Por consiguiente, la probabilidad de un
+salario semanal entre $1 150 y $1 250 es de 0.0606. En notación probabilística: P($1 150
+ingreso semanal 
+ $1 250)  .4938  .4332  .0606.
+.4332
+.0606
+2.50
+$1 000
+$1 150
+Escala de ingresos
+Escala de z
+$1 250
+1.50
+En síntesis, hay cuatro situaciones relacionadas con la determinación del área bajo la
+curva de la distribución de probabilidad normal estándar.
+1.
+Para determinar el área entre 0 y z (o –z), se busca la probabilidad directamente en la tabla.
+2.
+Para determinar el área más allá de z (o –z), se localiza la probabilidad de z en la tabla y
+se resta dicha probabilidad de 0.5000.
+3.
+Para determinar el área entre dos puntos que se localizan en diferentes lados de la media,
+se determinan los valores z y se suman las probabilidades correspondientes.
+4.
+Para determinar el área entre dos puntos que se localizan en el mismo lado de la media,
+se determinan los valores z y se resta la probabilidad menor de la mayor.
+Autoevaluación 7-5
+Refiérase a la autoevaluación 7-4. La temperatura del café que se vende en el Coffee Bean Café
+sigue una distribución de probabilidad normal, con una media de 150 grados. La desviación estándar de esta distribución es 5 grados.
+a)
+¿Cuál es la probabilidad de que la temperatura del café esté entre 146 y 156 grados?
+b)
+¿Cuál es la probabilidad de que la temperatura del café sea de más de 156 pero menos de 162
+grados?

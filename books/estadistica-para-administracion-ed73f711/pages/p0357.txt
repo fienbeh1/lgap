@@ -1,0 +1,65 @@
+Pruebas con dos muestras
+(
+)
+(
+)
+p
+p
+P
+P
+Z
+(
+)⎛
+⎞
+⎠⎟
+p
+p
+n
+n
+⎝⎜
+En el cuadro 8.10 se muestra un resumen de las diferentes pruebas de hipótesis que pueden
+realizarse para diferencias entre proporciones cuando las muestras son grandes (n1 $ 30 y n2 $ 30).
+C
+Cuadro 8.10
+No hay diferencia entre los
+parámetros de las poblaciones
+H0 : p1 5 p2
+H1 : p1 ? p2
+El valor de la diferencia
+es menor que cero
+H0 : p1 2 p2 # 0
+H1 : p1 2 p2 . 0
+El valor de la diferencia
+es mayor que cero
+H0 : p1 2 p2 $ 0
+H1 : p1 2 p2 , 0
+Los pasos para realizar esta prueba de hipótesis son similares a los de las pruebas de hipótesis
+anteriores; sin embargo, en este caso el estadístico de prueba es una distribución de probabilidad
+normal estandarizada (Z), la cual se define para probar la diferencia entre proporciones poblacionales con dos muestras grandes.
+Una compañía lanza al mercado un producto novedoso en las áreas metropolitanas de la Ciudad
+de México y Toluca, en México. La publicidad empleada en este lanzamiento en la Ciudad de
+México se fundamenta en anuncios en la televisión abierta, mientras que en la ciudad de Toluca la
+campaña publicitaria es una mezcla equilibrada de anuncios en televisión, radio y periódicos. Un
+mes después del inicio de la campaña se realiza una encuesta para determinar el conocimiento del
+producto en estos mercados (cuadro 8.11).
+EJEMPLO 16
+C
+Cuadro 8.11
+Ciudad
+Personas encuestadas
+Personas que conocen el producto
+México
+1 216
+Toluca
+1 054
+El director de la campaña publicitaria considera que el conocimiento del producto en estos mercados es similar con ambas formas de publicitarlo, y para ello desea realizar una prueba de hipótesis, con un nivel de significancia de 0.05.
+Solución
+Paso 1: H0 : p1 5 p2, no hay diferencia en la proporción de personas que conocen el producto
+en ambas ciudades (p1 2 p2 5 0).
+H1 : p1 Z p2, hay diferencia en la proporción de personas que conocen el producto en
+ambas ciudades.
+Prueba de hipótesis para la diferencia entre dos proporciones. Prueba de dos extremos, bilateral o
+de dos colas.
+Paso 2: a 5 0.05, como la hipótesis nula es H0 : P1 5 P2 5 0, se debe calcular el estimador de
+la diferencia entre proporciones (p):
+p1 5 784/1216 5 0.6447

@@ -1,0 +1,17 @@
+Capítulo 2
+Estadística
+descriptiva
+PARTE 2
+Medidas descriptivas de los datos estadísticos muestrales
+En el capítulo anterior se estudió cómo recopilar y realizar un resumen adecuado de los datos por
+medio de cuadros y gráficas. Con ello, el investigador o el estudiante o el profesionista pueden ya
+hacer un análisis descriptivo de los mismos. En el presente capítulo se estudian ampliamente las
+diferentes medidas de resumen descriptivas de datos en un solo valor central, en cuyo alrededor se
+distribuyen todos los datos muestrales; estas medidas serán muy útiles para analizar e interpretar los
+datos cualitativos. También se muestran las expresiones matemáticas más usadas en el cálculo de
+los valores de las diferentes medidas de resumen descriptivas de datos. Los gráficos son de gran relevancia, ya que por medio de ellos se obtiene una mejor interpretación de las medidas descriptivas.
+Hasta aquí se han analizado los grupos de datos en bruto (serie simple), así como los que se
+agrupan en un cuadro de distribución de frecuencias (serie de frecuencias), o bien, en un cuadro de
+intervalos y frecuencias (serie de intervalos y frecuencias). Estos datos se construyen por medio
+de cálculos aritméticos básicos (sumas, restas, multiplicaciones, divisiones, proporciones, porcentajes, índices, etc.) u observando su comportamiento en la gráfica, en la cual solo se puede discernir sus tendencias o patrones de comportamiento. Esto lleva a la siguiente pregunta: ¿hay alguna
+medida que sea más exacta acerca del comportamiento de un conjunto de datos? La respuesta es

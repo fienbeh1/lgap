@@ -1,0 +1,59 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+D. El factor de corrección de continuidad de 0.5 se emplea para extender el valor continuo de X
+media unidad en cualquier dirección. Esta corrección compensa la aproximación a una distribución discreta por medio de una distribución continua.
+V. La distribución de probabilidad exponencial describe los tiempos entre eventos que forman una
+secuencia.
+A. Las acciones ocurren independientemente, a un ritmo constante por unidad o duración de
+tiempo.
+B. La densidad de la probabilidad se calcula mediante la fórmula:
+P ( x )  lel
+x
+(7-6)
+C. Es no negativa, de sesgo positivo, declina uniformemente hacia la derecha, y es asintótica.
+D. El área bajo la curva se calcula mediante la fórmula:
+P ( Tiempo de llegada 6 x )
+e
+l
+x
+(7-7)
+E. Tanto la media como la desviación estándar son 1/
+.
+Ejercicios del capítulo
+41. La cantidad de bebida de cola en una lata de 12 onzas tiene una distribución uniforme entre 11.96
+y 12.05 onzas.
+a) ¿Cuál es la cantidad media de bebida por lata?
+b) ¿Cuál es la desviación estándar de la cantidad de bebida por lata?
+c) ¿Cuál es la probabilidad de elegir una lata de bebida de cola que contenga menos de 12 onzas?
+d) ¿Cuál es la probabilidad de elegir una lata de bebida de cola que contenga más de 11.98
+onzas?
+e) ¿Cuál es la probabilidad de elegir una lata de bebida de cola que contenga más de 11 onzas?
+42. Un tubo de pasta dental Listerine Control Tartar contiene 4.2 onzas. Conforme la gente utiliza la
+pasta, la cantidad que queda en cualquier tubo es aleatoria. Suponga que la cantidad de pasta
+restante en el tubo tiene una distribución uniforme. De acuerdo con estos datos, es posible determinar la siguiente información relativa a la cantidad restante de un tubo de pasta dental sin invadir la privacidad de nadie.
+a) ¿Cuánta pasta esperaría que quedara en el tubo?
+b) ¿Cuál es la desviación estándar de la pasta que queda en el tubo?
+c) ¿Cuál es la posibilidad de que en el tubo queden menos de 3.0 onzas?
+d) ¿Cuál es la posibilidad de que en el tubo queden más de 1.5 onzas?
+43. Muchas tiendas de menudeo ofrecen sus propias tarjetas de crédito. En el momento de hacer la
+solicitud de crédito, el cliente recibe un descuento de 10% sobre la compra. El tiempo que se
+requiere para el proceso de la solicitud de crédito se rige por una distribución uniforme con tiempos que varían de 4 a 10 minutos.
+a) ¿Cuál es el tiempo medio que dura el proceso de la solicitud?
+b) ¿Cuál es la desviación estándar del tiempo de proceso?
+c) ¿Cuál es la probabilidad de que una solicitud tarde menos de 6 minutos?
+d) ¿Cuál es la probabilidad de que una solicitud tarde más de 5 minutos?
+44. El tiempo que los huéspedes del hotel Grande Dunes, de Bahamas, esperan el ascensor tiene una
+distribución uniforme de entre 0 y 3.5 minutos.
+a) Demuestre que el área bajo la curva es de 1.00.
+b) ¿Cuánto tiempo espera el cliente habitual el servicio de elevador?
+c) ¿Cuál es la desviación estándar del tiempo de espera?
+d) ¿Qué porcentaje de huéspedes espera menos de un minuto?
+e) ¿Qué porcentaje de huéspedes espera más de dos minutos?
+45. Las ventas netas y el número de empleados de fabricantes de aluminio con características similares están organizados en una distribución de frecuencias. Ambos tienen distribuciones normales.
+La media de las ventas netas es de $180 millones, y la desviación estándar, de $25 millones. En el
+caso del número de empleados, la media es de 1 500, y la desviación estándar, de 120. Clarion
+Fabricators realizó ventas por $170 millones y tiene 1 850 empleados.
+a) Convierta las ventas y el número de empleados de Clarion en valores z.
+b) Localice los dos valores z.
+c) Compare las ventas de Clarion y su número de empleados con los de otros fabricantes.
+46. El departamento de contabilidad de Weston Materials, Inc., fabricante de cocheras desmontables,
+indica que dos trabajadores de la construcción tardan una media de 32 horas, con una desviación

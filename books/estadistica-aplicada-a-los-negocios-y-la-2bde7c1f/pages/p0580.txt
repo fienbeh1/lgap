@@ -1,0 +1,139 @@
+Ejercicios del capítulo
+a) ¿Cuáles son las ventas estimadas de la tienda Byrne, que tiene cuatro competidores, una
+población regional de 0.4 (400 000) y gastos en publicidad de 30 ($30 000)?
+b) Calcule el valor de R2.
+c) Calcule el error de estimación estándar múltiple.
+d) Realice una prueba de hipótesis global para determinar si alguno(s) de los coeficientes de
+regresión no son iguales a cero. Utilice el nivel de significancia 0.05.
+e) Realice pruebas de hipótesis para determinar cuál o cuáles de las variables independientes tienen coeficientes de regresión significativos. ¿Qué variables consideraría eliminar? Utilice el
+nivel de significancia 0.05.
+18. Suponga que el gerente de ventas de un distribuidor grande de partes de autos desea estimar en
+el mes de abril las ventas totales anuales de una región. Con base en las ventas regionales, también se pueden estimar las ventas totales de la compañía. Con base en la experiencia pasada, se
+determina que las estimaciones de abril de las ventas anuales tienen una precisión razonable, en
+años futuros esa predicción serviría para revisar los programas de producción y mantener el inventario correcto en las tiendas de descuento minoristas.
+Parece que varios factores están relacionados con las ventas, como el número de tiendas de
+descuento minoristas en la región que venden componentes de la compañía, el número de automóviles en la región registrados desde el 1 de abril, y el ingreso total personal del primer trimestre
+del año. Al final se seleccionaron cinco variables independientes como las más importantes (según
+el gerente de ventas). Luego se recopilaron los datos de un año reciente. También se registraron
+las ventas totales anuales en ese año por cada región. En la siguiente tabla observe que en la
+región 1 había 1 739 tiendas de descuento minoristas que vendían los componentes de autos de
+la compañía y 9 270 000 automóviles registrados en la región desde el 1 de abril. Las ventas en
+ese año fueron $37 702 000.
+Ventas
+Número
+Número de
+Ingreso
+Antigüedad
+anuales
+de tiendas
+automóviles
+personal (miles
+promedio de
+Número
+(millones
+de
+registrados
+de millones
+los automóviles
+de
+de dólares),
+descuento,
+(millones),
+de dólares),
+(años),
+supervisores,
+Y
+X1
+X2
+X3
+X4
+X5
+37.702
+1 739
+9.27
+85.4
+3.5
+9.0
+24.196
+1 221
+5.86
+60.7
+5.0
+5.0
+32.055
+1 846
+8.81
+68.1
+4.4
+7.0
+3.611
+3.81
+20.2
+4.0
+5.0
+17.625
+1 096
+10.31
+33.8
+3.5
+7.0
+45.919
+2 290
+11.62
+95.1
+4.1
+13.0
+29.600
+1 687
+8.96
+69.3
+4.1
+15.0
+8.114
+6.28
+16.3
+5.9
+11.0
+20.116
+7.77
+34.9
+5.5
+16.0
+12.994
+1 427
+10.92
+15.1
+4.1
+10.0
+a) Considere la siguiente matriz de correlación. ¿Qué variable individual tiene la correlación más
+fuerte con la variable dependiente? Las correlaciones entre las variables independientes, tiendas de descuento e ingreso, y entre automóviles y tiendas de descuento, son muy fuertes.
+¿Esto puede representar un problema? ¿Cómo se denomina esta condición?
+tiendas de
+ventas
+descuento
+automóviles
+ingreso
+antigüedad
+tiendas de
+descuento
+0.899
+automóviles
+0.605
+0.775
+ingreso
+0.964
+0.825
+0.409
+antigüedad
+0.323
+0.489
+0.447
+0.349
+supervisores
+0.286
+0.183
+0.395
+0.155
+0.291
+b) En la siguiente tabla se presenta el resultado de la ecuación de regresión de las cinco variables.
+¿Qué porcentaje de la variación se explica mediante la ecuación de regresión?

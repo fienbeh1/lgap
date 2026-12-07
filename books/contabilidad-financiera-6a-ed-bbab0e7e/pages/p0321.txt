@@ -1,0 +1,61 @@
+Capítulo 9 Inventarios
+En seguida se analiza cada sistema y método con mayor detalle:
+1. Sistemas de registro . Una empresa decide el momento en que debe registrarse la adquisición y el
+consumo del inventario, el cual puede ser cuando se realiza cada transacción o al fi nal del periodo.
+La decisión debe basarse principalmente en el tipo de empresa de que se trate. Para ello existen
+dos sistemas de registro, que se describieron con profundidad en el capítulo 6; dichos sistemas son:
+a ) Inventario perpetuo .
+b ) Inventario periódico .
+2. Métodos de valuación. Por lo general, los precios sufren variaciones en cada compra que se hace
+durante el periodo contable. El objetivo de los métodos de valuación es determinar el costo que será
+asignado a las mercancías vendidas y el costo de las mercancías disponibles al terminar el periodo.
+Se debe seleccionar el que brinde al negocio la mejor forma de medir la utilidad neta del periodo y
+el que sea más representativo de su actividad. Para ello existen varios métodos:
+a ) Costos identifi cados .
+b ) PEPS (primeras entradas, primeras salidas).
+c ) UEPS* (últimas entradas, primeras salidas).
+d ) Promedio ponderado .
+3. Sistemas de estimación. Ante alguna circunstancia impredecible (robo, incendio, inundación), o
+bien ante la necesidad de preparar estados fi nancieros al fi nal del periodo, algunas veces se debe
+estimar el valor del inventario sin hacer un recuento físico de los productos disponibles. Para tal
+propósito se han diseñado sistemas de estimación de inventarios , los cuales permiten realizar una
+aproximación del costo del inventario sin tener que desperdiciar tiempo e incurrir en desembolsos
+cuantiosos al hacer un recuento físico. Para ello existen dos métodos:
+a ) Precio de menudeo o detallista .
+b ) Utilidad bruta .
+De esta manera, un pequeño supermercado puede decidirse por valuar su inventario de acuerdo con
+el método de UEPS, registrarlo por periódico y optar por el método de costos identifi cados ante algún
+imprevisto. Ello implica un adecuado control de calidad sobre la información que será la base para
+calcular el inventario fi nal.
+En el siguiente cuadro se resumen los sistemas y métodos de inventarios:
+Resumen de los sistemas y métodos de inventarios
+Concepto
+Objetivo
+Sistema o método
+Sistemas de registro
+Registrar entradas y salidas en el
+inventario
+• Inventario perpetuo
+• Inventario periódico
+• PEPS
+Métodos de valuación
+Determinar el costo de ventas y el
+valor del inventario fi nal
+• UEPS
+• Promedio ponderado
+• Costos identifi cados
+Sistemas de estimación
+Estimar el valor del inventario ante
+algún imprevisto
+• Menudeo o detallista
+• Utilidad bruta
+Sistemas de registro de inventarios
+Como vimos en el capítulo 6, existen dos sistemas para llevar los registros de inventarios y la cuenta del
+costo de la mercancía vendida: perpetuo y periódico.
+Sistema de inventario perpetuo
+El sistema de inventario perpetuo mantiene un saldo siempre actualizado de la cantidad de mercancías en existencia y del costo de la mercancía vendida. Cuando se
+Sistema de inventario perpetuo
+Mantiene un saldo actualizado de las
+mercancías en existencia y del costo de
+la mercancía vendida.
+* Es importante denotar que UEPS es un método que ya no es aceptado por el IASB ni el CINIF.

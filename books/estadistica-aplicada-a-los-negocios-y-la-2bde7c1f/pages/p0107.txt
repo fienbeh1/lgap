@@ -1,0 +1,55 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Desviación estándar de la población
+Tanto el rango como la desviación media resultan fáciles de interpretar. El rango es la diferencia entre los valores alto y bajo de un conjunto
+de datos, y la desviación media es la media de las desviaciones de la media. Sin embargo, la
+varianza resulta difícil de interpretar en el caso de un solo conjunto de observaciones. La varianza de 124 del número de multas levantadas no se expresa en términos de multas, sino de
+multas elevadas al cuadrado.
+La varianza resulta difícil de
+interpretar porque las unidades se elevan al cuadrado.
+Existe una forma de salir del problema. Si extrae la raíz cuadrada de la varianza de la
+población, puede convertirla a las mismas unidades de medición que emplean los datos originales. La raíz cuadrada de 124 multas elevadas al cuadrado es de 11.4 multas. Las unidades ahora son sencillamente multas. La raíz cuadrada de la varianza de la población es la desviación estándar de la población.
+La desviación estándar se
+expresa en las mismas unidades que los datos.
+(3-9)
+  B
+(X  )2
+N
+Autoevaluación 3-7
+Este año la oficina en Filadelfia de Price Waterhouse Coopers LLP contrató a cinco contadores que
+están haciendo prácticas. Los salarios mensuales iniciales de éstos fueron de $3 536, $3 173,
+$3 448, $3 121 y $3 622.
+a)
+Calcule la media de la población.
+b)
+Estime la varianza de la población.
+c)
+Aproxime la desviación estándar de la población.
+d)
+La oficina de Pittsburgh contrató a cinco empleados que están haciendo prácticas. El salario
+mensual promedio fue de $3 550 y la desviación estándar de $250. Compare los dos grupos.
+Ejercicios
+41. Considere en una población los siguientes cinco valores: 8, 3, 7, 3 y 4.
+a) Determine la media de la población.
+b) Determine la varianza.
+42. Considere a los siguientes seis valores como una población: 13, 3, 8, 10, 8 y 6.
+a) Determine la media de la población.
+b) Determine la varianza.
+43. El informe anual de Dennis Industries incluyó las siguientes ganancias primarias por acción común
+durante los pasados 5 años: $2.68, $1.03, $2.26, $4.30 y $3.58. Si supone que éstos son los valores poblacionales:
+a) ¿Cuáles son las medias aritméticas de las ganancias primarias por acción común?
+b) ¿Cuál es la varianza?
+44. Con respecto al ejercicio 43, el informe anual de Dennis Industries también arrojó estos rendimientos sobre valores de renta variable durante el mismo periodo de cinco años (en porcentaje): 13.2,
+5.0, 10.2, 17.5 y 12.9.
+a) ¿Cuál es la media aritmética del rendimiento?
+b) ¿Cuál es la varianza?
+45. Plywood, Inc., informó las siguientes utilidades sobre valores de renta variable durante los pasados 5 años: 4.3, 4.9, 7.2, 6.7 y 11.6. Considere estos valores como poblacionales.
+a) Calcule el rango, la media aritmética, la varianza y la desviación estándar.
+b) Compare las utilidades sobre valores de renta variable de Playwood, Inc., con las de Dennis
+Industries que se citaron en el ejercicio 44.
+46. Los ingresos anuales de cinco vicepresidentes de TMV Industries son: $125 000, $128 000,
+$122 000, $133 000 y $140 000. Considere estos valores como una población.
+a) ¿Cuál es el rango?
+b) ¿Cuál es el ingreso medio aritmético?
+c) ¿Cuál es la varianza poblacional? ¿La desviación estándar?
+d) También se estudiaron los ingresos anuales del personal de otra empresa similar a TMV. La
+media fue de $129 000 y la desviación estándar de $8 612. Compare las medias y dispersiones de las dos firmas.

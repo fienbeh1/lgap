@@ -1,0 +1,88 @@
+La diferencia común es:
+d
+a
+a
+n
+a
+a
+n
+=
+−
+−
+=
+−
+−
+=
+−
+−
+= −
+■
+Ejemplo 4.11
+Suponga que el dólar aumenta de precio $0.05 por día. Si el día de hoy el dólar se cotiza en $14.65 a la venta, ¿qué día estará a $15.50?
+Para
+saber
+más
+P
+s
+m
+Solución
+El problema consiste en calcular el número de términos que hay en la sucesión
+aritmética
+En las siguientes
+páginas de Internet
+podrá encontrar
+más información
+sobre las sucesiones
+aritméticas:
+r https://es.khan
+academy.org/
+math/precalculus/
+seq_induction/
+seq_and_series/v/
+arithmeticsequences
+r www.youtube.com/
+watch?v
+GpRMUajSCZw
+14.65,14.70,14.75,14.80,
+,15.50
+…
+Al sustituir los valores numéricos en la ecuación (4.1), se tiene
+=
++
+−
+n
+15.50
+14.65
+(
+1)(0.05)
+Despejando n de la expresión anterior, se tiene que
+=
+−
++
+=
+n
+15.50
+14.65
+0.05
+18 términos
+El dólar tendrá un precio de venta de $15.50 dentro de 18 días, siendo hoy el día uno. ■
+Tema especial
+Gauss y las sucesiones
+“Príncipe de las matemáticas” es la frase que el rey Jorge V de Hannover mandó grabar
+en las monedas acuñadas en 1855, en memoria de uno de los más grandes matemáticos que ha dado el género humano: Carl Friedrich Gauss.
+Gauss nació en Brunswick, Alemania, el 30 de abril de 1777 en el seno de una familia pobre, y desde sus primeros años de vida dio muestras de su gran genio. Aprendió a
+leer él solo, antes de ir a la escuela, y su capacidad para las matemáticas era tan grande que despertó la atención de sus padres y la curiosidad de los parientes y amigos.
+Él mismo solía decir bromeando que había aprendido a calcular antes que a escribir.
+Existen muchas anécdotas sobre Gauss; una de éstas, que está relacionada con
+las sucesiones, es la siguiente: Se cuenta que un día, cuando Gauss tenía alrededor
+de 8 años y asistía a la escuela primaria, el profesor, por alguna razón, quiso que sus
+alumnos dejasen de molestarlo durante un buen rato. Así que se le ocurrió plantearles un sencillo pero laborioso problema: que sumaran los 100 primeros números
+naturales, esto es 1  2  3  4 . . .  100. Con esta tarea, el profesor supuso que
+los pequeños quedarían entretenidos un buen rato. Sin embargo, mientras sus compañeros se esforzaban en hallar la solución, el niño Gauss se levantó de su asiento
+a los cinco minutos y le entregó a su profesor la respuesta. El profesor, sorprendido,
+le preguntó cómo lo había hecho; el niño le explicó que, en lugar de sumar los números, uno por uno, se puso a reflexionar atentamente sobre el problema, y se dio
+cuenta de lo siguiente: Si se suma el primer número con el último, esto es 1 y 100,
+se obtiene 101; si después se suma el segundo número con el penúltimo, 2 y 99, se
+obtiene 101; y lo mismo ocurrirá al sumar el tercero con el antepenúltimo, es decir,
+si S es el resultado de la suma, entonces se puede escribir:
+Matemáticas financieras

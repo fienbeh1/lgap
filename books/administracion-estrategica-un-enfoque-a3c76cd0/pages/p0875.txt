@@ -1,0 +1,81 @@
+C395
+Caso 28 El nacimiento de IBM
+fragmentada que confundía tanto a clientes como a
+empleados. La empresa necesitaba una nueva estrategia
+para crecer. La respuesta de Watson hijo fue que IBM
+necesitaba desarrollar una línea de computadoras que
+satisiciera las necesidades de todo un mercado de computadoras. El proyecto se llamó System/360, nombre que
+representaba los 360 grados en un círculo, pues IBM
+quería satisfacer las necesidades de cada usuario tanto
+en la comunidad cientíica como empresarial. La 360
+tenía la intención de hacer que todas las demás computadoras, tanto de IBM como de sus competidores, se
+volvieran obsoletas. Todas las computadoras 360 serían
+compatibles entre sí. Además, usarían el mismo lenguaje
+operativo, software, unidades de disco, impresoras, etcétera. La meta de este diseño era atrapar a los clientes en
+los sistemas de cómputo de IBM y diicultarles el cambio
+a productos de la competencia. La otra meta del sistema
+era hacer un mejor uso de los recursos de investigación y
+desarrollo de IBM y facilitar a su equipo de vendedores
+la venta de un paquete integrado de productos. El proyecto era desaiante pues el hardware y software debían
+coordinarse, así que IBM comenzó a fabricar sus partes
+electrónicas por primera vez.40 IBM abrió seis plantas
+nuevas en todo el mundo para fabricar las computadoras System/360. Durante un periodo de cuatro años se
+invirtieron $5 000 millones y se contrataron 50 000 nuevos empleados.41
+de cómputo basada en transistores. Watson Jr. envió un
+memorando al personal de desarrollo en el que anunciaba
+que no se diseñarían más máquinas IBM que usaran bulbos.37 Con este memorando se emprendía un impulso
+totalmente nuevo en los esfuerzos de investigación de
+IBM, que al inal generó la serie computacional 7 000, las
+primeras computadoras de IBM basadas en transistores y
+no en bulbos.38 Sin embargo, para los cientíicos fue muy
+difícil el cableado de transistores, hasta que un ingeniero
+de Fairchild Semiconductor inventó, en 1959, el primer
+circuito integrado. Todo el tablero de circuitos tenía el
+tamaño de la uña de un dedo. A principios de la década de
+1960, las computadoras IBM guiaron los misiles Polaris y
+los aviones de la fuerza aérea. Cuando los circuitos integrados comenzaron a producirse en masa, su costo disminuyó de $1 000 por circuito en 1960 a unos centavos en
+1970. IBM desarrolló generaciones sucesivas de máquinas
+más poderosas para explotar la nueva tecnología.39
+Redefinición de la industria
+Para 1960, la división de computadoras de IBM se desorganizó y tenía una línea de productos compuesta por
+ocho computadoras nuevas basadas en transistores y
+varias otras máquinas de bulbos. Esto ocasionó diversos
+problemas a los clientes de IBM, pues estas computadoras no eran compatibles con el equipo que ya tenían.
+Por ejemplo, si un cliente expandía o quería actualizar
+su computadora, tendría que arrendar todo un equipo
+nuevo y reeditar todos los programas para hacer que la
+máquina funcionara en la empresa. La línea de producto
+inconexa también estaba ocasionando problemas entre el
+personal de IBM. La línea de productos de la empresa
+había crecido tanto que Watson hijo decidió fragmentar
+la división de procesamiento de datos en dos unidades:
+una para máquinas que se rentaban por más de $10 000
+al mes y otra para máquinas que se rentaban por menos
+de $10 000 al mes. Sin embargo, esta división de productos ocasionó competencia entre los gerentes de las diversas líneas de producto, cada uno de los cuales luchaba
+por obtener recursos para desarrollar y mejorar su línea
+particular. Eso también ocasionó la duplicidad de los
+esfuerzos de investigación y desarrollo. La gama diversa
+de computadoras diicultaba aún más al personal de ventas de IBM aprenderse los diferentes sistemas asociados
+con cada computadora e informar de manera eiciente a
+los clientes acerca de su idoneidad para su negocio.
+La computadora mainframe System/360 fue lanzada
+en 1964 y se apoderó de 70% del mercado.42 El proyecto
+tuvo un inmenso éxito y colocó a IBM en una situación
+superior a la de sus competidores. Aunque antes de la
+360, competidores como RCA, Burroughs, Honey-well,
+Univac y General Electric vendían máquinas que tenían
+un desempeño mucho mejor que las computadoras de
+IBM por el mismo precio, el diseño compatible y el poder
+de System/360 vencieron a cualquier competidor.43 Además, el marketing desempeñó un rol muy importante en
+el éxito del proyecto, al igual que la tecnología. Aunque todos sus competidores tenían acceso a los circuitos integrados y podían fabricar una computadora
+avanzada, sólo IBM tenía la capacidad para vender la
+máquina, instalarla de manera correcta y ofrecer el servicio de calidad que le permitía conservar y mantener
+cautivos a los clientes.
+Debido al éxito de las mainframe System/360 y al
+personal de ventas de IBM, la empresa pudo dominar la
+industria de las computadoras.44 La 360 estimuló el crecimiento en toda la industria. En 1963 había sólo 11 700
+computadoras en Estados Unidos; esta cifra se duplicó
+en 1965 y lo volvió a hacer en 1969. Para ese año, IBM
+tenía ingresos de $7 196 millones y ganancias de $934
+El impulso tecnológico de IBM había superado su
+capacidad para dar un servicio adecuado a sus productos. Su intento por convertirse en líder de la industria redundó en el desarrollo de una línea de producto

@@ -1,0 +1,34 @@
+Unidad VI Áreas funcionales de la empresa
+• Órdenes. Se determinan cantidades específicas por lote de producción, de acuerdo con los requerimientos del cliente.
+Para optimizar los procesos de producción se utilizan técnicas de la
+ingeniería de métodos y la programación lineal.
+La planeación y control de la producción es un conjunto de actividades que determinan los bienes y servicios a producir, sus especificaciones, cantidades y tiempos.
+Esta función inicia con pronósticos de la demanda que constituyen el
+fundamento del plan de producción. 
+El control de la producción consiste en vigilar la actividad de la
+fabricación de un producto. Una de las actividades más importantes consiste en asegurarse de que la capacidad de los equipos esté
+disponible para ejecutar los planes de producción. La clave de la
+administración de la capacidad radica en comparar continuamente
+la capacidad disponible en relación con la capacidad requerida.
+Algunas de las herramientas más sencillas utilizados para la programación y control de productos son la gráfica de Gantt y los presupuestos.
+Ingeniería de desarrollo. 
+Diseño y desarrollo de producto
+El diseño del producto debe satisfacer las necesidades y expectativas
+del cliente. El producto o servicio debe reunir los requisitos de facilidad de uso, funcionalidad, confiabilidad, calidad y costeabilidad.
+Las etapas del desarrollo de nuevos productos son:
+• Generación de ideas.
+• Selección de ideas.
+• Desarrollo de prototipos.
+• Pruebas de mercado.
+• Diseño de prototipo definitivo.
+• Producción.
+Dependiendo del grado de influencia del cliente en el diseño del producto y en la programación de la producción, los sistemas de diseño
+pueden ser:
+• Fabricación para almacenamiento. Es el más usual y tradicionalmente utilizado. Se diseña el producto y se almacena. Un ejemplo son los automóviles y la ropa, entre otros.
+• Ensamble bajo pedido. El cliente tiene influencia sobre el diseño
+y puede seleccionar opciones a partir de ensambles o partes
+específicas. Ejemplo: en los restaurantes la selección de guarniciones.
+• Fabricación sobre pedido. El cliente especifica el diseño exacto
+del producto final. Ejemplo: muebles especiales.
+• Ingeniería bajo pedido. El cliente tiene completo poder sobre el
+diseño. Ejemplo: construcciones.

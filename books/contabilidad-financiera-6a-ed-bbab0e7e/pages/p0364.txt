@@ -1,0 +1,68 @@
+Intercambio de activo fi jo
+El asiento para anotar esta transacción es:
+Fecha
+Detalle
+Debe
+Haber
+Equipo de transporte (nuevo)
+$450 000
+Depreciación acumulada equipo de transporte (usado)
+150 000
+Bancos
+$350 000
+Equipo de transporte (usado)
+200 000
+Ganancia en cambio de activos
+50 000
+Para registrar la entrega del activo a cuenta del equipo de transporte nuevo y reconocer la ganancia realizada.
+Ejemplo 4B
+El equipo de transporte antiguo se entregó como pago parcial de uno nuevo, a un precio de lista de
+$450 000. La compañía pagó al contado, pero recibió una bonifi cación de $15 000 por el equipo
+de transporte usado.
+Valor en cambio – valor en libros = pérdida obtenida
+$15 000 – $50 000 = $35 000
+El asiento para registrar esta operación es:
+Fecha
+Detalle
+Debe
+Haber
+Equipo de transporte (nuevo)
+$450 000
+Depreciación acumulada equipo de transporte (usado)
+150 000
+Pérdida por cambio de activos
+35 000
+Bancos
+$435 000
+Equipo de transporte (usado)
+200 000
+Para registrar la entrega del activo a cuenta del equipo de transporte nuevo y reconocer la ganancia realizada.
+Ejemplo 5A
+Con base en la información del ejemplo 4A, suponga que no se reconoció la ganancia. Este método establece que el nuevo activo se registra a un costo equivalente al valor en libros del anterior más el importe
+del efectivo pagado. El costo del nuevo equipo de transporte se determina como sigue:
+Precio de lista del equipo nuevo
+$450 000
+– Bonifi cación recibida
+(100 000)
+= Efectivo a pagar
+350 000
++ Valor en libros de equipo antiguo
+50 000
+= Costo del equipo nuevo
+$300 000
+El asiento de diario se elabora de la siguiente manera:
+Fecha
+Detalle
+Debe
+Haber
+Equipo de transporte (nuevo)
+$300 000
+Depreciación acumulada equipo de transporte (usado)
+150 000
+Bancos
+$250 000
+Equipo de transporte (usado)
+200 000
+Para registrar la entrega del activo a cuenta del equipo de transporte nuevo, sin reconocer la utilidad.
+Ejemplo 5B
+Con base en la información del problema 4B, suponga que no se reconoció la pérdida. El costo del nuevo equipo de transporte se determina como sigue:

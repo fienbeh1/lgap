@@ -1,0 +1,69 @@
+C287
+Caso 20 Infosys Consulting en 2006: líder de la siguiente generación de consultoría de negocios y...
+Figura 5 Cadena de valor de los servicios de consultoría e implementación de ICI extendidos al Modelo de
+Entrega Global de Infosys Technologies
+Preparar al cliente para
+una nueva operación
+Terminación
+Plan de juego competitivo
+Día
+Noche
+Análisis
+competitivo
+Diseño, desarrollo, prueba y operación de la solución
+Fuente: Sitio web de Infosys Consulting.
+al cliente un recurso ICI en el sitio, un recurso de Infosys
+Technologies en el sitio y tres recursos de Infosys Technologies en el extranjero (en India u otros centros en
+el extranjero de Infosys en China, Australia, Mauricio,
+República Checa, vea el Apéndice sobre Infosys).
+mejoras operativas. Por ejemplo, si un cliente quería
+implementar SAP para mejorar sus operaciones, el enfoque tradicional sería analizar los procesos de la empresa
+y después rediseñarlos. El enfoque tradicional suponía una fase de diseño distinta a la de desarrollo. Las
+especiicaciones se escribirían en función de los nuevos
+procesos o requerimientos. Los procesos tendían a agruparse por funciones verticales, como ventas, marketing,
+manufactura, etcétera. Después se implementaría SAP
+para cumplir con las especiicaciones y los empleados del
+cliente se capacitarían para utilizar la tecnología. En el
+ciclo tradicional, el diseño y la coniguración de las especiicaciones se completarían en el sitio. La conversión de
+datos y el desarrollo de reportes podrían completarse en
+el extranjero.
+Ming Tsai señaló la capacitación y el conocimiento de la entrega global de los recursos humanos en sitio
+de Infosys Technologies como un factor diferenciador de
+sus competidores en la entrega global:
+Con respecto a la entrega global, los recursos
+humanos en sitio de Infosys Technologies están
+más capacitados, se sienten más cómodos y son más
+conocedores. Así que no sólo es cuestión de la
+cantidad de personas que tenemos en India. Es
+cuestión de que un consultor en sitio sea capaz de
+comprender qué limitaciones tiene la entrega global y cómo y cuándo aprovecharla. Francamente,
+hay situaciones en las que uno no quiere estar
+en el extranjero. No se puede enviar a alguien a
+otro país si necesita realizar un curso ejecutivo
+que se tiene que hacer en Nueva York, porque ahí
+es donde están los banqueros. La capacidad para
+reconocer qué se puede y qué no se puede hacer
+para beneiciar a los clientes en el extranjero y en
+el sitio y cómo reestructurar una pieza de trabajo
+en torno a ello es, diría yo, contracultural para
+los equipos de consultoría promedio de IBM o
+Accenture que están motivados a impulsar el uso
+de sus equipos en el sitio.
+El enfoque de ICI suponía tomar en cuenta los requerimientos del proceso en lugar de los requerimientos
+funcionales. La empresa pensaba que las ineiciencias se
+podían identiicar mejor si los procesos horizontales, por
+ejemplo, el proceso de desarrollo de productos, no se
+consideraran silos funcionales verticales, como ventas y
+marketing. La empresa también analizaba las métricas
+de los procesos. Esto se debía a que cada cambio que
+recomendara ICI necesitaba repercutir en el desempeño
+del cliente y, en última instancia, aumentar el valor para
+sus accionistas.
+ICI aplicaba el GDM para desarrollar un equipo en
+el sitio con el in de que trabajara con el cliente y analizara la forma en que la empresa estaba organizada por
+sus procesos. Existían varios niveles de procesos. El nivel
+0 era la máxima agregación de procesos de negocio. La
+mayoría de las empresas tenía de 5 a 10 procesos de
+nivel 0, por ejemplo, el proceso de desarrollo de proReducción del ciclo de vida del diseño de la solución
+a la implementación La empresa tenía un enfoque
+diferente para implementar la tecnología que permitiera

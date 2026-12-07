@@ -1,0 +1,51 @@
+2.6 Representación gráfica de una distribución de frecuencias
+senta los valores típicos de ella. La frecuencia de clase es el número de observaciones que
+hay en una clase particular. Las ganancias que se obtuvieron por la venta de los vehículos en
+Applewood Auto Group el mes pasado se repiten a continuación:
+Ganancia
+Punto medio
+Frecuencia
+$ 200 a $ 600
+$ 400
+600 a 1 000
+1 000 a 1 400
+1 200
+1 400 a 1 800
+1 600
+1 800 a 2 200
+2 000
+2 200 a 2 600
+2 400
+2 600 a 3 000
+2 800
+3 000 a 3 400
+3 200
+Total
+Como se señaló antes, la clase que va de $200 a $600 está representada por el punto
+medio $400. Para construir un polígono de frecuencias, hay que desplazarse horizontalmente
+sobre la gráfica al punto medio, $400, y en seguida de manera vertical al 8, la frecuencia de
+clase, donde se coloca un punto. Los valores de X y de Y de este punto reciben el nombre
+de coordenadas. Las coordenadas del siguiente punto son X = 800 y Y = 11. El proceso continúa con todas las clases. Posteriormente, los puntos se conectan de manera ordenada. Es
+decir, que el punto que representa la clase más baja se une al que representa la segunda clase
+y así en lo sucesivo. Observe que en la gráfica 2-5, para completar el polígono de frecuencias,
+se añaden los puntos medios de $0 y $3 600 para anclar el polígono en la frecuencia cero.
+Estos dos valores, $0 y $3 600, se obtuvieron restando el intervalo de clase $400 al punto
+medio más bajo ($400) y sumando $400 al punto medio más alto ($3 200) en la distribución de
+frecuencias.
+Frecuencias
+1 200
+1 600
+2 000
+2 400
+2 800
+3 200
+3 600
+Ganancias (en dólares)
+GRÁFICA 2-5 Polígono de frecuencias de las ganancias sobre 180 vehículos que vendió
+Applewood Auto Group
+Tanto el histograma como el polígono de frecuencias permiten tener una vista rápida de
+las principales características de los datos (máximos, mínimos, puntos de concentración, etc.).
+Aunque las dos representaciones tienen un propósito similar, el histograma posee la ventaja
+de que describe cada clase como un rectángulo, en el que la barra de altura de éste representa el número de elementos que hay en cada clase. El polígono de frecuencias, en cambio, tiene
+una ventaja con respecto al histograma. También permite comparar directamente dos o más
+distribuciones de frecuencias. Suponga que la señora Ball desea comparar las ganancias por

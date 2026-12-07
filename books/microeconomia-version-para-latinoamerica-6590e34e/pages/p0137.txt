@@ -1,0 +1,93 @@
+Elasticidad de la oferta
+TABLA 4.1
+Glosario resumido de las elasticidades
+Elasticidades precio de la demanda
+Una relación se describe como
+Cuando su magnitud es
+Lo cual significa que
+Perfectamente elástica
+Infinita
+El aumento más pequeño posible en el precio provoca
+una disminución infinitamente grande en la cantidad
+demandada.*
+Elástica
+Menor que infinita,
+La disminución porcentual en la cantidad demandada,
+pero mayor que 1
+pero mayor que 1, excede el aumento porcentual en
+el precio.
+De elasticidad unitaria
+La disminución porcentual en la cantidad demandada
+es igual al aumento porcentual en el precio.
+Inelástica
+Mayor que cero,
+La disminución porcentual en la cantidad demandada
+pero menor que 1
+es inferior al aumento porcentual en el precio.
+Perfectamente inelástica
+Cero
+La cantidad demandada es la misma a todos los precios.
+Elasticidades cruzadas de la demanda
+Una relación se describe como
+Cuando su valor es
+Lo cual significa que
+Sustitutos perfectos
+Grande
+El aumento más pequeño posible en el precio de un
+bien ocasiona un aumento infinitamente grande en
+la cantidad demandada del otro bien.
+Sustitutos
+Positivo
+Si el precio de un bien aumenta, también aumenta la
+cantidad demandada del otro bien.
+Bienes no relacionados
+Cero
+Si el precio de un bien aumenta, la cantidad demandada
+del otro bien permanece constante.
+Complementos
+Negativo
+Si el precio de un bien aumenta, la cantidad demandada del otro bien disminuye.
+Elasticidades ingreso de la demanda
+Una relación se describe como
+Cuando su valor es
+Lo cual significa que
+Elástica al ingreso
+Mayor que 1
+El aumento porcentual en la cantidad demandada es
+(bien normal)
+mayor que el aumento porcentual en el ingreso.
+Inelástica al ingreso
+Menor que 1,
+El aumento porcentual en la cantidad demandada es
+(bien normal)
+pero mayor que cero
+mayor que cero pero menor que el aumento porcentual
+en el ingreso.
+De elasticidad ingreso negativa
+Menor que cero
+Cuando aumenta el ingreso, la cantidad demandada
+(bien inferior)
+disminuye.
+Elasticidades de la oferta
+Una relación se describe como
+Cuando su magnitud es
+Lo cual significa que
+Perfectamente elástica
+Infinita
+El aumento más pequeño posible en el precio ocasiona
+un aumento infinitamente grande en la cantidad ofrecida.
+Elástica
+Menor que infinita,
+El aumento porcentual en la cantidad ofrecida excede el
+pero mayor que 1
+aumento porcentual en el precio.
+Inelástica
+Mayor que cero,
+El aumento porcentual en la cantidad ofrecida es menor
+pero menor que 1
+que el aumento porcentual en el precio.
+Perfectamente inelástica
+Cero
+La cantidad ofrecida es la misma a todos los precios.
+* En cada descripción, la dirección del cambio puede invertirse. Por ejemplo, en este caso, la disminución más pequeña posible en el precio provoca un
+aumento infinitamente grande en la cantidad demandada.

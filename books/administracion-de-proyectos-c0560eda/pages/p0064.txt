@@ -1,0 +1,34 @@
+40 Administración de proyectos
+Ejecutar pruebas de componentes como unidades.
+Integrar los resultados producidos por desarrolladores individuales y equipos
+en un sistema ejecutable.
+•
+•
+4. Pruebas
+Verifi car las interacciones entre objetos.
+Verifi car la integración adecuada de todos los componentes del software.
+Verifi car que todos los requisitos se hayan implementado adecuadamente.
+Asegurarse de que todos los defectos se hayan identifi cado y corregido antes
+de la liberación.
+•
+•
+•
+•
+El método de desarrollo de software empleado por el Proceso unifi cado, por otra parte,
+incluye el uso de UML2 como lenguaje para especifi car, visualizar y construir los artefactos
+del sistema de software.
+EJEMPLO
+MAPOSA es un sistema de software que, utilizando tecnología GPS, puede crear y almacenar mapas
+en tres dimensiones de cualquier terreno. Los mapas se crean mientras se recorre el camino. MAPOSA permite ir guardando toda la información clave para reconstruir el mapa completo junto con
+información extra (puntos de interés, comentarios, etc.). También permite crear, de manera fácil
+y económica, una diversidad de sistemas útiles para la vida diaria que apoyen a agencias como
+la policía o contesten preguntas de ciudadanos como “¿cuál es la gasolinera más cercana a mi
+domicilio?”.
+Para su desarrollo, se aplicó el método antes descrito con los siguientes resultados.
+1. Especifi cación de requisitos
+Al aplicar el método descrito se desarrolló primero un documento de visión y alcance que contiene requisitos de alto nivel del negocio, visión, oportunidad y objetivos del mismo, entre otros
+elementos generales previos a la defi nición detallada de requisitos. Posteriormente se obtuvo una
+especifi cación de requisitos que cumple con el estándar IEEE 830 [IEEE 830] y con el estándar
+vigente de UML.
+Cada requisito se especifi có usando una plantilla como la del siguiente ejemplo:
+2 Unifi ed Modeling Language.

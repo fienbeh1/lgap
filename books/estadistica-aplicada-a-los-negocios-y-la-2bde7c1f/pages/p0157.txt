@@ -1,0 +1,43 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+rece una lista del tiempo que se requirió esta mañana para llegar al trabajo según el empleado haya
+utilizado el transporte público o su automóvil.
+Transporte público
+Particular
+a) Calcule la mediana, el primer y tercer cuartiles del tiempo de desplazamiento de los empleados
+utilizando el transporte público. Elabore un diagrama de caja para la información.
+b) Calcule la mediana, el primer y tercer cuartiles del tiempo de desplazamiento de los empleados
+en su propio vehículo. Elabore un diagrama de caja para la información.
+c) Compare los tiempos de los dos grupos.
+34. El siguiente diagrama de caja muestra la cantidad de diarios que se publican en cada estado y en
+el Distrito de Columbia. Redacte un breve informe para resumir la cantidad que se publicó.
+Cerciórese de incluir información relativa a los valores del primer y tercer cuartiles, la mediana y si
+existe algún sesgo. Si hay datos atípicos, calcule su valor.
+****
+Número de diarios
+35. Walter Gogel Company es un proveedor industrial de cinturones de seguridad, herramientas y
+resortes. Las sumas de sus ingresos varían mucho, desde menos de $20.00 hasta más de
+$400.00. Durante el mes de enero enviaron 80 facturas. El siguiente es un diagrama de caja de estas facturas. Redacte un breve informe que resuma los montos de las facturas. Incluya información sobre los valores del primer y tercer cuartiles, la mediana y si existe algún sesgo. Si hay datos
+atípicos, aproxime el valor de estas facturas.
+*
+Monto de facturas
+36. La American Society of PeriAnesthesia Nurses (ASPAN: www.aspan.org) es una organización estadounidense que agrupa a enfermeras que se desempeñan en el cuidado preanestesia y posanestesia en cirugías ambulatorias. La organización comprende 40 componentes, que se enlistan a
+continuación.
+Estado/región
+Membresía
+Alabama
+Arizona
+Maryland, Delaware, DC
+Connecticut
+Florida
+Georgia
+Hawaii
+Estado/región
+Membresía
+Illinois
+Indiana
+Iowa
+Kentucky
+Louisiana
+Michigan
+Massachusetts
+(continúa)

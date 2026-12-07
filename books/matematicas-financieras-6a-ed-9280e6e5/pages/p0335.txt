@@ -1,0 +1,186 @@
+Solución
+Se despeja n de la ecuación (7.6):
+n
+=
+−
++
+⎡
+⎤
+P
+A
+i
+i
+i
+(1
+)
+(1
+)
+−
+⎢⎢⎢
+⎥⎥⎥
++
+⎣
+⎦
++
+=
+−
++
+−
+P i
+A
+i
+i
+(1
+)
+(1
+) n
+−
+i
+P i
+A
+i
+(1
+)
+(1
+)
+n
++
+=
+−
++
+Tomando logaritmos a ambos lados de la igualdad anterior, se tiene:
+⎡
+⎤
+n
+i
+P i
+A
+i
+log(1
+)
+log 1
+(1
+)
+−
++
+=
+−
++
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+Por lo tanto,
+⎡
+⎤
+P i
+A
+i
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+−
++
+log 1
+(1
+)
+n
+log(1
+)
+= −
+i
++
+Entonces,
+⎡
+⎤
+⎛
+⎞
+(16 000)
+0.27
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎢
+⎢⎢⎢⎢⎢⎢
+⎥
+⎥⎥⎥⎥⎥⎥
+−
+log 1
+⎞
++
+⎛
+(1240.70) 1
+0.27
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+n
+= −
++
+⎛
+⎞
+log 1
+0.27
+⎝
+⎜⎜
+⎠
+⎟⎟
+n  15 pagos mensuales
+■
+Ejemplo 7.27
+Una tienda departamental ofrece una pantalla led de 55” en $29 900 si se paga de
+contado. A crédito, se puede comprar mediante abonos mensuales anticipados de $2000
+cada uno. Calcule el número de pagos mensuales que deberán hacerse si la tasa de
+interés es del 30% capitalizable cada mes.
+Solución
+i
+30% anual
+2.5% mensual
+⎡
+⎤
+⎡
+⎤
+P i
+A
+i
+log 1
+(29 900)(0.025)
+(2000)(1
+0.025)
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+−
+−
++
+−
+−
++
+log 1
+(1
+)
+n
++
+=
+log 1
+0.025
+(
+)
+=
+i
++
+log(1
+)
+n
+18.36801581 pagos mensuales
+Matemáticas financieras

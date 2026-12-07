@@ -1,0 +1,59 @@
+Saldos negativos en proveedores
+Fecha
+Detalle
+Debe
+Haber
+Abril 1
+Proveedores
+$5 000
+Devoluciones y bonifi caciones sobre compras
+$5 000
+Para registrar la devolución de mercancías que fueron abonadas en cuenta.
+El 11 de abril, Colchones El Descanso, S. A., pagó su cuenta, por lo cual se le otorgó 2% de descuento por pronto pago. Se cargó a proveedores y se acreditaron las cuentas bancos y descuentos sobre
+compras, como se muestra a continuación:
+Fecha
+Detalle
+Debe
+Haber
+Abril 1
+Proveedores
+$55 000
+Descuento sobre compras
+$1 100
+Bancos
+53 900
+Para registrar la devolución de mercancías que fueron abonadas en cuenta.
+Presentación en el balance general
+El término proveedores solo se utiliza cuando se hace referencia a importes o adeudados a proveedores que se pagan durante el ciclo normal de operaciones, dentro de un
+año o menos. Estas cuentas por pagar, junto con otros pasivos a corto plazo, como los
+sueldos por pagar, servicios públicos por pagar, intereses por pagar e impuestos por
+pagar, se clasifi can en el balance general como pasivos a corto plazo . A continuación
+se muestra cómo se presentan los pasivos circulantes en el balance general:
+Proveedores
+Importes o adeudados a proveedores
+que se pagan durante el ciclo normal de
+operaciones, dentro de un año o menos.
+Pasivo a corto plazo
+Cuentas por pagar/Proveedores
+Sueldos por pagar
+Servicios públicos por pagar
+Intereses por pagar
+Impuestos por pagar
+Navega por internet y consulta la información fi nanciera de diferentes sitios de empresas públicas, revisa el tipo
+de decisiones que se toman con la información referente a pasivos, así como los comentarios de la administración
+respecto a dicha partida.
+Saldos negativos en proveedores
+Un pago excesivo efectuado a un proveedor ocasiona que su cuenta muestre un saldo deudor en los
+mayores auxiliares. Cuando las cuentas auxiliares reporten un saldo distinto del normal, sus importes
+deben anotarse por separado en el balance general, en lugar de rebajarlos de las cuentas de control. Con
+el siguiente ejemplo se visualiza la forma de registrar estos pagos excesivos:
+Ejemplo
+Mayor auxiliar de proveedores con 15 subcuentas, 14 de las cuales tienen saldos acreedores con valor
+de $350 000 y una tiene saldo deudor de $25 000.
+Presentación en el balance general
+Activo circulante
+Cuentas de proveedores con saldo deudor
+$25 000
+Pasivo circulante
+Cuentas por pagar / Proveedores
+350 000

@@ -1,0 +1,47 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+resultado es simplemente el numerador de la fórmula usual para calcular cualquier variación;
+en otras palabras, la suma de las desviaciones al cuadrado de la media. Se calcula como:
+Suma de cuadrados total
+SS total
+©(Y
+Y)2
+Como hemos visto, la suma de cuadrados total es la suma de la suma de los cuadrados de la
+regresión y del residuo. La suma de los cuadrados de la regresión es la suma de las diferencias al cuadrado entre los valores estimados o pronosticados, , y la media general de Y. La
+suma de los cuadrados de la regresión se calcula así:
+Yˆ
+Suma de los cuadrados de la regresión
+SSR
+©(Yˆ
+Y)2
+La suma de los cuadrados del residuo es la suma de las diferencias al cuadrado entre los valores observados de la variable dependiente Y, y sus valores estimados o pronosticados correspondientes,
+. Observe que esta diferencia es el error de estimar o predecir la variable
+independiente con la ecuación de regresión múltiple. Se calcula:
+Yˆ
+Suma de los cuadrados del error o residuo
+SSE
+©(Y
+Yˆ )2
+Utilizaremos la información de la tabla ANOVA del ejemplo previo para evaluar la ecuación
+de regresión para estimar los costos de calefacción en enero.
+Error estándar de estimación múltiple
+Comenzamos con el error estándar de estimación múltiple. Recuerde que el error estándar
+de estimación es comparable con la desviación estándar. Para explicar los detalles del error
+estándar de estimación, consulte la primera casa muestreada en la tabla 14-1 del ejemplo
+anterior en la página 515. El costo de calefacción actual de la primera observación, Y, es $250,
+la temperatura externa, X1, es 35 grados, el espesor del aislamiento X2, es 3 pulgadas, y la
+antigüedad del calentador, X3, es 6 años. Mediante la ecuación de regresión que se desarrolló en la sección anterior, el costo de calefacción estimado de esta casa es:
+OA3 Calcular e interpretar
+medidas de asociación de la
+regresión múltiple.
+Yˆ  427.194  4.583X1  14.831X2  6.101X3
+ 427.194  4.583(35)  14.831(3)  6.101(6)
+ 258.90
+Por lo tanto, se estimaría que la calefacción de una casa con una temperatura externa media
+en enero de 35 grados, 3 pulgadas de aislamiento y un calentador de 6 años de antigüedad
+costaría $258.90. El costo de calefacción actual fue $250, por lo cual el residuo, que es la diferencia entre el valor actual y el valor estimado, es
+250  258.90  8.90. Esta diferencia de $8.90 es el error aleatorio o no explicado del primer elemento muestreado. El
+siguiente paso es elevar al cuadrado esta diferencia, es decir; determinar (Y 
+)2  (250 
+258.90)2  (8.90)2  79.21.
+Yˆ
+Y  Yˆ 

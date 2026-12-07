@@ -1,0 +1,128 @@
+Solución
+Cada mes se deberá pagar una cantidad A, durante 60 meses, y cada año se pagarán
+$15 000, durante 4 años. El diagrama de tiempo es el siguiente:
+15 000
+15 000
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+60 meses
+170 000
+…
+…
+…
+Observe que los pagos mensuales forman una anualidad vencida simple, mientras
+que los pagos anuales forman una anualidad vencida general. Debido a que en esta
+etapa de nuestro estudio de la matemática financiera no se sabe cómo se manejan
+las anualidades generales, será necesario resolver el problema planteando una ecuación de valor donde no se considera a los pagos anuales formando una anualidad.
+Tomando como fecha focal el momento actual, se tiene:
+−
+−
++
+⎛
+⎞
+⎤
+⎡
+=
+0.16
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+15 000
+15 000
+15 000
+15 000
+A
+170 000
++
++
++
++
+0.16
+0.16
+0.16
+0.16
+⎞
++
+⎛
+⎞
++
+⎛
+⎞
++
+⎛
+⎞
++
+⎛
+0.16
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎦
+⎣
+=
++
++
++
++
+A
+170 000
+41.1217062
+12 795.67829
+10,915.29219
+9311.237817
+7942.906904
+A
+$3137.88
+■
+Uso de la calculadora financiera HP 17bII
+Para resolver problemas de anualidades se utiliza el menú VDT (Valor del dinero en
+el tiempo). Vea “Uso de la calculadora financiera HP 17BII” al final de la sección 6.1,
+capítulo 6.
+En el menú primario aparece el elemento PAGO, el cual almacena o calcula el
+pago periódico o anualidad. En el menú secundario se muestra el elemento FIN
+(FINAL), el cual se utiliza para el cálculo de anualidades vencidas u ordinarias.
+Recuerde que al utilizar el menú VDT es necesario que las cantidades monetarias
+sean ingresadas con el signo adecuado,  (más) o  (menos), de acuerdo con la siguiente convención de signos: el dinero recibido se ingresa o se presenta en pantalla
+como un valor positivo, mientras que el dinero que se paga se ingresa o se presenta
+en pantalla como un valor negativo.
+Si las cantidades no se ingresan de manera adecuada con respecto a su signo, la
+calculadora podría mostrar el mensaje: “NO HAY SOLUCIÓN”.
+Ejemplo 1
+¿Qué cantidad se obtendrá al cabo de dos años si se depositan $2500 al final de cada
+mes en una cuenta de ahorro que rinde un 12% capitalizable cada mes?
+Solución
+La secuencia de tecleo es la siguiente:
+Limpia las variables del menú VDT.
+Indica a la calculadora que se trata de anualidades vencidas.
+Anualidades vencidas, anticipadas y diferidas

@@ -1,0 +1,32 @@
+Pruebas con dos muestras
+valor p
+0.0056
+0.4944
+2.539
+F
+Figura 8.10
+Paso 5: Tomar la decisión. Como el valor de p es menor que el valor de a, entonces no debe
+aceptarse la hipótesis nula; con ello se confirma que la compañía publicitaria deberá
+rechazar los resultados de la investigación de la Secretaría de Educación (H0), ya que
+existe suficiente evidencia estadística de que el número de horas promedio que estos
+niños ven televisión a la semana es mayor.
+Pruebas con dos muestras
+La metodología para probar hipótesis con dos muestras es muy similar a la empleada en aquellos
+casos donde se desea probar hipótesis para una muestra. El principal cambio en el método de
+prueba es que, en estos casos, las pruebas se realizan mediante la comparación de las diferencias
+que presentan dos muestras independientes de las poblaciones que se quiera analizar. Para ello,
+primero se dividen estas pruebas estadísticas en muestras grandes (n1 $ 30 y n2 $ 30) y en muestras pequeñas (n1 , 30 y n2 , 30).
+Prueba de hipótesis para diferencias entre medias:
+muestras grandes (n1 $ 30 y n2 $ 30)
+Considere que se quiere comparar las medias poblacionales (m1 y m2) de dos poblaciones. La hipótesis inicial para estas poblaciones es que entre ellas no hay diferencia entre sus medias; es decir, la
+hipótesis nula se expresa como:
+H0 : m1 5 m2
+o bien,
+H0 : m1 2 m2 5 0
+es decir, no hay diferencia entre las medias poblacionales.
+Con esta hipótesis nula, la hipótesis alternativa (H1) se expresa como:
+H1 : m1 Z m2
+o bien,
+H1 : m1 2 m2 Z 0
+es decir, sí hay diferencia entre las medias poblacionales.
+Ahora la pregunta sería: ¿esta diferencia es mayor o menor que un valor? Para ello deben obtenerse dos pruebas más de hipótesis para la diferencia entre medias, las cuales serían de un solo

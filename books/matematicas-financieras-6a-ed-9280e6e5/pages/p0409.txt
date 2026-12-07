@@ -1,0 +1,141 @@
+Ejemplo 9.4
+¿Cuántos depósitos quincenales anticipados de $425 cada uno serán necesarios para
+acumular $10 800 si la tasa de interés es del 13.8799% compuesto en forma mensual?
+Solución
+La tasa de interés equivalente con capitalización quincenal es:
+⎤
+⎠
+⎟⎟
+−
+⎡
+⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢
+=
+i
+0.138799
+1 24
+13.84%
+eq
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎦
+⎣
+Sustituyendo los datos en la ecuación (7.5), se tiene
+n
+⎡
+0.1384
+⎤
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+0.1384
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+10 800
+=
+0.1384
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+n
+⎠
+⎟⎟
+−
+0.145700968
+0.1384
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+n
+⎠
+⎟⎟
+=
+0.1384
+1.145700968
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟=
+nlog 1
+0.1384
+log 1.145700968
+⎞
++
+⎛
+⎝
+⎜⎜
+Por lo tanto,
+n
+23.65464521 quincenas
+Teóricamente se necesitan 23.65464521 depósitos quincenales para acumular
+$10 800. En la práctica, como usted podrá recordar del capítulo de anualidades, se
+tienen dos soluciones: si se llevan a cabo 23 depósitos quincenales de $425, se tendrá
+un monto de $10 480.92; si se realizan 24 depósitos, el monto será por $10 968.81.
+Otra solución podría ser ajustar el pago quincenal tomando 23 quincenas completas,
+esto es:
+(10 800)
+0.1384
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+=
+⎠
+⎟⎟
+−
+⎡
+⎤
+0.1384
+0.1384
+⎞
+⎞
++
+⎛
+⎥⎥⎥
++
+⎛
+⎢⎢⎢
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎣
+⎦
+A
+$437.94
+Al depositar $437.94 al inicio de cada quincena, durante 23 quincenas, se tendrá un
+monto de $10 800.
+■
+Matemáticas financieras

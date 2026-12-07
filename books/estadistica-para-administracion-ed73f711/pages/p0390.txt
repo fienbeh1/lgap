@@ -1,0 +1,25 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+El resultado del proceso anterior es un gráfico de dispersión (figura 9.15).
+12 000
+Gasto en reparación ($)
+10 000
+8 000
+6 000
+4 000
+2 000
+Antigüedad de la patrulla (años)
+F Figura 9.15 Gráfico de dispersión.
+En la figura 9.15 puede observarse que existe una relación lineal entre las variables de estudio;
+esto permite solicitar en el menú DATOS la subrutina de Análisis de datos, y de esta la Regresión, que generalmente no está instalada, por lo que hay que instalarla.2
+Una vez instalado el complemento, se deberá acceder a la rutina de Análisis mediante el siguiente procedimiento:
+Menú Datos S Submenú Análisis S Análisis de datos S Regresión
+Como puede observarse en la figura 9.16, al llamar el complemento Regresión y oprimir el
+botón Aceptar, aparece una nueva ventana en la que deben asentarse los datos de las variables
+X y Y (figura 9.17).
+F Figura 9.16 En el complemento Regresión, al oprimir el botón
+Aceptar, aparece una nueva ventana.
+En la figura 9.17 se han incluido los rótulos de las variables (celdas C2 y D2), por lo que se ha
+seleccionado la opción Rótulos.
+2 La subrutina de Regresión está ubicada en los complementos de Excel. Para instalarla se debe oprimir el botón Opciones en
+el menú ARCHIVO y seleccionar Complementos; una vez en la ventana Complementos, se debe seleccionar Herramientas para análisis y oprimir el botón Ir, finalmente presionar el botón Aceptar. El paquete realiza un proceso de instalación,
+al final del cual se observa la subrutina de Análisis de datos en el menú de Datos, submenú Análisis.

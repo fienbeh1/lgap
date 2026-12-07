@@ -1,0 +1,39 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+62. Los gastos en publicidad constituyen un elemento significativo del costo de los artículos vendidos.
+En seguida aparece una distribución de frecuencias que muestra los gastos en publicidad de 60
+compañías manufactureras ubicadas en el suroeste de Estados Unidos. Calcule la media y la desviación estándar de los gastos en publicidad.
+Gastos en publicidad
+Número
+($ millones)
+de compañías
+25 a 35
+35 a 45
+45 a 55
+55 a 65
+65 a 75
+Total
+3.16 Ética e informe de resultados
+En el capítulo 1 se analizó la manera de informar resultados estadísticos con ética e imparcialidad. Aunque está aprendiendo a organizar, resumir e interpretar datos mediante la estadística, también es importante que comprenda esta disciplina con el fin de que se convierta en un
+consumidor inteligente de información.
+En este capítulo aprendió la forma de calcular estadísticas descriptivas de naturaleza
+numérica. En particular, la manera de calcular e interpretar medidas de ubicación de un conjunto de datos: la media, la mediana y la moda. También ha estudiado las ventajas y desventajas de cada estadístico. Por ejemplo, si un agente de bienes raíces le dice a un cliente que
+la casa promedio de determinada parcela se vendió en $150 000, supondrá que $150 000 es
+un precio de venta representativo de todas las casas. Pero si el cliente pregunta, además, cuál
+es la mediana del precio de venta y resulta ser $60 000, ¿por qué el agente informó sólo el precio promedio? Esta información es de suma importancia para que una persona tome una decisión cuando compra una casa. Conocer las ventajas y desventajas de la media, la mediana y
+la moda es importante al dar un informe estadístico y cuando se emplea información estadística para tomar decisiones.
+También aprendió a calcular medidas de dispersión: el rango, la desviación media y la
+desviación estándar. Cada uno de estos estadísticos tiene ventajas y desventajas. Recuerde
+que el rango proporciona información sobre la dispersión total de una distribución. Sin embargo, no aporta información sobre la forma en que se acumulan los datos o se concentran en
+torno al centro de la distribución. Conforme aprenda más estadística, necesitará recordar que
+cuando emplea esta disciplina debe mantener un punto de vista independiente y basado en
+principios. Cualquier informe estadístico requiere la comunicación honesta y objetiva de los
+resultados.
+Resumen del capítulo
+I. Una medida de ubicación es un valor que sirve para describir el centro de un conjunto de datos.
+A. La media aritmética es la medida de ubicación que más se informa.
+1. Se calcula mediante la suma de los valores de las observaciones, que luego se divide entre
+el número total de observaciones.
+a) La fórmula de una media poblacional de datos no agrupados o en bruto es:
+(3-1)
+  X
+N

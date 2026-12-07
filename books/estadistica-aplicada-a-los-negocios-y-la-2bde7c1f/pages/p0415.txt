@@ -1,0 +1,60 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+El nivel de significancia es 0.10, y el estadístico de prueba sigue la distribución t. Como no se
+desea suponer desviaciones estándares de las poblaciones iguales, se ajustan los grados de
+libertad con la fórmula (11-8). Para hacer ello se necesita determinar las desviaciones estándares de las muestras. El sistema Minitab es útil para determinar rápidamente estos resultados.
+También se encontrará la tasa de absorción media, la cual se empleará en breve. Los tamaños
+muestrales respectivos son n1  9 y n2  12, y las desviaciones estándares respectivas, 3.32
+ml y 1.621 ml.
+Estadísticos descriptivos: Tienda, Nombre
+Variable
+N
+Media
+Desv.est.
+Tienda
+6.44
+3.32
+Nombre
+9.417
+1.621
+Al sustituir esta información en la fórmula (11-8):
+[(3.322 9)
+(1.6212 12)]2
+gl
+[(s2
+1/n1)
+(s2
+2/n2)]2
+1.44362
+.1875
+.0043
+10.88
+(3.322 9)2
+(1.6212 12)2
+(s2
+n1
+(s2
+1/n1)2
+2/n2)2
+n2
+La práctica común es redondear hacia abajo a un entero, por lo que se emplean 10 grados de
+libertad. Del apéndice B.2 con 10 grados de libertad, una prueba de dos colas y un nivel de significancia de 0.10, los valores t críticos son 1.812 y 1.812. La regla de decisión es rechazar la
+hipótesis nula si el valor calculado de t es menor que 1.812 o mayor que 1.812.
+Para determinar el valor del estadístico de prueba se emplea la fórmula (11-7). Recuerde,
+de la salida Minitab anterior, que la cantidad de absorción de las toallas de papel de primera
+marca es 6.44 ml, y 9.417 ml de la otra.
+A
+A
+t 
+X1  X2
+
+6.44  9.417
+ 2.478
+s2
+ s2
+3.322
+ 1.6212
+n1
+n2
+El valor calculado de t es menor que el valor crítico menor, por lo que la decisión es rechazar
+la hipótesis nula. Se concluye que la tasa de absorción media de las dos toallas no es la misma.
+La salida de Minitab para este ejemplo es la siguiente.

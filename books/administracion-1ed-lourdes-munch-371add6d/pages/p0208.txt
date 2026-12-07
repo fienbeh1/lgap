@@ -1,0 +1,24 @@
+El mantener, ordenar y almacenar existencias implica costos, entre éstos el deterioro y las mermas que pueden representar grandes cantidades de dinero.
+El control de inventarios tiene como finalidad disponer de la cantidad exacta de materiales evitando escasez o exceso. Existen diversos
+sistemas y software de control de inventario. Los inventarios pueden
+ser: de materia prima, producción en proceso, producto terminado, diversas herramientas y refacciones, papelería e insumos de oficina.
+Las técnicas para el control de inventarios van desde los sistemas
+manuales a los informáticos. Dos de las técnicas más efectivas son
+los inventarios justo a tiempo (JAT) y el Kanban.
+Los inventarios justo a tiempo representan una de las técnicas
+que han incidido en el éxito de las organizaciones japonesas. Consiste en tener el mínimo de inventarios, tanto de materia prima como
+de producción en proceso y producto terminado, para evitar los costos de almacenamiento y garantizar la satisfacción de los clientes, de
+tal forma que cuando se requiere la materia prima el proveedor la
+surte en la cantidad, calidad y tiempo adecuados.
+El proveedor entrega los componentes y las partes a la línea de
+producción justo a tiempo para ser ensamblados. Otros nombres para éste u otros métodos muy similares son inventario cero y producción sin inventario. Para que el método justo a tiempo funcione, deben cumplirse diversas condiciones:
+1. La calidad de los insumos debe cumplir con los estándares; el
+material defectuoso puede detener toda la línea de producción.
+2. Deben existir relaciones de colaboración con los proveedores.
+Se requieren proveedores confiables y capacitados.
+Los sistemas Kanban y justo a tiempo están íntimamente relacionados con el enfoque de la calidad total. El sistema Kanban es complemento del JAT. Kanban en japonés significa tarjeta o boleto; en este
+sistema se controlan los inventarios a través de tarjetas que enumeran las características clave de los materiales.
+6.4 Administración de materiales
+El control de inventarios consiste en el adecuado registro, mantenimiento, salvaguarda y establecimiento de existencias de partes
+y materiales, así como de todos los insumos necesarios en todas
+las áreas de la organización.

@@ -1,0 +1,97 @@
+Ejercicios del capítulo
+¿Resulta razonable concluir que la tasa media es superior a 14%? Utilice el nivel de significancia
+0.01.
+38. Un artículo reciente de The Wall Street Journal informó que en la actualidad la tasa hipotecaria a
+30 años es inferior a 6%. Una muestra de ocho bancos pequeños de la región central de Estados
+Unidos reveló las siguientes tasas (porcentuales) a 30 años:
+4.8
+5.3
+6.5
+4.8
+6.1
+5.8
+6.2
+5.6
+Con un nivel de significancia de 0.01, ¿puede concluir que la tasa hipotecaria a 30 años de los
+bancos pequeños es inferior a 6%? Calcule el valor p.
+39. De acuerdo con la Coffee Research Organization (http://www.coffeeresearch.org), el bebedor
+estadounidense habitual de café consume un promedio de 3.1 tazas al día. Una muestra de 12 personas de la tercera edad reveló que el día de ayer consumieron las siguientes cantidades de café,
+expresadas en tazas:
+3.1
+3.3
+3.5
+2.6
+2.6
+4.3
+4.4
+3.8
+3.1
+4.1
+3.1
+3.2
+¿Los datos sugieren que existe una diferencia entre el promedio nacional y la media de la muestra tomada de las personas de la tercera edad, con un nivel de significancia de 0.05?
+40. Hace poco se amplió el área de recuperación del hospital St. Luke, de Maumee, Ohio. Se esperaba que con la ampliación la cantidad media de pacientes al día fuera mayor de 25. Una muestra
+aleatoria de 15 días reveló las siguientes cantidades de pacientes.
+Con un nivel de significancia de 0.01, ¿puede concluir que la cantidad media de pacientes al día
+es mayor a 25? Calcule el valor p e interprételo.
+41. eGolf.com recibe un promedio de 6.5 devoluciones al día de compradores en línea. En el caso de
+una muestra de 12 días, recibió el siguiente número de devoluciones:
+¿Puede concluir que la cantidad media de devoluciones es inferior a 6.5, con un nivel de significancia de 0.01?
+42. En temporadas recientes, la Liga Mayor de Béisbol ha sido criticada por la duración de los juegos.
+Un informe indica que el juego promedio dura 3 horas, 30 minutos. Una muestra de 17 juegos reveló los siguientes tiempos de juego (observe que los minutos se convirtieron en fracciones de hora,
+de manera que un juego que duró 2 horas, 24 minutos, se expresa como 2.40 horas).
+2.98
+2.40
+2.70
+2.25
+3.23
+3.17
+2.93
+3.18
+2.80
+2.38
+3.75
+3.20
+3.27
+2.52
+2.58
+4.45
+2.45
+¿Puede concluir que el tiempo medio de un juego es menor de 3.50 horas? Utilice el nivel de significancia de 0.05.
+43. Watch Corporation de Suiza afirma que, en promedio, sus relojes jamás se atrasan o adelantan
+durante una semana. Una muestra de 18 relojes arrojó los siguientes adelantos () o atrasos (	)
+en segundos por semana.
+0.38
+0.20
+0.38
+0.32
+0.32
+0.23
+0.30
+0.25
+0.10
+0.37
+0.61
+0.48
+0.47
+0.64
+0.04
+0.20
+0.68
+0.05
+¿Es razonable concluir que el adelanto o atraso medio de tiempo de los relojes es de 0? Utilice el
+nivel de significancia 0.05. Calcule el valor p.
+44. En la tabla siguiente aparecen los índices de recuperación (porcentual) de un año de una muestra
+de 12 fondos mutualistas clasificados como fondos gravables del mercado monetario.
+4.63
+4.15
+4.76
+4.70
+4.65
+4.52
+4.70
+5.06
+4.42
+4.51
+4.24
+4.52

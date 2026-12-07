@@ -1,0 +1,107 @@
+Mejoras a la 15a edición de Estadística aplicada
+a los negocios y la economía
+•
+Exposición revisada sobre la determinación del intervalo de
+confianza de la media poblacional.
+•
+Se hizo mayor hincapié en la tabla de regresión ANOVA.
+•
+Se resaltó la exposición sobre el valor p en la toma de decisiones.
+•
+Aumento en la sección sobre cómo calcular el tamaño de
+la muestra.
+•
+Se añadió una sección sobre las variables cualitativas en el
+análisis de regresión.
+•
+Nuevos ejercicios: 12 (consumo de leche), 33 (costo de los
+departamentos en Milwaukee), 47 (prueba de drogas en la
+industria de la moda) y 48 (encuesta entre los propietarios
+de pequeños negocios con respecto al cuidado de la
+salud).
+•
+Se movió la sección “Regresión por pasos” para mejorar la
+secuencia de temas.
+•
+Se añadió un problema en el resumen al final del capítulo
+para repasar los conceptos principales.
+•
+Se reubicó la exposición sobre el factor finito de corrección.
+Capítulo 15
+Números índices
+•
+Se actualizaron los datos económicos y de censo.
+Capítulo 10
+Pruebas de hipótesis de una muestra
+•
+Nuevos ejercicios: 17 (consumo diario de agua), 19 (número
+de mensajes de texto entre los adolescentes), 35 (tamaño de
+los hogares en Estados Unidos), 49 (resultados de los volados en el Súper Tazón), 54 (el fracaso de las máquinas tragamonedas en la industria del juego), 57 (estudio del porcentaje de estadounidenses que no desayunan) y 60 (uso
+diario del agua).
+Capítulo 16
+Series de tiempo y proyección
+•
+Se actualizaron los datos económicos.
+Capítulo 17
+Métodos no paramétricos: pruebas de
+bondad de ajuste
+•
+Se trabajó el Ejemplo/solución en la prueba de precisión de
+ajuste de ji-cuadrada con frecuencias de células equivalentes (comidas favoritas de los adultos).
+Capítulo 11
+Pruebas de hipótesis de dos muestras
+•
+Nuevos ejercicios: 15 (salarios de los Yankees de Nueva
+York en 2010), 37 (encuesta sobre la confianza del consumidor) y 39 (mascotas como escuchas).
+•
+Se añadió una sección para describir la prueba de precisión de ajuste para saber si una muestra de datos proviene de una población normal, con sus ejemplos correspondientes.
+Capítulo 12
+Análisis de la varianza
+•
+Se añadió una sección utilizando los métodos gráficos para
+probar si una muestra de datos proviene de una población
+normal, con sus ejemplos correspondientes.
+•
+Se revisaron los nombres de las aerolíneas en el ejemplo
+de los viajes de ida de ANOVA.
+•
+Nuevo ejercicio: 30 (tiempos de vuelo entre Los Ángeles y
+San Francisco).
+Capítulo 18
+Métodos no paramétricos: análisis de
+datos ordenados
+Capítulo 13
+Regresión lineal y correlación
+•
+Se revisó el Ejemplo/solución de la prueba de KruskaiWallis (tiempos de espera en una sala de urgencias).
+•
+Se reescribió la introducción del capítulo.
+•
+Se añadió una nueva sección utilizando los datos del
+Applewood Auto Group de los capítulos 1 al 4.
+•
+Se revisó el Ejemplo/solución del coeficiente de Spearman
+de correlación de rangos (comparación de las puntuaciones de reclutamiento y planta para personas en capacitación).
+•
+Se añadió una exposición de la tabla de regresión ANOVA,
+con ejemplos de Excel.
+•
+Se reescribió y se reubicó la sección del coeficiente de
+determinación.
+Capítulo 19
+Control estadístico del proceso y
+administración de calidad
+•
+Se actualizó el ejercicio 60 (cantidades en las taquillas de
+los cines).
+•
+Se actualizó la sección del Malcolm Baldrige National Quality Award.
+Capítulo 14
+Análisis de correlación y regresión
+múltiple
+•
+Se trabajó y se actualizó la sección sobre Six Sigma.
+•
+Se reescribió la sección sobre cómo evaluar la ecuación de
+la regresión múltiple.
+xv

@@ -1,0 +1,144 @@
+Apéndice 5.1
+Compunet, S.A.
+4010-2 Ingreso por servicios
+Compunet, S.A.
+5020-7 Gasto por servicios públicos
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+11 octubre
+6 D-1
+$28 000
+$28 000
+23 octubre
+17 D-2
+$2 200
+$2 200
+17 octubre
+13 D-2
+145 500
+173 500
+Saldo antes de ajustes
+2 200
+22 octubre
+16 D-2
+25 000
+198 500
+Saldo antes de ajustes
+198 500
+Compunet, S.A.
+5020-9 Otros gastos
+Compunet, S.A.
+5010-1 Gasto por sueldos y salarios
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+14 octubre
+9 D-2
+$6 800
+$6 800
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+6 800
+15 octubre
+12 D-2
+$85 500
+$85 500
+Saldo antes de ajustes
+85 500
+Compunet, S.A.
+5050-1 Impuesto sobre la renta
+Compunet, S.A.
+5010-4 Gastos por publicidad
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+23 D-2
+$15 000
+$15 000
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+15 000
+14 octubre
+10 D-2
+$13 000
+$13 000
+Saldo antes de ajustes
+13 000
+Compunet, S.A.
+5010-7 Gasto por reparación de equipo de cómputo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+20 octubre
+14 D-2
+$2 000
+$2 000
+Saldo antes de ajustes
+2 000
+Balanza de comprobación antes de ajustes
+Compunet, S.A.
+Balanza de comprobación antes de ajustes
+Al 31 de octubre de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$239 800
+1030-1
+Clientes
+100 000
+1030-4
+Deudores diversos
+5 000
+1040-1
+Accesorios de ofi cina
+8 700
+1060-2
+Seguro pagado por anticipado
+30 000
+1070-4
+Equipo de transporte
+80 000
+1070-6
+Mobiliario y equipo de ofi cina
+21 000
+1070-8
+Equipo de cómputo
+41 500
+2010-1
+Proveedores
+$18 500
+2010-3
+Acreedores diversos
+52 000
+2030-1
+Impuestos por pagar
+15 000
+2050-3
+Anticipos de clientes
+53 500
+(continúa)

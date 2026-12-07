@@ -1,0 +1,34 @@
+Métodos de trabajo 43
+2.2.5 Implantación de software de aplicación [Shelly et al 06]
+Fase 1. Preparar un ambiente operacional y uno de prueba separados
+Fase 2. Ofrecer capacitación a los usuarios, administradores y técnicos
+Fase 3. Realizar la conversión de datos y el cambio del sistema
+Fase 4. Efectuar una evaluación luego de la instalación del sistema
+Fase 5. Presentar un reporte fi nal a la administración
+Tabla 2.5 Método de implantación de software
+De acuerdo con Shelly, se entiende por ambiente o plataforma la combinación específi ca de
+hardware y software que nos permite correr un sistema; por ambiente operacional, la plataforma donde corre el sistema actual, y por ambiente de test o de prueba, la plataforma utilizada
+para desarrollar y dar mantenimiento a los sistemas. El tener el ambiente operacional y el
+de prueba separados permite proteger el sistema y evitar problemas que pudieran dañar
+los datos o interrumpir las operaciones durante las tareas de prueba.
+La plataforma operacional del sistema de información incluye las confi guraciones de
+hardware y software apropiadas, utilidades del sistema, recursos de telecomunicaciones
+y otros componentes. A esta plataforma operacional sólo tienen acceso los usuarios,
+bajo un control estricto. Los analistas de sistemas y programadores no tienen acceso.
+El ambiente de test, reducido probablemente a una estación de trabajo o a un servidor,
+contiene copias de todos los programas y procedimientos, así como de los archivos de
+datos de prueba.
+Para realizar las pruebas del sistema se necesita un proceso de test muy efectivo. Después de cada modifi cación al sistema se deben repetir las mismas pruebas de aceptación
+corridas cuando éste fue desarrollado.
+La fase de entrenamiento, de acuerdo con Shelly, debe incluir a los usuarios, administradores y personal del equipo de TI.
+a) A los usuarios debe ofrecérseles una visión general del sistema y los términos o palabras clave; los procedimientos de inicio y apagado del sistema; el menú principal
+y los submenús; las funciones principales del sistema; una guía para sacar adelante
+los problemas que se presenten, y una lista de preguntas frecuentes.
+b) A los administradores, entre otros, debe capacitárseles en la obtención de los objetivos del negocio, los principales reportes que ofrece el sistema, y cómo requerir
+mejoras al mismo.
+c) Al equipo de TI se le debe entrenar en la arquitectura del sistema y su documentación, la resolución de problemas, y en el entrenamiento de los usuarios y del personal administrativo.
+La fase de conversión de los datos a la nueva tecnología es una parte importante
+de la implantación o instalación del sistema, y consiste en cargar en el nuevo sistema los
+datos existentes. Dependiendo del sistema, puede hacerse antes, durante o después de
+completar el ambiente operacional. El autor recomienda, ya que puede tratarse de un
+proceso lento y tardado, hacer un plan de conversión de los datos y llevar a cabo la tarea

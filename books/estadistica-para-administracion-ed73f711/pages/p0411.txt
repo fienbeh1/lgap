@@ -1,0 +1,35 @@
+Intervalos de predicción para el caso de muestras pequeñas (n , 30)
+Con estos datos se pueden calcular los límites inferior y superior del intervalo de confianza
+para el gasto de reparación en el año 2016 de las patrullas con seis años de antigüedad al aplicar
+el criterio de la regla empírica.
+El límite superior del intervalo de confianza o de predicción a 68.3% es de:
+y 1 1 Se 5 10891.25 1 1(879.2) 5 $11 770.45
+El límite inferior del intervalo de confianza o de predicción a 68.3% es de:
+y 2 Se 5 10 891.25 2 1(879.2) 5 $10 012.05
+El límite superior del intervalo de confianza o de predicción a 95.4% es de:
+y 1 2 Se 5 10 891.25 1 2(879.2) 5 $12 649.65
+El límite inferior del intervalo de confianza o de predicción a 95.4% es de:
+y 2 2 Se 5 10 891.25 2 2(879.2) 5 $9 132.85
+Estos intervalos de confianza para la estimación se construyen con base en el supuesto de que
+los datos se distribuyen normalmente y para un tamaño de muestra grande (n . 30). Por tanto, los
+intervalos de confianza del ejemplo son imprecisos, ya que el tamaño de la muestra es igual a 8.
+Ahora es necesario describir el procedimiento que permita corregir los intervalos de confianza
+imprecisos que se han calculado.
+Intervalos de predicción para el caso
+de muestras pequeñas (n , 30)
+Es importante recordar que cuando se tiene un tamaño pequeño de muestra (n , 30) y no se conoce la desviación estándar de la población, deberá utilizarse la distribución t.
+Ahora supóngase que el cabildo de Los Cabos, Baja California Sur, desea tener una certeza de
+90% de que los gastos de mantenimiento de las patrullas estarán dentro del intervalo de estimación. Por tanto, auxiliándose de un cuadro de distribución t, o bien mediante la función inversa t
+de Excel:
+5DISTR.T.INV(0.1,6)
+Entonces se podrá calcular su valor para un número de observaciones iguales a 8.
+Por tanto, en un cuadro de distribución t se buscará el renglón para seis grados de libertad,
+porque n 5 8, y al quitarle los dos grados de libertad (recuerde que la regresión tiene dos parámetros: a y b), gl 5 n 2 2 5 8 2 2 5 6 , el valor de t es 1.9432.
+De lo anterior se concluye que con los datos de estimación y el valor t puede calcularse el límite inferior y superior del intervalo de confianza para el gasto de reparación en el año 2016 para las
+patrullas con seis años de antigüedad:
+El límite superior del intervalo de confianza o de predicción al 90% sería de:
+y 1 tSe 5 10 891.25 1 (1.943)(879.2) 5 $12 599.69
+El límite inferior del intervalo de confianza o de predicción al 90% sería de:
+y 2 tSe 5 10 891.25 2 (1.943)(879.2) 5 $9 182.81
+Ahora sí se tiene la seguridad de que 90% del valor real de los gastos anuales de mantenimiento
+en una patrulla con seis años de antigüedad se encontrará entre $9 182.81 y $12 599.69; sin embargo, es importante recordar que este intervalo de estimación es lo que se espera que ocurra.

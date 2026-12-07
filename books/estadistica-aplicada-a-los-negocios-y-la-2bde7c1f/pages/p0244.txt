@@ -1,0 +1,65 @@
+Comandos de software
+Comandos de software
+Stat. Haga clic en Probability y en Discrete Probability
+Distributions. Ingrese n, number of trials y p, probability of occurrence, y haga clic en OK.
+1. Los comandos de MegaStat para crear la distribución de
+probabilidad binomial de la página 199 son:
+a)
+Seleccione la opción Add-Ins en la barra de herramientas. En el extremo izquierdo, seleccione el menú Mega5. Excel calculará la probabilidad de 0 éxitos en 40 ensayos, con una probabilidad de 0.09 de éxito. El resultado, 0.02299618, se almacena en la celda B2.
+e)
+Para determinar por completo la distribución de probabilidad, en la barra de fórmulas sustituya el 0 ubicado a
+la derecha del paréntesis de apertura con A2.
+f)
+Arrastre el ratón a la esquina inferior izquierda de la
+celda B2 hasta que aparezca el símbolo  con líneas
+sólidas negras; en seguida haga clic, seleccione y resalte la columna B, celda B17. Aparecerá la probabilidad
+de un éxito para los diversos valores de la variable aleatoria.
+3. Los comandos de Excel para determinar la distribución hipergeométrica de la página 206 son los siguientes:
+b)
+En el cuadro de diálogo, seleccione Binomial; el número de ensayos es 6; la probabilidad de un éxito es de
+0.05. Si desea ver una gráfica, haga clic en display
+graph.
+2. Los comandos de Excel para determinar la distribución de
+probabilidad binomial de la página 200 son:
+a)
+En una hoja de cálculo de Excel en blanco escriba la
+palabra Éxito en la celda A1, y la palabra Probabilidad en
+la celda B1. De las celdas A2 a A17 escriba los números
+enteros 0 a 15. Active la celda B2 haciendo clic en ella.
+b)
+De la barra de herramientas seleccione Formulas y en el
+extremo izquierdo, seleccione Function fx.
+c)
+En el primer cuadro de diálogo seleccione Statistical en
+la categoría de funciones, y BINOMDIST en la categoría
+del nombre de la función; en seguida haga clic en OK.
+d )
+En el segundo cuadro de diálogo introduzca los cuatro
+elementos que se requieren para calcular una probabilidad binomial.
+1. Introduzca 0 como el número de éxitos.
+2. Introduzca 40 como el número de ensayos.
+3. Introduzca 0.09 como probabilidad de un éxito.
+4. Introduzca la palabra false o el número 0 como probabilidades individuales y haga clic en OK.
+a)
+En una hoja de cálculo en blanco de Excel, escriba las
+palabras Miembros de un sindicato en la celda A1 y la
+palabra Probabilidad en la celda B1. En las celdas A2 a
+A7 escriba los enteros 0 a 5. Haga clic en B2 como celda
+activa.
+b)
+De la barra de herramientas elija Formulas y en el extremo izquierdo, Insert Function fx.
+c)
+En el primer cuadro de diálogo, seleccione Statistical y
+HYPERGEOMDIST, y haga clic en OK.
+Argumentos de función
+Núm_éxito
+Ensayos
+Prob_éxito
+Acumulado
+Devuelve la probabilidad de una variable aleatoria discreta siguiendo una distribución binomial.
+Acumulado es un valor lógico: para usar la función de distribución acumulativa,
+utilice VERDADERO; para usar la función de distribución bruta, use FALSO
+Resultado de la fórmula
+Aceptar
+Cancelar
+Ayuda sobre esta función

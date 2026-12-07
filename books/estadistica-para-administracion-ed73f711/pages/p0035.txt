@@ -1,0 +1,18 @@
+Presentación y descripción de datos
+Ubicar el número de cuadro, título, subtítulo y unidades de medida en las celdas de la primera
+columna en su renglón correspondiente, como se indica en la figura 1.7.
+Capturar las casillas de cabecera en las columnas correspondientes (figura 1.7).
+Agregar, en el renglón respectivo, las fórmulas o los cálculos necesarios en el cuadro estadístico, tal como se indica en la figura 1.7.
+Capturar cuando corresponda las notas al pie y la fuente, y dejar entre ambas una línea de
+separación (figura 1.7).
+Dar formato final al cuadro, e iniciar con la alineación de columnas del número de cuadro,
+título, subtítulo y unidades, y seleccionar el tipo de letra y tamaño. Posteriormente, dar formato (alineación, tipo de letra, tamaño de letra, etc.) a las casillas de cabecera y trazar las líneas
+respectivas. Como tercer paso en este punto, dar formato a los renglones de cuadro, así como
+al fondo de cada una de las filas. Finalmente, trazar la línea final de cuadro y dar formato a las
+notas al pie y a la fuente (figura 1.8).
+Si el lector no tiene experiencia en el uso de la hoja electrónica de Excel le sugerimos revisar la
+amplia bibliografía acerca del tema.
+F
+Figura 1.7
+F
+Figura 1.8

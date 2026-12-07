@@ -1,0 +1,33 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+finalizar, durante el otoño del último año de preparatoria, vuelven a presentar el SAT. Una
+vez más, el procedimiento se caracteriza por una medición (presentar el SAT como estudiante de primer año), una intervención (los talleres de verano) y otra medición (presentar
+el SAT durante su último año).
+2.
+El segundo tipo de muestra dependiente se caracteriza por relacionar o aparear observaciones. En el ejemplo anterior, Nickel Savings es una muestra dependiente de este tipo.
+Se seleccionó una propiedad para su valuación y después obtuvo dos valuaciones sobre
+ella. Como segundo ejemplo, suponga que una psicóloga industrial desea estudiar las
+similitudes intelectuales de parejas recién casadas, para lo cual selecciona una muestra
+de recién casados. Después, administra una prueba de inteligencia estándar tanto al hombre como a la mujer para determinar la diferencia entre las calificaciones. Observe la relación que ocurrió: se comparan las calificaciones apareadas o relacionadas por un matrimonio.
+¿Por qué se prefieren las muestras dependientes a las independientes? Cuando se emplean
+muestras dependientes, se reduce la variación en la distribución del muestreo. Para ilustrar
+este ejemplo se utilizará el caso de Nickel Savings and Loan. Suponga que se tienen dos
+muestras independientes de propiedades de bienes raíces para su avalúo y se realiza la prueba de hipótesis siguiente, con la fórmula (11-6). Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1  2
+Ahora hay dos muestras independientes de 10 cada una. Así, el número de grados de libertad
+es 10  10  2  18. Del apéndice B.2, en el nivel de significancia de 0.05, H0 se rechaza si
+t es menor que 2.101 o mayor que 2.101.
+Se emplean los mismos comandos de Excel que en la página 100 del capítulo 3 para
+determinar la media y la desviación estándar de las dos muestras independientes, y los
+comandos de Excel de la página 408 de este capítulo para encontrar la varianza agrupada y
+el valor de “t Stat”. Estos valores están resaltados con color amarillo.
+La media del avalúo de las 10 propiedades de Schadek es de $226 800, y la desviación
+estándar, $14 500. La media de los avalúos de Bowyer Real State es de $222 200, y la desviación estándar, $14 290. Para facilitar los cálculos, se emplean miles de dólares en lugar de
+dólares. El valor de la estimación agrupada de la varianza a partir de la fórmula (11-5) es
+p  (n1  1)s2
+1  (n2  1)s2
+n1  n2  2
+ (10  1)(14.452)  (10  1)(14.29)2
+s2
+10  10  2
+ 206.50

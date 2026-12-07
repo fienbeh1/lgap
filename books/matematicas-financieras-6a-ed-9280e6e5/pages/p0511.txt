@@ -1,0 +1,83 @@
+7. 2.656 × 10-12 gramos de oxígeno
+8. 9.461 × 10¹2 kilómetros
+9. 1.44 × 10⁸ kilómetros
+10. 1.048576 × 10° caracteres
+11. 8.208 × 1011 pesos
+12. 44 384.21 millones de dólares
+13. 4.2 × 1014 operaciones/minuto
+14. 2.7 × 1013 glóbulos rojos
+Ejercicios 1.3
+1. a) log2 1024 = 10
+b) log20 1 = 0
+c) log10 0.001 = −3
+d) log₁₁ 14 641 = 4
+e) log100 100 = 1
+f) log8
+= -2
+g) loga b = 2x
+h) logb(a − x) = 2c
+2. a) 22° = 1
+b) 8²/3 = 4
+C) 4−0.5 = 0.5
+d) 20² = 400
+e) 2−⁴ = 0.0625
+f) 113 = 1,331
+g) 6t = m
+h) 14√2m = y
+3. 3logs u+ 5logs v+ 8logs z
+4. log₁₂ 50 − 2 log1₂ x − 5 log1₂ y
+5. 4[loga 6 + loga χ + loga y + 3loga z]
+l0gbq
+logb n − l0gb p −
+6. logb m +
+7. 5logs p + log₅u− logs 40
+1 + log20 x − 3 log20 y
+8.
+10g10 x +
+l0g10 Z
+log10 y +
+9. 1+
+10. 4logb x +
+logb (x³ − 2) −51ogb (x + 5)
+498 Matemáticas financieras
+x³y⁴
+11. loga
+xy
+12. log2
+msZ
+a⁶
+13. logc
+b
+14. log10 √5.6
+25t⁶
+15. logb
+√2t + 3
+16. Demostración
+17. Demostración
+18. Demostración
+19. 1.30103
+20. 5.6438562
+Ejercicios 1.4
+1. a) 1.863061015
+b) 3.546666025
+c) 1
+d) 8.755874856
+e) -1.84863015
+f) -4.846185136
+g) 2.302585093
+h) 6.72982407
+i) 7.098995281
+j) 1
+k) -0.673344553
+1) -7.079730544
+2. a) 2.35179791
+b) 6.45654229
+c) 12 589 254.12
+d) 0.070794578
+e) 31.6227766
+f) 0.000158489319
+8.190705207
+g)
+h) 1.199606745 × 1013
+i) 0.2
+j) 1

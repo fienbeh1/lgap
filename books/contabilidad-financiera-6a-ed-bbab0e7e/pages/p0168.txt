@@ -1,0 +1,81 @@
+Estados fi nancieros
+Offi ce Clean, S.A.
+Diario general
+Hoja 5
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Abril 30, 2014
+Pérdidas y ganancias
+5060-1
+$87 000
+Utilidades retenidas
+3020-1
+$87 000
+Para cancelar la cuenta de pérdidas y ganancias y pasar la utilidad neta a la cuenta de utilidades
+retenidas.
+Paso 4. Cierre de la cuenta de dividendos
+Se hace un cargo a la cuenta utilidades retenidas y un abono a la cuenta de dividendos, por el importe
+de su saldo.
+Offi ce Clean, S.A.
+Diario general
+Hoja 5
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Abril 30, 2014
+Utilidades retenidas
+3020-1
+$8 000
+Dividendos
+3030-2
+$8 000
+Para cerrar la cuenta de dividendos.
+Los asientos de cierre que se acaban de ilustrar también se deben pasar a las respectivas cuentas de
+mayor. Después, en el mayor quedarán solo las cuentas de activo, pasivo y capital con saldo, mientras
+que las cuentas de ingresos, gastos y dividendos estarán en ceros para permitir que en el siguiente periodo contable se inicie de nuevo la contabilización de dichas cuentas. De igual forma deberá elaborarse
+una balanza de comprobación al cierre. Estos dos pasos se ilustrarán con mayor detalle en el caso demostrativo que se presenta en seguida.
+Caso demostrativo: cierre
+Para ejemplifi car este módulo se retomará una vez más el caso de la empresa Servi-Mant, S.A. En seguida se presenta la balanza de comprobación ajustada con la cual se inicia el proceso de análisis para
+el cierre contable:
+Servi-Mant, S.A.
+Balanza de comprobación ajustada
+Al 31 de mayo de 2014
+Cuenta
+Debe
+Haber
+1010-3
+Bancos
+$74 800
+1030-1
+Clientes
+100 000
+1040-1
+Materiales de ofi cina
+4 500
+1040-2
+Productos químicos
+53 000
+1060-1
+Renta pagada por anticipado
+40 000
+1070-4
+Equipo de transporte
+270 000
+1070-5
+Depreciación de equipo de transporte
+$3 750
+1070-8
+Mobiliario y equipo de ofi cina
+120 000
+1070-9
+Depreciación de mobiliario y equipo
+1 500
+2010-1
+Proveedores
+68 000
+(continúa)

@@ -1,0 +1,37 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Distribución de z
+.025
+.025
+.95
+1.96
+Escala de z
+1.96
+Distribución de t
+n = 5
+.025
+.95
+.025
+2.776
+Escala de t
+2.776
+GRÁFICA 9-2 Valores de z y t para el nivel de confianza de 95 por ciento
+Para crear un intervalo de confianza de la media poblacional con la distribución t, se ajusta la fórmula (9-1) de la siguiente manera.
+POBLACIONAL CON  DESCONOCIDA
+(9-2)
+1n
+X  t s
+Para crear un intervalo de confianza de la media poblacional con una desviación estándar
+desconocida:
+1.
+Suponga que la población muestreada es normal o aproximadamente normal. De acuerdo con el teorema central del límite, sabemos que este supuesto es cuestionable en el
+caso de muestras pequeñas, y es más válida en el de muestras más grandes.
+2.
+Estime la desviación estándar de la población () con la desviación estándar de la muestra (s).
+3.
+Utilice la distribución t en lugar de la distribución z.
+Cabe hacer una aclaración en este momento. La decisión de utilizar t o z se basa en el hecho
+de que se conozca , la desviación estándar poblacional. Si se conoce, se utiliza z. Si no se
+conoce, se debe utilizar t. La gráfica 9-3 resume el proceso de toma de decisión.
+El siguiente ejemplo ilustra un intervalo de confianza de una media poblacional cuando no
+se conoce la desviación estándar de la población y para determinar el valor apropiado de t en
+una tabla.

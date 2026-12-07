@@ -1,0 +1,58 @@
+Ejemplo 1
+Calcule la tasa efectiva de un instrumento de inversión que ofrece una tasa nominal
+del 28% anual capitalizable cada bimestre.
+Solución
+Se sigue la siguiente secuencia de tecleo:
+Para
+saber
+más
+P
+s
+m
+Resultado: 31.4771738289% anual
+■
+Ejemplo 2
+¿Cuál es la tasa nominal anual equivalente a la tasa efectiva del 27.7724% anual si
+los intereses se capitalizan cada mes?
+Solución
+27.7724
+Para saber más sobre
+el tema de las tasas
+de interés nominal,
+equivalente y efectiva,
+visite las siguientes
+páginas de Internet:
+r http://macareo.pucp.
+edu.pe/~mplaza/001/
+apuntes_de_clases/
+matefinanciera/
+tasasinteres.pdf
+r https://www.youtube.
+com/watch?v
+9KkiVeG_43M
+r https://www.youtube.
+com/watch?v
+Hm6EXP1Cdto
+Resultado: 24.76% anual
+■
+Ejercicios 6.3
+1.
+Calcule la tasa de interés anual capitalizable cada quincena que sea equivalente al 35% anual capitalizable cada bimestre.
+2.
+¿Qué tasa de interés capitalizable cada mes produce el mismo monto que
+la tasa del 34.6% capitalizable trimestralmente?
+3.
+Calcule la tasa nominal capitalizable cada cuatrimestre equivalente a la
+tasa del 27.4% capitalizable cada bimestre.
+4.
+Calcule la tasa anual de interés con capitalización cada 14 días equivalente a la tasa del 18% capitalizable cada 91 días. Utilice el año natural.
+5.
+¿Cuál es la tasa de interés anual que, capitalizada cada semana, produce
+el mismo monto que el 11% capitalizable cada mes.
+6.
+¿Cuál es la tasa anual capitalizable trimestralmente equivalente al 25%
+anual capitalizable cada quincena?
+7.
+Calcule la tasa de interés efectiva que se recibe de un depósito bancario si
+la tasa nominal es del 9.66% capitalizable cada semana.
+Interés compuesto e inflación

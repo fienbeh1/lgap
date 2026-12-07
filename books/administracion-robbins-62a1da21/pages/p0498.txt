@@ -1,0 +1,61 @@
+Figura B–10
+Análisis de rentabilidad
+Apéndice B 479
+Área de
+utilidad
+Ingreso
+total
+70,000
+Ingreso/Costo (en dólares)
+60,000
+50,000
+Área de
+pérdida
+Costos variables
+40,000
+Costos
+Punto de
+equilibrio
+totales
+30,000
+20,000
+Costos fijos
+10,000
+100 200 300
+Producción (en miles)
+400 500 600
+Como herramienta de planeación, el análisis de rentabilidad podría ayudarle a Randy
+a establecer su objetivo de ventas. Por ejemplo, podría determinar su objetivo de ganancia
+y luego calcular qué nivel de ventas se necesita para lograr ese objetivo. El análisis de rentabilidad también le diría a qué volumen debe incrementar para llegar al punto de equilibrio si actualmente está operando con pérdida, o hasta qué cantidad se puede permitir de
+pérdida y aún así mantener su punto de equlibrio.
+Programación lineal
+María Sánchez administra una planta de manufactura que produce dos tipos de productos de
+fragancias de manzanilla: velas de cera y pequeños pebetes que se venden en bolsas. El negocio es bueno, y puede vender todos los productos que produce. Éste es su problema: dado
+que las bolsas de pebetes y las velas de cera se fabrican en las mismas instalaciones, ¿cuántas
+piezas de cada producto se deben producir para maximizar las utilidades? María puede utilizar la programación lineal para solucionar su problema de asignación de recursos.
+Aunque aquí se puede utilizar la programación lineal, no es posible aplicarla en todos
+los problemas de asignación de recursos debido a que requiere que haya recursos limitados, que el objetivo sea la optimización de resultados, que existan maneras alternativas
+de combinar los recursos para producir un número de mezclas de salida, y que se dé una
+relación lineal entre las variables (un cambio en una variable debe estar acompañado
+por un cambio exactamente proporcional en el otro).25 Para el negocio de María, esa
+última condición se cumple si se requiere exactamente el doble de la cantidad de materia
+prima y de horas de trabajo para producir dos productos de una fragancia, que lo que le
+toma producir la otra.
+¿Qué tipos de problemas se pueden resolver con la programación lineal? Algunas
+aplicaciones incluyen la selección de las rutas de transporte que minimizan los costos de
+embarque, la asignación de un limitado presupuesto para promoción entre distintas marcas de producto, realizar la asignación óptima de la gente a lo largo de los proyectos y
+determinar la cantidad a fabricar de cada producto con un número limitado de recursos.
+Volvamos al problema de María y veamos cómo una programación lineal puede ayudar
+a resolverlo. Por suerte, su problema es relativamente sencillo, de modo que tiene una
+pronta solución. Para los problemas complejos de programación lineal, los gerentes pueden utilizar programas de software diseñados específicamente para ayudar al desarrollo de
+soluciones de optimización.
+Primero, es necesario establecer algunos hechos respecto al negocio de María, que ha
+calculado los márgenes de utilidad de sus productos de fragancias en 10 dólares por bolsa
+de pebetes y 18 dólares en las velas de cera. Estos números son la base para que María sea
+capaz de expresar su función objetivo como ganancia máxima = 10P + 18S, donde P es el
+análisis de rentabilidad
+Técnica de asignación de recursos ampliamente utilizada
+que permite a los gerentes determinar el punto de equilibrio.
+programación lineal
+Técnica para solucionar problemas de asignación de
+recursos.

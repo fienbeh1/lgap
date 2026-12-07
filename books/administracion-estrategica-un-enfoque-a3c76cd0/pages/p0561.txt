@@ -1,0 +1,80 @@
+Caso 5 Búsquedas en internet y la fuerza inexorable de Google
+C81
+18 millones de consultas al día, y el índice superó los mil
+millones de documentos, lo cual lo convirtió por mucho
+en el motor de búsqueda más grande de la web. Para
+inales de 2000, cuando Google lanzó la primera versión
+de su nuevo servicio, que llamó AdWords, la empresa
+estaba atendiendo hasta 60 millones de consultas al día,
+lo cual le dio una escala que GoTo.com ni siquiera estuvo
+cerca de alcanzar. En febrero de 2002, Google lanzó una
+nueva versión de AdWords que incluía por primera vez el
+conjunto completo de publicidad de pago por clic, subastas de palabras clave y vínculos publicitarios clasiicados
+por relevancia. De inmediato, las ventas comenzaron a
+aumentar. Google había dado con el modelo de negocio
+que impulsaría a la empresa a las grandes ligas.
+de su motor de búsqueda basado en relevancia. Brin y
+Page siempre habían pensado que la página web de Google debía mantenerse lo más limpia y elegante posible,
+algo que parecía agradar a los usuarios. Además, sabían
+que éstos valoraban el hecho de que Google ofrecía
+resultados de búsqueda relevantes que no estaban sesgados por consideraciones comerciales. Lo último que
+querían hacer era alejar a su base de usuarios en rápido
+crecimiento. Así que decidieron colocar anuncios basados en texto del lado izquierdo de la página, con una
+clara separación de los resultados de búsqueda por una
+línea delgada.
+Al igual que GoTo.com adoptaron un modelo de
+pago por clic. A diferencia de GoTo.com, Brin y Page
+decidieron que además del precio que un anunciante
+tenía que pagar por una palabra clave, los anuncios también debían clasiicarse con base en su relevancia, la cual
+se medía en función de la frecuencia con que los usuarios hacían clic sobre los anuncios. Los anuncios más
+populares ocuparon los primeros lugares de la lista, los
+menos populares los últimos. En otras palabras, Google
+permitía a los usuarios clasiicar los anuncios. Esto tuvo
+una buena ventaja económica para Google; un anuncio
+que estaba generando $1.00 por clic, pero que recibía tres
+clics, tanto como un anuncio que generaba $1.50 por clic,
+representaba mucho más dinero para Google. Esto también motivó a los anunciantes para asegurarse de que sus
+anuncios fueran atractivos.
+En 2003 Google lanzó un segundo producto, AdSense.
+Éste permitía a grandes y pequeños editores acceder de
+manera independiente a la red masiva de anunciantes
+de Google. Los editores podían suscribirse a AdSense en
+cuestión de minutos. Después, AdSense analizaba el contenido del sitio del editor y colocaba anuncios contextualmente relevantes al lado de ese contenido. Al igual
+que AdWords, éste es un servicio de pago por clic, pero
+con AdSense, Google divide los ingresos con los editores.
+Además de los grandes editores, como los sitios de noticias en línea, AdSense ha sido muy atractivo en especial
+para los pequeños editores, como los bloggers de la web.
+Los pequeños editores se dieron cuenta de que al agregar
+algunas líneas de código a su sitio, podían obtener ingresos de su contenido. Sin embargo, muchos anunciantes
+sienten que AdSense no es tan eicaz como AdWords
+para atraer tráico a sus sitios. En 2004, Google permitió a los anunciantes decidir no utilizar AdSense. A pesar
+de esto, AdSense también se ha convertido en un negocio
+respetable y en 2005 representaba 15% de los ingresos
+de Google o cerca de $1 000 millones.
+El sistema que Google utilizaba para subastar palabras clave también era diferente del sitema de GoTo.
+com. Google utilizaba una metodología de subasta Vickrey. En este sistema, el mejor postor paga sólo un centavo más que el segundo mejor postor. Por tanto, si las
+subastas son de $1, $0.50 y $0.25 por una palabra clave,
+el mejor postor pagará sólo $0.51 centavos, no $1, el
+segundo mejor postor pagará $0.26, y así sucesivamente.
+La su-basta es continua y, en ella, el precio de la palabra clave aumenta o disminuye dependiendo de las
+ofertas a cada momento. Aunque la oferta mínima para
+una palabra clave se estableció en $0.05, la mayoría eran
+superiores a eso, y el rango era amplio. Se decía que uno
+de los términos de búsqueda más costosos era “mesotelioma”, un tipo de cáncer causado por la exposición al
+asbesto. Las ofertas para este término eran de alrededor
+de $30 por clic. Provenían de abogados que competían
+por la oportunidad de ganar comisiones lucrativas por
+representar a clientes en demandas contra los fabricantes de asbesto.19
+Google crece
+Entre 2001 y 2008, Google tuvo varios cambios. Primero, a mediados de 2001, la empresa contrató a un
+nuevo CEO que reemplazaría a Larry Page, Eric Schmidt, el cual había sido director de tecnología de Sun
+Microsystems, y después CEO de Novell. Schmidt fue
+traído para administrar el crecimiento de la empresa con
+la aprobación explícita de Brin y Page. Tanto Brin como
+Page aún estaban en sus veintes, y el consejo sentía que
+necesitaban a un “adulto” que hubiera estado al frente
+de una empresa grande y que ayudara a Google con su
+transición a la siguiente etapa (Google se volvió rentable
+un mes después del nombramiento de Schmidt). Brin y
+Page en presidente de tecnología y presidente de proMientras desarrollaba este servicio, Google continuó creciendo como fuego sin control. A mediados de
+la primera década de este siglo, el servicio despachaba

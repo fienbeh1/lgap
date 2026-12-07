@@ -1,0 +1,34 @@
+62 Administración de proyectos
+Calcular la demanda con al menos 95% de precisión.
+Que la documentación del proceso esté disponible a toda hora para los actores que intervienen.
+•
+•
+Al fi nalizar el proyecto, se contará con una propuesta del proceso de planeación escolar que cumpla con los requisitos anteriores.
+Se proponen las siguientes fases y subfases:
+1. Investigación preliminar. Ponerse en contacto con los dueños del proceso para determinar los orígenes del proyecto, así como las necesidades que éste cubrirá.
+1.1 Investigación del problema. Determinar cuáles son las causas o necesidades que
+originan el problema auxiliándose de diagramas de espina de pescado.
+1.2 Comprensión del problema. Entender qué efectos origina el problema auxiliándose
+de diagramas causa-efecto y de diagramas de frecuencia.
+1.3 Funcionamiento del proceso. Entender cada uno de los pasos generales del proceso.
+1.4 Involucrados en el proceso. Determinar quiénes son las personas que intervienen en
+el proceso y qué roles desempeñan.
+Las subfases anteriores no son secuenciales
+2. Recopilación de información del proceso actual. Consiste en obtener información detallada relacionada con el proceso actual: tiempo requerido, métodos y técnicas usados, y
+cómo se crea, registra, disemina, actualiza y resguarda la información, entre otros.
+2.1 Entrevistar a involucrados. Se seleccionan los roles a entrevistar, se determina la
+muestra, se rediseña y aprueba la entrevista (individual o grupal), se ejecuta y documenta.
+2.2 Observar a actores del proceso durante la ejecución del mismo. Se determina
+duración y forma de registro, se ejecuta y se documenta.
+2.3 Recopilar documentos producidos. Se toman muestras de todos los documentos que
+fl uyen en el proceso, cerciorándose de contar con casos normales y excepcionales.
+3. Análisis integral de la información. Consiste en organizar la información antes obtenida y
+analizarla integralmente con el fi n de hacer una propuesta de nuevo proceso.
+3.1 Diagramar proceso actual. Se usarán diagramas de fl ujo (fl ujogramas).
+3.2 Diagnosticar proceso actual. Se emplean técnicas como análisis de transmisión de mensajes, análisis de experiencias críticas de comunicación y análisis de redes de comunicación. Entre las herramientas sugeridas están: diagrama causa-efecto e histograma.
+4. Proponer nuevo proceso
+4.1 Diagramar proceso propuesto. Se usarán diagramas de fl ujo.
+4.2 Diseñar plantillas para documentos del proceso. Se deben tener en cuenta las listas
+de verifi cación de buenas prácticas para diseño de documentos.
+4.3 Documentar el nuevo proceso siguiendo el estándar ISO 9000-2000.
+4.4 Poner todos los documentos bajo un sistema de administración de la confi guración.

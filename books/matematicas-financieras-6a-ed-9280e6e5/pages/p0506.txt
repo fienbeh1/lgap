@@ -1,0 +1,90 @@
+El método del fondo de amortización es una variante del método de línea recta
+que sí toma en cuenta los intereses, de tal manera que la suma de los depósitos anuales más sus intereses sea igual, al final de la vida útil del activo, a la depreciación total.
+Si D es la depreciación anual que está siendo colocada en un fondo de depreciación que paga una tasa de interés i (expresada en forma decimal), entonces el monto
+obtenido al final de n años de vida útil del activo es igual a la depreciación total. De lo
+anteriormente expuesto se deduce que la depreciación anual se obtiene despejando
+A de la ecuación (7.1), donde F representa el valor de la depreciación total DT; esto es:
+=
++
+−
+D
+DT
+i
+i
+(
+)( )
+(1
+)
+n
+(11.9)
+Ejemplo 11.14
+Una máquina cuyo costo fue de $275 000 tiene una vida útil de 5 años al cabo de los
+cuales se podrá vender en $22 000. Si los cargos por depreciación anual se invierten en
+un fondo de reserva que paga un interés del 10% anual, calcule:
+a) la depreciación total y
+b) la depreciación anual.
+Solución
+a)
+=
+−
+=
+DT
+275 000
+22 000
+$253 000
+b)
+=
++
+−
+=
+D
+(253 000)(0.10)
+(1
+0.10)
+$41 440.76
+Al depositar $41 440.76 cada fin de año en el fondo de depreciación, se tendrá un
+monto de $253 000 al cabo de 5 años.
+■
+Ejemplo 11.15
+Elabore la tabla de depreciación para el ejemplo anterior.
+Solución
+Fin
+de año
+Depósito
+Intereses
+ganados ($)
+Depreciación
+Depreciación
+acumulada ($)
+Valor en
+libros ($)
+($)
+anual ($)
+275 000.00
+41 440.76
+0.00
+41 440.76
+41 440.76
+233 559.24
+41 440.76
+4 144.08
+45 584.84
+87 025.60
+187 974.40
+41 440.76
+8 702.56
+50 143.32
+137 168.92
+137 831.08
+41 440.76
+13 716.89
+55 157.65
+192 326.57
+82 673.43
+41 440.76
+19 232.66
+60 673.42
+252 999.99
+22 000.01
+El interés ganado al final de un año cualquiera se obtiene al multiplicar la depreciación acumulada al final del año anterior por la tasa de interés.
+Depreciación

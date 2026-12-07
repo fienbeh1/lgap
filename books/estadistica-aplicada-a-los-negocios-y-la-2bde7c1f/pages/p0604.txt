@@ -1,0 +1,66 @@
+15.5 Índices no ponderados
+que muestre el cambio de la cantidad de préstamos comerciales durante los años 1997, 1999,
+2000, 2002, 2004 y 2009, con base en 1995.
+2.
+En la siguiente tabla se reportan las ganancias de cada una de las acciones comunes de Home
+Depot, Inc., en años recientes. Desarrolle un índice, con 2001 como base, que muestre el cambio
+de las ganancias por acción durante el periodo.
+Año
+Ganancias por acción
+$1.29
+1.56
+1.88
+2.26
+2.72
+Año
+Ganancias por acción
+$2.63
+2.55
+2.27
+0.71
+1.70
+3.
+A continuación se enumeran las ventas netas de Blair Corporation, minorista de ventas por correo
+ubicada en Warren, Pennsylvania, durante los años de 1997 a 2006. En 2007, Blair se convirtió en
+una subsidiaria de Applessed’s Topco. Su sitio en la red es www.blair.com. Utilice las ventas
+medias de los primeros tres años para determinar una base y luego determine el índice de 2003 y
+2006. ¿En cuánto aumentaron las ventas netas desde el periodo base?
+Año
+Ventas (millones)
+Año
+Ventas (millones)
+$486.6
+$568.5
+506.8
+581.9
+522.2
+496.1
+574.6
+456.6
+580.7
+433.3
+4.
+En enero de 1994, el precio de un pollo fresco entero fue $0.899 por libra. En abril de 2010, el precio del mismo pollo fue de $1.230 por libra. Utilice el precio de enero de 1994 como periodo base
+y 100 como valor base para desarrollar un índice simple. ¿Qué porcentaje aumentó el precio del
+pollo?
+15.5 Índices no ponderados
+En muchas situaciones se desea combinar varios artículos y elaborar un índice para comparar
+el costo de este agregado de artículos en dos periodos distintos. Por ejemplo, podría necesitarse un índice que englobe los artículos que se relacionan con el gasto de operación y mantenimiento de un automóvil. Los artículos del índice pueden abarcar los precios de los
+neumáticos, cambios de aceite y gasolina. O bien podría necesitarse un índice para estudiantes universitarios. Este índice puede abarcar el costo de libros, colegiatura, alojamiento, alimentos y entretenimiento. Hay varias formas de combinar los artículos para determinar un índice.
+OA2 Comprender la
+diferencia entre un índice
+ponderado y uno no
+ponderado.
+Promedio simple de los índices de precios
+En la tabla 15-2 se reportan los precios de varios artículos de alimentos de 1999 a 2009. Usted
+desea elaborar con ellos el índice de 2009, usando 1999 como base. Esto se expresa con el
+código abreviado 1999  100. (Debemos recalcar que 1999100 es tan solo una notación
+convencional para especificar que 1999 es el año base y no una igualdad entre valores numéricos como tal.)
+Inicie con el cálculo de un promedio simple de los índices de precios de cada artículo,
+emplee 1999 como año base y 2009 como año dado. El índice simple del pan es 147.1, que
+se determina con la fórmula (15-1).
+(100)  1.28
+P  pt
+.87 (100)  147.1
+p0
+Calcule el índice simple de los demás artículos de la tabla 15-2 de manera similar. El aumento de precio mayor afectó a los huevos, 106.7%, y el pan quedó en segundo lugar, con 47.1%.

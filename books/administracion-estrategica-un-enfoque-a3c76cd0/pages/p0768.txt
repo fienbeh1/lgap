@@ -1,0 +1,78 @@
+Sección A: Casos de negocios: Nacionales y globales
+C288
+ductos (para desarrollar un producto desde la creación
+de una idea) era un proceso de nivel 0. ICI organizaba
+el equipo de proyecto para cada proceso identiicado
+de nivel 0. El equipo en sitio contaba con expertos en
+procesos y en desarrollo de SAP. Este equipo trabajaba
+con el cliente durante el día para capturar el diseño del
+objeto del proceso. Por la noche, el equipo offshore convertiría los patrones de diseño en una coniguración de
+software. Al día siguiente, el equipo en sitio probaría la
+coniguración de software con el cliente y emprendería
+una segunda iteración del diseño. Por la noche, el equipo
+offshore desarrollaría la segunda iteración.
+recurso humano de implementación TI en sitio a un precio más bajo que un desarrollador promedio en sitio
+($100 a $150 por hora) y tres desarrolladores extranjeros a precios más bajos que los del mercado ($105 combinados por hora). Según este modelo, ICI puede llevar
+a cabo contratos más grandes por un precio mixto de
+alrededor de $100 por hora.
+Steve Pratt también consideró el periodo y desafíos
+que suponía replicar estructura de costos del modelo
+1-1-3 de ICI:
+En realidad, poner a prueba la posibilidad de
+replicar nuestro modelo se materializará dentro
+de los siguientes tres o cinco años, porque para
+las anticuadas irmas de consultoría como IBM y
+Accenture sería un gran problema obtener nuestro modelo. El problema no consiste en incrementar la presencia en el extranjero, sino reducirla
+aquí. Si tu modelo inanciero central depende
+del trabajo que tengan tus empleados en sitio y
+si los precios comienzan a colapsar, tu estructura
+de costos sería insostenible. El modelo no es difícil de aprender, pero replicarlo supone un gran
+desafío estructural. Otro factor que complica la
+replicación por nuestros competidores estadounidenses es que una vez que hemos alcanzado la
+amplitud suiciente, manipulamos el mercado y
+colapsamos los precios en la industria de la consultoría. Esto los dañará en los mercados de capital, pues sus márgenes se contraerán. Por tanto,
+su utilización de personal aumentará y su capacidad para invertir disminuirá.
+Por lo general, existían de cuatro a cinco iteraciones
+para cada objeto de proceso. Cada subequipo organizado en función de cada proceso tardaría una semana
+para diseñar y desarrollar el proceso. Si había seis
+subequipos, se crearían seis objetos de procesos en una
+semana. Si una empresa tenía 200 objetos de procesos, el
+diseño y la coniguración de software de todos ellos tardarían en completarse seis meses, mientras que mediante
+la metodología tradicional esto tardaría entre 10 y 12
+meses. Además, a medida que la coniguración se realizaba en tiempo real, se intentaba que el resultado inal
+fuera exactamente el que el cliente quería, pues cada iteración podría probarse para la aceptación del usuario
+durante el proceso de diseño y coniguración.
+Reducción de costos Steve Pratt señaló varios aspectos de la reducción de costos conforme describía el
+modelo 1-1-3:
+Es un modelo de negocio muy bueno pues ofrece,
+en promedio, un costo más bajo a los clientes y
+márgenes mucho más altos que utilizamos para
+remunerar bien a nuestro personal, hacer felices
+a los inversionistas e invertir en nuestro negocio. El principal beneicio para nuestros clientes
+es que pueden tomar estos ahorros en costos y
+reinvertirlos en su negocio y volverse más competitivos. Hemos sido pioneros en crear el modelo
+del futuro. Todos están peleando por conseguirlo,
+así que la carrera se trata de si podemos ampliar
+nuestro modelo con la suiciente rapidez. Estar en
+ambos lados de la ecuación es mucho más divertido: construir y crecer con rapidez es mucho más
+agradable que destruir un modelo anticuado que
+es costoso, riesgoso y desmoralizante.
+Entrega de beneficios medibles ICI siguió la ilosofía de Infosys Technologies de medir todo. La empresa
+matriz ha inculcado la conciencia en los estándares de
+calidad en el área de software y servicios al comercializar la calidad de trabajo que ofrece mediante el Modelo
+de Capacidad y Madurez (CMM) del Instituto de Ingeniería de Software. El CMM evalúa la madurez de los
+procesos de software de una organización e identiica las
+prácticas clave requeridas para incrementar la madurez
+de estos procesos. Infosys Technologies obtuvo la caliicación de Nivel 5, la más alta calidad en la entrega de
+desarrollo de software, aunque en realidad, la empresa
+superaba el nivel más alto de calidad por un factor de 20
+(mientras que los defectos máximos permitidos para un
+Nivel 5 eran 0.5, Infosys Technologies presentó 0.026, es
+decir, 20 veces mejor).
+La propuesta de valor del modelo 1-1-3 consistía
+en ofrecer recursos de consultoría de negocios en sitio
+al precio de mercado que tenían los servicios premium
+de consultoría de negocios ($150 a $400 por hora), un
+El enfoque de ICI, desde el punto de vista de los
+servicios generales, era asistir a los clientes en cuanto
+a sus desafíos relativos a negocios y y tecnología en las

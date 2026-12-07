@@ -1,0 +1,56 @@
+CAPÍTULO 13 Regresión lineal y correlación
+La recta de regresión por mínimos cuadrados tiene algunas características interesantes y particulares. Primero, siempre pasa por el punto
+Para demostrar esto, se predice el número de copiadoras vendidas con el número medio de llamadas de ventas. En este ejemplo, el
+número medio de llamadas de ventas es 22.0, determinado por
+El número medio
+X  22010.
+(X, Y ).
+de copiadoras vendidas es 45.0, que se calcula mediante
+Si X  22 y luego
+Y  45010  45.
+se emplea la ecuación de regresión para encontrar el valor estimado de
+el resultado es:
+Yˆ,
+Yˆ  18.9476  1.1842(22)  45
+El número estimado de copiadoras vendidas es exactamente igual al número medio de copiadoras vendidas. En este ejemplo sencillo se muestra que la recta de regresión pasará por el
+punto que representa a las dos medias. En este caso, la ecuación de regresión pasará por
+el punto X  22 y Y  45.
+También sucede lo
+opuesto: si el índice S&P
+disminuye 1%, el precio
+de las acciones disminuirá 1.5%. Si beta es 1.0,
+un cambio de 1% en el
+índice presentará un
+cambio de 1% en su precio. Si beta es menor que
+1.0, un cambio de 1% en
+el índice presenta un
+cambio menor a 1% del
+precio accionario.
+Segundo, como se analizó antes en esta sección, no hay otra recta que pase por los datos
+donde la suma de las desviaciones al cuadrado es menor. En otras palabras, el término
+es menor cuando se aplica la ecuación de regresión por mínimos cuadrados que
+en cualquier otro caso. Para demostrar esta condición se emplea Excel.
+©(Y  Yˆ )2
+Suma de
+residuales
+Valor de mínimos
+cuadrados
+En las columnas A, B, y C en la hoja de cálculo de Excel anterior se duplicó la información
+muestral de la tabla 13-1. En la columna D se proporcionan los valores de las ventas estimadas, los valores , como se calculó antes.
+Yˆ
+En la columna E se calcularon los residuales, o los valores de error. Ésta es la diferencia
+entre los valores reales y los valores pronosticados. Es decir, la columna E es (Y 
+). En el
+caso de Soni Jones,
+Yˆ
+Yˆ  18.9476  1.1842(30)  54.4736
+Su valor real es 70. Por lo tanto, el residual, o error de estimación, es
+(Y  Yˆ )  (70  54.4736)  15.5264
+Este valor refleja que la cantidad del valor predicho de ventas está “fuera” del valor de ventas
+real.
+Luego, en la columna F se elevan al cuadrado los residuales de cada vendedor y se obtiene el resultado. El total es 784.2105.
+©(Y  Yˆ )2  159.5573  39.8868  . . .  241.0691  784.2105
+Ésta es la suma de las diferencias al cuadrado o el valor de los mínimos cuadrados. No hay
+otra recta que pase por estos 10 puntos de datos donde la suma de las diferencias al cuadrado sea menor.
+Es posible demostrar el criterio de los mínimos cuadrados con dos ecuaciones arbitrarias
+cercanas a la ecuación de mínimos cuadrados y calcular la suma de las diferencias al cuadra-

@@ -1,0 +1,48 @@
+al dividir el valor de vencimiento de la deuda entre el número de meses.
+Encuentre la tasa de interés anual capitalizable cada mes pagada por una
+persona que solicitó $8000 a este prestamista, para pagar en 10 abonos
+mensuales.
+58. Se compra una casa en Estados Unidos que vale 430 000 dólares de contado. La compra es a crédito, dando un pago inicial del 20%, y el resto
+se financia mediante un préstamo bancario a 15 años de plazo y tasa de
+interés del 6.35% anual capitalizable cada mes. El crédito se deberá pagar
+mediante abonos mensuales más 3 pagos adicionales cada 5 años por un
+valor igual al de 20 pagos mensuales.
+a) Calcule el valor del pago mensual y el del pago quinquenal.
+b) Si la zona donde se encuentra la casa muestra una plusvalía anual del
+2%, ¿cuál será el valor de la casa al término de los 15 años?
+59. El 5 de enero del 2015, Fidel compró una computadora cuyo precio de contado es de $22 500, y acordó pagarla en 24 mensualidades iguales vencidas, sin dar enganche.
+Plusvalía es el incremento
+en el valor de una propiedad
+que no es motivado por los
+esfuerzos de su dueño, sino
+que es debido a un alza en
+los precios originada por
+otras causas, principalmente
+por las mejoras hechas en la
+región por particulares o por
+el gobierno.
+El contrato firmado por Fidel estipula que deberá pagar el 5 de diciembre del 2015 y el 5 de diciembre del 2016 “pagos navideños” equivalentes
+a 4 pagos mensuales normales. Estos pagos son independientes de los
+pagos normales que se deben realizar cada mes. Si la tasa de interés que
+cobra la tienda es del 2.98% mensual, ¿a cuánto ascienden los pagos mensuales y de cuánto serán los “pagos navideños”?
+60. Para saldar una deuda, Oswaldo debe pagar 24 mensualidades de $5000
+cada una, al 2% de interés mensual. A fin de reducir el valor de cada una
+de las mensualidades a $3000, Oswaldo se compromete a efectuar dos
+pagos extraordinarios dentro de 8 y 16 meses, respectivamente. Obtenga
+el valor de cada pago extraordinario sabiendo que el segundo pago es el
+doble del primero.
+Ejercicios especiales
+1. Aunque no son comunes, es posible plantear problemas de anualidades
+utilizando una tasa de interés simple, como se muestra en el siguiente
+ejemplo.
+Sergio deposita $1000 por mes vencido en un banco que paga una tasa
+de interés simple del 1% mensual. Calcule el monto al cabo de 6 meses.
+2. Utilizando las ecuaciones (6.2) y (7.1), deduzca la fórmula para calcular el
+valor presente de una anualidad vencida.
+3. Un bulldozer, cuyo precio de contado es de 100 000 dólares, se compra a
+crédito en septiembre. El primer pago mensual se dará un mes más tarde
+y los pagos continuarán por 5 años. Debido al clima de la región, la máquina no se usará en los meses de invierno, y por tal motivo, el comprador
+no hará los pagos mensuales correspondientes a enero, febrero y marzo.
+Si la tasa de interés anual es del 14% capitalizable cada mes, ¿qué pago
+mensual es necesario para liquidar la deuda?
+Anualidades vencidas, anticipadas y diferidas

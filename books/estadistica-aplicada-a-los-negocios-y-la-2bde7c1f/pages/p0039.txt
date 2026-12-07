@@ -1,0 +1,48 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+Ejercicios
+Al final del libro se encuentran las respuestas a los ejercicios impares.
+1.
+¿Cuál es el nivel de medición de cada una de las siguientes variables?
+a) Coeficientes intelectuales de los estudiantes.
+b) La distancia que viajan los estudiantes para llegar a clases.
+c) Los números en los jerseys de un equipo universitario femenino de fútbol.
+d) Una clasificación de estudiantes por fecha de nacimiento.
+e) Una clasificación de estudiantes que cursan primero, segundo, tercero o último grados.
+f ) Número de horas que los alumnos estudian a la semana.
+2.
+¿Cuál es el nivel de medición de los siguientes artículos relacionados con el negocio de los periódicos?
+a) El número de periódicos vendidos todos los domingos durante 2011.
+b) Los diferentes departamentos, como edición, publicidad, deportes, etcétera.
+c) Un resumen del número de periódicos vendidos por condado.
+d) Cantidad de años que cada empleado ha laborado en el periódico.
+3.
+Localice en la última edición de USA Today o en el periódico de su localidad ejemplos de cada
+nivel de medición. Redacte un breve resumen de lo que descubra.
+4.
+En los siguientes casos determine si el grupo representa una muestra o una población.
+a) Los participantes en el estudio de un nuevo fármaco para el colesterol.
+b) Los conductores que recibieron una multa por exceso de velocidad en la ciudad de Kansas el
+último mes.
+c) Beneficiarios del programa de asistencia social en Cook County (Chicago), Illinois.
+d) Las 30 acciones que forman parte del promedio industrial Dow Jones.
+1.7 Ética y estadística
+Después de eventos tales como el esquema Ponzi del administrador de dinero de Wall Street,
+Bernie Madoff, que estafó miles de millones a los inversionistas, y las distorsiones financieras
+de Enron y Tyco, los estudiantes de administración necesitan comprender que estos acontecimientos se debieron a la interpretación equivocada de los datos administrativos y financieros. En cada caso, el personal comunicó a los inversionistas información financiera que indicaba que las compañías se estaban desempeñando mucho mejor de lo que en realidad lo
+hacían. Cuando se presentó la información verdadera, las compañías tenían un valor muy inferior al que se anunciaba. El resultado fue que muchos inversionistas perdieron todo o casi todo
+el dinero que invirtieron en estas compañías.
+El artículo “Statistics and Ethics: Some Advice for Young Statisticians”, que apareció en
+The American Statistician 57, núm. 1 (2003) (www.amstat.org/profession), proporciona orientación al respecto. Los autores aconsejan la práctica de la estadística con integridad y honestidad, e instan a “hacer lo correcto” cuando se recoja, organice, resuma, analice e interprete
+información numérica. La contribución real de la estadística a la sociedad es de naturaleza
+moral. Los analistas financieros necesitan proporcionar información que refleje el verdadero
+desempeño de una compañía, de tal manera que no desorienten a los inversionistas. La información relativa a defectos de un producto que puede ser dañino se debe analizar y darse a
+conocer con integridad y honestidad. Los autores del artículo de The American Statistician
+indicaron, además, que cuando se practique la estadística, es necesario mantener “un punto
+de vista independiente y con principios”.
+Conforme el lector avance, atenderá a cuestiones éticas relacionadas con la recopilación,
+análisis, presentación e interpretación de información estadística. Es de esperarse, asimismo,
+que conforme el lector aprenda más estadística, se convierta en un consumidor crítico. Por
+ejemplo, pondrá en tela de juicio un informe basado en datos que no representan fielmente a
+la población, otro que no contenga estadísticas relevantes, uno que incluya una elección incorrecta de medidas estadísticas o una presentación de datos tendenciosa en un intento deliberado por desorientar o tergiversar los hechos.
+1.8 Aplicaciones de la computadora
+En la actualidad las computadoras están disponibles en la mayoría de las escuelas de formación profesional y universidades. Las hojas de cálculo, como Microsoft Excel, y los paquetes

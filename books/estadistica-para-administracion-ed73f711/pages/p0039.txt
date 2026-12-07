@@ -1,0 +1,85 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+Al calcular los porcentajes en un cuadro estadístico en un sentido u otro proporciona no solo
+diferentes resultados, sino también diferentes interpretaciones en las cifras. En este punto es muy
+importante mencionar que, no siempre es posible calcular los porcentajes en ambos sentidos (vertical y horizontalmente), ya que el analista deberá determinar siempre, en la realización de un
+análisis, cuál es el factor causal de la relación, de tal forma que este se establezca proporcionando
+un sentido estrictamente lógico en el análisis.
+El cuadro 1.21 es otro ejemplo del cálculo de porcentajes del tipo de basura que daña el ambiente. Si el cálculo del porcentaje se hace en forma vertical, es decir, para el factor año, 2000 y
+2005, su interpretación se realizará por tipo de desperdicios de papel, cartón y productos del papel, así como para los otros rubros considerados. En el año 2000, en el primer rubro, la basura
+dañina constituyó 13.7%, mientras que en el año 2005 el 14.4%. Si el cálculo se hiciera en sentido
+horizontal, estadísticamente esto no tendría ningún significado, ya que no tiene sentido sumar
+datos del 2000 y del 2005. Tendría sentido hacer el cálculo en forma horizontal si se conociera la
+cantidad de toneladas del año 2000, 2001, 2002, 2003, 2004 y 2005, porque al sumarlas se conocería la cantidad de toneladas de basura acumulas del 2000 al 2005.
+C
+Cuadro 1.21 Basura que daña el ambiente
+Tipo de desperdicios
+Año 2000
+Miles de toneladas
+Año 2000
+Año 2005
+Miles de toneladas
+Año 2005
+(%)
+(%)
+Papel, cartón, productos de papel
+4 324
+13.7
+5 276
+14.4
+Textiles
+1.5
+1.5
+Plásticos
+1 346
+4.3
+2 162
+5.9
+Vidrios
+1 813
+5.7
+2 261
+6.2
+Metales
+2.8
+1 185
+3.2
+Aluminio
+1.6
+1.7
+Ferrosos
+0.7
+0.9
+Otros ferrosos
+0.5
+0.6
+Comida, jardines y materiales
+orgánicos similares
+16 104
+50.9
+17 953
+49.1
+Otro tipo de desperdicios
+5 796
+18.3
+6 015
+16.5
+Total
+31 635
+36 568
+Fuente: Revista Encuesta, resultados, análisis y debate, junio de 2007, núm. 56, p. 8.
+Proporciones
+Una proporción es la igualdad de dos razones, cuyo objetivo es establecer la relación entre una
+parte con respecto al todo. Las proporciones se escriben en tres formas:
+C
+Cuadro 1.22
+Primera
+Segunda
+Tercera
+5 8
+2 : 4 5 8 : 16
+2 : 4 :: 8 : 16
+La forma de leer la proporción es: 2 es a 4 como 8 es a 16, y en toda proporción el producto de
+los medios es igual al producto de los extremos (2 3 16 5 32) y (4 3 8 5 32).

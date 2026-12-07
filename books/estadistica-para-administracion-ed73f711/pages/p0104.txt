@@ -1,0 +1,42 @@
+Capítulo 2 Estadística descriptiva Parte 2
+Para el caso de los Cetes a 28 días del mes de noviembre de 2015, se tiene:
+5MEDIA.GEOM(3.03,3.00,3.00,3.03)
+El valor de la media geométrica que aparece en la celda es: 3.0150
+Mediana
+Otra de las medidas de tendencia central es la mediana, que es un estadístico cuyo valor es proporcionado por el elemento central de un conjunto de datos ordenados con respecto de la magnitud
+de los valores, sea en forma ascendente o descendente. Este elemento central divide al conjunto de
+datos en dos partes iguales: 50% de los datos se encuentra por debajo de este valor y el otro 50%,
+por arriba de él. La mediana también se conoce como un promedio de posición, porque solo se
+afectará por el número de observaciones y nunca por los valores de las observaciones o los valores
+extremos de la serie de datos.
+Cálculo de la mediana para variables cuantitativas
+Cuando se quiera conocer el valor de la mediana de una serie de datos no agrupados, primero se
+debe conocer el número total de los datos de la serie; en este caso, solo se tienen dos alternativas:
+el número n de observaciones puede ser par o impar. Y segundo, se debe ordenar la serie de datos
+en forma ascendente o descendente.
+a) Cuando el conjunto de datos ordenados contiene un número impar de elementos, entonces el
+dato que está en medio será la mediana. La relación que permite ubicar o encontrar la posición (Ui) el dato en el conjunto es
+(
+1)
+U
+U
+i
+n
+Si: i 5 1, 2, 3, …
+(2.10)
+donde:
+n es el número de datos en el conjunto.
+Ui es la posición en donde se ubica la mediana.
+Considere el conjunto de datos siguiente:
+EJEMPLO 12
+C
+Cuadro 2.5 Conjunto de datos no ordenados
+Posición (Ui )
+Dato (Xi)
+Primero, se ordena el conjunto en forma ascendente.
+C
+Cuadro 2.6 Conjunto de datos ordenados en forma ascendente
+U6
+Posición (Ui )
+Dato (Xi)
+Me

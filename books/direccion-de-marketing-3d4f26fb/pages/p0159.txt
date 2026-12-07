@@ -1,0 +1,88 @@
+CREACIÓN DE RELACIONES DE LEALTAD DE LARGO PLAZO | CAPÍTULO 5
+Perspectivas de
+marketing
+aumentaron entre 10 y 15 puntos. Philips se ha concentrado en involucrar a los promotores y resolver los problemas de los detractores al
+desarrollar el programa Reference Promoter para lograr que los clientes
+dispuestos a recomendar la marca lo hicieran mediante testimonios
+grabados.
+Net Promoter Score y la
+satisfacción del cliente
+Reichheld dice que desarrolló el NPS en respuesta a encuestas de
+clientes sumamente complejas —y, por lo tanto, ineficaces—. Así, no
+sorprende que las empresas alaben su simplicidad y alta relación con
+los resultados financieros. Cuando Intuit aplicó Net Promoter Score a su
+producto TurboTax, la retroalimentación reveló insatisfacción con el procedimiento de descuento del software. Una vez que Intuit eliminó el
+requisito de la prueba de compra, las ventas aumentaron 6 por ciento.
+Muchas empresas consideran la evaluación de la satisfacción del cliente
+como una prioridad, pero ¿cómo deben llevarla a cabo? Frederick
+Reichheld, de Bain, sugiere que sólo hay una pregunta importante que
+hacer al cliente: “¿Qué probabilidad hay de que usted recomiende nuestro producto o servicio a un amigo o colega?”.
+Reichheld estaba inspirado, en parte, en su experiencia con
+Enterprise Rent-A-Car. Cuando la empresa recortó su encuesta sobre
+la satisfacción del cliente de 18 a dos preguntas —una acerca de la
+calidad de la experiencia de alquiler y la otra sobre la probabilidad de
+que los clientes alquilen un automóvil nuevamente con la empresa—
+descubrió que quienes asignaron la mayor puntuación a su experiencia
+de alquiler tenían tres veces más probabilidades de volver a utilizar
+los servicios de la empresa que aquellos que le otorgaron la segunda
+calificación más alta. Enterprise también descubrió que la información
+diagnóstica que recopilaron los gerentes de los clientes insatisfechos
+era útil para ajustar sus operaciones.
+Al Net Promoter Score no le faltan críticos. Una crítica común
+es que muchos patrones de respuesta diferentes podrían producir el
+mismo NPS. Por ejemplo, el NPS es igual a 20 por ciento cuando los
+promotores son el 20 por ciento, los pasivos el 80 por ciento y los detractores cero por ciento, así como cuando los promotores son el 60
+por ciento, los pasivos cero por ciento y los detractores 40 por ciento,
+aunque las implicaciones administrativas de los dos patrones de respuesta son muy diferentes. Otra crítica común es que no constituye un
+elemento útil para pronosticar las ventas futuras o el crecimiento, ya
+que ignora aspectos importantes de los costos y las utilidades.
+Otros cuestionan el respaldo real de las investigaciones. Un amplio
+estudio académico llevado a cabo en Noruega con 21 empresas y más
+de 15 mil consumidores no encontró ventajas de Net Promoter Score
+sobre otras medidas, como la ACSI. Algunos han criticado las medidas
+del NPS y del ACSI por no explicar completamente el papel de los antiguos clientes o de aquellos que nunca fueron clientes. Las opiniones de
+las personas acerca de cualquiera de los reactivos o índices que miden
+la satisfacción del cliente dependen, en parte, de la manera en que
+valoran el equilibrio entre la sencillez y la complejidad.
+En una encuesta típica de Net Promoter Score, que sigue la línea
+de pensamiento de Reichheld, se pide a los clientes calificar la probabilidad de que recomienden a la empresa en una escala de 1 a 10.
+Luego, los especialistas en marketing restan a los detractores (quienes
+calificaron entre 0 y 6) de los promotores (los que otorgaron entre 9 y
+10) para obtener la puntuación de Net Promoter Score (NPS, por sus
+siglas en inglés). A los clientes que califican la marca con 7 u 8 se les
+considera pasivamente satisfechos y no se incluyen en la ponderación.
+Un conjunto típico de puntuaciones NPS cae en el rango del 10 al 30
+por ciento, pero las mejores empresas del mundo pueden obtener una
+calificación superior al 50 por ciento. Algunas de las empresas con
+puntuaciones NPS más altas en 2014 incluyen a USAA (82 por ciento),
+Amazon (64 por ciento), Southwest (62 por ciento), Wegmans (61 por
+ciento), Apple (72 por ciento) y Costco (82 por ciento).
+Fuentes: Fred Reichheld, Ultimate Question: For Driving Good Profits and True
+Growth (Cambridge, Mass.: Harvard Business School Press, 2006); Fred Reichheld,
+“The One Number You Need to Grow”, Harvard Business Review, diciembre
+de 2003; Neil A. Morgan y Lopo Leotte Rego, “The Value of Different Customer
+Satisfaction and Loyalty Metrics in Predicting Business Performance”, Marketing
+Science 25 (septiembre-octubre de 2006), pp. 426-439; Timothy L. Keiningham,
+Lerzan Aksoy, Bruce Cooil y Tor W. Andreassen, “Linking Customer Loyalty to
+Growth”, MIT Sloan Management Review (verano de 2008), pp. 51-57; Suhail
+Khan, “How Philips Uses Net Promoter Score to Understand Customers”, HBR
+Blog Network, 10 de mayo de 2011; Robert East, Jenni Romaniuk y Wendy Lomax,
+“The NPS and ACSI: A Critique and an Alternative Metric”, International Journal
+of Market Research 53, núm. 3 (2011), pp. 327-345; Randy Hanson, “Life after
+NPS”, Marketing Research (verano de 2011), pp. 8-11; Jenny van Doom, Peter
+S. H. Leeflang y Marleen Tijs, “Satisfaction as a Predictor of Future Performance:
+A Replication”, International Journal of Research in Marketing 30 (septiembre de
+2013), pp. 314-318; www.satmetrix.com.
+Reichheld está ganando adeptos al paso de los años. American
+Express, Dell y Microsoft, entre otras compañías, han adoptado la
+métrica NPS. GE ha supeditado el 20 por ciento de los bonos de sus
+gerentes a las puntuaciones NPS. Cuando Healthcare, la unidad europea de GE, obtuvo una baja puntuación, los estudios de seguimiento
+revelaron que los tiempos de respuesta a los clientes eran un problema
+importante. Después de renovar su centro telefónico y colocar más
+especialistas en el campo, las puntuaciones NPS para GE Healthcare
+Una empresa de alta calidad es aquella que satisface la mayor parte de las necesidades de sus clientes, la mayor parte del tiempo,
+aunque es necesario distinguir entre la calidad de conformidad y la calidad (o grado) de desempeño. Un Lexus ofrece mayor calidad
+de desempeño que un Hyundai: el Lexus tiene una conducción más suave, es más rápido y dura más tiempo. Sin embargo, tanto
+el Lexus como el Hyundai ofrecen la misma calidad de conformidad si todas las unidades cumplen el nivel de calidad prometido.
+IMPACTO DE LA CALIDAD La calidad en productos y servicios, la satisfacción del cliente y la rentabilidad de la empresa se relacionan íntimamente. Niveles más altos de calidad resultan en niveles más altos de satisfacción del cliente, lo que
+permite fijar precios más altos y (a menudo) incurrir en costos más bajos. Los estudios han mostrado una alta correlación

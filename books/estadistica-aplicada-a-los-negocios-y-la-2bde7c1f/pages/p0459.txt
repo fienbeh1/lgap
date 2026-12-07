@@ -1,0 +1,31 @@
+CAPÍTULO 12 Análisis de la varianza
+Bloque
+(Conductor)
+Tratamiento
+(Ruta)
+Autoevaluación 12-4
+Rudduck Shampoo vende tres tipos de champúes: para cabello seco, normal y graso. En la tabla
+siguiente se presentan las ventas, en millones de dólares, de los últimos cinco meses. Con un nivel
+de significancia de 0.05, compruebe si las ventas medias difieren entre los tres tipos de champúes
+o según el mes.
+Ventas (millones de dólares)
+Mes
+Seco
+Normal
+Graso
+Junio
+Julio
+Agosto
+Septiembre
+Octubre
+Ejercicios
+En los ejemplos 15 y 16 realice una prueba de hipótesis para determinar si difieren las medias de bloqueo o de tratamiento. Con un nivel de significancia de 0.05: a) formule las hipótesis nula y alternativa
+para los tratamientos, b) establezca la regla de decisión para los tratamientos y c) formule las hipótesis
+nula y alternativa para los bloques. También establezca la regla de decisión para los bloques, d) calcule SST, SSB, SS total y SSE, e) elabore una tabla ANOVA y f) indique su decisión respecto de los dos
+conjuntos de hipótesis.
+15. Los siguientes datos corresponden a una prueba ANOVA de dos factores.
+Tratamiento
+Bloque
+A
+B
+C

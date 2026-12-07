@@ -1,0 +1,39 @@
+Medidas de tendencia central y de posición
+F
+Figura 2.8
+Datos agrupados en intervalos de clase y frecuencia
+Cuando se tienen grandes cantidades de datos, se recomienda que la variable en estudio se clasifique en un cuadro de distribución de frecuencias con intervalos de clase.
+Media muestral para datos agrupados:
+m
+∑
+(
+)
+f
+x
+k
+k
+k
+X
+(2.6)
+n
+Media poblacional para datos agrupados:
+m
+∑
+m5
+(
+)
+f
+x
+k
+k
+k
+(2.7)
+N
+El significado de los términos ƒk y xk es el siguiente:
+ƒk 5 frecuencias de cada clase o intervalo; en donde k 5 1, 2, 3, ..., n clase o intervalo.
+xk 5 marcas de clase de cada intervalo, en donde k 5 1, 2, 3, ..., n marca de clase (o punto
+medio) de cada intervalo.
+Para calcular la media de datos agrupados, por medio de la hoja electrónica Excel, se retoman los
+datos de frecuencias de la figura 2.9, que muestra la clasificación de las calificaciones de 27 de
+alumnos del examen del curso propedéutico de Estadística, en la maestría de Administración.
+EJEMPLO 7

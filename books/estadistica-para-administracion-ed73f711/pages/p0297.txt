@@ -1,0 +1,50 @@
+Estadística inferencial
+Intervalo de 99% de confianza —intervalo mayor— menor precisión.
+Intervalo de 95% de confianza —intervalo menor— más precisión.
+Intervalo de 90% de confianza —intervalo mucho menor— mayor precisión.
+El nivel o grado de confianza se denota por 100(1 2 a)%, donde a se llama nivel de significancia.
+El nivel de significancia (a) representa la probabilidad de que una estimación sea equivocada. La
+proporción en la cola derecha de la distribución que no incluye a la estimación es a/2, y la proporción en la cola izquierda que tampoco incluye a la estimación es a/2.
+El departamento de mantenimiento de la Secretaría de Salubridad y Asistencia (SSA) desea estimar la vida media de los limpiadores de los parabrisas de las ambulancias de la dependencia. Se
+ha estimado que la desviación estándar de la vida útil de esta población es de seis meses. Se selecciona una muestra aleatoria de 95 limpiadores y se obtiene para ella una vida útil promedio de 22
+meses. ¿Cuál es el intervalo de 90% de confianza para la vida media útil de esos limpiadores si se
+supone una distribución normal para su duración?
+EJEMPLO 4
+Solución
+Muestra 5 95 limpiadores
+X 5 22 meses
+s 5 6 meses
+X
+Z
+n
+s
+⎛
+⎝⎜
+⎞
+⎠⎟
+__
+22 meses 61.64 ⎛
+⎝⎜
+⎞
+⎠⎟
+22 meses 61.01 meses
+20.9 meses d 22 meses S 23.01 meses
+20.9 meses # m # 23.01 meses
+Estos limpiadores tienen una vida útil aproximada que oscila entre 21 y 23 meses. Se tiene 90% de
+seguridad de que su vida útil promedio se encuentra dentro de este intervalo.
+Estimación del intervalo de confianza para la media aritmética cuando la desviación estándar
+de la población (s) no es conocida
+Como ya se indicó, en la práctica no se conoce la media poblacional (m), ni la desviación estándar
+de la población (s) (recuérdese que ambas son parámetros desconocidos); así, lo que debe hacerse
+es construir un intervalo de confianza utilizando los estimadores puntuales que se obtienen a partir de una muestra. Por lo anterior, la relación de intervalo de confianza quedaría expresada así:
+⎛
+⎝⎜
+⎞
+⎠⎟
+X
+Z
+S
+(7.3)
+n
+donde:
+X 5 media aritmética de la muestra.

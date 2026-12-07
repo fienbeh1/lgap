@@ -1,0 +1,69 @@
+XV
+14.1
+Introducción
+14.2
+El diagrama de dispersión
+14.3
+Tipos de modelos de regresión .
+14.4
+Determinación de la ecuación para regresión lineal simple . .
+14.5
+Error estándar de la estimación .
+14.6
+Medidas de variación en la regresión y la correlación
+14.7
+Correlación: Medida de la fuerza de la asociación
+14.8
+Estimaciones del intervalo de confianza para predecir
+14.9
+Inferencias acerca de los parámetros de la población en regresión
+y correlación
+14.10 Suposiciones de regresión y correlación
+14.11 Uso de paquetes de computadora en regresión lineal simple
+y en correlación
+Capítulo 15
+15.1
+Introducción
+15.2
+Para encontrar los coeficientes de regresión
+15.3
+Predicción de la variable dependiente y para valores dados de las
+variables independientes
+15.4
+Prueba de la significación de la relación entre la variable
+dependiente y las variables independientes
+15.5
+Para medir la asociación
+15.6
+Evaluación de la contribución de cada variable independiente
+a un modelo de regresión múltiple . .
+15.7
+Inferencias concernientes a los coeficientes de regresión de
+la población
+15.8
+Estimaciones del intervalo de confianza para pr decir.
+15.9
+Coeficiente de determinación parcial
+15.10Regresión curvilinea
+15.11 Comparación del modelo curvilíneo con el modelo lineal
+15.12 El problema de la multicolinealidad
+15.13 Regresión múltiple: Un repaso somero de la función
+de la computadora
+Capítulo 16
+16.1
+Introducción
+16.2
+El índice de precios
+16.3
+Indice de precios agregado simple .
+16.4
+Media aritmética simple de precios relativos
+16.5
+Indice de precios agregado ponderado y media ponderada
+de precios relativos .
+16.6
+Algunos índices de precios bien conocidos y sus usos
+16.7
+Ajustes de número índice
+16.8
+Números de índice: Un repaso somero

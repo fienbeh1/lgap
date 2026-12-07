@@ -1,0 +1,178 @@
+9.2 Rentas perpetuas
+Una renta perpetua, o perpetuidad, es una anualidad cuyo plazo no tiene fin. Este
+tipo de anualidad se presenta cuando se invierte un capital y únicamente se retiran
+los intereses; por lo tanto, mientras se mantenga invertido el capital original se tendrá
+una renta perpetua.
+Son ejemplos de rentas perpetuas los siguientes:
+r los legados hechos a centros de investigación, organismos de beneficencia, universidades, etc., que son invertidos y cuyos intereses son utilizados al final de cada
+período; y
+r los dividendos provenientes de acciones preferentes de una compañía.
+Puesto que los pagos de una renta perpetua, en teoría, no terminan nunca, es imposible calcular el valor futuro de los mismos; en cambio, el valor presente o actual
+de una renta perpetua está perfectamente definido. Por ejemplo, si Sonia deposita
+$140 000 en una cuenta de inversión que paga un interés del 1% mensual, un mes después puede retirar $1400, que es el interés devengado por el capital, dejando intacto
+el capital inicial. Al final del segundo mes podrá repetir esta operación retirando otra
+vez $1400 y así, en teoría, hasta el infinito. Se dice que $140 000 son el valor presente
+de una renta perpetua de $1400 mensuales.
+Las rentas perpetuas pueden ser vencidas, anticipadas o diferidas.
+Considere una renta perpetua de A pesos que se pagará al final de cada período de
+interés y sea P el valor presente de la renta perpetua. Por lo tanto, se tiene el siguiente
+diagrama de tiempo:
+A
+A
+A
+A
+……
+P
+Si i es la tasa de interés por período, expresada en forma decimal, y tomando como
+fecha focal el momento actual, se tiene la siguiente ecuación de valor:
+=
++
++
++
++
++
++
++
++
+−
+−
+−
+−
+P
+A
+i
+A
+i
+A
+i
+A
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+…
+Factorizando,
+P
+A
+i
+i
+i
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+…
+=
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥
+−
+−
+−
+−
+La expresión entre corchetes forma una serie geométrica infinita con razón común
++
+−
+i
+(1
+)
+1 . Como −<
++
+<
+−
+i
+(1
+)
+, entonces, por la ecuación (4.6) se puede calcular la
+suma infinita:
+−
+S
+a
+(1
+)
+(1
+)(i)
+i
+i
+i
+(1
+)
+(1
+)
+i
+−
+=
++
++
+=
+=
+−
+=
++
+−
++
+=
++
+i
+r
+i
+−
++
+i
+Entonces,
+⎠
+⎟⎟
+−
+−
+−
+−
+P
+A
+i
+i
+i
+i
+A
+i
+(1
+)
+(1
+)
+(1
+)
+(1
+)
+...
+⎞
+⎛
+=
++
++
++
++
++
++
++
++
+⎡⎣⎢
+⎤⎦⎥=
+⎝
+⎜⎜
+Otras anualidades

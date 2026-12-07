@@ -1,0 +1,11 @@
+Capítulo 2 Estadística descriptiva Parte 2
+34. Se tomó una muestra para conocer el peso de 40 hombres y 40 mujeres, en un poblado en el estado de Chiapas.
+a) Calcule la media, la mediana y la moda.
+b) Calcule el rango, la varianza, la desviación estándar y la desviación promedio.
+c) Realice un análisis comparativo de las dos series de datos.
+35. Del siguiente grupo de datos calcule:
+a) La media, la mediana y la moda.
+b) El rango, la varianza, la desviación estándar y la desviación promedio.
+c) El coeficiente de curtosis y la asimetría.
+d) El primer y tercer cuartil.
+e) Coeficiente de variación.

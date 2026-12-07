@@ -1,0 +1,46 @@
+Métodos de trabajo 39
+su comportamiento. Esto se respeta desde las primeras fases del análisis hasta la prueba
+del producto, de manera que el método se basa en una refi nación sucesiva de los objetos
+desde su modelado conceptual hasta su implementación en código y prueba. Bajo este
+paradigma, la descomposición es por objetos y no por funciones.
+La metodología de trabajo del Proceso unifi cado, de acuerdo con los autores, emplea
+un ciclo de vida iterativo e incremental con cuatro fases: iniciación, elaboración, construcción y transición. Dentro de este ciclo se desarrollan actividades asociadas con nueve
+procesos, también llamados disciplinas. De estos nueve procesos, seis se clasifi can como
+clave y tres como procesos de soporte.
+A continuación describiremos el método de desarrollo de software empleado por el Proceso unifi cado1 para cuatro de sus procesos clave, que están directamente relacionados
+con el desarrollo de software: requisitos, análisis y diseño, implementación y pruebas. Se
+han dejado fuera los procesos clave de modelado del negocio y de despliegue, que aplican
+otros tipos de métodos.
+1. Especificación de requisitos
+Defi nir alcance y objetivos del negocio.
+Determinar riesgos.
+Especifi car requisitos funcionales modelados con actores y casos de uso.
+Especifi car otros requisitos no funcionales.
+•
+•
+•
+•
+2. Análisis y diseño
+Elaborar modelo de análisis.
+•
+Especifi car y modelar clases y sus relaciones.
+Especifi car y modelar la vista de comportamiento o modelo dinámico (interacciones entre clases de objetos).
+º
+º
+Elaborar modelo de diseño (refi nando el modelo de análisis) hasta lograr que
+sea un prototipo de código.
+•
+Estructurar clases en paquetes y subsistemas de diseño (se convertirán en componentes durante la implementación).
+Defi nir interfaces entre paquetes y subsistemas.
+º
+º
+3. Implementación
+Defi nir la organización del código en términos de subsistemas estructurados
+en capas.
+Implementar (codifi car y reusar) clases y objetos en términos de componentes
+(código fuente, ejecutables, bases de datos, etcétera).
+•
+•
+1 El Proceso unifi cado es un marco de trabajo (framework) que incluye la descripción del ciclo de vida, los procesos
+del mismo, y los métodos y herramientas más importantes. Aquí sólo hacemos referencia al método orientado a
+objetos.

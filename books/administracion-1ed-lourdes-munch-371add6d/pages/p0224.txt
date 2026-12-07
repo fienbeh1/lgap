@@ -1,0 +1,30 @@
+6.7 Sistemas
+operativos, utilerías, procesadores de palabras, hojas de cálculo, administradores de bases de datos, gráficos, multimedia, software de educación, presentación y entretenimiento, redes y sistemas de redes. Existen cientos de aplicaciones de software para las empresas, entre éstos
+los más utilizados son: software de contabilidad, de administración, de
+punto de venta, de planeación financiera, en fin toda una gama de productos disponibles en el mercado.
+El software (programas que proporcionan las instrucciones de
+operación) de un sistema de computación puede clasificarse como
+software de sistema o software de aplicación.
+El software de sistema da instrucciones para el control global de
+los recursos de una computadora. El tipo más importante de software
+de sistema es el sistema operativo, que controla el flujo de información hacia adentro y hacia fuera de la computadora.
+El software de aplicación son los programas que realizan funciones específicas para usuarios. Éstos pueden ser paquetes o software
+a la medida.
+El manejo y la compra de tecnología informática
+La adquisición del hardware y el software depende de los recursos
+y la capacidad económica de cada empresa. Existen en el mercado
+software para las micro y pequeñas empresas con precios realmente accesibles. La selección de una adecuada tecnología, y la administración y mantenimiento de tecnología son funciones de vital importancia para la organización. Independientemente del giro de la
+empresa, se requiere una infraestructura en tecnología de información. Algunos puntos a considerar para la adquisición de tecnología
+son:
+• Servicios requeridos de infraestructura de red (datos, voz, videos).
+• Recursos financieros disponibles.
+• Tiempo estimado y duración del uso del equipo.
+• Requerimientos en velocidad.
+• Seguridad informática.
+• Requerimientos y tamaño de la organización.
+Si solamente se requiere el equipo para facturación y registro de clientes, una computadora es suficiente, pero en una empresa más grande
+que necesite un flujo de información con empleados, clientes y proveedores, se requiere una red privada y la utilización de soluciones integrales de sistemas como ERP, CRM, BI, SCM y SAP.
+Evaluación de factibilidad
+En el proceso de evaluación de la factibilidad del equipo es necesario
+considerar algunos aspectos como el costo-beneficio, el alcance del
+producto, la compatibilidad con el software existente, sencillez, mantenimiento, facilidad de instalación, soporte técnico, capacitación, cos-

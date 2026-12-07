@@ -1,0 +1,46 @@
+Ejemplo 2.13
+Un fabricante desea producir árboles de navidad artificiales y venderlos en $480 cada
+uno. Si añade el 70% del costo de producción para cubrir los gastos de operación y la
+utilidad de operación, ¿cuánto es lo más que puede gastar para producir los árboles
+de navidad?
+Solución
+En este caso la incógnita es el costo de producción. Si x  costo de producción,
+entonces:
+Utilidad bruta  70% de x  0.70x
+Precio de venta  x  0.70 x  480
+1.70 x  480
+x  $282.35
+■
+Ejemplo 2.14
+El encargado de compras de una tienda de artículos musicales compró 10 guitarras
+eléctricas en $4150 cada una y las vendió en $5727 cada una.
+a) ¿Cuál es el porcentaje de utilidad bruta basada en el costo?
+b) ¿Cuál es el porcentaje de utilidad bruta basada en el precio de venta?
+Solución
+a) Si x  porcentaje de utilidad basado en el costo, entonces:
+Utilidad bruta  (x) (4150)
+Precio de venta  4150  (x) (4150)  5727
+=
+−
+=
+=
+x
+0.38
+38%
+b) Si x  porcentaje de utilidad basado en el precio de venta, entonces:
+Utilidad bruta  (x) (5727)
+Precio de venta  4150  (x) (5727)  5727
+=
+−
+=
+=
+x
+0.27536
+27.536%
+■
+Ejemplo 2.15
+Se ha visto que la utilidad bruta puede basarse en el costo o en el precio de venta. En
+algunas ocasiones se necesita convertir una tasa de utilidad bruta basada en el costo
+a una tasa basada en el precio de venta, y viceversa.
+Suponga que la utilidad bruta de un artículo es el 60% del costo. ¿Cuál es la utilidad bruta basada en el precio de venta?
+Porcentaje y sus aplicaciones

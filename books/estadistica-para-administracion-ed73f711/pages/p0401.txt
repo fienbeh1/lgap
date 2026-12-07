@@ -1,0 +1,60 @@
+"KBTKNCDKNRBNDƥBHDMSDRCDCDSDQLHM@BH®MXBNQQDK@BH®MBNMExcel y SPSS
+Coeficiente de correlación
+El coeficiente de correlación de un conjunto de pares de valores (x, y) de dos variables X y Y, que
+se presume están relacionadas linealmente, es la raíz cuadrada del coeficiente de determinación de
+la muestra y se denota con r:
+r
+r2
+(9.18)
+Este coeficiente recibe también el nombre de coeficiente de correlación de momento del producto de Pearson, y se define como:
+r
+X
+Y
+covarianza de la muestra
+(desviación estándar muestral de
+) (desviación estándar muestral de
+)
+En el valor de r es muy importante el signo (1 o 2) que tome este coeficiente, porque determina la dirección de la relación entre las dos variables X y Y.
+La pendiente de la línea de estimación se analiza desde dos puntos diferentes:
+1. Cuando la pendiente es positiva existe una relación directa; es decir, al aumentar el valor de X
+debe aumentar Y, y entonces r tomará un valor entre 0 y 1.
+2. Si la pendiente es negativa existe una relación inversa, ya que al disminuir el valor de X aumentará el valor de Y, y entonces r tomará un valor en el intervalo de 0 a 21.
+La figura 9.27 muestra la interpretación de los distintos valores del coeficiente y el nivel de
+relación que presentan las variables estudiadas.
+Correlación negativa
+Sin relación
+Correlación positiva
+Perfecta
+Perfecta
+Ideal
+Ideal
+fuerte
+moderada
+débil
+débil
+moderada
+fuerte
+−1
+−0.5
++0.5
++1
+F Figura 9.27 Dirección de la relación entre las dos variables X y Y, en donde el valor de r es muy
+importante (21 o 1).
+En la interpretación del coeficiente de correlación es importante considerar que el coeficiente
+de correlación es diferente al coeficiente de determinación r Z r2.
+Si se retoma el problema del mantenimiento de las patrullas de Los Cabos, Baja California
+Sur, el coeficiente de correlación 5
+0.8649
+0.93
+r
+r
+: esto significa que 93% de los datos se
+relacionan entre sí, mientras que el coeficiente de determinación r2 5 0.8649 se interpreta como
+86.49% de la variación en Y, lo que se explica por la línea de regresión.
+Cálculo de los coeficientes de determinación
+y correlación con Excel y SPSS
+Cuando se calcula un ajuste lineal por mínimos cuadrados en Excel y SPSS, los paquetes calculan
+al mismo tiempo tanto el coeficiente de determinación (r2) como el coeficiente de correlación (r).
+Para mostrar los resultados del cálculo de estos coeficientes en ambos paquetes se han retomado los datos del ejemplo del problema de la antigüedad de las patrullas y los gastos anuales de
+reparación en Los Cabos, Baja California Sur.
+En Excel, estos coeficientes se encuentran en el cuadro Resumen de resultados, sección Estadísticas de la regresión (figura 9.28).

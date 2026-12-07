@@ -1,0 +1,29 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+F
+Figura 5.4 Distribución de probabilidad normal o curva de Gauss.
+En el ejemplo 7 se muestra un fenómeno que puede modelarse como una distribución de frecuencias y de probabilidad normal.
+Una empresa maquiladora ubicada en las orillas de la ciudad de Puebla cuenta con 295 trabajadoras. Se quiere conocer el comportamiento del gasto semanal en transporte de la ciudad a la
+planta y de esta a la ciudad; para ello se le pregunta a cada una de ellas dicho gasto. Los resultados
+de este estudio1 se muestran en el cuadro 5.1.
+EJEMPLO 7
+C
+Cuadro 5.1 Gasto semanal de trabajadoras
+Gasto ($)
+Trabajadoras
+%
+0.68
+2.03
+3.73
+7.12
+11.86
+15.93
+17.29
+15.93
+11.86
+7.12
+3.73
+2.03
+0.68
+Total
+99.99
+1 Con los datos del analista compruebe estos resultados en una hoja electrónica (por ejemplo, Excel).

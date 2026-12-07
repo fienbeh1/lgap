@@ -1,0 +1,27 @@
+este capítulo proporcionan una comprensión básica de la naturaleza de la contabilidad de costos
+por procesos y ofrecen los conocimientos básicos suficientes para enfrentar situaciones más
+complejas.
+Un proceso es una entidad o sección de la compañía en la cual se hace un trabajo específico,
+especializado y repetitivo. Algunos de los otros términos que se usan para describir un proceso
+son: departamentos, centro de costo, centro de responsabilidad, función y operación. Algunos
+ejemplos de procesos son: ensamblado, subensamblados (o fabricación), lijada, pintura,
+trituración, pulido, esmaltado, fundición y acabado.
+Cualquier proceso puede utilizarse para la fabricación de varios productos. También, cualquier
+producto puede requerir procesamiento en varios procesos. El plan de producción depende de
+las características técnicas del diseño de producto y proceso.
+Además de la naturaleza del diseño del producto y del proceso, la organización y distribución
+de la planta también determina la relación de los procesos entre sí, como por ejemplo, si se van
+a arreglar como procesos en secuencia o como procesos paralelos. Los procesos paralelos
+operan independientemente unos de otros. La producción de uno de estos procesos paralelos
+no se convierte en la materia prima ni en insumo para el otro. Cuando un proceso recibe la
+producción de otro proceso, ambos procesos están dentro de un arreglo secuencial.
+Inventario de Trabajos en Proceso en la Contabilidad de
+Costos por Procesos
+En la contabilidad de costos de las órdenes de trabajo, el costo del inventario de los trabajos en
+proceso se determina simplemente haciendo referencia al saldo en la cuenta de trabajos en
+proceso, que es respaldada por las hojas de costo de los trabajos. En los sistemas de contabilidad
+de costos por proceso, no se llevan hojas de costos de trabajos, por lo cual el mayor interés
+diario recae sobre la asignación de los costos, no a los productos, sino a lo procesos o
+departamentos en los cuales se incurren los costos. En la contabilidad de costos por procesos,
+la tarea de determinar el inventario de trabajos en proceso en cualquier momento dado es algo
+más complicada. La mayor parte de este capítulo tratará sobre este problema.

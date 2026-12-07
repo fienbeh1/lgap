@@ -1,0 +1,28 @@
+Capítulo 9  Análisis de correlación y regresión lineal simple
+28. a)  La confiabilidad de la ecuación de estimación desarrollada.
+n
+∑
+(
+ˆ )
+y
+y
+i
+i
+i
+Se
+b)  
+n
+29. a)  Límite superior 5 2.15118, límite inferior 5 1.5388.
+b)  Estadístico de prueba estandarizado 5 2.194.
+30. a)  Sb 5 0.4232
+b)  Límite superior 5 2.378806, límite inferior 5 0.645194
+31. a)  Límite superior 5 1.9187, límite inferior 5 0.9812
+b)  Estadístico de prueba estandarizado 5 1.105
+32. a)  Sb 5 0.3818
+b)  Límite superior 5 1.782, límite inferior 5 0.458
+Nota al lector:
+El capítulo 10 “Series de tiempo”, capítulo 11 “Estadística no paramétrica”, así como los anexos,
+apéndice, formulario y bibliografía de la obra se encuentran disponibles en el CD de esta edición
+y en formato digital que podrás descargar en www.sali.org.mx con la finalidad de ambientarte y
+hacer uso de las Tecnologías de Información y Comunicación (TIC).
+Descargar archivo

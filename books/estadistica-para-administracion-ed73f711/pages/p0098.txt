@@ -1,0 +1,30 @@
+Capítulo 2 Estadística descriptiva Parte 2
+F
+Figura 2.7
+Esta función permite el cálculo de la media muestral o de una media poblacional para datos
+no agrupados en una tabla de distribución de frecuencias. La condición para aplicar estas funciones en Excel es que los datos deben ordenarse en celdas contiguas, así como evitar tener celdas
+intermedias en blanco. Con base en esta consideración, se sugiere usar dos o más columnas si el
+número de datos es par (figura 2.3) y un solo renglón o columna si el número de datos que se analizarán es impar (figura 2.1).
+Datos agrupados en frecuencias
+Si se tiene una cantidad considerable de datos, se recomienda que la variable en estudio se clasifique en un cuadro de distribución de frecuencias. La expresión matemática para el cálculo de la
+media aritmética muestral es la siguiente:
+m
+∑
+(2.5)
+(
+)
+f
+X
+k
+k
+k
+X
+n
+Se retoman los datos del ejemplo 2.
+EJEMPLO 6
+Solución
+Como primer paso se construye un cuadro de distribución de frecuencias y después se multiplica
+el dato que se encuentra en la columna 2 por la frecuencia (columna 3) del mismo renglón y se
+obtiene el producto (columna 4). Estos pasos se realizan para cada uno de los k renglones que
+conforman el cuadro (figura 2.8) por último, se obtiene la sumatoria de todos los resultados de la
+columna 4.

@@ -1,0 +1,46 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+TABLA 20-6 Pérdidas de oportunidad esperada de las tres acciones
+Pérdida de
+oportunidad
+Compra
+esperada
+Kayser Chemicals
+$ 60
+Rim Homes
+Texas Electronics
+A propósito, observe que la decisión de comprar acciones de Kayser Chemicals, debido
+a que ofrece la pérdida de oportunidad esperada menor, refuerza la decisión tomada con anterioridad: al final, las acciones de Kayser darían como resultado el pago esperado mayor
+($1 840). Estos dos enfoques (pérdida de oportunidad esperada menor y pago esperado
+mayor) siempre conducirán a la misma decisión con respecto al curso de acción.
+Autoevaluación 20-3
+Consulte la tabla 20-6 y verifique que la pérdida de oportunidad esperada del suceso de comprar
+acciones de Texas Electronics es de $300.
+Ejercicios
+5.
+Consulte los ejercicios 1 y 3. Calcule las pérdidas de oportunidad esperada.
+6.
+Consulte los ejercicios 2 y 4. Calcule las pérdidas de oportunidad esperada.
+20.4 Estrategias maxi-min, maxi-max
+y mini-max de arrepentimiento
+Varios asesores financieros consideran demasiado riesgosa la compra de acciones de Kayser
+Chemicals. Hacen notar que los pagos quizá no sean de $1 840, sino de sólo $1 000 (de la
+tabla 20-1). Con el argumento de que el mercado de valores es muy impredecible, recomiendan al inversionista tomar una posición más conservadora y comprar acciones de Texas
+Electronics. A esto se le denomina estrategia maxi-min: maximiza la ganancia mínima. Con
+base en la tabla de pagos (tabla 20-1), su razonamiento es que el inversionista aseguraría al
+menos una retribución de $1 150, es decir, una ganancia pequeña. Quienes adoptan esta
+estrategia un tanto pesimista a veces se les llama maximiners.
+OA4 Describir tres
+estrategias de la toma de
+decisiones.
+Estrategia maxi-min.
+En el otro extremo se encuentran los maximaxers optimistas, quienes seleccionarán las
+acciones que maximicen la ganancia máxima. Si se siguiera su estrategia maxi-max, el inversionista compraría acciones de Kayser Chemicals. Estos optimistas destacan la posibilidad de
+vender las acciones en el futuro por $2 400 en vez de sólo los $1 150 que defienden los maximiners.
+Estrategia maxi-max.
+Otra fórmula es la estrategia mini-max de arrepentimiento. Los asesores que defienden
+este enfoque examinarían las pérdidas de oportunidad en la tabla 20-4 y seleccionarían las
+acciones que minimicen el arrepentimiento máximo. En este ejemplo serían las acciones de
+Kayser Chemicals, con una pérdida de oportunidad máxima de $150. Recuerde que usted
+quiere evitar pérdidas de oportunidad. Los arrepentimientos máximos fueron $200 con Rim
+Homes y $500 con Texas Electronics.
+Estrategia mini-max.

@@ -1,0 +1,54 @@
+Capítulo 3 Probabilidad
+
+( / )
+( / ) (
+)
+( /
+) (
+)
+( /
+) (
+)
+( /
+) (
+)
+P B A
+j
+j
+(3.8)
+La empresa Plásticos del Hogar tiene pensado introducir en el mercado una nueva línea de recipientes de plástico para horno de microondas. La experiencia que tiene la empresa al introducir
+en el mercado un nuevo producto es que 60% de las veces, este tiene una excelente aceptación y
+40% de las veces ha tenido una mediana aceptación. El gerente de la empresa decide hacer un estudio de mercado antes de fabricar y lanzar al mercado la nueva línea de recipientes y saber si es
+recomendable o no fabricarlos. En el pasado, 25% de los recipientes de plástico con aceptación
+media recibió un informe favorable del estudio de mercado, mientras que 65% de los recipientes
+de plástico con excelente aceptación recibió un resultado favorable. El gerente de mercadotecnia
+desea conocer la probabilidad de que la nueva línea de recipientes de plástico tendrá una aceptación excelente, dado que el estudio de mercado tiene un informe favorable.
+EJEMPLO 13
+Sucesos:
+F: recibe informe favorable.
+A: línea de recipientes con aceptación excelente.
+B: línea de recipientes con aceptación media.
+El primer paso es establecer el espacio muestral, auxiliándose de un diagrama Venn.
+Del espacio muestral se deducen las probabilidades (cuadro 3.27):
+Espacio muestral
+A 5 60%
+B 5 40%
+F
+Figura 3.5
+C
+Cuadro 3.27
+Línea de recipientes de plástico
+Probabilidad
+Excelente
+P (A) 5 0.60
+Media
+P (B) 5 0.40
+El suceso F asociado con el espacio muestral representa el informe favorable del estudio de
+mercado.
+P(A) 5 0.60
+P(B) 5 0.40
+F
+P(F/A)
+P(F/B)
+F
+Figura 3.6

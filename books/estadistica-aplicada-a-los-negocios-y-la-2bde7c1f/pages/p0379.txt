@@ -1,0 +1,100 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Una característica adicional de la mayoría de los paquetes de software consiste en que
+calculan el valor p, el cual proporciona más información sobre la hipótesis nula. El valor p es
+la probabilidad de un valor t tan extremo como el que se calculó, en caso de que la hipótesis
+nula sea verdadera. De acuerdo con los datos del ejemplo anterior, de la barra de contrapeso,
+el valor p de 0.014 es la probabilidad de un valor t de 2.91 o menor más la probabilidad de
+un valor t de 2.91 o mayor, con una media poblacional de 43. Así, la comparación del valor p
+con el nivel de significancia indica si la hipótesis nula se encontraba cerca de ser rechazada,
+si apenas se rechazó, etcétera.
+El siguiente diagrama contiene una explicación más detallada. El valor p de 0.014 es el
+área más oscura o sombreada, y el nivel de significancia es la totalidad del área sombreada.
+Como el valor p de 0.014 es menor que el nivel de significancia de 0.02, la hipótesis nula se
+rechaza. Si el valor p hubiera sido mayor que el nivel de significancia, 0.06, 0.19 o 0.57, la hipótesis nula no se habría rechazado. Si se hubiera elegido un valor de 0.01 para el nivel de significancia, la hipótesis nula no se habría rechazado.
+–2.913
+2.913 Escala de t
+–2.718
+2.718
+En el ejemplo anterior, la hipótesis alternativa era de dos colas, así que había áreas de
+rechazo tanto en la cola inferior (izquierda) como en la superior (derecha). Para calcular el valor
+p fue necesario determinar el área a la izquierda de 2.913 de una distribución t con 11 grados de libertad y sumarla al valor del área a la derecha de 2.913, también con 11 grados de
+libertad.
+¿Y si se tratara de una prueba de una cola, de forma que toda la región de rechazo se
+localizara ya en la cola superior, ya en la cola inferior? En dicho caso, se indicaría un área a
+partir de una sola cola. En el ejemplo de la barra de contrapeso, si H1 se definiera como
+  43, la desigualdad apuntaría hacia la izquierda. Por consiguiente, se señalaría el valor p
+como el área a la izquierda de 2.913. Este valor es 0.007, que se calcula al dividir 0.014/2.
+Por lo tanto, el valor p de una prueba de una cola sería 0.007.
+¿Cómo calcular un valor p sin una computadora? Para ilustrarlo, recuerde que, en el ejemplo relativo a la longitud de la barra de contrapeso, se rechazó la hipótesis nula que indicaba
+TABLA 10-3 Parte de la distribución t de Student
+Intervalos de confianza
+80%
+90%
+95%
+98%
+99%
+99.9%
+Nivel de significancia de una prueba de una cola, 
+gl
+0.10
+0.05
+.0025
+0.01
+0.005
+0.0005
+Nivel de significancia de una prueba de dos colas, 
+0.20
+0.10
+0.05
+0.02
+0.01
+0.001
+o
+o
+o
+o
+o
+o
+o
+1.383
+1.833
+2.262
+2.821
+3.250
+4.781
+1.372
+1.812
+2.228
+2.764
+3.169
+4.587
+1.363
+1.796
+2.201
+2.718
+3.106
+4.437
+1.356
+1.782
+2.179
+2.681
+3.055
+4.318
+1.350
+1.771
+2.160
+2.650
+3.012
+4.221
+1.345
+1.761
+2.145
+2.624
+2.977
+4.140
+1.341
+1.753
+2.131
+2.602
+2.947
+4.073

@@ -1,0 +1,46 @@
+Uso de la calculadora financiera HP 17bII
+El menú AMRT (Amortización) se utiliza para obtener la tabla de amortización de
+una deuda a interés compuesto cuando ésta se paga de manera gradual. Para presentar este menú en pantalla, a partir del menú MAIN (Principal), presione
+,
+luego
+p
+(
+.
+El menú amortización muestra los siguientes elementos:
+y, en seguida, presione
+seguido de
+: Almacena el número de pagos que serán amortizados y calcula un plan
+de amortización para esa cantidad de pagos.
+: Presenta la parte del pago o abono que se destina a cubrir el interés.
+: Presenta la parte del pago o abono destinada a cubrir capital.
+: Presenta el saldo insoluto de la deuda.
+: Presenta el siguiente período de la tabla de amortización.
+: Presenta el menú para imprimir la tabla de amortización.
+Ejemplo 1
+Una deuda de $100 000 debe amortizarse mediante 5 pagos trimestrales vencidos,
+con una tasa de interés del 30.72% anual capitalizable cada trimestre. Calcule el importe del pago trimestral y elabore la tabla de amortización.
+Solución
+Comenzando desde el menú
+:
+100 000
+30.72
+Se oprime la tecla
+para obtener el pago trimestral: $24 834.77.
+. Al hacer esto se calcula el
+plan de amortización para el primer período (primer trimestre), es decir, el primer
+renglón de la tabla de amortización. Al presionar
+Para obtener la tabla de amortización, se presiona la tecla
+seguida de
+. Se teclea el número 1 y se presiona la tecla
+se muestra el segundo renglón, y así sucesivamente. Para cada renglón se podrá ver el interés cobrado sobre
+el saldo insoluto, el saldo insoluto y la amortización, como se muestra en seguida:
+Primer renglón:
+7 680
+Es el interés del primer período.
+17 154.77
+Es la amortización o parte del abono destinada a pagar
+capital.
+82 845.23
+Es el saldo insoluto al final del primer período.
+Amortización y fondos de amortización
+Amortización y fondos de amortización

@@ -1,0 +1,93 @@
+13.9 Transformación de datos
+34. Consulte el ejercicio 16.
+a) Determine el intervalo de confianza 0.95, en miles de dólares, de la media de todo el personal
+de ventas que hace 40 contactos.
+b) Encuentre el intervalo de predicción 0.95, en miles de dólares, para un vendedor en particular
+que hace 40 contactos.
+13.9 Transformación de datos
+El coeficiente de correlación describe la fuerza de la relación lineal entre dos variables. Puede ser que dos variables estén estrechamente relacionadas, pero que su
+relación no sea lineal. Debe tener cuidado cuando interprete el coeficiente de correlación. Un valor de r puede indicar que no hay una relación lineal, pero puede ser
+que haya una relación de alguna otra forma no lineal o curvilínea.
+Para explicar esta cuestión, a continuación se presenta una lista de 22 golfistas
+profesionales, el número de competencias en las que participaron, la cantidad de
+sus ganancias y su calificación media. En el golf, el objetivo es jugar 18 hoyos con
+el menor número de golpes. Por lo tanto, se esperaría que los golfistas con las calificaciones medias más bajas tengan las ganancias mayores. En otras palabras, la
+calificación y las ganancias deben guardar una relación inversa.
+Phil Mickelson participó en 22 competencias, obtuvo ganancias por $5 784 823
+y tuvo una calificación media por ronda de 69.16. Fred Copules participó en 16 torneos, obtuvo ganancias por $1 396 109 y tuvo una calificación media por ronda de
+70.92. Los datos de los 22 golfistas son:
+Jugador
+Competencias
+Ganancias
+Calificación
+Vijay Singh
+$10 905 166
+68.84
+Ernie Els
+5 787 225
+68.98
+Phil Mickelson
+5 784 823
+69.16
+Tiger Woods
+5 365 472
+69.04
+Davis Love III
+3 075 092
+70.13
+Chris DiMarco
+2 971 842
+70.28
+John Daly
+2 359 507
+70.82
+Charles Howell III
+1 703 485
+70.77
+Kirk Triplett
+1 566 426
+70.31
+Fred Couples
+1 396 109
+70.92
+Tim Petrovic
+1 193 354
+70.91
+Briny Baird
+1 156 517
+70.79
+Hank Kuehne
+816 889
+71.36
+J.L. Lewis
+807 345
+71.21
+Aaron Baddeley
+632 876
+71.61
+Craig Perks
+423 748
+71.75
+David Frost
+402 589
+71.75
+Rich Beem
+230 499
+71.76
+Dicky Pride
+230 329
+72.91
+Len Mattiace
+213 707
+72.03
+Esteban Toledo
+115 185
+72.36
+David Gossett
+21 250
+75.01
+La correlación entre las variables, ganancias y calificación, es 0.782. Ésta es una relación
+inversa muy negativa. Sin embargo, cuando se trazan los datos en un diagrama de dispersión,
+la relación no parece lineal; no parece seguir una recta. Observe el diagrama de dispersión a la
+derecha de la siguiente captura de pantalla de Minitab. Los puntos de datos de la calificación
+más baja y de la más alta parecen muy lejos de la recta de regresión. Además, en el caso de

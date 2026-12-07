@@ -1,0 +1,155 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+La ecuación de regresión es
+Ventas 
+19.7 
+0.00063 tiendas de descuento 
+1.74 automóviles 
+0.410 ingreso 
+2.04 antigüedad 
+0.034 supervisores
+Factor de
+Desviación
+predicción
+Coef
+estándar
+Razón t
+P
+Constante
+19.672
+5.422
+3.63
+0.022
+tiendas de
+descuento
+0.000629
+0.002638
+0.24
+0.823
+automóviles
+1.7399
+0.5530
+3.15
+0.035
+ingreso
+0.40994
+0.04385
+9.35
+0.001
+antigüedad
+2.0357
+0.8779
+2.32
+0.081
+supervisores
+0.0344
+0.1880
+0.18
+0.864
+Análisis de la varianza
+FUENTE
+GL
+SS
+MS
+F
+P
+Regresión
+1593.81
+318.76
+140.36
+0.000
+Residual Error
+9.08
+2.27
+Total
+1602.89
+c) Realice una prueba global de hipótesis para determinar si alguno(s) de los coeficientes de
+regresión no son cero. Utilice el nivel de significancia 0.05.
+d) Realice una prueba de hipótesis en cada una de las variables independientes. ¿Consideraría
+eliminar “tiendas de descuento” y “supervisores”? Utilice el nivel de significancia 0.05.
+e) Se vuelve a correr la regresión, pero ahora sin “tiendas de descuento” y “supervisores”, como
+se muestra a continuación. Calcule el coeficiente de determinación. ¿Cuánto cambió R2 a partir del análisis anterior?
+La ecuación de regresión es
+Ventas 
+18.9 
+1.61 automóviles 
+0.400 ingreso 
+1.96 antigüedad
+Factor de
+Desviación
+predicción
+Coef
+estándar
+Razón t
+P
+Constante
+18.924
+3.636
+5.20
+0.002
+automóviles
+1.6129
+0.1979
+8.15
+0.000
+ingreso
+0.40031
+0.01569
+25.52
+0.000
+antigüedad
+1.9637
+0.5846
+3.36
+0.015
+Análisis de la varianza
+FUENTE
+GL
+SS
+MS
+F
+P
+Regresión
+1593.66
+531.22
+345.25
+0.000
+Residual Error
+9.23
+1.54
+Total
+1602.89
+f) A continuación se presenta un histograma y un diagrama de tallo y hojas de los residuos.
+¿Parece razonable la suposición de normalidad?
+Histograma de los residuos
+N  10
+Diagrama de tallo y hojas
+de residuos
+N  10
+Unidad de hoja
+
+0.10
+Punto
+medio
+Conteo
+1.5
+*
+1
+1.0
+*
+1
+0.5
+**
+0
+0.0
+**
+0
+0.5
+**
+1.0
+*
+1.5
+*
+g) La siguiente es una gráfica de los valores ajustados de Y (es decir,
+y de los residuos.
+¿Observa alguna violación de las suposiciones?
+Yˆ )

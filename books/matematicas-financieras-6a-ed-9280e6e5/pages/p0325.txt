@@ -1,0 +1,32 @@
+Observe que el resultado es 0.009166647, el cual es la tasa de interés por quincena
+en forma decimal.
+Al hacer clic en Aceptar, el resultado se muestra en la celda activa D2. Para obtener la tasa anual es necesario multiplicar el resultado por 24, como se muestra en la
+barra de fórmulas de la figura 7.11.
+Figura 7.11
+■
+Ejercicios
+Utilizando la hoja de cálculo Excel, resuelva los siguientes ejercicios.
+1. Calcule el valor presente de $1700 semanales, durante un año, si la tasa de interés es del 14% capitalizable cada semana.
+2. ¿Qué cantidad se habrá acumulado al cabo de 3 años, si se invierten $7600 al final
+de cada bimestre en una cuenta que paga el 10% capitalizable bimestralmente?
+3. Calcule el pago mensual que se debe hacer para liquidar un crédito de $120 000
+con plazo de 3 años y tasa de interés del 2% mensual capitalizable cada mes.
+4. Un autoestéreo cuesta $3690 de contado. Se puede comprar a crédito mediante
+26 abonos quincenales vencidos de $190.70. Calcule la tasa de interés nominal
+anual que cobra la tienda por el uso del crédito.
+5. ¿Cuántos depósitos de $1466.81 debe hacer una persona al final de cada mes
+para obtener $53 000, considerando una tasa de interés del 12% capitalizable
+mensualmente?
+6. Jaime desea acumular $1 600 000 en su fondo de retiro. Para lograrlo, hace un
+depósito inicial de $30 000 seguido de 240 depósitos mensuales. Calcule el valor
+del depósito mensual, si el fondo gana una tasa de interés del 11.56% anual capitalizable cada mes.
+Tema especial
+Anualidades vencidas y capitalización continua
+Cuando se tiene una anualidad vencida cuyos intereses se capitalizan de manera continua, el cálculo del valor futuro se puede obtener mediante una ecuación de valor utilizando la fórmula del monto compuesto con capitalización continua, ecuación (6.9).
+Ejemplo 1
+Suponga que se depositan $1000 cada mes vencido en una cuenta de ahorros que
+produce el 18% de interés capitalizable continuamente. ¿Cuál será el monto o valor
+futuro al cabo de 6 meses?
+Solución
+El diagrama de tiempo que representa esta situación es el siguiente:
+Matemáticas financieras

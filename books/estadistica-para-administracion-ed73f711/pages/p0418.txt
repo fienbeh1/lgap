@@ -1,0 +1,60 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+donde:
+5 1
+r
+r si b . 0, o 5 2
+r
+r si b , 0,
+y el estadístico de prueba t sigue una distribución de probabilidad t con n 2 2 grados de libertad.
+Si se aplica la ecuación (9.29) al problema de la antigüedad de las patrullas y sus gastos de mantenimiento, tendría que hacerse lo siguiente para probar la hipótesis nula H0, es decir, que no existe
+relación entre las variables:
+EJEMPLO 3
+Datos de la regresión:
+n 5 8, b 5 1573
+r2 5 0.8649
+r 5 0.93
+Sustituyendo valores se tiene:
+−
+2r
+0.93
+0.02252
+0.93
+0.15
+6.2
+t
+r
+0.93
+0.8649
+r
+n
+Con una confianza de 90% y un nivel de significancia de a 5 0.01, los valores críticos de
+tn22,0.1, que se obtienen de los cuadros o con la función inversa de t en Excel, serían de 1.9432.
+El valor de t es menor que el valor de prueba calculado con (9.29); es decir, t 5 6.2 . 1.9432.
+Por tanto, se deberá rechazar la hipótesis nula y aceptar la hipótesis alternativa.
+Finalmente, se concluye que existe evidencia de una correlación entre la antigüedad de las
+patrullas y el gasto por mantenimiento.
+Ejemplo de un cambio en el valor de la pendiente
+De nuevo se retoma el ejemplo de las patrullas en Los Cabos, donde se muestran los resultados
+que se obtienen al cambiar el valor de la pendiente (b1) en un modelo ya calculado de regresión
+lineal simple.
+La ecuación del mejor ajuste tiene como pendiente b 5 1 573 en el modelo:
+y 5 1 453.25 1 1 573x
+Si se parte del supuesto de que la pendiente de la relación entre X y Y cambia a 1 620 durante un
+tiempo prolongado, entonces se debe probar si en estos momentos todavía se mantiene el valor de
+la relación o esta ha cambiado, por lo que para probarlo se plantean las hipótesis de la siguiente
+forma:
+H0: b1 5 1620, hipótesis nula.
+H1: b1 Z 1620, hipótesis alternativa.
+Para encontrar el estadístico de prueba para b1 es necesario hallar primero el error estándar del
+coeficiente de regresión:
+S
+Se
+(9.30)
+b
+n
+∑
+x
+nx
+i
+i
+Para estandarizar la pendiente (b) de la ecuación de regresión se emplea la siguiente expresión:

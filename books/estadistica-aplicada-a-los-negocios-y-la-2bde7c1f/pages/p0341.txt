@@ -1,0 +1,57 @@
+CAPÍTULO 9 Estimación e intervalos de confianza
+Así, los puntos extremos del intervalo de confianza son: 0.55, 0.044  0.506 y 0.55 
+0.044  0.594. El valor de 0.50 no pertenece al intervalo. Por lo tanto, se concluye que
+probablemente más de 50% de los electores apoya a Obermeyer, lo cual es suficiente para
+que sea elegido.
+¿Siempre se utiliza este procedimiento? Sí. Es exactamente el procedimiento de las cadenas de televisión, revistas de noticias y sondeos en la noche de las elecciones.
+Autoevaluación 9-3
+Se llevó a cabo una encuesta de mercado para calcular la proporción de amas de casa que reconocerían el nombre de la marca de un limpiador a partir de la forma y color del envase. De las 1 400
+amas de casa de la muestra, 420 identificaron la marca por su nombre.
+a)
+Calcule el valor de la proporción de la población.
+b)
+Construya el intervalo de confianza de 99% de la proporción poblacional.
+c)
+Interprete sus conclusiones.
+Ejercicios
+15. El propietario de West End Kwick Fill Gas Station desea determinar la proporción de clientes que
+utilizan tarjeta de crédito o débito para pagar la gasolina en el área de las bombas. Entrevistó a
+100 clientes y descubre que 80 pagaron en ella.
+a) Calcule el valor de la proporción de la población.
+b) Construya el intervalo de confianza de 95% de la proporción poblacional.
+c) Interprete sus conclusiones.
+16. Maria Wilson considera postularse para la alcaldía de la ciudad de Bear Gulch, Montana. Antes de
+solicitar la postulación, decide realizar una encuesta entre los electores de Bear Gulch. Una muestra de 400 electores revela que 300 la apoyarían en las elecciones de noviembre.
+a) Calcule el valor de la proporción de la población. Calcule el error estándar de la proporción.
+b) Construya el intervalo de confianza de 99% de la proporción poblacional.
+c) Interprete sus resultados.
+17. La televisora Fox TV considera reemplazar uno de sus programas de investigación ciminal, que se
+transmite durante las horas de mayor audiencia, por una nueva comedia orientada a la familia.
+Antes de tomar una decisión definitiva, los ejecutivos estudian una muestra de 400 telespectadores. Después de ver la comedia, 250 afirmaron que la verían y sugirieron reemplazar el programa
+de investigación criminal.
+a) Calcule el valor de la proporción de la población.
+b) Construya el intervalo de confianza de 99% de la proporción poblacional.
+c) Interprete los resultados que obtuvo.
+18. Schadek Silkscreen Printing, Inc., compra tazas de plástico para imprimir en ellas logotipos de
+eventos deportivos, graduaciones, cumpleaños u otras ocasiones importantes. Zack Schadek, el
+propietario, recibió un envío grande esta mañana. Para asegurarse de la calidad del envío, seleccionó una muestra aleatoria de 300 tazas. Halló que 15 estaban defectuosas.
+a) ¿Cuál es la proporción aproximada de tazas defectuosas en la población?
+b) Construya el intervalo de confianza de 95% de la proporción de tazas defectuosas.
+c) Zack llegó con su proveedor al acuerdo de que devolverá lotes con 10% o más de artículos
+defectuosos. ¿Debe devolver este lote? Explique su decisión.
+9.5 Elección del tamaño adecuado de una muestra
+Una variable importante cuando se trabaja con intervalos de confianza es el tamaño de la
+muestra. Sin embargo, en la práctica, no es una variable, sino una decisión que se toma
+para que la estimación del parámetro de población sea bueno. Esta decisión se basa en tres
+variables:
+OA6 Calcular el tamaño de
+la muestra necesario para
+estimar una proporción de la
+población o una media
+poblacional.
+1.
+El margen de error que tolerará el investigador.
+2.
+El nivel de confianza deseado.
+3.
+La variabilidad o dispersión de la población que se estudia.

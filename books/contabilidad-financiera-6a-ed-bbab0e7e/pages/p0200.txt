@@ -1,0 +1,79 @@
+Apéndice 5.1
+Ajuste 5
+Gastos: aumenta la cuenta de Gasto por depreciación de mobiliario de ofi cina con un cargo de $175
+[21 000/(10 * 12)].
+Activo: disminuye la cuenta de Mobiliario de ofi cina mediante un abono de $175.
+Ajuste 6
+Gastos: aumenta la cuenta de Gasto por depreciación de equipo de cómputo con un cargo de $625
+[($41 500 – $11 500)/(4 * 12)].
+Activo: disminuye la cuenta de Equipo de cómputo por un abono de $625.
+Ajuste 7
+Activo: disminuye la cuenta de Anticipo de clientes para reconocer los ingresos devengados durante
+octubre. Registrar un cargo de $26 750 ($53 500/2 meses).
+Ingresos: aumenta la cuenta de Ingreso por servicios por los ingresos devengados y se carga por
+$26 750.
+Registro en el diario general
+Compunet, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+31 octubre
+Gasto por seguro
+5020-2
+$5 000.00
+Seguro pagado por anticipado
+1060-2
+$5 000.00
+Para reconocer el gasto por seguro durante octubre.
+31 octubre
+Resultado integral de fi nanciamiento
+5030-1
+156.25
+Intereses por pagar
+2040-1
+156.25
+Para reconocer los intereses del préstamo generados en octubre.
+31 octubre
+Gasto por accesorios de ofi cina
+5020-3
+1 450.00
+Accesorios de ofi cina
+1040-1
+1 450.00
+Para reconocer la utilización de los accesorios de ofi cina durante octubre.
+31 octubre
+Gasto por depreciación equipo transporte
+5010-9
+916.66
+Depreciación acumulada equipo transporte
+1070-5
+916.66
+Para reconocer el gasto por uso del equipo de transporte.
+31 octubre
+Gasto por depreciación mobiliario de ofi cina
+5020-8
+175.00
+Depreciación acumulada mobiliario de ofi cina
+1070-7
+175.00
+Para reconocer el gasto por utilización del mobiliario de ofi cina.
+31 octubre
+Gasto por depreciación equipo cómputo
+5010-7
+625.00
+Depreciación equipo de cómputo
+1070-9
+625.00
+Para reconocer el gasto del mes por utilizar el equipo de cómputo.
+31 octubre
+Anticipo de clientes
+2050-3
+26 750.00
+Ingresos por servicios
+4010-2
+26 750.00
+Para reconocer los ingresos ya devengados en el mes.

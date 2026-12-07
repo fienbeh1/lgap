@@ -1,0 +1,70 @@
+&KFNQMP
+¿Cuánto tiempo tardará un préstamo de $12 800 para producir $757.48 de interés simple si la tasa de interés es del 40%? Utilice año natural.
+4PMVDJÓO
+Se despeja t de la ecuación (5.2):
+t
+I
+Pi
+757.48
+(12 800)(0.40)
+t
+0.1479453 años
+Para convertir a días la fracción de año, se multiplica por 365, el número de días
+que hay en el año natural:
+t
+(0.1479453)(365)
+54 días
+■
+&KFNQMP
+¿Cuál es el precio de contado de un teléfono celular que se paga dando un enganche
+del 15% del precio de contado y se firma un pagaré a 3 meses de plazo por $2226.27
+que incluye intereses a una tasa del 38.35% anual?
+4PMVDJÓO
+En primer lugar se obtiene el valor presente del pagaré, el cual representa la cantidad
+que se queda a deber después de pagar el enganche, es decir, el saldo por pagar.
+=
+VP
+2 226.27
+$2031.50
+=
+1+
+0.3835
+(3)
+⎛
+⎞
+⎝⎜
+⎠⎟
+Si PC es el precio de contado del teléfono, entonces se tiene
+−
+=
+PC
+enganche
+saldopor pagar
+Esto es,
+PC
+PC
+15%de
+2031.50
+−
+=
+PC
+PC
+(0.15)(
+)
+2031.50
+−
+=
+PC
+0.85
+2031.50
+Por lo tanto,
+PC
+2031.50
+0.85
+$2390
+■
+&KFNQMP
+Saúl compró un automóvil en una agencia automotriz, y el vendedor le dio a elegir
+entre dos formas de pago:
+1) $210 000 de contado o
+Interés simple y descuento simple

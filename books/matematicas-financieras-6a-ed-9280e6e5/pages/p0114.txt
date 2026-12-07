@@ -1,0 +1,68 @@
+del mismo medicamento. Si la dosis disminuye en forma aritmética cada
+semana, determine la dosis de la pastilla diaria para la segunda, tercera,
+cuarta y quinta semanas.
+35. Las utilidades anuales de una empresa crecieron en forma aritmética durante 5 años. Si al final del primer año la utilidad fue de 2.6 millones de
+dólares y al final del quinto fue de 4.58 millones de dólares. ¿Cuál fue la
+utilidad al final de los años 2, 3 y 4?
+36. ¿Cuánto dinero habrá ahorrado la señorita Saucedo, sin tomar en cuenta
+el interés ganado, si realiza depósitos quincenales en una cuenta de ahorro, durante 24 meses, comenzando con $300 depositados al final de la primera quincena e incrementando los siguientes depósitos en $100 después
+de cada 4 depósitos quincenales?
+37. Retome el problema 18 del grupo de ejercicios 4.1 y calcule,
+a) el valor del último abono y
+b) la cantidad total que se paga por el automóvil.
+4.3 Sucesiones y series geométricas
+Una sucesión geométrica se define como aquella en la cual cada término, después
+del primero, se obtiene multiplicando el término anterior por una cantidad constante
+llamada razón común; esto es,
+A las sucesiones geométricas también se les llama
+progresiones geométricas.
+=
+−
+a
+a
+r
+n
+n 1
+donde a1 es el primer término y r es la razón común, con
+z
+r
+0 .
+Así, 1, 5, 25, 125, 625,. . . es una sucesión geométrica cuya razón común es 5, ya que
+1  5  5, 5  5  25, 25  5  125 y 125  5  625, y así sucesivamente. Asimismo,
+300, 150, 75, 37.5, 18.75, … es una sucesión geométrica con razón común igual a 0.5.
+En toda sucesión geométrica se tiene que la razón común es igual a la división de
+un término cualquiera entre el término anterior. Esto es,
+−
+r
+a
+n
+=
+a
+n 1
+Sea a1, a2, a3, a4, …, an, … una sucesión geométrica, con a1 ≠ 0 y sea r su razón común,
+donde r ≠ 0. Por definición,
+a
+a
+a
+a r
+a
+a r
+a r r
+a r
+(
+)
+a
+a r
+a r
+r
+a r
+(
+)
+o
+n
+=
+−
+a
+a r
+n
+Sucesiones y series

@@ -1,0 +1,60 @@
+último; sin embargo, ésta no es una práctica generalizada, ya que algunas veces se
+cuenta tanto el primer día como el último. En todos los problemas de este libro, a menos que
+se diga lo contrario, se excluirá el primer día. De esta forma, para un préstamo contraído
+el 25 de enero y liquidado el 26 de abril del mismo año, no bisiesto, el tiempo transcurrido es de 91 días:
+.FT
+%ÎBTUSBOTDVSSJEPT
+Enero
+Febrero
+Marzo
+Abril
+Total
+
+&KFNQMP
+Calcule los intereses ordinario y exacto de un préstamo por $26 720 a 30% anual, del
+13 de septiembre al 12 de diciembre de un año no bisiesto.
+4PMVDJÓO
+Cálculo de los días transcurridos:
+.FT
+%ÎBTUSBOTDVSSJEPT
+Septiembre
+Octubre
+Noviembre
+Diciembre
+Total
+
+Interés ordinario
+⎠
+⎟⎟
+=
+I
+(26 720)
+0.30
+(90)
+$2004
+⎛
+⎞
+⎝
+⎜⎜
+=
+Interés exacto
+⎠
+⎟⎟
+=
+I
+(26 720)
+0.30
+(90)
+$1976.55
+■
+⎞
+⎛
+⎝
+⎜⎜
+=
+&KFNQMP
+En cierto banco, la tasa de interés neto para las cuentas de ahorro en el caso de las
+personas físicas es del 5.75% anual. El señor Aguilar abrió una cuenta de ahorros con
+$71 300 el día 3 de mayo. No realizó depósitos ni retiros posteriores a la fecha de apertura de la cuenta, y el 29 del mismo mes la canceló. ¿Cuánto dinero recibió el señor
+Aguilar? Utilice el año natural.
+Interés simple y descuento simple

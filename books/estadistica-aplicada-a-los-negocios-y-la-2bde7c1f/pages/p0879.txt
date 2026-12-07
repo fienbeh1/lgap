@@ -1,0 +1,105 @@
+Índice
+índices especiales, 587-591
+índice ideal de Fisher, 584-585
+índice no ponderado, 579
+índice ponderado, 577, 646
+índice simple, 646
+Índice S&P 500. Véase Índice
+Compuesto de Precios
+Accionarios de Standard &
+Poor’s
+Promedio Industrial Dow Jones (DJIA),
+promedio simple de los índices de
+precios, 579-580
+O
+Opciones. Véase Acciones
+Oportunidad
+pérdida de, 758-759
+esperada, 759-760
+P
+Pago(s), 755
+esperados, 756-758
+medio, 756
+Parámetro, 59
+Pares de medias, 426-430
+Pendiente
+de la recta de regresión, 478
+significancia de la, 483-486
+Percentil(es), 138
+localización de un, 111
+Pérdida de oportunidad, 758-759
+esperada, 759-760
+Permutación, 173
+Población, 7
+desviación estándar de la, 82, 317
+finita, 320-322
+Poder de compra, 594-595
+Polígono de frecuencias, 38-40
+acumulativas, 42-44
+Principio de los mínimos cuadrados,
+477, 483
+Probabilidad, 146, 259
+a posteriori, 167-168
+a priori, 167
+binomial, 195-204
+clásica, 148-149, 259
+condicional, 160-161, 259
+conjunta, 156
+de un error tipo II, 359-362
+distribución de, 187-189, 190-195
+discreta, 191-207
+empírica, 149-150, 259
+eventos mutuamente excluyentes,
+154-155
+ley de los grandes números, 149-150
+objetiva, 148
+regla del complemento, 154-155
+regla especial de la adición, 153-154
+resumen de enfoques de la, 151
+subjetiva, 150-151, 259
+Probabilidad binomial
+distribución de, 195
+distribuciones de frecuencia
+acumulada, 202-204
+experimento de, 196
+fórmula, 196
+media de, 197, 198
+tablas de, 198-202
+varianza de, 197, 198
+Probabilidad discreta
+distribución de, 191-195
+distribución de Poisson, 208-212
+distribución de probabilidad binomial,
+195-204
+distribución hipergeométrica,
+204-207
+media, 191
+media de una distribución binomial,
+variable aleatoria, 189, 190
+varianza, 191-195
+varianza de una distribución binomial,
+Promedios. Véase Medidas de ubicación
+Pronósticos razonados, 2
+Propagación. Véase Dispersión
+Proceso
+bajo control y fuera de control,
+734-736
+control estadístico del, 721
+Proporción
+conjunta, 379
+media de defectos, 737
+muestral, 314
+Prueba(s)
+ANOVA, 418-426
+de bondad de ajuste, 649-671
+de dos colas, 341-344, 413
+de dos muestras independientes,
+372-378
+de hipótesis, 335, 392-395
+de hipótesis acerca de una mediana,
+de hipótesis para detectar interacción,
+437-441
+de la media, 338, 348
+de la pendiente, 485
+de la suma de los rangos de Wilcoxon,
+695-698, 717

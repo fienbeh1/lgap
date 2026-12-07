@@ -1,0 +1,62 @@
+Módulo de ajustes en el ciclo contable
+Cada asiento de ajuste afecta una cuenta del balance general y una del estado de resultados, y es
+muy importante tener presente que los montos de los asientos de ajuste dependen del periodo contable
+de referencia, es decir, un mes, un trimestre o un año. Por ello, es esencial precisar la longitud del periodo contable que maneje la compañía para proceder a efectuar el asiento de ajuste correspondiente.
+Módulo de ajustes en el ciclo contable
+En este capítulo analizaremos lo relacionado con los ajustes en las cuentas de ingresos y gastos para asegurar que todas las cuentas contables refl ejen adecuadamente todos los ingresos obtenidos y los costos y
+gastos incurridos. Igual que en el módulo de registro de transacciones , el módulo de ajustes comprende
+cuatro pasos básicos:
+1. Análisis de la información.
+2. Registro en el diario general.
+3. Clasifi cación en el mayor general.
+4. Elaboración de la balanza de comprobación ajustada.
+El punto de partida del procedimiento de ajustes es la balanza de comprobación antes de ajustes , la
+cual se obtiene como producto fi nal del módulo registro de transacciones explicado en el capítulo anterior. Este capítulo se divide en dos partes: una que ejemplifi ca el tratamiento de los ajustes a las cuentas
+de ingresos y la otra los ajustes en las cuentas de gastos.
+En las siguientes secciones se ilustrarán los asientos de ajuste, de ingreso y gasto, más representativos que se requieren realizar en una organización. Los ajustes que se ejemplifi carán corresponden a la
+compañía Offi ce Clean, S.A., que ha sido nuestro modelo desde el capítulo anterior. El punto de partida
+para la realización de los ajustes es la balanza de comprobación antes de ajustes al 30 de junio de 2014,
+que se muestra a continuación.
+Offi ce Clean, S.A.
+Balanza de comprobación antes de ajustes al 30 de junio de 2014
+Cuenta
+Debe
+Haber
+Bancos
+$177 900
+Clientes
+100 000
+Material de limpieza
+35 500
+Seguro pagado por anticipado
+54 000
+Equipo de transporte
+180 000
+Mobiliario y equipo de ofi cina
+150 000
+Proveedores
+$84 350
+Anticipo de clientes
+60 000
+Intereses por pagar
+ISR por pagar
+61 500
+Documentos por pagar a C.P.
+120 000
+Capital social
+300 000
+Dividendos
+8 000
+Ingreso por servicios
+180 000
+Gasto por sueldos y salarios
+45 000
+Gasto por publicidad
+21 300
+Gasto por servicios públicos
+2 150
+ISR
+32 000
+Total
+805 850
+805 850

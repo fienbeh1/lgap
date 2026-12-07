@@ -1,0 +1,76 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+38. Se formuló una serie de preguntas sobre deportes y sucesos mundiales a un grupo seleccionado
+al azar de ciudadanos naturalizados. Los resultados se convirtieron en las siguientes calificaciones
+de “conocimiento”.
+Ciudadano
+Deportes
+Sucesos mundiales
+Ciudadano
+Deportes
+Sucesos mundiales
+J.C. McCarthy
+L.M. Zaugg
+A.N. Baker
+J.B. Simon
+B.B. Beebe
+J. Goulden
+L.D. Gaucet
+A.A. Fernandez
+C.A. Jones
+A.M. Carbo
+J.N. Lopez
+A.O. Smithy
+A.F. Nissen
+J.J. Pascal
+a) Determine el grado de asociación entre cómo calificaron los ciudadanos respecto del conocimiento sobre deportes y cómo calificaron en relación con los sucesos mundiales.
+b) Con un nivel de significancia de 0.05, ¿es mayor que cero la correlación de rangos en la población?
+39. A principios de la temporada de basquetbol, 12 equipos parecen sobresalir. A un panel de comentaristas deportivos y a otro de entrenadores de basquetbol colegial se les pidió calificar a los 12
+equipos. Sus calificaciones compuestas fueron las siguientes:
+Equipo
+Entrenadores Comentaristas deportivos
+Equipo
+Entrenadores Comentaristas deportivos
+Duke
+Syracuse
+UNLV
+Georgetown
+Indiana
+Villanova
+North Carolina
+LSU
+Louisville
+St. Johns
+Ohio State
+Michigan
+Determine la correlación entre las calificaciones de los entrenadores y los comentaristas deportivos. Con un nivel de significancia de 0.05, ¿es posible concluir que hay una correlación positiva
+entre las calificaciones?
+40. El profesor Bert Forman considera que los estudiantes que terminan sus exámenes en el menor
+tiempo posible reciben las calificaciones más altas, y los que tardan más en terminarlos, las más
+bajas. Para verificar su sospecha, asigna una calificación al orden en que terminan los alumnos y
+luego califica los exámenes. Los resultados son los siguientes:
+Orden en
+Calificación (50
+Orden en
+Calificación (50
+Estudiante
+que terminó
+puntos posibles)
+Estudiante
+que terminó
+puntos posibles)
+Gromney
+Smythe
+Bates
+Arquette
+MacDonald
+Govito
+Sosa
+Gankowski
+Harris
+Bonfigilo
+Cribb
+Matsui
+Convierta las calificaciones de los exámenes en un rango y determine el coeficiente de correlación
+por rangos. Con un nivel de significancia de 0.05, ¿es posible que el profesor Forman concluya
+que hay una asociación positiva entre el orden en que terminaron los alumnos los exámenes y las
+calificaciones que obtuvieron?

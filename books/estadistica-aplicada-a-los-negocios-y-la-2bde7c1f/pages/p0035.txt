@@ -1,0 +1,66 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+dice que la media es de 4.5. ¿Qué revela este promedio? ¡Nada! En ambos casos, no se
+empleó adecuadamente el nivel de medición.
+De hecho, existen cuatro niveles de medición: nominal, ordinal, de intervalo y de razón. La
+medición más baja, o más primaria, corresponde al nivel nominal. La más alta, o el nivel que
+proporciona la mayor información relacionada con la observación, es la medición de razón.
+Datos de nivel nominal
+Estadística en acción
+En el caso del nivel nominal de medición, las observaciones acerca de una variable cualitativa sólo se clasifican y se cuentan. No existe una forma particular para ordenar las etiquetas.
+La clasificación de los seis colores de las lunetas de chocolate de leche M&M constituye un
+ejemplo del nivel nominal de medición. Simplemente se clasifican las lunetas por color. No
+existe un orden natural. Es decir, no presenta primero las lunetas cafés, las anaranjadas o las
+de cualquier color. El género representa otro ejemplo del nivel nominal de medición. Suponga
+que hace un conteo de los estudiantes que entran a un partido de fútbol con credencial e informa cuántos son hombres y cuántas mujeres. Podría presentar primero a los hombres o a las
+mujeres. Para el nivel nominal, la medición consiste en contar. A veces, para una mejor comprensión de lectura, estos conteos se convierten en porcentajes. La siguiente “instantánea” de
+USA Today muestra los resultados de una encuesta entre trabajadores. La variable de interés
+son los “Beneficios”, y hay cinco posibles resultados positivos: “Más dinero”, “Mejor atención
+médica”, “Mejor retiro”, “Balance trabajo/familia” y, se supone, “Otros”. El resultado “Otros”
+no se muestra en la tabla, pero es necesario para hacer que el porcentaje de encuestados
+sume un total de 100%. No existe un orden natural para los resultados, se puede poner “Mejor
+atención médica” primero en vez de “Más dinero”.
+Para procesar los datos, como la información respecto de los beneficios laborales, o información sobre género, empleos por industria o lugar de nacimiento de un estudiante, a menudo se codifica la información en forma numérica. Esto es, asignamos a los estudiantes de
+Alabama el código 1, Alaska el código 2, Arizona el 3, y así sucesivamente. Mediante este procedimiento, Wisconsin recibe el código 49 y Wyoming, el 50. Esta codificación facilita el conteo por computadora. Sin embargo, y dado que hemos asignado números a las diversas categorías, esto no nos da licencia para manipular los números. Para explicarnos mejor, 1 + 2 no
+es igual a 3; es decir, Alabama + Alaska no da como resultado Arizona.
+¿Dónde tiene sus orígenes la estadística? En
+1662 John Graunt publicó el artículo “Natural
+and Political Observations Made upon Bills of
+Mortality”. Las observaciones del autor eran el
+resultado del estudio y
+análisis de una publicación religiosa semanal llamada Bill of Mortality, la
+cual incluía nacimientos,
+bautizos y muertes junto
+con sus causas. Graunt se
+dio cuenta de que Bills of
+Mortality representaba
+apenas una fracción de
+los nacimientos y muertes
+en Londres. Sin embargo,
+utilizó los datos para llegar a conclusiones relativas al efecto de las enfermedades, como la peste,
+en la población. Su lógica constituye un ejemplo
+de inferencia estadística.
+Su análisis e interpretación de los datos marcan
+el inicio de la estadística.
+Resumiendo, el nivel nominal tiene las siguientes propiedades:
+1.
+La variable de interés se divide en categorías o resultados.
+2.
+No existe un orden natural de los resultados.
+USA TODAY Snapshot
+03/15/2007 – actualizada 11:51 PM TE
+Los trabajadores
+dijeron que prefieren
+Lo que quieren los empleados
+salarios más altos
+a otros beneficios.
+Balance
+trabajo/familia
+Más
+dinero
+Mejor
+atención médica
+Mejor
+retiro
+Por Anne R. Carey y Chad Palmer, USA Today
+Fuente: hudson-index.com
+Reimpreso con autorización (marzo 15, 2007) de USA TODAY.

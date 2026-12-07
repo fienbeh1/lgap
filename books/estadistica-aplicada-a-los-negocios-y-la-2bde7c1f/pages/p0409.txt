@@ -1,0 +1,39 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+El número de grados de libertad de la prueba es el número total de elementos muestreados menos el número total de muestras. Como hay dos muestras, hay n1  n2 – 2 grados de
+libertad.
+En resumen, la prueba respeta tres requisitos o suposiciones.
+1.
+Las poblaciones muestreadas siguen la distribución normal.
+2.
+Las poblaciones muestreadas son independientes.
+3.
+Las desviaciones estándares de las dos poblaciones son iguales.
+En el ejemplo/solución siguiente se explican los detalles de la prueba.
+Ejemplo
+Owens Lawn Care, Inc., fabrica y ensambla podadoras de césped que envía a distribuidores
+instalados en Estados Unidos y Canadá. Se han propuesto dos procedimientos distintos para
+el montaje del motor al chasis de la podadora. La pregunta es: ¿existe una diferencia entre ellos
+con respecto al tiempo medio para montar los motores al chasis de las podadoras? El primer procedimiento lo desarrolló Herb Welles, un antiguo empleado de Owens (designado como procedimiento 1), y el otro lo desarrolló William Atkins, vicepresidente de ingeniería de
+Owens (designado como procedimiento 2). Para evaluar los dos métodos, se decidió realizar
+un estudio de tiempos y movimientos. Se midió el tiempo de montaje en una muestra de cinco
+empleados según el método de Welles y seis con el método de Atkins. Los resultados, en
+minutos, aparecen a continuación. ¿Hay alguna diferencia entre los tiempos medios de montaje? Utilice un nivel de significancia de 0.10.
+Welles
+Atkins
+(minutos)
+(minutos)
+Solución
+Al seguir el procedimiento de los cinco pasos, la hipótesis nula establece que no hay diferencia entre los tiempos medios de montaje de ambos procedimientos. La hipótesis alternativa
+indica que sí existe una diferencia.
+H0: 1  2
+H1: 1  2
+Las suposiciones son:
+• Las observaciones incluidas en la muestra de Welles son independientes de las observaciones de la muestra de Atkins.
+• Las dos poblaciones siguen la distribución normal.
+• Las dos poblaciones tienen desviaciones estándares iguales.
+¿Hay alguna diferencia entre los tiempos medios de ensamblado con los métodos de Welles y
+Atkins? Los grados de libertad son iguales al número total de elementos muestreados menos
+el número de muestras, en este caso, n1  n2  2. Cinco trabajadores utilizaron el método de
+Welles y seis el de Atkins. Por lo tanto, hay 9 grados de libertad, calculados así: 5  6  2. Los
+valores críticos de t, del apéndice B.2 de gl  9, una prueba de dos colas y el nivel de significancia de 0.10, son 1.833 y 1.833. La regla de decisión se ilustra en la gráfica 11-3. No se
+rechaza la hipótesis nula si el valor calculado de t se encuentra entre 1.833 y 1.833.

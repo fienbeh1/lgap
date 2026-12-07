@@ -1,0 +1,83 @@
+PARTE 1 Introducción
+estadounidense. No obstante, quizás el cambio que hizo Apple
+de “100 por ciento hecho en Estados Unidos” a “10 por ciento
+hecho en Estados Unidos” represente el patrón natural de crecimiento de una compañía que se vuelve global. En la actualidad,
+el iPhone se diseña principalmente en Estados Unidos (donde
+Apple tiene 43,000 empleados); las partes se fabrican en Corea
+del Sur, Taiwán, Singapur, Malasia, Japón, Europa y en otros lugares; y los productos se ensamblan en China. El futuro de al menos 247 proveedores en todo el mundo depende de los pedidos
+de Apple, que ascienden a aproximadamente $30,100 millones por trimestre. Y no podemos olvidar que Apple anunció
+ingresos por $16,100 millones obtenidos en China en el primer
+trimestre de 2015, un 70 por ciento más que en el primer trimestre de 2014, quizás en parte debido a que su fabricación en
+China aumentó la preferencia por la marca en este país.
+conservar a una compañía completa, sino uno de los mejores
+ejemplos del ingenio global.
+Preguntas
+1- 15. ¿Cuáles son las ventajas y las desventajas para las fuerzas
+laborales locales y extranjeras de que Apple se vuelva
+global? ¿Cuáles son las posibles implicaciones políticas
+para las relaciones entre los países?
+1- 16. ¿Considera que hay una justificación para las observaciones y conclusiones de Apple que se describen en el caso?
+¿Por qué? ¿Cree que sea conveniente o nocivo para la
+compañía que sus ejecutivos hayan expresado esas
+opiniones?
+1- 17. ¿De qué manera los gerentes podrían utilizar la mayor
+flexibilidad y dedicación de los trabajadores para incrementar la competencia en sus lugares de manufactura?
+¿Qué recomendaría?
+Como fabricante de algunos de los productos más vanguardistas y apreciados en el mercado de los dispositivos electrónicos,
+quizás Apple no sea ejemplo del fracaso de un país al no lograr
+Fuentes: B. X. Chen, “iPhone Sales in China Bolster Apple Earnings”, The New York Times (27 de enero de
+2015), http://www.nytimes.com/2015/01/28/technology/apple-quarterly-earnings.html?_r=0; C. Duhigg
+y K. Bradsher, “How U. S. Lost Out on iPhone Work”, The New York Times (22 de enero de 2013), A1,
+A22-A23; H. Gao, “How the Apple Confrontation Divides China”, The Atlantic (8 de abril de 2013), www.
+theatlantic.com/china/archive/2013/04/how-the-apple-controntation-divides-china/274764/; y A. Satariano, “Apple Slowdown Threatens $30 Billion Global Supplier Web”, Bloomberg, www.bloomberg.com/
+news/2013-04-18/apple-slowdown-threatens-30-billion-global-suppliers-web-tech.html.
+CASO 2 Datos masivos para principiantes
+¿Necesita datos masivos (big data)? Quizás sería mejor formular
+la pregunta como sigue: ¿Puede darse el lujo de no utilizar datos
+masivos? La era de los datos masivos está aquí, e ignorar sus beneficios implica correr el riesgo de perder oportunidades.
+datos masivos? La respuesta más rápida parece ser contratando
+talento. Sin embargo, no cualquiera es capaz. A continuación se
+listan algunos aspectos a tomar en cuenta al contratar a profesionales para el manejo de datos:
+Las organizaciones que utilizan datos masivos están obteniendo
+grandes recompensas con rapidez, como indicó recientemente
+una encuesta de 2,022 gerentes de todo el mundo. De hecho,
+71 por ciento de los participantes coincidieron en que las organizaciones que utilizan datos masivos tendrán una “enorme ventaja competitiva”. Los gerentes también vieron la necesidad de los
+datos masivos: 58 por ciento respondió que nunca, pocas veces
+o sólo en ocasiones cuenta con datos suficientes para tomar decisiones fundamentales de negocios. Asimismo, han sido testigos
+de los beneficios: 67 por ciento coincidió en que los datos masivos han ayudado a que su organización sea innovadora. Entonces
+¿por qué tan sólo 28 por ciento reportó que su acceso a datos útiles se incrementó de manera significativa en un año?
+1.
+Busque a candidatos con fuertes antecedentes académicos
+en las áreas de análisis y estadística. Está buscando a alguien
+que sepa más que usted acerca del manejo de enormes volúmenes de datos.
+2.
+El candidato ideal tendrá experiencia específica en su industria o en una industria afín. Andy Rusnak, alto ejecutivo de
+Ernst & Young señaló: “Cuando tienes a todos esos doctores
+en una habitación, no necesariamente ocurre la magia, ya
+que es probable que no cuenten con habilidades para negocios”.
+3.
+Busque candidatos potenciales en las organizaciones líderes de la industria que conozcan más acerca de los datos
+masivos.
+4.
+Las habilidades de comunicación son indispensables. Busque
+a un candidato “que pueda traducir su doctorado al español”,
+afirma el SAP presidente científico de datos David Ginsberg.
+Y añade: “Son las personas más difíciles de encontrar”.
+5.
+Busque a candidatos que puedan demostrar su capacidad
+para encontrar información útil en un conjunto desordenado de datos, incluyendo información de fuentes dudosas.
+Usted busca a alguien que sea analítico y crítico.
+6.
+Busque a personas que puedan pensar considerando periodos de ocho a 10 semanas, no sólo a largo plazo. La mayoría
+de los proyectos de datos tienen un enfoque de corto plazo.
+Según Amy Braverman, directora de estadística, dedicada a
+analizar datos de las naves espaciales de la NASA, el problema
+reside en la interpretación de los nuevos tipos y volúmenes de
+datos que podemos recabar. “Esta recopilación oportunista de información conduce a tipos de datos completamente nuevos que
+no se ajustan bien a las metodologías estadísticas y de minería
+de datos existentes”, comentó. Los líderes de TI y de negocios
+coinciden: en una encuesta reciente, “determinar la manera de
+obtener valor” fue el principal desafío identificado respecto
+de los datos masivos.
+Con una gran necesidad de combatir el enorme obstáculo
+de la utilidad, ¿cómo debería empezar una compañía a utilizar

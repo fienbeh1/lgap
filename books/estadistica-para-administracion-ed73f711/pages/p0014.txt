@@ -1,0 +1,40 @@
+Capítulo 1 Estadística descriptiva Parte 1
+carretera en kilómetros, de la ciudad de Querétaro a la ciudad de León, ingreso per cápita en
+pesos, estatura de los estudiantes de sexto año de primaria Benito Juárez expresada en metros
+y su peso expresado en kilogramos, etcétera.
+Número. Es un símbolo numérico (1, 2, 3,...) que representa una cantidad y siempre está asociado a una unidad de medida ($, kg, cm, etc.). Las cantidades pueden sumarse, restarse, multiplicarse y dividirse.
+Numerales. Son símbolos como: X, 10, 3X, CASA, Irma, Restaurante Río Grande, 488-YCA,
+REFG9605278P5; no representan cantidades y se utilizan para diferenciar un evento de otro, o
+como simples etiquetas para identificar un elemento o evento. Solo emplean las operaciones lógicas de: ., ,, 5, #, y $.
+Variable. Para obtener estadísticas se utilizan conjuntos que poseen un determinado o indeterminado número de unidades, como son: los objetos, las personas, los fenómenos, etcétera. Cada
+una de las unidades de estudio tienen determinadas características; por ejemplo, para un ciudadano del estado de Hidalgo, se puede estudiar: la edad, el estado civil, la estatura, el estrato social,
+el género, el grado de escolaridad, el lugar de nacimiento, el nivel máximo de estudio, la religión, el
+peso, la talla, etcétera.
+Todas y cada una de estas características, que adquieren diferentes valores en cada persona,
+lugar o cosa y que son susceptibles de una medición, reciben el nombre de variables.
+De esta manera, el estudio de los habitantes de una población probablemente requeriría, el uso
+de variables como estado civil, estrato social, edad, estatura, género, ingreso semanal, peso, religión, etcétera. Como puede observarse, la variable es una construcción que el investigador genera
+para analizar una realidad.
+Población (N). Es el conjunto formado por un número determinado o indeterminado de unidades (personas, objetos, fenómenos, etc.) que comparten características comunes a un objeto de
+estudio.
+a) Población finita. Es aquella que está formada por un número finito de elementos que pueden
+contarse (del primero al último, de ser necesario); por ejemplo, la producción de calzado en el
+estado de Guanajuato en el año 2017, los departamentos de una unidad habitacional (Tlatelolco) después del sismo de 1985; el número de profesores de primaria del municipio de Zacatepec estado de Morelos en el 2017, En un estudio de las preferencias de los votantes en una
+elección presidencial, la población estaría formada por todas las personas registradas en un
+padrón electoral.
+La exportación de petróleo de México en 2012 fue 1,511,000 (barril/día).
+Número de establecimientos comerciales en la Ciudad de México en 1993 era de 167,256.
+Nombre de la investigación: Recursos y capacidades determinantes del éxito competitivo de
+las Pymes en Cd. Victoria, Tamaulipas, México.2 La población de estudio estuvo conformada por los Pymes con actividad comercial o de servicios constituida legalmente en Cd.
+Victoria, Tamaulipas, desde este encuadre el tamaño de la población se estableció en 210
+empresas calificadas como Pymes conforme a la clasificación emitida en el Diario Oficial de
+la Federación (30 junio 2009) implicando que se consideran pequeñas empresas para el
+sector comercial y de servicios aquellas con un número de trabajadores de 11 a 50, mientras
+las medianas empresas de dichos sectores serán aquellas que tienen de 51 a 100 empleados.
+El tamaño de la población fue a partir de las empresas comerciales que cumplen con las
+características de tamaño registradas en el directorio Estadístico Nacional de Unidades
+económicas (DENUE) de INEGI, estudio realizado en 2013.
+Los ejemplos anteriores deben referirse con una fecha específica para que tengan significado
+real.
+2 Revista Ciencias Administrativas Teoría y Praxis, Academia de Ciencias Administrativas A.C., enero-junio, 2015, Núm. 1,
+Año 11, México, p. 117.

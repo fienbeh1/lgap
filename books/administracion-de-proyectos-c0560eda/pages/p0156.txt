@@ -1,0 +1,51 @@
+132 Administración de proyectos
+Como consecuencia de lo anterior, las etapas previstas para el proyecto son las siguientes: conocimiento de la
+situación actual por los consultores; especifi cación de los requisitos de información y otros; selección del software;
+implantación del software, que implica preparar un ambiente operacional y otro de pruebas, parametrizar el software
+e instalarlo, capacitar al usuario fi nal y hacer la conversión de datos; y evaluar los resultados.
+Es necesario prever adicionalmente acciones de administración del cambio, ya que se sabe que hay una cantidad
+relevante de empleados reticentes a trabajar de otra manera.
+Ya que la forma de trabajo es de tipo incremental, habrá entonces una planifi cación gruesa del proyecto al inicio, y
+una planifi cación detallada al comienzo de cada incremento.
+3. Delimitación del proyecto
+Podemos defi nir el siguiente alcance para cada etapa del proyecto:
+Etapa 1. Análisis situacional. El análisis inicial de los consultores cubrirá los procesos siguientes:
+Compras–recepción–inventario de materia prima–cuentas por pagar
+Ventas–facturación–entrega–cuentas por cobrar
+Producción–inventario de producto terminado
+Contabilidad y bancos
+•
+•
+•
+•
+Etapa 2. Especifi cación de requisitos. De manera similar, se trabajarán los procesos de:
+Compras–recepción–inventario de materia prima–cuentas por pagar
+Ventas–facturación–entrega–cuentas por cobrar
+Producción–inventario de producto terminado
+Contabilidad y bancos
+•
+•
+•
+•
+Se elaborarán las matrices de funcionalidad y trazabilidad, y la especifi cación de los requisitos de acuerdo con el
+estándar IEEE 830.
+Etapa 3. Selección del software. Incluye:
+Desarrollar la matriz de requisitos vs. las características de los paquetes a evaluar.
+Analizar tres paquetes de software integrales disponibles en el mercado.
+•
+•
+Etapa 4. Implantación del software. Implica:
+Preparar un ambiente operacional y otro de pruebas.
+Capacitar al usuario fi nal .
+Parametrizar el software adquirido.
+Instalar el software y hacer la conversión de datos.
+•
+•
+•
+•
+Etapa 5. Evaluación de resultados. Se realiza por medio de los criterios de éxito defi nidos líneas abajo.
+Las etapas 2 y 3 se pueden juntar en una sola en la EDT para que quede más compacta.
+4. Productos a entregar
+Al terminar el proyecto se habrán obtenido los productos siguientes:
+a) Reporte de la situación actual
+b) Manual de requisitos de información y otros

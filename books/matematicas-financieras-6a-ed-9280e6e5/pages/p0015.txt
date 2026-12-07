@@ -1,0 +1,62 @@
+1.1 La calculadora y las operaciones aritméticas
+Una calculadora es un dispositivo capaz de realizar operaciones matemáticas. La primera calculadora de la que se tiene noticia fue el ábaco. En 1622, basándose para ello
+en las escalas logarítmicas creadas por Edmund Gunter, William Oughtred inventó la
+regla de cálculo, la cual se mantuvo en uso por parte de científicos e ingenieros hasta
+la llegada de las calculadoras electrónicas. Posteriormente aparecen los primeros dispositivos mecánicos capaces de realizar las operaciones aritméticas de suma y resta,
+como la calculadora diseñada por el matemático alemán Wilhelm Schickard en 1623,
+y la Pascalina, inventada por Blaise Pascal en 1642. En 1694, el matemático y filósofo
+alemán Gottfried Wilhelm Leibniz presenta una máquina inventada por él que, además de sumar y restar, realizaba multiplicaciones y divisiones.
+Nadie sabe quién inventó el
+ábaco; sólo se sabe que los
+primeros modelos aparecieron en Mesopotamia, alrededor de tres mil años antes
+de Cristo. Todavía se usa en
+la actualidad.
+La primera calculadora electrónica funcional que utilizaba transistores fue diseñada por ibm en 1954, pero era enorme y muy cara. La invención de los circuitos
+integrados y del diodo emisor de luz (led) permitió la aparición de las calculadoras
+electrónicas de bolsillo aproximadamente hacia 1972, aunque tenían grandes limitaciones en cuanto a las operaciones que podían efectuar. Posteriormente, los avances
+logrados en el desarrollo de los chips, junto con la invención de la pantalla de cristal
+líquido (lcd), la cual sustituyó a los led, permitieron que las calculadoras electrónicas
+evolucionaran, convirtiéndose en una poderosa herramienta de cálculo.
+De entonces a la fecha, la calculadora se ha convertido, junto con la computadora, en una herramienta básica de las actividades laborales, académicas y de la vida
+cotidiana. El uso normal de una calculadora es como una útil herramienta empleada
+para la resolución de tediosos cálculos aritméticos. Asimismo, puede utilizarse para
+comprender mejor ciertos conceptos matemáticos y desarrollar cierta habilidad matemática. Sin embargo, la calculadora no podrá ser utilizada como un sustituto del
+razonamiento ni para interpretar resultados. Estas actividades continúan siendo exclusivas del ser humano.
+En este capítulo se verán algunos aspectos básicos sobre el empleo de las calculadoras en general; sin embargo, no se pretende reproducir un manual de instrucciones.
+El lector debe estudiar el manual del usuario de su calculadora.
+Las calculadoras electrónicas se clasifican en cuatro tipos:
+r básicas,
+r científicas,
+r financieras, y
+P
+r graficadoras.
+La calculadora básica, llamada también estándar, es aquella que permite obtener
+únicamente sumas, restas, multiplicaciones y divisiones. Pueden efectuar cálculos de
+porcentajes y de raíces cuadradas, cuentan con una memoria volátil y algunas incluyen la tecla de cambio de signo.
+Para
+saber
+más
+s
+m
+La calculadora científica posee las mismas funciones que la básica, pero también
+puede llevar a cabo el cálculo de funciones logarítmicas, exponenciales, trigonométricas, estadísticas, etc. Cuenta con al menos una memoria no volátil y existen modelos
+programables.
+Sobre la historia de
+las calculadoras, se
+pueden visitar las
+siguientes páginas de
+Internet:
+r http://www.
+La calculadora financiera posee varias características de la científica. Además, está
+programada para llevar a cabo la resolución de problemas de interés compuesto,
+anualidades, amortizaciones, etcétera.
+bamoga.com/
+historia.html
+r http://www.
+La calculadora graficadora cuenta con todas las características de una calculadora
+científica avanzada, puede ser programada y tiene una pantalla rectangular que permite la representación gráfica de funciones en dos y tres dimensiones. Algunas están
+programadas para llevar a cabo la resolución de problemas financieros.
+fayerwayer.
+com/2011/12/
+el-origen-de-lacalculadora/
+Matemáticas financieras

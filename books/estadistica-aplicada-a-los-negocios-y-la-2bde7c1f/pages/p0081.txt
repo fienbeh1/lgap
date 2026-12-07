@@ -1,0 +1,23 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+2-6
+a) Una distribución de frecuencias.
+b)
+c) Alrededor de siete empleados ganan $11.00 o
+menos.
+Cerca de la mitad de los empleados gana $11.25 o
+más.
+Alrededor de cuatro empleados gana $10.25 o
+menos.
+Salarios por hora
+Número acumulado
+Menos de $8
+Menos de $10
+Menos de $12
+Menos de $14
+Menos de $16
+X = 14
+Y = 14
+Frecuencias acumulativas
+X = 12
+Y = 10
+Salarios por hora (en dólares)

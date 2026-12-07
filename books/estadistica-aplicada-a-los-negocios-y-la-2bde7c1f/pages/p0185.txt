@@ -1,0 +1,54 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+La probabilidad de que el segundo miembro elegido haya hecho una reservación es también
+de 0.60, así que P(R2)  .60. Como el número de miembros de la AAA es muy grande, se supone que R1 y R2 son independientes. En consecuencia, de acuerdo con la fórmula (5-5), la probabilidad de que ambos hayan hecho una reservación es de 0.36, que se calcula de la siguiente manera:
+P(R1 y R2)  P(R1)P(R2)  (.60)(.60)  .36
+Todos los posibles resultados pueden representarse como se muestra a continuación. Aquí, R
+significa que se hizo la reservación y NR, que no se hizo.
+Con las probabilidades y la regla del complemento se calcula la probabilidad conjunta de
+cada resultado. Por ejemplo, la probabilidad de que ningún miembro haga una reservación es
+de 0.16. Además, la probabilidad de que el primero y el segundo miembros (regla especial de
+la adición) hagan una reservación es de 0.48 (0.24  0.24). También se puede observar que los
+resultados son mutuamente excluyentes y colectivamente exhaustivos. Por lo tanto, las probabilidades suman 1.00.
+Resultados
+Probabilidad conjunta
+R1
+R2
+(.60)(.60) 
+.36
+R1
+NR2
+(.60)(.40) 
+.24
+NR1
+R2
+(.40)(.60) 
+.24
+NR1
+NR2
+(.40)(.40) 
+.16
+Total
+1.00
+Autoevaluación 5-5
+Por experiencia, Teton Tire sabe que la probabilidad de que una llanta XB-70 rinda 60 000 millas
+antes de que quede lisa o falle es de 0.95. A cualquier llanta que no dure las 60 000 millas se le
+hacen arreglos. Usted adquiere cuatro llantas XB-70. ¿Cuál es la probabilidad de que las cuatro
+llantas tengan una duración de 60 000 millas?
+Regla general de la multiplicación Si dos eventos no son independientes, se dice que
+son dependientes. Con el fin de ilustrar el concepto de dependencia, supongamos que hay
+10 latas de refresco en un refrigerador, 7 de los cuales son normales y 3 dietéticos. Se saca
+una lata del refrigerador. La probabilidad de que sea una lata de refresco dietético es de 3/10,
+y la probabilidad de que sea una lata de refresco normal es de 7/10. Luego, se elige una
+segunda lata del refrigerador sin devolver la primera. La probabilidad de que la segunda lata
+sea de refresco dietético depende de que la primera lo haya sido o no. La probabilidad de que
+la segunda lata sea de refresco dietético es:
+2/9, si la primera bebida es dietética (sólo dos latas de refresco dietético quedan en el
+refrigerador).
+3/9, si la primera lata elegida es normal (los tres refrescos aún están en el refrigerador).
+La denominación adecuada de la fracción 2/9 (o 3/9) es probabilidad condicional, ya que su
+valor se encuentra condicionado (o depende) del hecho de que un refresco regular o dietético
+haya sido el primero en ser seleccionado del refrigerador.
+PROBABILIDAD CONDICIONAL Probabilidad de que un evento en particular ocurra, dado que
+otro evento haya acontecido.
+OA6 Definir el término
+probabilidad condicional.

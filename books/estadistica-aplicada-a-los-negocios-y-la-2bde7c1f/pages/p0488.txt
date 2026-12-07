@@ -1,0 +1,56 @@
+13.2 ¿Qué es el análisis de correlación?
+13.2 ¿Qué es el análisis de correlación?
+Cuando se estudia la relación entre dos variables en escala de intervalo (o de razón), es usual
+comenzar con un diagrama de dispersión. Este procedimiento proporciona una representación
+visual de la relación entre las variables. El siguiente paso suele ser calcular el coeficiente de
+correlación, que brinda una medida cuantitativa de la fuerza de la relación entre dos variables.
+Como ejemplo, suponga que el gerente de ventas de Copier Sales of America, que tiene una
+fuerza de ventas muy grande en Estados Unidos y Canadá, desea determinar si hay alguna
+relación entre el número de llamadas de ventas en un mes y el número de copiadoras que se
+vendieron en él. El gerente selecciona una muestra aleatoria de 10 representantes de ventas y
+determina el número de llamadas de ventas que cada uno hizo el mes pasado y el número de
+copiadoras que vendió. La información muestral aparece en la tabla 13-1.
+ta reveló algo interesante.
+En el día del accidente,
+los títulos de Morton
+Thiokol bajaron 11.86% y
+mientras que las de los
+otros tres contratistas sólo
+perdieron de 2 a 3%. ¿Es
+posible concluir que en
+los mercados financieros
+se anticipó el resultado de
+la investigación?
+TABLA 13-1 Número de llamadas de ventas y copiadoras vendidas por cada empleado
+Representante
+Número de
+Número de
+de ventas
+llamadas de ventas
+copiadoras vendidas
+Tom Keller
+Jeff Hall
+Brian Virost
+Greg Fish
+Susan Welch
+Carlos Ramírez
+Rich Niles
+Mike Kiel
+Mark Reynolds
+Soni Jones
+Al revisar los datos se observa que parece haber una relación entre el número de llamadas de ventas y el número de unidades vendidas. Es decir, los vendedores que hicieron más
+llamadas de venta vendieron más unidades. Sin embargo, la relación no es “perfecta” o exacta. Por ejemplo, Soni Jones hizo menos llamadas de ventas que Jeff Hall, pero vendió más unidades.
+Además de las técnicas de graficado expuestas en el capítulo 4, desarrollaremos mediciones numéricas para representar de manera más precisa la relación entre ambas variables:
+llamadas de ventas y copiadoras vendidas. Este grupo de técnicas estadísticas se denomina
+análisis de correlación.
+ANÁLISIS DE CORRELACIÓN Grupo de técnicas para medir la asociación entre dos variables.
+La idea básica del análisis de correlación es reportar la asociación entre dos variables. Por
+lo general, el primer paso es trazar los datos en un diagrama de dispersión. Un ejemplo ilustrará cómo se emplea un diagrama de dispersión.
+Ejemplo
+Copier Sales of America vende copiadoras a empresas de todos los tamaños en Estados
+Unidos y Canadá. Hace poco ascendieron a la señora Marcy Bancer al puesto de gerente
+nacional de ventas. A la siguiente junta de ventas asistirán los representantes de ventas de todo
+el país. Ella desea destacar la importancia de hacer una última llamada de ventas adicional
+cada día, y decide reunir información sobre la relación entre el número de llamadas de ventas
+y el número de copiadoras vendidas. Por ello, selecciona una muestra aleatoria de 10 representantes y determina el número de llamadas que hicieron el mes pasado y el número de copiadoras que vendieron. La información muestral se reporta en la tabla 13-1 ¿Qué observaciones
+cabe hacer respecto de la relación entre el número de llamadas de ventas y el número de copiadoras vendidas? Elabore un diagrama de dispersión para representar la información.

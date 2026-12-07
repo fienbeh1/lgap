@@ -1,0 +1,97 @@
+Problemas
+Problemas
+1. El departamento de contabilidad de Crate and Barrel desea estimar la ganancia de cada una de
+las muchas tiendas de la cadena con base en el número de empleados de cada una de ellas, costos generales, márgenes de ganancia promedio y pérdidas por robo. Algunos estadísticos de las
+tiendas son:
+Ganancias
+Número
+Costo general
+Margen de
+Pérdidas por
+netas (miles
+de
+(miles
+ganancia promedio
+robo (miles
+Tienda
+de dólares)
+empleados
+de dólares)
+(porcentaje)
+de dólares)
+$846
+$79
+69%
+$52
+a) La variable dependiente es _________.
+b) La ecuación general de este problema es _________.
+c) La ecuación de regresión múltiple se calculó
+3X4. ¿Cuáles
+son las ventas anticipadas de una tienda con 112 empleados, un costo general de $65 000, una
+tasa del margen de ganancia de 50% y pérdidas por robo de $50 000?
+d) Suponga que R2 se calculó en 0.86. Explique este valor.
+e) Suponga que el error estándar de estimación múltiple fue 3 (en miles de dólares). Explique qué
+Yˆ  67  8X1  10X2  0.004X3 
+significa este valor en este problema.
+2. Las compañías de impresión rápida en un área grande comercial del centro gastan la mayoría de
+su dinero en publicidad en anuncios en las bancas de espera del autobús. Un proyecto de investigación implica predecir las ventas mensuales con base en la cantidad anual que gastan en la
+colocación de anuncios en las bancas. Una muestra de compañías de impresión rápida reveló los
+siguientes gastos en publicidad y ventas:
+Publicidad anual
+Ventas
+en bancas de
+mensuales
+autobuses (miles
+(miles
+Compañía
+de dólares)
+de dólares)
+A
+B
+C
+D
+E
+a) Trace el diagrama de dispersión.
+b) Determine el coeficiente de correlación.
+c) ¿Cuál es el coeficiente de determinación?
+d) Calcule la ecuación de regresión.
+e) Estime las ventas mensuales de una compañía de impresión rápida que gasta $4 500 en publicidad en bancas de autobuses.
+f) Resuma sus resultados.
+3. Se proporciona la siguiente captura de pantalla de una tabla ANOVA:
+FUENTE
+Suma de cuadrados
+GL
+MS
+Regresión
+1050.8
+262.70
+Error
+83.8
+4.19
+Total
+1134.6
+Desviación
+Factor de predicción
+Coef
+estándar
+Razón t
+Constante
+70.06
+2.13
+32.89
+X1
+0.42
+0.17
+2.47
+X2
+0.27
+0.21
+1.29
+X3
+0.75
+0.30
+2.50
+X4
+0.42
+0.07
+6.00

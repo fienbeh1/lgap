@@ -1,0 +1,43 @@
+$RSHL@BH®MCDKHMSDQU@KNCDBNMƥ@MY@CDK@ODMCHDMSDb1
+Otra forma de confirmar el resultado consiste en utilizar la salida de “Resultados” de Excel
+(Estadístico t) y del SPSS (coeficientes), en donde se calculan los valores t para b0 y b1 (figuras 9.39
+y 9.40).
+F Figura 9.39 Estadístico t 5 6.197732.
+Coeficientesa
+Coeficientes no estandarizados
+Coeficientes
+tipificados
+t
+Sig.
+Modelo
+B
+Error típ.
+Beta
+(Constante)
+1453.250
+1061.732
+1.369
+.220
+Años_Ant
+1573.000
+253.803
+.930
+6.198
+.001
+a. Variable dependiente: Gasto.
+F Figura 9.40 Estadístico t 5 6.198 y p 5 0.001.
+En SPSS también se puede usar el estadístico de prueba p7 para el ejemplo (p , a); es decir,
+0.001 , 0.05, por lo que se debe rechazar la hipótesis nula (H0), con lo que se confirma la existencia de una relación lineal significativa entre la antigüedad de las patrullas y el gasto por mantenimiento.
+Estimación del intervalo de confianza de la pendiente b1
+La estimación del intervalo de confianza es una alternativa para comprobar la existencia de una
+relación lineal entre dos variables (X y Y). Al construir la estimación del intervalo de confianza de
+b1 se conocerá si el valor hipotético de b1 se encuentra dentro del intervalo, por lo que se utiliza la
+expresión:
+b 6 (tn22) (Sb)
+(9.28)
+Con esta expresión se puede construir una estimación del intervalo de confianza de 95% (o de
+cualquier otro intervalo), en donde a 5 0.05, por lo que primero se deberán establecer los valores
+críticos tn22, donde n 5 8. Con el cuadro de distribución t o con la función inversa t de Excel
+(5DISTR.T.INV(0.05,6)) se obtiene:
+tn22, a 5 t6,0.05 5 2.4469
+7 Recuerde que, en pruebas de hipótesis, debe rechazarse H0 (hipótesis nula) si p , a.

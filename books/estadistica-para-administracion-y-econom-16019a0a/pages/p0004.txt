@@ -1,0 +1,65 @@
+XIV
+10.9 Prueba de hipótesis acerca de la varianza de una población ..
+10.10 Prueba de una hipótesis para la igualdad de varianza de dos
+poblaciones
+10.11 Inferencia: Repaso y la función de la computadora .
+Capítulo 11
+11.1
+Introducción
+11.2
+La tabla de pago
+11.3
+Toma de decisiones con el uso del valor monetario esperado . . .
+11.4
+La tabla de pérdida de oportunidad
+11.5
+Valor esperado con informaciónperfecta (EVPI)
+11.6
+Toma de decisiones con información muestral
+11.7
+Utilidad
+11.8
+Una comparación de la toma de decisiones clásica bayesiana
+Capítulo 12
+12.1
+Introducción
+12.2
+Varias medidas de variación
+12.3
+La distribución F
+12.4
+La tabla del análisis de varianza
+12.5
+Métodos de cálculo
+12.6
+Suposiciones del análisis de varianza..
+12.7
+Comparación de subgrupos en los grupos. .
+12.8
+Las computadoras y el análisis de varianza.
+Capítulo 13
+PROCEDIMIENTOS NO PARAMETRICOS DE PRUEBAS DE HIPOTESIS . .
+13.1
+Introducción: Procedimientos clásicos contra procedimientos
+no paramétricos .
+13.2
+Ventajas y desventajas del uso de métodos no paramétricos
+13.3
+Prueba de Wald-Wolfowitz de corridas de una muestra de
+aleatoriedad.
+13.4
+Prueba de Cox-Stuart-de signos no ponderados para tendencia
+13.5
+Prueba de Wilcoxon de rangos con signo de una muestra
+13.6
+Prueba Wilcoxon de suma de rangos
+13.7
+La prueba de puntajes normales absolutos para muestras
+relacionadas .
+13.8
+Prueba de Kruskal-Wallis para c muestras independientes
+13.9
+Las computadoras y los procedimientos no paramétricos
+13.10 Resumen y repaso somero de los procedimientos no paramétricos
+para pruebas
+Capítulo 14

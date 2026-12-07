@@ -1,0 +1,51 @@
+14.2 Análisis de regresión múltiple
+14.1 Introducción
+En el capítulo 13, se describió la relación entre un par de variables en escala de intervalo o de
+razón. Este capítulo comienza con el estudio del coeficiente de correlación, el cual mide la
+fuerza de una relación. Un coeficiente cercano a más o menos 1.00 (por ejemplo, 0.88 o 0.78)
+indica una relación lineal muy fuerte, en tanto que un valor cercano a 0 (por ejemplo, 0.12 o
+0.18) significa que la relación es débil. A continuación se desarrolla un procedimiento para
+determinar una ecuación lineal con la cual expresar la relación entre las dos variables. A este
+procedimiento se le denominó recta de regresión. Esta recta describe la relación entre las
+variables. También describe el patrón general de una variable dependiente (Y) de una variable
+independiente o variable de explicación (X).
+En la correlación y regresión lineal múltiple, se emplean variables independientes adicionales (denotadas X1, X2, …, Xn) que ayudan a explicar o predecir mejor a la variable dependiente (Y). Casi todas las ideas estudiadas en la correlación y regresión lineal simple se
+amplían a esta situación más general. Sin embargo, las variables independientes adicionales
+permiten hacer algunas consideraciones nuevas. El análisis de regresión múltiple sirve como
+técnica descriptiva o como técnica de inferencia.
+14.2 Análisis de regresión múltiple
+La forma descriptiva general de una ecuación lineal múltiple se muestra en la fórmula (14-1).
+Se utiliza k para representar el número de variables independientes. Por lo tanto, k puede ser
+cualquier número entero positivo.
+OA1 Describir la relación
+entre diversas variables
+independientes y una variable
+dependiente mediante el
+análisis de regresión múltiple.
+Yˆ  a  b1X1  b2X2  b3X3  . . .  bkXk
+(14-1)
+donde:
+a es la intersección, el valor de Y cuando todas las X son cero.
+es la cantidad en que Y cambia cuando esa Xj particular aumenta una unidad, cuando
+los valores de todas las demás variables independientes se mantienen constantes. El
+subíndice j es sólo un identificador de cada variable independiente; no se emplea en los
+cálculos. En general, el subíndice es un número entero entre 1 y k, el cual es el número de variables independientes. Sin embargo, el subíndice también puede ser un identificador breve o abreviado. Por ejemplo, la edad puede servir como un subíndice.
+bj
+En el capítulo 13, en el análisis de regresión se describió y probó la relación entre una variable
+dependiente, , y una sola variable independiente, X. La relación entre
+y X se representa en
+forma gráfica mediante una recta. Cuando hay dos variables independientes, la ecuación de
+regresión es
+Yˆ
+Yˆ
+Yˆ  a  b1X1  b2X2
+Como hay dos variables independientes, esta relación se representa de forma gráfica como un
+plano, y se muestra en la gráfica 14-1. En la gráfica se presentan los residuos como la diferencia entre la Y real y la
+ajustada en el plano. Si un análisis de regresión múltiple incluye más
+de dos variables independientes, no se puede emplear una gráfica para ilustrar el análisis, ya
+que las gráficas están limitadas a tres dimensiones.
+Yˆ
+Para ilustrar la interpretación de la intersección y los dos coeficientes de regresión, suponga que el rendimiento por galón de combustible de un vehículo tiene una relación directa con
+el octanaje de la gasolina (X1) y una inversa con el peso del automóvil (X2). Suponga que la
+ecuación de regresión, calculada con software estadístico, es:
+Yˆ  6.3  0.2X1  0.001X2

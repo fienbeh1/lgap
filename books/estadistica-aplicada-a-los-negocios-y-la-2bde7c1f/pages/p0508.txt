@@ -1,0 +1,82 @@
+13.6 Probar la significancia de la pendiente
+ron nueve fondos mutualistas al azar, y sus activos y tasas de recuperación se muestran a continuación.
+Activos
+Activos
+(en millones
+Rendimiento
+(en millones
+Rendimiento
+Fondo
+de dólares)
+(%)
+Fondo
+de dólares)
+(%)
+AARP High Quality Bond
+$622.2
+10.8
+MFS Bond A
+$494.5
+11.6
+Babson Bond L
+160.4
+11.3
+Nichols Income
+158.3
+9.5
+Compass Capital Fixed Income
+275.7
+11.4
+T. Rowe Price Short-term
+681.0
+8.2
+Galaxy Bond Retail
+433.2
+9.1
+Thompson Income B
+241.3
+6.8
+Keystone Custodian B-1
+437.9
+9.2
+a) Trace un diagrama de dispersión.
+b) Calcule el coeficiente de correlación.
+c) Escriba un reporte breve de sus resultados en los incisos b) y c).
+d) Determine la ecuación de regresión. Utilice los activos como variable independiente.
+e) Para un fondo con $400.0 millones en ventas, determine la tasa de rendimiento a cinco años
+(en porcentaje).
+19. Consulte el ejercicio 5.
+a) Determine la ecuación de regresión.
+b) Estime el número de delitos en una ciudad con 20 policías.
+c) Interprete la ecuación de regresión.
+20. Consulte el ejercicio 6.
+a) Determine la ecuación de regresión.
+b) Estime el precio de venta de un automóvil de 10 años.
+c) Interprete la ecuación de regresión.
+13.6 Probar la significancia de la pendiente
+En la sección anterior se mostró cómo encontrar la ecuación de la línea de regresión que mejor
+se ajusta a los datos. El método para encontrar la ecuación se basa en el principio de los mínimos cuadrados. El propósito de la ecuación de regresión es cuantificar una relación lineal entre
+dos variables.
+OA5 Evaluar la significancia
+de la pendiente de la
+ecuación de regresión.
+El siguiente paso es analizar la ecuación de regresión mediante una prueba de hipótesis
+para ver si la pendiente de la recta de regresión es distinta a cero. ¿Por qué es importante
+esto? Si es posible demostrar que la pendiente de la recta de la población es distinta de cero,
+entonces se puede concluir que al utilizar la ecuación de regresión aumenta la capacidad de
+predecir o pronosticar la variable dependiente basándose en la variable independiente. Si no
+se puede demostrar que esta pendiente es distinta de cero, entonces se concluye que no tiene
+caso utilizar la variable independiente como elemento de predicción. En otras palabras, si no
+podemos demostrar que la pendiente de la recta es distinta de cero, podríamos utilizar la
+media de la variable dependiente como factor de predicción, en vez de usar la ecuación de
+regresión.
+De acuerdo con el procedimiento de prueba de hipótesis que se expuso en el capítulo 10,
+las hipótesis nula y alternativa son:
+H1:  0
+H0:  0
+La letra griega beta (	) se utiliza para representar la pendiente de la población de la ecuación
+de regresión. Esto es consistente con nuestra política de identificar los parámetros de población mediante las letras griegas. Se supone que la información respecto de Copier Sales of
+America, la tabla 13-2 y el ejemplo del Applewood Auto Group son muestras. Cuidado aquí.
+Recuerde, ésta es sólo una muestra, pero cuando seleccionamos a un vendedor en particular
+identificamos dos piezas de información: a cuántos clientes llamó y cuántas copiadores se
+vendieron. Sin embargo, sigue siendo sólo una muestra.

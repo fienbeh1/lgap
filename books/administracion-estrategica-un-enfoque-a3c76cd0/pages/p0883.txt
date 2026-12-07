@@ -1,0 +1,85 @@
+C403
+Caso 29 La caída de IBM
+(HP) y Wang, también aumentaban su participación de
+mercado.
+mejor”, era la ilosofía de todos estos gerentes. Además,
+las grandes máquinas signiicaban grandes ingresos. Los
+gerentes encargados de la división de mainframe de IBM
+consideraron que la capacidad de la minicomputadora
+para generar rentabilidad era insigniicante comparada
+con los grandes ingresos generados por sus mainframe.
+Sin embargo, lo más importante era que la alta gerencia
+de IBM no deseaba la competencia interna de una nueva
+división de computadoras que absorbiera grandes cantidades de recursos y que pudiera cambiar la dirección y
+las estrategias futuras de la empresa.
+En 1986 DEC introdujo su nueva minicomputadora
+VAX 9000. Ésta impactó a los gerentes de la división
+de mainframe de IBM, pues tenía la misma velocidad y
+capacidad que la mainframe 370 más grande de IBM,
+la 3090, pero costaba sólo 25% de su precio. Por primera vez, los gerentes de esta división se vieron obligados a aceptar el hecho de que las minicomputadoras
+eran sustitutos factibles de las mainframe en muchas
+aplicaciones. Aunque DEC ganó negocios con su nueva
+máquina en segmentos de mercado que antes dominaba
+sólo IBM, como el caso de grandes compañías de servicios inancieros y centros de procesamiento de datos corporativos, aún no podía atraer a muchos de los clientes
+leales de IBM cautivos por los sistemas de esta empresa.
+Sin embargo, la participación de DEC en el mercado de
+las minicomputadoras creció de 19 en 1984 a 25% en
+1988, mientras que la participación de IBM disminuyó
+de 24 a 16% en el mismo periodo.
+El resultado fue que cuando las computadoras System/3 se desarrollaron, eran demasiado grandes y costosas para competir con la máquina DEC y demasiado
+pequeñas para competir con las mainframe de IBM.
+Esto ocasionó que su incursión en lo que se estaba
+convirtiendo en un segmento de mercado muy grande,
+fracasara. A medida que el segmento de las microcomputadoras crecía con rapidez en la década de 1970, Cary
+intentó incrementar la importancia del grupo de las
+minicomputadoras dentro de la jerarquía corporativa
+de IBM al reorganizar la división de procesamiento de
+datos de la empresa y dividirla en dos unidades: General
+Systems, encargada de la fabricación de minicomputadoras, y Data Systems, encargada de la fabricación de
+mainframe. Esperaba que este cambio obligara a los
+directivos de IBM a cambiar su mentalidad y apoyar la
+incursión de la empresa en nuevos mercados.
+Por último, en 1988, IBM lanzó la serie AS/400, una
+minicomputadora superior a la VAX de DEC. La serie
+AS/400 estaba basada en la tecnología RISC (cómputo
+de conjunto de instrucciones reducidas). Los rápidos
+chips RISC podían igualar y superar la velocidad de las
+grandes mainframe, como las propias de IBM. Numerosas empresas grandes que tenían mucho dinero invertido
+en las mainframe de IBM optaron por adoptar su sistema de minicomputadoras, pues era compatible con sus
+sistemas mainframe. Como consecuencia de este éxito,
+IBM aumentó su participación de mercado de alrededor
+de 16% en 1988 a 28% en 1992, mientras que la participación de mercado de DEC disminuyó. Ésta planeó
+entonces fabricar sus máquinas basadas en RISC, pero
+en el ínter lanzó nuevas máquinas que competían con
+base en el precio contra la AS/400. IBM ahora tenía un
+negocio de $14 000 millones en minicomputadoras, lo
+cual le dio márgenes brutos de 56 por ciento.
+Tan arraigada estaba la posición de los gerentes de
+la división de mainframe, que el cambio de estructura
+de Cary creó una inmensa rivalidad divisional entre los
+gerentes encargados de las mainframe y los encargados
+de las minicomputadoras. La división de mainframe se
+veía a sí misma como en competencia directa por los
+recursos contra la división de las minicomputadoras.
+Los gerentes en ambas unidades no cooperaban ni compartían recursos tecnológicos para desarrollar una nueva
+gama de máquinas. Cuando al inal, la división General
+Systems produjo una minicomputadora llamada 8100,
+no tenía una ventaja tecnológica sobre la máquina DEC.
+Sin embargo, era exitosa, pues numerosos clientes de
+IBM habían invertido grandes sumas de dinero en las
+mainframe de IBM y estaban renuentes a cambiar de
+proveedor. Además, la excelente fuerza de ventas de IBM
+(aunque al principio renuente a impulsar las minicomputadoras por temor a reducir sus comisiones) podría satisfacer las necesidades de los usuarios de las minicomputadoras. Para inales de la década de 1980, se habían
+vendido más de 100 000 minicomputadoras. IBM y DEC
+eran los líderes de la industria, mientras que las nuevas
+empresas que habían proliferado, como Hewlett-Packard
+La computadora personal
+Otro gran adelanto tecnológico, el microprocesador o
+“computadora en un chip”, desencadenó el desarrollo
+de la computadora personal (PC), que en 1977 desarrollaron Steven Jobs y Stephen Wozniak, cofundadores de
+Apple Computer. Para 1980, las ventas de Apple habían
+crecido a $117 millones. Una vez más, IBM se rezagó y
+observó cómo se creaba un nuevo segmento de mercado.
+Esta vez, después de reconocer los errores que cometió
+en el mercado de las minicomputadoras, al no actuar con
+la rapidez suiciente para desarrollar una máquina que

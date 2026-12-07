@@ -1,0 +1,190 @@
+"NDƥBHDMSDCDCDSDQLHM@BH®M
+C CUADRO 9.16 Cálculo de las medidas de variación (suma de cuadrados de un grupo de desviaciones) al emplear el
+método de mínimos cuadrados
+Y¡
+(Xi )(Yi )
+Xi
+Yi
+X¡
+10 569
+8 500
+9 760
+7 458
+9 206
+6 967
+5 449
+4 053
+1.12E 1 08
+72 250 000
+95 257 600
+55 621 764
+84 750 436
+48 539 089
+29 691 601
+16 426 809
+63 414
+42 500
+48 800
+29 832
+36 824
+20 901
+16 347
+8 106
+61 962
+5.14E 1 08
+266 724
+Coeficiente de determinación
+⎛
+⎞
+n
+n
+∑
+∑
+∑
+Y
+⎝⎜
+⎠⎟
+i
+i
+n
+SSR 5 29 691 948
+SSR
+n
+a
+Y
+b
+X Y
+i
+i i
+i
+i
+n
+∑
+∑
+∑
+SSE
+n
+n
+SSE 5 46 379 31.5
+b
+Y
+a
+Y
+X Y
+i
+i
+i i
+i
+i
+i
+∑
+⎛
+⎝⎜
+⎞
+⎠⎟
+SST
+n
+y
+n
+i
+i
+y
+∑
+SST 5 34 329 880
+n
+i
+i
+Este coeficiente es la mejor forma de medir el grado de asociación que existe entre dos variables X
+y Y, cuando se usa una muestra de puntos para encontrar las rectas de regresión.
+El coeficiente de determinación muestral es la relación entre dos tipos de variación, la variación de los valores de Y en un conjunto de datos alrededor de la recta de regresión y de su media.
+1. Variación de los valores de Y alrededor de la recta de regresión:
+n
+∑(
+)
+SSE
+ˆ
+(9.11)
+Y
+Y
+i
+i
+i
+2. Variación de los valores de Y alrededor de su propia media:
+n
+∑(
+)
+SST
+(9.12)
+Y
+Y
+i
+i
+El coeficiente de determinación muestral r2, o grado de asociación lineal entre X y Y, se calcula
+mediante la siguiente ecuación:
+n
+(
+)
+ˆ
+n
+∑
+Y
+Y
+i
+i
+i
+(
+)
+SSE
+SST
+5 2
+5 2
+(9.13)
+r
+∑
+Y
+Y
+i
+i
+Otra forma de calcular el coeficiente de determinación muestral es:
+Si:
+5 2
+r
+SSE
+SST
+SST
+SSE
+SST
+SSR
+SST
+(9.14)
+Sustituyendo las expresiones 9.12 y 9.13 en la ecuación 9.14 se tiene
+n
+(
+)
+ˆ
+n
+∑
+Y
+Y
+i
+i
+SSR
+SST
+r
+(9.15)
+(
+)
+∑
+Y
+Y
+i
+i
+En la ecuación 9.15, el coeficiente de determinación es igual a la suma de cuadrados de la regresión entre la suma total de cuadrados.
+Del problema de la antigüedad de las patrullas y los gastos anuales de reparación, en Los Cabos, Baja California Sur, se calcula el coeficiente de determinación (utilizando los datos del cuadro
+9.15).
+SSR
+SST
+29 691948
+34 329 879.5
+0.864901
+2r 5

@@ -1,0 +1,93 @@
+xviii
+Prefacio
+◆Agradecimientos
+corrección. Joyce Wells diseñó la portada y el paquete,
+respondiendo con creces al reto de lograr los más altos
+estándares de diseño. Joe Vetere proporcionó una ayuda
+técnica interminable con los textos y los archivos de arte
+y Heather Johnson, junto con los miembros de un excelente equipo editorial y de producción de Elm Street que
+incluyó a Debbie Kubiak, mantuvo el proyecto en la
+dirección correcta a pesar de la agenda extremadamente
+apretada. Les doy las gracias a todas estas maravillosas
+personas. Trabajar con ellas y compartir la creación de
+lo que considero una notable herramienta educativa
+ha sido inspirador.
+Agradezco a mis colegas, ex colegas y amigos de la
+University of Western Ontario, de quienes tanto he
+aprendido. Entre ellos, a Jim Davies, Jeremy Greenwood,
+Ig Horstmann, Peter Howitt, Greg Huffman, David
+Laidler, Phil Reny, Chris Robinson, John Whalley y
+Ron Wonnacott. También agradezco a Doug McTaggart
+y Christopher Findlay, coautores de la edición para
+Australia, y a Melanie Powell y Kent Matthews,
+coautores de la edición para Europa. Las sugerencias que
+afloraron de sus adaptaciones a ediciones anteriores me
+han sido de gran ayuda en la preparación de esta edición.
+Agradezco a Luke Armstrong de Lee College por
+proporcionar las aplicaciones basadas en noticias que
+aparecen al final de cada capítulo. Luke ha usado este
+tipo de material con sus estudiantes y ahora comparte su
+talento con una audiencia mayor.
+Agradezco también a los miles de estudiantes a
+quienes he tenido el privilegio de enseñar. La respuesta
+inmediata que surge en sus miradas de perplejidad o
+comprensión me ha indicado cómo enseñar economía.
+Gracias también a los talentosos autores de los suplementos de la novena edición: Jeff Reynolds, Pat Kuzyk
+y Carol Dole.
+Es un placer especial agradecer a los muchos y
+destacados editores, especialistas de medios y demás
+personal de Addison-Wesley, quienes contribuyeron
+con sus esfuerzos concertados a la publicación de esta
+edición. Denise Clinton, editora, ha desempeñado un
+papel importante en la evolución de este texto desde su
+tercera edición, y sus conocimientos e ideas son todavía
+evidentes en esta nueva edición. Donna Battista, editora
+ejecutiva de economía y finanzas, es una fuente constante
+de inspiración y motivación, además de fungir como
+directora general del proyecto. Adrienne D’Ambrosio,
+editora de adquisiciones de economía y editora responsable de este libro, desempeñó un papel de gran importancia
+al dar forma a esta revisión y a los muchos suplementos
+que la acompañan. Adrienne aporta inteligencia y conocimiento a su trabajo y es una editora de economía indiscutiblemente sobresaliente. Deepa Chungi, editora
+de desarrollo, proporcionó una visión fresca al proceso de desarrollo, obtuvo excelentes opiniones de muy
+destacados revisores, procesó y resumió las observaciones
+e hizo muchas sugerencias sólidas al trabajar diligentemente con los borradores de esta edición. Nancy Fenton,
+editora administrativa, dirigió toda la producción y el
+diseño con su destreza habitual, desempeñó un gran
+papel al visualizar e implementar el diseño de la portada
+y lidió osadamente con un plan de producción apretado.
+Susan Schoenberg, directora de medios, dirigió el desarrollo de MyEconLab; Doug Ruby, jefe de contenidos de
+MyEconLab, dirigió un complejo y minucioso proceso
+de revisión del contenido de MyEconLab y Melissa Honig,
+productora en jefe de medios, garantizó que todos nuestros activos de medios se configuraran correctamente.
+Roxanne McCarley, gerente de marketing, colaboró con
+su inspirada dirección para el mercadeo. Catherine Baum
+realizó un cuidadoso y consistente trabajo de edición y
+Mi agradecimiento especial para Mark Rush, quien,
+una vez más, desempeñó un papel fundamental en la
+creación de una edición más de este libro y paquete.
+Mark ha sido una fuente constante de sabios consejos
+y buen humor.
+Agradezco a los muchos revisores excepcionales
+que han compartido sus conocimientos a través de las
+diversas ediciones de este libro. Su contribución ha sido
+invaluable.
+Mi agradecimiento a la gente que trabajó directamente a mi lado. Jeannie Gillmore contribuyó con una
+brillante asistencia en la investigación de numerosos
+temas, entre ellos todos los artículos de la sección Lectura
+entre líneas. Richard Parkin creó los archivos de arte
+electrónicos y ofreció muchas ideas que mejoraron las
+figuras incluidas en el libro. Laurel Davies administró
+la siempre creciente y cada vez más compleja base de
+datos MyEconLab.
+Al igual que las ediciones anteriores, ésta tiene una
+inmensa deuda con Robin Bade. Le dedico a ella esta obra
+como una manera de agradecer, una vez más, su trabajo.
+No hubiera podido escribir este libro sin su ayuda incansable y desinteresada. Mi agradecimiento infinito para
+ella.
+La experiencia en el salón de clases pondrá a prueba
+el valor de este libro. Me gustaría conocer la opinión de
+profesores y estudiantes para seguir mejorándolo en
+futuras ediciones.
+Michael Parkin
+London, Ontario, Canada
+michael.parkin@uwo.ca

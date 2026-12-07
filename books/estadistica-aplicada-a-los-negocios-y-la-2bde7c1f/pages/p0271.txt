@@ -1,0 +1,48 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+34. Shorty’s Muffler anuncia que puede instalar un silenciador nuevo en 30 minutos o menos. No obstante, hace poco el departamento de estándares laborales de las oficinas centrales realizó un estudio y descubrió que 20% de los silenciadores no se instalaba en 30 minutos o menos. La sucursal Maumee instaló 50 silenciadores el mes pasado. Si el informe de la empresa es correcto:
+a) ¿Cuántas instalaciones de la sucursal Maumee se esperaría que tardaran más de 30 minutos?
+b) ¿Cuál es la probabilidad de que ocho o menos instalaciones tarden más de 30 minutos?
+c) ¿Cuál es la probabilidad de que exactamente 8 de las 50 instalaciones tarden más de 30 minutos?
+35. Un estudio que realizó Taurus Health Club, famoso en Estados Unidos, reveló que 30% de sus nuevos miembros tiene un significativo exceso de peso. Una campaña de promoción de membresías
+en un área metropolitana dio como resultado la captación de 500 nuevos miembros.
+a) Se sugirió utilizar la aproximación normal de la distribución binomial para determinar la probabilidad de que 175 o más de los nuevos miembros se encuentren muy excedidos de peso. ¿Es
+este problema de naturaleza binomial? Explique.
+b) ¿Cuál es la probabilidad de que 175 o más de los nuevos miembros se encuentren muy pasados de peso?
+c) ¿Cuál es la probabilidad de que 140 o más de los nuevos miembros se encuentren muy pasados de peso?
+36. Un número reciente de Bride Magazine sugirió que las parejas que planean su boda deben esperar que dos terceras partes de las personas a las que envían invitación confirmen su asistencia.
+Rich y Stacy tienen planes de casarse este año y piensan enviar 197 invitaciones.
+a) ¿Cuántos invitados esperaría que aceptaran la invitación?
+b) ¿Cuál es la desviación estándar?
+c) ¿Cuál es la probabilidad de que 140 o más acepten la invitación?
+d) ¿Cuál es la probabilidad de que exactamente 140 acepten la invitación?
+7.6 La familia de distribuciones exponenciales
+Hasta ahora, en este capítulo hemos considerado dos distribuciones de probabilidad continua,
+la uniforme y la normal. La siguiente distribución continua que explicaremos es la distribución
+exponencial. Por lo general, esta distribución de probabilidad continua describe los tiempos
+entre eventos que ocurren en secuencia. Las acciones suceden independientemente a un
+ritmo constante por unidad o duración de tiempo. Como el tiempo nunca es negativo, una
+variable aleatoria exponencial será siempre positiva. La distribución exponencial suele describir situaciones como:
+OA8 Describir las
+características y calcular las
+probabilidades mediante la
+distribución exponencial.
+• Los tiempos de servicio en un sistema (p.e., cuánto tiempo toma atender a un cliente).
+• El tiempo entre “entradas” en un sitio web.
+• El tiempo de vida de un componente eléctrico.
+• El tiempo que transcurre hasta que la siguiente llamada telefónica llega a un centro de servicio al cliente.
+La distribución exponencial
+tiene un sesgo positivo.
+La distribución de probabilidad exponencial tiene un sesgo positivo. En esta característica difiere de las distribuciones uniforme y normal, que son simétricas. De hecho, la distribución es descrita por un solo parámetro, que identificaremos como 
+. A menudo, nos referimos
+a 
+ como el parámetro de “ritmo”. La siguiente gráfica muestra el cambio en la forma de la distribución exponencial a medida que variamos el valor de 
+ de 1/3 a 1 a 2. Observe que conforme reducimos 
+, la forma de la distribución cambia para volverse “menos sesgada”.
+2.5
+Tres distribuciones exponenciales
+λ  0.33
+λ  1.0
+λ  2.0
+1.5
+0.5
+x

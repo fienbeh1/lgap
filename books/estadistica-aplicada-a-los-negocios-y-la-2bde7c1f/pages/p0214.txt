@@ -1,0 +1,50 @@
+6.3 Variables aleatorias
+Refiérase al ejemplo del lanzamiento de una moneda de la tabla 6-1. La probabilidad de x
+se representa P(x). De esta manera, la probabilidad de cero caras es P(0 caras)  0.125, y la
+probabilidad de una cara es P(1 cara)  0.375, etc. La suma de estas probabilidades mutuamente excluyentes es 1; es decir, de acuerdo con la tabla 6-1, 0.125  0.375  0.375  0.125
+ 1.00.
+Autoevaluación 6-1
+Los posibles resultados de un experimento que implica el lanzamiento de un dado son: uno, dos,
+tres, cuatro, cinco y seis.
+a)
+Elabore la distribución de probabilidad para el número de posibles resultados.
+b)
+Represente gráficamente la distribución de probabilidad.
+c)
+¿Cuál es la suma de las probabilidades?
+6.3 Variables aleatorias
+En cualquier experimento aleatorio, los resultados se presentan al azar; así, a éste se le denomina variable aleatoria. Por ejemplo, lanzar un dado constituye un experimento: puede ocurrir
+cualquiera de los seis posibles resultados. Algunos experimentos dan origen a resultados de
+índole cuantitativa (como dólares, peso o número de niños); otros generan resultados de naturaleza cualitativa (como el color o la afiliación religiosa). Cada valor de la variable aleatoria se
+relaciona con una probabilidad que indica la posibilidad de un resultado determinado. Unos
+cuantos ejemplos aclararán el concepto de variable aleatoria.
+• Si cuenta el número de empleados ausentes en el turno matutino del lunes, el número
+puede ser 0, 1, 2, 3,… El número de ausencias es una variable aleatoria.
+• Si pesa cuatro lingotes de acero, los pesos pueden ser de 2 492 libras, 2 497 libras, 2 506
+libras, etc. El peso es una variable aleatoria.
+• Si lanza dos monedas y cuenta el número de caras, puede caer cero, una o dos caras.
+Como el número de caras que resulta de este experimento se debe al azar, el número de
+caras que caen es una variable aleatoria.
+• Otras variables aleatorias pueden ser el número de focos defectuosos producidos por
+hora en Cleveland Company, Inc.; la calidad (9, 10, 11 o 12) de los miembros del equipo
+de basquetbol femenil de St. James; el número de corredores del maratón de Boston en
+la carrera de 2010 y la cantidad diaria de conductores multados por conducir bajo la
+influencia del alcohol en Texas.
+VARIABLE ALEATORIA Cantidad que resulta de un experimento que, por azar, puede adoptar
+diferentes valores.
+El siguiente diagrama ilustra los términos experimento, resultado, evento y variable aleatoria. Primero, en el caso del experimento en el que se lanza una moneda tres veces, hay ocho
+posibles resultados. En este experimento, interesa el evento de que se presenta una cara en
+tres lanzamientos. La variable aleatoria es el número de caras. En términos de probabilidad,
+desea saber la probabilidad del evento que tiene una variable aleatoria igual a 1. El resultado
+es P(1 cara en 3 lanzamientos)  0.375.
+Posibles resultados de tres lanzamientos de moneda
+TTH
+THT
+HTT
+THH
+HTH
+HHT
+TTT
+HHH
+Ocurre el evento {una cara}, y la variable aleatoria x  1.
+Una variable aleatoria puede ser discreta o continua.

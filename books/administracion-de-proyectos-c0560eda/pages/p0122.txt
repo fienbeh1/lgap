@@ -1,0 +1,35 @@
+98 Administración de proyectos
+El nivel de detalle del desglose debe fundarse en que:
+1. Debe permitir entender la tarea a quien la va a realizar.
+2. Las entradas y salidas que se especifiquen en cada tarea deben ser cuantificables,
+para que se pueda saber cuándo se terminó cada una de ellas.
+3. Debe permitir identificar el grado de avance del proyecto durante la ejecución.
+4. Conviene que considere el riesgo: a más riesgo, más detalle.
+5. La duración de cada tarea al más bajo nivel tiene relación con los ciclos de revisión
+durante la ejecución para mejorar el control.
+6. Trate de identificar a una persona responsable por tarea.
+7. Debe dar por resultado que el presupuesto y el cronograma sean manejables, ya
+que luego se utilizará la EDT para estimar los tiempos y los costos del proyecto.
+En el caso del desayuno, encontramos que su EDT presenta en el nivel 2 los productos
+a entregar por etapa del proyecto, mientras que en los niveles subsecuentes fi guran las
+tareas necesarias para lograrlos. En un momento dado, y dependiendo del lector del gráfi co y sus conocimientos de cocina, podrían desglosarse a más detalle las actividades de
+cocinar la omelet y preparar la salsa.
+Durante el proceso de defi nición del alcance y creación de la EDT conviene hacerse las
+preguntas siguientes: ¿El proyecto cumple sufi cientemente con los criterios de aceptación? ¿Se justifi ca ante el cliente o destinatario? ¿Cómo? La metodología defi nida, ¿realmente permitirá sacar adelante el proyecto? ¿Por qué? ¿Los conocimientos del equipo de
+trabajo son los necesarios para sacar adelante las tareas? ¿Están claramente defi nidos
+y son medibles los objetivos o criterios de éxito del proyecto? ¿Se han identifi cado qué
+miembros —del equipo de trabajo y del destinatario— nos ayudarán y cuáles nos estorbarán para sacarlo adelante?
+4.1.4 Documentos de los procesos de recolección de requisitos, defi nición del alcance y creación de la EDT
+En el proceso de recolección de requisitos las entradas y salidas principales son:
+Acta del
+proyecto
+Lista de
+involucrados
+Documentos de
+requisitos
+Recolección
+de requisitos
+Matriz de rastreo
+Figura 4.2 Documentos de la recolección de requisitos
+Al fi nal de este capítulo se presenta el documento de requisitos de tres casos de estudio.
+Se sugiere al lector elegir para su lectura y discusión el caso concreto que prefi era: de administración, de ingeniería o de tecnologías de información.

@@ -1,0 +1,68 @@
+29 de junio
+25 600
+30 de junio
+25 600
+1 de julio
+25 600
+2 de julio
+16 500
+3 de julio
+16 500
+4VNBEFTBMEPTEJBSJPT
+
+Por lo tanto, el saldo promedio diario se obtiene al dividir 486 200 entre el número
+de días que hay en el periodo del 4 de junio al 3 de julio, inclusive, que es de 30 días.
+Esto es,
+SPD
+486 200
+16 206.67
+El saldo promedio diario también se puede calcular de la siguiente forma:
+SPD
+(10 000)(4)
+(7000)(7)
+(18 200)(7)
+(32 000)(5)
+(25 600)(3)
+(16 500)(2)
+=
++
++
++
++
++
+SPD
+16 206.67
+Una vez conocido el saldo promedio diario, el interés devengado se calcula mediante la fórmula del interés simple:
+⎠
+⎟⎟
+=
+I
+(16 206.67)
+0.03
+(30)
+$40.52
+■
+⎞
+⎛
+⎝
+⎜⎜
+=
+Ejercicios
+1. El primer día, después del corte, el saldo en la cuenta de ahorro con tarjeta de
+débito de Tomás, es de $2100. El décimo día deposita $4700, y el vigésimo tercer
+día retira $3250. ¿Cuál es el saldo promedio diario si el periodo de corte es de
+31 días?
+2. Suponga que la tarjeta de débito de Saúl corta el día 10 de cada mes. Si en el
+periodo de corte del 11 de noviembre al 10 de diciembre, la suma de saldos dio
+un total de $197 350, calcule el saldo promedio diario y el interés del periodo,
+sabiendo que la tasa de interés es del 5% anual.
+3. Fabiola tiene una cuenta de ahorro con tarjeta de débito y debe mantener un saldo promedio diario de $2000 en la cuenta; en caso contrario, el banco le cobrará
+una comisión. Si en los primeros trece días de su ciclo de corte su saldo fue de
+$935, ¿cuánto debe depositar el décimo cuarto día para mantener el saldo promedio exigido por el banco? El ciclo de corte en cuestión es de 30 días.
+4. Calcule el saldo promedio diario que se tuvo en cierto periodo de 30 días, para
+una cuenta de nómina con tarjeta de débito que pagó $26.23 de intereses, sabiendo que la tasa de interés en ese periodo fue del 3.75% anual.
+5. Calcule el saldo promedio diario que se tuvo durante marzo de una cuenta de
+cheques con tarjeta de débito, si el primero de abril, fecha de corte de la cuenta,
+se le abonó un interés de $36.65 y la tasa de interés que pagó el banco en ese mes
+fue del 2.62% anual.
+Matemáticas financieras

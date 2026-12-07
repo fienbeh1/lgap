@@ -1,0 +1,11 @@
+Capítulo 2 Estadística descriptiva Parte 2
+30. Del siguiente cuadro de calificaciones del primer examen del módulo Historia y Sociedad calcule:
+a) La media, la mediana y la moda.
+b) La varianza y la desviación estándar.
+c) Construya un polígono de frecuencias.
+d) Determine qué sesgo tiene el polígono de frecuencias.
+31. En el cuadro se muestran lo que gastan en transporte diario 20 trabajadores de los Laboratorios Clínicos Olart. Calcule:
+a) La media, la mediana y la moda.
+b) El rango, la varianza y la desviación estándar.
+c) El coeficiente de curtosis y la asimetría.
+d) El nivel de confianza de 95 por ciento.

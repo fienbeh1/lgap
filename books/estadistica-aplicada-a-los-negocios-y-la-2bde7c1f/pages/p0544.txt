@@ -1,0 +1,58 @@
+14.3 Evaluación de una ecuación de regresión múltiple
+Consumo de gas
+Espesor del
+Temperatura
+natural mensual
+aislamiento
+externa
+(pies cúbicos),
+( pulgadas),
+(F),
+Y
+X1
+X2
+30.3
+26.9
+22.1
+Con base en los resultados muestrales, la ecuación de regresión es:
+Yˆ  62.65  1.86X1  0.52X2
+a) ¿Qué cantidad de gas natural esperan consumir por mes los propietarios de las casas si instalan 6 pulgadas de aislamiento y la temperatura exterior es de 40 °F?
+b) ¿Qué efecto tendría instalar 7 pulgadas de aislamiento en lugar de 6 en el consumo mensual
+de gas natural (si la temperatura externa permanece en 40 °F)?
+c) ¿Por qué son negativos los coeficientes de regresión b1 y b2? ¿Es lógico que lo sean?
+14.3 Evaluación de una ecuación
+de regresión múltiple
+Muchas estadísticas y métodos estadísticos se utilizan para evaluar la relación entre una variable dependiente y más de una variable independiente. El primer paso fue expresar la relación
+en términos de una ecuación de regresión múltiple. El siguiente paso sigue los conceptos que
+se presentaron en el capítulo 13, utilizando la información en una tabla ANOVA para evaluar
+con qué nivel de precisión se ajusta la ecuación a los datos.
+La tabla ANOVA
+Como se hizo en el capítulo 13, el análisis estadístico de una ecuación de regresión múltiple
+se resume en una tabla ANOVA. Recordemos que la variación total de una variable dependiente, Y, se divide en dos componentes: 1) regresión, o la variación de Y explicada por todas las
+variables independientes, y 2) el error o residuo, o variación no explicada de Y. Estas dos categorías se identifican en la primera columna de la siguiente tabla ANOVA. La columna con el
+encabezado “gl” se refiere a los grados de libertad asociados con cada categoría. El número
+total de grados de libertad es n  1. El número de grados de libertad en la regresión es igual
+al número de variables independientes existente en la ecuación de regresión múltiple.
+Denominamos k a los grados de libertad de la regresión. El número de grados de libertad asociados con el término error es igual al total de grados de libertad menos los grados de libertad de la regresión. En una regresión múltiple, los grados de libertad son n  (k  1).
+OA2 Elaborar, interpretar y
+aplicar una tabla ANOVA.
+Fuente
+gl
+SS
+MS
+F
+Regresión
+k
+SSR
+MSR  SSRk
+MSRMSE
+Residuo o error
+n  (k  1)
+SSE
+MSE  SSE[n  (k  1)]
+Total
+n  1
+SS total
+El término “SS”, localizado a la mitad de la tabla ANOVA, se refiere a la suma de los cuadrados. Observe que existe una suma de cuadrados en cada fuente de variación. La columna
+de la suma de los cuadrados muestra la cantidad de variación atribuible a cada fuente. La
+variación total de la variable independiente, Y, está resumido en SS total. Debe notar que este

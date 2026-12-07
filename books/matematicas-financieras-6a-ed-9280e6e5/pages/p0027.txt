@@ -1,0 +1,58 @@
+Cuando se realiza un cálculo en notación ordinaria que produce un resultado con
+demasiados dígitos para la capacidad de la pantalla, la calculadora cambia automáticamente a notación científica. Por ejemplo, al multiplicar (68 300 000) (15 000 000) el
+resultado mostrado es:
+1.0245 15 o 1.0245 E 15 o 1.0245  1015
+Ejemplo 1.16
+(435 000 000)(0.000 745)
+Resuelva
+2 480 000 000 000
+Solución
+Se escriben los números en notación científica:
+−
+(4.35
+10 )(7.45
+)
+2.48
+×
+×
+×
+La expresión anterior puede resolverse utilizando las leyes de los exponentes o
+empleando una calculadora:
+Solución 1
+Utilizando las leyes de los exponentes.
+−
+(4.35
+10 )(7.45
+)
+2.48
+
+(4.35)(7.45)
+2.48
+(10) (10)
+×
+×
+×
+ 13.06754032 3 10−8 5 1.306754032 3 10−7
+
+(10)
+Solución 2
+Se introducen los números expresados en notación científica en el orden en que
+está escrita la expresión.
+Forma directa, utilizando una calculadora.
+4.35
+7.45
+2.48
+1.306754032  107
+■
+Uso de la calculadora financiera HP 17bII
+1BSBJOUSPEVDJSVOOÙNFSPFOOPUBDJÓODJFOUÎàDBTFVUJMJ[BMBUFDMB&
+MBDVBMFTUÃ
+como segunda función de la tecla de cambio de signo. Por ejemplo, para introducir el
+número 4.56  107 se emplea la siguiente secuencia de tecleo:
+4.56
+&MSFTVMUBEPRVFTFNVFTUSBFOQBOUBMMBFT
+4.56
+Si se desea introducir el número 3.47  104, la secuencia de tecleo sería la
+siguiente:
+3.47
+Matemáticas financieras

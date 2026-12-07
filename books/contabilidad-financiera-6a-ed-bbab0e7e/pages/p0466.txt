@@ -1,0 +1,38 @@
+Elaboración del estado de fl ujos de efectivo
+El proceso anterior se esquematiza de la siguiente forma:
+Operación
+Utilidad antes de impuestos a la utilidad
+Ajustes por:
+Partidas relacionadas con actividades de inversión:
++ Gastos por depreciación
++ Amortizaciones
++ Reservas de gastos que no afectan el fl ujo de efectivo
++/– Ganancia o pérdida en venta de activos
+– Intereses cobrados
+– Dividendos cobrados
+Partidas relacionadas con actividades de fi nanciamiento:
++ Gasto por intereses
+= Suma
++ Disminución de cuentas por cobrar
+– Incremento de cuentas por cobrar
++ Disminución de inventarios
+– Incremento de inventarios
++ Incremento de proveedores
+– Disminución de proveedores
++ Incremento de otros pasivos a corto plazo (excepto préstamos bancarios, intereses por pagar, dividendos por pagar)
+– Disminución de otros pasivos a corto plazo (excepto préstamos bancarios, intereses por pagar, dividendos por pagar)
+= Flujos netos de efectivo de actividades de operación
+Es importante analizar los incrementos o las disminuciones de cada una de las demás partidas
+comprendidas en el balance general para determinar el fl ujo de efectivo proveniente o destinado a las
+actividades de fi nanciamiento y de inversión, tomando en cuenta que los movimientos contables que
+solo representen traspasos y no impliquen movimiento de fondos deben compensarse para efectos de
+la preparación de este estado. Algunos ejemplos de estos movimientos contables que no representen
+fl ujo de efectivo son la capitalización de utilidades y el traspaso de pasivos a largo y corto plazos. Esta
+explicación se ejemplifi ca de la siguiente forma:
+Inversión
+– Adquisiciones de activo no circulante
++ Venta de activo no circulante
++ Dividendos cobrados
++ Intereses cobrados
+– Negocio adquirido
+= Flujos netos de efectivo de actividades de inversión

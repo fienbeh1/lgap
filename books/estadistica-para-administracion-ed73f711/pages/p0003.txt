@@ -1,0 +1,48 @@
+Contenido
+C
+Capítulo 1
+Estadística descriptiva (Parte 1)
+Introducción..
+¿Qué es la estadística?..
+Estadística descriptiva..
+Estadística inferencial.
+En dónde se utiliza la estadística .
+Abusos de la estadística .
+Por qué se estudia estadística.
+¿Cómo aplicar estas técnicas en una investigación?.
+Variables.
+Escalas de medición.
+Escala nominal
+Escala ordinal ..
+Escala de intervalo.
+Escala de razón.
+Presentación y descripción de datos .
+Tabulación manual .
+Proceso electrónico de datos
+Elementos para elaborar cuadros estadísticos ..
+Cuadros estadísticos en Excel..
+Porcentajes, proporciones, razones, coeficientes e incrementos .
+Porcentajes...
+Cálculo de porcentajes en cuadros estadísticos
+Proporciones.
+Razones .
+Coeficientes.
+Incrementos ..
+Distribución de frecuencias
+Distribución de frecuencias para variables cuantitativas
+Distribución de frecuencias para variables cuantitativas continuas
+Distribución de frecuencias para variables cuantitativas discretas..
+Distribución de frecuencias para variables cualitativas
+Gráficas...
+Histogramas de frecuencias...
+Gráfica de columnas .
+Construcción de histogramas en Excel .
+Polígono de frecuencias .
+Construcción de los polígonos de frecuencias en Excel..
+Ojivas...
+Construcción de ojivas en Excel..
+Otras representaciones gráficas ..
+Gráficas de barras (columnas) simples para datos cualitativos..
+Gráfica de barra o columna simple
+Gráfica de columnas apiladas (barras apiladas)
+Gráfica de sectores.

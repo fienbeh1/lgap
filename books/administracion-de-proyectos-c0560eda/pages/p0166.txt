@@ -1,0 +1,40 @@
+142 Administración de proyectos
+Aplicación del paso 2 a cada actividad
+Inicio
+Al no tener predecesora, ES = 0.
+EF = ES + Dur = 0 + 0 = 0 en cantidad de días, lo que corresponde en fechas a ES = 29/01/09
+y EF = 29/01/09.
+Actividad A
+ES = 0, o sea, la EF del inicio, ya que es la única que la precede.
+EF = ES + Dur = 0 + 3 = 3.
+Llevando la cantidad de días anteriormente calculadas a fecha, obtenemos ES =
+29/01/09 y EF = 02/02/09. Se requiere trabajar todo el día 29, el 30 y el 2 de febrero.
+Actividad B
+ES = 0, o sea, la EF del inicio, ya que es la única que la precede.
+EF = ES + Dur = 0 + 2 = 2.
+Llevando la cantidad de días anteriormente calculada a fecha, obtenemos ES = 29/01/09
+y EF = 30/01/09. Se requiere trabajar todo el día 29 y el 30 de enero.
+Actividad C
+ES = 2, o sea, la EF de la actividad B, ya que es la única que la precede. Sin embargo, en
+términos de fecha, ES = 02/02/09, ya que no habría más horas laborables el día en que
+la actividad B culmina y los días 31/01 y 01/02 no son laborables.
+EF = ES + Dur = 2 + 2 = 4.
+Llevando EF a fecha obtenemos EF = 03/02/09, ya que la actividad se desarrollaría
+todo el día 02/01 y todo el día 03/01.
+Actividad D
+ES = 4, o sea, la EF de la actividad C, ya que es la única que la precede. ES = 04/02/09 en
+términos de fecha.
+EF = ES + Dur = 4 + 1 = 5.
+Llevando EF a fecha obtenemos EF = 04/02/09, ya que inicia en esa misma fecha y
+requiere sólo un día.
+Actividad E
+Al tener dos predecesoras (las actividades A y D), hay que tomar el máximo de las EF de
+las mismas (3 y 5 respectivamente). Por tanto, la ES de esta actividad es 5 y en fecha es el
+04/02. Al llevarlo a fecha obtenemos ES = 05/02.
+EF = ES + Dur = 5 + 2 = 7.
+Llevando EF a fecha obtenemos EF = 06/02/09, ya que dura dos días, implicando trabajar todo el día 5 y todo el día 6 de enero.
+Fin
+ES = 7, o sea, la EF de la actividad E, ya que es la única que la precede.
+EF = ES + Dur = 7 + 0 = 7.
+Llevando la cantidad de días anteriormente calculadas a fecha obtenemos ES = 06/02/09
+y EF = 06/02/09.

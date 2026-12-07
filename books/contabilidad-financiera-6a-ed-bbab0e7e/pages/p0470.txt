@@ -1,0 +1,118 @@
+Ilustración de la elaboración del estado de fl ujos de efectivo
+(continuación)
+Edifi cio
+300 000
+300 000
+Depreciación acumulada edifi cio
+(17 500)
+(17 500)
+Equipo
+550 000
+550 000
+Depreciación acumulada equipo
+(50 000)
+(50 000)
+Total de activo fi jo
+1 022 500
+1 050 000
+Total activos
+$1 202 425
+$1 199 000
+Pasivos
+Pasivo a corto plazo
+Proveedores
+55 820
+24 000
+31 820
+Acreedores diversos
+479 530
+125 000
+(45 470)
+Total de pasivo a corto plazo
+$135 350
+$149 000
+Pasivo a largo plazo
+Obligaciones
+350 000
+350 000
+Préstamo bancario
+250 000
+200 000
+50 000
+Total de pasivo a largo plazo
+600 000
+550 000
+Total pasivos
+$735 350
+$699 000
+Capital contable
+Capital social
+500 000
+500 000
+Utilidades retenidas
+(32 925)
+(32 925)
+Total de capital contable
+(67 075)
+$500 000
+Total pasivo y capital
+$1 202 425
+$1 199 000
+Figura 14.5 Balance general de la Compañía Saturnix, S.A., al cierre de 2014.
+Paso 3: Analizar cada uno de los incrementos y decrementos de las partidas del balance general.
+A partir de la tabla de la fi gura 14.3 se puede determinar el efecto en el estado de fl ujos de efectivo
+de cada una de las cuentas. El análisis de variaciones se presenta en la fi gura 14.6.
+Cuenta
+Variación
+Efecto sobre el
+fl ujo
+Clasifi cación
+Clientes
+$42 950
+–
+Operación
+Inventarios
+(20 075)
++
+Operación
+Terrenos
+40 000
++
+Inversión
+Edifi cio
+NA
+Inversión
+Depreciación acumulada edifi cio
+(17 500)
++
+Virtual/Inversión
+Equipo
+NA
+Inversión
+Depreciación acumulada equipo
+(50 000)
++
+Virtual/Inversión
+Proveedores
+31 820
++
+Operación
+Acreedores diversos
+(45 470)
+–
+Operación
+Obligaciones
+NA
+Financiamiento
+Préstamos bancarios
+50 000
++
+Financiamiento
+Capital social
+NA
+Financiamiento
+Utilidades retenidas
+(32 925)
+–
+Operación
+Figura 14.6 Análisis de variaciones.

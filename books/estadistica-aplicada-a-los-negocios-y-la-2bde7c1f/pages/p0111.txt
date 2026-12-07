@@ -1,0 +1,47 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Ejemplo
+La media aritmética de la suma quincenal que aportan los empleados de Dupree Saint al plan
+de reparto de utilidades de la compañía es de $51.54 y la desviación estándar, de $7.51. ¿Por
+lo menos qué porcentaje de las aportaciones se encuentra en más 3.5 desviaciones estándares y menos 3.5 desviaciones de la media?
+Solución
+Alrededor de 92%, que se determina de la siguiente manera:
+1  1
+k2  1 
+(3.5)2  1 
+12.25  0.92
+La regla empírica
+El teorema de Chebyshev se relaciona con cualquier conjunto de valores; es decir, que la distribución de valores puede tener cierta forma. Sin embargo, en cualquier distribución simétrica con forma de campana, como muestra la gráfica 3-7, es posible ser más precisos en la
+explicación de la dispersión en torno a la media. Estas relaciones que implican la desviación
+estándar y la media se encuentran descritas en la regla empírica, a veces denominada regla
+normal.
+La regla empírica sólo se aplica a distribuciones simétricas
+con forma de campana.
+REGLA EMPÍRICA En cualquier distribución de frecuencias simétrica con forma de campana,
+aproximadamente 68% de las observaciones se encontrarán entre más y menos una
+desviación estándar de la media; cerca de 95% de las observaciones se encontrarán entre
+más y menos dos desviaciones estándares de la media y, de hecho todas (99.7%),
+estarán entre más y menos tres desviaciones estándares de la media.
+(continuación de p. 85)
+Estas relaciones se representan en la gráfica 3-7 en el caso de una distribución con forma de
+campana con una media de 100 y una desviación estándar de 10.
+incrementar el tamaño
+promedio de los grupos
+cuando se calcula de esta
+manera. Una universidad
+podría reducir su tamaño
+promedio de grupo si
+reduce el número de
+estudiantes en cada
+grupo. Esto significa eliminar las cátedras en las
+que hay muchos estudiantes de primer grado.
+68%
+95%
+99.7%
+GRÁFICA 3-7 Curva simétrica con forma de campana que muestra las relaciones entre la
+desviación estándar y las observaciones
+Se ha observado que si una distribución es simétrica y tiene forma de campana, todas las
+observaciones se encuentran entre la media más y menos tres desviaciones estándares. Por
+consiguiente, si
+y s  10, todas las observaciones se encuentran entre 100  3(10) y
+100  3(10), o 70 y 130. Por lo tanto, el rango es de 60, que se calcula restando 130  70.
+X  100

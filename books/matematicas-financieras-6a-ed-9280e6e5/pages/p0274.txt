@@ -1,0 +1,67 @@
+A fin de mantener el poder de compra de su dinero, el señor Rizo debería cobrar a
+su hijo una tasa de interés igual a la tasa de inflación del período. Esto es, la cantidad
+que debería recibir el señor Rizo sería:
+=
++
+=
+F
+100 000(1
+0.0996)
+$109 960
+■
+Ejemplo 6.51
+La inflación en el 2013 fue del 3.97%. Suponiendo que esta tasa de inflación se mantiene constante durante 5 años, ¿qué porcentaje del poder adquisitivo se pierde en ese
+tiempo?
+Solución
+Para calcular la pérdida de poder adquisitivo es necesario calcular, en primer lugar,
+en pesos constantes de una cantidad cualquiera, digamos $100, que se tendrá dentro
+de 5 años:
+=
++
+=
+VR
+(1
+0.0397)
+$82.3114
+El resultado significa que $82.3114 de hoy tienen el mismo poder adquisitivo que
+$100 dentro de 5 años. Por lo tanto, la pérdida, en pesos, será de $100  $82.3114 
+$17.6886, lo cual representa el:
+17.6886
+0.176886
+17.6886% de pérdida en el poder adquisitivo.
+■
+Ejemplo 6.52
+Utilizando la tasa de inflación del ejemplo anterior y suponiendo que ésta se mantiene
+constante, ¿en cuánto tiempo se reduce a la mitad el poder adquisitivo del dinero?
+Solución
+⎠
+⎟⎟
+x
+pesos hoy tendrán el mismo
+⎞
+⎛
+⎝
+⎜⎜
+Reducir el poder adquisitivo a la mitad significa que
+poder de compra que x pesos dentro de n años, entonces, por la ecuación (6.13),
+Entonces,
+Es decir,
+=
++
+x
+x
+(1
+0.0397)n
+x
+x
+(1.0397)
+n
+n(log 1.0397)
+log 2
+n
+log 2
+log 1.0397
+17.8040 años
+n  17 años y 10 meses, aproximadamente
+■
+Interés compuesto e inflación

@@ -1,0 +1,50 @@
+10.6 Pruebas de la media de una población: se conoce la desviación estándar poblacional
+aparece en la hipótesis alternativa. En este caso, las hipótesis nula y alternativa se escriben
+H0:  
+ 60 000 y H1:   60 000.
+Una manera para determinar la ubicación de la región de rechazo consiste en mirar en la
+dirección en la que señala el signo de desigualdad en la hipótesis alternativa ( o 
+). En este
+problema, señala a la izquierda, y, por consiguiente, la región de rechazo se localiza en la cola
+izquierda.
+La prueba es de una cola si
+H1 afirma que  
+ o  .
+En resumen, una prueba es de una cola cuando la hipótesis alternativa, H1, indica una
+dirección, como:
+Si H1 indica una dirección, la
+prueba es de una cola.
+H0: el ingreso medio anual de las corredoras de bolsa es menor o igual a $65 000.
+H1: el ingreso medio anual de las corredoras de bolsa es mayor a $65 000 anuales.
+Si no se especifica dirección alguna en la hipótesis alternativa, utilice una prueba de dos colas.
+Si cambia el problema anterior con fines de ilustración, puede decir lo siguiente:
+H0: el ingreso medio anual de las corredoras de bolsa es de $65 000 anuales.
+H1: el ingreso medio anual de las corredoras de bolsa no es igual a $65 000 anuales.
+Si se rechaza la hipótesis nula y se acepta H1 en el caso de las dos colas, el ingreso medio
+puede ser significativamente mayor o inferior a $65 000 anuales. Para dar cabida a estas dos
+posibilidades, el área de 5% de rechazo se divide con equidad en las dos colas de la distribución muestral (2.5% cada una). La gráfica 10-3 presenta las dos áreas y los valores críticos.
+Observe que el área total en la distribución normal es de 1.0000, que se calcula por medio de
+0.9500  0.0250  0.0250.
+Región
+de rechazo
+Región
+de rechazo
+No se rechaza H0
+.025
+.025
+.95
+Escala de z
+–1.96
+1.96
+Valor crítico
+Valor crítico
+GRÁFICA 10-3 Regiones de aceptación y rechazo de una prueba de dos colas con un nivel
+de significancia de 0.05
+10.6 Pruebas de la media de una población:
+se conoce la desviación
+estándar poblacional
+Prueba de dos colas
+Un ejemplo mostrará los detalles del procedimiento para probar una hipótesis en cinco pasos.
+También se desea usar una prueba de dos colas. Es decir, no interesa si los resultados de la
+muestra son más grandes o más pequeños que la media poblacional propuesta. Lo que interesa es si ésta es diferente del valor propuesto para la media poblacional. Como en el capítulo anterior, conviene iniciar con un caso del cual se cuente con un historial de datos sobre la
+población y, de hecho, se conozca la desviación estándar.

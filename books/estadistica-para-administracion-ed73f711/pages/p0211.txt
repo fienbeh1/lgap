@@ -1,0 +1,80 @@
+Variable aleatoria
+Como la variable aleatoria comprende valores numéricos enteros entre 120 y 130 contribuyentes, entonces esta es una VA discreta.
+Una compañía que vende computadoras ha registrado sus ventas los últimos 90 días de operación
+en un cuadro estadístico (cuadro 4.2).
+EJEMPLO 2
+C
+Cuadro 4.2
+Número de computadoras vendidas por día
+Número de días con esa venta
+Como la variable aleatoria comprende valores numéricos enteros entre 7 y 10 computadoras vendidas por día, entonces esta es una VA discreta.
+Una variable aleatoria continua es aquella que toma cualquier valor numérico producto de una
+medición, el cual está referido a un rango o intervalo de valores, es decir, es aquella variable que
+puede tomar un valor entero, un entero y una fracción, o bien una fracción de una unidad.
+Considérese el gasto en fotocopias y libros en un trimestre de un grupo de 35 alumnos de una
+universidad (cuadro 4.3).
+EJEMPLO 3
+C
+Cuadro 4.3
+1150.25
+1 352.67
+983.45
+1 365.11
+942.71
+1 577.77
+872.37
+1 126.57
+1 184.17
+1 046.35
+1 110.5
+1 050.86
+851.6
+1459.56
+1 252.01
+373.91
+1 047.4
+1 064.46
+1 018.23
+996.92
+941.96
+767.37
+1 598.57
+1 598.66
+1 343.29
+1 617.73
+1 300.76
+1013.27
+1 402.59
+1 069.32
+1 108.94
+1 326.19
+1 074.86
+975.86
+Como puede observarse, esta variable, que es producto de una medición, toma valores de gasto
+desde $330.00 hasta $1617.73, es decir, cualquier valor dentro de este intervalo, por lo que esta
+constituye una VA continua.
+Se realiza la medición de la estatura (m) de 20 empleados de una compañía farmacéutica. Los
+resultados de estas mediciones se muestran en el cuadro 4.4.
+EJEMPLO 4
+C
+Cuadro 4.4
+1.62
+1.66
+1.55
+1.75
+1.74
+1.65
+1.67
+1.54
+1.72
+1.61
+1.55
+1.73
+1.66
+1.71
+1.69
+1.73
+1.57
+1.58
+1.62
+1.70

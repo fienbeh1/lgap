@@ -1,0 +1,37 @@
+Unidad VI Áreas funcionales de la empresa
+to y, por supuesto, las necesidades de la empresa. A partir del análisis
+anterior se evalúan varios proveedores para elegir al más idóneo. Al
+recibir el producto es recomendable revisar que reúna las especificaciones, sacar copia de todos los manuales y respaldos y capacitar al
+responsable de la capacitación y a los futuros usuarios.
+Evaluación y mantenimiento de los sistemas
+El proceso de diseño e implementación de un sistema tiene las siguientes etapas:
+• Análisis de las necesidades.
+• Diseño del sistema.
+• Desarrollo.
+• Implementación y mantenimiento.
+Como las empresas cambian, es necesario evaluar y mantener el sistema, monitorear los resultados, diagnosticar fallas y establecer mediadas correctivas para garantizar que el sistema satisfaga las necesidades
+de los usuarios.
+Lo mismo sucede con el hardware y el equipo, a los cuales hay
+que proporcionar un mantenimiento continuo y actualizarlos de
+acuerdo con las necesidades de la organización.
+Procedimientos para seleccionar tecnologías
+de información en una pequeña empresa
+Conforme crecen las organizaciones, también crece el número de
+funciones que se automatizan y consecuentemente los sistemas 
+de información. Para el caso de la micro y pequeña empresa debe 
+tenerse especial cuidado para elegir las tecnologías de información
+más adecuadas a sus necesidades, ya que con frecuencia en las microempresas se subutiliza la computadora. Existen diversos tipos de
+sistemas de información:
+• Sistemas para administración y automatización de oficinas.
+Ejemplo: hojas de cálculo, cartas y archivos, entre otros.
+• Sistemas para procesar transacciones. Se automatizan los procesos y procedimientos de las áreas funcionales. Por ejemplo,
+cuando se realiza una venta es necesario elaborar una factura,
+registrar la salida del almacén y registrar el ingreso al banco por
+concepto del pago del cliente.
+• Sistemas de apoyo a las decisiones. Incluyen todos los datos y
+reportes estadísticos internos y externos de la organización.
+Realiza cálculos complejos.
+• Sistemas de información para la administración. Diseñados para
+directivos, ejecutivos y mandos medios. Resumen grandes cantidades de datos e información. Un ejemplo son los reportes y
+la contabilidad, entre otros.
+• Sistemas expertos. Automatiza el sistema para la toma de decisiones a partir de la base de datos detallada conocida como

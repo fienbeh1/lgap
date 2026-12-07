@@ -1,0 +1,94 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+En cierto sentido, los datos están en un nivel ordinal debido a que los bebedores de café le
+dan a su bebida preferida un rango más alto, mientras que el otro tipo de café queda en un
+rango más bajo. Aquí, una vez más, si la población de consumidores de café no tiene una preferencia, se debe esperar que la mitad de la muestra de consumidores prefiera café descafeinado, y la otra mitad, normal.
+Un ejemplo ayudará a mostrar mejor la aplicación de la prueba de los signos. A continuación se presenta un experimento de “antes/después”.
+Ejemplo
+El director de sistemas de información de Samuelson Chemicals recomendó implementar un
+programa de capacitación para gerentes en la planta. El objetivo es aumentar los conocimientos de computación en los departamentos de nómina, contabilidad y producción.
+Se seleccionó de forma aleatoria una muestra de 15 gerentes de los tres departamentos.
+Un panel de expertos clasificó a cada uno de acuerdo con sus conocimientos en computación.
+Se calificaron como sobresalientes, excelentes, buenos, regulares o deficientes. (Consulte la
+tabla 18-1.) Después del programa de capacitación de tres meses, el mismo panel de expertos en sistemas de información calificó a cada gerente una vez más. Las dos calificaciones
+(antes y después) aparecen con el signo de la diferencia. Un signo “” indica una mejora, y un
+signo “”, que la competencia del gerente con las bases de datos declinó después del programa de capacitación.
+TABLA 18-1 Nivel de competencia antes y después del programa de capacitación
+Nombre
+Antes
+Después
+Signo de la diferencia
+T.J. Bowers
+Buena
+Extraordinaria
+
+Sue Jenkins
+Regular
+Excelente
+
+James Brown
+Excelente
+Buena
+
+Tad Jackson
+Deficiente
+Buena
+
+Andy Love
+Excelente
+Excelente
+Sarah Truett
+Buena
+Extraordinaria
+
+Antonia Aillo
+Deficiente
+Regular
+
+Jean Unger
+Excelente
+Extraordinaria
+
+Coy Farmer
+Buena
+Deficiente
+
+Troy Archer
+Deficiente
+Buena
+
+V.A. Jones
+Buena
+Extraordinaria
+
+Juan Guillen
+Regular
+Excelente
+
+Candy Fry
+Buena
+Regular
+
+Arthur Seiple
+Buena
+Extraordinaria
+
+Sandy Gumpp
+Deficiente
+Buena
+
+Eliminado
+del
+análisis
+Lo que interesa saber es si el programa de capacitación en la planta aumentó la eficacia
+de los gerentes en el uso de la base de datos de la compañía. Es decir, ¿los gerentes son más
+competentes después del programa de capacitación que antes?
+Solución
+Utilice el procedimiento de prueba de hipótesis de cinco pasos.
+Paso 1: Formule las hipótesis nula y alternativa.
+H0:   .50
+No hay aumento del conocimiento en el uso de las bases
+de datos como resultado del programa de capacitación en la
+planta.
+H1:   .50
+Existe un aumento del conocimiento en el uso de las bases de
+datos de los gerente después del programa de capacitación.

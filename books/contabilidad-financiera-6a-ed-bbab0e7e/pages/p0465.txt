@@ -1,0 +1,42 @@
+Capítulo 14 Estado de fl ujos de efectivo
+Incremento o decremento neto en el efectivo
+El incremento o decremento de efectivo es la cantidad resultante de la suma algebraica de las tres secciones anteriores. Toda esta información se estructura de la siguiente manera:
+Determinación del fl ujo neto de efectivo
+Flujo de efectivo de actividades de operación
++/– Flujo de efectivo de actividades de inversión
++/– Flujo de efectivo de actividades de fi nanciamiento
+= Incremento o disminución neta en efectivo
+Elaboración del estado de fl ujos de efectivo
+Bases de preparación del estado de fl ujos de efectivo
+Método directo
+De acuerdo con la NIC núm. 7 , en el método directo , la información acerca de las principales categorías
+de cobro o pagos, en términos brutos, puede ser obtenida utilizando los registros contables de la entidad,
+lo que fundamentalmente es la cuenta de mayor de bancos . Otra forma de elaborar el estado de fl ujos
+de efectivo por este método, sería ajustando las ventas y el costo de las ventas, así como otras partidas
+en el estado de resultados por:
+a) Los cambios habidos durante el periodo en los inventarios y en las partidas por cobrar y por pagar
+derivadas de las actividades de operación.
+b) Otras partidas sin refl ejo en el efectivo; y
+c) Otras partidas cuyos efectos monetarios se consideran fl ujos de efectivo de inversión o fi nanciamiento.
+En alguno de los problemas al fi nal de este capítulo se proporcionará información detallada de la
+cuenta de mayor de bancos a fi n de que se pueda elaborar el estado de fl ujo de efectivo por el método
+directo , debiendo cuidar la correcta clasifi cación de las entradas y salidas de efectivo en las categorías
+de operación, inversión y fi nanciamiento.
+Método indirecto
+La base para preparar el estado de fl ujos de efectivo está constituida por:
+• Dividendos pagados, excepto los dividendos en acciones.
+• Préstamos recibidos y su liquidación.
+• Emisión de instrumentos de deuda como las obligaciones.
+• Pagos de intereses.
+• Dos estados de situación fi nanciera (es decir, un balance general comparativo) referidos al inicio
+y al fi n del periodo al que corresponde el estado de fl ujos de efectivo.
+• Un estado de resultados correspondiente al mismo periodo.
+• Información adicional en relación con las operaciones y acontecimientos registrados en el ejercicio
+(notas).
+El proceso de preparación consiste fundamentalmente en analizar las variaciones resultantes del
+balance general comparativo para identifi car los incrementos y decrementos en cada partida, lo cual
+culmina con el incremento o decremento neto del efectivo. Para realizar este análisis es importante
+identifi car el fl ujo de efectivo generado por o destinado a la operación, que consiste esencialmente en
+traducir la utilidad neta refl ejada en el estado de resultados a fl ujo de efectivo, separando las partidas
+incluidas en dicho resultado que no implicaron recepción o desembolso de efectivo (partidas virtuales),
+por ejemplo, el gasto por depreciación y las amortizaciones.

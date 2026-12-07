@@ -1,0 +1,59 @@
+Pruebas con dos muestras
+Método viejo (minutos)
+Método nuevo (minutos)
+Solución
+Calcular los estadísticos descriptivos de cada muestra (en Excel ):
+Método anterior: X 1 5 34.8, S1 5 4.779 y n1 5 10
+Método nuevo: X 2 5 31.5, S2 5 4.062 y n2 5 10
+Paso 1: m1 media del método anterior
+m2 media del método nuevo
+H0 : m1 # m2, no hay diferencia entre los métodos de capacitación. El tiempo de armado del motor es el mismo (m1 2 m2 5 0).
+H1 : m1 . m2 , el método nuevo de capacitación reduce el tiempo de armado del motor
+(m1 5 m2 . 0).
+Prueba de hipótesis para la diferencia entre dos medias de un extremo, unilateral o de una cola.
+Paso 2: a 5 0.05, para la muestra 1: X 1 5 34.8, S1 5 4.779 y n1 5 10; para la muestra 2:
+X 2 5 31.5, S2 5 4.062 y n2 5 10.
+Paso 3: El valor del estadístico de prueba es:
+(
+)
+(
+)
+2 m 2m
+X
+X
+t
+s
+X
+X
+donde:
+sc
+(10
+1)(4.779)
+(10
+1)(4.062)
+4.435
+s
+S
+n
+n
+X
+X
+c
+es decir,
+s
+4.435
+1.983
+X
+X
+y t es:
+(
+)
+( )
+34.8
+31.5
+1.983
+1.664
+t
+Paso 4: Establecer la regla de decisión. Se debe buscar el valor en las tablas de la distribución
+t para pruebas de un extremo:
+t(0.05,18) 5 1.7341

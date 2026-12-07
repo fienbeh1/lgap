@@ -1,0 +1,32 @@
+10.8 Prueba de la media poblacional: desviación estándar de la población desconocida
+En el caso de una muestra aleatoria de 12 observaciones seleccionada de una población normal,
+la media muestral fue de 407, y la desviación estándar de la muestra, de 6. Utilice el nivel de significancia 0.01:
+a) Formule la regla de decisión.
+b) Calcule el valor del estadístico de prueba.
+c) ¿Cuál es su decisión respecto de la hipótesis nula?
+11. El gerente de ventas del distrito de las Montañas Rocallosas de Rath Publishing, Inc., editorial de
+textos universitarios, afirma que los representantes de ventas realizan en promedio 40 llamadas
+de ventas a la semana a profesores. Varios representantes señalan que el cálculo es muy bajo. Una
+muestra aleatoria de 28 representantes de ventas revela que la cantidad media de llamadas que
+se realizó la semana pasada fue de 42. La desviación estándar de la muestra es de 2.1 llamadas.
+Con el nivel de significancia de 0.05, ¿puede concluir que la cantidad media de llamadas semanales por vendedor es de más de 40?
+12. La administración de White Industries analiza una nueva técnica para armar un carro de golf; la
+técnica actual requiere 42.3 minutos de trabajo en promedio. El tiempo medio de montaje de una
+muestra aleatoria de 24 carros, con la nueva técnica, fue de 40.6 minutos, y la desviación estándar, de 2.7 minutos. Con un nivel de significancia de 0.10, ¿puede concluir que el tiempo de montaje con la nueva técnica es más breve?
+13. El ingreso promedio por persona en Estados Unidos es de $40 000, y la distribución de ingresos
+sigue una distribución normal. Una muestra aleatoria de 10 residentes de Wilmington, Delaware,
+presentó una media de $50 000, con una desviación estándar de $10 000. A un nivel de significancia de 0.05, ¿existe suficiente evidencia para concluir que los residentes de Wilmington, Delaware,
+ganan más que el promedio nacional?
+14. En la actualidad, la mayoría de quienes viajan por avión compra sus boletos por internet. De esta
+forma, los pasajeros evitan la preocupación de cuidar un boleto de papel, además de que las aerolíneas ahorran. No obstante, en fechas recientes, las aerolíneas han recibido quejas relacionadas
+con los boletos, en particular cuando se requiere hacer un enlace para cambiar de línea. Para analizar el problema, una agencia de investigación independiente tomó una muestra aleatoria de 20
+aeropuertos y recogió información relacionada con la cantidad de quejas que hubo sobre los boletos durante marzo. A continuación se presenta la información.
+Con un nivel de significancia de 0.05, ¿la agencia de investigación puede concluir que la cantidad
+media de quejas por aeropuerto es menor de 15 al mes?
+a) ¿Qué suposición se requiere antes de llevar a cabo una prueba de hipótesis?
+b) Ilustre la cantidad de quejas por aeropuerto en una distribución de frecuencias o en un diagrama de dispersión. ¿Es razonable concluir que la población se rige por una distribución normal?
+c) Realice una prueba de hipótesis e interprete los resultados.
+Solución con software
+El sistema de software de estadística Minitab, que se utilizó en los capítulos precedentes y en
+la sección anterior, proporciona una forma eficaz de llevar a cabo una prueba de hipótesis de
+una cola para la media de la población. Los pasos para generar la siguiente captura de pantalla aparecen en la sección de Comandos de software, al final del capítulo.

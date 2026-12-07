@@ -1,0 +1,61 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+A. Puede haber cualquier número de variables independientes.
+B. Se emplea el criterio de mínimos cuadrados para desarrollar la ecuación de regresión.
+C. Es necesario un paquete de software estadístico para realizar los cálculos.
+II. Una tabla ANOVA resume el análisis de regresión múltiple.
+A. Reporta la cantidad total de la variación de la variable independiente y divide esta variación entre
+las que se explican mediante el grupo de variables independientes y las que no.
+B. Reporta los grados de libertad asociados con las variables independientes, el error de la variación y la variación total.
+III. Hay dos medidas de la eficacia de la ecuación de regresión.
+A. El error estándar de estimación múltiple es similar a la desviación estándar.
+1. Se mide en las mismas unidades que la variable dependiente.
+2. Se basa en desviaciones cuadráticas de la ecuación de regresión.
+3. Varía de 0 a más infinito.
+4. Se calcula a partir de la siguiente ecuación.
+sY.123...k  B
+©(Y  Yˆ )2
+(14-2)
+n  (k  1)
+B. El coeficiente de determinación múltiple reporta el porcentaje de la variación de la variable
+dependiente que explica el conjunto de variables independientes.
+1. Puede variar de 0 a 1.
+2. También se basa en desviaciones cuadráticas de la ecuación de regresión.
+3. Se determina mediante la siguiente ecuación.
+R2 
+SSR
+SS total
+(14-3)
+4. Cuando el número de variables independientes es grande, se ajusta el coeficiente de determinación de los grados de libertad como sigue.
+SSE
+n  (k  1)
+R2
+adj  1 
+(14-4)
+SS total
+n  1
+IV. Se utiliza una prueba global para investigar si alguna de las variables independientes tiene coeficientes de regresión significativos.
+A. La hipótesis nula es: todos los coeficientes de regresión son cero.
+B. La hipótesis alternativa es: al menos un coeficiente de regresión no es cero.
+C. El estadístico de prueba es la distribución F con k (el número de variables independientes), grados de libertad en el numerador y n  (k  1), grados de libertad en el denominador, donde n
+es el tamaño muestral.
+D. La fórmula para calcular el valor del estadístico de prueba de la prueba global es:
+F 
+SSRk
+SSE[n  (k  1)]
+(14-5)
+V. La prueba de las variables individuales determina cuáles de ellas tienen coeficientes de regresión
+distintos de cero.
+A. En general, las variables con coeficientes de regresión cero se omiten del análisis.
+B. El estadístico de prueba es la distribución t con n – (k  1) grados de libertad.
+C. La fórmula para calcular el valor del estadístico de prueba de la prueba individual es:
+t  bi  0
+(14-6)
+sbi
+VI. Hay cinco suposiciones para emplear el análisis de regresión.
+A. La relación entre la variable dependiente y el conjunto de variables independientes debe ser lineal.
+1. Para verificar esta suposición se elabora un diagrama de dispersión, y se trazan los residuos
+en el eje vertical y los valores ajustados en el eje horizontal.
+2. Si las gráficas parecen aleatorias, se concluye que la relación es lineal.
+B. La variación es la misma tanto para valores grandes como pequeños de
+Yˆ.
+1. Homoscedasticidad significa que la variación de todos los valores de la variable dependiente es la misma.

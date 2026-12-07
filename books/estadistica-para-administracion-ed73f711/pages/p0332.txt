@@ -1,0 +1,39 @@
+Capítulo 8 Pruebas de hipótesis
+En este capítulo se analizará el segundo caso; es decir, se plantearán hipótesis para poder tomar alguna decisión acerca del comportamiento de los parámetros de la población.
+Elementos para elaborar una prueba de hipótesis
+Una prueba de hipótesis es una prueba estadística que se utiliza para decidir si cierta propiedad
+supuesta para una población es confirmada por la observación de una muestra.
+El procedimiento estadístico de decisión consiste en formular una hipótesis acerca de la población, elegir la prueba estadística adecuada para contrastar dicha hipótesis y aplicar la prueba sobre la muestra observada. La decisión se tomará en función de los resultados obtenidos.
+En una prueba de hipótesis, el primer paso consiste en proponer una hipótesis tentativa, que
+recibe el nombre de hipótesis nula, la cual es la afirmación o el enunciado tentativo que se realiza
+acerca del valor del parámetro poblacional que se quiera estudiar. En general, esta afirmación se
+lleva a cabo al asignar un valor específico al parámetro.
+La hipótesis nula se designa mediante H0, y se lee H subcero o H cero. La letra “H” significa
+hipótesis y el subíndice “0” que no hay diferencia.
+Esta hipótesis siempre será la del estado actual o la que asegure que no hay diferencia. Por
+ejemplo, si se quiere estudiar el comportamiento de una media poblacional (m) mediante una
+muestra de esta, la hipótesis nula se expresa como:
+H0 : m 5 valor muestral
+lo que significa que la media poblacional buscada y la media de una muestra de esa población son
+iguales, es decir, no hay diferencia entre ellas.
+Posteriormente se define una segunda hipótesis, denominada hipótesis alternativa, la cual representa lo contrario de lo que se afirma en la hipótesis nula, ya que describe lo que se considerará si se rechaza la hipótesis nula. También a menudo se denomina hipótesis de investigación y se
+designa H1 (H subuno o H uno). Esta hipótesis se aceptará si los datos muestrales proporcionan
+evidencia de que la hipótesis nula es falsa.
+Para el ejemplo anterior, la hipótesis alternativa para el estudio de la media poblacional (m) se
+expresa como:
+H1 : m Z valor muestral
+Es decir, la hipótesis alternativa indica que la media poblacional y la media muestral son diferentes.
+Un análisis elaborado en el año anterior indica que un alumno en una universidad gasta al semestre $1 150.00 en fotocopias. Por los efectos de la inflación se considera que este gasto ha cambiado.
+Se quiere elaborar una prueba estadística para esta variable con una muestra de 35 estudiantes y
+un nivel de significancia de 0.05.
+EJEMPLO 1
+Plantear la hipótesis nula y la hipótesis alternativa del problema.
+Solución
+H0 : m 5 $ 1 150.00 en gasto
+H1 : m Z $ 1 150.00 en gasto
+La hipótesis nula supone que el gasto en fotocopias no ha cambiado a pesar de los efectos de la
+inflación, mientras que la hipótesis alternativa indica que hay un cambio de más de $1 150.00, o
+bien de menos de $1 150.00.
+Si en el ejemplo anterior se indicara que se considera que los efectos de la inflación han aumentado el gasto en fotocopias de los alumnos, entonces las hipótesis deben plantearse así:
+H0 : m # $1 150.00 en gasto
+H1 : m . $1 150.00 en gasto

@@ -1,0 +1,53 @@
+Ejercicios del capítulo
+1.474 televisores. Una muestra de 100 hogares en Boise, Idaho, reveló la siguiente información
+muestral.
+Número de HDTV
+Número de hogares
+5 o más
+Total
+A un nivel de significancia de .05, ¿es razonable concluir que el número de HDTV por hogar sigue
+una distribución normal? (Sugerencia: Utilice límites como 0.5 a 1.5, 1.5 a 2.5, y así sucesivamente.)
+31. A continuación se reportan las inscripciones a las 13 universidades estatales de Ohio. Asumiendo
+que ésta es la información muestra, ¿es razonable concluir que las inscripciones siguen una distribución normal? Utilice un nivel de significancia de 0.05.
+Universidad
+Inscripciones
+University of Akron
+25 942
+Bowling Green State University
+18 989
+Central State University
+1 820
+University of Cincinnati
+36 415
+Cleveland State University
+15 664
+Kent State University
+34 056
+Miami University
+17 161
+Ohio State University
+59 091
+Ohio University
+20 437
+Shawnee State University
+4 300
+University of Toledo
+20 775
+Wright State University
+18 786
+Youngstown State University
+14 682
+32. Consulte el ejercicio 79, capítulo 3. El programa espacial Apolo duró de 1967 a 1972, y comprendió 13 misiones. Éstas duraron tan poco como 7 horas y tanto como 301 horas. La duración de
+los vuelos se reporta a continuación. Bajo el supuesto de que ésta es la información muestral, ¿es
+razonable concluir que estos tiempos de vuelo siguen una distribución normal? Utilice un software estadístico y un nivel de significancia de 0.05.
+33. Una encuesta del USA Today investiga la actitud pública hacia la deuda federal. Cada ciudadano
+encuestado se clasificó según su opinión de que el gobierno debería reducir el déficit, aumentarlo o sin opinión. Los resultados de la muestra del estudio por género se reportan en seguida.
+Reducir el
+Aumentar
+Sin
+Género
+déficit
+el déficit
+opinión
+Masculino
+Femenino

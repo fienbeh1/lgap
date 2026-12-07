@@ -1,0 +1,115 @@
+2) dar un pago inicial del 20% sobre el precio de contado y firmar un pagaré a 90
+días por $175 770.
+Saúl dispone del dinero para pagar de contado, pero piensa que es mejor pagar de
+acuerdo con la segunda opción y, mientras se cumple el plazo, invertir el dinero que
+sobra después de hecho el pago inicial en una sociedad de inversión a 90 días de plazo
+que le da el 13.4% anual de interés simple. ¿Qué forma de pago resulta más ventajosa
+para Saúl?
+4PMVDJÓO
+Debido a que el dinero tiene un valor que depende del tiempo, una unidad monetaria
+(peso, dólar, etc.) en una fecha, no es directamente comparable con la misma unidad
+monetaria en otra fecha. Por tal motivo, las dos alternativas de pago no pueden ser
+comparadas como están expresadas en el enunciado, pues se refieren a momentos
+diferentes.
+A continuación se muestran dos formas de resolver el problema.
+Solución 1
+Saúl da un pago inicial de $42 000 y le queda $168 000 para invertir. El valor futuro de
+esta inversión es:
+1BSB
+TBCFS
+más
+T
+m
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+168 000 1+
+0.134
+(90)
+$173 628
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+Pasados los 90 días, Saúl recibirá $173 628. Esto significa que le harán falta $2142
+para completar los $175 770 que debe pagar. Por lo tanto, le conviene pagar de contado
+y ahorrarse $2142.
+Visite las siguientes
+páginas de Internet
+para ampliar el tema
+del interés simple.
+r https://es.khan
+Solución 2
+Se comparan los valores presentes de las cantidades asociadas a las alternativas. El
+valor presente de $175 770 es:
+academy.org/
+economicsfinance-domain/
+core-finance/
+interest-tutorial/
+interest-basicstutorial/v/
+introduction-tointerest
+r https://es.khan
+=
+VP
+175 770
+$170 072.57
+=
+1+
+0.134
+(90)
+⎛
+⎞
+⎝⎜
+⎠⎟
+Esto significa que Saúl tendría que invertir $170 072.57 en el momento actual para
+obtener $175 770 dentro de 90 días. Pero Saúl dispone de sólo $168 000 en el momento
+actual; le faltan $2072.57. De nuevo, es evidente que le conviene pagar de contado y
+ahorrarse $2072.57.
+La diferencia en las cantidades ahorradas en uno y otro método de solución se
+debe a lo siguiente: $2142 es el ahorro dentro de 90 días; mientras que $2072.57 es la
+cantidad ahorrada en el momento actual. En otras palabras, $2142 son el valor futuro
+de $2072.57 al 13.4% de interés simple y 90 días de plazo:
+academy.org/
+economicsfinance-domain/
+core-finance/
+interest-tutorial/
+present-value/v/
+time-value-ofmoney
+r https://es.khan
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+2 072.57 1+
+0.134
+(90)
+$2142
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+Si hubiera algún tipo de inversión con una tasa de interés diferente, la decisión
+podría ser otra.
+■
+academy.org/
+economicsfinance-domain/
+core-finance/
+interest-tutorial/
+present-value/v/
+introduction-topresent-value
+Matemáticas financieras

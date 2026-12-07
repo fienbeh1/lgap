@@ -1,0 +1,53 @@
+Capítulo 8 Cuentas y documentos por cobrar
+mento, es decir, después de transcurrido un año de plazo, el cliente pagó su deuda y Mármoles Italianos
+registró:
+Fecha
+Detalle
+Debe
+Haber
+Junio 1, 2014
+Bancos
+$392 000
+Documento por cobrar
+$350 000
+Ingreso por interés
+42 000
+Cobro de un documento con una tasa de interés anual de 12%.
+En la siguiente sección del capítulo se defi ne con más detalle qué es un pagaré con intereses, el
+cálculo del interés y la contabilización de los documentos recibidos de los clientes.
+Pagaré
+El pagaré , como se dijo, es una promesa escrita que hace una persona a otra de pagar cierta cantidad de
+dinero en una fecha determinada; es una forma generalizada y económica de obtener dinero prestado
+durante periodos cortos. Lo fi rma el suscriptor y se debe pagar a una persona específi ca o al portador.
+En la fi gura 8.7 se presenta un pagaré.
+Pagaré
+$125 000.00
+México, D.F., a 15 de julio de 2014
+Cantidad
+Fecha
+A 60 días a partir de esta fecha YO prometo pagar a la orden de Mármoles Italianos, S.A.
+la cantidad de $125 000.00 (ciento veinticinco mil pesos 00/100 M.N.) con intereses de 12%
+anual en Banco Interamericano, S.A.
+Evangelina Fernández
+Suscriptor
+Vencimiento:
+13 de septiembre de 2014
+Figura 8.7 Ejemplo de un pagaré.
+El documento tiene que ser fi rmado por el prestatario, a quien se conoce como suscriptor del pagaré . Dicho documento debe señalar la ciudad, el estado, la fecha en que se extiende, el tiempo en que
+vence y la tasa de interés. Para que el pagaré sea negociable (que pueda transferirse de una persona a
+otra) debe estar extendido a la orden de la persona que presta el dinero, a quien se le conoce como benefi ciario o portador , que es cualquiera que tenga a su nombre el pagaré.
+Cálculo de intereses
+Al costo de tomar dinero prestado se le llama interés , que se presenta en el pagaré en
+forma de un porcentaje. Las leyes exigen que el prestamista señale la tasa de interés
+anual explícitamente en el documento. El factor clave para determinar el verdadero
+costo del interés es la tasa, no el importe de dinero pagado como interés. Cuanto más
+baja sea la tasa, menor será el costo real de tomar dinero prestado. La fórmula para calcular el importe
+del interés que se adeuda en un pagaré es:
+Interés
+Costo o cargo por la utilización de
+dinero prestado.
+Principal × Tasa × Tiempo = Interés
+P × i × t = I
+Principal (P): Es el importe del efectivo tomado como préstamo o valor nominal del préstamo. La
+persona o grupo que recibe el dinero se llama prestatario o deudor . La persona o grupo que presta el
+dinero se conoce como prestamista o acreedor .

@@ -1,0 +1,120 @@
+Sección A: Casos de negocios: Nacionales y globales
+C286
+nologies al área de consultoría de negocios y crear una
+estructura empresarial para una cultura única que la
+diferenciara de otras irmas de consultoría de negocios,
+permitiera el reclutamiento de personal de primera y
+ofreciera valor medible a sus clientes.
+Para el año iscal que terminó el 31 de marzo de
+2005, Wipro Limited tuvo ventas anuales de $1 900
+millones. Wipro Technologies representaba 75% de
+los ingresos de la empresa y 89% de su utilidad de operación.
+Wipro tenía un total de 5 000 consultores distribuidos por toda Norteamérica, Europa y Japón y más de
+10 000 empleados itinerantes. Tenía presencia en 35 países, entre los que se encontraban 10 centros de desarrollo relativamente cercanos a tales países.
+Modelo de Entrega Global (GDM)
+Hace más de 20 años, Infosys Technologies desarrolló
+una metodología única para la entrega global y era considerada la líder en el servicio de proyectos de implementación de TI ayudados por equipos distribuidos a nivel
+global. Los proyectos se disgregaban en sus componentes lógicos y se distribuían en diferentes ubicaciones (en
+el lugar, en un área geográica cercana o en el extranjero)
+donde podrían entonces entregarse con un valor máximo
+y de la manera más rentable (vea la igura 4 para conocer
+una aplicación de la cadena de valor de entrega global
+de Infosys Technologies). Infosys Technologies airmaba
+que el GDM reducía los costos del proyecto en 30%, así
+como el tiempo de lanzamiento del producto al mercado,
+pues el trabajo combinado de los equipos distribuidos
+por todo el mundo hacía posible la jornada laboral de
+24 horas para el proyecto. ICI aplicó este modelo para
+integrar el ciclo de vida de implementación de consultoría de negocios y tecnología (vea la igura 5 para conocer
+la cadena de valor GDM, incluidos los servicios de consultoría). Este enfoque, llamado “modelo 1-1-3”, daba
+Estrategia
+y organización de ICI
+El equipo de liderazgo en ICI tenía la misión de dirigir
+a la nueva generación de consultoría de negocios a ayudar a los clientes a ser más competitivos y desarrollar a
+sus empleados para convertirlos en grandes líderes. La
+estrategia suponía ofrecer consultoría de negocios de
+alta calidad y una implementación disciplinada de la tecnología a un precio muy competitivo. Como se explica
+más adelante, ICI podía realizar estas tareas a un precio
+de alrededor de $100 por hora mientras que los precios de
+los jugadores líderes como IBM y Accenture variaban
+entre $175 y $225 la hora. La empresa planeó extender
+el Modelo de Entrega Global (GDM) de Infosys TechFigura 4 Modelo de Entrega Global de Infosys Technologies
+Centros de desarrollo
+en el extranjero (offshore)
+Ubicación del cliente/PDC*
+Proyecto de
+descubrimiento
+Proyecto
+Disgregación
+inteligente
+de proyectos
+"#
+
+
+&
+"%
+
+
+"%
+ 
+
+
+
+"
+
+&
+
+"P
+
+
+
+"
+
+&
+"
+
+&
+
+"%
+
+
+"!
+
+&
+"P
+
+
+
+"
+
+
+
+&
+Modelo de Entrega Global
+Aprovechamiento
+de la jornada
+laboral extendida
+Soporte posterior
+a la implementación
+Soporte posterior
+a la implementación
+Aprovechamiento
+de las eficiencias
+en costos
+"S#
+ 
+
+&
+"P
+
+
+"S
+
+$
+"
+
+	
+
+
+
+Fuente: Datos de Infosys Consulting.

@@ -1,0 +1,54 @@
+Ejercicios de la base de datos
+Costos de electricidad
+Frecuencia
+$ 80 a $100
+100 a 120
+120 a 140
+140 a 160
+160 a 180
+180 a 200
+Total
+a) Calcule el costo medio.
+b) Aproxime la desviación estándar.
+c) Utilice la regla empírica para calcular la fracción de costos que se encuentra a dos desviaciones estándares de la media. ¿Cuáles son estos límites?
+85. Bidwell Elctronics, Inc., tomó una muestra de empleados para determinar la distancia a la que
+viven de las oficinas centrales de la empresa. Los resultados aparecen a continuación. Calcule la
+media y la desviación estándar.
+Distancia (millas)
+Frecuencia
+M
+0 a
+2.5
+5 a 10
+7.5
+10 a 15
+12.5
+15 a 20
+17.5
+20 a 25
+22.5
+Ejercicios de la base de datos
+86. Consulte los datos Real Estate, que contienen información sobre casas que se vendieron en el área
+de Goodyear, Arizona, el año pasado. Redacte un breve informe sobre la distribución de los precios de venta. Asegúrese de contestar, en dicho reporte, las siguientes preguntas:
+a) ¿Alrededor de cuáles variables tienden a concentrarse los datos? ¿Cuál es el precio medio de
+venta? ¿Cuál es el precio mediano de venta? ¿Es una medida más representativa que otras
+de los precios típicos de venta?
+b) ¿Cuál es el rango de los precios de venta? ¿Cuál es la desviación estándar? ¿Entre cuáles valores se ubica cerca de 95% de los precios de venta?
+87. Consulte los datos Baseball 2009, que incluyen información sobre los 30 equipos de la liga mayor
+durante la temporada 2009. Seleccione la variable que se refiere a los salarios de los equipos.
+a) Prepare un reporte sobre los salarios de los equipos y responda en él las siguientes preguntas:
+1. ¿Alrededor de cuáles valores tienden a acumularse los datos? En específico, ¿cuál es el
+salario medio? ¿Cuál es el salario mediano? ¿Es una medida más representativa que otras
+de los salarios típicos de los equipos?
+2. ¿Cuál es el rango de los salarios? ¿Cuál es la desviación estándar? ¿Entre cuáles valores se
+ubica cerca de 95% de los salarios?
+b) Refiérase a la información sobre el salario promedio de cada año. En 1989, el salario promedio
+de un jugador fue de $512 930. En 2009, el salario promedio de un jugador se incrementó a
+$3 240 000. ¿Cuál fue el rango de incremento en el periodo?
+88. Consulte los datos sobre los autobuses del Distrito Escolar Buena. Prepare un reporte sobre el
+costo de mantenimiento del mes pasado. Responda las siguientes preguntas en dicho informe:
+a) ¿Alrededor de cuáles valores tienden a acumularse los datos? En específico, ¿cuál fue el costo
+medio de mantenimiento el mes pasado? ¿Cuál es el costo mediano? ¿Es una medida más
+representativa que otras del costo típico?
+b) ¿Cuál es el rango de los costos de mantenimiento? ¿Cuál es la desviación estándar? ¿Entre
+cuáles valores se ubica cerca de 95% de estos costos?

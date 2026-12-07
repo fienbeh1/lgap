@@ -1,0 +1,54 @@
+Sección A: Casos de negocios: Nacionales y globales
+C100
+Figura 2 Rendimientos en la fabricación de microprocesadores en Intel
+130 nm
+90 nm
+65 nm
+45 nm
+Densidad de defectos (escala logarítmica)
+Fuente: Intel Corporation, http://www.intel.com/technology/itj/2008/v12i2/5-design/8-manufacturability.htm.
+cer lugar en la lista de la marca más valiosa en el planeta.
+En 1993 Grove pudo airmar que el número de consumidores que prefería una PC con un microprocesador Intel
+había aumentado de 60 a 80%. Para 1994, unas 1 200
+empresas de cómputo se habían suscrito a la campaña,
+adhiriendo logotipos “Intel Inside” a sus máquinas o
+incluyéndolos en los anuncios de sus productos.
+AMD había gastado $40 millones al año tan sólo en
+honorarios legales, y la atención de la alta gerencia se
+desvió hacia la batalla legal en curso. AMD había tardado en desarrollar su propia versión del i386 y en
+su lugar esperó a obtener las especiicaciones de Intel,
+que sólo compartió después del veredicto y la orden de
+hacerlo en 1990.
+Para complicar las cosas, un aspecto de la larga
+batalla legal entre Intel y AMD era una disputa sobre
+la marca registrada. Intel airmaba que el nombre de
+“386” se refería a su marca registrada y que competidores como AMD no podían utilizarlo. Sin embargo, en
+1991 un tribunal dictaminó que el nombre “386” tenía
+un uso tan difundido que se había vuelto genérico. Este
+dictamen enfureció a Grove, que creía que los fabricantes de clones ahora podrían aprovechar las campañas
+de marketing de Intel para el 386 y 486. Sugirió que al
+siguiente chip, que iba a ser conocido como el i586, se le
+diera otro nombre que pudiera registrarse, y así surgió el
+nombre de Pentium.
+Intel Inside
+Durante años, Intel había visto a sus clientes como fabricantes de equipo original (OEM, por sus siglas en inglés),
+y enfocado sus esfuerzos de marketing hacia los ingenieros de esas empresas. Pero la naturaleza del mercado
+inal estaba cambiando. Para principios de la década de
+los noventa, cada vez más clientes soisticados estaban
+tomando sus decisiones de compra, con frecuencia en
+supertiendas de cómputo o mediante compras directas
+a empresas como Dell y Gateway. Los consumidores
+ahora tenían inluencia sobre el proceso y podían elegir
+no sólo la máquina, sino también los componentes que
+la constituían, incluido el microprocesador.
+Integración vertical
+hacia delante y los clientes
+En 1991 Intel comenzó a realizar marketing dirigido a los consumidores con su campaña Intel Inside,
+mediante la cual comunicaba que una computadora con
+un chip Intel en su interior era garantía de tecnología
+avanzada y compatibilidad con el software previo. Con
+la ayuda de anuncios soisticados, la campaña tuvo un
+éxito rotundo. En menos de un año, Intel ocupaba el terA mediados de la década de los ochenta, Intel adoptó
+una integración vertical hacia delante en la fabricación
+de PC, al vender “cajas” sin pantalla, teclado o logo de
+marca a empresas computacionales famosas que colocaban su marca en ellas y las revendían. La maniobra

@@ -1,0 +1,33 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+La desviación media es de 16 capuchinos al día: el número de capuchinos vendidos se
+desvía, en promedio, 16 unidades de la media de 50 capuchinos al día.
+La siguiente tabla muestra los detalles para determinar la desviación media para el número de capuchinos vendidos en el Aeropuerto de Ontario.
+Cálculo de la desviación media: Orange County
+Vendidos
+Cada valor – Media Desviación absoluta
+DM
+@ X
+X @
+n
+12.4
+Las tablas indican que la media, la mediana y el rango de los capuchinos que se vendieron en ambos aeropuertos son los mismos, pero las desviaciones medias son distintas. La desviación media de Orange County es 16, pero en Ontario es 12.4.
+Interprete y compare los resultados de las medidas en el caso de las tiendas de Starbucks.
+La media y la mediana de las dos tiendas son exactamente las mismas, 50 capuchinos al día.
+Por consiguiente, la ubicación de ambas distribuciones es la misma. El rango en ambas tiendas también es igual, 60. Sin embargo, recuerde que el rango proporciona información limitada sobre la dispersión de la distribución, porque se basa sólo en dos observaciones.
+Las desviaciones medias no son las mismas en los dos aeropuertos, porque se basan en
+las diferencias entre todas las observaciones y la media aritmética, que muestra la relativa proximidad o acumulación de los datos concernientes a la media o centro de la distribución.
+Compare la desviación media de Orange County de 16 con la desviación de Ontario de 12.4.
+Sobre la base de la desviación media, es posible decir que la dispersión de la distribución de
+ventas de Starbucks Ontario se encuentra más concentrada, cerca de la media de 50, que en
+la tienda de Orange County.
+La desviación media posee dos ventajas. Primero, incluye todos los valores de los cálculos. Recuerde que el rango sólo incluye los valores máximo y mínimo. Segundo, es fácil de definir: es la cantidad promedio que los valores se desvían de la media. Sin embargo, su inconveniente es el empleo de valores absolutos. Por lo general, es difícil trabajar con valores absolutos, así que la desviación media no se emplea con tanta frecuencia como otras medidas de dispersión, como la desviación estándar.
+Ventajas de la desviación
+media.
+Autoevaluación 3-6
+Los pesos de los contenedores enviados a Irlanda son (en miles de libras):
+a)
+¿Cuál es el rango de los pesos?
+b)
+Calcule el peso medio aritmético.
+c)
+Estime la desviación media de los pesos.

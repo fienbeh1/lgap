@@ -1,0 +1,47 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Autoevaluación 6-6
+A partir de las tablas actuariales, Washington Insurance Company determinó que la probabilidad de
+que un hombre de 25 años muera en el transcurso del próximo año es de 0.0002. Si Washington
+Insurance vende 4 000 pólizas a hombres de 25 años durante este año, ¿cuál es la probabilidad de
+que éstos paguen exactamente una póliza?
+Ejercicios
+31. En una distribución de Poisson,   0.4.
+a) ¿Cuál es la probabilidad de que x  0?
+b) ¿Cuál es la probabilidad de que x > 0?
+32. En una distribución de Poisson,   4.
+a) ¿Cuál es la probabilidad de que x  2?
+b) ¿Cuál es la probabilidad de que x 2?
+c) ¿Cuál es la probabilidad de que x > 2?
+33. La señorita Bergen es ejecutiva del Coast Bank and Trust. A partir de sus años de experiencia, calcula que la probabilidad de que un solicitante no pague un préstamo inicial es de 0.025. El mes
+pasado realizó 40 préstamos.
+a) ¿Cuál es la probabilidad de que no se paguen 3 préstamos?
+b) ¿Cuál es la probabilidad de que por lo menos no se paguen 3 préstamos?
+34. Un promedio de 2 automóviles por minuto llegan a la salida de Elkhart de la autopista de Indiana.
+La distribución de llegadas se aproxima a una distribución de Poisson.
+a) ¿Cuál es la probabilidad de que ningún automóvil llegue en un minuto?
+b) ¿Cuál es la probabilidad de que por lo menos llegue un automóvil en un minuto?
+35. Se calcula que 0.5% de quienes se comunican al departamento de servicio al cliente de Dell, Inc.,
+escuchará un tono de línea ocupada. ¿Cuál es la probabilidad de que de las 1 200 personas que
+se comunicaron hoy, por lo menos 5 hayan escuchado un tono de línea ocupada?
+36. En el pasado, las escuelas del Condado de Los Ángeles cerraron un promedio de tres días cada
+año por emergencias climáticas. ¿Cuál es la probabilidad de que las escuelas del Condado de Los
+Ángeles cierren cuatro días el próximo año?
+Resumen del capítulo
+I. Una variable aleatoria es un valor numérico determinado por el resultado de un experimento.
+II. Una distribución de probabilidad es una lista de posibles resultados de un experimento y la probabilidad asociada con cada resultado.
+A. Una distribución de probabilidad discreta sólo puede adoptar ciertos valores. Las principales
+características son:
+1. La suma de las probabilidades es 1.00.
+2. La probabilidad de un resultado se encuentra entre 0.00 y 1.00.
+3. Los resultados son mutuamente excluyentes.
+B. Una distribución continua puede adoptar una infinidad de valores dentro de un rango específico.
+III. La media y la varianza de una distribución de probabilidad se calculan de la siguiente manera:
+A. La media es igual a:
+  ©[xP(x)]
+B. La varianza es igual a:
+2  ©[(x  )2P(x)]
+IV. La distribución binomial posee las siguientes características:
+(6-1)
+(6-2)
+A. Cada resultado se clasifica en una de dos categorías mutuamente excluyentes.
+B. La distribución es resultado de la cuenta del número de éxitos en una cantidad fija de ensayos.

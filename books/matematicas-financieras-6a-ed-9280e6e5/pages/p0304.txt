@@ -1,0 +1,112 @@
+Ejemplo 7.9
+¿Cuánto se tiene que depositar cada quincena en una inversión que gana el 8.55% capitalizable quincenalmente para tener $400 000 al final de 5 años? ¿Cuál es el interés
+que se gana por la inversión?
+Solución
+Debido a que $400 000 son un valor futuro, es necesario despejar A de la fórmula del
+monto de una anualidad.
+i
+(1
+)
+n
+=
++
+−
+⎡
+⎤
+Si F
+A
+i
+⎢⎢⎢
+⎥⎥⎥
+, entonces
+=
++
+−
+F i
+A
+i
+[(1
+)
+1]
+n
+y, por lo tanto,
+⎣
+⎦
+=
++
+−
+A
+F i
+i
+(1
+)
+n
+Como
+F  400 000
+i
+8.55
+0.35625% quincenal
+n  5 años  120 quincenas
+Entonces,
+=
++
+−
+=
+A
+(400 000)(0.0035625)
+(1
+0.0035625)
+$2677.29
+Es necesario depositar $2677.29 cada mes a fin de tener $400 000 al final de 5 años.
+Conocido el valor de la anualidad se puede calcular la cantidad ganada por concepto de intereses.
+Intereses ganados  400 000  (2677.29) (120)  $78 725.30
+■
+Ejemplo 7.10
+La señora Aguilar es la beneficiaria de un seguro de vida por $2 500 000. Ella escogió
+no recibir todo el dinero en una sola exhibición, sino recibir un ingreso mensual fijo
+durante los próximos 25 años. Si el dinero se encuentra invertido al 18% anual capitalizable cada mes, ¿qué cantidad recibirá cada mes la señora Aguilar?
+Solución
+En este problema se conoce el valor presente de una anualidad y se pide el cálculo del
+pago mensual que agote el valor presente al cabo de 25 años. De la ecuación (7.2) se
+despeja A.
+Si P
+A
+i
+i
+(1
+)
+n
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
+, entonces P i
+A
+i
+(1
+)
+n
+=
+−
++
+⎡⎣⎢
+⎤⎦⎥
+−
+y, por lo tanto,
+⎣
+⎦
+=
+−
++
+−
+A
+P i
+i
+(1
+)
+n
+Anualidades vencidas, anticipadas y diferidas

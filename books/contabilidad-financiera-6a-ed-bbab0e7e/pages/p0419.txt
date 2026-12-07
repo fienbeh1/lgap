@@ -1,0 +1,77 @@
+Capítulo 12 Pasivos
+Otros pasivos a largo plazo
+Deuda a largo plazo con garantía hipotecaria
+(hipoteca por pagar)
+Una deuda con garantía hipotecaria es una transacción en la cual se obtienen recursos de una institución bancaria con la promesa de pagarlos durante un periodo superior
+a un año, es decir, a largo plazo. A la vez, la obtención de fondos está garantizada con
+bienes inmuebles. Casi siempre una empresa entrega en hipoteca propiedades como
+terrenos, edifi cios y otros activos fi jos de su propiedad. El pago de las hipotecas puede
+ser de dos maneras:
+Deuda con garantía hipotecaria
+Transacción en la cual se obtienen
+recursos de una institución bancaria con
+la promesa de pagarlos a largo plazo.
+1. Al vencerse el plazo .
+2. En abonos .
+Cuando se paga al vencimiento, el total del valor de la hipoteca permanecerá en el pasivo a largo
+plazo hasta que el periodo en que se venza la obligación sea menor a un año o al ciclo normal de operaciones de la entidad; si se paga en abonos, la parte proporcional al valor del documento que se pagará en
+el corto plazo se clasifi ca en pasivos a corto plazo y el resto en pasivos a largo plazo.
+Al utilizarse la forma de pagos en abonos, una parte del pago corresponde al interés causado por
+la deuda y el remanente representa el pago que se hace del principal. Como este se reduce cada mes, el
+pago de intereses también decrece y, como consecuencia, se alcanza a cubrir una mayor cantidad del
+principal.
+Este proceso se ilustra en la siguiente tabla de pagos, correspondientes a los cuatro primeros meses de
+la hipoteca que se contrajo por $6 000 000, a una tasa de 20% de interés, el 1 de agosto del presente año:
+Interés mensual sobre
+Reducción
+Saldo
+de la deuda
+Mes
+Pago
+el saldo de la deuda
+en capital
+Agosto 01
+$10 000 000
+Agosto 31
+$500 000
+$100 000*
+$400 000**
+9 600 000
+Septiembre 30
+500 000
+160 000
+340 000
+9 260 000
+Octubre 30
+500 000
+154 333
+345 667
+8 914 333
+Noviembre 30
+500 000
+148 572
+351 428
+8 562 905
+* (6 000 000 × (0.20 / 12) = 100 000)
+** (500 000 – 100 000 = 400 000)
+Pasivos en moneda extranjera
+Hoy muchas empresas poseen pasivos en moneda extranjera , que casi siempre se clasifi can en el pasivo
+a largo plazo , pues se contraen para realizar proyectos de expansión, investigación, incremento de capacidad productiva, entre otros, que requieren de mucho tiempo para generar las utilidades necesarias
+a fi n de pagarlos.
+Los pasivos en moneda extranjera deben valuarse al tipo de cambio vigente en la fecha del balance
+general . El tratamiento contable es el mismo que el aplicado a las cuentas por cobrar en moneda extranjera , que se estudió en capítulos anteriores de este libro, y el resultado del ajuste por las fl uctuaciones
+cambiarias se reconoce como un ingreso o gasto .
+Ejemplo
+La compañía Textil del Norte, S. A., compró una máquina importada el 10 de junio de 2014 a crédito,
+por un valor de 250 000 dólares. En el momento de la compra, el tipo de cambio peso/dólar era de
+$12.90. El asiento de diario es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Junio 10, 2014
+Maquinaria
+$3 225 000
+Pasivo a largo plazo en moneda extranjera
+$ 3 225 000
+Registro de la compra de maquinaria a crédito con valor de 250 000 dólares.

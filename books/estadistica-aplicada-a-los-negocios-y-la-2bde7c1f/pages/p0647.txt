@@ -1,0 +1,52 @@
+CAPÍTULO 16 Series de tiempo y proyección
+do de la razón con el promedio móvil. Este método elimina los componentes de tendencia,
+cíclicos e irregulares de los datos originales (Y). En el siguiente análisis, T se refiere a la tendencia, S a la variación estacional, C a la variación cíclica e I a la variación irregular. Los números que resultan se conocen como índice estacional habitual.
+Se estudiarán con detalle los pasos para obtener los índices estacionales habituales con
+el método de la razón con el promedio móvil. Para ilustrar este método, se eligen las ventas
+trimestrales de Toys International. Primero, se muestran los pasos necesarios para llegar al
+conjunto de índices estacionales habituales. Luego se utiliza el software MegaStat Excel y
+Minitab para calcular los índices estacionales.
+Ejemplo
+En la tabla 16-6 aparecen las ventas trimestrales de Toys International de 2004 a 2009. Las ventas se reportan en millones de dólares. Determine un índice estacional trimestral con el método de la razón con el promedio móvil.
+TABLA 16-6 Ventas trimestrales de Toys International (millones de dólares)
+Año
+Invierno
+Primavera
+Verano
+Otoño
+6.7
+4.6
+10.0
+12.7
+6.5
+4.6
+9.8
+13.6
+6.9
+5.0
+10.4
+14.1
+7.0
+5.5
+10.8
+15.0
+7.1
+5.7
+11.1
+14.5
+8.0
+6.2
+11.4
+14.9
+Solución
+En la gráfica 16-8 aparecen las ventas trimestrales de Toys International durante el periodo de
+seis años. Observe la naturaleza estacional de las ventas. En cada año, las ventas del cuarto
+trimestre son las mayores, y las del segundo trimestre, las menores. Además, hay un aumento
+moderado de las ventas de un año al siguiente. Para detectar esta característica basta observar los valores de las ventas de todos los cuartos trimestres. Durante el periodo de seis años,
+las ventas en el cuarto trimestre aumentaron. Si une estos puntos en su mente, visualizará el
+incremento de las ventas en el cuarto trimestre de 2010.
+GRÁFICA 16-8 Ventas trimestrales de Toys International, 2004-2009
+Para determinar los índices estacionales trimestrales se deben dar seis pasos.
+Paso 1: Para el siguiente análisis consulte la tabla 16-7. El primer paso es determinar el
+total móvil del cuarto trimestre de 2004. Inicie con el trimestre invernal de 2004,
+sume $6.7, $4.6, $10.0 y $12.7. El total es $34.0 (millones). El total del cuarto tri-

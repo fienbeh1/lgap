@@ -1,0 +1,47 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+P(x )
+b  a
+a
+b
+GRÁFICA 7-1 Distribución uniforme continua
+La media de una distribución uniforme se localiza a la mitad del intervalo entre los valores
+mínimo y máximo. Se calcula de la siguiente manera:
+(7-1)
+  a  b
+La desviación estándar describe la dispersión de una distribución. En la distribución uniforme, la desviación estándar también se relaciona con el intervalo entre los valores máximo y
+mínimo.
+OA1 Enumerar las
+características de la
+distribución uniforme.
+(7-2)
+  B
+(b  a)2
+La ecuación de la distribución de probabilidad uniforme es:
+si
+y 0 en cualquier otro lugar
+(7-3)
+a  x  b
+P(x) 
+b  a
+Como se demostró en el capítulo 6, las distribuciones de probabilidad sirven para hacer
+afirmaciones relativas a los valores de una variable aleatoria. En el caso de distribuciones que
+describen una variable aleatoria continua, las áreas dentro de la distribución representan probabilidades. En el caso de la distribución uniforme, su forma rectangular permite aplicar la
+fórmula del área de un rectángulo. Recuerde que el área de un rectángulo se determina al multiplicar la longitud por la altura. En el caso de la distribución uniforme, la altura del rectángulo
+es P(x), que es 1/(b – a). La longitud de la base de la distribución es b – a. Observe que, si multiplicamos la altura de la distribución por todo su intervalo para determinar el área, el resultado siempre es 1.00. En otras palabras, el área total dentro de una distribución de probabilidad
+continua es igual a 1.00. En general:
+El área total bajo la curva es
+siempre 1.
+(b
+a) (b
+a)
+1.00
+Área
+(altura)(base)
+De este modo, si una distribución uniforme va de 10 a 15, la altura es de 0.20, que se determina mediante 1/(15  10). La base es de 5, que se calcula al restar 15 – 10. El área total es:
+(15
+10) (15
+10)
+1.00
+Área
+(altura)(base)
+Un ejemplo ilustrará las características de una distribución uniforme y la forma de calcular probabilidades por medio de ella.

@@ -1,0 +1,69 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+Por lo tanto, su regla de decisión es rechazar H0 si el valor calculado a partir del
+estadístico de prueba es mayor que 2.33. En la gráfica 11-1 aparece la regla de
+decisión.
+H0: μs ≤ μf
+H1: μs > μf
+Estadística en acción
+Región
+de rechazo
+.5000
+.4900
+.01
+2.33
+Valor crítico
+Escala de z
+GRÁFICA 11-1 Regla de decisión de una prueba de una cola con un nivel de significancia 0.01
+Paso 5: Tome la decisión respecto de H0 e interprete el resultado. Emplee la fórmula
+¿Vive para trabajar o
+trabaja para vivir? Una
+encuesta reciente entre
+802 trabajadores estadounidenses reveló que,
+entre quienes consideran su trabajo como
+una profesión, el número medio de horas que
+trabajan por día es de
+8.7. Entre los que consideraban su trabajo
+como un empleo, el
+número medio de horas
+trabajadas por día era
+de 7.6.
+(11-2) para calcular el valor del estadístico de prueba.
+B
+B
+z 
+Xs  Xf
+
+5.5  5.3
+
+0.2
+0.064  3.13
+ 2s
+  2
+0.402
+ 0.302
+f
+nf
+ns
+El valor calculado, 3.13, es mayor que el valor crítico 2.33; en consecuencia, debe
+rechazar la hipótesis nula y aceptar la alternativa. La diferencia de 0.20 minutos
+entre el tiempo medio de pago con el método tradicional es demasiado grande
+para deberse a la casualidad. En otras palabras, la conclusión es que el método
+Fast Lane es más rápido.
+¿Cuál es el valor p del estadístico de prueba? Recuerde que el valor p es la
+probabilidad de determinar un valor del estadístico de prueba así de excepcional
+cuando la hipótesis nula es verdadera. Para calcular el valor p es necesaria la probabilidad de un valor z mayor que 3.13. En el apéndice B.1 no aparece la probabilidad asociada con 3.13. El mayor valor disponible es 3.09. El área que
+corresponde a 3.09 es 0.4990. En este caso, el valor p es menor que 0.0010, calculado mediante 0.5000 – 0.4900. La conclusión es que hay muy pocas probabilidades de que la hipótesis nula sea verdadera.
+En resumen, los criterios para emplear la fórmula (11-2) son:
+1.
+Las muestras son de poblaciones independientes. Esto significa, por ejemplo, que el tiempo de pago de los clientes que emplean Fast Lane no está relacionado con el tiempo de
+pago de los demás clientes. Por ejemplo, el tiempo del señor Smith no afecta ningún otro
+tiempo de pago de otros clientes.
+2.
+Ambas poblaciones siguen la distribución normal. En el ejemplo FoodTown, esto significa
+que la población de tiempos tanto en la fila estándar como en la de Fast Lane siguen la
+distribución normal.
+3.
+Las dos desviaciones estándares de las poblaciones se conocen. En el ejemplo de
+FoodTown, la desviación estándar de la población de los tiempos de pago con Fast Lane
+fue 0.30 minutos. La desviación estándar de los tiempos de pago tradicionales fue 0.40
+minutos. Emplee la fórmula (11-2) para determinar el valor del estadístico de prueba.

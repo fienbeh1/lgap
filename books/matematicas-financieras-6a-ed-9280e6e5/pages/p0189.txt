@@ -1,0 +1,81 @@
+1BSB
+TBCFS
+más
+T
+m
+Solución
+Valor aforado  80% de $615 000 
+(0.80)($615 000)
+$492 000
+Comisión  0.5% de $492 000  (%492 000)(0.005)  $2460
+⎠
+⎟⎟
+=
+(492 000)
+0.2378
+(30)
+$9749.80
+⎞
+⎛
+⎝
+⎜⎜
+Descuento =
+Cantidad que recibirá la empresa de Aceites y Grasas =
+492 000
+9749.80
+$479 790.20
+−
+−
+=
+El 20% restante, es decir, $123 000, lo recibirá la empresa de Aceites y Grasas en
+cuanto sean cobradas las facturas por parte de la empresa de factoraje.
+Para más información
+sobre el factoraje
+financiero, visite las
+siguientes páginas de
+Internet:
+r http://www.
+unifin.com.mx/es/
+factoring-factorajefinanciero.php#
+r http://html.
+Ejercicios
+1. El gerente de Materiales para Construcción, S.A. acude a una empresa de factoraje
+para negociar un pagaré con valor de vencimiento por $186 600. Si la negociación
+se lleva a cabo 36 días antes del vencimiento y la empresa de factoraje le aplica
+una tasa de descuento del 22%, un aforo del 95% y una comisión del 0.85% del
+valor aforado, ¿cuánto recibirá la empresa Materiales para Construcción, S. A.?
+rincondelvago.com/
+factoraje-financiero.
+html
+r http://definanzas.
+com/factoringcon-recurso-y-sinrecurso/
+2. Ofi-Prac, S.A. tiene dos facturas por cobrar:
+r VOBQPSQBSBEFOUSPEFEÎBTZ
+r PUSBQPSQBSBEFOUSPEFNFTFT
+Debido a que la empresa necesita con urgencia efectivo, se ve en la necesidad
+de negociar estas facturas en una empresa de factoraje que le cobra una tasa de
+descuento del 18.5% anual y una comisión del 1% sobre el valor aforado. ¿Cuánto
+dinero recibirá Ofi-Prac, S. A. si la negociación se lleva a cabo el día de hoy y el
+aforo es del 80%?
+3. Dos pagarés con valor de vencimiento por $46 500 y $58 300, que vencen el 21
+de agosto y el 5 de septiembre, respectivamente, se negocian en una empresa
+de factoraje que aplica una tasa de descuento del 26% y una comisión del 0.85%.
+¿Qué cantidad se recibe si la negociación se lleva a cabo el 15 de julio con un
+aforo del 75%?
+6TPEF&YDFM
+El uso de Excel para resolver problemas de descuento es muy similar a la resolución
+de problemas de interés simple, como se muestra en los siguientes ejemplos.
+Ejemplo 1
+Un prestamista particular cobra una tasa de descuento del 40% en préstamos a corto
+plazo. Si una persona solicita $23 000 a 60 días de plazo, calcule el descuento y la
+cantidad que recibe.
+Solución
+Si en la celda A4 se introduce el monto, en la B4 la tasa de descuento y en la C4 el
+tiempo, entonces en las celdas D4 y E4 se puede insertar las fórmulas para calcular
+el descuento y el valor efectivo, respectivamente, de la siguiente forma:
+Fórmula en notación estándar
+Fórmula en Excel en la celda D4
+D
+Fdt
+=A4*B4/360*C4
+Matemáticas financieras

@@ -1,0 +1,96 @@
+Resultado Las elecciones de ambos jugadores determinan el resultado del juego. Para predecir dicho resultado
+utilizamos el concepto de equilibrio propuesto por John
+Nash, de la Universidad de Princeton (quien recibió el
+premio Nobel de Economía en 1994 y en quien se basaron para el personaje principal de la película Una mente
+brillante, A Beautiful Mind, en 2001). Según el equilibrio
+de Nash, el jugador A elige la mejor acción posible tomando en cuenta la acción del jugador B, y el jugador B
+elige la mejor acción posible tomando en cuenta la
+acción del jugador A.
+En el caso del dilema de los prisioneros, el equilibrio
+de Nash ocurre cuando Arturo elige su mejor opción
+tomando en cuenta la opción elegida por Roberto, y
+cuando Roberto elige su mejor opción tomando en
+cuenta la elegida por Arturo.
+Para encontrar el equilibrio de Nash, comparamos
+todos los posibles resultados asociados a cada opción y
+eliminamos los que están dominados, es decir, los que
+no son tan buenos como alguna de las otras opciones.
+Encontremos el equilibrio de Nash para el juego del
+dilema de los prisioneros.
+Cómo encontrar el equilibrio de Nash Analicemos la
+situación desde el punto de vista de Arturo. Si Roberto
+confiesa (fila superior), la mejor acción que Arturo puede
+realizar es confesar, porque en ese caso será sentenciado
+a 3 años de prisión en lugar de 10. Si Roberto no confiesa (fila inferior), la mejor acción que Arturo puede
+realizar también es confesar, ya que en ese caso recibirá
+una sentencia de 1 año y no de 2. Por lo tanto, la mejor
+acción que puede realizar Arturo es confesar.
+Ahora analicemos la situación desde el punto de vista
+de Roberto. Si Arturo confiesa (columna izquierda), la
+mejor acción que Roberto puede realizar es confesar,
+porque en ese caso será sentenciado a 3 años y no a 10.
+Si Arturo no confiesa (columna derecha), la mejor acción que puede realizar Roberto sigue siendo confesar,
+ya que de esa manera recibirá una sentencia de 1 año
+en lugar de 2. Por lo tanto, la mejor acción que puede
+realizar Roberto es confesar.
+Debido a que la mejor acción que pueden realizar
+ambos jugadores es confesar, cada uno recibe una sentencia de 3 años de prisión y el fiscal resuelve el robo
+al banco. Éste es el equilibrio de Nash para este juego.
+El dilema Ahora que ya se ha encontrado la solución
+para el dilema de los prisioneros, podemos entender
+mejor el dilema. El dilema surge cuando cada uno de
+los prisioneros analiza las consecuencias de negar su
+participación en el robo al banco. Cada prisionero sabe
+que si ambos niegan el robo al banco, recibirán únicamente una sentencia de 2 años de prisión por el robo
+del automóvil; sin embargo, ninguno de ellos tiene
+forma de saber que su cómplice lo negará. Cada uno
+de los prisioneros se hace las siguientes preguntas: ¿debo
+negar el robo y confiar en que mi cómplice también
+lo negará para que a ambos nos den una sentencia de
+Juegos de oligopolio
+TABLA 15.1
+Matriz de recompensas del
+dilema de los prisioneros
+Estrategias de Arturo
+Confesar
+Negar
+3 años
+10 años
+Confesar
+3 años
+1 año
+Estrategias
+de Roberto
+1 año
+2 años
+Negar
+10 años
+2 años
+Cada cuadro muestra las recompensas para los dos jugadores, Arturo y Roberto, por cada posible par de acciones.
+En cada cuadro, el triángulo rojo muestra la recompensa
+de Arturo y el triángulo azul la de Roberto. Por ejemplo,
+si ambos confiesan, las recompensas se encuentran en
+el cuadro superior izquierdo. El equilibrio del juego se
+alcanza cuando ambos jugadores confiesan y cada uno
+obtiene una sentencia de tres años de prisión.
+sólo 2 años de prisión? ¿O debo confesar con la esperanza de que me den sólo un año (siempre y cuando mi
+cómplice niegue el robo al banco), sabiendo que si
+mi cómplice confiesa, a ambos nos sentenciarán a
+3 años de prisión? El dilema se resuelve cuando se
+llega al equilibrio del juego.
+Un mal resultado Para los prisioneros, el equilibrio
+del juego, es decir, que ambos confiesen, no es el mejor
+resultado. Si ninguno de los dos confiesa, cada uno recibe sólo una sentencia de 2 años de prisión por un
+delito menor. ¿Hay alguna manera en que pueda lograrse este mejor resultado? Aparentemente no, ya que los
+jugadores no pueden comunicarse entre sí. Cada jugador
+puede ponerse en el lugar del otro y tratar de imaginar
+cuál sería la mejor estrategia. En realidad, los prisioneros
+enfrentan un dilema. Cada uno sabe que podría ser
+condenado a sólo 2 años de prisión, siempre y cuando
+pudiera confiar en que el otro niegue el robo al banco.
+Pero cada prisionero sabe también que al otro no le conviene negarlo y llega a la conclusión de que debe confesar,
+lo cual provoca un mal resultado para ambos.
+Las empresas en un oligopolio se encuentran en una
+situación similar a la de Arturo y Roberto en el juego
+del dilema de los prisioneros. Veamos cómo se puede
+utilizar este juego para entender el oligopolio.

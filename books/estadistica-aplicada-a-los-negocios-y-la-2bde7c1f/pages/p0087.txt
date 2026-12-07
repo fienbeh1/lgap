@@ -1,0 +1,44 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Autoevaluación 3-1
+1.
+Los ingresos anuales de una muestra de empleados de administración media
+en Westinghouse son: $62 900, $69 100, $58 300 y $76 800.
+a) Proporcione la fórmula de la media muestral.
+b) Determine la media muestral.
+c) ¿Es la media que calculó en el inciso b) un estadístico o un parámetro? ¿Por qué razón?
+d) ¿Cuál es su mejor aproximación de la media de la población?
+2.
+Todos los estudiantes de Ciencias Avanzadas de la Computación de la clase 411 constituyen una
+población. Sus calificaciones en el curso son de 92, 96, 61, 86, 79 y 84.
+a) Proporcione la fórmula de la media poblacional.
+b) Calcule la calificación media del curso.
+c) ¿Es la media que calculó en el inciso b) un estadístico o un parámetro? ¿Por qué razón?
+Ejercicios
+Las respuestas a los ejercicios impares se encuentran al final del libro.
+1. Calcule la media de la siguiente población de valores: 6, 3, 5, 7, 6.
+2. Calcule la media de la siguiente población de valores: 7, 5, 7, 3, 7, 4.
+3. a) Calcule la media de los siguientes valores muestrales: 5, 9, 4, 10.
+b) Demuestre que
+4. a) Calcule la media de los siguientes valores muestrales: 1.3, 7.0, 3.6, 4.1, 5.0.
+b) Demuestre que
+5. Calcule la media de los siguientes valores muestrales: 16.25, 12.91, 14.58.
+6. Suponga que va a la tienda y gasta $61.85 en 14 artículos. ¿Cuál es el precio promedio por artículo?
+(X  X )  0.
+(X  X )  0.
+En los ejercicios 7 a 10, a) calcule la media aritmética y b) indique si se trata de un estadístico o de un
+parámetro.
+7. Midtown Ford emplea a 10 vendedores. El número de automóviles nuevos que vendieron el mes
+pasado los respectivos vendedores fue: 15, 23, 4, 19, 18, 10, 10, 8, 28, 19.
+8. El departamento de contabilidad en una compañía de ventas por catálogo contó las siguientes
+cantidades de llamadas recibidas por día en el número gratuito de la empresa durante los primeros 7 días de mayo de 2006: 14, 24, 19, 31, 36, 26, 17.
+9. Cambridge Power and Light Company seleccionó una muestra aleatoria de 20 clientes residenciales. En seguida aparecen las sumas, redondeadas al dólar más próximo, que se cobraron a los
+clientes por el servicio de luz el mes pasado:
+10. El director de relaciones humanas de Ford inició un estudio de las horas de trabajo extra en el
+Departamento de Inspección. Una muestra de 15 trabajadores reveló que éstos laboraron la
+siguiente cantidad de horas extras el mes pasado.
+11. AAA Heating and Air Conditioning concluyó 30 trabajos el mes pasado con un ingreso medio de
+$5 430 por trabajo. El presidente desea conocer el ingreso total del mes. Con base en la información limitada que se proporciona, ¿puede calcular el ingreso total? ¿A cuánto asciende?
+12. Una gran compañía farmacéutica contrata graduados de administración de empresas para vender
+sus productos. La compañía se expande con rapidez y dedica un día a capacitar a los nuevos vendedores. El objetivo que la compañía fija a cada nuevo vendedor es de $10 000 mensuales, cifra
+que refleja las ventas promedio actuales por mes de la empresa. Después de revisar las retenciones de impuestos de los nuevos empleados, la compañía encuentra que sólo 1 de cada 10 permanece más de tres meses en la empresa. Comente la utilización de las ventas promedio actuales mensuales como objetivo de ventas para los nuevos empleados. ¿Por qué abandonan los
+empleados la compañía?

@@ -1,0 +1,58 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+donde:
+n 5 tamaño de la muestra.
+N 5 tamaño de la población.
+p 5 proporción de éxitos en la muestra.
+q 5 proporción de fracasos en la muestra.
+E 5 error de estimación.
+En una universidad pública, el director de una de sus facultades debe hacer una encuesta para
+determinar la cantidad de estudiantes que apoyarían la prohibición de fumar dentro de los edificios. La facultad cuenta con 3 000 estudiantes inscritos, por lo cual sería muy difícil efectuar entrevistas individuales. Si se requiere obtener una muestra, ¿de qué tamaño debe ser esta? El error
+de estimación permitido es de 5%. No hay información previa disponible dado que se trata de una
+nueva disposición en el campus.
+EJEMPLO 14
+Datos
+En vista de que no hay información previa, se debe aproximar el tamaño de la muestra asignando
+a p y a q un valor de 0.5. Estos valores garantizan una muestra lo más grande posible.
+N 5 3 000 p 5 0.5 q 5 0.5 E 5 0.05
+Solución
+n
+Npq
+3 000(0.5)(0.5)
+n 5
+(
+1) 4
+353.045
+N
+E
+pq
+(2 999) 0.0025
+(0.5)(0.5)
+De lo anterior se deduce que el director deberá entrevistar a 353 estudiantes para saber qué
+proporción de ellos estarían a favor de la prohibición de fumar dentro de los edificios de la facultad. El error de estimación permitido sería de 0.05.
+El administrador de la papelería Dabi S.A. de C.V., desea seleccionar una muestra de clientes de
+una población de 10 000 que compraron en el mes de enero con tarjeta de crédito o débito, él establece un coeficiente de confianza de 99% y una estimación de dos puntos porcentuales de la proporción de clientes que pagaron con tarjeta de crédito o débito. ¿Qué tan grande debe ser la
+muestra?
+EJEMPLO 15
+Datos
+N 5 10 000
+1 2 a 5 0.99
+a 5 0.01
+Z 5 2.575
+E 5 62% o 0.02
+Ps 5 0.5
+Solución
+n
+Z P
+P
+E
+s
+s
+(1
+)
+(2.575) (0.5)(0.5)
+0.0004
+16 641
+0.0004
+4144.14
+(6.6306)(0.25)
+(0.02)

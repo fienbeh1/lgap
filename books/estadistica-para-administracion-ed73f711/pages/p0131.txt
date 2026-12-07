@@ -1,0 +1,62 @@
+Medidas de dispersión o de variabilidad
+Aplicando la regla empírica
+Si: X 5 35 000 y s 5 4 200
+X 6 ks
+35 000 6 2.24(4 200)
+35 000 6 9 408
+26 092 , x , 44 908
+i
+d ) z
+x
+X
+s
+25 000
+35 000
+4 200
+2.5
+1z 5
+46 000
+35 000
+4 200
+2.5
+2z 5
+Si: 1
+k
+entonces 1
+2.5
+0.84
+o 84%
+Coeficiente de variación
+Como ya se mencionó, la desviación estándar es una medida de variación absoluta que no permite concluir qué tan grande o pequeña es la dispersión de los datos; sin embargo, combinada con
+la media aritmética da origen a una medida de dispersión relativa llamada coeficiente de variación.
+El coeficiente de variación (CV ) es la medida relativa que permite tener una idea general de la
+magnitud de la desviación estándar en relación con la magnitud de la media aritmética. Esta relación expresa la desviación estándar como porcentaje de la media aritmética, y sus unidades se
+miden en “por ciento”. Se puede expresar de manera matemática así:
+CV
+(
+)
+⎡
+⎤
+⎦⎥
+5 s
+m
+(2.35)
+⎣⎢
+CV
+s
+X (
+)
+⎡
+⎣⎢
+⎤
+⎦⎥
+(2.36)
+El coeficiente de variación es la medida de variabilidad que se utiliza principalmente para:
+1. Comparar la variabilidad entre dos grupos de datos que tengan la misma o distinta unidad de
+medida, (por ejemplo, un conjunto medido en metros y otro en kilogramos).
+2. Comparar el comportamiento de dos grupos de datos obtenidos por dos o más personas distintas.
+3. Comparar dos grupos de datos que tienen distinta media aritmética.
+4. Determinar si cierta media aritmética es consistente con cierta varianza.
+Se consideran los resultados de las calificaciones obtenidas en Estadística descriptiva de dos grupos distintos, del segundo trimestre, en el tronco divisional del área de Ciencias Sociales, en la
+UAM-X.
+EJEMPLO 44

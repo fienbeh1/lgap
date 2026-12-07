@@ -1,0 +1,44 @@
+Capítulo 3 Probabilidad
+Suceso compuesto. Está formado por dos o más puntos muestrales y puede descomponerse en
+otros sucesos simples. Los sucesos A1 y A3 son ejemplos de sucesos compuestos de la librería Juan
+Rulfo.
+C
+Cuadro 3.2
+Sucesos
+Compuestos
+Simples
+A1 5 {2,4,6}
+A11 5 {2}, A12 5 {4} y A13 5 {6}
+A35 {1,2,3,5}
+A31 5 {1}, A32 5 {2}, A33 5 {3} y A34 5 {5}
+Suceso imposible (f). Está formado por resultados que no se consideran para el estudio, pero
+que pertenecen al espacio muestral; por ejemplo:
+e se lanza una moneda.
+Suceso imposible (f) 5 {que caiga parada (o de canto), que no caiga, etcétera}.
+e1 se seleccionan las facturas del mes de febrero, para auditoría.
+Suceso imposible (f) 5 {facturación doble, que no sea del mes de febrero, etcétera}.
+Suceso complemento (A’). Se define como el conjunto de todos los puntos muestrales del espacio muestral que no pertenecen a A y que se encuentran en este. En el ejemplo de la librería “Juan
+Rulfo”, el suceso A’4 es un suceso complemento del suceso A4.
+S 5 {1, 2, 3, 4, 5, 6}
+A4 5 {6}
+A’4 5 {1, 2, 3, 4, 5}
+Las facturas de los primeros seis meses del año 2016, de una tienda de ropa juvenil femenina
+del centro comercial Santa Cecilia.
+S 5 {enero, febrero, marzo, abril, mayo, junio}
+A5: Auditando las facturas del mes de febrero y marzo
+A5 5 {febrero, marzo}
+A’5 5 {enero, abril, mayo, junio}
+Suceso mutuamente excluyente o exclusivo. Este suceso se define al considerar dos sucesos, A y
+B, los cuales no pueden ocurrir o presentarse al mismo tiempo (simultáneamente); en forma matemática se expresa, como A y B 5 f. La intersección de A y B es el conjunto vacío.
+1. El experimento es lanzar un dado
+EJEMPLOS
+S 5 {1, 2, 3, 4, 5, 6}
+Los sucesos:
+A: que salga un número non A 5 {1, 3, 5}
+B: aparezca el número seis
+B 5 {6}
+entonces: A y B 5 f.
+Los sucesos A y B son mutuamente excluyentes porque no tienen puntos muestrales en común.
+2. En una plaza comercial, un fabricante de ropa deportiva instala una isla para vender sus productos. En este mes, están en promoción los pantalones cortos para hombre; si usted compra
+un pantalón, por el segundo solo paga 25% más. Una persona selecciona un pantalón de
+hombre y otro de mujer, y al pagar pide que le apliquen la promoción. ¿Será posible esto?

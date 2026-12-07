@@ -1,0 +1,72 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Autoevaluación 5-6
+La junta directiva de Tarbell Industries consta de ocho hombres y cuatro mujeres. Un comité de
+cuatro miembros será elegido al azar para llevar a cabo una búsqueda, en todo el país, del nuevo
+presidente de la compañía.
+a)
+¿Cuál es la probabilidad de que los cuatro miembros del comité de búsqueda sean mujeres?
+b)
+¿De que los cuatro miembros del comité de búsqueda sean hombres?
+c)
+¿Las probabilidades de los eventos descritos en los incisos a) y b) suman 1? Explique su respuesta.
+5.5 Tablas de contingencias
+A menudo, los resultados de una encuesta se registran en una tabla de dos direcciones y se
+utilizan para determinar diversas probabilidades. Ya se ha descrito esta idea a partir de la página 126 del capítulo 4. Para recordarlo: una tabla de dos direcciones es una tabla de contingencia.
+Estadística en acción
+TABLA DE CONTINGENCIAS Tabla que se utiliza para clasificar observaciones de una muestra,
+de acuerdo con dos o más características identificables.
+Una tabla de contingencias consiste en una tabulación cruzada que resume simultáneamente
+dos variables de interés, así como la relación entre éstas. El nivel de medición puede ser nominal. A continuación, algunos ejemplos.
+• Una encuesta de 150 adultos clasificados según su género y la cantidad de películas que
+vieron en el cine el mes pasado. Cada entrevistado se clasifica de acuerdo con dos criterios: la cantidad de películas que ha visto y el género.
+Género
+Películas vistas
+Hombres
+Mujeres
+Total
+2 o más
+Total
+• La American Coffee Producers Association proporciona la siguiente información sobre la
+edad y la cantidad de café que se consumió en un mes.
+En 2000, George W.
+Bush ganó la presidencia
+de Estados Unidos por
+un mínimo margen.
+Surgieron muchas historias sobre las elecciones,
+algunas de las cuales
+hablaban de irregularidades en las votaciones y
+otras que dieron lugar a
+interesantes preguntas.
+En una elección local de
+Michigan, resultó un
+empate entre dos candidatos para un puesto de
+elección. Para resolver el
+empate, los candidatos
+sacaron una hoja de
+papel de una caja que
+contenía dos hojas, una
+rotulada Ganador, y otra
+sin marcar. Para determinar qué candidato sacaría
+primero el papel, los funcionarios electorales lanzaron una moneda al
+aire. El ganador del lanzamiento también sacó el
+papel del ganador. Ahora
+bien, ¿era realmente
+necesario lanzar una
+moneda al aire? No, porque los dos eventos son
+independientes. Ganar
+en el lanzamiento de la
+moneda no altera la probabilidad de que cualquiera de los candidatos
+saque la hoja con el nombre del ganador.
+Consumo de café
+Edad (años)
+Bajo
+Moderado
+Alto
+Total
+Menos de 30
+30 a 40
+40 a 50
+50 o más
+Total
+De acuerdo con esta tabla, cada uno de los 300 entrevistados se clasifica según dos criterios:
+1) la edad; 2) la cantidad de café que consume.

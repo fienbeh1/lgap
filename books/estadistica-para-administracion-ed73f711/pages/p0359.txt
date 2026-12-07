@@ -1,0 +1,62 @@
+Pruebas con dos muestras
+El SAT (Sistema de Administración Tributaria) realiza un estudio para determinar si las proporciones de errores al realizar la declaración anual de impuestos de las personas físicas son mayores
+en una oficina regional que en la oficina central. Se toman dos muestras para detectar si el llenado
+de la declaración tiene errores. Los resultados del muestreo se resumen en cuadro 8.12.
+EJEMPLO 17
+C
+Cuadro 8.12
+Oficina
+Declaraciones anuales de
+Declaraciones anuales de
+impuestos revisadas
+impuestos con errores
+Regional
+Central
+El jefe de auditoría considera que la proporción de errores en la oficina regional es mayor que la
+que se presenta en la oficina central. Si el nivel de significancia deseado para el estudio es de 0.05,
+¿a qué conclusión llegará el jefe de auditoría?
+Solución
+Paso 1: H0 : p1 2 p2 # 0, no hay diferencia en la proporción de errores al llenar la declaración
+anual de impuestos en ambas oficinas (p1 2 p2 5 0).
+H1 : p1 2 p2 . 0, hay más errores en la proporción de llenado de las declaraciones correspondientes a la oficina regional.
+Prueba de hipótesis para la diferencia entre dos proporciones. Prueba de un extremo, unilateral o
+de una cola.
+Paso 2: a 5 0.05, como la hipótesis nula es H0 : P1 2 P2 5 0, se debe calcular el estimador de
+la diferencia entre proporciones (p).
+p1 5 38/250 5 0.152
+p2 5 27/300 5 0.09
+p
+n p
+n p
+n
+n
+;
+es decir,
+(250)(0.152)
+(300)(0.09)
+0.1182
+p
+Paso 3: El valor del estadístico de prueba.
+Para aplicar el valor estadístico de prueba Z se debe cumplir que:
+n1p1 $ 5, n1(1 2 p1) $ 5, n2p2 $ 5, n2(1 2 p2) $ 5; es decir,
+250(0.152) $ 5 , 250(0.848) $ 5 , 300(0.09) $ 5 y 300(0.91) $ 5
+Como todas las condiciones se cumplen, entonces el estadístico de prueba es:
+(
+)
+(
+)
+Z
+p
+p
+P
+P
+⎡
+⎤
+[ (1
+)]
+p
+p
+n
+n
+⎣⎢
+⎦⎥

@@ -1,0 +1,1010 @@
+{
+  "meta": {
+    "id": "norma-internacional-43d8fd82",
+    "title": "Sistemas de gestión de la calidad — Requisitos — NMX-CC-9001-IMNC-2015",
+    "subtitle": null,
+    "authors": [
+      "IMNC"
+    ],
+    "publisher": "IMNC",
+    "year": "2015",
+    "edition": null,
+    "isbn": null,
+    "language": "es",
+    "source_path": "data/raw/books/NMX-CC-9001-IMNC-2015.pdf",
+    "sha256": "43d8fd82f8d588e8343ffe1be3e9a10febb65b9d13bb1602ec2020d29719c48e",
+    "page_count": 46,
+    "text_layer_ratio": 0.957,
+    "ocr_pages": 2,
+    "cover_path": null,
+    "source_kind": "standard",
+    "notes": null,
+    "created_at": "2026-12-06T15:10:29+00:00"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "char_count": 247,
+      "quality": 0.656,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0001.txt"
+    },
+    {
+      "page_no": 2,
+      "char_count": 712,
+      "quality": 0.708,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0002.txt"
+    },
+    {
+      "page_no": 3,
+      "char_count": 1033,
+      "quality": 0.743,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0003.txt"
+    },
+    {
+      "page_no": 4,
+      "char_count": 1605,
+      "quality": 0.65,
+      "ocr": true,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0004.txt"
+    },
+    {
+      "page_no": 5,
+      "char_count": 520,
+      "quality": 0.474,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0005.txt"
+    },
+    {
+      "page_no": 6,
+      "char_count": 1752,
+      "quality": 0.733,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0006.txt"
+    },
+    {
+      "page_no": 7,
+      "char_count": 2634,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0007.txt"
+    },
+    {
+      "page_no": 8,
+      "char_count": 963,
+      "quality": 0.771,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0008.txt"
+    },
+    {
+      "page_no": 9,
+      "char_count": 2817,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0009.txt"
+    },
+    {
+      "page_no": 10,
+      "char_count": 2493,
+      "quality": 0.766,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0010.txt"
+    },
+    {
+      "page_no": 11,
+      "char_count": 762,
+      "quality": 0.728,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0011.txt"
+    },
+    {
+      "page_no": 12,
+      "char_count": 1818,
+      "quality": 0.776,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0012.txt"
+    },
+    {
+      "page_no": 13,
+      "char_count": 2761,
+      "quality": 0.782,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0013.txt"
+    },
+    {
+      "page_no": 14,
+      "char_count": 2666,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0014.txt"
+    },
+    {
+      "page_no": 15,
+      "char_count": 2995,
+      "quality": 0.777,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0015.txt"
+    },
+    {
+      "page_no": 16,
+      "char_count": 2290,
+      "quality": 0.749,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0016.txt"
+    },
+    {
+      "page_no": 17,
+      "char_count": 2277,
+      "quality": 0.753,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0017.txt"
+    },
+    {
+      "page_no": 18,
+      "char_count": 2400,
+      "quality": 0.745,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0018.txt"
+    },
+    {
+      "page_no": 19,
+      "char_count": 1427,
+      "quality": 0.731,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0019.txt"
+    },
+    {
+      "page_no": 20,
+      "char_count": 2372,
+      "quality": 0.764,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0020.txt"
+    },
+    {
+      "page_no": 21,
+      "char_count": 2826,
+      "quality": 0.771,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0021.txt"
+    },
+    {
+      "page_no": 22,
+      "char_count": 1611,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0022.txt"
+    },
+    {
+      "page_no": 23,
+      "char_count": 2254,
+      "quality": 0.74,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0023.txt"
+    },
+    {
+      "page_no": 24,
+      "char_count": 2477,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0024.txt"
+    },
+    {
+      "page_no": 25,
+      "char_count": 2628,
+      "quality": 0.751,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0025.txt"
+    },
+    {
+      "page_no": 26,
+      "char_count": 2473,
+      "quality": 0.751,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0026.txt"
+    },
+    {
+      "page_no": 27,
+      "char_count": 2465,
+      "quality": 0.756,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0027.txt"
+    },
+    {
+      "page_no": 28,
+      "char_count": 2094,
+      "quality": 0.734,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0028.txt"
+    },
+    {
+      "page_no": 29,
+      "char_count": 3030,
+      "quality": 0.768,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0029.txt"
+    },
+    {
+      "page_no": 30,
+      "char_count": 2647,
+      "quality": 0.767,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0030.txt"
+    },
+    {
+      "page_no": 31,
+      "char_count": 2052,
+      "quality": 0.759,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0031.txt"
+    },
+    {
+      "page_no": 32,
+      "char_count": 2277,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0032.txt"
+    },
+    {
+      "page_no": 33,
+      "char_count": 1859,
+      "quality": 0.731,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0033.txt"
+    },
+    {
+      "page_no": 34,
+      "char_count": 2242,
+      "quality": 0.736,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0034.txt"
+    },
+    {
+      "page_no": 35,
+      "char_count": 3229,
+      "quality": 0.673,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0035.txt"
+    },
+    {
+      "page_no": 36,
+      "char_count": 773,
+      "quality": 0.633,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0036.txt"
+    },
+    {
+      "page_no": 37,
+      "char_count": 2909,
+      "quality": 0.775,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0037.txt"
+    },
+    {
+      "page_no": 38,
+      "char_count": 4089,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0038.txt"
+    },
+    {
+      "page_no": 39,
+      "char_count": 3456,
+      "quality": 0.781,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0039.txt"
+    },
+    {
+      "page_no": 40,
+      "char_count": 1086,
+      "quality": 0.761,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0040.txt"
+    },
+    {
+      "page_no": 41,
+      "char_count": 3771,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0041.txt"
+    },
+    {
+      "page_no": 42,
+      "char_count": 4625,
+      "quality": 0.779,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0042.txt"
+    },
+    {
+      "page_no": 43,
+      "char_count": 2343,
+      "quality": 0.771,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0043.txt"
+    },
+    {
+      "page_no": 44,
+      "char_count": 946,
+      "quality": 0.593,
+      "ocr": false,
+      "width": 612.1199951171875,
+      "height": 792.1199951171875,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0044.txt"
+    },
+    {
+      "page_no": 45,
+      "char_count": 0,
+      "quality": 0.0,
+      "ocr": true,
+      "width": 612.0,
+      "height": 792.0,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0045.txt"
+    },
+    {
+      "page_no": 46,
+      "char_count": 248,
+      "quality": 0.443,
+      "ocr": false,
+      "width": 612.0,
+      "height": 792.0,
+      "text_path": "data/derived/books/norma-internacional-43d8fd82/pages/p0046.txt"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "book_id": "norma-internacional-43d8fd82",
+      "ordinal": 1,
+      "level": 1,
+      "title": "NORMA MEXICANA IMNC Sistemas de gestión de la calidad – Requisitos",
+      "start_page": 1,
+      "end_page": 13,
+      "parent_id": null,
+      "topics": [
+        "gestión",
+        "imnc",
+        "norma",
+        "calidad",
+        "mexicana",
+        "organización",
+        "procesos",
+        "nmx-cc",
+        "derechos",
+        "requisitos"
+      ],
+      "sections": [
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s01-85dbdd",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 1,
+          "title": "Prefacio",
+          "start_page": 3,
+          "end_page": 3
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s02-e57fdf",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 2,
+          "title": "Contenido",
+          "start_page": 4,
+          "end_page": 5
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s03-a98d4e",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 3,
+          "title": "Prólogo",
+          "start_page": 6,
+          "end_page": 6
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s04-38a410",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 4,
+          "title": "Prólogo de la Norma Internacional",
+          "start_page": 7,
+          "end_page": 7
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s05-5db3af",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 5,
+          "title": "Prólogo de la versión en español",
+          "start_page": 8,
+          "end_page": 8
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch01-3c4c5a--s06-5a52fe",
+          "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+          "ordinal": 6,
+          "title": "0 Introducción",
+          "start_page": 9,
+          "end_page": 13
+        }
+      ]
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "book_id": "norma-internacional-43d8fd82",
+      "ordinal": 2,
+      "level": 1,
+      "title": "Sistemas de gestión de la calidad – Requisitos",
+      "start_page": 14,
+      "end_page": 46,
+      "parent_id": null,
+      "topics": [
+        "organización",
+        "gestión",
+        "calidad",
+        "debe",
+        "requisitos",
+        "servicios",
+        "productos",
+        "imnc",
+        "sistema",
+        "información"
+      ],
+      "sections": [
+        {
+          "id": "norma-internacional-43d8fd82--ch02-39c65a--s01-35e92e",
+          "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+          "ordinal": 1,
+          "title": "Anexo A (informativo) Aclaración de la nueva estructura, terminología y conceptos",
+          "start_page": 37,
+          "end_page": 40
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch02-39c65a--s02-4caac4",
+          "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+          "ordinal": 2,
+          "title": "Anexo B (informativo) Otras Normas Internacionales sobre gestión de la calidad y sistemas de",
+          "start_page": 41,
+          "end_page": 41
+        },
+        {
+          "id": "norma-internacional-43d8fd82--ch02-39c65a--s03-f8546c",
+          "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+          "ordinal": 3,
+          "title": "gestión de la calidad desarrolladas por el Comité Técnico ISO/TC 176",
+          "start_page": 41,
+          "end_page": 46
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "norma-internacional-43d8fd82--tab01-cb7a1d",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "page_no": 37,
+      "caption": null,
+      "n_rows": 8,
+      "n_cols": 2,
+      "data": [
+        [
+          "NMX-9001-IMNC-2008",
+          "NMX-9001-IMNC-2015"
+        ],
+        [
+          "Productos",
+          "Productos y servicios"
+        ],
+        [
+          "Representante de la dirección",
+          "No se utiliza (Se asignan responsabilidades y autoridades similares pero ningún requisito para un único representante de la dirección)"
+        ],
+        [
+          "Documentación, manual de la calidad, procedimientos documentados, registros",
+          "Información documentada"
+        ],
+        [
+          "Ambiente de trabajo",
+          "Ambiente para la operación de los procesos"
+        ],
+        [
+          "Equipo de seguimiento y medición",
+          "Recursos de seguimiento y medición"
+        ],
+        [
+          "Productos comprados",
+          "Productos y servicios suministrados externamente"
+        ],
+        [
+          "Proveedor",
+          "Proveedor externo"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "norma-internacional-43d8fd82--tab02-98fbc4",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "page_no": 44,
+      "caption": null,
+      "n_rows": 21,
+      "n_cols": 8,
+      "data": [
+        [
+          "Otra norma internacional",
+          "Capitulo es esta norma internacional",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          null,
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        [
+          "ISO 9000",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 9004",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 10001",
+          null,
+          null,
+          null,
+          null,
+          "8.2.2, 8.5.1",
+          "9.1.2",
+          null
+        ],
+        [
+          "ISO 10002",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "9.1.2",
+          "10.2.1"
+        ],
+        [
+          "ISO 10003",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "9.1.2",
+          null
+        ],
+        [
+          "ISO 10004",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "9.1.2, 9.1.3",
+          null
+        ],
+        [
+          "ISO 10005",
+          null,
+          "5.3",
+          "6.1, 6.2",
+          "Todo",
+          "Todo",
+          "9.1",
+          "10.2"
+        ],
+        [
+          "ISO 10006",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 10007",
+          null,
+          null,
+          null,
+          null,
+          "8.5..2",
+          null,
+          null
+        ],
+        [
+          "ISO 10008",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 10012",
+          null,
+          null,
+          null,
+          "7.1.5",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISO/TR 10013",
+          null,
+          null,
+          null,
+          "7.5",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISO 10014",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 10015",
+          null,
+          null,
+          null,
+          "7.2",
+          null,
+          null,
+          null
+        ],
+        [
+          "ISO/TR 10017",
+          null,
+          null,
+          null,
+          "7.1.5",
+          null,
+          "9.1",
+          null
+        ],
+        [
+          "ISO 10018",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo",
+          "Todo"
+        ],
+        [
+          "ISO 10019",
+          null,
+          null,
+          null,
+          null,
+          "8.4",
+          null,
+          null
+        ],
+        [
+          "ISO 19011",
+          null,
+          null,
+          null,
+          null,
+          null,
+          "9.2",
+          null
+        ],
+        [
+          "NOTA “Todo” indica que todos los apartados en el capítulo específico de esta Norma están relacionados con la otra Norma Internacional.",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    }
+  ],
+  "figures": [
+    {
+      "id": "norma-internacional-43d8fd82--fig01-356a19",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "page_no": 1,
+      "caption": null,
+      "image_path": "data/derived/books/norma-internacional-43d8fd82/figures/p0001_200a200cd9.jpeg",
+      "width": 218,
+      "height": 198,
+      "kind": "figure"
+    },
+    {
+      "id": "norma-internacional-43d8fd82--fig02-17ba07",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "page_no": 11,
+      "caption": "Figura 1. – Representación esquemática de los elementos de un proceso",
+      "image_path": "data/derived/books/norma-internacional-43d8fd82/figures/p0011_cacd364ac6.png",
+      "width": 1007,
+      "height": 457,
+      "kind": "figure"
+    },
+    {
+      "id": "norma-internacional-43d8fd82--fig03-7b5200",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "page_no": 12,
+      "caption": "Figura 2. – Representación de la estructura de esta norma mexicana con el ciclo PHVA",
+      "image_path": "data/derived/books/norma-internacional-43d8fd82/figures/p0012_2322b2252c.png",
+      "width": 655,
+      "height": 493,
+      "kind": "figure"
+    }
+  ],
+  "bibliography": [],
+  "topics": [
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t01-653a56",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "gestión",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t02-8aefff",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "imnc",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t03-eb7920",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "norma",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t04-28c668",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "calidad",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t05-72d36d",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "mexicana",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t06-70b1b0",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "organización",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t07-d7b74f",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "procesos",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t08-9609b6",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "nmx-cc",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t09-d18c74",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "derechos",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch01-3c4c5a--t10-696f84",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch01-3c4c5a",
+      "name": "requisitos",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t11-70b1b0",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "organización",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t12-653a56",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "gestión",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t13-28c668",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "calidad",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t14-d79278",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "debe",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t15-696f84",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "requisitos",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t16-d10a6c",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "servicios",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t17-2d7e7d",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "productos",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t18-8aefff",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "imnc",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t19-2bd603",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "sistema",
+      "weight": 1.0
+    },
+    {
+      "id": "norma-internacional-43d8fd82--ch02-39c65a--t20-e8efa0",
+      "book_id": "norma-internacional-43d8fd82",
+      "chapter_id": "norma-internacional-43d8fd82--ch02-39c65a",
+      "name": "información",
+      "weight": 1.0
+    }
+  ]
+}

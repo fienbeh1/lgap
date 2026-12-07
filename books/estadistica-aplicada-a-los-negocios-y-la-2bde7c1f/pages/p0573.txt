@@ -1,0 +1,49 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+Los coeficientes de determinación, esto es, R2 y R2 ajustado, se reportan en la parte de
+arriba del resumen de la captura de pantalla y están resaltadas en amarillo. El valor R2 es de
+75.0%, así que las cinco variables independientes representan tres cuartos de la variación del
+ingreso familiar. El R2 ajustado mide la fuerza de la relación entre el grupo de variables independientes y el ingreso familiar, y representa también el número de variables en la ecuación de
+regresión. El R2 ajustado indica que las cinco variables representan 68.4% de la varianza del
+ingreso familiar. Estos dos factores sugieren que las variables independientes propuestas son
+útiles para pronosticar el ingreso familiar.
+La captura de pantalla incluye también la ecuación de regresión:
+.001(Hipoteca)
+1.807(Género)
+Yˆ
+70.61
+.07(Valor)
+1.62(Educación)
+0.12(Edad)
+Hay que tener cuidado con esta interpretación. Tanto el ingreso como el valor de la casa están
+en miles de dólares. He aquí un resumen:
+1.
+Un aumento de 1 000 dólares del valor de la casa sugiere un incremento de 70 dólares en
+el ingreso familiar. Un aumento de un año de educación eleva el ingreso en 1 620 dólares,
+y un año más de edad reduce el ingreso en 120 dólares, y un incremento de 1 000 dólares de la hipoteca reduce el ingreso en un dólar.
+2.
+Si un hombre es el cabeza de familia, el valor del ingreso familiar se elevará en 1 807 dólares. Recuerde que “mujer” fue codificado como 0, y “hombre” como 1, así que un hombre
+como cabeza de familia está relacionado positivamente con el valor de la casa.
+3.
+La edad de la cabeza de familia y el pago mensual de la hipoteca están inversamente relacionados con el ingreso familiar. Esto es cierto porque el signo del coeficiente de regresión
+es negativo.
+A continuación realizamos la prueba de la hipótesis global. Aquí verificamos si cualquiera
+de los coeficientes de regresión es distinto de 0. Aplicamos un nivel de significancia de 0.05.
+H0: 1  2  3  4  5  0
+H1: No todos los  son 0.
+El valor p de la tabla (celda F12) es 0.000. Como el valor p es menor al nivel de significancia,
+rechazamos la hipótesis nula y concluimos que cuando menos uno de los coeficientes de
+regresión no es igual a cero.
+En seguida evaluamos los coeficientes individuales de regresión. Consulte los valores p de
+la captura de pantalla para probar cada coeficiente de regresión. Están reportados en las celdas E18 a E22. Las hipótesis nula y alternativa son:
+H1: i Z 0
+H0: i  0
+El subíndice i representa cualquier variable dependiente particular. Utilizando otra vez los niveles de significancia 0.05, los valores p de los coeficientes de regresión del valor de la casa, años
+de educación y género son menores a 0.05. Concluimos que estos coeficientes de regresión
+no son iguales a 0 y son factores de predicción significativos del ingreso familiar. En el caso de
+edad y monto de la hipoteca, los valores p son mayores al nivel de significancia 0.05, así que
+no rechazamos la hipótesis nula. Los coeficientes de regresión de estas dos variables no difieren de cero y no están relacionados con el ingreso familiar.
+Basándonos en los resultados de la prueba de cada uno de los coeficientes de regresión,
+concluimos que las variables edad e hipoteca no son factores de predicción eficaces del ingreso familiar. Por lo tanto, deben ser retirados de la ecuación de regresión múltiple. Recuerde que
+debemos retirar una variable independiente a la vez y rehacer el análisis para evaluar el efecto
+general de quitar dicha variable. Nuestra estrategia es retirar la variable que tenga el menor
+estadístico t o el mayor valor p. Esta variable es el monto de la hipoteca. A continuación se presenta el resultado del análisis de regresión sin la variable hipoteca:

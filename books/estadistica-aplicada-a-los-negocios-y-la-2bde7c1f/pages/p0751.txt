@@ -1,0 +1,70 @@
+CAPÍTULO 19 Control estadístico del proceso y administración de calidad
+Ejemplo
+La administradora de la ciudad de Grove City, Utah, está preocupada por el consumo del agua,
+en particular en los hogares unifamiliares. Le gustaría desarrollar un plan para reducirlo. Para
+investigar este problema, selecciona una muestra de 100 hogares y determina el consumo normal de agua diario para diversos fines. Éstos son los resultados de la muestra.
+Consumo de agua
+Galones por día
+Lavandería
+24.9
+Regar el jardín
+143.7
+Baño personal
+106.7
+Cocinar
+5.1
+Alberca
+28.3
+Lavar trastos
+12.3
+Lavar el automóvil
+10.4
+Beber
+7.9
+¿Cuál es el área con mayor consumo? ¿Dónde debe concentrar sus esfuerzos para reducir el
+consumo de agua?
+Solución
+Un diagrama de Pareto es útil para identificar las áreas principales de consumo de agua y enfocarse en aquéllas donde se pueda lograr la mayor reducción. El primer paso es convertir
+cada actividad en un porcentaje y luego ordenarlas de mayor a menor. El consumo total de
+agua por día es de 339.3 galones, que se determinó al sumar el total de galones que consumen las ocho actividades. La actividad que consume más es el riego del jardín, que corresponde a 143.7 galones por día, o 42.4% de la cantidad de agua. La siguiente categoría mayor es
+el baño personal, que representa 31.4% del agua. Estas dos actividades representan 73.8%
+del consumo.
+Consumo de agua
+Galones por día
+Porcentaje
+Lavandería
+24.9
+7.3
+Regar el jardín
+143.7
+42.4
+Baño personal
+106.7
+31.4
+Cocinar
+5.1
+1.5
+Alberca
+28.3
+8.3
+Lavar trastos
+12.3
+3.6
+Lavar el automóvil
+10.4
+3.1
+Beber
+7.9
+2.3
+Total
+339.3
+100.0
+Para trazar el diagrama de Pareto, inicie con la representación a escala del número de
+galones que se consumen en el eje vertical izquierdo, y el porcentaje correspondiente en el eje
+vertical derecho. Luego trace una barra vertical con la altura de la barra correspondiente a la
+actividad con el número mayor de eventos. En el ejemplo de Grove City, trace una barra vertical de la actividad de riego a una altura de 143.7 galones (llamado conteo). Continúe este procedimiento con las demás actividades, como se muestra en la captura de pantalla de Minitab
+de la gráfica 19-1.
+Debajo del diagrama enumere las actividades, su frecuencia y el porcentaje de tiempo en
+que se realizan. En el último renglón liste el porcentaje acumulado. Este renglón acumulado
+permite determinar con rapidez qué conjunto de actividades representa el mayor consumo de
+agua. Estos porcentajes acumulados se trazan arriba de las barras verticales. En el ejemplo

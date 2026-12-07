@@ -1,0 +1,59 @@
+de México. De 1950 a 1968 el índice de precios se construyó con base en el índice de
+precios al mayoreo en la Ciudad de México. A partir de 1969 se empezó a calcular
+el inpc.
+Actualmente, la elaboración del inpc se hace mediante un seguimiento de los precios de una canasta de productos y servicios específicos representativos del consumo de los hogares urbanos mexicanos. Estos productos específicos se agrupan para
+formar conjuntos aproximadamente homogéneos de bienes y servicios denominados
+genéricos. En la práctica, cada mes se cotizan alrededor de 235 000 precios, correspondientes a una muestra de 83 500 productos específicos, en 46 ciudades del país, que
+se agrupan en 283 conceptos genéricos. Los precios de estos productos se promedian
+de manera ponderada con base en la Encuesta Nacional de Ingresos y Gastos de los
+Hogares (enigh) realizada por el inegi en el 2010, formando 8 subíndices:
+r alimentos, bebidas y tabaco;
+r ropa, calzado y accesorios;
+r vivienda;
+r muebles, aparatos y accesorios domésticos;
+r salud y cuidado personal;
+r transporte;
+r educación y esparcimiento y
+r otros servicios.
+La agrupación de todos los subíndices y, en consecuencia, de todos los genéricos
+integra el inpc.
+Existe un subíndice especial del inpc, llamado índice de precios de la canasta
+básica (ipcb). Este subíndice está formado por 82 conceptos genéricos del inpc y mide
+el incremento de los precios de los productos que son básicos para la supervivencia
+de una familia.
+El inpc se expresa mediante una cifra que indica el incremento de los precios en
+relación a un período o año base, al cual se le asigna arbitrariamente el valor de 100.
+El período base utilizado actualmente es la segunda quincena de diciembre del 2010. Esto
+significa que el inpc para la segunda quincena de diciembre del 2010 se fijó en 100.
+Así, por ejemplo, el inpc del mes de junio del 2015 fue de 115.958, lo cual significa que
+la inflación aumentó en
+−
+=
+=
+115.958
+0.15958
+15.958% en el período que va de la
+segunda quincena de diciembre del 2010 al 30 de junio del 2015. En otras palabras, el
+conjunto de bienes y servicios que conforman la canasta del inpc aumento en 15.958%
+en promedio. Por lo tanto, un conjunto de bienes y servicios que se podían comprar
+con $100 en la segunda quincena de diciembre del 2010, se compraban con $115.958
+el 30 de junio del 2015.
+Año base de un índice de
+precios es el punto de referencia en el tiempo a partir
+del cual se efectúan las comparaciones de los cambios
+en los precios. También se
+conoce como año o período de
+referencia.
+Es usual medir la inflación en términos de un porcentaje, que puede ser quincenal,
+mensual o anual, y éste representa la tasa a la cual han aumentado los precios de la
+quincena, mes o año en consideración, en relación con los precios de la quincena, mes
+o año anterior. Por ejemplo, la tasa de inflación en el 2014 fue del 4.08% en el año; lo
+cual significa que los precios de la canasta de consumo utilizada para el cálculo de
+la inflación aumentaron 4.08%, en promedio, en el 2014 con relación al 2013. Es necesario dejar claro que el inpc mide el aumento promedio ponderado de los bienes y
+servicios utilizados en la elaboración del índice; por lo tanto, algunos bienes y servicios tuvieron incrementos por arriba del 4.08%, y otros incrementaron sus precios por
+abajo del 4.08%.
+La inflación individual que experimenta una persona depende del tipo de bienes y
+servicios que consume. El inpc es un promedio de lo que todos los mexicanos consumimos, y no mide el consumo particular de cada persona. Por tal motivo, la inflación
+“real” para una persona determinada puede ser más alta o más baja que la reportada
+por el inegi. Una persona o una familia pueden calcular su propia inflación utilizando
+Matemáticas financieras

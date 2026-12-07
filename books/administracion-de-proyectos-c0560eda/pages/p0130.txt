@@ -1,0 +1,37 @@
+106 Administración de proyectos
+En la distribuidora ferretera se desean recibir pedidos de clientes potenciales a través de Internet,
+así como valorar la posibilidad de elaborar las cotizaciones y que ellos las consulten por este mismo
+medio. Los clientes deberán registrarse con todos los datos necesarios para facturación y contacto.
+Los clientes podrán consultar el catálogo de la ferretera.
+Si el cliente acepta el pedido, se le dará la opción de la compra electrónica o por otros medios.
+La distribuidora no cuenta con almacén físico. Una vez que el cliente cierra el pedido, la distribuidora se encarga de las transacciones necesarias con los proveedores para que llegue la mercancía
+directamente desde los almacenes de éstos. Quiere que el sistema lleve el control de las compras que
+hace a sus proveedores.
+a) Llene el formato de Descripción de requisitos que se muestra a continuación
+con cada uno de los requisitos que haya detectado a partir de la lectura de los
+párrafos anteriores. Defina previamente y por escrito su escala de prioridad y
+estabilidad, así como su esquema de identificación de requisitos.
+ID
+Nombre
+Tipo
+Descripción
+Propósito
+Fuente
+Dependencias
+Confl ictos
+Prioridad
+Estabilidad
+Criterio de éxito
+Referencia cruzada
+Historial
+Fecha de creación
+Versión
+Autor
+Estado
+4) Cree una plantilla de EDT con WBS Chart Pro® para proyectos de colecta, entre alumnos, de fondos destinados a conciudadanos afectados por un desastre natural
+(terremoto, ciclón u otro). Auxíliese de alguna guía publicada en Internet para tal
+efecto.
+5) Los alumnos de 16 carreras de la universidad fueron convocados a participar en
+la primera Feria de Nuevos Productos. En la convocatoria se especifica que los
+equipos que sean aceptados deberán coordinarse con la Ing. Bertha Rodríguez en
+todos los rubros (logística, presupuesto u otro).

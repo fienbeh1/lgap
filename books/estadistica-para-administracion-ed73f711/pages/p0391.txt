@@ -1,0 +1,13 @@
+Solución del modelo de regresión lineal con Excel
+F   Figura 9.17  Rótulos de las variables (celdas C2 y D2).
+Por último, se oprime el botón Aceptar en esta ventana para realizar el cálculo de la regresión,
+cuyo Resumen de resultados se puede observar a partir de la celda B18 (Rango de salida), como
+se muestra en la figura 9.18.
+F   Figura 9.18  Cálculo de la regresión, cuyo Resumen de resultados se observa a partir de la
+celda B18 (Rango de salida).
+Con el Resumen de resultados podemos construir la ecuación de la línea de regresión del problema.
+De la figura 9.18, sección Coeficientes, se obtiene el valor de a (intercepción 5 1453.25) y el
+valor de la pendiente b (años x 5 1573), así como otros estadísticos que miden la bondad de
+ajuste del modelo, los cuales serán explicados más adelante. Con estos datos se construye la
+ecuación de regresión lineal para este problema:
+Y 5 1453.25 1 1573x.

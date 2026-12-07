@@ -1,0 +1,47 @@
+Sistemas de registro de inventario
+Como se dedican a la compraventa de mercancías, las empresas comercializadoras presentan una
+cuenta muy importante en su estado de situación fi nanciera o balance general: inventarios , que no
+aparece en el estado fi nanciero de empresas de servicios; en todo caso, en estas aparece la cuenta de
+inventario de materiales , en la que se registran los materiales disponibles para la prestación del servicio,
+pero que no son comercializados.
+Diferencias principales en el estado de resultados
+Cuentas
+Empresa de servicios
+Empresa comercial
+5. Inventario
+Esta cuenta no existe en las
+empresas de servicios.
+Se emplea para registrar la mercancía disponible para ser
+vendida.
+Registro de transacciones en empresas
+comercializadoras
+En las siguientes secciones de este capítulo se aplicará a las empresas comercializadoras la metodología
+estudiada en los cuatro módulos que integran el ciclo contable, lo cual implica analizar el efecto que
+tienen las transacciones en las cuentas contables, registrarlas mediante asientos contables, clasifi car los
+movimientos en el mayor general y elaborar las balanzas correspondientes; sin embargo, para simplifi -
+car su estudio contable solo se analizarán las cuentas contables y el registro de transacciones propias de
+este tipo de negocios. La atención se enfocará principalmente en las siguientes cuentas:
+• Inventario de mercancías .
+• Compras y cuentas relacionadas .
+• Ventas y cuentas relacionadas .
+Ya que conoces las diferencias principales entre una empresa de servicios y una comercializadora, navega por
+internet e identifi ca diferentes empresas de estos tipos; mediante esta investigación podrás identifi car noticias
+importantes relacionadas con empresas que participan en este sector económico.
+Inventario de mercancías
+Cuando una empresa se dedica a la comp raventa de mercancías, por lo general sucede que al fi nal del
+periodo contable queda una parte de los artículos sin venderse, la cual se conoce como
+inventario de mercancías. El inventario fi nal de un periodo contable se convertirá en
+el inventario inicial del siguiente. La cuenta inventario de mercancías está clasifi cada
+como un activo circulante y aparecerá en el balance general en este rubro; sin embargo, en este punto es importante resaltar que existen dos sistemas de registro para
+la contabilización de las mercancías: el periódico y el perpetuo, que se analizarán a
+continuación.
+Inventario de mercancías
+Mercancías no vendidas que una empresa comercializadora conserva al final de
+un periodo contable.
+Sistemas de registro de inventario
+Uno de los principales objetivos de un sistema contable es facilitar información fi nanciera para que accionistas, acreedores y demás usuarios puedan analizar los resultados del negocio y evaluar el potencial
+futuro de la compañía. Esta información se presenta al fi nal de cada periodo en los estados fi nancieros,
+por lo cual todos los procedimientos de generación de información contable para la elaboración de dichos estados deben hacerse de manera confi able y oportuna.
+Como se mencionó, en la partida de inventarios existen dos sistemas de registro que ayudarán a la
+empresa comercial a efectuar tales registros y calcular el costo de la mercancía vendida conforme al giro
+al que corresponda. Estos dos sistemas se denominan perpetuo y periódico.

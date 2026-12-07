@@ -1,0 +1,82 @@
+a) la tasa de inflación en el segundo semestre del 2014 y
+b) la tasa de inflación mensual promedio para el segundo semestre del 2014.
+Solución
+a) Por la fórmula (6.11) se tiene,
+O =
+−
+=
+=
+116.059
+112.722
+0.0296
+2.96% para el segundo semestre del año
+b) En realidad la inflación mensual fue variable; sin embargo, se puede obtener
+una tasa mensual de inflación media o promedio, cuyo efecto final es exactamente el mismo que el obtenido al acumular las tasas mensuales reales; esto
+es, el 2.96% en el semestre.
+La tasa de inflación mensual promedio será equivalente a una tasa compuesta mensual que haga que el índice pase de 112.722 a 116.059 en 6 meses.
+La tasa de inflación mensual promedio se puede calcular al despejar l de la
+fórmula (6.12). Esto es,
+O =
+−
+=
+−
+=
+=
+VC
+VR
+116.059
+112.722
+0.00487
+0.487%
+n
+mensual promedio
+■
+La siguiente fórmula se utiliza para calcular la tasa de inflación promedio por período,
+lp, a partir de una tasa de inflación l acumulada por n períodos.
+O
+O
+=
++
+−
+n
+p
+(6.16)
+Utilice la fórmula (6.16) y O 2.96% para resolver el inciso b) del ejemplo 6.47.
+O
+O
+=
++
+−
+=
++
+−
+=
+=
+0.0296
+0.00487
+0.487%
+n
+p
+mensual promedio
+El dinero puede invertirse y ganar intereses y, por lo tanto, su valor aumenta a través del tiempo. Pero si hay inflación, el poder adquisitivo o poder de compra del dinero
+disminuye, aún ganando intereses. La inflación hace que el dinero futuro sea menos
+valioso que el dinero presente. Por ejemplo, si una persona ahorra $10 000 y el banco le
+paga 10% de interés anual capitalizable cada año, al cabo de un año recibe un monto
+de (10 000) (1.10)  $11 000. Pero si en ese año la tasa de inflación es del 15% anual,
+esta persona estaría perdiendo dinero; se estaría descapitalizando, ya que al final del
+año los $11 000 que obtuvo ni siquiera alcanzarían a reponer el poder de compra de su
+capital inicial, que ahora tendría que ser de (10 000) (1.15)  $11 500. En cambio, si la
+tasa de interés hubiera sido del 20% anual capitalizable cada año, el monto al final del
+año sería de (10 000) (1.20)  $12 000; en este caso, el ahorrador tendría un incremento
+en el poder adquisitivo de $12 000  $11 500  $500, los cuales pueden gastarse o bien
+reinvertirse a fin de incrementar el capital. Si la tasa de interés hubiera sido igual a la
+tasa de inflación, el poder adquisitivo del capital se habría mantenido intacto. En este
+caso, el ahorrador simplemente mantiene su poder de compra.
+Con respecto al dinero invertido en instrumentos financieros, se tendrá una pérdida en el poder adquisitivo, o poder de compra, de la moneda si la tasa de inflación es
+mayor que la tasa de interés. Se tendrá un aumento en el poder de compra si la tasa
+de interés es mayor que la tasa de inflación. Si la tasa de interés es igual a la tasa de
+inflación, entonces se mantiene el poder de compra.
+Ejemplo 6.48
+Una silla de madera cuesta actualmente $530, comprada en la fábrica. Usted dispone
+en este momento de $11 660 y puede usarlos en comprar varias de estas sillas y hacer
+Matemáticas financieras

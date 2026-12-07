@@ -1,0 +1,41 @@
+a) el abono quincenal,
+b) el interés total que se paga por el financiamiento,
+c) el precio que se paga por el reloj al ser comprado a crédito y
+d) la tasa de interés anual realmente cobrada en la quincena doce.
+3. Un préstamo de $60 000 se va a amortizar en 2 años mediante pagos mensuales a la tasa de interés global del 30%. Calcule el valor del pago mensual.
+4. Arturo compró un juego de 4 llantas para su automóvil a un precio de
+contado de $8300 mediante un pago inicial del 15% y 18 pagos mensuales
+de $544.80 cada uno. Calcule la tasa de interés anual global cobrada.
+5. Un crédito se amortiza con 13 abonos mensuales de $10 954.49, los cuales
+incluyen intereses del 22% anual global. Diga cuál fue el capital solicitado
+en préstamo.
+6. Aparte del método de amortización con interés global, que es muy sencillo
+de aplicar, existe otro similar, llamado método americano simple. Investigue
+en algún libro o en Internet en qué consiste este método de amortización
+y utilícelo para resolver el siguiente ejercicio.
+Una persona solicita un préstamo de $10 000 a pagar en 4 cuotas mensuales mediante el método americano simple. Si la tasa de interés es
+del 23% anual, encuentre el valor de las cuotas utilizando una tabla de
+amortización.
+8.2 Amortización constante
+Los métodos de amortización constante y gradual se basan en el saldo insoluto para
+el cobro de los intereses. La palabra insoluto significa no pagado; por lo tanto, un método de amortización donde los intereses se cobran sobre el saldo que queda por pagar
+cada vez que se realiza un abono recibe el nombre de amortización con intereses sobre
+saldos insolutos.
+El método de amortización constante consiste en pagar una deuda de tal manera
+que la cantidad destinada a reducir el capital de ésta es siempre la misma, y se calcula
+dividiendo el capital original entre el número de períodos de pago; esto es:
+A los intereses cobrados sobre saldos insolutos también
+se les conoce como intereses
+sobre saldo deudor.
+a
+P
+n
+(8.1)
+En este método de amortización los abonos o cuotas efectuados son decrecientes
+debido a que los intereses se calculan sobre el saldo insoluto, el cual disminuye con
+cada amortización.
+donde a es la amortización constante.
+Ejemplo 8.2
+Resuelva el ejemplo 8.1 mediante el método de amortización constante y compare los
+resultados obtenidos.
+Matemáticas financieras

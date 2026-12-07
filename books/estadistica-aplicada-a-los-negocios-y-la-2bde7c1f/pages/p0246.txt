@@ -1,0 +1,86 @@
+Respuestas a las autoevaluaciones
+Capítulo 6
+Respuestas a las autoevaluaciones
+b)
+6-1
+a)
+x
+P(x)
+xP(x)
+Número
+de puntos
+Probabilidad
+$ .80
+.30
+0.24
+.90
+.50
+0.45
+1.20
+.20
+0.24
+0.93
+La media es de 93 centavos.
+c)
+x
+P(x)
+(x  )
+(x  )2P (x )
+$0.80
+.30
+0.13
+.00507
+0.90
+.50
+0.03
+.00045
+1.20
+.20
+0.27
+.01458
+.02010
+La varianza es de 0.02010, y la desviación estándar,
+de 14 centavos.
+Total
+6  1.00
+6-3
+a) Es razonable, porque a cada empleado se le hace un
+depósito directo o no se le hace; los empleados son
+independientes; la probabilidad de que se hagan
+depósitos directos es de 0.80 en el caso de todos, y
+se cuentan los empleados de 7 que se benefician del
+servicio.
+b) P(7)  7C7 (.80)7 (.20)0  .2097
+c) P(4)  7C4 (.80)4 (.20)3  .1147
+d) Las respuestas concuerdan.
+6-4
+n  4,   .60
+a) P(x  2)  .346
+b) P(x 2)  .526
+c) P(x  2)  1  .526  .474
+b)
+Probabilidad
+a 8!
+Número de puntos
+12!
+5!7!
+3!5! b a 4!
+2!2!b
+P(3)  8C3 4C2
+12C5
+
+6-5
+c)
+, o 1.
+ (56)(6)
+ .424
+6-2
+a) Discreta, pues los valores $0.80, $0.90 y $1.20 se
+6-6
+  4 000(.0002)  0.8
+encuentran claramente separados entre sí. Asimismo,
+la suma de las probabilidades es 1.00 y los resultados
+son mutuamente excluyentes.
+P(1)  0.81e0.8
+1!
+ .3595

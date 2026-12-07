@@ -1,0 +1,85 @@
+CAPÍTULO 3 Oferta y demanda
+◆
+Demanda, oferta y equilibrio
+de mercado
+Curva de demanda
+La ley de la demanda señala que conforme el precio
+de un bien o servicio baja, su cantidad demandada
+aumenta. Podemos ilustrar la ley de la demanda con
+una gráfica de la curva de demanda o mediante una
+ecuación. Cuando la curva de demanda es una línea
+recta, se describe mediante esta ecuación:
+P = a - bQD,
+donde P es el precio y QD es la cantidad demandada.
+a y b son constantes positivas que se denominan
+parámetros.
+Esta ecuación nos indica tres cosas:
+1. El precio al cual nadie está dispuesto a comprar
+el bien. Es decir, si el precio es a, la cantidad
+demandada es cero (QD es cero). Puede ver el
+precio a en la gráfica de la figura 1; es el precio al
+cual la curva de demanda toca el eje de las y, lo que
+llamamos la “intersección con el eje de las y”.
+2. Conforme baja el precio, la cantidad demandada
+aumenta. QD es un número positivo; por lo tanto,
+el precio P debe ser menor que a, y conforme
+éste disminuye QD aumenta. El precio P se vuelve
+más pequeño. Es decir, a medida que disminuye
+el precio máximo que los compradores están
+dispuestos a pagar por la última unidad del bien,
+la cantidad demandada aumenta.
+3. La constante b nos dice qué tan rápido disminuye
+el precio máximo que alguien está dispuesto a
+pagar por el bien a medida que la cantidad
+demandada aumenta. En otras palabras, la
+constante b indica la inclinación de la curva
+de demanda. La ecuación nos dice que la
+pendiente de la curva de demanda es –b.
+Precio (P )
+La intersección con
+el eje de las y es a
+a
+La pendiente es –b
+Demanda
+Cantidad demandada (QD)
+Figura 1 Curva de demanda
+Curva de oferta
+La ley de la oferta señala que conforme el precio de
+un bien o servicio sube, la cantidad ofrecida aumenta.
+Podemos ilustrar la ley de la oferta con una gráfica de
+la curva de oferta o mediante una ecuación. Cuando la
+curva de oferta es una línea recta, se describe mediante
+esta ecuación:
+P = c + dQS,
+donde P es el precio y QS es la cantidad ofrecida.
+c y d son constantes positivas que se denominan
+parámetros.
+Esta ecuación nos indica tres cosas:
+1. El precio al cual los vendedores no están dispuestos
+a ofertar el bien. Es decir, si el precio es c, nadie
+estará dispuesto a vender el bien (QS es cero).
+Puede observar el precio c en la figura 2; es el
+precio al cual la curva de oferta toca el eje de
+las y , lo que llamamos la “intersección con el
+eje de las y”.
+2. Conforme sube el precio, la cantidad ofrecida
+aumenta. QS es un número positivo; por lo tanto,
+el precio P debe ser mayor que c, y conforme el
+precio QS aumenta, P aumenta. Es decir, a medida
+que sube el precio mínimo que los vendedores
+están dispuestos a aceptar por la última unidad,
+aumenta la cantidad ofertada.
+3. La constante d nos dice qué tan rápido sube
+el precio mínimo al que alguien está dispuesto
+a vender el bien cuando aumenta la cantidad.
+Es decir, la constante d indica la inclinación de
+la curva de oferta. La ecuación nos dice que la
+pendiente de la curva de oferta es d.
+Precio (P )
+Oferta
+La intersección con
+el eje de las y es c
+La pendiente es d
+c
+Cantidad ofrecida (QO)
+Figura 2 Curva de oferta

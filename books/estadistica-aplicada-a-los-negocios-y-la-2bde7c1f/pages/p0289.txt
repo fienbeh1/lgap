@@ -1,0 +1,36 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+4.
+Fred decidió estudiar el número de exenciones reclamadas en las declaraciones personales de impuestos que preparó en 2007.
+Los datos se resumen en la siguiente tabla:
+Exenciones
+Porcentaje
+a) ¿Cuál es el número medio de exenciones por declaración?
+b) ¿Cuál es la varianza del número de exenciones por declaración?
+5.
+En un memorándum a todos los involucrados en la preparación de las declaraciones de impuestos, el IRS indicó que la cantidad media de reembolsos fue $1 600, con una desviación estándar de $850. Asuma que la distribución de las cantidades devueltas sigue una distribución normal.
+a) ¿Qué porcentaje de las devoluciones estuvo entre $1 600 y $2 000?
+b) ¿Qué porcentaje de las devoluciones estuvo entre $900 y $2 000?
+c) De acuerdo con la información anterior, ¿qué porcentaje de las devoluciones fue de menos de $0? Es decir, el contribuyente
+aún le debe al IRS.
+6.
+Durante el ejercicio de 2008, Fred Friendly completó un total de 80 declaraciones. Desarrolló la siguiente tabla que resume la
+relación entre el número de dependientes económicos y el hecho de que el cliente recibiera o no una devolución.
+Dependientes
+Devolución
+3 o más
+Total
+Sí
+No
+Total
+a) ¿Qué nombre recibe esta tabla?
+b) ¿Cuál es la probabilidad de seleccionar un cliente que recibió una devolución?
+c) ¿Cuál es la probabilidad de seleccionar un cliente que recibió una devolución o tenía un dependiente?
+d) Dado que el cliente recibió una devolución, ¿cuál es la probabilidad de que tuviera un dependiente?
+e) ¿Cuál es la probabilidad de seleccionar un cliente que no recibió devolución y tenía un dependiente?
+7.
+El IRS permite a los contribuyentes elegir que el IRS calcule la cantidad de la devolución de sus impuestos. Durante una época
+muy ocupada, el número de declaraciones que recibió el Centro de Servicio Springfield, que solicitó este servicio, sigue una distribución de Poisson con una media de tres por día. ¿Cuál es la probabilidad de que en un día en particular:
+a) no haya solicitudes?
+b) aparezcan exactamente tres solicitudes?
+c) se efectúen cinco o más solicitudes?
+d) no haya solicitudes en dos días consecutivos?

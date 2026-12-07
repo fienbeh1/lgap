@@ -1,0 +1,166 @@
+CAPÍTULO 19
+35.
+H0: Las tasas son iguales; H1: Las tasas no son iguales.
+Se rechaza H0 si H > 5.991. H  0.082. No rechace H0.
+37.
+H0: Las poblaciones son las mismas. H1: Las poblaciones difieren.
+Rechace H0 si H > 7.815. H  14.30. Rechace H0.
+1.
+0.5
+0.4
+0.3
+0.2
+0.1
+Problema
+no corregido
+rs  1 
+6(78)
+12(122  1)  0.727
+39.
+H0: No hay correlación entre los rangos de los entrenadores y de
+los cronistas deportivos.
+H1: Hay una correlación positiva entre los rangos de los
+entrenadores y de los cronistas deportivos.
+Rechace H0 si t > 1.812.
+t  0.727A
+Poco amigable
+Error en
+la factura
+Precio alto
+Espera larga
+12  2
+1  (.727)2  3.348
+Conteo
+Porcentaje
+Porc.
+acumulado
+Se rechaza H0. Hay una correlación positiva entre los escritores
+deportivos y los entrenadores.
+41.
+a) H0: No hay diferencia entre las distribuciones de los precios de
+venta en los cinco municipios. H1: Hay una diferencia entre las
+distribuciones de los precios de venta de los cinco municipios.
+Se rechaza H0 si H es mayor que 9.488. El valor calculado de H
+es 4.70, por lo que se rechaza la hipótesis nula. Los datos de la
+muestra no sugieren una diferencia entre las distribuciones de
+los precios de venta.
+b) H0: No hay diferencia entre las distribuciones de los precios de
+Casi 67% de las quejas se refieren al problema que no está siendo
+corregido y a que el precio es demasiado alto.
+3.
+La variación casual es de naturaleza aleatoria; como la causa es
+una variedad de factores, no se puede eliminar por completo. La
+variación asignable no es aleatoria; en general, se debe a una
+causa específica y se puede eliminar.
+5.
+a) El factor A2 es 0.729.
+b) El valor de D3 es 0, y para D4 es 2.282.
+7.
+a)
+venta dependiendo del número de recámaras. H1: Hay una
+diferencia entre las distribuciones de los precios de venta
+dependiendo del número de recámaras. Se rechaza H0 si H es
+mayor que 9.448. El valor calculado de H es 16.34, por lo que
+se rechaza la hipótesis nula. Los datos de la muestra indican
+que hay una diferencia entre las distribuciones de los precios de
+venta con base en el número de recámaras. Nota: Combine 6 o
+más en un solo grupo.
+c) H0: No hay diferencia entre las distribuciones de las distancias
+LCS
+46.78
+x
+41.92
+desde el centro de la ciudad dependiendo de si la casa tiene
+alberca o no. H1: Hay una diferencia entre las distribuciones de
+las distancias desde el centro de la ciudad dependiendo de si la
+casa tiene una alberca o no. Se rechaza H0 si H es mayor que
+3.84. El valor calculado de H es 3.37, por lo que no se rechaza
+la hipótesis nula. Los datos de la muestra no sugieren una
+diferencia entre las distribuciones de las distancias.
+43.
+a) H0: Las distribuciones de los costos de mantenimiento de todos
+LCI
+37.06
+8:30
+9:30 10 10:30
+X
+,
+Medias
+R,
+Hora
+aritméticas
+Rango
+los fabricantes son las mismas.
+H1: Las distribuciones de los costos no son iguales.
+8:00 a.m.
+8:30 a.m.
+40.5
+9:00 a.m.
+9:30 a.m.
+10:00 a.m.
+41.5
+10:30 a.m.
+39.5
+Rechace H0 si H > 5.991.
+c (1 765)2
+(972)2
+(503)2
+H
+80(81)
+d
+3(81)
+8.29
+Se rechaza H0. Hay diferencia entre el costo de mantenimiento
+de los tres fabricantes de autobuses.
+b) H0: Las distribuciones de los costos de mantenimiento son
+251.5
+iguales para las capacidades de los autobuses.
+H1: Las distribuciones de los costos no son iguales.
+Rechace H0 si H > 7.815.
+6  6.67
+ 251.5
+R  40
+ 41.92
+X
+c (96.5)2
+(332.5)2
+(388.5)2
+(2 422.5)2
+H
+80(81)
+LCS  41.92  0.729(6.67)  46.78
+d
+LCI  41.92  0.729(6.67)  37.06
+b)
+Interpretando, la lectura media fue 341.92 grados Fahrenheit. Si
+el horno continúa operando según la evidencia de las primeras
+seis lecturas por hora, casi 99.7% de las lecturas medias se
+encontrarán entre 337.06 grados y 346.78 grados.
+9.
+a) La fracción defectuosa es 0.0507. El límite de control superior
+3(81)
+2.74
+No se rechaza H0. No hay diferencia entre los costos de
+mantenimiento de las cuatro distintas capacidades.
+c) H0: Las distribuciones son iguales.
+H1: Las distribuciones son diferentes.
+Rechace H0 si z < 1.96 o z > 1.96.
+es 0.0801 y el límite de control inferior es 0.0213.
+c) Sí, las muestras 7a. y 9a. indican que el proceso está fuera de
+2 252
+53(53
+1)
+control.
+c) El proceso parece permanecer igual.
+2.64 3 12.64
+W
+1.07
+(53) (27) (53
+1)
+c  37
+14  2.64
+11.
+B
+No rechace H0. Las distribuciones podrían ser iguales.
+Los límites de control son 0 y 7.5. El proceso está fuera de control
+en el séptimo día.

@@ -1,0 +1,52 @@
+Planifi cación del proyecto 143
+ES:05/02/09 EF:06/02/09
+ES:06/02/09 EF:06/02/09
+Actividad A
+ES:29/01/09 EF:29/01/09
+ES:29/01/09 EF:02/02/09
+Iniciación
+Actividad E
+Dur. 0 días
+Dur. 3 días
+Dur. 2 días
+ES:29/01/09 EF:30/01/09
+ES:02/02/09 EF:03/02/09
+ES:04/02/09 EF:04/02/09
+Actividad D
+Actividad B
+Actividad C
+Dur. 1 días
+Dur. 2 días
+Dur. 2 días
+Figura 4.14 Diagrama de red con ES y EF calculados
+cierre
+Dur. 0 días
+Al concluir este paso ya conocemos la duración esperada del proyecto, la cual es igual
+a la EF máxima de las actividades que no tienen sucesoras. Como en este caso hay una
+única actividad sin sucesor que es la 7 y su EF = 7, entonces ésa es la duración esperada
+del proyecto, y éste se concluiría el 6 de febrero.
+Paso 3. Calcular el Inicio más tardío (LS ) y la Terminación más tardía (LF ). Los
+inicios y terminaciones se estimarán en cantidad de días y posteriormente se pasarán
+a fechas para hacer más sencilla la explicación. Se procederá de derecha a izquierda
+(del fi n del proyecto hacia el inicio), nodo a nodo, calculando para cada uno la LF y
+la LS.
+3.1 Si la actividad no tiene sucesora, LF será igual a su EF.
+3.2 LS = LF – Dur.
+3.3 Si la actividad tiene sucesoras, LF será el menor de las LS de las actividades que
+la sucedan.
+Aplicación del paso 3 a cada actividad
+Fin
+Al no tener sucesora, LF = EF = 7. En términos de fecha, LF = 06/02/09.
+LS = LF – Dur = 7 – 0 = 7. Esto indica que lo más tarde que puede empezar la actividad
+es el mismo día y LS = 06/02/09.
+Actividad E
+Tiene una sola sucesora que es el Fin, por lo que LF = 7 (el LS del Fin).
+LS = LF – Dur = 7 – 2 = 5.
+En términos de fecha, LF = 06/02/09 y LS = 05/02/09.
+Actividad D
+Tiene una sola sucesora que es la actividad E, por lo que LF = 5 (el LS de la actividad E).
+En términos de fecha, esto signifi ca que si el LS (Inicio más tardío) de la actividad E es el
+05/02, entonces el LF (Terminación más tardía) de la actividad D debe ser el día laborable
+anterior y LF = 04/02.
+LS = LF – Dur = 5 – 1 = 4.
+En términos de fecha, LS = 04/02/09, ya que la duración es 1, empezando y concluyendo el mismo día.

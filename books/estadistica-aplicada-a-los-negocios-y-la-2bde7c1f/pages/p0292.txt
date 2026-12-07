@@ -1,0 +1,53 @@
+8.2 Métodos de muestreo
+3.
+Es imposible verificar de manera física todos los elementos de la población. Algunas
+poblaciones son infinitas. Sería imposible verificar toda el agua del lago Erie en lo que se
+refiere a niveles de bacterias, así que se eligen muestras en diversos lugares de él. Las
+poblaciones de peces, aves, serpientes o mosquitos son grandes, y se desplazan, nacen
+y mueren de manera continua. En lugar de intentar contar todos los patos que hay en
+Canadá o todos los peces del lago Pontchartrain, se hacen aproximaciones mediante
+diversas técnicas: se cuentan todos los patos que hay en un estanque, capturados al azar,
+se revisan las cestas de los cazadores o se colocan redes en lugares predeterminados en
+el lago.
+OA1 Explicar la razón por
+qué, con frecuencia, una
+muestra es la única forma
+viable para conocer algo
+sobre una población.
+4.
+Algunas pruebas son de naturaleza destructiva. Si los catadores de
+vino de Sutter Home Winery, California, se bebieran todo el vino para evaluar la vendimia, acabarían con la cosecha y no quedaría nada disponible
+para la venta. En el área de producción industrial: las placas de acero,
+cables y productos similares deben contar con una resistencia mínima a
+la tensión. Para cerciorarse de que el producto satisface la norma mínima,
+el departamento de control de calidad elige una muestra de la producción.
+Cada pieza se somete a tensión hasta que se rompe y se registra el punto
+de ruptura (medido en libras por pulgada cuadrada). Es obvio que si se
+sometieran todos los cables o todas las placas a pruebas de resistencia
+a la tensión no habría productos disponibles para vender o utilizar. Por la
+misma razón, sólo unas cuantas semillas se someten a pruebas de germinación en Burpee Seeds, Inc., antes de la temporada de siembra.
+5.
+Los resultados de la muestra son adecuados. Aunque se contara con recursos suficientes, es difícil que la precisión de una muestra de 100% —toda la población— resulte
+esencial en la mayoría de los casos. Por ejemplo, el gobierno federal utiliza una muestra
+de tiendas de comestibles distribuidas en Estados Unidos para determinar el índice mensual de precios de los alimentos. Los precios del pan, frijol, leche y otros productos de primera necesidad se incluyen en el índice. Resulta poco probable que la inclusión de todas
+las tiendas de comestibles de Estados Unidos influya significativamente en el índice, pues
+los precios de la leche, el pan y otros productos de primera necesidad no varían más de
+unos cuantos centavos de una cadena de tiendas a otra.
+Muestreo aleatorio simple
+El tipo de muestreo más común es el muestreo aleatorio simple.
+MUESTREO ALEATORIO SIMPLE Muestra seleccionada de manera que cada elemento o indiviOA2 Describir métodos para
+seleccionar una muestra.
+duo de la población tenga las mismas posibilidades de que se le incluya.
+Para ejemplificar el muestreo aleatorio simple y la selección, suponga que una población
+consta de 845 empleados de Nitra Industries, de la cual se va a elegir una muestra de 52
+empleados. Una forma de asegurarse de que todos los empleados de la población tienen las
+mismas posibilidades de que se les elija consiste en escribir primero el nombre de cada
+empleado en un papel y depositarlos todos en una caja. Después de mezclar todos los papeles, se efectúa la primera selección tomando uno de la caja sin mirarlo. Se repite este proceso hasta terminar de elegir la muestra de 52 empleados.
+Un método más conveniente de seleccionar una muestra aleatoria consiste en utilizar un
+número de identificación por cada empleado y una tabla de números aleatorios como la del
+apéndice B.6. Como su nombre lo indica, estos números se generaron mediante un proceso
+aleatorio (en este caso, con una computadora). La probabilidad de 0, 1, 2, …, 9 es la misma
+para cada dígito de un número. Por consiguiente, la probabilidad de que se seleccione al
+empleado 011 es la misma que tienen los empleados 722 o 382. Cuando se emplean númeUna tabla de números aleatorios es una forma eficiente de
+seleccionar a los miembros
+de una muestra.

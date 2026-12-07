@@ -1,0 +1,55 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+En consecuencia, se concluye que hay una probabilidad de 22% de que la siguiente orden llegue en menos de cinco segundos. La región se identifica como el área color marrón bajo la curva.
+0.06
+Exponencial, λ λ  1/20
+0.05
+0.04
+0.03
+0.02
+0.01
+0 10 20 30 40 50 60 70 80 90 100
+Los cálculos anteriores señalaron el área en la zona de la cola izquierda de la distribución
+exponencial como 
+  1/20, y el área entre 0 y 5 (es decir, el área que está por debajo de los
+5 segundos). ¿Qué pasa si usted se interesa en el área de la cola derecha? Para encontrarla,
+use la regla del complemento. Vea la fórmula (5-3) en la sección 5.4, página 154, capítulo 5.
+Para decirlo de otra forma, para encontrar la probabilidad de que la siguiente orden llegue en
+más de 40 segundos, se debe hallar la probabilidad de que la orden llegue en menos de 40
+segundos y restar el resultado de 1.00. Los pasos son:
+1.
+Encuentre la probabilidad de que una orden sea recibida en menos de 40 segundos.
+20 (40)
+.1353
+.8647
+P(Llegada
+6 40)
+e
+2.
+Encuentre la probabilidad de que una orden sea recibida en más de 40 segundos.
+7 40 )
+6 40 )
+.8647
+.1353
+P(Llegada
+P(Llegada
+Se concluye que la probabilidad de que pasarán 40 segundos o más antes de que se reciba la siguiente orden en la farmacia virtual es de 13.5 por ciento.
+Como seguramente habrá observado, existe cierta redundancia en este ejemplo. En general,
+si deseamos encontrar la probabilidad de un tiempo mayor que algún valor X, como 40 en las
+ecuaciones anteriores. Entonces:
+P(Llegada 
+ X )  1  P(Llegada 
+ X )  (1  ekx)  ekx
+En otras palabras, reste la fórmula (7-7) del número 1, y el área en la cola derecha es ekx.
+Por ello, la probabilidad de que pasen 40 segundos antes de que llegue la siguiente orden se
+calcula directamente, sin la ayuda de la regla del complemento, en la forma siguiente:
+0.06
+Exponencial, λ λ  1/20
+0.05
+0.04
+0.03
+0.02
+0.01
+0 10 20 30 40 50 60 70 80 90 100
+Si desea determinar la probabilidad de que pasarán más de 5 segundos pero menos de
+40 segundos para que llegue la siguiente orden, use la fórmula (7-7) con un valor x de 40, y
+reste el valor de la fórmula (7-7) donde x es 5.

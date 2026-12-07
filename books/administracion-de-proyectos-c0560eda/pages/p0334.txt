@@ -1,0 +1,51 @@
+310 Administración de proyectos
+esta recolección son dos: el documento donde se especifican los requisitos y la
+matriz de rastreo.
+Objetivos
+La recolección y documentación de requisitos tiene el propósito de patentizar las
+necesidades y expectativas de los involucrados para cumplir los objetivos del
+proyecto.
+Para redactar el documento de requisitos y la matriz de rastreo se muestran
+a continuación las entradas e insumos para esta fase; el proceso o acciones a
+seguir para lograr el resultado, y la salida o producto de la fase.
+Entradas
+Acta del proyecto
+Lista de involucrados
+•
+•
+Procesos
+Determinar las fuentes de requisitos y las técnicas para recolectarlos. Esta tarea la
+realiza un especialista en análisis y/o el director del proyecto. La principal
+fuente de requisitos son los involucrados en el proyecto, por lo que se debe
+leer la lista y comunicarse con ellos; otra fuente importante la constituyen
+las documentales, por lo que se recomienda realizar búsquedas tecnológicas o benchmarking. Las técnicas más empleadas para obtener requisitos
+son: entrevistas, cuestionarios y encuestas, observación, prototipos, grupos
+enfocados y otras técnicas de trabajo en grupo.
+Ejecutar la recolección.
+Analizar requisitos. Una vez que los requisitos se han obtenido de las fuentes
+pertinentes, deben ser analizados. El nivel de análisis puede variar de un
+proyecto a otro. En algunos casos basta con elaborar una lista ordenada.
+En otros casos se deben clasifi car, asignarles una prioridad, determinar cuán
+estables son (con el fi n de prever posteriores cambios), probablemente
+hacer modelos físicos o conceptuales, determinar cuáles son los criterios
+de éxito, revisar si hay dependencias o contradicciones, etcétera.
+Documentar requisitos. Éstos comienzan a defi nirse a un alto nivel y se van
+detallando progresivamente.
+Verifi car requisitos. Antes de convertirse en línea de base se debe verifi car que
+los requisitos sean no ambiguos (mensurables y capaces de ser probados),
+rastreables, completos, consistentes y aceptables para los involucrados
+clave.
+Redactar la matriz de rastreo. Es una tabla que enlaza requisitos desde su
+origen y a través del ciclo de vida del proyecto. Ayuda a asegurarse de que
+cada requisito añade valor mediante su enlace con un objetivo del negocio
+y del proyecto. Provee un medio para tener la certeza de que los requisitos
+aprobados son liberados al fi nal del proyecto.
+Preguntas guía. ¿Están claramente defi nidos y son medibles los requisitos del
+producto y del proyecto? ¿Se analizó detenidamente la información contenida en el acta del proyecto? ¿Se tiene una lista de los involucrados y fueros
+•
+•
+•
+•
+•
+•
+•

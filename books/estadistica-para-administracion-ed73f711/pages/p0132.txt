@@ -1,0 +1,52 @@
+Capítulo 2 Estadística descriptiva Parte 2
+C
+Cuadro 2.24
+Grupo
+SB51B
+SB55B
+Media (promedio)
+8.2
+9.5
+Desviación estándar
+0.5
+0.5
+Si solo se analiza la desviación estándar de los dos grupos se debe aceptar que la variabilidad de
+estos en lo que se refiere a las calificaciones obtenidas es la misma. Sin embargo, las medias son
+diferentes, lo que permite distinguir a cada grupo; es decir, el primer análisis debe revisarse. Una
+forma de hacerlo es calcular el coeficiente de variación en ambos grupos.
+Grupo SB51B
+CV 5 (0.5/8.2)100 5 6.1%
+Grupo SB55B
+CV 5 (0.5/9.5)100 5 5.2%
+Como se sabe, en cualquier medida de variabilidad, a mayor valor, más variabilidad. En este ejemplo, el grupo SB51 presenta una variabilidad relativa mayor que la del grupo SB55; es decir, este
+último fue más homogéneo en lo relativo a rendimiento que el grupo SB51.
+Una compañía papelera mandará hacer las cajas de carga para la nueva flotilla de camiones de
+tres toneladas. El jefe de embarques toma una muestra de 100 cajas y encuentra que la media del
+peso de las cajas es de 6 kilogramos con una desviación estándar de 250 gramos; además, el volumen de estas es de 0.5 m3, con una desviación estándar de 0.04 m3. Encontrar la variación de peso
+y volumen.
+EJEMPLO 45
+100%
+4.17%
+CV
+(
+)
+0.04
+0.5
+100%
+8%
+CV
+(
+)
+En este caso, la relación de la media del volumen es más variable que el peso de la caja.
+Cálculo del coeficiente de variabilidad en Excel
+Este se calcula al combinar la función de la media con la desviación estándar. Para cuando se
+trata de una muestra, el coeficiente se calcula de la manera siguiente:
+5(DESVEST (rango de datos) / PROMEDIO (rango de datos))*100
+Para encontrar el resultado correcto con la función en Excel se debe considerar que el rango de
+datos para ambas funciones debe ser el mismo.
+Medidas de forma
+Las medidas de forma son de gran utilidad para el investigador y el estudiante, ya que se puede
+describir la forma que toma una distribución de datos.
+Sesgo (asimetría)
+Las curvas que se utilizan para representar las observaciones de una serie de datos pueden ser simétricas o asimétricas (sesgadas). Las curvas simétricas son aquéllas que trazan una línea vertical
+desde el punto más alto de ella (la cima) hasta el eje horizontal. El área total de esta curva será

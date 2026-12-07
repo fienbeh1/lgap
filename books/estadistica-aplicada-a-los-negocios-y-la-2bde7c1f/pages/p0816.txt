@@ -1,0 +1,75 @@
+Apéndice B
+B.8 Factores de las tablas de control
+Tablas de
+Tablas
+promedios
+de rangos
+Número de
+elementos
+Factores de los
+Factores de la
+Factores de los
+límites de control
+línea central
+límites de control
+en la
+muestra,
+n
+A2
+d2
+D3
+D4
+1.880
+1.128
+3.267
+1.023
+1.693
+2.575
+.729
+2.059
+2.282
+.577
+2.326
+2.115
+.483
+2.534
+2.004
+.419
+2.704
+.076
+1.924
+.373
+2.847
+.136
+1.864
+.337
+2.970
+.184
+1.816
+.308
+3.078
+.223
+1.777
+.285
+3.173
+.256
+1.744
+.266
+3.258
+.284
+1.716
+.249
+3.336
+.308
+1.692
+.235
+3.407
+.329
+1.671
+.223
+3.472
+.348
+1.652
+FUENTE: Adaptado de American Society for Testing and Materials, Manual on
+Quality Control of Materials, 1951, tabla B2, p. 115. Para una tabla y una explicación más detalladas, vea Acheson J. Duncan, Quality Control and Industrial
+Statistics, 3a ed., Homewood, III: Richard D. Irwin, 1974, tabla M, p. 927.

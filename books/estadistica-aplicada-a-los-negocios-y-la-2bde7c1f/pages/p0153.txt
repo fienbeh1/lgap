@@ -1,0 +1,38 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+24. Silver Springs Moving and Storage, Inc., estudia la relación que existe entre el número de habitaciones en una mudanza y el número de horas que se requieren de trabajo para completarla.
+Como parte del análisis, el director de finanzas de Silver Springs creó el siguiente diagrama de
+dispersión.
+Horas
+Habitaciones
+a) ¿Cuántas mudanzas se incluyen en la muestra?
+b) ¿Parece que se requieren más horas de trabajo si la cantidad de habitaciones se incrementa,
+o las horas de trabajo disminuyen si aumenta la cantidad de habitaciones?
+25. El director de planeación de Devine Dining, Inc., desea estudiar la relación entre el género de
+un huésped y si éste ordena postre. Para investigar esta relación, recopiló la siguiente información de 200 consumidores.
+Género
+Orden de postre
+Hombre
+Mujer
+Total
+Sí
+No
+Total
+a) ¿Cuál es el nivel de medición de las dos variables?
+b) ¿Qué nombre recibe esta tabla?
+c) A partir de la evidencia que ofrece la tabla, ¿los hombres piden más postre que las mujeres?
+Explique su respuesta.
+26. Sky Resorts Inc., de Vermont, considera su fusión con Gulf Shores, Inc., de Alabama. El consejo directivo encuestó a 50 accionistas acerca de su posición sobre la fusión. Los resultados
+aparecen en seguida.
+Opinión
+Número de participación
+A favor
+En contra
+Indeciso
+Total
+Menos de 200
+200 a 1 000
+Más de 1 000
+Total
+a) ¿Cuál es el nivel de medición que se empleó en la tabla?
+b) ¿Qué nombre recibe esta tabla?
+c) ¿Qué grupo parece oponerse con más fuerza a la fusión?

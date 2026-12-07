@@ -1,0 +1,29 @@
+&QƥB@R
+Gráfica de columnas
+En un gráfico de columnas simples o de barras simples, la variable no presenta continuidad, por
+lo que las barras estarán separadas una de otra y la distancia entre ellas será menor que la base del
+rectángulo, por tanto su gráfico no puede llamarse histograma. Las variables discretas y las variables cualitativas pueden representarse mediante gráficos de columnas o de barras y su escala es
+nominal u ordinal en el eje de las abscisas, según sea el caso. En la figura 1.15 se muestra un gráfico con escala ordinal, con los datos de la variable discreta del número de hijos por familia en una
+comunidad rural de Jalisco, México.
+Familias
+Fuente: Datos hipotéticos.
+Gráfica 5
+Número de hijos
+F
+Figura 1.15 Número de hijos por familia en una comunidad rural de Jalisco, México.
+El objetivo de los histogramas, las gráficas de columnas y las gráficas de barras no es solo
+mostrar mediante una representación visual los datos sino, fundamentalmente, también tres características importantes del comportamiento de la variable que se representa. Estas características son:
+1. En el histograma y gráficas de columnas o barras (depende de la variable), la forma o distribución que presenta se debe a la existencia de simetría o asimetría (derecha o izquierda) en la
+distribución de los datos.
+2. Si hay algún intervalo o barra donde se acumulan los datos o aparece una tendencia posicional
+de los mismos.
+3. El grado de dispersión o variabilidad de los datos, cuando se analiza el caso de variables cuantitativas continuas.
+Gráfica 6
+Distribución porcentual de calificaciones de 27 estudiantes del examen propedéutico
+para la maestría en Administración
+%
+Calificaciones
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.16 Histograma de porcentajes.

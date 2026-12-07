@@ -1,0 +1,59 @@
+Ejercicios del capítulo
+2. Esta condición se verifica al elaborar un diagrama de dispersión con los residuos en el eje vertical y los valores ajustados en el eje horizontal.
+3. Si no hay un patrón en las gráficas, es decir, si parecen aleatorias, los residuos cumplen con
+el requisito de homoscedasticidad.
+C. Los residuos siguen la distribución de probabilidad normal.
+1. Esta condición se verifica al desarrollar un histograma de los residuos para ver si siguen una
+distribución normal.
+2. La media de la distribución de los residuos es 0.
+D. Las variables independientes no están correlacionadas.
+1. Una matriz de correlación muestra todas las correlaciones posibles entre variables independientes. Son señales de que hay un problema si las correlaciones mayores que 0.70 o bien
+menores que 0.70.
+2. Entre las señales de variables independientes correlacionadas se encuentran los casos cuando una variable de predicción se determina insignificante, cuando se presenta una inversión
+obvia de signos en una o más de las variables independientes, o bien cuando, al eliminar una
+variable de la solución, se produce un gran cambio en los coeficientes de regresión.
+3. El factor de inflación de la varianza se emplea para identificar variables independientes correlacionadas.
+VIF 
+1  R2
+j
+(14-7)
+E. Cada residuo es independiente de otros residuos.
+1. La autocorrelación ocurre cuando se correlacionan residuos sucesivos.
+2. Cuando existe autocorrelación, el valor del error estándar está sesgado y genera resultados
+deficientes en las pruebas de hipótesis, sin que importen los coeficientes de regresión.
+VII. Varias técnicas ayudan a elaborar un modelo de regresión.
+A. Una variable independiente ficticia o cualitativa puede asumir uno de dos resultados posibles.
+1. Se asigna un valor de 1 a uno de los resultados y 0 al otro.
+2. Se utiliza la fórmula (14-6) para determinar si la variable ficticia debe permanecer en la ecuación.
+B. Una interacción se produce cuando una variable independiente (como X2) afecta la relación con
+otra variable independiente (X1) y la variable dependiente (Y).
+C. La regresión por pasos es un proceso paso por paso para encontrar la ecuación de regresión.
+1. Sólo las variables independientes con coeficientes de regresión distintos de cero entran en la
+ecuación.
+2. Se agregan variables independientes una a la vez a la ecuación de regresión.
+Clave de pronunciación
+SÍMBOLO
+b1
+Coeficiente de regresión
+b subíndice 1
+de la primera variable independiente
+bk
+Coeficiente de regresión de cualquier
+b subíndice k
+variable independiente
+sY.123...k
+Error estándar de estimación múltiple
+s subíndice Y punto 1, 2, 3 . . . k
+Ejercicios del capítulo
+13. Una ecuación de regresión múltiple produce los siguientes resultados parciales.
+Fuente
+Suma de cuadrados
+gl
+Regresión
+Error
+a) ¿Cuál es el tamaño total de la muestra?
+b) ¿Cuántas variables independientes se consideraron?
+c) Calcule el coeficiente de determinación.
+d) Calcule el error estándar de estimación.
+e) Pruebe la hipótesis de que ninguno de los coeficientes de regresión es igual a cero. Suponga
+que   0.05.

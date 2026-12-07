@@ -1,0 +1,52 @@
+Por último, manteniendo constantes el número de hombres y las horas de trabajo
+por día, como a mayor longitud de barda más días de trabajo, estas cantidades son
+directamente proporcionales:
+donde h es el número de horas de trabajo por día.
+d
+k L
+Las tres ecuaciones anteriores nos indican que el número de días necesarios para
+levantar una barda es directamente proporcional a la longitud de la barda e inversamente proporcional al número de hombres trabajando y al número de horas de
+trabajo por día. Por lo tanto,
+donde L es la longitud de la barda construida.
+dHh
+kL
+Por lo tanto,
+(10)(5)(8)
+k
+dHh
+L
+Conocido el valor de k, el nuevo valor de d será
+(5)(100)
+d
+kL
+Hh
+(10)(6)
+8.33 días
+■
+Ejemplo 3.15
+En un concurso de matemática financiera llevado a cabo entre los estudiantes de finanzas de una universidad, se repartió un premio de $50 000 entre los 3 finalistas, en
+forma inversamente proporcional al tiempo que se tardaron en resolver el conjunto
+de problemas y al número de problemas mal resueltos. Si uno de los finalistas tardó
+60 minutos en resolver los problemas y tuvo 3 errores; otro finalista tardó 50 minutos
+y tuvo 2 problemas erróneos y el tercero tardó 40 minutos y tuvo 4 problemas equivocados, ¿cuánto recibió cada concursante?
+Solución
+De acuerdo con el enunciado del problema se tiene que:
+ct n
+k
+en donde c es la cantidad que recibirá cada finalista, t es el tiempo emplea do en la
+resolución de los problemas y n es el número de problemas que resultaron mal.
+Sea:
+x  cantidad de dinero que recibe el primer finalista
+y  cantidad de dinero que recibe el segundo finalista
+z  cantidad de dinero que recibe el tercer finalista
+Por lo tanto,
+( )(60)(3)
+x
+k
+( )(50)(2)
+y
+k
+( )(40)(4)
+z
+k
+Variación proporcional

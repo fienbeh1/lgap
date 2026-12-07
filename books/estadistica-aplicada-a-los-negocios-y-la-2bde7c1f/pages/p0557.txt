@@ -1,0 +1,60 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+2.
+La variación entre los residuos es la misma tanto en el caso de valores grandes
+como pequeños de
+En otras palabras,
+no está relacionada, ya sea que
+sea
+grande o pequeña.
+3.
+Los residuos siguen la distribución de probabilidad normal. Recuerde que el residuo
+es la diferencia entre el valor actual de Y y el valor estimado
+Por lo tanto, el término
+se calcula para cada observación del conjunto de datos. Estos residuos deberán
+seguir de manera aproximada una distribución de probabilidad normal. Además, la media
+de los residuos debe ser 0.
+4.
+Las variables independientes no deben estar correlacionadas. Es decir, conviene
+seleccionar un conjunto de variables independientes que no estén correlacionadas
+entre sí.
+5.
+Los residuos son independientes. Esto significa que las observaciones sucesivas de la
+variable dependiente no están correlacionadas. Esta suposición con frecuencia se viola
+cuando se comprende el tiempo con las observaciones muestreadas.
+Yˆ
+(Y  Yˆ )
+Yˆ.
+Yˆ.
+(Y  Yˆ )
+En esta sección se presenta un análisis breve de cada una de estas suposiciones. Además, se
+proporcionan métodos para validarlas, y se señalan las consecuencias si no se cumplen. Para
+quienes estén interesados en un análisis adicional, una referencia excelente es Kutner,
+Nachtscheim, Neter y Li, Applied Linear Statistical Models, 5a. ed., McGraw-Hill, 2005.
+Relación lineal
+Primero se verá la suposición de linealidad. La idea es que la relación entre el conjunto de
+variables independientes y la variable dependiente es lineal. Si se consideran dos variables
+independientes, se visualiza esta suposición. Las dos variables independientes y la variable
+dependiente formarían un espacio tridimensional. Por ello, la ecuación de regresión formaría
+un plano, como se muestra en la página 514. Esta suposición se evalúa con diagramas de dispersión y gráficas de residuos.
+Uso de los diagramas de puntos
+La evaluación de una ecuación de regresión múltiple
+siempre debe incluir un diagrama de dispersión en el que se trace la variable dependiente contra cada variable independiente. Estos diagramas ayudan a visualizar las relaciones y proporcionan una información inicial respecto de la dirección (positiva o negativa), la linealidad y la
+fuerza de la relación. Como ejemplo se analizan a continuación los diagramas de dispersión
+del caso del costo de calefacción. Las gráficas sugieren una relación muy fuerte, negativa y
+lineal entre el costo de calefacción y la temperatura, y una relación negativa entre el costo de
+calefacción y el aislamiento.
+Uso de gráficas de residuos
+Recuerde que un residuo
+se calcula mediante la
+ecuación de regresión múltiple de cada observación en un conjunto de datos. En el capítulo 13
+OA6 Utilizar el análisis
+residual para evaluar las
+suposiciones del análisis de
+regresión múltiple.
+(Y  Yˆ )
+Diagrama de dispersión de costo vs temperatura
+Diagrama de dispersión de costo vs aislamiento
+Costo
+Costo
+Aislamiento
+Temperatura

@@ -1,0 +1,51 @@
+'JHVSB
+Excel viene con muchas fórmulas incorporadas, llamadas funciones, las cuales
+realizan cálculos especializados en forma automática, como calcular la suma o el
+promedio de varios números. Las funciones se encuentran organizadas en categorías, como financieras, estadísticas, matemáticas, etc. Las funciones financieras son
+las que tendrán importancia en este texto, ya que serán utilizadas en la resolución
+de diversos problemas de matemáticas financieras. Las funciones se pueden utilizar
+solas o como parte de otra fórmula. Para ver la lista de funciones disponibles, haga
+clic en cualquier celda y presione las teclas MAYÚSCULAS + F3.
+1BSB
+TBCFS
+más
+T
+m
+Al escribir una fórmula, Excel hace uso de las reglas de prioridad de las operaciones, vistas en el capítulo 1, sección 1.1. Se puede modificar el orden de prioridad con
+el empleo de paréntesis para encerrar la parte que se desea calcular en primer lugar.
+Por ejemplo, 7+3*6 es igual a 25, ya que el orden de prioridad indica que la multiplicación se efectúa antes que la suma. En cambio, (7+3)*6 es igual a 60, ya que el orden
+de prioridad indica que las cantidades entre paréntesis se efectúan en primer lugar.
+En la página de
+Internet www.
+lawebdelprogramador.
+com/cursos se
+encuentran, entre
+otros, diversos cursos
+gratuitos de Excel.
+Ejemplo 1
+Abel solicitó un préstamo por $22 000 en la empresa donde labora. Si el préstamo es
+a 13 meses de plazo y la tasa de interés simple es del 18% anual, utilizando la hoja
+de cálculo Excel calcule el interés simple y el monto.
+Solución
+Como Excel carece de una función especializada para realizar cálculos de interés
+simple, es necesario introducir la fórmula o fórmulas necesarias en la hoja de cálculo para resolver el problema.
+Si en la celda A4 se introduce el capital; en la celda B4, la tasa de interés, y en la
+C4, el tiempo, entonces en las celdas D4 y E4 se pueden escribir las fórmulas para
+calcular el interés y el monto, respectivamente. Véase la figura 5.6.
+Al hacer clic en la celda D4 ésta se activa y es posible insertar la fórmula para
+calcular el interés simple. La fórmula se puede escribir directamente en la celda o en
+la barra de fórmulas, como se muestra en la figura 5.6, de la siguiente forma:
+Fórmula en notación estándar
+Fórmula en Excel en la celda D4
+l = Pit
+=A4*B4/12*C4
+La fórmula indica que el interés simple se calcula al multiplicar el capital (celda
+A4) por la tasa de interés (celda B4), la cual se divide entre 12 a fin de convertirla a tasa
+mensual (ya que el tiempo está expresado en meses) y luego se multiplica por el tiempo
+(celda C4). La fórmula se muestra en la barra de fórmulas, y el resultado, en la celda D4.
+Para escribir una fórmula en
+Excel, primero se teclea el
+signo igual (=) y, posteriormente, se procede a escribir
+la fórmula.
+'JHVSB
+Matemáticas financieras

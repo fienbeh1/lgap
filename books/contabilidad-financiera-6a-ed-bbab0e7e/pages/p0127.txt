@@ -1,0 +1,72 @@
+Capítulo 4 Ajustes
+Offi ce Clean, S.A.
+Nombre: gasto por interés
+Cuenta núm. 5040-1
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo antes de ajustes
+$0
+Junio 30, 2014
+3 D-3
+$1 800
+1 800
+Saldo ajustado
+1 800
+Gastos pagados por anticipado
+Un gasto pagado por anticipado es un activo que se produce cuando se efectúan
+erogaciones que abarcan uno o más periodos contables futuros. Cuando el pago se
+hace antes de que se haya incurrido en el gasto o antes de que se haya vencido, por lo
+general se hace un cargo a la cuenta de activo gastos pagados por anticipado, debido
+a que representa un costo no devengado, el cual se empleará en periodos futuros para
+producir ingresos.
+Son muchos los tipos de pagos que abarcan periodos contables futuros y que realiza un negocio,
+algunos de sus ejemplos más comunes son los seguros y alquileres.
+Gasto pagado por anticipado
+Activo que se produce cuando se
+efectúan erogaciones que abarcan uno
+o más periodos contables futuros.
+Ejemplo 2
+Offi ce Clean, S.A., decidió el 31 de mayo de 2014 adquirir una póliza de seguro por un año y debe pagar la prima total que asciende a $54 000. Para ello la compañía de seguros le expidió una factura que
+ampara el pago correspondiente, el cual se hizo mediante el cheque número 0883. A continuación se
+muestra el asiento que en esa fecha registró Offi ce Clean, S.A.:
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Seguro pagado por anticipado
+1060-2
+$54 000
+Bancos
+1010-3
+$54 000
+Pago de la prima de seguro por un año amparando el equipo de transporte.
+Hasta el 30 de junio ha transcurrido un mes desde que se adquirió la póliza y, por ello, debe registrarse el asiento para reconocer el gasto por seguro y disminuir el activo donde el importe es una doceava
+parte de los $54 000, es decir, $4 500. En seguida se aplicará la metodología estudiada:
+Análisis de la información
+Gastos: aumenta la cuenta de gasto por interés, por el monto que corresponde a los intereses devengados en junio, es decir, $4 500.
+Activo: disminuye la cuenta de seguro pagado por anticipado, por ello debe hacerse un abono de $4 500.
+Registro en el diario general
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 30, 2014
+Gasto por seguro
+5030-2
+$4 500
+Seguro pagado por anticipado
+1060-2
+$4 500
+Registro del costo del seguro por el mes de junio.

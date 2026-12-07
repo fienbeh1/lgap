@@ -1,0 +1,60 @@
+Experimentos, reglas de conteo y asignación de probabilidades
+Permutaciones
+La permutación es un arreglo ordenado del número de maneras de arreglar en orden r objetos
+seleccionados de entre n objetos. En las permutaciones es muy importante considerar el orden.
+Las permutaciones pueden utilizarse en dos casos diferentes:
+a) Cuando n . r, el número de permutaciones de r objetos tomados de un conjunto de n objetos
+se presenta de la siguiente manera:
+n 5
+!
+(
+)!
+P
+n
+n
+r
+r
+Donde n! 5 (n)(n 2 1) … 1; se llama n factorial y por definición, 0! 5 1.
+1. La cadena de pastelerías la Viga está por abrir cuatro sucursales; hasta el día de hoy tiene 10
+aspirantes para las tres áreas de trabajo: cajeras, empacadoras y personal para limpieza. ¿De
+cuántas formas pueden contratarse para ocupar los tres empleos disponibles?
+EJEMPLOS
+n 5 10
+r 5 3
+−
+10!
+(10
+3)!
+10!
+7!
+P
+(10
+8)7!
+7!
+10!
+7!
+P
+3 3
+3 3
+10 5 720
+P3
+Utilizando la función de Excel para permutaciones:
+5PERMUTACIONES(número, tamaño)
+5PERMUTACIONES(10,3); el resultado es 720
+2. Un profesor selecciona a tres alumnos de un total de 50 de su grupo para participar en el Maratón de Estadística de este año (el orden de selección es importante). ¿Cuántos resultados
+posibles están asociados con esta selección?
+n 5 50
+r 5 3
+50!
+(50
+3)!
+50!
+47!
+P
+50 5 117 600
+P3
+Utilizando la función de Excel para permutaciones:
+5PERMUTACIONES(50,3); el resultado es 117 600.
+b) Cuando n 5 r, el número de permutaciones de r objetos tomados de un conjunto de n objetos
+se presenta de la siguiente manera:
+nPr 5 n!

@@ -1,0 +1,34 @@
+r el dinero depositado en el fondo de reserva gana intereses; este hecho no es considerado por el método de línea recta;
+r el valor de reposición de un activo no es igual al valor de compra del activo original,
+debido, principalmente, a la inflación.
+El nombre dado a este método de depreciación se debe al hecho de que al graficar
+el tiempo transcurrido contra la depreciación acumulada o el valor en libros se obtiene una línea recta. Si la gráfica es tiempo contra depreciación acumulada, entonces
+la línea recta tiene pendiente positiva; si la gráfica es tiempo contra valor en libros,
+entonces tiene pendiente negativa.
+Ejemplo 11.3
+Obtenga la gráfica de la depreciación acumulada y del valor en libros para el
+ejemplo 11.1.
+Solución
+Las gráficas se trazan utilizando como coordenadas los valores que aparecen en la
+tabla de depreciación. Vea la figura 11.1.
+Depreciación acumulada y/o Valor en libros
+600 000
+550 000
+500 000
+450 000
+400 000
+350 000
+300 000
+250 000
+200 000
+150 000
+100 000
+50 000
+Años
+Figura 11.1
+Observe la existencia de un punto en el tiempo donde las dos rectas se intersecan.
+Este punto de intersección representa el momento en el cual la depreciación acumulada es igual al valor en libros y se puede obtener de manera aproximada a través de la
+gráfica. En este caso, la depreciación acumulada es igual al valor en libros a los 3.33 años
+y tiene un valor de $310 000.
+■
+Depreciación

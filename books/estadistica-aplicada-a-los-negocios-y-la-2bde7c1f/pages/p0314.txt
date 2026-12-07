@@ -1,0 +1,40 @@
+Resumen del capítulo
+Autoevaluación 8-5
+Consulte la información relativa a Cola, Inc. Suponga que el técnico de control de calidad seleccionó una muestra de 16 botellas gigantes con un promedio de 31.08 onzas. ¿Qué concluye sobre el
+proceso de llenado?
+Ejercicios
+15. Una población normal tiene una media de 60 y una desviación estándar de 12. Usted selecciona
+una muestra aleatoria de 9. Calcule la probabilidad de que la media muestral:
+a) Sea mayor que 63.
+b) Sea menor que 56.
+c) Se encuentre entre 56 y 63.
+16. Una población normal posee una media de 75 y una desviación estándar de 5. Usted selecciona
+una muestra de 40. Calcule la probabilidad de que la media muestral:
+a) Sea menor que 74.
+b) Se encuentre entre 74 y 76.
+c) Se encuentre entre 76 y 77.
+d) Sea mayor que 77.
+17. En el sur de California, la renta de un departamento con una recámara tiene una distribución normal con una media de $2 200 mensuales y una desviación estándar de $250 mensuales. La distribución del costo mensual no se rige por la distribución normal. De hecho, tiene un sesgo positivo.
+¿Cuál es la probabilidad de seleccionar una muestra de 50 departamentos de una recámara y
+hallar que la media es de por lo menos $1 950 mensuales?
+18. De acuerdo con un estudio del Internal Revenue Service, los contribuyentes tardan 330 minutos
+en promedio en preparar, copiar y archivar en un medio electrónico la forma fiscal 1040. Esta distribución de tiempos se rige por una distribución normal, y la desviación estándar es de 80 minutos. Un organismo de control selecciona una muestra aleatoria de 40 consumidores.
+a) ¿Cuál es el error estándar de la media de este ejemplo?
+b) ¿Cuál es la probabilidad de que la media de la muestra sea mayor que 320 minutos?
+c) ¿Cuál es la probabilidad de que la media de la muestra se encuentre entre 320 y 350 minutos?
+d ) ¿Cuál es la probabilidad de que la media de la muestra sea superior que 350 minutos?
+Resumen del capítulo
+I. Hay muchas razones para realizar el muestreo de una población.
+A. Los resultados de una muestra permiten calcular adecuadamente el valor del parámetro poblacional, con lo cual se ahorra tiempo y dinero.
+B. Entrar en contacto con todos los miembros de la población consume demasiado tiempo.
+C. Resulta imposible verificar y localizar a todos los miembros de la población.
+D. El costo de estudiar a todos los elementos de la población resulta prohibitivo.
+E. En una prueba con frecuencia se destruye el elemento de la muestra y no se puede regresar a
+la población.
+II. En una muestra sin sesgo, todos los miembros de la población tienen la posibilidad de ser seleccionados para la muestra. Existen diversos métodos de muestreo de probabilidad.
+A. En una muestra aleatoria simple, todos los miembros de la población tienen la misma posibilidad de ser seleccionados para la muestra.
+B. En una muestra sistemática, se selecciona un punto de partida aleatorio y después se selecciona cada k-ésimo elemento subsiguiente de la población para formar la muestra.
+C. En una muestra estratificada, la población se divide en varios grupos, a los que se denominan
+estratos, y en seguida se selecciona una muestra aleatoria de cada estrato.
+D. En el muestreo por conglomerados, la población se divide en unidades primarias; después se
+toman las muestras de las unidades primarias.

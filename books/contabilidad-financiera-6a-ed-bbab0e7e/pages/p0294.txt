@@ -1,0 +1,59 @@
+Métodos para calcular las cuentas incobrables
+2. Método del porcentaje de cuentas por cobrar
+Mediante el método del porcentaje de cuentas por cobrar, o del balance general , se estima el importe de
+las pérdidas en cuentas incobrables, con base en un porcentaje del saldo existente en la cuenta clientes .
+Para llegar a un porcentaje razonable es necesario analizar los cobros realizados durante un periodo considerable. La tasa o porcentaje determinado se aplica al saldo de la cuenta clientes para obtener
+el saldo de la cuenta estimación de cuenta incobrable y determinar el importe del ajuste por cuentas
+incobrables.
+Debe recordarse que el porcentaje o tasa utilizados no es más que una estimación, por tanto es muy
+probable que nunca llegue a ser igual que el importe exacto de las cuentas incobrables del año y que la
+cuenta de estimación puede tener un saldo deudor o acreedor al fi nal del periodo contable, antes de los
+ajustes. Por medio de este método, el saldo de la cuenta de estimación por cuentas incobrables o provisión a fi n de año, sea deudor o acreedor, tiene que considerarse al realizar el asiento de ajuste.
+Cualquier saldo deudor debe aumentarse hasta la cantidad estimada de pérdidas en cuentas incobrables y cualquier saldo acreedor debe rebajarse.
+Ejemplo 1. Estimación por incobrables con saldo acreedor
+La cuenta clientes de Mármoles Italianos, S.A., tiene un saldo, al fi nalizar el año, de $415 000 y, de
+acuerdo con la experiencia de años anteriores, se estimó que 4% de las cuentas por cobrar correspondiente a las ventas a crédito serán incobrables. La cuenta estimación por cuentas incobrables tenía un
+saldo acreedor de $5 700. El cálculo para el asiento de ajuste a fi n de reconocer el gasto por cuentas
+incobrables es:
+$415 000
+Saldo de clientes
+× 4%
+Porcentaje estimado de incobrables
+16 600
+Estimación por incobrables
+– 5 700
+Saldo anterior de la estimación (acreedor)
+$10 900
+Gasto por cuentas incobrables
+Asiento de diario:
+Fecha
+Detalle
+Debe
+Haber
+Gasto por cuentas incobrables
+$10 900
+Estimación por cuentas incobrables
+$10 900
+Pérdidas en cuentas malas estimadas con base en 4% de las cuentas por cobrar a clientes.
+Ejemplo 2. Estimación de incobrables con saldo deudor
+Para el siguiente periodo, Mármoles Italianos tiene un saldo en su cuenta clientes de $305 000, el porcentaje de la estimación por incobrables se mantiene igual y la cuenta estimación por cuentas incobrables tiene un saldo deudor de $1 300. El cálculo del ajuste para gastos por cuentas incobrables es:
+$305 000
+Saldo de clientes
+× 4%
+Porcentaje estimado de incobrables
+12 200
+Estimación por incobrables
++ 1 300
+Saldo anterior de la estimación (deudor)
+$13 500
+Gasto por cuentas incobrables
+Asiento de diario:
+Fecha
+Detalle
+Debe
+Haber
+Gasto por cuentas incobrables
+$13 500
+Estimación por cuentas incobrables
+$13 500
+Pérdidas en cuentas malas estimadas con base en 4% de las cuentas por cobrar a clientes.

@@ -1,0 +1,29 @@
+7.2 La familia de distribuciones de probabilidad uniforme
+7.1 Introducción
+En el capítulo 6 se inició el estudio de las tres distribuciones de probabilidad discreta: binomial, hipergeométrica y de Poisson. Estas distribuciones se basan en variables aleatorias discretas, que sólo adoptan valores claramente separados. Por ejemplo, si elige para estudiar 10
+pequeñas empresas que iniciaron sus operaciones en 2000, la cantidad de empresas que
+todavía funcionan en 2011 puede ser de 0, 1, 2, …, 10. No puede haber 3.7, 12 o 7 que lo
+hagan. Entonces, sólo son posibles determinados resultados, los cuales se encuentran representados por valores claramente separados. Además, el resultado se determina al contar el
+número de éxitos. Hay que contar el número de empresas que aún funcionan en 2011.
+En este capítulo seguimos con el estudio de las distribuciones de probabilidad, pero ahora
+de las continuas. Una distribución de probabilidad continua resulta de medir algo, como la distancia del dormitorio al salón de clases, el peso de un individuo o la cantidad de bonos que
+ganan los directores ejecutivos. Suponga que seleccionamos a cinco estudiantes y calculamos que las distancias, en millas, que viajan a clases son de 12.2, 8.9, 6.7, 3.6 y 14.6. Cuando
+examinamos una distribución continua, la información que nos interesa es el porcentaje de
+estudiantes que viajan menos de 10 millas o el porcentaje que viaja más de 8 millas. En otras
+palabras, en el caso de una distribución continua, quizá desee conocer el porcentaje de observaciones que se presentan dentro de cierto margen. Es importante señalar que una variable
+aleatoria continua tiene un número infinito de valores dentro de cierto intervalo particular. Así,
+debe pensar en la probabilidad de que una variable tenga un valor dentro de un intervalo determinado, en vez de pensar en la probabilidad de un valor específico.
+Consideraremos tres familias de distribuciones: la distribución de probabilidad uniforme, la de probabilidad normal y la de probabilidad exponencial.
+7.2 La familia de distribuciones
+de probabilidad uniforme
+La distribución de probabilidad uniforme es, tal vez, la distribución más simple de una variable aleatoria continua. La distribución tiene forma rectangular y queda definida por valores
+mínimos y máximos. He aquí algunos ejemplos que se rigen por una distribución uniforme.
+• El tiempo de vuelo de una aerolínea comercial de Orlando, Florida,
+a Atlanta, Georgia, varía de 60 a 120 minutos. La variable aleatoria
+es el tiempo de vuelo dentro de este intervalo. Observe que la variable de interés, el tiempo de vuelo en minutos, es continua en el intervalo de 60 a 120 minutos.
+• Los voluntarios de la Grand Strand Public Library elaboran formas
+para declaraciones de impuestos federales. El tiempo que tardan para confeccionar una forma 1040-EZ se rige por una distribución uniforme en el intervalo de 10 a 30 minutos. La variable aleatoria es la cantidad de minutos que emplean para llenar la forma, que
+puede asumir cualquier valor entre 10 y 30.
+En la gráfica 7-1 aparece una distribución uniforme. La forma de la distribución es rectangular
+y posee un valor mínimo a y un máximo b. Observe, asimismo, que la altura de la distribución
+es constante o uniforme para todos los valores entre a y b.

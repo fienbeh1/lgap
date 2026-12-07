@@ -1,0 +1,80 @@
+Sección A: Casos de negocios: Nacionales y globales
+C80
+éstos no estaban aportando el dinero suiciente para
+poner in a las pérdidas. En este punto, Google comenzó
+a experimentar con anuncios, pero éstos aún no eran
+de pago por clic. En lugar de esto, Google comenzó a
+vender anuncios basados en texto a clientes interesados
+en ciertas palabras clave. Los anuncios aparecerían en
+la página que presentaba los resultados de la búsqueda,
+pero no en la lista de los sitios relevantes. Por ejemplo, si
+alguien tecleara “Toyota Corolla”, aparecería un anuncio al principio de la página, sobre la lista de vínculos
+para los automóviles Toyota Corolla. Estos anuncios se
+vendían con base en el “costo por millar”, o CPM. En
+otras palabras, el costo de un anuncio se determinaba
+por la estimación de cuántas personas lo habían visto,
+no por cuántas habían hecho un clic en él. Éste enfoque no funcionó muy bien.
+recursos computacionales disponibles en Stanford. Brin
+y Page se dieron cuenta de que para obtener los recursos
+necesarios para sostener el crecimiento de Google, requerirían capital, y que eso suponía iniciar una empresa. En
+esta cuestión, las profundas relaciones de Stanford con
+Silicon Valley fueron de gran utilidad. Pronto se encontraban sentados con Andy Bechtolsheim, uno de los fundadores de otra empresa nueva surgida de Stanford, Sun
+Microsystems. Bechtolsheim vio una demostración de
+Google y al instante irmó un cheque por $100 000.
+Google se incorporó formalmente el 7 de septiembre
+de 1998, con Page como presidente ejecutivo (CEO) y
+Brin como presidente. Desde ese día, las cosas comenzaron a marchar de manera precipitada. El tráico estaba
+aumentando cerca de 50% por mes, lo suiciente como
+para atraer la atención de varios inversionistas (como el
+fundador de Amazon, Jeff Bezos), que en conjunto invirtieron otro millón. Eso no era suiciente; los motores de
+búsqueda tienen un apetito voraz de recursos computacionales. Para hacer funcionar este motor de búsqueda, Brin y
+Page tenían una arquitectura de servidor basado en Linux,
+de bajo costo y diseñada a la medida, que era modular y
+que se podía ampliar con rapidez. Pero para mantener el
+ritmo de crecimiento de la web y regresar respuestas a las
+consultas en fracción de un segundo, necesitaban aún más
+máquinas (según se dice, a inales de 2005, la empresa
+estaba utilizando más de 250 000 servidores Linux para
+manejar más de 3 000 búsquedas en un segundo).17
+El equipo gerencial también comenzó a ponderar la
+posibilidad de colocar banners publicitarios en el sitio
+web de Google como forma de generar un ingreso adicional, pero antes de tomar esa decisión, la burbuja especulativa de las punto com reventó, el NASDAQ se desplomó
+y el volumen en la publicidad en línea se vino abajo de
+manera precipitada. Sin lugar a dudas, Google necesitaba
+encontrar una forma diferente de hacer dinero.
+Google encuentra
+un modelo de negocio
+Para inanciar el crecimiento de su motor de búsqueda a principios de 1999, Brin y Page comenzaron a
+buscar fondos para capital de riesgo. Éste fue el punto
+álgido de la burbuja especulativa de las punto com, y el
+dinero era fácil de hallar. Qué importancia tenía que no
+hubiera un modelo de negocio, el crecimiento de Google
+era suiciente para atraer bastante interés. Para junio de
+1999, la empresa había cerrado su primera ronda de fondeo para capital de riesgo, en la que se habían recaudado
+$25 millones de dos de las principales irmas en Silicon
+Valley: Sequoia Capital y Kleiner Perkins Cauield &
+Byers. Pero quizá de igual importancia fue el hecho de
+que el legendario John Doerr, uno de los inversionistas
+más exitosos de Silicon Valley y un socio de Kleiner Perkins, ocuparan un asiento en el consejo de administración de Google.
+Brin y Page ahora estudiaban con mucha atención a una
+empresa dedicada a la búsqueda en internet que parecía
+estar haciendo dinero, GoTo.com. Pudieron darse cuenta
+del valor que suponía el modelo de pago por clic y la
+subasta de palabras clave, pero había cosas de GoTo.com
+que no les gustaban. GoTo.com garantizaba que los sitios
+web se incluirían con más frecuencia en los buscadores, se
+aseguraba de que fueran actualizados, siempre y cuando
+los propietarios estuvieran dispuestos a pagar más. Además, la pureza de los resultados de búsqueda de GoTo.
+com estaba sesgada por el deseo de obtener más dinero
+de los anunciantes. Brin y Page tenían la ideología de
+proveer los mejores resultados de búsqueda posibles a los
+usuarios, y de no corromperse por consideraciones comerciales. En esa misma época necesitaban conseguir dinero.
+Para inales de 1999, Google había crecido para convertirse en una empresa de 40 empleados y estaba atendiendo alrededor de 3.5 millones de consultas diarias.
+Sin embargo, la empresa estaba gastando $500 000 al
+mes, y aún no tenía un modelo de negocio. Tenía algunos contratos de licenciamiento con empresas que utilizaban Google como su tecnología de búsqueda, pero
+Aunque Bill Gross les presentó la idea de un equipo
+entre GoTo.com y Google, Brin y Page decidieron hacerlo
+solos. Pensaban que podían hacer un trabajo tan bueno
+como el de GoTo.com, así que, ¿por qué compartir sus
+ingresos con otra empresa?18
+Al inal, el enfoque por el que Google se decidió, combinaba las innovaciones de GoTo.com con la superioridad

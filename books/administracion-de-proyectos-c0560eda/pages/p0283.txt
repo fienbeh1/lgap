@@ -1,0 +1,43 @@
+Planifi cación del proyecto 259
+4.9.6 Ejercicios sugeridos
+1) Elabore una lista de todos los documentos de planificación que se han mencionado en este capítulo.
+a) Diseñe un esquema para identificarlos.
+b) Determine si son evolutivos o no (aquellos sujetos a una o más revisiones y a
+nuevas liberaciones que implican manejar versiones; normalmente son entregables de fases).
+c) Diseñe un esquema de almacenamiento electrónico (estructura de carpetas u
+otra forma de acceso a través de un sistema de administración de documentos
+o sistema de administración de la configuración, control de versiones, etc.).
+Se deben definir los tipos de acceso (lectura, escritura, borrado) para cada
+involucrado.
+d) Establezca cómo y quién los va a revisar y aprobar.
+e) Construya una tabla organice la información generada en los incisos anteriores.
+2) Durante la planificación de la Feria de Nuevos Productos en la universidad se han
+obtenido hasta el momento los siguientes valores previstos:
+VARIABLE
+Inicio
+07/04/08
+Fin
+02/05/08
+Duración
+19.13 días
+Calendario
+Normal (5 días a la semana, 8 horas diarias)
+Trabajo
+386.5 h
+Costo
+$93 529.00
+La matriz de fl exibilidad acordada en el Enunciado del alcance es la siguiente:
+VARIABLE
+RÍGIDO
+Alcance
+X
+Tiempo
+X
+Costo
+X
+Calidad
+X
+El administrador del proyecto ha estado verifi cando la consistencia, integridad, coherencia, unifi cación, consolidación y articulación de los planes aplicando una lista de
+verifi cación y ha detectado varios problemas. Complete la siguiente tabla con posibles
+soluciones a los inconvenientes y determine las variables que se impactan y el estimado
+del impacto.

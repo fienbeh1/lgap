@@ -1,0 +1,41 @@
+Parte 3 &TUSBUFHJBT
+Tercero, el surgimiento de un estándar puede ayudar a reducir los costos de producción. Una vez que surge un estándar, los productos basados en ese diseño pueden producirse en masa, lo que permite a los fabricantes lograr economías de escala signiicativas
+y reducir sus estructuras de costos. El hecho de que exista un estándar central para PC
+(el estándar Wintel) signiica que las partes componentes de una PC pueden producirse
+en masa. Un fabricante de discos duros internos, por ejemplo, puede producir en masa
+unidades para PC Wintel y, lograr economías de escala signiicativas. Si hubiese varios
+estándares incompatibles y rivales, cada uno de los cuales requeriría un tipo único de
+disco duro, las corridas de producción de discos duros serían menores, los costos por
+unidad más altos y el costo de las PC aumentaría.
+Cuarto, el surgimiento de estándares puede ayudar a reducir los riesgos asociados
+con proveer productos complementarios e incrementar el suministro de los mismos.
+Considere los riesgos asociados con editar aplicaciones de software para ejecutarlas en
+computadoras personales. Esto es riesgoso, pues requiere la inversión de sumas considerables de dinero para desarrollar el software antes de que una unidad se venda. Imagine
+lo que ocurriría si hubiera 10 sistemas operativos diferentes en uso para las PC, cada uno
+con sólo 10% del mercado, en lugar de la situación actual, en la cual 95% de las PC del
+mundo se adhiere al estándar Wintel. Los desarrolladores de software se enfrentarían
+con la necesidad de editar 10 versiones diferentes de la misma aplicación de software,
+cada una para un segmento de mercado mucho menor. Esto cambiará la economía del
+desarrollo de software, aumentaría sus riesgos y reduciría las utilidades potenciales. Además, debido a su estructura de costos mayor y a sus menores economías de escala, el
+precio del software aumentaría.
+Por tanto, aunque muchas personas se quejan del casi monopolio que detenta Microsoft de los sistemas operativos de PC, ese monopolio tiene al menos un efecto positivo:
+reduce sustancialmente los riesgos que enfrentan los fabricantes de productos complementarios y los costos de esos productos. De hecho, los estándares que generan tanto
+bajo costo como ventajas de diferenciación para empresas individuales puede ayudar a
+mejorar el nivel de rentabilidad de la industria.
+Establecimiento de estándares
+Los estándares surgen en una industria de tres maneras diferentes. Primero, al reconocer los beneicios de establecer un estándar, las empresas en una industria pueden ejercer
+presión en el gobierno para que éste ordene un estándar industrial. En Estados Unidos,
+por ejemplo, la Comisión Federal de Comunicaciones (FCC, por sus siglas en inglés),
+después de largas discusiones con los radiotransmisores y las empresas de electrónica de
+consumo, ha ordenado un solo estándar técnico para la radiotransmisión de televisión
+digital (DVT) y ha exigido a los radiotransmisores tener capacidades para transmitir
+señales digitales basadas en este estándar para 2006. La FCC tomó esta medida debido a
+que pensaba que sin la acción gubernamental para establecer el estándar, el lanzamiento
+del DTV sería muy lento. Con un estándar establecido por el gobierno, las empresas de
+electrónica de consumo podían tener una mayor conianza de que el mercado emergería
+y esto los alentaría a desarrollar productos DVT.
+Segundo, los estándares técnicos suelen establecerse por la cooperación entre empresas, sin la ayuda del gobierno, con frecuencia por medio de un foro industrial, como
+ocurrió con el DVD Forum. Las empresas cooperan en esta forma cuando deciden que
+la competencia entre ellas para crear un estándar podría ser dañina debido a la incertidumbre que esto crearía en la mente de los consumidores.
+Cuando quien establece los estándares es el gobierno o una asociación industrial,
+estos estándares caen dentro del dominio público, lo que signiica que cualquier empresa

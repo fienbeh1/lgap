@@ -1,0 +1,87 @@
+Para obtener la inflación ocurrida en el período de inversión se utiliza la información proporcionada por la siguiente tabla, junto con la ecuación (6.11),
+Mes y año
+inpc
+Diciembre de 1999
+59.0159
+Junio del 2015
+115.9580
+O =
+−
+=
+=
+115.9580
+59.0159
+0.96486
+96.486% en el período
+Mediante la fórmula de Fisher se calcula el rendimiento real:
+i
+5.47887 - 0.96486
+1 + 0.96486
+2.2974 = 229.74%
+R
+en el período de inversión
+Para
+saber
+más
+P
+s
+m
+Para ampliar el tema
+de la inflación, visite
+las siguientes páginas
+de Internet:
+r http://www.banxico.
+org.mx/portalinflacion/index.html
+r http://www.banxico.
+La tasa real indica que invertir en centenarios fue buena inversión para Mayra.
+Usted puede verificar que la tasa anual real promedio fue del 8%.
+■
+org.mx/politicamonetaria-e-inflacion/
+material-de-referencia/
+intermedio/inflacion/
+elaboracioninpc/%7B50ECE0640F0A-F533-14773C77A959CE7B%7D.pdf
+r http://www.banxico.
+Ejercicios 6.6
+1. Si el índice nacional de precios al consumidor del mes de diciembre del
+2004 fue de 77.6137, y el de diciembre del 2014 fue de 116.059, calcule:
+a) la inflación acumulada en esos 10 años,
+b) la tasa de inflación anual promedio y
+c) la tasa de inflación mensual promedio.
+org.mx/politicamonetaria-e-inflacion/
+material-de-referencia/
+intermedio/inflacion/
+elaboracion-inpc/
+%7B66F73593AA3D-841B-794DAFD591B274CB%7D.pdf
+r http://www.inegi.org.
+mx/est/contenidos/
+proyectos/inp/
+preguntasinpc.aspx
+r http://www.inegi.org.
+mx/est/contenidos/
+proyectos/inp/Default.
+aspx
+r www.youtube.
+2. Si el inpc de diciembre del 2011 fue de 103.551 y el de diciembre del 2012
+com/watch?
+vsw9iNXUiP7U
+fue de 107.246, calcule:
+a) la inflación acumulada en el 2012 y
+b) la tasa de inflación mensual promedio.
+3. Si el índice de precios de febrero del 2015 fue 116.174, y el de marzo del
+El lector interesado
+en conocer la metodología empleada en el
+cálculo del inpc puede
+visitar la página del
+Banco de México,
+www.banxico.org.mx/
+material-educativo/
+index.html
+mismo año fue de 116.647, calcule la inflación ocurrida el mes de marzo
+del 2015.
+4. Calcule la inflación para el primer semestre del 2015 si el inpc de diciembre del 2014 fue de 116.059, y el de junio del 2015, de 115.958.
+5. En cierto país el índice de precios al consumidor aumentó de 1310.5 a
+1570.8 en tres años. Calcule el porcentaje de inflación ocurrida en ese lapso, así como la tasa promedio de inflación anual.
+6. La tasa mensual de inflación en México para los primeros cuatro meses
+del 2000 se muestra en la siguiente tabla. Calcule la inflación acumulada
+ocurrida en el primer cuatrimestre del 2000.
+Interés compuesto e inflación

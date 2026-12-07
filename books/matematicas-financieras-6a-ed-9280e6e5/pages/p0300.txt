@@ -1,0 +1,87 @@
+=
++
+=
+F
+4400(1
+0.03)
+$4952.24
+=
++
+−
+⎡
+⎤
+=
+F
+1183.72 (1
+0.03)
+0.03
+$4952.24
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+Lo anterior indica que el valor presente de una anualidad se puede obtener mediante la fórmula del interés compuesto, calculando el valor presente del monto de la
+anualidad.
+Segunda interpretación
+El valor presente de una anualidad se puede interpretar como la cantidad que se debe
+invertir en este momento para poder efectuar en el futuro cierto número de retiros
+exactamente iguales a la anualidad. Esto es, si una persona invierte en este momento
+$4400 al 3% mensual capitalizable cada mes, entonces podrá retirar $1183.72 cada
+mes durante 4 meses, al final de los cuales la cuenta estará en ceros. La siguiente tabla
+demuestra esta afirmación:
+Inversión original
+4400.00
+Más interés del 3% mensual del primer mes  (4400) (0.03) (1) 
+132.00
+Menos retiro al final del primer mes
+1183.72
+Monto al final del primer mes
+3348.28
+Monto al principio del segundo mes
+3348.28
+Más interés del 3% mensual del segundo mes  (3348.28) (0.03) (1) 
+100.45
+Menos retiro al final del segundo mes
+1183.72
+Monto al final del segundo mes
+2265.01
+Monto al principio del tercer mes
+2265.01
+Más interés del 3% mensual del tercer mes  (2265.01) (0.03) (1) 
+67.95
+Menos retiro al final del tercer mes
+1183.72
+Monto al final del tercer mes
+1149.24
+Monto al principio del cuarto mes
+1149.24
+Más interés del 3% mensual del cuarto mes  (1149.24) (0.03) (1) 
+34.48
+Menos retiro al final del cuarto mes
+1183.72
+Monto al final del cuarto mes
+0.00
+Existen muchos ejemplos de anualidades que utilizan la segunda interpretación.
+Por ejemplo, planes de jubilación como las afore, ya que durante la vida productiva del
+trabajador se realizan depósitos a un fondo creado para este propósito. Al momento
+de la jubilación, el monto obtenido paga una cantidad fija a intervalos regulares, generalmente cada mes. Después de pasado cierto tiempo, el fondo se agota. La suma obtenida
+por el trabajador al inicio de la jubilación es el valor presente de la anualidad.
+Enseguida se deduce la fórmula general para obtener el valor actual de una anualidad vencida.
+Considere una anualidad vencida en donde A es el pago o depósito hecho al final
+de cada uno de n períodos. Sea i la tasa de interés por período, expresada en forma
+decimal.
+El diagrama de tiempo es
+A
+A
+A
+A
+A
+A
+(n – 2)
+…
+(n – 1)
+n
+P
+Si la fecha focal se localiza en el momento actual y P representa el valor presente
+de la anualidad A, entonces
+Anualidades vencidas, anticipadas y diferidas

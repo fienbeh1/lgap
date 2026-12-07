@@ -1,0 +1,54 @@
+3.
+El director de finanzas de una empresa realizó una inversión en un instrumento bursátil que le pagó una tasa del 16% a 28 días; al vencimiento
+reinvirtió todo el dinero por 28 días más, a una tasa del 15%. ¿Qué tasa
+anual de rendimiento obtuvo? Utilice el año natural.
+4.
+En esta sección usted aprendió que el interés compuesto es siempre mayor que el interés simple, para un mismo capital invertido a la misma tasa
+y mismo tiempo. A fin de ver de manera gráfica la diferencia entre ambos
+tipos de interés, suponga que se depositan $10 000 en la cuenta A, la cual
+genera intereses a una tasa del 18% anual simple. Por lo tanto, el monto al
+final de t años es
+(
+)
+=
+F
+t
+10 000 1 + 0.18
+(1)
+Suponga que también se depositan $10 000 en la cuenta B, la cual genera
+intereses del 18% capitalizable cada mes, de modo que el monto compuesto al final de t años viene dado por
+t
+(2)
+⎠
+⎟⎟
+F
+10 000 1 + 0.18
+⎛
+⎞
+⎝
+⎜⎜
+=
+Utilice papel milimétrico, calculadora graficadora o computadora para
+trazar las gráficas de las ecuaciones (1) y (2); utilice un intervalo de tiempo
+de 0 a 10 años en el eje de las abscisas. ¿Qué conclusión obtiene a partir del
+análisis de las gráficas?
+5.
+En un mismo sistema coordenado obtenga las gráficas del monto compuesto contra tiempo, en bimestres, para un capital de $20 000 invertido a
+las tasas del 10% anual y 15% anual capitalizables cada bimestre.
+a) ¿Qué conclusiones obtiene a partir de las gráficas?
+b) Utilizando las gráficas, diga cuál es la diferencia en el monto al invertir
+$20 000 durante 25 bimestres al 10 y 15%.
+6. Rubén prestó cierto capital durante un año al 28% anual capitalizable cada
+mes, obteniendo un monto F1 al final del año. Si el préstamo se hubiera
+realizado a interés simple, el monto obtenido al final del año hubiera sido
+F2. Calcule en qué porcentaje es mayor F1 que F2. ¿Qué pasará con el porcentaje si la tasa de interés baja?
+7. Utilice las ecuaciones (6.1) y (6.2) para deducir una fórmula que permita
+calcular de manera directa el interés compuesto, conocido el capital original. Utilice la fórmula para calcular el capital invertido y el monto obtenido al cabo de 3 años 10 meses si la tasa de interés es del 1.12% mensual
+capitalizable cada mes y el interés ganado fue de $475 122.25.
+Uso de Excel
+Excel contiene un conjunto muy amplio de fórmulas predefinidas, llamadas funciones, las cuales permiten resolver infinidad de problemas sin necesidad de escribir de
+manera explícita la fórmula. Entre las múltiples funciones de Excel, existe un grupo
+de funciones especiales que permiten resolver problemas financieros.
+Para ingresar a las funciones financieras haga clic en la pestaña Fórmulas de
+la cinta de opciones y luego en el botón Insertar función (el botón marcado con el
+Matemáticas financieras

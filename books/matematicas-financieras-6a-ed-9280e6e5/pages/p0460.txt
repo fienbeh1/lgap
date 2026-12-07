@@ -1,0 +1,49 @@
+vencimiento del bono, excepto cuando el bono es a perpetuidad. También se denomina valor de vencimiento o valor de redención.
+Cuando el valor de redención es igual al valor nominal, se dice que el bono se
+redime a la par. Se tiene una emisión que se redime bajo la par cuando el valor de
+redención es menor que el valor nominal. Cuando el valor de redención es mayor
+que el valor nominal, la emisión se redime sobre la par o con premio.
+La redención de un bono se lleva a cabo en la fecha de vencimiento, llamada
+también fecha de redención, la cual está estipulada en el bono. Existen bonos,
+llamados bonos reembolsables que contienen una cláusula de redención anticipada, la cual permite al emisor redimir el bono antes de su fecha de vencimiento.
+Una ventaja al invertir en
+bonos es que no es necesario esperar hasta la fecha
+de vencimiento para recuperar la inversión, ya que se
+pueden vender antes en el
+mercado secundario.
+Las ventajas que logra el emisor al redimir anticipadamente un bono son varias. Por ejemplo, si las tasas de interés bajan, la cláusula de reden ción anticipada
+permite a la empresa emisora retirar los bonos que están en circulación en este
+momento, reemplazándolos por otros que paguen una tasa de interés más baja.
+Es común que el tenedor de un bono lo transfiera (lo venda) a otro inversionista
+antes de la fecha de vencimiento. Cuando esto ocurre, el bono se puede transferir
+a la par (si el precio de compraventa del bono es igual al de redención), bajo la par
+(cuando el precio de compraventa es menor que el de redención) o sobre la par (si el
+precio de compraventa es mayor que el de redención).
+r Tasa de interés nominal: es la tasa utilizada por el emisor del bono para el pago
+Dependiendo de las características del mercado financiero, la tasa de interés
+puede ser:
+de los intereses, también se conoce como tasa de cupón.
+❍ Fija: en este caso la tasa de interés no varía con respecto a las condiciones del
+mercado. La tasa es establecida al momento de la emisión y está vigente durante la vida del bono. Este tipo de bonos protegen al inversionista contra una caída
+en las tasas de interés.
+❍ Variable: en este caso los intereses son ajustados periódicamente para reflejar
+las condiciones del mercado prevalecientes en ese momento y están ligados a
+una tasa de referencia como pueden ser cetes, tiie, etc. Este bono protege al
+inversionista contra alzas en las tasas de interés.
+❍ Real: el valor nominal se ajusta periódicamente con la inflación y sobre este valor ajustado se calculan los intereses con la tasa de cupón pactada al momento
+de la emisión. Este tipo de bono protege al inversionista contra la pérdida de
+poder adquisitivo de su inversión.
+Ejemplo 10.1
+¿Qué significa la expresión: bono con valor nominal de $100 se redime a 108?
+Solución
+Significa que el valor de redención del bono será del 108% de su valor nominal. Esto es
+108% de 100
+(1.08)(100)
+$108
+En este caso el bono se redime con premio o sobre la par. También se puede decir
+que el bono se redime en 8% más de su valor nominal.
+■
+Ejemplo 10.2
+Los dueños de una fábrica de ropa están planeando la expansión de su negocio. Por
+tal motivo emiten bonos corporativos con valor nominal de $100 cada uno a fin de
+Bonos y obligaciones

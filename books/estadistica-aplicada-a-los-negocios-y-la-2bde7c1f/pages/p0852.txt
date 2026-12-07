@@ -1,0 +1,219 @@
+t 7 1.692
+H0
+H0:   0, H1:  7 0;
+r  20.932  0.966
+t  .966235  2
+t  0.635 230  2
+11  (.966)2  21.46
+H1:  6 0
+H0:   0
+Para ERA:
+21  (0.635)2  4.35
+d)
+e)
+Rechace
+si
+.
+A nivel de 5%, rechace H0 si t < 1.701.
+Rechace H0. Hay una relación directa entre el tamaño de la casa
+y su valor de mercado.
+57.
+a)
+La ecuación de regresión es Precio  773  1,048 Velocidad.
+b)
+La segunda computadora portátil (1.6, 992) tiene un residuo de
+557.60, es decir, cuesta $557.60 por debajo del precio
+pronosticado. Es una “oferta” notable.
+c)
+La correlación de Velocidad y Precio es 0.835.
+Rechace H0. La correlación de ERA es negativa.
+CAPÍTULO 14
+1. a)
+Ecuación de regresión múltiple
+b)
+La intercepción Y
+c)
+ 64 100  0.394(796 000)  9.6(6 940)
+t  0.835212  2
+11  (0.835)2  4.799
+Yˆ
+ 11 600(6.0)  $374 748
+3. a)
+497.736 determinado mediante
+ 16.24  0.017(18)
+t 7 1.8125
+H0
+H0:   0 H1:  7 0
+Rechace
+si
+.
+Yˆ
+ 0.0028(26 500)  42(3)
+ 0.0012(156 000)
+ 0.19(141)  26.8(2.5)
+b)
+Dos actividades sociales más. El ingreso sólo agregó 28 al
+índice; las actividades sociales agregaron 53.6.
+t  .987218  2
+Rechace H0. Es razonable decir que la correlación de la
+población es positiva.
+59. a)
+Rechace H0 si t > 1.746.
+11  (.987)2  24.564
+sY # 12  B
+SSE
+n  (k  1)  B
+H0:   0, H1:  7 0.
+r  .987,
+ 29.414  3.068
+583.693
+65  (2  1)
+5.
+a)
+Yˆ  29.7  22.93X;
+b)
+una taza adicional aumenta el peso del
+perro casi 23 libras.
+c)
+El perro número 4 come demasiado.
+61.
+La correlación de Taquilla y Presupuesto Ajustado es 0.027.
+95% de los residuos estarán entre ±6.136, determinado
+mediante 2(3.068)
+t  0.027250  2
+11  (0.027)2  0.187
+H1:  7 0
+H0:   0
+R2 
+SSR
+SS total  77.907
+661.6  .118
+b)
+A un nivel de 5%, rechace H0 si t > 1.677
+Las variables independientes explican 11.8% de la variación.
+SSE
+n  (k  1)
+583.693
+65  (2  1)
+661.6
+65  1
+No rechace H0. La correlación de la población no necesariamente
+es positiva.
+Las películas de “gran presupuesto” no siempre se traducen en
+grandes ganancias en taquilla.
+63.
+a) Parece haber una relación directa entre las variables.
+R2
+adj  1 
+ 1 
+c)
+SS total
+n  1
+ 1 
+9.414
+10.3375  1  .911  .089
+Yˆ
+Yˆ
+Trazo de recta ajustada
+Victorias = 67.12 + 0.1568 Salario
+7.
+a)
+ 84.998  2.391X1  0.4086X2
+b) 90.0674, determinado mediante
+ 84.998  2.391(4) 
+0.4086(11)
+c) n  65 y k  2
+d) H0:
+H1: No todas las  son cero
+Rechace H0 si F > 3.15
+F  4.14, rechace H0. No todos los coeficientes de regresión
+netos son iguales a cero.
+e)
+Para X1
+Para X2
+H0: 1  0
+H0: 2  0
+H1: 1  0
+H1: 2  0
+t  1.99
+t  2.38
+Rechace H0 si t > 2.0 o bien t < 2.0
+Elimine la variable 1 y mantenga la 2.
+f)
+El análisis de regresión se debe repetir sólo con X2 como
+variable independiente.
+9. a)
+La ecuación de regresión es: Desempeño  29.3  5.22 Aptitud
+ 22.1 Sindicato
+1  2  0
+Victorias
+Salario
+b)
+82.8, calculado por 67.12  0.1568 
+c)
+0.78, calculado por 0.1568(5)
+d)
+gl  n  2  30  2  28
+H1:  7 0
+H0:   0
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+29.28
+12.77
+2.29
+0.041
+Aptitude
+5.222
+1.702
+3.07
+0.010
+Union
+22.135
+8.852
+2.50
+0.028
+Rechace H0 si t > 1.701
+t  0.15680.0564  2.78
+Rechace H0 y concluya que la pendiente es positiva.
+e)
+0.216 o 21.6%, calculado por 819/3 792
+f)
+La correlación entre victorias y promedio de bateo es 0.467. La
+correlación entre victorias y ERA es 0.635. ERA es la más
+fuerte.
+Para el promedio de bateo:
+A nivel de 5%, rechace H0 si t > 1.701.
+S 
+16.9166 R-Sq 
+53.3% R-Sq (adj) 
+45.5%
+t  0.467 230  2
+Analysis of Variance
+Source
+DF
+SS
+MS
+F
+P
+Regression
+3919.3
+1959.6
+6.85
+0.010
+Residual Error
+3434.0
+286.2
+Total
+7353.3
+21  (0.467)2  2.795
+H1:  7 0
+H0:   0
+b) Estas variables son eficaces para predecir el desempeño.
+Rechace H0. La correlación del promedio de bateo es positiva.
+Explican 53.3% de la variación en el desempeño. En particular,
+los miembros de un sindicato aumentan 22.1 el desempeño
+típico.

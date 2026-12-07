@@ -1,0 +1,73 @@
+Capítulo 9  Análisis de correlación y regresión lineal simple
+H0: b1 5 valor, hipótesis nula.
+H1: b1 Z valor, hipótesis alternativa.
+Las hipótesis nula y alternativa se plantean de la siguiente forma:
+H0: b1 5 0 No existe una relación lineal.
+H1: b1 Z 0 Existe una relación lineal.
+Lo anterior indica que al rechazar la hipótesis nula existe evidencia de una relación lineal.
+Por otra parte, el estadístico de prueba t se define como:
+β
+t
+b
+(9.25)
+Sb
+y representa la diferencia entre la pendiente de la muestra y el valor hipotético de la pendiente de
+la población entre el error estándar de la pendiente. El estadístico de prueba t sigue la distribución
+t con n 2 2 grados de libertad, donde el error estándar de la pendiente se define con:
+S
+Se
+(9.26)
+b
+n
+∑
+(
+)2
+X
+nX
+i
+i
+S
+Se
+(9.27)
+b
+n
+∑
+X
+nX
+i
+i
+donde:
+Sb 5 error estándar del coeficiente de regresión.
+Se 5 error estándar de estimación.
+Xi 5 variable independiente.
+X  5 media de los valores de la variable independiente.
+n 5 número de datos.
+Con los datos del problema de las patrullas de Los Cabos, probar si existe una relación importante o significativa entre la antigüedad de las patrullas y el gasto por mantenimiento, con un nivel de
+significancia de 0.05.
+EJEMPLO 2
+879.20
+253.80
+S
+Se
+b
+n
+∑
+(
+)
+X
+nX
+i
+i
+β
+253.80
+253.8
+6.197
+t
+b
+S
+b
+de donde se concluye que:
+En el nivel de significancia de 0.05, el valor crítico de t con n 2 2 5 8 2 2 5 6 grados de libertad es 2.4469.
+Si t 5 6.1977 . 2.4469, se rechaza H0 y se acepta H1.
+Por tanto, existe una relación lineal significativa entre la antigüedad de las patrullas y el gasto
+por mantenimiento.

@@ -1,0 +1,114 @@
+Su gasto y elasticidad personal
+Cuando un precio cambia, el cambio en lo que usted gasta
+en el bien depende de la elasticidad de su demanda.
+■Si su demanda es elástica, una disminución de 1 por
+ciento en el precio, aumenta la cantidad que usted
+compra en más de 1 por ciento y su gasto en el
+bien aumenta.
+■Si su demanda es inelástica, una disminución de
+1 por ciento en el precio, aumenta la cantidad que
+usted compra en menos de 1 por ciento y su gasto
+en el bien disminuye.
+■Si su demanda tiene elasticidad unitaria, una disminución de 1 por ciento en el precio, aumenta la
+cantidad que usted compra en 1 por ciento y su
+gasto en el artículo no se modifica.
+Por lo tanto, cuando el precio de un artículo baja y
+usted gasta más en él, su demanda del mismo es elástica;
+si gasta la misma cantidad, su demanda tiene elasticidad
+unitaria; y si gasta menos, su demanda es inelástica.
+Factores que influyen en la elasticidad
+de la demanda
+¿Qué hace que la demanda sea elástica para algunos bienes e inelástica para otros? La magnitud de la elasticidad
+de la demanda depende de:
+■La cercanía de los sustitutos.
+■La proporción del ingreso gastado en el bien.
+■El tiempo transcurrido desde un cambio de precio.
+Cercanía de los sustitutos Cuanto más semejantes sean
+los sustitutos de un bien o servicio, más elástica será
+la demanda por él. Por ejemplo, el petróleo del que se
+deriva la gasolina tiene sustitutos, pero ninguno que en
+la actualidad sea muy cercano (imagine un automóvil
+impulsado por vapor que use carbón como combustible).
+Por lo tanto, la demanda de petróleo es inelástica. Los
+plásticos, por otro lado, son sustitutos cercanos de
+los metales, por ello la demanda de metales es elástica.
+El grado en que un bien puede ser sustituido por otro
+depende también de qué tan general o específica sea la definición de los mismos. Por ejemplo, una computadora
+personal (PC) no tiene realmente sustitutos cercanos, pero
+una PC Dell es un sustituto cercano de una PC HewlettPackard. Así que la elasticidad de la demanda de computadoras personales es más baja que la elasticidad de la
+demanda de equipos Dell o Hewlett-Packard.
+En el lenguaje cotidiano, a ciertos bienes como la comida o la vivienda los denominamos artículos de primera
+necesidad, mientras a otros, como las vacaciones en un
+lugar exótico, los calificamos como artículos de lujo. Un
+artículo de primera necesidad es un bien cuyos sustitutos son muy malos pero el cual es muy importante para
+nuestro bienestar. Por ello, en general los artículos de
+primera necesidad tienen una demanda inelástica.
+Un artículo de lujo es aquel que, por lo general, tiene
+muchos sustitutos, uno de los cuales es la opción de no
+adquirirlo. Es por ello que los artículos de lujo suelen
+tener una demanda elástica.
+Elasticidad precio de la demanda
+Algunas elasticidades de la demanda
+en el mundo real
+Demanda elástica e inelástica
+Las elasticidades reales de la demanda que se presentan
+en la tabla siguiente van de 1.52 en el caso de los metales, el artículo con la demanda más elástica de la lista,
+a 0.05 para el petróleo, el artículo con la demanda
+más inelástica de la lista.
+Los alimentos y el petróleo, que tienen sustitutos muy
+malos y una demanda inelástica, podrían clasificarse
+como artículos de primera necesidad. El mobiliario y
+los vehículos de motor, que tienen buenos sustitutos
+y una demanda elástica, podrían clasificarse como
+artículos de lujo.
+Elasticidades precio de la demanda
+Bien o servicio
+Elasticidad
+Demanda elástica
+Metales
+1.52
+Productos de ingeniería eléctrica
+1.39
+Productos de ingeniería mecánica
+1.30
+Mobiliario
+1.26
+Vehículos automotores
+1.14
+Instrumentos de ingeniería
+1.10
+Servicios profesionales
+1.09
+Servicios de transporte
+1.03
+Demanda inelástica
+Gas, electricidad y agua
+0.92
+Productos químicos
+0.89
+Bebidas (de todo tipo)
+0.78
+Ropa
+0.64
+Tabaco
+0.61
+Servicios bancarios y de seguros
+0.56
+Servicios de vivienda
+0.55
+Productos agrícolas y pesqueros
+0.42
+Libros, revistas y periódicos
+0.34
+Alimentos
+0.12
+Petróleo
+0.05
+Fuentes: Ahsan Mansur y John Whalley, “Numerical Specification of
+Applied General Equilibrium Models: Estimation, Calibration, and
+Data”, en Applied General Equilibrium Analysis, eds. Herbert E.
+Scarf y John B. Shoven, Nueva York, Cambridge University Press,
+1984, 109; y Henri Theil, Ching-Fan Chung y James L. Seale, Jr.,
+Advances in Econometrics, Supplement I, 1989, International
+Evidence on Consumption Patterns, Greenwich, Conn., JAI Press
+Inc., 1989, y Geoffrey Heal, Universidad de Columbia, sitio web.

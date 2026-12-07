@@ -1,0 +1,59 @@
+Inferencia estadística para muestras grandes
+Se sustituyen los valores encontrados en la ecuación (7.12).
+⎦⎥
+X
+X
+Z
+S
+S
+⎡
+⎤
+(
+)
+(
+)
+(6.9
+6.5)
+(1.96)
+2.6
+4.2
+⎡
+⎤
+⎣
+⎢
+⎢
+⎦
+⎥
+⎥
+⎣⎢
+n
+n
+(0.4)
+(1.96)(0.41)
+0.4
+0.81
+20.41 d 0.4 S 1.21
+20.41 # P # 1.21
+La diferencia entre los promedios de calificaciones de la evaluación diagnóstica es de 20.41 puntos a 1.21 puntos, lo que indica un intervalo muy grande; es decir, la verdadera diferencia de promedios podría estar por debajo de 20.41, o por arriba de 1.21 puntos. Por tanto, si la gerencia de
+capacitación quiere obtener una conclusión acerca de la diferencia en los métodos, no podrá establecerlo con estos dos grupos, por lo que requerirá incrementar los tamaños de las muestras.
+Se obtuvieron dos muestras aleatorias de 24 niños que cursan el tercer año de primaria, la muestra
+A corresponde a una primaria pública y la muestra B a una privada, en la colonia Atlántida de la
+delegación Coyoacán. Se les preguntó a los niños el número de horas diarias que ven televisión en
+la tarde. Los resultados se muestran en los cuadros 7.6 y 7.7. El encargado de primarias de esta
+zona quiere estimar el promedio de horas que ven televisión y saber si existe una diferencia en
+estudiar en una escuela pública o privada. Para el estudio el encargado de zona establece un nivel
+de confianza de 90%.
+EJEMPLO 20
+C
+Cuadro 7.6 Número de horas diarias que ven televisión los
+alumnos de las escuelas públicas.
+C
+Cuadro 7.7 Número de horas diarias que ven televisión los
+alumnos de las escuelas privadas.
+Datos
+n1 5 24
+n2 5 24
+1 2 a 5 0.90
+a 5 0.10
+Solución
+Con ayuda de Excel se calculan los estadísticos descriptivos de cada muestra A y B (figura 7.21).

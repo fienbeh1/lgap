@@ -1,0 +1,59 @@
+Capítulo 9  Análisis de correlación y regresión lineal simple
+Región de
+aceptación
+Región de
+rechazo
+Región de
+rechazo
++1.943
+−1.943
+Valor
+crítico
+Valor
+crítico
+F   Figura 9.44  El coeficiente de regresión estandarizado está dentro de la región de aceptación en la prueba de hipótesis.
+Prueba F
+Para este modelo, la prueba F determina si la pendiente en una regresión lineal simple es estadísticamente significativa; es decir, si ambas variables están relacionadas significativamente.
+La prueba F se define con la ecuación (9.32), que es la razón de la varianza de la regresión
+(MSR), o varianza explicada, dividida entre el error de varianza (MSE 5 S2
+YX ), o varianza no
+explicada.
+F
+MSR
+MSE
+(9.32)
+donde:
+∑(
+)
+ˆ
+Y
+Y
+k
+(9.33)
+MSR
+(
+1)
+∑(
+)
+ˆ
+Y
+Y
+i
+(9.34)
+MSE
+(
+)
+n
+k
+Yi 5 valor i de la variable Y, i 51, 2, 3, …, n
+Y 5 valor i estimado de la variable Y con la regresión, i 5 1, 2, 3, …, n
+Y– 5 media aritmética de la variable Y.
+n 5 número total de pares de datos en el modelo.
+k 5 número de variables en el modelo de regresión.
+Es conveniente recordar que, en este modelo, hipótesis nula y alternativa se plantean de la siguiente forma:
+H0: b1 5 0 No existe una relación lineal.
+H1: b1 Z 0 Existe una relación lineal.
+El estadístico de prueba Fu sigue la curva de distribución F con k21 y n2k grados de libertad, con
+un nivel de significancia de a, para un problema determinado.
+En Excel el valor de Fu se obtiene con la función:
+5DISTR.F.INV(a,gn,gd)

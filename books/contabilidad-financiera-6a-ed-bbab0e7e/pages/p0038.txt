@@ -1,0 +1,44 @@
+Tipos de contabilidad
+Contabilidad fi nanciera
+Se conforma por una serie de elementos como normas de registro, criterios de contabilización, formas
+de presentación, etc. Este tipo de contabilidad se conoce como contabilidad fi nanciera porque expresa
+en términos cuantitativos y monetarios las transacciones que una entidad realiza y determinados acontecimientos económicos que le afectan, con el fi n de proporcionar información útil y segura para la
+toma de decisiones de usuarios externos (acreedores, accionistas, analistas e intermediarios fi nancieros,
+público inversionista y organismos reguladores, entre otros).
+Contabilidad fi scal
+En forma similar al caso anterior, la contabilidad fi scal es un sistema de información diseñado para
+cumplir con las obligaciones tributarias de las organizaciones respecto de un usuario específi co: el fi sco.
+Como sabemos, a las autoridades gubernamentales les interesa contar con información fi nanciera de las
+diferentes organizaciones económicas para cuantifi car el monto de la utilidad que hayan obtenido como
+producto de sus actividades y así poder determinar la cantidad de impuestos que les corresponde pagar
+según las leyes fi scales en vigor. La contabilidad fi scal es útil solo para las autoridades gubernamentales.
+Contabilidad administrativa
+Todas las herramientas del subsistema de información administrativa se agrupan en la contabilidad
+administrativa , un sistema de información al servicio de las necesidades internas de la administración,
+orientado a facilitar las funciones administrativas de planeación y control, así como la toma de decisiones. Entre las aplicaciones más típicas de esta herramienta se cuentan la elaboración de presupuestos , la
+determinación de costos de producción y la evaluación de la efi ciencia de las diferentes áreas operativas
+de la organización, así como del desempeño de los distintos ejecutivos que forman parte de ella. Este
+tipo de contabilidad es útil solo para los usuarios internos de la organización, como directores generales,
+gerentes de área, jefes de departamento, entre otros.
+Diferencias entre contabilidad fi nanciera
+y contabilidad fi scal
+Las principales diferencias entre la contabilidad fi nanciera y la fi scal se refi eren al tipo de usuarios en el
+que se enfocan y al tipo de regulación que les es aplicable.
+En lo referente al tipo de usuarios, la contabilidad fi nanciera está organizada para generar información dirigida a los usuarios externos de la administración , como acreedores bancarios, accionistas, proveedores, acreedores diversos, empleados, clientes y organismos reguladores. Por su parte, la contabilidad fi scal está organizada para generar la información requerida por una entidad específi ca: el gobierno .
+La otra diferencia principal se refi ere a las reglas aplicables en la elaboración de la información.
+La contabilidad fi nanciera se elabora con base en normas de información fi nanciera emitidas a nivel
+internacional o local, mientras que la contabilidad fi scal está regulada por los preceptos contenidos en
+las leyes fi scales de cada país.
+Esta situación genera importantes diferencias en la concepción de ingresos y gastos ; para la contabilidad fi nanciera, los ingresos representan recursos que recibe el negocio por la venta de un servicio
+o producto, en efectivo o a crédito, mientras que para la contabilidad fi scal los ingresos son los que se
+consideren acumulables para efectos de impuestos según las leyes fi scales en vigor. Los gastos , desde
+el punto de vista contable, están integrados por todas las erogaciones necesarias que haya efectuado
+una organización económica para la generación de los ingresos; desde el punto de vista fi scal, solo se
+consideran gastos las deducciones autorizadas en las leyes fi scales. Al restar los respectivos conceptos
+de ingresos y gastos, tanto contables como fi scales, se obtiene la utilidad o pérdida (contable) o la base
+gravable (fi scal), según sea el caso. A esta última es a la que se le aplicará el porcentaje de impuesto
+correspondiente. Lo anterior se explica en los siguientes cuadros:
+Contablemente:
+Ingresos
+– Gastos
+= Utilidad contable

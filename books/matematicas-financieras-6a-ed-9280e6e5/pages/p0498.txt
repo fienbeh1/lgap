@@ -1,0 +1,13 @@
+Uso de Excel
+Excel tiene varios modelos predefinidos para calcular la depreciación de activos fijos.
+La función para calcular la depreciación por el método de línea recta es SLN.
+Ejemplo 1
+Utilizando los datos del ejemplo 11.4, calcule el cargo anual por depreciación.
+Solución
+Se introducen los datos, se selecciona la categoría Financieras y posteriormente la
+función SLN. Vea la figura 11.2.
+Figura 11.2
+En el cuadro de dialogo se introducen los valores de las variables. Vea la figura 11.3.
+Figura 11.3
+Depreciación
+Depreciación

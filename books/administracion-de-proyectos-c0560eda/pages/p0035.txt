@@ -1,0 +1,54 @@
+Conceptos de proyectos y otros términos útiles 11
+Defi nir métricas de efectividad (que refl ejen expectativas y satisfacción del usuario relacionadas con requerimientos de desempeño, seguridad, facilidad de uso y mantenimiento, tiempo,
+costo, carga de trabajo, desempeño humano, etcétera).
+Redactar requerimientos.
+•
+•
+7. Recolectar requisitos según las tareas colocadas en el Plan de búsqueda y recolección, y
+aplicando los métodos, técnicas y herramientas seleccionados en el paso 2 y que fueron especifi cados en dicho plan.
+8. Defi nir criterios de éxito para cada requisito.
+9. Llenar la plantilla de Especifi cación de requisitos.
+10. Realizar inspecciones informales y revisar documentos de requisitos que se hayan
+producido.
+11. Elaborar el modelo o prototipo (opcional; si el proyecto lo demanda).
+12. Priorizar requisitos.
+13. Revisar la Especifi cación de requisitos según los criterios de calidad.
+14. Establecer Requisitos de línea base en una junta con los involucrados y firmar la
+aprobación.
+15. Pasar los Requisitos de línea base al proceso de Administración de la confi guración, cambios
+y versiones.
+Todos los documentos, modelos y prototipos deben quedar documentados física y electrónicamente. En el caso de los documentos electrónicos, podrán consistir en fotografías, video, audio,
+texto o combinaciones de los anteriores.
+La Especifi cación de requisitos es el documento resultante más importante, y debe incluir:
+Información de especifi cación genérica (fecha, estado, alcance, contexto, glosario, etcétera).
+Identifi cación del producto y vista general.
+Requisitos para las funciones y desempeño del producto.
+Requisitos del negocio, de la organización y del usuario.
+Requisitos de seguridad y/o protección.
+Requisitos de ingeniería de factores humanos (ergonomía).
+Requisitos de operaciones y mantenimiento.
+Requisitos ambientales del producto.
+Restricciones de diseño.
+Características de calidad.
+Requerimientos físicos.
+Requerimientos de personal y de entrenamiento, y logística.
+Requerimientos de empaque.
+Prioridad de requisitos.
+Razón del requisitos.
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+4. En la siguiente lista, identifique con una P cuál es proyecto, y con una O cuál es
+proceso.

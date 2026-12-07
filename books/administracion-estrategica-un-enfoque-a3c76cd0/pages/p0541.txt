@@ -1,0 +1,76 @@
+C61
+Caso 4 Apple en 2008
+El nacimiento de Macintosh
+papel fue fundamental en el hecho de que IBM adoptara
+una arquitectura abierta, pues argumentaba que podía
+beneiciarse del software y los accesorios periféricos que
+otras empresas podrían fabricar.
+Para 1980 estaban desarrollándose otros dos importantes proyectos en Apple; Lisa y Macintosh. Lisa se concibió en un principio como una máquina de negocios de
+vanguardia y la Macintosh como una máquina portátil
+poco soisticada.
+En un principio IBM intentaba licenciar el sistema
+operativo CP/M que producía Digital Research, para
+la PC de IBM. Sin embargo, la versión actual de CP/M
+estaba diseñada para trabajar con un procesador de 8
+bits, pero Gates convenció a IBM de que necesitaba un
+procesador de 16 bits. En una serie de rápidas maniobras, Gates compró un sistema operativo de 16 bits
+a una empresa local, Seattle Computer, por $50 000.
+Después, Gates contrató al diseñador del sistema operativo, Tim Paterson, rebautizó el sistema como MSDOS y ofreció su licencia a IBM. En lo que resultó ser
+una jugada maestra, Gates convenció a IBM de aceptar una
+licencia no exclusiva para su MS-DOS (que IBM llamó
+PC-DOS).
+El desarrollo tanto de Lisa como de Macintosh,
+estuvo inluido por dos visitas que realizó Steve Jobs al
+legendario Palo Alto Research Center (PARC) de Xerox,
+en noviembre y diciembre de 1979. Fundado a partir
+del exitoso negocio de las copiadoras, PARC se había
+desarrollado para realizar investigación avanzada en tecnologías para oicina. Los ingenieros en PARC habían
+desarrollado varias tecnologías que se convertirían en
+parte central de las computadoras personales, como una
+GUI (interfaz gráica de usuario), software tangible a través de iconos en la pantalla, un mouse de computadora
+que permitía a los usuarios con tan sólo un clic manipular objetos en la pantalla y una impresora láser. Jobs
+estaba asombrado por lo que vio en PARC, así que decidió incorporar esas innovaciones a las máquinas Apple.
+Para avivar las ventas, IBM ofreció varias aplicaciones para la PC de IBM que se vendían por separado,
+como una versión de VisiCalc, un procesador de textos
+llamado EasyWriter y la famosa serie de programas de
+negocios de Peachtree Software.
+Jobs en un inicio presionó al equipo de Lisa para que
+implementara las innovaciones de PARC, pero supuestamente estaba volviendo locos a los integrantes del equipo
+con sus demandas, así que el presidente Mike Scott lo
+retiró del proyecto. La reacción de Jobs ante esto fue la de
+prácticamente secuestrar el proyecto Macintosh, y transformarlo en un equipo especial que pudiera materializar
+su visión. Una anécdota de ello es la siguiente:
+A partir de su lanzamiento en 1981, la PC de IBM
+fue un éxito instantáneo. Durante los dos años siguientes, IBM vendería más de 500 000 PC, con lo que le
+arrebataría el liderazgo de mercado a Apple. IBM tenía
+lo que a Apple le faltaba, la capacidad de vender su producto en las corporaciones estadounidenses. A medida
+que las ventas de la PC de IBM crecían, sucedieron dos
+cosas. Primero, los desarrolladores independientes de
+software comenzaron a editar programas que se pudieran ejecutar en la PC de IBM. Entre éstos había dos
+aplicaciones que aumentaron las adquisiciones de éstas
+PC, los procesadores de textos (World Perfect) y los programas de hoja de cálculo de (Lotus 1-2-3). Segundo,
+el éxito de IBM dio origen a fabricantes de clones que
+hacían PC “compatibles con IBM” que también utilizaban un microprocesador Intel y el sistema operativo
+MS-DOS de Microsoft. El primer fabricante de clones
+y el más exitoso fue Compaq, que en 1983 lanzó su primera computadora personal, una PC “portátil” de 28
+libras. En su primer año, Compaq registró ventas por
+$111 millones, en esa época, una cifra histórica para
+el primer año de ventas de una empresa. Pronto, un
+alud de fabricantes de clones ingresaron al mercado,
+como Tandy, Zenith, Leading Edge y Dell. Éste último
+era una empresa fundada en 1984 por Michael Dell,
+entonces un estudiante de la Universidad de Texas, que
+en un principio manejaba su empresa fuera de su dormitorio estudiantil.
+Perseguía a las personas que estaban en el proyecto
+Macintosh para que hicieran su mejor esfuerzo.
+Los ponía por las nubes, los hostigaba sin misericordia y les decía que no estaban haciendo una
+computadora, sino que estaban haciendo historia.
+Promovió con pasión la Mac, haciendo que las
+personas creyeran que hablaba de algo mucho
+más grande que un accesorio más de oicina.5
+Fue durante este periodo que Bud Tribble, un ingeniero de software del proyecto Mac, dijo en tono de
+broma que Steve Jobs podría crear un “campo de distorsión de la realidad”. Jobs insistía en que el lanzamiento
+de la Mac sería a principios de 1982, y no aceptaba respuestas en contra. La mejor forma de describir la situación era mediante un término surgido de la serie Star
+Trek. Steve tenía un campo distorsionador de la realidad... En su presencia la realidad es maleable. Puede
+convencer a todos de casi cualquier cosa. Cuando él no
+está, dicha realidad se desvanece, sin embargo, esta virtud hace que sea difícil planear de manera realista”.6

@@ -1,0 +1,76 @@
+Capítulo 5 Estados fi nancieros y cierre
+Relación de pasivo total con activo
+total
+137 406.25
+517 833.34 = 0.26
+Por cada peso correspondiente a los
+archivos se adeudan cerca de 0.26
+centavos
+Pasivo total
+Activo total
+Módulo 4: cierre contable
+Análisis de la información
+Asiento de cierre 1
+Ingresos: para realizar el cierre de la cuenta de Ingreso por servicios se deberá realizar un cargo por
+la cantidad que aparece en la balanza de comprobación ajustada: $225 250.
+Gastos: la cuenta con que se deben cerrar los ingresos es la de Pérdidas y ganancias, que deberá
+abonarse por $225 250.
+Asiento de cierre 2
+Gastos: la cuenta de Pérdidas y ganancias, que es la que se emplea en el proceso de cierre contable,
+deberá cargarse por el total de los gastos del mes en que incurrió Compunet, S.A., que ascienden a
+$132 822.91.
+Gastos: cada uno de los gastos que tuvo Compunet, S.A. deberá ser abonado para cumplir con el
+proceso de cierre.
+Asiento de cierre 3
+Capital contable: disminuye la cuenta de Utilidades retenidas para cerrar la cuenta de dividendos,
+por ello deberá hacerse un cargo por $12 000.
+Capital contable: la cuenta de Dividendos pagados deberá abonarse por $12 000 para cerrarla, por lo
+que aumenta.
+Asiento de cierre 4
+Gastos: aumenta la cuenta de Pérdidas y ganancias mediante un cargo de $92 427.09, para cerrar esta
+cuenta.
+Capital contable: aumenta la cuenta de Utilidades retenidas para reconocer las ganancias obtenidas
+durante el mes. Se debe hacer un abono de $92 427.09.
+Registro en el diario general
+Compunet, S.A.
+Diario general
+Hoja 4
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+31 octubre
+Ingreso por servicios
+4010-2
+$225 250.00
+Pérdidas y ganancias
+5060-1
+$225 250.00
+Cierre de la cuenta de ingresos por servicios.
+31 octubre
+Pérdidas y ganancias
+5060-1
+132 822.91
+Otros gastos
+5020-9
+6 800.00
+Gasto por publicidad
+5010-4
+13 000.00
+Gasto por sueldos y salarios
+5010-1
+85 500.00
+Gasto por reparación equipo cómputo
+5010-7
+2 000.00
+Gasto por servicios públicos
+5020-7
+2 200.00
+Gasto por seguro
+5020-2
+5 000.00
+Resultado integral de fi nanciamiento
+5030-1
+156.25
+(continúa)

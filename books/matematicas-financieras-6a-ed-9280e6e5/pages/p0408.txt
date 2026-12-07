@@ -1,0 +1,155 @@
+Recuerde que una forma más simple de obtener el valor presente de una anualidad
+es utilizando la fórmula del interés compuesto, despejando P y utilizando $218 521.89
+como monto:
+−
+P
+F
+i
+F
+i
+(1
+)
+(1
+)
+(218 521.89) 1
+0.129649811
+n
+=
++
+=
++
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+n
+P
+$168 727.40
+■
+Ejemplo 9.2
+Encuentre el valor futuro de 15 depósitos bimestrales anticipados de $8000 si la tasa
+de interés es del 11.5% anual capitalizable cada mes.
+Solución
+En primer lugar, se obtiene la tasa de interés anual equivalente capitalizable bimestralmente.
+⎠
+⎟⎟
+−
+⎡
+⎤
+anual capitalizable cada bimestre
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+=
+i
+0.115
+1 6
+11.55510415%
+eq
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎣
+⎦
+Por la ecuación (7.5), se tiene que:
+⎡
+⎤
+0.1155510415
+⎞
++
+⎛
+⎠
+⎟⎟
+−
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+0.1155510415
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+F
+=
+0.1155510415
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+F
+$140 258.74
+■
+Ejemplo 9.3
+Una tienda departamental vende un teléfono celular en $3630 de contado. Se puede
+comprar a crédito, a 6 mensualidades, pagando una tasa de interés del 28% capitalizable cada semana. ¿Cuál es el valor del abono mensual?
+Solución
+La tasa de interés equivalente con capitalización mensual es:
+⎠
+⎟⎟
+−
+⎡
+⎤
+⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥
+=
+i
+0.28
+1 12
+28.25233627%
+eq
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎣
+⎦
+La mensualidad se obtiene despejando A de la ecuación (7.2):
+(3630)
+0.2825233627
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+−
+A
+P i
+=
+−
++
+=
+n
+i
+(1
+)
+0.2825233627
+⎞
+−
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+A
+$655.82
+■
+Otras anualidades

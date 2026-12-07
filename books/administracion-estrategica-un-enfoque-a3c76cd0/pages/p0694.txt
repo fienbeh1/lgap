@@ -1,0 +1,84 @@
+Sección A: Casos de negocios: Nacionales y globales
+C214
+aplicaciones de grabación. Además, el llamativo control
+remoto con sus funciones distintivas de “Pulgares arriba
+y abajo” permite a los usuarios caliicar los programas
+que han visto, de manera que TiVo pueda ayudarles y
+ofrecerles películas en función de sus caliicaciones. El
+control remoto mismo ganó premios de diseño otorgados por la Asociación de Electrónica de Consumo. Jakob
+Nielsen, un consultor de tecnología de Nielsen Norman Group, llamó al botón amarillo de gran tamaño
+en medio del control “el botón de pausa más hermoso
+que haya visto”. Steve Wozniak, cofundador de Apple
+Computer, mencionó, “TiVo se ajusta a mis gustos, y su
+control remoto ha sido el más ergonómico y fácil de usar
+que he encontrado en años”.
+problema”. Ésta es la frase que TiVo quiere escuchar de
+sus clientes.
+En términos técnicos, la instalación de las unidades
+TiVo es muy sencilla, porque están diseñadas para ser
+tan simples que cualquier persona puede instalarlas y
+operarlas. Las partes que integran el dispositivo y su
+arquitectura interna son menos complejas. Una guía
+en línea de instalación con instrucciones en imágenes y
+paso a paso, ha sido la herramienta para completar la
+tarea; sin embargo, hay muchas alternativas de instalación, como el equipo de instaladores profesionales a
+domicilio de Best Buy o el teléfono de servicio al cliente
+1-877-Geek-Squad.
+Básicamente, TiVo es una consola de televisión por
+cable con un disco duro con capacidad de grabar y una
+interfaz de usuario decorativa. Sin embargo, la idea original fue liberar a las personas de la programación de las
+cadenas televisas. Con TiVo, la gente puede ver la televisión en cualquier momento que quiera, con aplicaciones
+adicionales como pausar, retroceder, avanzar, cámara lenta
+y muchas otras que son fantásticas, como la experiencia
+de ver la televisión sin cortes comerciales.
+Además, ser portátil es ahora lo que está más de moda
+en televisión. Como muchas personas se han vuelto más
+diestras en la tecnología, “TiVoToGo”, su nueva aplicación lanzada en enero de 2005, permite a los usuarios
+conectar su TiVo a una computadora con internet o una
+red doméstica y transferir los programas grabados de
+las consolas de TiVo a las computadoras personales de los
+usuarios (PC). Después, por medio de un software desarrollado con Sonic, los clientes pueden editar y conservar sus archivos TiVo. En agosto de 2005, TiVo lanzó un
+software que permite a los clientes transferir archivos de
+video MPEG2 de sus PC a sus consolas TiVo para reproducir los videos en DVR.
+Primero, la consola recibe las señales de cable,
+antenas o satélite. Después, estas señales se dividen en
+muchas frecuencias y se seleccionan con el sintonizador
+inserto en la consola. Las señales con las frecuencias
+correctas seleccionadas se envían y codiican por medio
+del codiicador, se almacenan en el disco duro y después
+se vuelven a descodiicar para que los televidentes las
+vean cuando así lo deseen.
+La aplicación TiVoToGo también incluye la “Central
+en línea” TiVo, que permite a los usuarios programar
+grabaciones en su sitio web las 24 horas, los siete días
+de la semana. Con la aplicación “Ver Multisalas” los
+usuarios pueden transferir grabaciones a las unidades de
+TiVo en múltiples salas, descargar cualquier programa
+en cualquier formato que quieran a su consola de TiVo;
+y transferirlos a otros dispositivos móviles, como iPod,
+laptop u otros como teléfonos celulares para verlos en
+cualquier momento y lugar que deseen. Además, con las
+sociedades que TiVo ha establecido con respecto al contenido de redes terceras, los televidentes ahora pueden
+tener acceso a información sobre el clima, las condiciones del tráico, comprar de último minuto un boleto para
+el cine en Fandango.com y tener el placer de “Amazon
+Unbox”, que permite a los usuarios comprar/rentar las
+últimas películas y programas de televisión y descargarlos en su consola TiVo.
+El primer modelo de TiVo, Series2, contaba con puertos USB integrados al sistema TiVo para conectar adaptadores de red, como el Ethernet y el Wi-Fi. También ofrecía
+la posibilidad de grabar contenidos de señales libres de
+televisión. La nueva Series3 de TiVo cuenta con dos sintonizadores internos listos para cable y se le puede conectar
+una consola externa de cable o satelital. En consecuencia,
+TiVo tiene la capacidad de grabar dos programas al mismo
+tiempo, a diferencia de otras DVR. Además, la última
+versión de la consola TiVo tiene un puerto de conexión
+Ethernet 10/1000 y un puerto SATA que puede soportar
+un hardware externo de almacenamiento. También tiene
+un enchufe HDMI que ofrece una interfaz entre cualquier
+fuente de video/audio digital, como un reproductor de
+DVD, una PC o un sistema de videojuegos. En otras palabras, con la nueva consola TiVo, los clientes no necesitarán
+siquiera sus consolas de cable. Algunos modelos recientes
+contienen unidades lectoras de DVD-R/RW que transieren las grabaciones de la consola TiVo a un DVD.
+Detrás de la consola: la anatomía
+de hardware de TiVo 101
+Muchas personas han preguntado cómo opera en realidad TiVo. “Incluso mi madre puede usar TiVo sin ningún
+El hardware de TiVo puede funcionar como una
+grabadora digital normal. En ocasiones, las personas

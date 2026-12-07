@@ -1,0 +1,75 @@
+1.5 Aplicaciones de los logaritmos
+Utilizar logaritmos para efectuar cálculos aritméticos puede presentar grandes ventajas, ya que, de acuerdo con las leyes de los logaritmos, es posible reemplazar la
+multiplicación por una suma, la división por una resta, la elevación a potencia por
+una multiplicación y la extracción de raíces por una división. Sin embargo, dada la
+disponibilidad actual de calculadoras, los logaritmos han perdido parte de su importancia como instrumentos de cálculo. Aun así, los logaritmos siguen siendo útiles para
+resolver ecuaciones logarítmicas y exponenciales, tanto en matemática pura como
+aplicada, como se muestra en los siguientes ejemplos.
+Ejemplo 1.26
+Una ecuación logarítmica es aquella que contiene términos de la forma logb x, donde
+b es un número positivo distinto de 1.
+Resuelva la ecuación logarítmica
++
+−
+−
+=
+x
+x
+log (
+4)
+log (
+3)
+.
+Solución
+Utilizando las leyes de los logaritmos, es posible escribir
++
+−
+−
+=
+x
+x
+log (
+4)
+log (
+3)
+en la forma equivalente:
+−
+=
+x
+x
+log
++
+Utilizando la definición de logaritmo, la igualdad anterior se escribe como:
+−
+x
+x
+=
++
+La igualdad anterior es una ecuación de primer grado con una incógnita. Resolviéndola, se tiene:
+−
+=
++
+x
+x
+8(
+3)
+Es decir,
+−
+=
++
+x
+x
+x
+x  4
+■
+Ejemplo 1.27
+Una ecuación exponencial es aquella en la cual la variable aparece como exponente.
+Por ejemplo:
+=
++
+x
+x
+.
+En la solución de tales ecuaciones los logaritmos y sus propiedades desempeñan
+un papel importante. Resuelva la ecuación exponencial anterior.
+Matemáticas financieras

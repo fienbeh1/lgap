@@ -1,0 +1,27 @@
+Capítulo 1 Estadística descriptiva Parte 1
+En el caso de las calificaciones de 27 estudiantes del examen propedéutico para la maestría en
+Administración, en la gráfica 6 de la (figura 1.16), se observa que 55.5% de los datos tiende a acumularse en los intervalos:
+6.55 – 7.35 7.35 – 8.15
+Lo anterior indica que no hay una simetría en la distribución, sino un pequeño sesgo positivo
+hacia las calificaciones aprobatorias (derecha de la misma), por tanto la dispersión de los datos no
+es muy grande.
+En el ejemplo del número de hijos por familia en una comunidad rural del estado de Jalisco,
+es posible observar que los datos de la variable discreta se concentran en los casos de las familias
+con tres, cuatro y cinco hijos (figura 1.15). La variabilidad de estos datos tampoco es muy grande con
+respecto a los casos señalados.
+Construcción de histogramas en Excel
+Para elaborar un histograma en Excel se utilizan los pasos siguientes:
+1. Se utilizan tres columnas de la hoja electrónica, la primera indica el número de clases, la segunda y tercera deberá contener los datos del eje “X ” (intervalos de clase) y la cuarta los correspondientes al eje “Y ” (frecuencia absoluta, frecuencia relativa, frecuencia acumulada o frecuencia
+acumulada relativa), según sea el tipo de histograma a construir (figura 1.17).
+2. Se selecciona el conjunto de celdas de la frecuencia (fi), en la barra de menú de comandos seleccionar la pestaña de Insertar, después presionar el botón columnas, el cual permite crear la
+gráfica (figura 1.17).
+F
+Figura 1.17
+3. Aparece una ventana de gráficos a escoger. En este caso se selecciona la opción columna en 2D
+y la gráfica de columna agrupada (la primera).
+4. Seleccione el tipo de gráfica y oprima el botón. Después oprima el botón cambiar entre filas y
+columnas, a continuación se pasa a la barra de herramientas Diseños de gráfico y se oprime el
+botón del subtipo diseño 1 (el primer gráfico).
+5. El siguiente paso es oprimir el botón Seleccionar datos (ver figura 1.18). Para seleccionar los
+datos de la primera serie, oprimir el botón editar, después seleccionar la serie uno (4.95-5.75)
+aceptar, después seleccionar la serie dos y oprimir el botón editar (5.75-6.55), y así repetir la

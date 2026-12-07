@@ -1,0 +1,84 @@
+Capital
+$512 578.13
+Interés del tercer mes  (512 578.13) (0.0125) (1) 
+$6 407.23
+Monto al final del tercer mes
+$518 985.36
+El monto obtenido en el tercer mes se convierte en capital al inicio del cuarto mes. Con este nuevo capital se calcula el interés del cuarto mes, y así
+sucesivamente:
+Capital
+$518 985.36
+Interés del cuarto mes  (518 985.36) (0.0125) (1) 
+$6 487.32
+Monto al final del cuarto mes
+$525 472.68
+Capital
+$525 472.68
+Interés del quinto mes  (525 472.68) (0.0125) (1) 
+$6 568.41
+Monto al final del quinto mes
+$532 041.09
+Capital
+$532 041.09
+Interés del sexto mes  (532 041.09) (0.0125) (1) 
+$6 650.51
+Monto al final del sexto mes
+$538 691.60
+El monto compuesto obtenido al final de los 6 meses es de $538 691.60.
+El cálculo anterior se puede expresar en forma tabular, de la siguiente forma:
+Mes
+Capital al inicio
+Interés ganado
+Monto compuesto
+al final del mes ($)
+del mes ($)
+en el mes ($)
+500 000.00
+6 250.00
+506 250.00
+506 250.00
+6 328.13
+512 578.13
+512 578.13
+6 407.23
+518 985.36
+518 985.36
+6 487.32
+525 472.68
+525 472.68
+6 568.41
+532 041.09
+532 041.09
+6 650.51
+538 691.60
+La tabla anterior recibe el nombre de tabla de capitalización.
+b) El interés compuesto ganado por la inversión se obtiene usando la ecuación
+(6.1)
+I
+538 691.60
+500 000
+$38 691.60
+=
+−
+=
+Si la inversión se hubiera llevado a cabo a interés simple, entonces el monto
+obtenido hubiera sido:
+F
+500 000 1
+(0.0125)(6)
+$537 500
+[
+]
+=
++
+=
+Comparando los dos montos, se observa que el interés compuesto es mayor que
+el interés simple. Esto se debe a que en el interés compuesto se ganan intereses
+sobre los intereses capitalizados. Debido a la capitalización de los intereses, el
+monto compuesto crece en forma geométrica, mientras que el monto simple
+crece en forma aritmética.
+■
+El ejemplo 6.1 muestra cómo se puede calcular el monto compuesto utilizando la
+fórmula del interés simple. Esta forma de calcular el monto compuesto es laboriosa y
+tardada. Imagine el tiempo que se tardaría en calcular el monto compuesto si el plazo
+Matemáticas financieras

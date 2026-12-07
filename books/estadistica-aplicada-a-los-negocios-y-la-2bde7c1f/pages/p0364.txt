@@ -1,0 +1,69 @@
+10.4 Procedimiento de cinco pasos para probar una hipótesis
+rechazo
+No se
+rechaza Ho
+Región de
+Probabilidad = .95
+Probabilidad = .05
+Estadística en acción
+Escala de z
+1.65
+Valor
+crítico
+GRÁFICA 10-1 Distribución muestral del estadístico z; prueba de una cola a la derecha; nivel de
+significancia de 0.05
+Observe lo siguiente en la gráfica:
+• El área en que se acepta la hipótesis nula se localiza a la izquierda de 1.65. En breve se
+explicará la forma de obtener el valor de 1.65.
+• El área de rechazo se encuentra a la derecha de 1.65.
+• Se aplica una prueba de una sola cola (este hecho también se explicará más adelante).
+• Se eligió el nivel de significancia de 0.05.
+• La distribución muestral del estadístico z tiene una distribución normal.
+• El valor 1.65 separa las regiones en que se rechaza la hipótesis nula y en la que se acepta.
+• El valor de 1.65 es el valor crítico.
+VALOR CRÍTICO Punto de división entre la región en que se rechaza la hipótesis nula y aquella
+en la que se acepta.
+Paso 5: Se toma una decisión
+El quinto y último paso en la prueba de hipótesis consiste en calcular el estadístico de la prueba, comparándola con el valor crítico, y tomar la decisión de rechazar o no la hipótesis nula.
+De acuerdo con la gráfica 10-1, si, a partir de la información de la muestra, se calcula que z
+tiene un valor de 2.34, se rechaza la hipótesis nula con un nivel de significancia de 0.05. La
+decisión de rechazar H0 se tomó porque 2.34 se localiza en la región de rechazo; es decir, más
+allá de 1.65. Se rechaza la hipótesis nula porque es poco probable que un valor z tan alto se
+deba al error de muestreo (azar).
+Durante la Segunda
+Guerra Mundial, los
+encargados de la planeación militar de los aliados
+necesitaban cálculos
+aproximados de la cantidad de tanques alemanes.
+No era confiable la información que proporcionaban los métodos de espionaje tradicionales, y,
+en cambio, los métodos
+estadísticos probaron ser
+muy valiosos. Por ejemplo, el espionaje y el reconocimiento llevaron a los
+analistas a calcular que
+durante junio de 1941 se
+produjeron 1 550 tanques. Sin embargo, por
+medio de la utilización
+de los números de serie de
+los tanques capturados y
+el análisis estadístico, los
+encargados de la planeación militar calcularon
+244. La cantidad real de
+tanques producidos, de
+acuerdo con los registros
+de producción alemanes,
+fue de 271. El cálculo a
+través del análisis estadístico resultó ser mucho
+más preciso. Un tipo de
+análisis similar se empleó
+para calcular la cantidad
+de tanques iraquíes que
+fueron destruidos en la
+Tormenta del Desierto.
+Si el valor calculado hubiera sido de 1.65 o menos, supongamos 0.71, la hipótesis nula no
+se habría rechazado. Un valor calculado tan bajo no se atribuye al azar, es decir, al error de
+muestreo.
+Como se indicó, en la prueba de hipótesis sólo es posible una de las dos decisiones: la
+hipótesis nula se acepta o se rechaza. En lugar de aceptar la hipótesis nula, H0, algunos investigadores prefieren expresar la decisión como “no se rechaza H0”, “se decide no rechazar H0”
+o “los resultados de la muestra no permiten rechazar H0”.
+Es necesario subrayar de nuevo que siempre existe la posibilidad de que la hipótesis nula
+se rechace cuando en realidad no se debe rechazar (error tipo I). Asimismo, existe una posibilidad definible de que la hipótesis nula se acepte cuando debiera rechazarse (error tipo II).

@@ -1,0 +1,92 @@
+Problemas
+26. Al evaluar la suposición de independencia de los errores,
+cuando se recolectan los datos mediante diferentes periodos, estos en ocasiones pueden mostrar un efecto de:
+c) El error estándar de estimación.
+d) De cuánto serán las ventas si la calificación es de 6
+unidades.
+a) _____________________________.
+18. Conteste lo que se pide:
+b) La autocorrelación también se puede probar con el
+a) El coeficiente de determinación es la mejor forma de
+estadístico de _______________________
+medir:
+c) Cuando el estadístico del inciso b se acerca al valor de
+______________________________________________.
+cero.
+b El coeficiente de determinación muestral o grado de
+asociación lineal entre las variables X y Y se establece a partir de la:
+d) Cuando el estadístico del inciso b se acerca al valor de
+dos.
+______________________________________________.
+e) Cuando el estadístico del inciso b se acerca al valor de
+cuatro.
+19. Conteste lo que se pide:
+27. ¿En qué caso es difícil evaluar la suposición de normalidad con las gráficas de distribución normal, de caja y
+bigote para los residuos y de tallo?
+a) El coeficiente de correlación de la muestra es
+_____________________________ .
+b) El coeficiente de correlación se determina con la
+ecuación: _____________________________.
+28. Responda lo que se pide:
+c) ¿Por qué es importante el signo (1 o 2) del coeficiena) El error estándar de la estimación sirve para medir la
+te de correlación?
+_____________________________.
+d) Si la pendiente es positiva, ¿qué relación existe? Adeb) El error se simboliza con _______________________ ,
+más, explique cómo se da esta relación.
+y su valor se encuentra con la expresión
+e) Cuando la pendiente es negativa, ¿qué relación exis_____________________________.
+te? Explique cómo se da esta relación.
+29. En un problema de regresión lineal se cuenta con una
+muestra de 30 datos, una pendiente (b) de 1.845 y un
+error estándar de coeficiente de regresión de 0.18. Se
+sospecha que la pendiente ha cambiado del valor anterior
+a 1.45. Utilice un nivel de significancia de 0.10 para
+encontrar los límites de confianza.
+20. De las siguientes correlaciones, indique qué tipo de correlación se presenta y cómo se considera (débil, moderada o fuerte):
+a) 0.983
+b) 0.00
+30. En una muestra de tamaño 30, en un problema de regresión lineal, se tiene una pendiente 1.512, error estándar
+de 8.166 y la cantidad ∑
+( )
+372.25
+x
+n x
+.
+c) 20.899
+d) 0.359
+e) 11
+a) Calcule el error estándar del coeficiente de pendiente
+f ) 20.489
+de regresión.
+21. ¿Cuáles son las cuatro suposiciones para la regresión lineal?
+b) Encuentre el intervalo de confianza de 95% para la
+pendiente de la población.
+22. ¿A qué se refiere la suposición de independencia de errores?
+31. En los problemas de regresión lineal se tiene una muestra
+de 30 datos, una pendiente (b) de 1.45 y un error estándar de coeficiente de regresión de 0.19. Se sospecha que
+la pendiente ha cambiado de su valor anterior a 1.24.
+Utilice un nivel de significancia de 0.02 para encontrar
+los límites de confianza.
+23. Responda lo que se pide:
+a) ¿Qué establece la suposición de normalidad?
+b) Si la distribución de errores en cada nivel de X no es
+muy distinto a la distribución normal, ¿las suposiciones b0 y b1 se ven o no afectadas?
+32. En una muestra de tamaño 20 de un problema de regresión lineal se tiene una pendiente 1.12, un error estándar
+de 7.168 y la cantidad ∑
+( )
+352.55
+x
+n x
+.
+24. Responda lo que se pide:
+a) En el diagrama de dispersión, ¿cómo se interpreta el
+residuo?
+a) Calcule el error estándar del coeficiente de pendiente
+b) Escriba la ecuación para conocer el residuo.
+de regresión.
+25. Cuando el modelo lineal es adecuado para los datos de la
+muestra, ¿cómo será el patrón de comportamiento? Si el
+modelo lineal no es apropiado, ¿cómo será el patrón de
+comportamiento?
+b) Encuentre el intervalo de confianza de 90% para la
+pendiente de la población.

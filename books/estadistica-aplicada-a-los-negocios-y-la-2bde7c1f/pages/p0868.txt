@@ -1,0 +1,107 @@
+183.820
+7.
+Por estatus social
+H0: La media del estatus social autodefinido por los empleados no
+es la misma.
+H1: La media del estatus social autodefinido por los empleados no
+es la misma.
+Rechace H0 si F > 4.26.
+Para el antecedente educativo.
+H0: La media de calificaciones del tipo de escuela es la misma.
+H1: La media de calificaciones para el tipo de escuela no es la
+misma.
+Rechace H0 si F > 4.26.
+Para interacción.
+H0: No hay interacción entre el estatus social y el tipo de escuela.
+H1: Hay interacción entre el estatus social y el tipo de escuela.
+Rechace H0 si F > 3.63.
+3. a)
+0.9261
+b)
+2.0469, calculado po
+c)
+1  2  3  4  0
+H1: No todos los coeficientes son 0
+Rechace si F  2.87, calculado F  62.697, determinado por
+162.70/4.19.
+d)
+Podría eliminar X2 porque la razón de t (1.29) es menor que el
+valor crítico de t de 2.086. De otro modo, rechace H0 para X1, X3
+y X4 porque todas las razones de t son mayores que 2.086.
+H0:
+REPASO DE LOS CAPÍTULOS 15 Y 16
+1.
+a) 106.1, calculado por (157148(100)
+b) 100.0, calculado por 157157(100)
+c) 147.3  4.9t y 186.5, calculado por 147.3  4.9(8)
+3.
+Yˆ  [3.5  0.7(66)]0.90  (49.7)(0.90)  44.73
+Yˆ  [3.5  0.7(61)]1.20  [46.2][1.20]  55.44
+ANOVA de dos vías: ventas en relación con social, escuela
+Fuente
+gl
+SS
+MS
+F
+P
+Social
+84.000
+42.0000
+8.49
+0.008
+Escuela
+22.333
+11.1667
+2.26
+0.160
+Interacción
+337.667
+84.4167
+17.07
+0.000
+Error
+44.500
+4.9444
+REPASO DE LOS CAPÍTULOS 17 Y 18
+ 120(.5)(.5)  2.2361
+  20(.5)  10
+1.
+H0: Mediana  60
+H1: Mediana  60
+Total
+488.500
+Existe una diferencia entre las medias de ventas por estatus social,
+pero no por escuelas. Hay interacción entre el estatus social y las
+escuelas.
+H0 se rechaza si z  1.65. Hay 16 observaciones mayores a 60.
+z  15.5  10.0
+2.2361
+ 2.46
+REPASO DE LOS CAPÍTULOS 13 Y 14
+Rechace H0. La media de ventas por día es mayor a 60.
+3.
+H0: La longitud de población es la misma.
+H1: La longitud de población no es la misma.
+H0 se rechaza si H es  5.991.
+1. a)
+Utilidad
+b)
+ a  b1X1  b2X2  b3X3  b4X4
+c)
+$163 200
+d)
+Cerca de 86% de la variación de la utilidad neta se explica por
+las cuatro variables.
+e)
+Cerca de 68% de las utilidades netas estarían dentro de $3 000
+de los estimados, cerca de 95% estaría dentro de 2($3 000), o
+$6 000 de los estimados; y virtualmente todas estarían dentro
+de 3(3 000) o $9 000 de las estimaciones.
+Yˆ
+H 
+24(24  1) c (104.5)2
+ (125.5)2
+ (70)2
+d  3(24  1)
+ 78.451  75  3.451
+No rechace H0. La longitud de población es la misma.

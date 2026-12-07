@@ -1,0 +1,29 @@
+En tales casos, debe adoptarse algún patrón para el costeo de las requisiciones de los materiales,
+para cargar las cuentas subsidiarias y de control de los trabajos en proceso y acreditar el
+inventario perpetuo para materiales. Algunos de los métodos que se emplean mas
+frecuentemente para la valuación de los materiales son:
+1.-Primeras entradas, primeras en salir (PEPS) 2.- Ultimas entradas primeras en salir (UEPS)
+3.- Costo de promedio móvil
+4.- Costo de promedio de fin de mes 5.- Detallista
+6.- Costos identificados
+Todos estos métodos de costeo están aprobados por la ley del impuesto a la renta.
+Primeras entradas, primeras salidas (PEPS), significa que los costos unitarios de los primeros
+materiales comprados que están todavía en inventario, son los que se utilizan en primer lugar
+para valuar los materiales consumidos durante el periodo. Cuando el consumo de materiales es
+suficiente para agotar los primeros costos de compra, el uso adicional de materiales se valúa
+usando los costos unitarios de la segunda compra durante el periodo etc.
+Ultimas entradas, primeras en salir(UEPS) es lo contrario de (PEPS). Bajo este método, las
+emisiones de materiales durante un determinado periodo de tiempo se valúan según el costo de
+la ultima compra, luego el costo de la penúltima compra y así sucesivamente.
+Ejemplo de los Métodos del Costo de Inventario
+Enero 1. Inventario inicial (compra 28 de dic.) 5 unidades a $
+100 total $ 500
+Enero 2. Compra del material A
+70 unidades a $ 90
+total $6.300
+Enero 5. Emisión de material 20 unidades a?
+Enero 12. Compra del material A
+40 unidades a 120
+total $4.800
+Enero 25. Emisión de material
+10 unidades a?

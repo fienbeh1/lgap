@@ -1,0 +1,40 @@
+Planifi cación del proyecto 257
+Plan del proyecto
+Es un documento integrado y coherente que incluye:
+1. Enunciado del alcance y la EDT
+2. Cronograma
+3. Presupuesto
+4. Planes subsidiarios
+Errores u omisiones cometidos frecuentemente
+•
+de los planes subsidiarios. En consecuencia, los tiempos y costos del
+proyecto no serán reales.
+La EDT sólo toma en cuenta las actividades que permiten obtener los
+entregables, ignorando las propias
+Criterios de terminación
+Se cuenta con un documento
+completo, coordinado y coherente.
+•
+Esquema de control de cambios
+Es un procedimiento que permite administrar los cambios de forma clara y sencilla.
+Incluye un esquema de administración de la confi guración, que cumple con ciertos
+criterios.
+Errores u omisiones cometidos frecuentemente
+•
+el logro de utilidades en el mismo.
+Si existe, no se le da soporte legal en
+los contratos.
+Se omite por completo considerar un sistema de administración
+de cambios, lo que puede resultar
+catastrófi co para el proyecto y para
+Criterios de terminación
+•
+de las modifi caciones solicitadas,
+quién y cómo las autorizará, y quién
+pagará el trabajo adicional necesario
+para hacerlas realidad.
+Se cuenta con un procedimiento que
+permite defi nir con claridad quién
+y con qué formato podrá solicitar
+cambios al proyecto, quién hará el
+estudio de impactos y factibilidad

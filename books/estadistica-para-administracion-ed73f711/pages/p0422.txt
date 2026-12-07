@@ -1,0 +1,27 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+ANOVAa
+Modelo
+Suma de
+cuadrados
+gl
+Media
+cuadrática
+F
+Sig.
+Regresión
+29691948.000
+29691948.000
+38.412
+.001b
+Residual
+4637931.500
+772988.583
+Total
+34329879.500
+a. Variable dependiente: Gasto.
+b. Variables predictoras: (Constante), Años_Ant.
+F Figura 9.46 Cuadro resumen del análisis de varianza (ANOVA).
+Finalmente, el valor p que se reporta tanto en Excel (p 5 0.00081) como en la salida de resultados del SPSS (p 5 0.001) indica el rechazo de la hipótesis nula H0,9 ya que (p , a). Dado que
+0.001 , 0.05, entonces existe una relación significativa entre la antigüedad de la patrulla y su
+gasto en reparación.
+9 Del tema de pruebas de hipótesis recuérdese que se debe rechazar H0 si p , a.

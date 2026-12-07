@@ -1,0 +1,65 @@
+Capítulo 2  Estadística descriptiva  Parte 2
+La curva de la figura 2.20 está sesgada a la derecha o con asimetría positiva, lo que se debe a
+que disminuye de manera gradual hacia el extremo superior de la escala. En esta curva, la moda
+es el punto más alto, la mediana es el punto medio, mientras que la media siempre tiende a ubicarse hacia la cola (derecha) de la distribución. Esto se debe a que la media siempre se afectará
+por los valores extremos. En este caso, la media, la mediana y la moda tienen diferentes valores
+(X  . Me . Mo).
+Sucede lo contrario en la curva de la figura 2.21. Esta tiene sesgo a la izquierda o asimetría
+negativa, ya que disminuye de forma gradual hacia el extremo inferior de la escala. En esta curva,
+la moda es el punto más alto, la mediana es el medio, mientras que la media siempre tenderá a
+ubicarse hacia la cola (izquierda) de la distribución. En este caso, la media, la mediana y la moda
+tienen diferentes valores (X  ,Me , Mo).
+9 11 13 15 17 19 21 23 25 27 29 31 33
+F
+Figura 2.21
+La medida estadística que cuantifica el sesgo de un conjunto de datos se llama coeficiente de
+sesgo (CS).
+El CS se define y se denota para datos no agrupados mediante la relación siguiente:
+CS
+n
+n
+n
+n
+x
+X
+s
+
+5∑
+
+
+
+(2.37)
+i
+
+
+
+(
+1)(
+2)
+
+i
+donde:
+xi 5	observación (dato) i.
+n 5	número total de datos en la muestra.
+X  5	media aritmética de la muestra.
+s 5	desviación estándar de la muestra.
+Y en caso de que los datos se agrupen en una tabla de distribución de frecuencias, la relación
+de cálculo de la asimetría será:
+k
+∑
+(
+)
+f x
+X
+i
+i
+i
+n
+s
+(2.38)
+CS
+donde:
+xi 5	marca de clase del intervalo i.
+ƒi 5	frecuencia absoluta del intervalo i.
+X  5	media aritmética de la muestra.
+s 5	desviación estándar de la muestra.

@@ -1,0 +1,55 @@
+CAPÍTULO 15 Números índice
+Índice ideal de Fisher
+El índice de Laspeyres tiende a ponderar demasiado los artículos cuyos precios aumentaron.
+Por otro lado, el de Paasche pondera demasiado los artículos cuyos precios disminuyeron. En
+un intento para compensar estas desventajas, Irving Fisher, en The Making of Index Numbers,
+publicado en 1922, propone un índice ideal de Fisher, compuesto por las medias geométricas de los índices de Laspeyres y Paasche. La media geométrica, descrita en el capítulo 3, se
+determina con la raíz k-ésima del producto de k números positivos.
+Índice ideal de Fisher
+2(Índice de Laspeyres)(Índice de Paasche)
+(15-6)
+En teoría, el índice de Fisher parece ideal porque combina las mejores características de
+los índices de Laspeyres y Paasche. Es decir, equilibra los efectos de ambos índices. Sin
+embargo, casi no se utiliza en la práctica debido a que tiene el mismo conjunto básico de problemas que el índice de Paasche. Es necesario determinar un conjunto nuevo de cantidades
+en cada periodo.
+Ejemplo
+Determine el índice ideal de Fisher con los datos de la tabla 15-3.
+Solución
+El índice ideal de Fisher es 136.3.
+Índice ideal de Fisher
+2(Índice de Laspeyres)(Índice de Paasche)
+1(137.0)(135.6)
+136.3
+Autoevaluación 15-2
+Se debe elaborar el índice de precios de ropa de 2009 con base en 2000. Las prendas que se consideran son zapatos y vestidos. Los precios y las cantidades de los dos años se dan en la siguiente
+tabla. Utilice 2000 como periodo base y 100 como valor base.
+Artículo
+Precio
+Cantidad
+Precio
+Cantidad
+Vestido (pieza)
+$75
+$85
+Zapatos (par)
+1 200
+1 300
+a)
+Determine el promedio simple de los índices de precios.
+b)
+Determine el índice de precios agregado de los dos años.
+c)
+Determine el índice de precios de Laspeyres.
+d)
+Determine el índice de precios de Paasche.
+e)
+Determine el índice de precios ideal de Fisher.
+Ejercicios
+En los ejercicios 5 a 8:
+a) Determine los índices de precios simples.
+d) Determine el índice de precios
+b) Determine el índice de precios agregado
+de Paasche.
+simple de los dos años.
+e) Determine el índice ideal de Fisher.
+c) Determine el índice de precios de Laspeyres.

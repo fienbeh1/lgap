@@ -1,0 +1,40 @@
+18.5 Prueba de Kruskal-Wallis: análisis de la varianza por rangos
+y W.A. Wallis reportaron una prueba no paramétrica que sólo requería datos de nivel ordinal
+(clasificados). No se requieren suposiciones acerca de la forma de las poblaciones. A la prueba se le conoce como análisis en una dirección de la varianza por rangos de KruskalWallis.
+Para la aplicación de la prueba de Kruskall-Wallis, las muestras seleccionadas de la población deben ser independientes. Por ejemplo, si selecciona y entrevista muestras de tres grupos —ejecutivos, personal y supervisores—, las respuestas de un grupo (ejecutivos) no deben
+por ningún motivo influir en las respuestas de los demás.
+La prueba requiere muestras
+independientes, pero las
+poblaciones no tienen que ser
+normales.
+Para calcular el estadístico de prueba de Kruskal-Wallis, 1) se combinan todas las muestras, 2) se ordenan los valores combinados de bajo a alto y 3) los valores ordenados se reemplazan por rangos, a partir de 1 para el valor menor. Un ejemplo aclarará los detalles del
+procedimiento.
+Ejemplo
+El Hospital System of the Carolinas opera tres hospitales en el área de Great Charlotte: St.
+Luke’s Memorial, en el lado poniente de la ciudad, Swedish Medical Center, al Sur, y el
+Piedmont Hospital en el lado Este. El director de administración está preocupado acerca del
+tiempo de espera de los pacientes con lesiones de tipo deportivo, que no ponen en peligro la
+vida, y que llegan durante las tardes entre semana a los tres hospitales. Específicamente,
+¿existe una diferencia en los tiempos de espera en los tres hospitales?
+Solución
+Para averiguarlo, el director seleccionó una muestra aleatoria de pacientes en los tres hospitales y determinó el tiempo, en minutos, en que se entra a un hospital y el momento en que termina el tratamiento. Los tiempos en minutos se reportan en la tabla 18-6.
+TABLA 18-6 Tiempos de espera de los pacientes en la sala de urgencias en el Sistema Hospitalario
+de las Carolinas
+St. Luke’s Memorial
+Swedish Medical Center
+Piedmont Hospital
+En la tabla 18-6 observamos que el tiempo de espera más corto, 35 minutos, es del quinto paciente muestreado en el Piedmont Hospital. El tiempo más largo, 107 minutos, le tocó al
+séptimo paciente muestreado en el Swedish Medical Center.
+Probablemente, el primer enfoque para comparar los tiempos de espera es determinar si
+existe una diferencia entre los tiempos de espera medios en los tres hospitales, esto es, utilizar la ANOVA de una vía descrita en la sección 12.5. Sin embargo, como se describió en la sección 12.4, esta prueba exige tres requisitos:
+1.
+Las muestras deben ser de poblaciones independientes.
+2.
+Las varianzas de la población deben ser iguales.
+3.
+Las muestras deben ser de poblaciones normales.
+En este caso, las muestras provienen de poblaciones independientes, que son los tres
+hospitales. Pero suponga que no quiere asumir que hay una varianza igual en los tiempos de
+espera en los tres hospitales o que estos tiempos de espera siguen una distribución de probabilidad normal. La falta de estos dos criterios significa que no se cubren los requisitos de
+ANOVA, así que no se puede utilizar esta técnica. En vez de eso, recurrimos a la prueba de
+Kruskal-Wallis, donde no se requieren estas suposiciones.

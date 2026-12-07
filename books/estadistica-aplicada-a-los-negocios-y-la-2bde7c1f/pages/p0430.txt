@@ -1,0 +1,65 @@
+Ejercicios del capítulo
+ficancia de 0.05, ¿revelan estos datos una diferencia entre las calificaciones del sabor del chocolate?
+Calificación
+Con/sin
+Calificación
+Con/sin
+55. Una investigación acerca de la eficacia de un jabón antibacterial para reducir la contaminación de
+una sala de operaciones generó la tabla siguiente. El jabón nuevo se probó en una muestra
+de ocho salas de operación en el área de Seattle durante el año pasado.
+Sala de operaciones
+A
+B
+C
+D
+E
+F
+G
+H
+Antes
+6.6
+6.5
+9.0
+10.3
+11.2
+8.1
+6.3
+11.6
+Después
+6.8
+2.4
+7.4
+8.5
+8.1
+6.1
+3.4
+2.0
+A un nivel de significancia de 0.05, ¿se puede concluir que las mediciones de contaminación son
+menores después del uso del jabón nuevo?
+56. Los datos siguientes sobre las tasas de recuperación anuales se recopilaron de cinco tipos de
+acciones que se cotizan en la Bolsa de Valores de Nueva York (“el gran tablero”) y cinco que lo
+hacen en NASDAQ. Suponga que las desviaciones estándares de las poblaciones son iguales. Con
+un nivel de significancia de 0.10, ¿se puede concluir que las tasas de recuperación anuales son
+mayores en “el gran tablero”?
+NYSE
+NASDAQ
+17.16
+15.80
+17.08
+16.28
+15.51
+16.21
+8.43
+17.97
+25.15
+7.77
+57. La ciudad de Laguna Beach opera dos estacionamientos públicos. El de Ocean Drive tiene capacidad para 125 automóviles, y el de Rio Rancho, para 130. Los planeadores urbanos consideran
+tanto aumentar el tamaño de los estacionamientos como cambiar la estructura de las tarifas. Para
+iniciar, la oficina de planeación desea conocer el número de automóviles que hay en los estacionamientos en diversas horas del día. Se encarga a un funcionario de planeación principiante la
+tarea de visitar los dos estacionamientos a horas aleatorias del día y la tarde para contar el número de vehículos estacionados en ellos. El estudio se realizó durante un periodo de un mes. A continuación se presenta el número de automóviles en los estacionamientos durante 25 visitas al
+estacionamiento Ocean Drive y 28 al Rio Rancho. Suponga que las desviaciones estándares de las
+poblaciones son iguales.
+Ocean Drive
+Rio Rancho
+¿Es razonable concluir que hay una diferencia entre los números medios de automóviles en los dos
+estacionamientos? Utilice el nivel de significancia 0.05.

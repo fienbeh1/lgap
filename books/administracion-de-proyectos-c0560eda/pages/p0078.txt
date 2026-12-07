@@ -1,0 +1,29 @@
+54 Administración de proyectos
+Forma de cálculo. Fue seleccionado el método del costo ponderado de capital, ya que existe una
+mezcla de recursos de crédito y fi nanciamiento propio.
+Premio al riesgo. Se determina 6% como premio al riesgo, ya que el inversionista desea que su dinero
+no pierda poder adquisitivo, por lo que lo está planteando solamente para superar la infl ación.
+TREMA. La TREMA obtenida es de 16.80% y será utilizada para calcular los indicadores fi nancieros.
+Valores residuales considerados para los indicadores fi nancieros
+Periodo
+Valor residual
+Abr-2010
+$15,000
+Los cálculos de los indicadores fi nancieros fueron realizados con base en el método del análisis
+incremental. Para determinarlos es necesario restar la utilidad operativa de la situación actual a los
+saldos operativos proyectados.
+Cálculo del valor presente neto (VPN)
+Con una TREMA de 16.80%, el valor presente neto es de –6,455.21 pesos mexicanos. Al ser
+negativo, no se recomienda realizar la inversión.
+Cálculo de la tasa interna de retorno (TIR)
+La TIR resultante fue de 9.15%. El presente proyecto muestra una rentabilidad inferior a la TREMA
+determinada, que es de 16.80%, por lo que se recomienda declinar el proyecto.
+Cálculo del punto de equilibrio económico (PEE)
+El punto de equilibrio para el primer año es de 130 unidades, y representa 92.86% de la producción estimada para ese periodo, lo que se considera riesgoso; sin embargo, esto es en parte
+por las amortizaciones estimadas. El punto de equilibrio del segundo año disminuye a 82.33%
+respecto de la producción estimada, lo que se considera adecuado y de bajo riesgo.
+Cálculo del periodo de recuperación de la inversión (PRI)
+Si todas las utilidades se destinaran para amortizar las inversiones fi jas, el periodo de recuperación de la inversión calculado es de 1.38 años, aun con fl ujos descontados.
+Cálculo de la relación benefi cio/costo
+El cálculo arrojó RB/C = 1:1.27
+Esta relación benefi cio-costo ratifi ca la rentabilidad que presenta el resto de los parámetros.

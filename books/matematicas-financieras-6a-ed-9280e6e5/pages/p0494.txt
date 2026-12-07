@@ -1,0 +1,106 @@
+Al final del segundo año, el valor de la máquina será:
+=
+−
+=
+C
+(399 520)(1.05)
+77 180
+$342 316
+Al final del tercer año, la máquina tendrá un valor de:
+=
+−
+=
+C
+(342 316)(1.05)
+77 180
+$282 251.80
+Al final el cuarto, se tiene:
+=
+−
+=
+C
+(282 251.80)(1.05)
+77 180
+$219 184.39
+Al cabo de los cinco años de servicio, el valor de salvamento de la máquina será:
+=
+=
+−
+=
+S
+C
+(219 184.39)(1.05)
+77 180
+$152 963.61
+El método de resolución mostrado es muy tardado y poco práctico en situaciones
+donde la vida útil del activo es de muchos años. Otra forma de resolver el problema
+es la siguiente:
+El diagrama de tiempo del activo a depreciar es:
+77 180
+77 180
+77 180
+77 180
+77 180
+454 000
+S
+5 años
+Si el valor de salvamento de la máquina es la resta del valor de adquisición menos
+la depreciación total, entonces se puede formar la siguiente ecuación de valor:
+donde S es el valor de salvamento de la máquina.
+=
+−
+−
+⎡
+⎤
+S
+454 000(1.05)
+77 180
+(1.05)
+0.05
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+S
+$152 963.61
+■
+El método anterior se puede generalizar y decir que si C es el costo inicial del activo, D es la depreciación anual y l es la tasa anual de inflación, entonces el valor de
+salvamento o valor de desecho S de un activo, utilizando el método de línea recta, al
+cabo de n años está dado por la ecuación:
+λ
+(
+)
+(
+)
+=
++
+−
++
+−
+⎡
+⎤
+n
+λ
+λ
+S
+C
+D
+n
+⎢⎢⎢
+⎥⎥⎥
+(11.4)
+⎣
+⎦
+Algunas veces la depreciación de una máquina se lleva a cabo en función de la
+cantidad de artículos que pueden ser elaborados con dicha máquina o por el número
+de horas de trabajo útil. A fin de utilizar estas variantes del método de línea recta, es
+necesario conocer el número de unidades que puede producir un determinado equipo
+o el número de horas de trabajo útil que puede proporcionar la máquina a lo largo
+de su vida útil. En ambos casos, estos datos son proporcionados, usualmente, por los
+fabricantes del equipo.
+Ejemplo 11.7
+Una empresa fabricante de chocolate en barras compró en $360 500 una máquina
+para elaborar las barras, a la cual se le calcula un valor de salvamento del 15% de
+su costo. De acuerdo con el fabricante de la máquina, se estima que ésta podrá producir un total de 95 000 000 de barras de chocolate antes de ser sustituida por otra.
+Determine la depreciación total y la depreciación por unidad producida.
+Depreciación

@@ -1,0 +1,42 @@
+13.4 Prueba de la importancia del coeficiente de correlación
+El resultado es confuso y en apariencia contradictorio. Por una parte, se observa que el coeficiente de correlación no indica que haya una relación muy fuerte y que el departamento de marketing de Applewood Auto Group no debería usar esta formación para tomar decisiones
+promocionales y publicitarias. Por otra parte, la prueba de la hipótesis indicó que el coeficiente
+de correlación no es igual a cero y que existe una relación positiva entre la edad y la ganancia.
+¿Cómo puede ser esto? Es necesario ser muy cuidadosos con la interpretación de los resultados de la prueba de la hipótesis. La conclusión es que el coeficiente de correlación no es igual
+a cero y que existe una relación positiva entre las ganancias y la edad del comprador. El resultado de la prueba de la hipótesis sólo muestra que existe una relación. La prueba de la hipótesis no revela nada con respecto a la fuerza de la relación.
+Autoevaluación 13-2
+Una muestra de 25 campañas para la alcaldía de ciudades de tamaño medio con poblaciones entre
+50 000 y 250 000 habitantes demostró que la correlación entre el porcentaje de los votos recibidos
+y la cantidad gastada en la campaña por cada candidato fue 0.43. A un nivel de significancia de
+0.05, ¿hay una asociación positiva entre las variables?
+Ejercicios
+7.
+Se dan las siguientes hipótesis.
+H1:  7 0
+H0:   0
+Una muestra aleatoria de 12 observaciones pareadas indicó una correlación de 0.32. ¿Se puede
+concluir que la correlación entre la población es mayor que cero? Utilice el nivel de significancia
+de 0.05.
+8.
+Se dan las siguientes hipótesis.
+H1:  6 0
+H0:   0
+Una muestra aleatoria de 15 observaciones pareadas tiene una correlación de 0.46. ¿Se puede
+concluir que la correlación entre la población es menor que cero? Utilice el nivel de significancia
+de 0.05.
+9.
+La Pennsylvania Refining Company estudia la relación entre el precio de la gasolina y el número
+de galones que vende. En una muestra de 20 gasolineras el martes pasado, la correlación fue 0.78.
+A un nivel de significancia de 0.01, la correlación entre la población, ¿será mayor que cero?
+10. Un estudio de 20 instituciones financieras de todo el mundo reveló que la correlación entre sus
+activos y las utilidades antes del pago de impuestos es 0.86. A un nivel de significancia de 0.05,
+¿se puede concluir que hay una correlación positiva entre la población?
+11. La asociación de pasajeros de aerolíneas estudió la relación entre el número de pasajeros en un
+vuelo en particular y su costo. Parece lógico que más pasajeros impliquen más peso y más equipaje, lo que a su vez generará un costo de combustible mayor. Con una muestra de 15 vuelos, la
+correlación entre el número de pasajeros y el costo total del combustible fue 0.667. ¿Es razonable
+concluir que hay una asociación positiva entre las dos variables poblacionales? Utilice el nivel de
+significancia de 0.01.
+12. La Student Government Association, de la Middle Carolina University, desea demostrar la relación
+entre el número de cervezas que beben los estudiantes y su contenido de alcohol en la sangre.
+Una muestra de 18 estudiantes participó en un estudio en el cual a cada uno se le asignó al azar
+un número de latas de cerveza de 12 onzas que debía beber. Treinta minutos después de consu-

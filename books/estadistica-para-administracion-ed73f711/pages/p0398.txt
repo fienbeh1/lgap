@@ -1,0 +1,72 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Existen dos formas de interpretar al coeficiente de determinación muestral. Para la primera
+hay que apoyarse en la figura 9.24, en la cual se observa que los valores de Y caen sobre la línea de
+estimación; si esto ocurre, se obtiene una correlación perfecta.
+n
+X
+Y
+∑
+(
+)2
+Y
+Y
+i
+i
+..................
+........
+(3 2 15)2 5
+(6 2 15)2 5
+(9 2 15)2 5
+(12 2 15)2 5
+(15 2 15)2 5
+(18 2 15)2 5
+(21 2 15)2 5
+(24 2 15)2 5
+(27 2 15)2 5
+y 5 15
+n
+∑
+(
+)2
+Y
+Y
+i
+i
+Correlación perfecta
+Y
+ˆ
+y
+x
+y
+X
+F Figura 9.24 Correlación perfecta entre las variables X y Y.
+En la figura 9.24 también se observa que la recta de regresión pasa por el origen, siendo cero
+el valor de la ordenada (Y 5 0). También se puede determinar que al incrementar en tres unidades
+Y, X se incrementa una unidad. Con estos datos se puede conocer la pendiente de la línea de regresión, la cual tiene un valor de 3; entonces la ecuación de la línea de regresión sería:
+Y 5 3X
+Para conocer el coeficiente de determinación de la muestra para la línea de regresión se utiliza
+la ecuación (9.16):
+n
+(
+)
+ˆ
+n
+∑
+Y
+Y
+i
+i
+i
+(
+)
+SSE
+SST
+5 2
+5 2
+r
+(9.16)
+∑
+Y
+Y
+i
+i

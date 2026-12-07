@@ -1,0 +1,90 @@
+Capítulo 5 Estados fi nancieros y cierre
+(continuación)
+Cuenta
+Debe
+Haber
+2010-3
+Acreedores diversos
+162 000
+2020-1
+Intereses por pagar
+2030-1
+ISR por pagar
+10 500
+2040-1
+Anticipos de clientes
+36 000
+2050-2
+Documentos por pagar a largo plazo
+40 000
+3010-1
+Capital social
+300 000
+3030-1
+Dividendos
+8 000
+4010-2
+Ingresos por servicios
+164 000
+5020-4
+Gasto por publicidad
+20 000
+5020-5
+Gasto por productos químicos
+10 000
+5020-13
+Gasto por depreciación de equipo de transporte
+3 750
+5030-1
+Gasto por sueldos y salarios
+55 000
+5030-2
+Gasto por materiales de ofi cina
+5030-4
+Gasto por renta
+10 000
+5030-7
+Gasto por servicios públicos
+2 900
+5030-12
+Gasto por depreciación de mobiliario y equipo de
+ofi cina
+1 500
+5030-13
+Gasto por mantenimiento
+1 300
+5040-1
+Gasto por intereses (RIF)
+5050-1
+ISR
+10 500
+Totales
+$785 950
+$785 950
+Registro de los asientos de cierre
+Cierre de las cuentas de ingresos
+Ingresos: al realizar el cierre de la cuenta de ingresos por servicios se debe registrar un abono a esta
+cuenta para disminuirla por la cantidad que se presenta en la balanza de comprobación ajustada, que
+es de $164 000.
+Gastos: la cuenta de pérdidas y ganancias es una cuenta de gastos transitoria y cuyo saldo debe quedar en cero. Por ello se debe aumentar con un abono de $164 000.
+Servi-Mant, S.A.
+Diario general
+Hoja 6
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Mayo 31, 2014
+Ingresos por servicios
+4010-2
+$164 000
+Pérdidas y ganancias
+5060-1
+$164 000
+Para cerrar la cuenta de dividendos.
+Cierre de las cuentas de gastos
+Gastos: la cuenta de pérdidas y ganancias, que como se mencionó es una cuenta de gastos, aumenta
+para poder cerrar todos los gastos en que incurrió Servi-Mant, S.A., al cierre del mes; para ello debe
+registrarse un cargo por el total de los gastos, el cual asciende a $115 650.
+Gastos: todos los gastos en que incurrió Servi-Mant, S.A., durante mayo deberán abonarse para cerrarlos.

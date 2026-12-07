@@ -1,0 +1,70 @@
+Capítulo 6 Muestreo y distribuciones muestrales
+contribución media anual al asilo del pueblo es de $450
+con una desviación estándar de $75. Establezca un intervalo de confianza de 88% para la contribución media
+anual.
+14. Se realiza una encuesta a los estudiantes de nuevo ingreso a la universidad para saber qué proporción de ellos
+está a favor de instalar un sistema de detección de armas
+blanca, de fuego y de bombas. El rector desea que la
+muestra tenga un tamaño que permita tener una certidumbre de 90% de estimar la proporción verdadera de
+los estudiantes que están a favor de instalar el nuevo
+sistema de detección dentro de un error muestral de
+60.02. ¿Qué tamaño de muestra se requiere?
+21. En la compañía de Luz y fuerza, el auditor externo quiere determinar la proporción de reclamaciones sobre los
+recibos de luz por un cobro excesivo, y la compañía
+paga en un plazo de dos meses la diferencial al cliente
+después de haber recibido la reclamación (si esta procede). El auditor selecciona una muestra en forma aleatoria de 200 reclamaciones y se determina que 80 fueron
+pagadas en el plazo ya mencionado. Él establece una
+estimación del intervalo con 99% de confianza de la
+proporción real de reclamaciones pagadas en el plazo
+de dos meses.
+15. Se desea encontrar el tamaño de la muestra que mantenga el error dentro del 3% con un riesgo (o nivel de confianza) de 0.0456.
+16. La compañía de cable Cablevisión desea estimar la proporción de sus suscriptores que comprarían el servicio de
+telefonía fija. La compañía quiere tener un 95% de confianza de que su estimación está correcta con una aproximación de ±0.05 de la proporción real. La experiencia
+que se tiene de otras compañías indica que el 30% de
+sus suscriptores contratan la telefonía fija. ¿Qué tamaño
+de muestra se requiere para realizar la estimación?
+22. En un pequeño poblado del estado de México habitan
+250 familias. Una entrevista a 40 de ellas reveló que la
+contribución media anual al asilo del pueblo es de $450
+con una desviación estándar de $75. El mismo estudio
+reveló que 15 de 40 familias asisten al asilo con regularidad. Establezca el intervalo de confianza de 88% para
+la porción de familias que acuden al asilo regularmente
+durante el año.
+17. Se desea conocer el número medio de días de viajes al
+año dentro del país, de los capacitadores en mantenimiento de equipo de cómputo de la compañía HG. Para
+ello se realizó una prueba piloto (pequeña), obteniendo
+una media de 150 días y una desviación estándar de 14
+días. ¿De qué tamaño tiene que ser la muestra para tener
+un grado de confianza 0.9 de que la media muestral no
+difiera de la media poblacional en 2 días?
+23. El administrador de una cadena de tiendas de ropa desea
+estimar la proporción de tarjetahabiente que comprarían
+en la tienda, para abrir también los días de asueto. El
+administrador quiere tener un alto grado de confianza de
+un 99% que la estimación en forma correcta de la proporción verdadera, con un error muestral pequeño de
+60.025. Como no existen datos anteriores de la población verdadera, porque sería la primera vez que abrieran
+las tiendas en días de asueto. Entonces la proporción
+poblacional (P) se fija en 0.5. ¿De qué tamaño debe de
+ser la muestra?
+18. Sea X el coeficiente intelectual de cualquier alumno del
+grupo 1354 de la universidad (grupo de más de 65 alumnos). Se sabe que la varianza es 225. La muestra de 35
+alumnos y su media de 108 puntos. Construya un intervalo de confianza del 95%, de la media verdadera del
+coeficiente intelectual.
+24. El administrador de la papelería Dabo S.A., seleccionó
+una muestra de 100 clientes de una población de 10 000
+clientes que compraron en el mes de enero, él fija un
+coeficiente de confianza de 99%. ¿Cuál es el intervalo de
+confianza de la población?
+19. El administrador de una tienda naturista planea vender
+un nuevo cereal para el desayuno, como prueba de mercados lo pone a la venta durante un mes en las tiendas
+de una cadena de autoservicio. Los resultados de la
+muestra de 36 tiendas en que se vendió el cereal indicaron ventas promedio de $1 200 con una desviación estándar de $180. Establezca una estimación del intervalo
+con 98% de confianza de las ventas promedio reales de
+este nuevo cereal para el desayuno.
+25. Sea X el coeficiente intelectual de cualquier alumno del
+grupo 1354 de la universidad (grupo de más de 65 alumnos). Se sabe que la varianza es 225. La muestra de es
+de 25 alumnos y su media es 108 puntos. Construya un
+intervalo de confianza del 95%, de la media verdadera
+del coeficiente intelectual.
+20. En un pequeño poblado del estado de México habitan
+250 familias. Una entrevista a 40 de ellas reveló que la

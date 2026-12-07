@@ -1,0 +1,69 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+51. Lester Hollar es vicepresidente de recursos humanos de una compañía manufacturera importante. En años recientes notó un aumento del absentismo que considera se relaciona con la salud
+general de los empleados. Hace cuatro años, en un intento para mejorar la situación, inició un programa de acondicionamiento físico en el cual los empleados se ejercitan durante la hora del
+almuerzo. Para evaluar el programa, seleccionó una muestra aleatoria de ocho participantes y
+determinó el número de días que cada uno se ausentó del trabajo en los seis meses antes del inicio del programa de ejercicio y en los últimos seis meses. A continuación se presentan los resultados. Con un nivel de significancia de 0.05, ¿se puede concluir que disminuyó el número de
+ausencias? Estime el valor p.
+Empleado
+Antes
+Después
+52. El presidente del American Insurance Institute desea comparar los costos anuales de los seguros
+para automóvil que ofrecen dos compañías. Selecciona una muestra de 15 familias, algunas con
+sólo un conductor asegurado, otras con varios conductores adolescentes, y le paga a cada familia una cuota para contactar a las dos compañías y pedir una estimación del costo del seguro. Para
+hacer comparables los datos, estandariza ciertas características, como la cantidad del deducible
+y los límites de la cobertura. La información muestral se reporta a continuación. Con un nivel de
+significancia de 0.10, ¿se puede concluir que hay una diferencia en las cantidades estimadas?
+Seguro progresivo
+Seguro
+Familia
+del automóvil
+de GEICO
+Becker
+$2 090
+$1 610
+Berry
+1 683
+1 247
+Cobb
+1 402
+2 327
+Debuck
+1 830
+1 367
+DuBrul
+1 461
+Eckroate
+1 789
+German
+1 741
+1 621
+Glasson
+1 129
+1 914
+King
+1 018
+1 956
+Kucic
+1 881
+1 772
+Meredith
+1 571
+1 375
+Obeid
+1 527
+Price
+1 579
+1 767
+Phillips
+1 577
+1 636
+Tresize
+1 188
+53. La inmobiliaria Fairfield Homes desarrolla dos áreas cerca de Pigeon Fork, Tennessee. A fin de probar estrategias publicitarias distintas, utiliza medios diferentes para llegar a los compradores
+potenciales. El ingreso familiar anual medio de 15 personas del primer desarrollo es de $150 000,
+con una desviación estándar de $40 000. Una muestra correspondiente de 25 personas del segundo desarrollo obtuvo una media de $180 000, con una desviación estándar de $30 000. Suponga
+que las desviaciones estándares de las poblaciones son iguales. Con un nivel de significancia de
+0.05, ¿puede la inmobiliaria Fairfield concluir que las medias poblacionales son diferentes?
+54. Los datos siguientes resultaron de una prueba de degustación de dos barras de chocolate distintas. El primer número es una calificación del sabor, la cual puede variar de 0 a 5, en la cual 5 indica que a la persona le gustó el sabor. El segundo número indica si estaba presente un “ingrediente
+secreto”. Si el ingrediente estaba presente se usó un código de “1”, y de “0” si no lo estaba.
+Suponga que las desviaciones estándares de las poblaciones son iguales. Con un nivel de signi-

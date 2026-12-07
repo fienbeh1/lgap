@@ -1,0 +1,35 @@
+Capítulo 8 Pruebas de hipótesis
+La región de no aceptación será t . 1.7341. Se calcula en Excel con:
+5DISTR.t.INV(2*0.05,18),
+ya que se trata de una prueba de un extremo.
+Zona de
+rechazo
+Zona de aceptación
+0.05
+1.7341
+1.664
+F
+Figura 8.13
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de aceptación, las gerencias deben aceptar la hipótesis nula, ya que no hay suficiente evidencia
+de que con el método nuevo de capacitación se disminuya el tiempo de armado de un
+motor.
+El administrador de la Oficina de la Tesorería de la delegación Coyoacán establece dos sistemas
+de cobro de impuestos y servicios, los cuales se denominan sistema A y sistema B. Este administrador quiere saber si hay diferencia en el tiempo de atención a cada contribuyente, dependiendo
+del sistema que este utilice para realizar sus pagos. Cronómetro en mano, toma los tiempos de
+atención al contribuyente en cada uno de los sistemas. Debido a que debe realizar más actividades
+administrativas, solo logra obtener dos muestras pequeñas, cuyos resultados se muestran en el
+cuadro 8.9.
+EJEMPLO 15
+C
+Cuadro 8.9
+Sistema A
+Sistema B
+(minutos)
+(minutos)
+----
+El administrador se pregunta: ¿Existe diferencia entre los tiempos medios de atención al contribuyente entre estos sistemas? Si utiliza un nivel de significancia de 0.10, ¿qué respuesta obtiene a su
+pregunta?
+Solución
+Calcular los estadísticos descriptivos de cada muestra (en Excel ):
+Sistema A: X 1 5 4, S1 5 2.345 y n1 5 5
+Sistema B: X 2 5 5, S2 5 2.828 y n2 5 6

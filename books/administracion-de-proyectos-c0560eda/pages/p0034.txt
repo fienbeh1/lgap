@@ -1,0 +1,46 @@
+10 Administración de proyectos
+El proceso se ejecuta para descubrir, analizar y describir funciones y capacidades del producto a
+desarrollar, respetando los objetivos del negocio y las restricciones organizacionales, de usuarios,
+legales, de seguridad, ergonómicas, de procesos y operacionales, de mantenimiento, de diseño y
+de calidad.
+Se debe tener en cuenta un estudio de mercado reciente para el producto, así como el plan
+estratégico y los planes de mercadotecnia y fi nancieros.
+No pueden ser obviados los estándares y normas nacionales (no es un producto de exportación
+que requiera normas o certifi caciones internacionales).
+La especifi cación de requerimientos deberá documentarse según una plantilla ya aprobada, que
+es un activo organizacional. Cada requerimiento debe identifi carse según el esquema de clasifi -
+cación aprobado por la compañía. La especifi cación de requisitos deberá someterse a control de
+versiones y control de cambios.
+Esta especifi cación es elaborada por el analista y debe ser revisada por los departamentos de
+Mercadotecnia y de Procesos industriales, y aprobada por el administrador del proyecto.
+1. A partir de la “solicitud de propuesta” del Departamento de Mercadotecnia se debe elaborar la
+“propuesta de solución”, incluyendo en su sección técnica la visión y alcance del proyecto. Si
+las expectativas del mercado no aparecen en el documento de solicitud de propuesta, se debe
+defi nir en el documento de solución.
+2. Si se aprueba la propuesta de solución, será necesario seleccionar los métodos, técnicas y
+herramientas para el Análisis de requisitos. Se sugiere uno o más de los siguientes:
+Revisión documental (estudios de mercados, planes, etcétera).
+Entrevistas.
+Observación o grupo de enfoque.
+•
+•
+•
+3. Defi nir las métricas que serán utilizadas. Se sugieren:
+Cantidad de requisitos por categoría (seguridad, ergonomía, materiales, fabricación, mercado,
+funcionales, legales, mantenimiento, calidad u otro que demande el proyecto).
+Esfuerzo total dedicado al proceso en horas-hombre.
+Costo total del proceso.
+•
+•
+•
+4. Identifi car clases de usuarios, caracterizarlos y seleccionar a representantes de cada clase para
+investigación de requerimientos y posteriores pruebas del producto.
+5. Identifi car a quienes toman las decisiones de requisitos y sus procesos de toma de decisiones
+(mercadotecnia, producción, comercialización, gerencia u otro).
+6. Planear la búsqueda y recolección. El plan de búsqueda y recolección deberá contener como
+mínimo las siguientes especifi caciones:
+Defi nir las restricciones externas que impacten en las soluciones de diseño o de implementación (por ejemplo, leyes y estándares internacionales).
+Defi nir los escenarios de operación del producto y sus ambientes de utilización (interacciones esperadas con el entorno, tareas humanas, interconexiones físicas con otros productos,
+etcétera).
+•
+•

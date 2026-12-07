@@ -1,0 +1,83 @@
+Caso 5 Búsquedas en internet y la fuerza inexorable de Google
+C77
+agregó un motor de búsqueda a su oferta, pero hasta
+2003, siempre lo hizo por medio de un socio. En esa
+época, Alta Vista era el encargado de la función de búsqueda de Yahoo!, después Inktomi y por último, Google. Los directivos de Yahoo!, consideraron desarrollar
+su motor de búsqueda, pero pensaban que para ello se
+necesitarían grandes sumas de capital; se requería una
+gran capacidad de cómputo, almacenaje y banda ancha.
+Además, no existía un modelo de negocio que hiciera de
+la búsqueda algo rentable. Sin embargo, todo estaba a
+punto de cambiar, y no fue Google el pionero del cambio; fue un empresario serial, Bill Gross.
+igual que Web Crawler, indexaba el texto completo de
+las páginas web. Sin embargo, a diferencia de este motor
+de búsqueda, Alta Vista producía miles de buscadores, lo
+cual le permitió construir el índice más completo de la
+web hasta la fecha. Los usuarios ávidos pronto comenzaron a valorar el servicio, pero el motor de búsqueda
+tenía dos obstáculos. Primero, era algo muy parecido a
+un hijastro de DEC, que se veía a sí mismo como un
+negocio basado en el hardware y en realidad no sabía
+qué hacer con Alta Vista. Segundo, no había una forma
+evidente de que Alta Vista produjera mucho dinero, lo
+cual signiicaba que era difícil para Monier obtener
+los recursos necesarios para que Alta Vista estuviera a
+la altura del rápido crecimiento de la web. Finalmente
+Compaq Computer adquirió DEC. Compaq después
+vendió Alta Vista y las propiedades relacionadas con
+internet a la ambiciosa empresa de internet, CMGI,
+durante el auge de la burbuja especulativa de las punto
+com en 1999, por $2 300 millones en acciones de CMGI,
+la cual planeaba separar a Alta Vista para convertirla en
+una empresa pública mediante una oferta pública inicial (OPI), pero esto nunca sucedió. El mercado bursátil
+NASDAQ colapsó en 2000, llevándose las acciones de
+CMGI consigo, y al mercado no le interesaba la OPI
+de una punto com más.
+GoTo.Com: surge un
+modelo de negocio8
+Bill Gross hizo su primer millón con Knowledge Adventure, que desarrollaba software para ayudar a los niños
+a aprender. Después de vender Knowledge Adventure a
+Cendant por $100 millones, Gross creó IdeaLab, una
+incubadora de empresas que después generaría varias
+empresas incipientes de internet, como GoTo.com.
+GoTo.com surgió de la preocupación de Gross de
+que una creciente ola de información basura estaba disminuyendo el valor de motores de búsqueda como Alta
+Vista. La información publicitaria no deseada loreció
+debido a que los anunciantes de los sitios web se dieron
+cuenta de que podían atraer tráico a sus sitios al incluir
+palabras clave que suelen utilizarse para la búsqueda en
+sus sitios, como “automóviles usados” o “tarifas aéreas.”
+Con frecuencia las palabras tenían el mismo color que
+el fondo del sitio web (por ejemplo, palabras negras en
+un fondo negro) de manera que los usuarios de la web
+no las pudieran ver, por lo que se preguntarían por qué
+su búsqueda de automóviles usados los había dirigido a
+un sitio pornográico.
+Por el mismo tiempo en que Alta Vista estaba ganando
+tráico, otras dos empresas introdujeron los motores de
+búsqueda, Lycos y Excite. Ambos eran mejores. Lycos fue
+el primero en utilizar algoritmos. Sin embargo, ninguna
+empresa desarrolló una forma de hacer dinero directamente de la búsqueda. En cambio se consideraban a sí
+mismas como empresas portales, como Yahoo!, AOL y
+MSN. La búsqueda sólo era una herramienta para incrementar el valor de su portal como sitio destinado, lo cual
+les permitía obtener ingresos de los anuncios en encabezados, transacciones de comercio electrónico, etcétera.
+Tanto Lycos como Excite se volvieron públicas y dilapidaron gran parte del capital recaudado al adquirir otras
+propiedades de internet, antes de ver que su valor se desplomaba al estallar la burbuja especulativa en 2000 y
+2001.
+Otra empresa que ha tratado de entender la naturaleza de la web para los usuarios fue Yahoo!, pero ésta no
+utilizaba un motor de búsqueda. En lugar de ello creó
+un directorio jerárquico de páginas web. Esto le ayudó a
+atraer tráico a su sitio. El contenido diferente hacía que
+los usuarios regresaran, lo cual permitió a Yahoo! surgir como uno de los portales más populares en la web.
+A diferencia de muchos competidores más pequeños, la
+escala de Yahoo!, líder de la industria, le ayudó a obtener
+buenos ingresos de publicidad en su sitio. La empresa
+Gross también quería una herramienta que le ayudara a atraer una buena cantidad de tráico a los sitios
+web de varios negocios de internet desarrollados por
+IdeaLab. Desde el punto de vista de Gross, gran parte del
+tráico que llegaba a los sitios web era indiferenciado, es
+decir, personas que llegan a un sitio debido a la información basura o malos resultados arrojados por el motor
+de búsqueda. Gros estableció GoTo.com para desarrollar un mejor motor de búsqueda, que pudiera vencer a
+la información basura, producir resultados relevantes y
+eliminar el mal tráico.
+Gross concluyó que una forma de limitar la información basura era cobrar por búsqueda. Se dio cuenta
+de que esto sería inviable así que, ¿por qué no cobrar al

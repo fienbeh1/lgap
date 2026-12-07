@@ -1,0 +1,67 @@
+18.5 Prueba de Kruskal-Wallis: análisis de la varianza por rangos
+Muestra 1
+Muestra 2
+Muestra 3
+a) Formule la hipótesis nula.
+b) Con un nivel de significancia de 0.05, formule la regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+22. Los siguientes datos de una muestra provienen de tres poblaciones donde las varianzas no son
+iguales, pero usted quiere compararlas.
+Muestra 1
+Muestra 2
+Muestra 3
+a) Formule la hipótesis nula.
+b) Con un nivel de significancia de 0.01, formule la regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de la hipótesis nula?
+23. Hace poco, Davis Outboard Motors, Inc., desarrolló un proceso de pintura epóxica para proteger
+contra la oxidación de componentes del sistema de escape. Bill Davies, el propietario, quiere
+determinar si la duración de la vida útil de la pintura es igual en tres condiciones diferentes: agua
+salada, agua dulce sin algas y agua dulce con una alta concentración de algas. Se realizaron pruebas aceleradas de la duración en el laboratorio y se registró el número de horas que duró la pintura sin caerse.
+Agua dulce
+Agua salada
+Agua dulce
+con algas
+167.3
+160.6
+182.7
+189.6
+177.6
+165.4
+177.2
+185.3
+172.9
+169.4
+168.6
+169.2
+180.3
+176.6
+174.7
+Utilice la prueba de Kruskal-Wallis y un nivel de significancia de 0.01 para determinar si la calidad
+de duración de la pintura es la misma en las tres condiciones.
+24. La National Turkey Association quiere experimentar con tres mezclas diferentes de alimentos para
+pavos muy jóvenes. Como no existen registros respecto de las tres mezclas, no es posible hacer
+suposiciones acerca de la distribución de los pesos. Para estudiar los efectos de las tres mezclas,
+cinco pavos reciben el alimento A, seis el B y otros cinco el C. A un nivel de significancia de 0.05,
+evalúe la hipótesis de que la mezcla de alimento no tiene efecto en el peso.
+Peso (en libras)
+Mezcla de alimento A
+Mezcla de alimento B
+Mezcla de alimento C
+11.2
+12.6
+11.3
+12.1
+10.8
+11.9
+10.9
+11.3
+12.4
+11.3
+11.0
+10.6
+12.0
+12.0
+12.0
+10.7

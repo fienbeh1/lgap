@@ -1,0 +1,64 @@
+11.2 Pruebas de hipótesis de dos muestras: muestras independientes
+Es necesario regresar a los resultados del capítulo 8. Recuerde que se demostró que una
+distribución de las medias suele aproximarse a la distribución normal. Es necesario, una vez
+más, suponer que una distribución de las medias de muestras seguirá una distribución normal. Es posible demostrar en forma matemática que la distribución de las diferencias entre
+medias muestrales de dos distribuciones normales también es normal.
+Esta teoría se ejemplifica en términos del especialista en planeación urbana de Tampa,
+Florida. Para iniciar, dé por cierta información que por lo general no está disponible. Suponga
+que la población de plomeros tiene un salario medio de $30.00 por hora y una desviación
+estándar de $5.00 por hora. La población de electricistas tiene un salario medio de $29.00 y
+una desviación estándar de $4.50. Ahora, a partir de esta información, es claro que las dos
+medias poblacionales no son iguales. Los plomeros ganan $1.00 por hora más que los electricistas. Pero no se puede esperar que se descubra esta diferencia cada vez que tomen
+muestras de las dos poblaciones.
+millones de personas y
+cerca de 2.3 millones las
+respondieron. Sin embargo, no se tomó en cuenta
+si las personas que respondieron formaban una
+muestra representativa de
+los votantes.
+Suponga que selecciona una muestra aleatoria de 40 plomeros y otra de 35 electricistas,
+y que calcula la media de cada muestra. Después determina la diferencia entre las medias
+muestrales. Esta diferencia entre las medias muestrales es la que llama la atención. Si las
+poblaciones tienen la misma media, es de esperar que la diferencia entre las dos medias
+muestrales sea cero. Si hay alguna diferencia entre las medias poblacionales, debería existir
+una diferencia entre las medias muestrales.
+Con las computadoras
+y los métodos modernos
+de encuestas, las muestras
+se seleccionan y verifican
+con cuidado para tener la
+seguridad de que sean
+representativas. ¿Qué
+sucedió con Literary
+Digest? Cerró el negocio
+poco después de la elección de 1936.
+Para comprender la teoría, necesita tomar varios pares de muestras, calcular la media de
+cada una, determinar la diferencia entre las medias muestrales y estudiar la distribución de las
+diferencias entre las medias muestrales. Del estudio de la distribución de las diferencias entre
+las medias muestrales del capítulo 8, sabe que la distribución de ellas sigue la distribución normal. Si las dos distribuciones de las medias muestrales siguen la distribución normal, la distribución de sus diferencias también debe seguir la distribución normal. Éste es el primer obstáculo.
+El segundo se refiere a la media de esta distribución de las diferencias. Si determina que
+la media de esta distribución es cero, esto implica que no hay diferencia entre las dos poblaciones. Por otro lado, si la media de la distribución de las diferencias es igual a algún valor distinto de cero, ya sea positivo o negativo, concluirá que las dos poblaciones no tienen la misma
+media.
+Para reportar algunos resultados concretos, recuerde al especialista en planeación urbana de Tampa, Florida. En la tabla 11-1 aparece el resultado de la selección de 20 muestras diferentes de 40 plomeros y 35 electricistas, luego de calcular la media de cada muestra y
+determinar la diferencia entre dos medias muestrales. En el primer caso, la muestra de 40 plomeros tiene una media de $29.80, y la de los electricistas es de $28.76. La diferencia entre las
+medias muestrales es de $1.04. Este proceso se repitió 19 veces más. Observe que en 17 de
+los 20 casos la media de los plomeros es mayor que la de los electricistas.
+OA1 Realizar la prueba de
+hipótesis de que dos medias
+poblacionales independientes
+con desviaciones estándar
+conocidas son iguales.
+El obstáculo final es que se necesita saber algo acerca de la variabilidad de la distribución
+de las diferencias. En otras palabras, ¿cuál es la desviación estándar de esta distribución de
+las diferencias? En la teoría estadística se demuestra que cuando se tienen poblaciones independientes, como en este caso, la distribución de las diferencias tiene una varianza (desviación estándar elevada al cuadrado) igual a la suma de dos varianzas individuales. Esto significa
+que se pueden sumar las varianzas de dos distribuciones muestrales. En otras palabras, la
+varianza de la diferencia entre medias muestrales
+es igual a la suma de la varianza
+de los plomeros y de la varianza de los electricistas.
+(X1  X2)
+(11-1)
+ 2
+X1X2  2
+ 2
+n1
+n2

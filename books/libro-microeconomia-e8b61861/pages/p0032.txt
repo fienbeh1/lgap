@@ -1,0 +1,49 @@
+Si el precio de los helados es tres
+1.11.3 Análisis matemático.
+nuevos soles y el precio de los jugos
+Para este análisis se parte del
+es dos nuevos soles, el gasto total
+supuesto que las empresas ofrecen
+será:
+solamente cantidades determinadas de
+bienes
+(X,
+Y),
+la
+existencia
+de
+Gasto total = 2X + 3Y
+consumidores que disponen de un
+ingreso disponible o renta (R) para
+De manera que la restricción
+gastarlo en la compra de dichos bienes
+que
+limita
+el
+comportamiento
+del
+el mercado (𝑷𝑷𝒙𝒙 , 𝑷𝑷𝒚𝒚) y que tomarán la
+(X, Y) a unos precios establecidos en
+consumidor, consiste en que no puede
+gastar más de lo que son sus ingresos
+(R) que dispone. Por lo tanto el
+decisión
+de
+comprar
+cantidades
+conjunto de combinaciones accesibles
+determinadas de bienes (X) y bienes
+de bienes (X, Y) estarán formado por
+(Y), generándose un gasto de:
+Gasto = X * 𝑷𝑷𝒙𝒙 + Y * 𝑷𝑷𝒚𝒚
+las canastas cuya sumatoria de sus
+gastos no supere los ingresos del
+Px * X = Gasto en el bien X
+consumidor.
+También
+se
+puede
+Py * Y = Gasto en el bien Y
+expresar de forma matemática:
+Gasto Total = (gasto en el bien X) +
+(gasto en el bien Y)

@@ -1,0 +1,24 @@
+CAPÍTULO 12 Análisis de la varianza
+Cuando se emplea ANOVA de dos vías para estudiar la interacción, en lugar de emplear
+los términos tratamientos y bloques, ahora a las dos variables se les denominan factores. Por
+lo tanto, en este método hay un factor, la ruta, y otro factor, el conductor, además de la interacción entre ambos factores. Es decir, hay un efecto de las rutas, del conductor y de la interacción entre conductores y rutas.
+La interacción tiene lugar si la combinación de dos factores ejerce algún efecto sobre la
+variable en estudio, además de hacerlo en cada factor por sí mismo. A la variable en estudio
+se le llama variable de respuesta. Un ejemplo cotidiano de interacción es el efecto de dieta y
+ejercicio sobre el peso. En general, se acepta que el peso de una persona (la variable de respuesta) se controla mediante dos factores, dieta y ejercicio. Las investigaciones demuestran
+que una dieta, por sí sola, afecta al peso de una persona, y también que el solo ejercicio tiene
+un efecto sobre el peso. Sin embargo, el método recomendado para controlar el peso se fundamenta en el efecto combinado o en la interacción entre dieta y ejercicio.
+INTERACCIÓN El efecto de un factor sobre una variable de respuesta difiere según el valor de
+otro factor.
+Gráficas de interacción
+Una manera de estudiar la interacción es al graficar medias de factores en una gráfica denominada de interacción. Considere el ejemplo del conductor de autobús de la sección anterior.
+La gerencia de WARTA, Warren Area Regional Transit Authority, desea estudiar el tiempo de
+recorrido medio de rutas y conductores distintos. Para completar el estudio, también debe
+explorar la posible interacción entre el conductor y la ruta. El trazo de la gráfica se inicia con
+la colocación de los puntos que representan los tiempos de recorrido medios de cada ruta por
+cada conductor y la conexión de tales puntos. Se calculan los tiempos de recorrido medios de
+Deans por cada ruta y se trazan en una gráfica de tiempos de recorrido medios contra la ruta.
+Este proceso se repite con cada conductor. La siguiente es la gráfica de interacción.
+Con esta gráfica se comprende mejor la interacción entre los efectos de los conductores y las
+rutas sobre el tiempo de recorrido. Si los segmentos de recta de los conductores son casi
+paralelos, tal vez no haya interacción. Por otro lado, si los segmentos de recta no parecen ser

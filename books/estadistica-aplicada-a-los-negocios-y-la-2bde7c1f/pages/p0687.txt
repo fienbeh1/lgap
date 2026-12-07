@@ -1,0 +1,92 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+TABLA 17-7 Cálculo del estadístico ji cuadrada
+(fo  fe)2fe
+(fo  fe)2
+(fo  fe)
+fe
+fo
+Ganancia
+Menor a $600
+4.82
+3.18
+10.1124
+2.098
+$ 600 a $1 000
+12.29
+1.29
+1.6641
+.135
+1 000 a 1 400
+27.00
+4.00
+16.0000
+.593
+1 400 a 1 800
+40.86
+2.86
+8.1796
+.200
+1 800 a 2 200
+42.61
+2.39
+5.7121
+.134
+2 200 a 2 600
+31.00
+1.00
+1.0000
+.032
+2 600 a 3 000
+14.96
+4.04
+16.3216
+1.091
+3 000 y más
+6.46
+2.46
+6.0516
+.937
+Total
+180.00
+5.220
+Además, los valores $1 843.17, la ganancia media y $643.63, la desviación estándar de las
+ganancias de Applewood Auto Group, se calcularon a partir de una muestra. Cuando estimamos parámetros poblacionales a partir de datos muestrales, perdemos un grado de libertad por
+cada estimación, de modo que perdemos dos grados más de libertad por estimar la media
+poblacional y la desviación estándar de la población. Así, el número de grados de libertad en
+este problema es 5, calculados por k  2  1  8  2  1  5.
+De acuerdo con el apéndice B.3, utilizando el nivel de significancia 0.05, el valor crítico de
+ji cuadrada es 11.070. La regla de decisión es rechazar la hipótesis nula si el valor calculado
+de ji cuadrada es mayor a 11.070.
+Para calcular el valor de ji cuadrada, utilizamos la fórmula (17-1):
+(fo  fe)2
+ (8  4.82)2
+4.82
+ . . .  (4  6.46)2
+2  a
+6.46
+ 5.220
+fe
+Los valores de cada clase se muestran en la columna de la derecha de la tabla 17-7, así como
+en la columna total, que es 5.220. Debido a que el valor calculado de 5.220 es menor que el
+valor crítico, no rechazamos la hipótesis nula. Se concluye que la evidencia no sugiere que la
+distribución de ganancias sea distinta de la normal.
+Para expandir el cálculo del número de grados de libertad, si se conoce la media y la desviación estándar de una población, y se desea determinar si algunos de los datos muestrales
+se conforman a una normal, los grados de libertad son k  1. Por otra parte, suponga que
+tenemos a los datos de muestra agrupados en una distribución de frecuencia, pero no sabemos el valor de la media poblacional ni de la desviación estándar de la población. En este
+caso, los grados de libertad son k  2  1. En general, cuando utilizamos estadísticas de
+muestras para estimar parámetros poblacionales, se pierde un grado de libertad por cada
+parámetro estimado. Esto es paralelo a la situación que se planteó en la sección 14.4 de ese
+capítulo sobre la regresión múltiple, donde se perdió un grado de libertad en el denominador
+del estadístico F por cada variable independiente considerada.
+17.6 Enfoques gráficos y estadísticos
+para confirmar la normalidad
+Una desventaja de la prueba de bondad de ajuste de la normalidad es que se compara una
+frecuencia de distribución de un conjunto de datos con un grupo esperado de frecuencias de
+distribución normal. Cuando se organizan los datos en distribución de frecuencias, se sabe
+que se pierde información con respecto a esos datos. Esto es, no se tienen los datos crudos.
+Existen varias pruebas en que se usan datos crudos en vez de utilizar datos agrupados en una
+OA5 Utilizar los métodos
+gráficos y estadísticos para
+determinar si un grupo de
+datos muestrales proviene de
+una población normal.

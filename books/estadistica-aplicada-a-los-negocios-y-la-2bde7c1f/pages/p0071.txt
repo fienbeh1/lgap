@@ -1,0 +1,45 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+Resumen del capítulo
+I. Una tabla de frecuencias es una agrupación de datos cualitativos en clases mutuamente excluyentes, que muestra el número de observaciones que hay en cada clase.
+II. Una tabla de frecuencias relativas muestra la fracción del número de frecuencias en cada clase.
+III. Una gráfica de barras es una representación de una tabla de frecuencias.
+IV. Una gráfica de pastel muestra la parte que cada clase representa del número total de frecuencias.
+V. Una distribución de frecuencias es una agrupación de datos en clases mutuamente excluyentes
+que muestra el número de observaciones que hay en cada clase.
+A. Los pasos para construir una distribución de frecuencias son los siguientes:
+1. Decidir el número de clases.
+2. Determinar el intervalo de clase.
+3. Establecer los límites de cada clase.
+4. Anotar los datos en bruto de las clases.
+5. Enumerar los elementos en cada clase.
+B. La frecuencia de clase es el número de observaciones que hay en cada clase.
+C. El intervalo de clase es la diferencia entre los límites de dos clases consecutivas.
+D. El punto medio de clase representa la mitad entre los límites de clases consecutivas.
+VI. Una distribución de frecuencias relativas muestra el porcentaje de observaciones de cada clase.
+VII. Existen tres métodos para hacer una representación gráfica de una distribución de frecuencias.
+A. Un histograma representa el número de frecuencias en cada clase en forma de rectángulo.
+B. Un polígono de frecuencias consiste en segmentos de recta que unen los puntos formados por
+la intersección del punto medio de clase con la frecuencia de clase.
+C. Una distribución de frecuencias acumulativas muestra el número o porcentaje de observaciones
+por debajo de valores dados.
+Ejercicios del capítulo
+23. Describa las similitudes y diferencias de las variables cualitativa y cuantitativa. Asegúrese de considerar lo siguiente:
+a) El nivel de medición que se requiere para cada tipo de variable.
+b) Si ambos tipos sirven para describir muestras y poblaciones.
+24. Describa las similitudes y diferencias entre una tabla de frecuencias y una distribución de frecuencias. Asegúrese de incluir cuál requiere datos cualitativos y cuál datos cuantitativos.
+25. Alexandra Damonte construirá un nuevo centro vacacional en Myrtle Beach, Carolina del Sur. Debe
+decidir la manera de diseñar la obra sobre la base del tipo de actividades que ofrecerá el centro
+vacacional a sus clientes. Una encuesta reciente de 300 posibles clientes mostró los siguientes
+resultados relacionados con las preferencias de los consumidores en lo que se refiere a actividades recreativas:
+Les gustan las actividades planeadas
+No les gustan las actividades planeadas
+No están seguros
+No responden
+a) ¿Qué nombre recibe la tabla?
+b) Diseñe una gráfica de barras para representar los resultados de la encuesta.
+c) Trace una gráfica de pastel que muestre los resultados de la encuesta.
+d) Si usted se está preparando para presentar los resultados a la señora Damonte como parte de
+un informe, ¿qué gráfica preferiría mostrar? ¿Por qué?
+26. Speedy Swift es un servicio de reparto de mercancía que atiende el área metropolitana más grande de Atlanta, Georgia. Para conservar la lealtad del consumidor, uno de sus objetivos de desempeño es la entrega a tiempo. Con el fin de supervisar su desempeño, cada entrega se mide de
+acuerdo con la siguiente escala: anticipada (mercancía entregada antes del tiempo prescrito); a
+tiempo (mercancía entregada cinco minutos dentro del tiempo prescrito); tarde (mercancía entregada más de cinco minutos después del tiempo prescrito); extraviada (mercancía no entregada).

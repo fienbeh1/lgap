@@ -1,0 +1,35 @@
+18.4 Prueba de Wilcoxon de la suma de rangos de muestras independientes
+El software de MegaStat produce los mismos resultados. El valor p de MegaStat es 0.0742,
+que se aproxima al valor anterior. La diferencia es por el redondeo del sistema y la corrección
+de los empates.
+Al emplear la prueba de Wilcoxon de la suma de los rangos, puede numerar las dos poblaciones en cualquier orden. Sin embargo, una vez que haga una elección, W debe ser la suma
+de los rangos identificados como la población 1. Si, en el ejemplo de las personas que no se
+presentaron a los vuelos, la población de Chicago se identificara como el número 1, la dirección de la hipótesis alternativa cambiaría, pero el valor absoluto de z aún sería el mismo.
+: La distribución de la población de personas que no se presentaron en Chicago es la
+H0
+misma o mayor que en Atlanta.
+: La distribución de la población de personas que no se presentaron en Chicago es
+H1
+menor que en Atlanta.
+El valor calculado de z es 1.49, determinado por:
+A
+A
+W  n1(n1  n2  1)
+56.5  8(8  9  1)
+z 
+
+ 1.49
+n1n2(n1  n2  1)
+8(9)(8  9  1)
+La conclusión es la misma que antes. No hay una diferencia entre los números habituales
+de personas que no se presentaron en Chicago y Atlanta.
+Autoevaluación 18-5
+El director de investigación de Top Flite quiere saber si hay una diferencia entre las distribuciones
+de las distancias recorridas por dos pelotas de golf de la compañía. Se lanzaron ocho pelotas de su
+modelo XL-5000 y ocho D2 con un dispositivo automático. Las distancias (en yardas) son las
+siguientes:
+XL-5000:
+252, 263, 279, 273, 271, 265, 257, 280
+D2:
+262, 242, 256, 260, 258, 243, 239, 265
+No suponga que las distribuciones de las distancias recorridas siguen la distribución normal de probabilidad. A un nivel de significancia de .05, ¿hay alguna diferencia entre las dos distribuciones?

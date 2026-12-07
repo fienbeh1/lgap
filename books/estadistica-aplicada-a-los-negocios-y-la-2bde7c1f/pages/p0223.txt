@@ -1,0 +1,143 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+La media de 1.0 y la varianza de 0.80 se verifican con las fórmulas (6-1) y (6-2). La distribución de probabilidad del resultado de Excel de la página anterior, así como los detalles de
+los cálculos, aparecen a continuación.
+Número de vuelos
+retrasados,
+x
+P(x)
+xP(x)
+x  
+(x  )2
+(x  )2P(x)
+0.3277
+0.0000
+1
+0.3277
+0.4096
+0.4096
+0.2048
+0.4096
+0.2048
+0.0512
+0.1536
+0.2048
+0.0064
+0.0256
+0.0576
+0.0003
+0.0015
+0.0048
+  1.0000
+2  0.7997
+Tablas de probabilidad binomial
+Con la fórmula (6-3) se construye una distribución de probabilidad binomial para cualesquiera
+valores de n y . Sin embargo, si n es grande, los cálculos consumen más tiempo. Por conveniencia, las tablas del apéndice B.9 muestran el resultado de la aplicación de la fórmula en
+el caso de varios valores de n y . La tabla 6-2 muestra parte del apéndice B.9 para n  6 y
+diversos valores de .
+TABLA 6-2 Probabilidades binomiales para n  6 y valores selecccionados de 
+n  6
+Probabilidad
+x\
+.05
+.1
+.2
+.3
+.4
+.5
+.6
+.7
+.8
+.9
+.95
+.735
+.531
+.262
+.118
+.047
+.016
+.004
+.001
+.000
+.000
+.000
+.232
+.354
+.393
+.303
+.187
+.094
+.037
+.010
+.002
+.000
+.000
+.031
+.098
+.246
+.324
+.311
+.234
+.138
+.060
+.015
+.001
+.000
+.002
+.015
+.082
+.185
+.276
+.313
+.276
+.185
+.082
+.015
+.002
+.000
+.001
+.015
+.060
+.138
+.234
+.311
+.324
+.246
+.098
+.031
+.000
+.000
+.002
+.010
+.037
+.094
+.187
+.303
+.393
+.354
+.232
+.000
+.000
+.000
+.001
+.004
+.016
+.047
+.118
+.262
+.531
+.735
+Ejemplo
+Cinco por ciento de los engranajes de tornillo producidos en una fresadora automática de alta
+velocidad Carter-Bell se encuentra defectuoso. ¿Cuál es la probabilidad de que, en seis engranajes seleccionados, ninguno se encuentre defectuoso? ¿Exactamente uno? ¿Exactamente
+dos? ¿Exactamente tres? ¿Exactamente cuatro? ¿Exactamente cinco? ¿Exactamente seis de
+seis?
+Solución
+Las condiciones binomiales se cumplen: a) hay sólo dos posibles resultados (un engranaje
+determinado está defectuoso o es aceptable); b) existe una cantidad fija de ensayos (6); c) hay
+una probabilidad constante de éxito (0.05); d) los ensayos son independientes.
+Consulte la tabla 6-2 y localice la probabilidad de que exactamente cero engranajes se
+encuentren defectuosos. Descienda por el margen izquierdo hasta llegar al valor 0 de x. Ahora
+siga por la horizontal hasta la columna con un encabezado  de 0.05 para determinar la probabilidad. Ésta es de 0.735.
+La probabilidad de que haya exactamente un engranaje defectuoso en una muestra de seis
+engranajes de tornillo es de 0.232. La distribución de probabilidad completa de n  6 y  
+0.05 es la siguiente:

@@ -1,0 +1,35 @@
+Uso de Excel
+Excel carece de funciones específicas para resolver problemas de gradientes. Por lo
+tanto, existen dos formas de resolver este tipo de problemas: introduciendo las fórmulas adecuadas de gradientes, o bien, utilizando la fórmula del interés compuesto,
+como se muestra en el siguiente ejemplo.
+Ejemplo 1
+Calcule el valor presente de los flujos de efectivo mostrados en el siguiente diagrama
+de tiempo. Considere que la tasa de interés es del 2.5% mensual capitalizable cada mes.
+12 meses
+…
+P
+Solución
+Se tiene una sucesión aritmética con d  200. En lugar de utilizar la ecuación (9.3), el
+problema se resuelve calculando el valor presente de cada uno de los pagos mensuales y luego estos se suman para obtener el resultado. Esto es,
+=
++
++
++
++
+P
+(1.025)
+(1.025)
+…
+(1.025)
+(1.025)
+La celda A4 está en formato de porcentaje, y las celdas del abono mensual y el
+valor presente están en formato de moneda.
+En la celda B7 se introduce la cantidad base, $1300, y en la B8 se introduce la fórmula que calcula el siguiente abono mensual:
+B7  200
+En la celda C7 se introduce la fórmula que calcula el valor presente:
+B7*(1$A$4/12)^(-A7)
+y luego estas fórmulas se copian a lo largo de las dos columnas utilizando el controlador de relleno. El valor presente total se calcula sumando los valores de la columna
+titulada Valor presente. Vea las figuras 9.1 a 9.4.
+Figura 9.1
+Matemáticas financieras
+Matemáticas financieras

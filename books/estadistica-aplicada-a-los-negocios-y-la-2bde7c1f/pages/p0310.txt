@@ -1,0 +1,52 @@
+8.5 Teorema central del límite
+En el capítulo 6, la gráfica 6-3 muestra diversas distribuciones binomiales con una proporción de éxitos de 0.10, lo cual es otra demostración del teorema central del límite. Observe
+que, conforme n se incrementa de 7 a 12 y de 20 a 40, el perfil de las distribuciones de probabilidad se desplaza para acercarse cada vez más a una distribución de probabilidad normal.
+La gráfica 8-5 de la página 284 también muestra la convergencia hacia la normalidad conforme n se incrementa. Esto confirma de nuevo el hecho de que, a medida que se incluyen más
+observaciones de la muestra de cualquier distribución poblacional, la forma de la distribución
+muestral de las medias se aproximará cada vez más a la distribución normal.
+El teorema central del límite mismo (lea de nuevo la definición de la página 279) no dice
+nada sobre la dispersión de la distribución muestral de medias ni sobre la comparación entre
+la media de la distribución muestral de medias y la media de la población. Sin embargo, en el
+ejemplo de Spence Sprockets hay menor dispersión en la distribución de la media muestral
+que en la distribución de la población, lo que indica la diferencia entre los rangos de la población y de las medias muestrales. Observe que la media de las medias de las muestras se
+encuentra cerca de la media de la población. Se puede demostrar que la media de la distribución muestral es la media poblacional, es decir, que
+, y si la desviación estándar de la
+población es , la desviación estándar de las medias muestrales es
+en la que n es el
+número de observaciones de cada muestra. Entonces,
+es el error estándar de la
+media. En realidad, el nombre completo es desviación estándar de la distribución muestral de
+la media.
+1n,
+X  
+1n
+OA6 Definir el error
+estándar de la media.
+(8-1)
+ X 
+
+1n
+Esta sección permite importantes conclusiones.
+1.
+La media de la distribución muestral de medias será exactamente igual a la media poblacional si selecciona todas las muestras posibles del mismo tamaño de una población
+dada. Es decir,
+  X
+Aunque no seleccione todas las muestras, es de esperar que la media de la distribución
+muestral de medias se aproxime a la media poblacional.
+2.
+Habrá menos dispersión en la distribución muestral de las medias que en la población. Si
+la desviación estándar de la población es , la desviación estándar de la distribución
+muestral de medias es
+. Note que, cuando se incrementa el tamaño de la muestra,
+disminuye el error estándar de la media.
+1n
+Autoevaluación 8-4
+Repase los datos de Spence Sprockets, Inc., de la página 281. Seleccione al azar 10 muestras de 5
+empleados cada una. Utilice los métodos descritos en el capítulo y la tabla de números aleatorios
+(apéndice B.6) para determinar los empleados que se incluirán en la muestra. Calcule la media de
+cada muestra y trace una gráfica de las medias muestrales en una gráfica similar a la 8-3. ¿Cuál es
+la media de las 10 medias muestrales?
+Ejercicios
+11. El apéndice B.6 es una tabla de números aleatorios. De ahí que cada dígito de 0 a 9 tenga la misma
+probabilidad de presentarse.
+a) Trace una gráfica que muestre la distribución de la población. ¿Cuál es la media de la población?

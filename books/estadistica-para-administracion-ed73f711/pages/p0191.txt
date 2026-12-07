@@ -1,0 +1,70 @@
+Leyes de la probabilidad
+Entonces la probabilidad conjunta queda expresada así:
+P(A y B) 5 P(B/A) · P(A), si: P(A) Z 0
+La expresión anterior indica que la probabilidad de ocurrencia conjunta P(A y B) es igual que
+la probabilidad condicional P(B/A) por la probabilidad simple o marginal P(A).
+Se retoma el problema de las 100 computadoras. El lote consta de 80 computadoras con reproductor de CD y 20 computadoras sin reproductor de CD. Se seleccionan dos computadoras y se espera que vengan sin reproductor de discos al azar, sin sustitución.
+EJEMPLO 9
+¿Cuál es la probabilidad de que ambas computadoras vengan sin reproductor de CD?
+Sean los sucesos:
+A: la primera selección sea una computadora sin reproductor de CD.
+B: la segunda selección sea una computadora sin reproductor de CD.
+y P(B) 5 19
+La probabilidad de: P(A) 5 20
+⎝⎜
+⎞
+⎠⎟
+(
+)
+( / ) (
+)
+y
+P A
+B
+∴
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+y
+(
+)
+0.0384
+P A
+B 5
+Ley especial de la multiplicación
+Si los sucesos A y B son independientes puede emplearse la ley especial de multiplicación para
+encontrar la intersección de A y B; lo que se expresa como:
+P(A y B) 5 P(B) · P(A), si: P(A) Z 0
+1. En la universidad se recibe un lote de 200 sillas; el encargado de compras supone que 190 sillas
+no tienen ningún defecto y 10 sí tienen alguno. El encargado del almacén manda a su ayudante a traer dos sillas de ese lote. Calcular la probabilidad de los siguientes sucesos:
+EJEMPLOS
+A: la primera silla tenga algún defecto.
+B: la segunda silla también tenga algún defecto.
+a) Seleccionar dos sillas con sustitución.
+¿Cuál es la probabilidad de que ambas sillas estén defectuosas?
+( )
+( )
+P A
+P B
+⎝⎜
+⎞
+⎠⎟
+(
+)
+( ) (
+)
+y
+P A
+B
+P A P B
+⎛
+⎝⎜
+⎞
+⎠⎟⎛
+y
+(
+)
+0.0025
+P A
+B 5

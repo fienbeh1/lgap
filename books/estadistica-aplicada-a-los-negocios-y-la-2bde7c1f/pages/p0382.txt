@@ -1,0 +1,47 @@
+10.9 Pruebas relacionadas con proporciones
+Ejemplo
+Suponga que a partir de las elecciones anteriores en un estado, para que sea electo un candidato a gobernador, es necesario que gane por lo menos 80% de los votos de la zona norte. El
+gobernador de turno está interesado en evaluar sus posibilidades de volver al cargo y hace planes para llevar a cabo una encuesta de 2 000 votantes registrados en esa región.
+Aplique el procedimiento para probar hipótesis y evalúe las posibilidades de que el gobernador se reelija.
+Solución
+Este caso de la reelección del gobernador satisface las condiciones binomiales.
+• Sólo hay dos posibles resultados. Es decir, un votante entrevistado votará o no por el
+gobernador.
+• La probabilidad de un éxito es la misma para cada prueba. En este caso, la probabilidad
+de que cualquier votante entrevistado apoye la reelección es de 0.80.
+• Las pruebas son independientes. Esto significa, por ejemplo, que la probabilidad de que
+el votante 23 entrevistado apoye la reelección no resulta afectada por lo que hagan los
+votantes 24 y 52.
+• Los datos de la muestra son el resultado de conteos. Vamos a contar el número de votantes que apoya la reelección en la muestra de 2 000.
+Se puede utilizar la aproximación normal de la distribución binomial que se analizó en el capítulo 7, pues n y n(1 ) exceden de 5. En este caso, n  2 000 y   0.80 ( es la proporción de votos en la parte norte del estado, u 80%, necesarios). Por lo tanto, n  2 000(0.80)
+ 1 600 y n(1 )  2 000(1 0.80)  400. Ambos, 1 600 y 400, son mayores que 5.
+Paso 1: Se establecen las hipótesis nula y alternativa. La hipótesis nula, H0, consiste
+en que la proporción de la población  es 0.80 o mayor. La hipótesis alternativa,
+H1, es que la proporción es menor a 0.80. Desde un punto de vista práctico, al
+gobernador de turno sólo le interesa cuando la proporción es menor de 0.80. Si
+es igual o mayor que 0.80, no pondrá objeciones; es decir, los datos de la muestra indicarían que probablemente se le reelija. Estas hipótesis se escriben simbólicamente de la siguiente manera:
+H0:  
+ .80
+H1:  6 .80
+H1 establece una dirección. Por consiguiente, como se hizo notar antes, la prueba es de una cola, en la que el signo de desigualdad apunta a la cola de la distribución que contiene la región de rechazo.
+Paso 2: Se selecciona el nivel de significancia. El nivel de significancia es de 0.05. Ésta
+es la probabilidad de rechazar una hipótesis verdadera.
+Paso 3: Seleccione el estadístico de prueba. El estadístico adecuado es z, que se
+determina de la siguiente manera:
+(10-3)
+z 
+p 
+donde:
+ es la proporción poblacional.
+p es la proporción de la muestra.
+n es el tamaño de la muestra.
+A
+(1 )
+n
+Paso 4: Se formula la regla de decisión. El valor o los valores críticos de z forman el
+Determinación del valor
+crítico.
+punto o puntos de división entre las regiones en las que se rechaza H0 y en la que
+no se rechaza. Como la hipótesis alternativa indica una dirección, se trata de una
+prueba de una cola. El signo de la desigualdad apunta hacia la izquierda, así que
+sólo se utiliza el lado izquierdo de la curva. (Vea la gráfica 10-8.) El nivel de significancia del paso 2 fue de 0.05. Esta probabilidad se encuentra en la cola

@@ -1,0 +1,44 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+TABLA 2-1 Tabla de frecuencias de los vehículos que vendió Applewood Auto Group por locación
+Locación
+Número de autos
+Kane
+Olean
+Sheffield
+Tionesta
+Total
+capta la relación entre la totalidad de elementos de una clase y el número total de observaciones. En el ejemplo de la venta de vehículos se podría desear conocer el porcentaje de automóviles vendidos en cada uno de los cuatro locales. Para convertir una distribución de frecuencias en una distribución de frecuencias relativa, cada una de las frecuencias de clase se
+divide entre el total de observaciones. Por ejemplo, la fracción de vehículos que se vendieron
+el mes pasado en Kane es de 0.289, que se obtiene al dividir 52 entre 180. La distribución de
+frecuencias relativas de cada locación aparece en la tabla 2-2.
+TABLA 2-2 Tabla de frecuencias relativas de vehículos vendidos por tipo de vehículo en Applewood
+Auto Group el mes pasado
+Locación
+Número de autos
+Frecuencia relativa
+Kane
+0.289
+Olean
+0.222
+Sheffield
+0.250
+Tionesta
+0.239
+Total
+1.000
+Representación gráfica de datos cualitativos
+El instrumento más común para representar una variable cualitativa en forma gráfica es la gráfica de barras. En la mayoría de los casos, el eje horizontal muestra la variable de interés y el
+eje vertical la frecuencia o fracción de cada uno de los posibles resultados. Una característica
+distintiva de esta herramienta es que existe una distancia o espacio entre las barras. Es decir,
+que como la variable de interés es de naturaleza cualitativa, las barras no son adyacentes. Por
+consiguiente, una gráfica de barras es una representación gráfica de una tabla de frecuencias
+mediante una serie de rectángulos de anchura uniforme, cuya altura corresponde a la frecuencia de clase.
+OA2 Organizar los datos
+cualitativos en una gráfica de
+barras.
+GRÁFICA DE BARRAS En ella, las clases se representan en el eje horizontal y la frecuencia de
+clase en el eje vertical. Las frecuencias de clase son proporcionales a las alturas de las
+barras.
+Utilice como ejemplo los datos de Applewood Auto Group (gráfica 2-1). La variable de
+interés es el local donde fue vendido el vehículo y la frecuencia de clase, el número de vehículos que se vendieron en cada uno de ellos. Represente los cuatro locales sobre el eje horizontal y el número de vehículos sobre el eje vertical. La altura de las barras, o rectángulos,
+corresponde a la cantidad de vehículos que se vendieron en cada local. En Kane, el mes pasado se vendieron 52 vehículos, así que la altura de la barra de Kane es 52; la altura de la barra

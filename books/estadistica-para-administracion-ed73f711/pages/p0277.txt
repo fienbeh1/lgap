@@ -1,0 +1,73 @@
+Distribución muestral de la media aritmética (x)
+Datos
+N 5 6 500
+e 5 62
+S 5 30
+Solución
+n
+NS
+6 500(30)
+(6 500)(900)
+N
+e
+S
+(6 499) 4
+⎤
+⎦⎥
+⎡
+⎤
+⎡
+⎣⎢
+(6 500
+1) 2
+(30)
+(
+1) 4
+⎣⎢
+⎦⎥
+5 850 000
+(6 499)(1)
+5 850 000
+6 499
+5 850 000
+7 399
+790.65
+n
+Deberá de entrevistar 791 tarjetahabientes, para estimar la media poblacional de tarjetahabientes
+que paga el total de adeudo a tiempo, con un error de 62.
+Selección del tamaño de muestra para la estimación
+de una proporción poblacional
+Cuando se realiza una encuesta por muestreo, casi siempre lo que interesa es estimar la proporción de la población que posee una característica específica (por ejemplo, a un candidato a diputado local o federal en México quizá le interese determinar la proporción de votantes que hay en
+su distrito electoral, que se encuentren en un rango de 20-25 años de edad; o a un pequeño empresario tal vez le sea de utilidad conocer cuál porcentaje de las ventas corresponde a un producto
+particular que él fabrica).
+Los casos mencionados tienen las características de un experimento binomial; es decir, una
+observación puede o no pertenecer a la categoría de interés. Así, los elementos en una muestra de
+tamaño n que presentan la característica de estudio son:
+n
+5∑
+Xi
+i
+Si se elige una muestra aleatoria simple de tamaño n, su proporción muestral (ˆp ) es la fracción de
+elementos en la muestra que poseen las características de interés. Esto último puede expresarse en
+forma matemática de la siguiente manera:
+n
+X
+5∑
+ˆ
+i
+i
+p
+n
+x
+es decir, pˆ es el promedio binomial de los valores 0 y 1 de la muestra. Asimismo, la proporción
+poblacional es el promedio de los valores binomiales de la población (p 5 m). Entonces, p es la
+proporción de éxitos en la muestra (recuerde que se trata de una binomial) y q la de fracasos.
+La relación que permite estimar una proporción poblacional mediante determinado tamaño
+de muestra (n) es:
+n
+Npq
+(
+1) 4
+N
+E
+pq

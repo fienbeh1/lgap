@@ -1,0 +1,85 @@
+Leyes de la probabilidad
+Para procurar justicia se utiliza el sistema de asignación del juez en forma aleatoria (mediante medios electrónicos). Calcular las siguientes probabilidades de seleccionar un expediente de una persona que ha robado en tiendas de autoservicio o departamentales:
+a) La probabilidad de que sea hombre.
+(
+)
+0.65
+P H 5
+b) La probabilidad de que sea su primer robo, dado que el ladrón es hombre.
+y
+(
+/
+)
+(
+)
+(
+)
+P P H
+P P
+H
+P H
+R
+R
+(
+/
+)
+0.698
+P P H
+R
+c) La probabilidad de que sea mujer, dado que el ladrón ha cometido más robos.
+y
+(
+/
+)
+(
+)
+(
+)
+P M R
+P M
+R
+P R
+R
+R
+R
+(
+/
+)
+0.377
+P M RR 5
+d) La probabilidad de que sea mujer.
+(
+)
+P M 5
+e) Si es mujer, ¿cuál es la probabilidad de que sea su primer robo?
+y
+R
+(
+/
+)
+(
+)
+(
+)
+P P M
+P P
+M
+P M
+R
+P P M
+R
+(
+/
+)
+0.662
+4. La Comisión Nacional de Aguas ha realizado un estudio, en un estado de la República Mexicana, acerca de las condiciones del tiempo que prevalecerán para el año entrante, y de esta
+manera poder proporcionar información fidedigna a ganaderos y agricultores. El estudio revela que las condiciones del tiempo en un día específico para el periodo de lluvias son las que se
+muestran en el cuadro 3.21:
+C
+Cuadro 3.21
+Lluvia (LL)
+Sin lluvia (SL)
+Total (%)
+Sol (S)
+Nublado (N)
+Total (%)

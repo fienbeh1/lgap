@@ -1,0 +1,99 @@
+Apéndice A
+A.3 Conjunto de datos 3: Autobuses del Distrito Escolar Buena
+Variables
+x1  Número de autobuses
+x2  Costo de mantenimiento (en dólares)
+x3  Edad
+x4  Millas
+x5  Tipo de autobús (diesel o gasolina)
+x6  Fabricante (Bluebird, Keiser, Thompson)
+x7  Pasajeros
+Número de
+Costo de
+Años
+Tipo de
+autobuses,
+mantenimiento,
+de uso,
+Millas,
+autobús,
+Fabricante,
+Pasajeros,
+x1
+x2
+x3
+x4
+x5
+x6
+x7
+Diésel
+Bluebird
+Diésel
+Keiser
+Diésel
+Bluebird
+Gasolina
+Bluebird
+Gasolina
+Keiser
+Diésel
+Keiser
+Gasolina
+Keiser
+Gasolina
+Keiser
+Gasolina
+Keiser
+Gasolina
+Bluebird
+Diésel
+Bluebird
+Gasolina
+Bluebird
+Gasolina
+Bluebird
+Diésel
+Thompson
+Diésel
+Bluebird
+Diésel
+Bluebird
+Gasolina
+Bluebird
+Gasolina
+Keiser
+Gasolina
+Bluebird
+Diésel
+Bluebird
+Gasolina
+Bluebird
+Diésel
+Bluebird
+Gasolina
+Bluebird
+Diésel
+Bluebird
+Diésel
+Keiser
+Diésel
+Bluebird
+Diésel
+Bluebird
+Gasolina
+Keiser
+Diésel
+Keiser
+Diésel
+Keiser
+Diésel
+Bluebird
+Diésel
+Keiser
+Diésel
+Bluebird
+Diésel
+Thompson
+Diésel
+Bluebird
+(continúa)

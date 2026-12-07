@@ -1,0 +1,75 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+a)
+Importe los datos de Applewood Auto Group.
+b)
+Seleccione Graph y en seguida Boxplot. En el cuadro
+de diálogo seleccione Simple en la esquina superior
+izquierda y haga clic en OK. Seleccione Age como
+Graph variable, haga clic en Labels, incluya un encabezado adecuado y haga clic en OK.
+2. Los comandos de Minitab para elaborar el diagrama de tallo
+y hojas de la página 107 son los siguientes:
+a)
+Importe los datos del sitio web del libro: www.mhhe.
+com/lind15e. El nombre del archivo es Table 4-1.
+b)
+Seleccione Graph y haga clic en Stem-and-Leaf.
+c)
+Seleccione la variable Spots, introduzca 10 como Increment y haga clic en seguida en OK.
+6. Los comandos de Minitab para construir el resumen descriptivo de la página 122 son los siguientes:
+3. Los comandos de Minitab para elaborar el resumen descriptivo de la página 113 son los siguientes:
+a)
+Ingrese los datos en la primera columna. En la celda de
+debajo de C1, ingrese la variable Earnings.
+b)
+Seleccione Stat, Basic Statistics y haga clic en Graphical Summary. Seleccione Earnings como variable y
+haga clic en OK.
+7. Los comandos de Excel para dibujar el diagrama de dispersión de la página 125 son los siguientes:
+a)
+Importe los datos de las comisiones de Smith Barney
+del ejemplo en la página 111.
+b)
+De la barra de herramientas, seleccione Stat, Basic Statistics y Display Descriptive Statistics. En el cuadro de
+diálogo seleccione Commissions como Variable y en
+seguida haga clic en OK.
+4. Los comandos de Excel para elaborar las estadísticas descriptivas de la página 114 son:
+a)
+Recupere los datos de Applewood Auto Group.
+b)
+Resalte con el mouse la columna de edad y la de ganancia. Incluya la primera fila.
+c)
+Seleccione la pestaña Insert. Seleccione Scatter en las
+opciones de Chart. Seleccione Chart Title y escriba un
+nombre para el diagrama. Después, bajo la misma pestaña Layout, seleccione AxisTitles. En Primary Vertical
+Axis Title, escriba Profit como el nombre del eje. En Primary Horizontal Axis Title, escriba Age como el nombre del eje. Seleccione Legend y elija None.
+a)
+Ingrese los datos de las comisiones de Smith Barney del
+ejemplo en la página 111.
+b)
+En la celda C4 escriba Quartile 1 y en C6 escriba Quartile 3.
+c)
+En la celda D4 escriba “ =QUARTILE(A1:A16,1)” y presione Enter. En la celda D6 escriba “ =QUARTILE(A1:
+A16,1)” y presione Enter.
+5. Los comandos de Minitab para elaborar el diagrama de caja
+de la página 117 son los siguientes:
+Capítulo 4
+Respuestas a las autoevaluaciones
+a) 8
+b) 10.1, 10.2, 10.4, 10.8
+c) 9.5
+d) 11.6, 7.7
+4-1
+1. a) 79, 105
+b) 15
+c) De 88 a 97; 75% de las tiendas se encuentran en
+este rango.
+4-2
+a) 7.9
+b) Q1 = 7.76, Q3 = 8.015
+2.
+0013488
+1256689
+4-3
+El valor más bajo es 10 y el más alto 85; el primer cuartil
+es 25 y el tercero 60. Alrededor de 50% de los valores se
+encuentran entre 25 y 60. El valor de la mediana es de
+40. La distribución es positivamente sesgada.

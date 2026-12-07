@@ -1,0 +1,56 @@
+Pasos de una prueba de hipótesis
+Por otro lado, si se piensa que los efectos de la inflación han disminuido el gasto en fotocopias
+de los alumnos, entonces las hipótesis deben plantearse como se muestra a continuación:
+H0 : m $ $1 150.00 en gasto
+H1 : m , $1 150.00 en gasto
+Si se considera X como un valor numérico específico en las hipótesis nula y alternativa, se
+pueden resumir las formas que presentan estas hipótesis como se indica en la cuadro 8.1.
+C
+Cuadro 8.1
+No hay diferencia entre el
+parámetro y el valor de una
+muestra
+H0 : m 5 X
+H1 : m Z X
+Errores tipo I y II
+El valor de la muestra es mayor
+que el parámetro poblacional
+H0 : m # X
+H1 : m . X
+El valor de la muestra es menor
+que el parámetro poblacional
+H0 : m $ X
+H1 : m , X
+En un problema de prueba de hipótesis puede suceder que la hipótesis nula sea verdadera, o que
+la hipótesis alternativa sea la verdadera, pero no ambas. En el caso ideal, por lo general una prueba de hipótesis conduce a la aceptación de la hipótesis nula (H0) cuando esta es verdadera y a su
+no aceptación en el caso de que la hipótesis alternativa (H1) sea la verdadera. Desafortunadamente, el investigador no siempre llega a las conclusiones correctas y, por tanto, hay una posibilidad
+de error. Estos errores que se generan al realizar una prueba de hipótesis se llaman error tipo I y
+error tipo II.
+Cuando en una prueba se rechaza la hipótesis nula y debió haberse aceptado, se comete un
+error que se denomina tipo I.
+Un error tipo I (a) es la probabilidad de no aceptar la hipótesis nula (H0) cuando en realidad
+es verdadera.
+Un error tipo II (b) es la probabilidad de aceptar la hipótesis nula cuando en realidad es falsa.
+El cuadro 8.2 muestra las posibles situaciones a que se enfrenta un analista o investigador al
+cometer un error cuando realiza una prueba de hipótesis.
+C
+Cuadro 8.2
+Hipótesis nula
+El investigador o analista acepta
+El investigador o analista rechaza
+H0
+H0
+Si H0 es verdadera
+Decisión correcta
+Error tipo I
+Si H0 es falsa
+Error tipo II
+Decisión correcta
+Del cuadro 8.2 se observa que:
+1. Si H0 es verdadera y el investigador o analista acepta H0, la decisión es correcta.
+2. Si H0 es verdadera y el investigador o analista no acepta H0, se comete un error tipo I.
+3. Si H0 es falsa y el investigador o analista acepta H0, se comete un error tipo II.
+4. Si H0 es falsa y el investigador o analista no acepta H0, la decisión es correcta.
+Pasos de una prueba de hipótesis
+Como ya se indicó, una prueba de hipótesis es una prueba estadística que se utiliza para decidir si
+cierta propiedad supuesta para una población es confirmada por la observación de una muestra.

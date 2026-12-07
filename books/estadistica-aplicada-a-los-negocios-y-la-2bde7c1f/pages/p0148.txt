@@ -1,0 +1,144 @@
+4.5 Sesgo
+Autoevaluación 4-4
+Una muestra de cinco capturistas de datos que laboran en la oficina de impuestos de Horry County
+revisó el siguiente número de expedientes fiscales durante la última hora: 73, 98, 60, 92 y 84.
+a)
+Calcule la media, la mediana y la desviación estándar.
+b)
+Calcule el coeficiente de sesgo con el método de Pearson.
+c)
+Calcule el coeficiente de sesgo usando un paquete de software.
+d)
+¿Qué conclusión obtiene respecto del sesgo de los datos?
+Ejercicios
+En el caso de los ejercicios 19-22:
+a) Calcule la media, la mediana y la desviación estándar.
+b) Calcule el coeficiente de sesgo con el método de Pearson.
+c) Estime el coeficiente de sesgo con un paquete de software.
+19. Los siguientes valores son los sueldos iniciales, en miles de dólares, de una muestra de cinco graduados de contabilidad, quienes aceptaron puestos de contaduría pública el año pasado.
+36.0
+26.0
+33.0
+28.0
+31.0
+20. En la siguiente lista aparecen los salarios, en miles de dólares, de una muestra de 15 directores de
+finanzas de la industria electrónica.
+$516.0
+$548.0
+$566.0
+$534.0
+$586.0
+$529.0
+546.0
+523.0
+538.0
+523.0
+551.0
+552.0
+486.0
+558.0
+574.0
+21. A continuación aparece una lista de las comisiones (en miles de dólares) que percibieron el año
+pasado los representantes de ventas de Furniture Patch, Inc.
+$ 3.9
+$ 5.7
+$ 7.3
+$10.6
+$13.0
+$13.6
+$15.1
+$15.8
+$17.1
+17.4
+17.6
+22.3
+38.6
+43.2
+87.7
+22. La lista que sigue está conformada por los salarios de los 25 jugadores en la nómina del día de la
+apertura de los Yankees de Nueva York en 2010. La información de los salarios se expresa en miles
+de dólares.
+Salario (miles
+Jugador
+de dólares)
+Posición
+Aceves, Alfredo
+435.7
+Pitcher
+Burnett, A.J.
+16 500.0
+Pitcher
+Cano, Robinson
+9 000.0
+Segunda base
+Cervelli, Francisco
+410.8
+Catcher
+Chamberlain, Joba
+488.0
+Pitcher
+Gardner, Brett
+452.5
+Jardinero
+Granderson, Curtis
+5 500.0
+Jardinero
+Hughes, Phil
+447.0
+Pitcher
+Jeter, Derek
+22 600.0
+Receptor
+de pase corto
+Johnson, Nick
+5 500.0
+Primera base
+Marte, Damaso
+4 000.0
+Pitcher
+Mitre, Sergio
+850.0
+Pitcher
+Salario (miles
+Jugador
+de dólares)
+Posición
+Park, Chan Ho
+1 200.0
+Pitcher
+Pena, Ramiro
+412.1
+Defensa
+Pettitte, Andy
+11 750.0
+Pitcher
+Posada, Jorge
+13 100.0
+Catcher
+Rivera, Mariano
+15 000.0
+Pitcher
+Robertson, David
+426.7
+Pitcher
+Rodriguez, Alex
+33 000.0
+Tercera base
+Sabathia, CC
+24 285.7
+Pitcher
+Swisher, Nick
+6 850.0
+Jardinero
+Teixeira, Mark
+20 625.0
+Primera base
+Thames, Marcus
+900.0
+Jardinero
+Vazquez, Javier
+11 500.0
+Pitcher
+Winn, Randy
+1 100.0
+Jardinero

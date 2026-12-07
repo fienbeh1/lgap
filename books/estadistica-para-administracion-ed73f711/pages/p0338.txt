@@ -1,0 +1,44 @@
+Capítulo 8 Pruebas de hipótesis
+0.95
+Zona de
+rechazo
+Zona de
+aceptación
+0.05
+2.54
+1.645
+F
+Figura 8.3
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de no
+aceptación (figura 8.3), la compañía publicitaria deberá no aceptar los resultados de la
+investigación de la Secretaría de Educación (H0), ya que hay evidencia estadística de
+que el número de horas promedio que estos niños ven televisión a la semana es mayor.
+Pruebas de hipótesis acerca de la media de una población,
+en el caso de muestras pequeñas (n , 30)
+Del mismo modo que en el caso anterior, el supuesto en esta prueba también considera que la
+desviación estándar poblacional se conoce; con base en ello, la prueba de hipótesis para la media
+en el caso de muestras pequeñas (n , 30) se puede resumir en los pasos siguientes:
+Paso 1: Establecer la hipótesis nula y la hipótesis alternativa.
+H0 : m 5 X, donde X es un valor supuesto de la media poblacional.
+Las hipótesis alternativas pueden ser:
+Prueba de dos extremos (bilateral o de dos colas):
+H1 : m Z X
+o prueba de un extremo (unilateral o de una cola):
+H1 : m . X
+o bien,
+H1 : m , X
+Paso 2: Establecer el nivel de significancia (a), es decir, indicar la probabilidad de rechazar la
+hipótesis nula cuando en realidad es verdadera.
+Paso 3: Seleccionar el valor estadístico de prueba. Dado que n , 30, se supone que la muestra
+se seleccionó de forma aleatoria de una población distribuida normalmente, y así
+como lo demostró W. Gosset, no es conveniente utilizar una distribución normal cuando la muestra es pequeña; por tanto, en estos casos la distribución de probabilidad que
+habrá de utilizarse debe ser la distribución de probabilidad t, cuyo estadístico de prueba es:
+s
+s
+t
+X
+X
+X
+X
+X
+n

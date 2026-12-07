@@ -1,0 +1,46 @@
+Ejercicios
+Utilizando la hoja de cálculo Excel, resuelva los siguientes ejercicios.
+1.
+Gustavo fue uno de los 4 ganadores del primer lugar del sorteo Chispazo,
+obteniendo $86 216 después de pagar el impuesto correspondiente. Gustavo
+desea invertir el 80% de este dinero durante 4 años, ya que planea comprar una casa. ¿Cuál será el monto y el interés ganado si la tasa de interés
+es del 8.62% anual capitalizable cada quincena?
+2.
+Si el costo actual de un cuarto privado en un hospital es de 308.80 dólares
+por día, y los costos se han estado incrementando a razón del 3.5% cada
+año en los últimos 5 años, ¿cuál era el costo por día de un cuarto privado
+hace 5 años?
+3.
+¿Cuál fue la tasa de interés anual compuesta cada bimestre que ganó una
+inversión de $23 700, si al cabo de 28 meses se obtuvo un monto de $30
+915.86?
+4.
+Elabore una tabla que muestre el crecimiento mes tras mes, durante un
+año, de dos inversiones de 12 000 dólares cada una, pero una con una tasa
+del 7.35% anual capitalizable cada mes, y la otra, con una tasa del 8.12%
+anual capitalizable cada mes.
+5.
+Oscar invierte $17 000 en una institución financiera que paga una tasa de
+interés del 2.5% trimestral capitalizable cada trimestre. Calcule el monto
+compuesto al final de cada trimestre, durante 2 años, llenado una tabla
+con los siguientes encabezados:
+Trimestre
+Capital al inicio
+Interés ganado
+Monto compuesto
+al final del trimestre
+del trimestre
+en el trimestre
+6.
+Se invierten 3700 dólares en un banco que paga 5% anual capitalizable
+cada quincena para la primera quincena, 5.45% anual capitalizable cada
+quincena para la siguiente quincena y 5.8% anual capitalizable cada quincena para las siguientes dos quincenas. ¿Cuál será el monto al final de las
+4 quincenas?
+6.2 Interés compuesto con períodos
+de capitalización fraccionarios
+La fórmula del interés compuesto se dedujo bajo la suposición de un número entero
+de períodos de capitalización. Sin embargo, como se muestra en el ejemplo 6.4, la fórmula también puede ser utilizada si se presentan fracciones de período.
+Ejemplo 6.18
+Obtenga el monto compuesto de 36 200 al 9% capitalizable cada semestre al cabo de
+3 años y 9 meses.
+Interés compuesto e inflación

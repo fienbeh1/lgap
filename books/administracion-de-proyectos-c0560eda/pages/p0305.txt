@@ -1,0 +1,20 @@
+Ejecución y control del proyecto 281
+2. Formato de documentos. Procedimientos
+1. Encabezado
+Nombre del documento:
+Código:
+Fecha:
+Logotipo:
+Última actualización:
+Responsable:
+2. Control de cambios
+Fecha de cambio:
+Realizado por:
+Autorizado por:
+3. Diagrama de fl ujos del procedimento
+4. Narrativa del procedimiento
+5. Responsables
+6. Documentos asociados
+7. Procedimientos asociados
+8. Métricas del proceso
+9. Formatos

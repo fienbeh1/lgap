@@ -1,0 +1,120 @@
+Problemas
+P
+Problemas
+1. El consumo semanal de papel para fotocopiado de cinco áreas de una empresa (administración, contabilidad, finanzas,
+recursos humanos y producción) se ha muestreado durante 20 semanas. El área de compras quiere tener un estimado promedio de consumo semanal (calcule una media y una mediana) y un estimador de dispersión del promedio de consumo
+(desviación estándar).
+Cuadro 7.8 Consumo de papel
+3 146
+3 317
+3 871
+3 465
+3 906
+3 560
+4 602
+4 551
+4 242
+3 455
+5 052
+5 113
+3 830
+4 945
+4 224
+5 009
+3 845
+4 035
+3 145
+3 794
+2. Las ventas mensuales ($) de una compañía durante los últimos 30 meses se muestran en el cuadro 7.9. Se quiere obtener
+los principales estimadores puntuales para estas ventas (media, mediana, moda, desviación estándar y varianza).
+Cuadro 7.9 Ventas mensuales ($)
+169 144
+295 285
+235 031
+281 602
+247 108
+288 898
+107 865
+189 642
+113 577
+291 043
+159 486
+202 588
+254 852
+140 364
+159 203
+179 361
+143 658
+108 419
+228 713
+228 339
+191 351
+158 538
+249 388
+275 347
+225 981
+202 343
+255 561
+103 324
+196 287
+174 315
+3. El Auditorio Nacional quiere estimar un promedio de asistentes, así como una medida de variabilidad de esta asistencia (se
+sugiere usar la desviación estándar), para lo que cuenta con una muestra de asistencia de los últimos 16 eventos, los cuales se muestran en el cuadro 7.10.
+Cuadro 7.10 Número de asistentes por evento
+17 961
+14 032
+15 680
+12 081
+13 596
+4 312
+7 443
+17 955
+8 366
+13 477
+8 538
+14 376
+4 677
+10 925
+5 634
+15 888
+4. Se obtuvo una muestra aleatoria de 24 niños que cursan la educación primaria en escuelas públicas de la delegación Coyoacán. Se les preguntó por el número de horas diarias que ven televisión en la tarde. El encargado de primarias de la zona
+está preocupado porque piensa que los niños ven en promedio demasiada televisión. Con base en la muestra, estime una
+media, una mediana, una moda, la varianza y la desviación estándar del número de horas que los niños ven televisión.
+Emita una conclusión.
+Cuadro 7.11 Número de horas diarias ante la televisión
+5. Se tomó una muestra aleatoria de 32 profesores, cuyos salarios mensuales ($) se muestran en el cuadro 7.12. Con base en
+dicho cuadro estime el ingreso promedio y la dispersión (con la desviación estándar) de este para los profesores de nivel
+primaria en la zona metropolitana de Guadalajara.
+Cuadro 7.12 Salario mensual ($) de profesores de la zona metropolitana de Guadalajara
+5 793
+5 066
+4 123
+2 936
+6 791
+3 372
+2 243
+6 485
+2 678
+5 005
+6 639
+6 082
+5 265
+3 470
+4 663
+4 063
+3 476
+3 048
+5 065
+4 828
+3 322
+6 546
+3 396
+5 792
+5 359
+4 768
+3 454
+2 024
+3 431
+4 347
+5 362
+5 782

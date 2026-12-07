@@ -1,0 +1,74 @@
+c  70
+Estos resultados muestrales indican que las posibilidades de
+aumento son mucho menores que 50-50. El porcentaje de acciones
+que aumentan está “en control” alrededor de 0.25 o 25%. Los
+límites de control son 0.06629 y 0.4337.
+31.
+10  7.0
+35.
+LCI
+7.0
+LCS
+7.0
+14.9
+P(X  3 ƒ n  10,   0.30)  0.649
+P(X  3 ƒ n  10,   0.20)  0.878
+P(X  3 ƒ n  10,   0.10)  0.987
+P(X  3 ƒ n  10,   0.05)  0.999
+P(X  5 ƒ n  20,   0.30)  0.417
+P(X  5 ƒ n  20,   0.20)  0.805
+P(X  5 ƒ n  20,   0.10)  0.989
+P(X  5 ƒ n  20,   0.05)  0.999
+Robos
+1.0
+0.9
+9 10
+Día
+0.8
+Plan A
+0.7
+P(X  3 ƒ n  20,   .30)  .108
+P(X  3 ƒ n  20,   .20)  .412
+P(X  3 ƒ n  20,   .10)  .867
+37.
+0.6
+1.0
+0.5
+0.8
+aceptación del lote
+Probabilidad de
+0.4
+0.1
+C1
+0.2
+0.3
+0.6
+0.4
+La línea continua es la curva característica de operación del primer
+plan y la línea discontinua del segundo. El proveedor debería
+preferir el primero debido a que la probabilidad de aceptación es
+más alta (arriba). Sin embargo, si está completamente seguro de su
+calidad, el segundo plan parece más alto en el rango muy bajo de
+porcentajes defectuosos y se podría preferir.
+0.2
+3114.2  11.30
+c  213
+0.0
+10 15 20 25 30 35 40
+15  14.2;
+33.
+a)
+Porcentaje defectuoso del lote de entrada
+LCI
+14.2
+11.3
+2.9
+LCS
+14.2
+11.3
+25.5
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15
+b)
+Chispas de chocolate
+Muestra
+c) Todos los puntos están en control.

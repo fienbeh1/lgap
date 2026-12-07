@@ -1,0 +1,62 @@
+Capítulo 8 Cuentas y documentos por cobrar
+Si el deudor no paga es necesario realizar un asiento para dar de baja el pasivo contingente y reconocer el costo fi nanciero que el banco carga por la devolución del documento. Supongamos que el banco
+cobra una comisión adicional por documento no cobrado de $400:
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Documentos por cobrar descontados
+$100 000
+Gasto por intereses
+Bancos
+$100 400
+Asiento para eliminar el pasivo contingente, el pago del documento y los servicios al banco.
+La diferencia entre el registro del descuento como venta o préstamo radica básicamente en el reconocimiento de un pasivo contingente y en el registro del costo del fi nanciamiento como gasto o pérdida,
+según el caso.
+Cuentas por cobrar en moneda extranjera
+En la actualidad es cada vez más común encontrar cuentas por cobrar o pagar valuadas en una moneda
+diferente de la de curso legal en nuestro país, lo cual se debe, principalmente, al aumento de operaciones
+de las empresas en el extranjero. Para que la información de los estados fi nancieros sea comparable, todas las cantidades que contienen deben expresarse en una sola moneda, por tanto, es necesario convertir
+nuestras cuentas en moneda extranjera a su equivalente en moneda de curso legal.
+Las cuentas por cobrar en moneda extranjera se deben registrar en el momento de la operación al
+tipo de cambio bancario vigente en la fecha de la transacción. Para elaborar los estados fi nancieros, estas
+cuentas se deben valuar al tipo de cambio bancario vigente en la fecha de los estados fi nancieros y reconocer la ganancia o pérdida que resulte de esta en el estado de resultados en la sección del resultado integral de fi nanciamiento, cargando o abonando a la cuenta de ingreso o gasto por fl uctuación cambiaria.
+Ejemplo
+El 15 de diciembre de 2014, Acme, S.A., vendió mercancía a crédito a Boston Corporation por un valor
+total de 40 000 dólares, y Boston Corporation acordó pagar su deuda el 15 de enero de 2015, en seguida
+se muestra la información del tipo de cambio peso/dólar:
+Fecha
+Tipo de cambio
+Diciembre 15, 2014
+13.30 pesos/dólar
+Diciembre 31, 2014
+13.65 pesos/dólar
+Enero 15, 2015
+13.50 pesos/dólar
+Al realizar la venta, Acme, S.A., realizó el siguiente asiento (el IVA no se reconoce por ser una
+venta al extranjero):
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 15, 2014
+Clientes
+$532 000*
+Ventas
+$532 000*
+Venta de mercancías a crédito a Boston Corp. por 40 000 dólares.
+*(40 000 dólares × $13.30 = 532 000 pesos).
+El 31 de diciembre, Acme, S.A., debe cerrar libros para elaborar sus estados fi nancieros y valuar su
+cuenta por cobrar al tipo de cambio vigente en esa fecha, realizando el siguiente asiento:
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2014
+Clientes
+$14 000*
+Ganancia por fl uctuación cambiaria
+$14 000*
+Ajuste para reconocer la fl uctuación cambiaria en las cuentas por cobrar.
+* (40 000 dólares × ($13.65 – $13.30) = 14 000 pesos).

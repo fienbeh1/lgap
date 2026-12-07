@@ -1,0 +1,99 @@
+Clave de pronunciación
+A. La regla especial de la adición se aplica cuando los eventos son mutuamente excluyentes.
+P(A o B)  P(A)  P(B)
+(5-2)
+B. La regla general de la adición se aplica cuando los eventos no son mutuamente excluyentes.
+P(A o B)  P(A)  P(B)  P(A y B)
+(5-4)
+C. La regla del complemento se utiliza para determinar la probabilidad de un evento restando de 1
+Estadística en acción
+la probabilidad de que el evento no suceda.
+P(A)  1  P(A)
+(5-3)
+VI. Las reglas de la multiplicación se refieren al producto de eventos.
+A. La regla especial de la multiplicación se refiere a eventos que son independientes.
+P(A y B)  P(A)P(B)
+(5-5)
+B. La regla general de la multiplicación se aplica en eventos que no son independientes.
+P(A y B)  P(A)P(B|A)
+(5-6)
+C. Una probabilidad conjunta es la posibilidad de que dos o más eventos sucedan al mismo
+tiempo.
+D. Una probabilidad condicional es la posibilidad de que un evento suceda, dado que otro evento
+ha sucedido.
+E. El teorema de Bayes es un método que consiste en revisar una probabilidad, dado que se ha
+logrado información adicional. En el caso de dos eventos mutuamente excluyentes y colectivamente exhaustivos,
+P(A1 ƒ B) 
+P(A1)P(B ƒ A1)
+P(A1)P(B ƒ A1)  P(A2)P(B ƒ A2)
+(5-7)
+VII. Existen tres reglas de conteo útiles para determinar el número de resultados de un experimento.
+A. La regla de la multiplicación establece que si hay m formas de que un evento suceda y n formas
+de que otro pueda suceder, entonces hay mn formas en que los dos eventos pueden suceder.
+Número de disposiciones  (m)(n)
+(5-8)
+B. Una permutación es un arreglo en el que el orden de los objetos seleccionados de un conjunto
+Las estadísticas gubernamentales muestran que
+hay alrededor de 1.7
+muertes provocadas por
+accidentes automovilísticos por cada 100 000 000
+de millas recorridas. Si
+usted maneja 1 milla a la
+tienda para comprar un
+billete de lotería y en
+seguida regresa a casa,
+usted ha recorrido 2
+millas. Por consiguiente,
+la probabilidad de que
+usted se una a este grupo
+de estadísticas en sus
+siguientes 2 millas de
+viaje redondo es de 2 
+1.7/100 000 000 
+0.0000034. Esto también
+se expresa como una en
+29 411 765. Por lo tanto,
+si usted maneja a la tienda a comprar su boleto,
+la probabilidad de morir
+(o matar a alguien) es
+más de 4 veces la probabilidad de que se saque
+la lotería, una posibilidad
+en 120 526 770.
+http://www.
+durangobill.com/
+Powerball Odds.html
+específico es importante.
+n Pr 
+n!
+(n  r)!
+(5-9)
+C. Una combinación es un arreglo en el que el orden de los objetos seleccionados de un conjunto
+específico no es importante.
+n Cr 
+n!
+r!(n  r)!
+(5-10)
+Clave de pronunciación
+SÍMBOLO
+P(A)
+Probabilidad de A
+P de A
+P(A)
+Probabilidad de no A
+P de no A
+P(A y B)
+Probabilidad de A y B
+P de A y B
+P(A o B)
+Probabilidad de A o B
+P de A o B
+(A @ B)
+P
+Probabilidad de A dado que B ha ocurrido
+P de A, dado B
+nPr
+Permutación de n elementos seleccionados r a la vez
+Pnr
+nCr
+Combinación de n elementos seleccionados r a la vez
+Cnr

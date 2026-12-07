@@ -1,0 +1,62 @@
+Registro de inversiones en instrumentos gubernamentales
+• Instrumentos gubernamentales Y comprados = $1 000 000 / $9.8280 = 101 749.20 títulos Y
+101 749.20 ≈ 101 749
+101 749 × $9.8280 = $999 997.95
+Asiento de diario:
+Fecha
+Detalle
+Debe
+Haber
+Abril 29, 2014
+Inversiones temporales
+$999 999.75
+Bancos
+$999 997.95
+Para registrar la compra de 101 749 títulos gubernamentales Y a 91 días con tasa de 8.35% y comisión de
+0.4%.
+Ejemplo 1
+Al llegar el vencimiento, la compañía Central América, S. A., recibe la cantidad de $1 015 323.45, que
+es el valor de mercado a esa fecha, descontando la comisión de la casa de bolsa.
+El asiento para registrar esta operación es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Abril 29, 2014
+Bancos
+$1 015 323.45
+Inversiones temporales
+$999 997.95
+Ingreso por intereses
+15 325.50
+Para registrar la ganancia por la venta de los instrumentos gubernamentales Y.
+Ejemplo 2
+Ante un imprevisto, el 15 de junio el licenciado Arteaga pide a la casa de bolsa que venda su inversión en
+los instrumentos Y. El precio actual es de $9.9510. Los cálculos y el asiento para dar de baja la inversión
+y reconocer la ganancia o pérdida son:
+Cálculo del efectivo recibido:
+$9.9501
+Precio del instrumento Y
+× 101 749 títulos
+Número de títulos gubernamentales Y
+$1 012 412.72
+– 0.4 %
+Comisión
+$1 008 363.07
+Asiento de diario para registrar la venta:
+Fecha
+Detalle
+Debe
+Haber
+Junio 15, 2014
+Bancos
+$1 008 363.07
+Inversiones temporales
+$999 997.95
+Ingreso por intereses
+8 365.12
+Para registrar la venta de los instrumentos gubernamentales Y y la ganancia correspondiente.
+Ejemplo 3
+El 15 de junio el precio de los instrumentos gubernamentales Y es de $9.854 y solo se decidió vender
+50 800 títulos de la inversión total. La comisión por la operación que cobra la casa de bolsa se mantiene
+en 0.4%.

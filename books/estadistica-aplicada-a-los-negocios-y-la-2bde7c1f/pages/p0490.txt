@@ -1,0 +1,70 @@
+13.3 Coeficiente de correlación
+13.3 Coeficiente de correlación
+El coeficiente de correlación, creado por Karl Pearson alrededor de 1900, describe la fuerza
+de la relación entre dos conjuntos de variables en escala de intervalo o de razón. Se designa
+con la letra r, y con frecuencia se le conoce como r de Pearson y coeficiente de correlación
+producto-momento. Puede adoptar cualquier valor de 1.00 a 1.00, inclusive. Un coeficiente de correlación de 1.00 o bien de 1.00 indica una correlación perfecta. Por ejemplo, un
+coeficiente de correlación para el caso anterior calculado a 1.00 indicaría que el número de
+llamadas de ventas y la cantidad de copiadoras que vende cada representante están perfectamente relacionados en un sentido lineal positivo. Un valor calculado de 1.00 revela que las
+llamadas de ventas y el número de copiadoras vendidas están perfectamente relacionados en
+un sentido lineal inverso. En la gráfica 13-2 se muestra cómo aparecería el diagrama de dispersión si la relación entre los dos conjuntos de datos fuera lineal y perfecta.
+OA2 Calcular, probar e
+interpretar la relación entre
+dos variables utilizando el
+coeficiente de correlación.
+Y
+Correlación negativa perfecta
+Correlación positiva perfecta
+Y
+Recta con
+pendiente negativa
+r = +1.00
+Recta con
+pendiente positiva
+r = –1.00
+X
+X
+GRÁFICA 13-2 Diagramas de dispersión con correlación negativa perfecta y correlación positiva
+perfecta
+Si no hay ninguna relación entre los dos conjuntos de variables, la r de Pearson es cero.
+Un coeficiente de correlación r cercano a 0 (sea 0.08) indica que la relación lineal es muy débil.
+Se llega a la misma conclusión si r  0.08. Los coeficientes de 0.91 y  0.91 tienen una
+fuerza igual; los dos indican una correlación muy fuerte entre las dos variables. Por lo tanto, la
+fuerza de la correlación no depende de la dirección (ya sea  o bien ).
+En la gráfica 13-3 se muestran los diagramas de dispersión cuando r  0, una r débil (sea
+0.23), y una r fuerte (sea 0.87). Observe que, si la correlación es débil, se presenta una dispersión considerable respecto de la recta trazada a través del centro de los datos. En el diagrama de dispersión que representa una fuerte relación, hay muy poca dispersión respecto de
+la recta. Esto indica, en el ejemplo que se muestra en la gráfica, que las horas estudiadas
+constituyen un factor de pronóstico de la calificación en el examen.
+En el siguiente diagrama se resumen la fuerza y la dirección del coeficiente de correlación.
+Correlación
+Correlación
+No hay
+correlación
+positiva
+perfecta
+negativa
+perfecta
+Correlación
+Correlación
+Correlación
+Correlación
+Correlación
+Correlación
+positiva
+positiva
+positiva
+moderada
+negativa
+negativa
+negativa
+moderada
+fuerte
+débil
+fuerte
+débil
+.50
+1.00
+–.50
+–1.00
+Correlación negativa
+Correlación positiva

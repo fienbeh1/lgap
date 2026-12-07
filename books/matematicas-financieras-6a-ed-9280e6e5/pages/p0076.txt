@@ -1,0 +1,52 @@
+Ejemplo 3.5
+Tres personas ejecutaron un trabajo por el cual cobraron $68 640. ¿Cuánto le corresponde a cada uno, tomando en cuenta que una de las personas trabajó 24 días; otra,
+18; y la tercera, 10?
+Solución
+Solución 1
+Como a más días trabajados corresponde más dinero ganado, estas cantidades son
+directamente proporcionales entre sí; por lo tanto, es posible escribir la ecuación:
+D
+kt
+Entre los 3 trabajadores se laboraron 52 días en total, por lo cual cobraron un total
+de $68 640. Por lo tanto,
+donde D representa el dinero ganado, y t, los días trabajados.
+68 640
+k
+D
+t
+Una vez conocida la constante de proporcionalidad, es posible obtener la cantidad
+que recibirá cada trabajador.
+Para el primer trabajador se tiene:
+D
+kt
+(1320)(24)
+$31 680
+Para el segundo trabajador:
+D
+kt
+(1320)(18)
+$23 760
+Para el tercer trabajador:
+D
+kt
+(1320)(10)
+$13 200
+Solución 2
+Sea:
+x  cantidad de dinero que debe recibir la persona que trabajó 24 días
+y  cantidad de dinero que debe recibir la persona que trabajó 18 días
+z  cantidad de dinero que debe recibir la persona que trabajó 10 días
+Por lo tanto,
+x  y  z  68 640
+(1)
+Como la cantidad de dinero que le toca a cada uno de los trabajadores es directamente proporcional a los días trabajados, es posible formar las siguientes ecuaciones:
+x
+k(24)
+(2)
+y
+k(18)
+(3)
+k(10)
+z
+(4)
+Variación proporcional

@@ -1,0 +1,84 @@
+&KFNQMP
+El 14 de abril del presente año, la empresa Productos Químicos Alfa vende diversos
+reactivos a un laboratorio por un valor total de $217 314. El dueño del laboratorio
+firma un pagaré con vencimiento el 14 de julio y tasa de interés del 26.3% anual.
+Si el 25 de mayo la empresa descuenta el pagaré en un banco, calcule la cantidad
+que recibe sabiendo que la tasa de descuento es del 29% anual y se lleva a cabo
+mediante,
+a) descuento racional y
+b) descuento bancario.
+4PMVDJÓO
+En primer lugar, se debe obtener el valor de vencimiento del pagaré, ya que el descuento se lleva a cabo sobre dicho valor.
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+217 314
+0.263
+(91)
+$231 761.16
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
++
+El siguiente diagrama muestra la ordenación de los datos en una gráfica, llamada
+MÎOFBEFUJFNQP o EJBHSBNBEFUJFNQP.
+Valor de
+vencimiento
+217 314
+231 761.16
+14 abril
+25 mayo
+14 julio
+VE
+VE es el valor efectivo o cantidad que recibe la empresa por el documento.
+a) Si el documento se descuenta mediante descuento racional, el valor efectivo es
+el valor presente del documento 50 días antes del vencimiento, como se vio en
+la sección 5.3. Esto es,
+=
+VE
+P
+231 761.16
+$222 787.76
+=
+=
+0.29
+(50)
++ ⎛
+⎞
+⎝⎜
+⎠⎟
+b) Si el documento se descuenta mediante descuento bancario, el valor efectivo
+se obtiene mediante la ecuación (5.6).
+⎠
+⎟⎟
+⎡
+⎤
+=
+VE
+231 761.16 1
+0.29
+(50)
+$222 426.34
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
+−
+El valor efectivo mediante descuento bancario es menor que el valor efectivo
+mediante descuento racional.
+■
+Matemáticas financieras

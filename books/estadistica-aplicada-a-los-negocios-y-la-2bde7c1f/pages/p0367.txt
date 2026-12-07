@@ -1,0 +1,54 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Ejemplo
+Jamestown Steel Company fabrica y arma escritorios y otros muebles para oficina en diferentes
+plantas en el oeste del estado de Nueva York. La
+producción semanal del escritorio modelo A325 en
+la planta de Fredonia tiene una distribución normal,
+con una media de 200 y una desviación estándar
+de 16. Hace poco, con motivo de la expansión del
+mercado, se introdujeron nuevos métodos de producción y se contrató a más empleados. El vicepresidente de fabricación pretende investigar si
+hubo algún cambio en la producción semanal del
+escritorio modelo A325. En otras palabras, ¿la cantidad media de escritorios que se produjeron en la planta de Fredonia es diferente de 200 escritorios semanales con un nivel de significancia de 0.01?
+OA6 Llevar a cabo una
+prueba de hipótesis de una
+media poblacional.
+En este ejemplo, tenemos dos datos importantes: 1) la población de la producción semanal
+sigue una distribución normal, y 2) la desviación estándar de esta distribución normal es de 16
+escritorios por semana. Por ello, es apropiado utilizar el estadístico z para resolver este problema. Aplique el procedimiento de prueba de hipótesis estadística para investigar si cambió el
+índice de producción de 200 escritorios semanales.
+Solución
+Paso 1: Se establecen las hipótesis nula y alternativa. La hipótesis nula es: “la media
+de la población es de 200”. La hipótesis alternativa es: “la media es diferente de
+200” o “la media no es de 200”. Estas dos hipótesis se expresan de la siguiente
+manera:
+H0:   200
+H1:   200
+Ésta es una prueba de dos colas, pues la hipótesis alternativa no indica dirección
+alguna. En otras palabras, no establece si la producción media es mayor o menor
+a 200. El vicepresidente sólo desea saber si la tasa de producción es distinta de
+200.
+Paso 2: Se selecciona el nivel de significancia. Como ya se indicó, se utiliza el nivel de
+significancia de 0.01. Éste es , la probabilidad de cometer un error tipo I, que es
+la probabilidad de rechazar una hipótesis nula verdadera.
+Paso 3: Se selecciona el estadístico de prueba. El estadístico de prueba de una mues-
+(10-1)
+Fórmula del estadístico de
+la prueba.
+tra grande es z. Este tema se estudió lo suficiente en el capítulo 7. La transformación de los datos de producción en unidades estándares (valores z) permite que
+se les utilice no sólo en este problema, sino en otros relacionados con la prueba
+de hipótesis. A continuación se repite la fórmula (10-1) para z y se identifican las
+diferentes letras.
+Media muestral
+Media de la población
+_
+– μ
+z = X
+σ n
+Ë
+Tamaño de la muestra
+Desviación estándar de la población
+Paso 4: Se formula la regla de decisión. La regla de decisión se formula al encontrar los
+valores críticos de z con ayuda del apéndice B.1. Como se trata de una prueba
+de dos colas, la mitad de 0.01, o 0.005, se localiza en cada cola. Por consiguiente, el área en la que no se rechaza H0, que se ubica entre las dos colas, es 0.99.
+El apéndice B.1 se basa en la mitad del área bajo la curva, o 0.5000. Entonces,
+0.5000 0.0050 es 0.4950, por lo que 0.4950 es el área entre 0 y el valor crítico.

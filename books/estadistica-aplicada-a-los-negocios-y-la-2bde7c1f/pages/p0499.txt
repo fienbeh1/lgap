@@ -1,0 +1,32 @@
+CAPÍTULO 13 Regresión lineal y correlación
+Ejemplo
+En el ejemplo de la página 470 se determinó que el coeficiente de relación entre la ganancia en
+la venta de un vehículo de Applewood Auto Group y la edad de la persona que compró dicho
+vehículo era de 0.262. Dado que el signo del coeficiente de correlación fue positivo, se concluyó que existía una relación directa entre ambas variables. Sin embargo, debido a que la cifra
+de correlación era baja —esto es, cercana a cero—, se concluyó que no había garantías en una
+campaña de publicidad dirigida a los compradores mayores, que generan una ganancia más
+grande. ¿Significa esto que se debe concluir que no existe relación entre las dos variables?
+Utilice un nivel de significancia de 0.05.
+Solución
+Para comenzar a responder a la última pregunta, se deben aclarar los temas de la muestra y la
+población. Asumamos que los datos recolectados de los 180 vehículos vendidos por
+Applewood Group es una muestra de la población de todos los vehículos que la empresa vendió durante muchos años. La letra griega  es el coeficiente de relación entre la población, y r
+es el coeficiente de relación entre la muestra.
+El siguiente paso es establecer las hipótesis nula y alternativa. Hay que probar la hipótesis nula de que el coeficiente de correlación es igual a cero. La hipótesis alternativa es que existe una correlación positiva entre ambas variables.
+H1:  7 0
+H0:   0
+(La correlación entre la población es cero.)
+(La correlación entre la población es positiva.)
+Ésta es una prueba de una cola, porque el interés es confirmar una asociación positiva
+entre las variables. El estadístico de prueba sigue la distribución t, con n  2 grados de libertad, así que los grados de libertad son 180  2  178. Sin embargo, la cifra de 178 grados de
+libertad no aparece en el apéndice B.2. El valor más cercano es 180, de modo que es el que
+se utilizará. La regla de decisión es rechazar la hipótesis nula si el valor calculado del estadístico de prueba es mayor a 1.653.
+t  r2n  2
+21  r 2  0.2622180  2
+21  0.2622
+ 3.622
+Se utiliza la fórmula (13-2) para encontrar el valor del estadístico de prueba.
+Comparando el valor del estadístico de prueba de 3.622 con el valor crítico de 1.653, se
+rechaza la hipótesis nula. Se concluye que el coeficiente de correlación de la muestra de 0.262
+es demasiado grande como para provenir de una población sin correlación. Para decirlo en
+otras palabras, existe una correlación positiva entre la ganancia y la edad de la población.

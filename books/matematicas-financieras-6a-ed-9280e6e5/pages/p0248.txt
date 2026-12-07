@@ -1,0 +1,99 @@
+Al resolver los ejemplos anteriores, el lector habrá notado que si la flecha va dirigida
+hacia la derecha (la cantidad se traslada en sentido positivo), se utiliza la fórmula del
+monto; si la flecha va dirigida hacia la izquierda (la cantidad se traslada en sentido
+negativo), se utiliza la fórmula del valor presente.
+Ejemplo 6.32
+Gabriela contrajo una deuda hace 5 meses por $13 500 al 28% de inte rés simple y con
+fecha de vencimiento dentro de 3 meses. Además, debe pagar otra deuda contraída
+hace un mes por $12 350 al 23% capitalizable cada mes y que vence dentro de 2 meses. Gabriela desea modificar las condiciones originales de sus deudas y llega con su
+acreedor al siguiente acuerdo: pagar $10 000 en este momento y, para saldar el resto
+de la deuda, hacer un pago final dentro de 6 meses. Si la tasa de interés para la reestructuración de la deuda se fija en el 26% capitalizable cada mes, determine el valor
+del pago final convenido.
+Solución
+Las ecuaciones de valor se deben plantear considerando los valores de vencimiento de
+las deudas originales; por lo tanto, como primer paso, es necesario obtener los montos
+de las deudas originales. Para la deuda de $13 500, el monto después de 8 meses es:
+⎠
+⎟⎟
+⎡
+⎤
+⎦
+⎥⎥⎥
+F
+13 500 1 +
+0.28
+(8) = $16 020
+⎞
+⎛
+⎣
+⎢⎢⎢
+⎝
+⎜⎜
+=
+Para la deuda de $12 350, el monto después de 3 meses es:
+⎠
+⎟⎟
+=
+F
+12 350 1
+0.23
+$13 073.82
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Una vez conocidos los montos o valores de vencimiento de las deudas originales, se
+elabora el diagrama de tiempo para la reestructuración de la deuda. Si la fecha focal
+se ubica en el mes seis, entonces
+Deuda original
+13 073.82
+16 020
+6 meses
+10 000
+x
+Deuda propuesta
+donde x es el valor del pago que se deberá realizar al cabo de 6 meses. La ecuación de
+valor es:
+⎠
+⎟⎟
++ x
+13 073.82 1
+0.26
+16 020 1
+0.26
+10 000 1
+0.26
++
+⎛
+⎠
+⎟⎟
++
++
+⎛
+⎞
+⎞
+⎠
+⎟⎟
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎝
+⎜⎜
+Por lo tanto,
++
+=
++ x
+14 244.24378
+17 084.02444
+11 372.48427
+x
+$19 955.78
+■
+Interés compuesto e inflación

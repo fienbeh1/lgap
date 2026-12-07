@@ -1,0 +1,85 @@
+Sección B: Casos corporativos: Nacionales y globales
+C406
+era de $4 700 millones. Las estaciones de trabajo tienen
+un margen de utilidad de 45%, en comparación con
+58% de las minicomputadoras.
+Antes de 1989, IBM era un pequeño jugador en
+este segmento. Después de subestimar el potencial de
+las computadoras personales y de lento desarrollo
+de minicomputadoras poderosas (no lanzó su serie
+AS/400 sino hasta 1988), los directivos de IBM una vez
+más fueron incapaces de ver el potencial de un mercado
+emergente. IBM tenía sólo 3.9% de la participación de
+mercado en 1987, en comparación con 29% de Sun
+Microsystems y 21% de Apollo, las dos empresas recién
+entrantes que fueron las innovadoras en el campo de las
+estaciones de trabajo. Una vez que se percataron de la
+importancia de este segmento de mercado, tanto IBM
+como DEC introdujeron estaciones de trabajo basadas
+en procesadores RISC, que aumentaban la rapidez de
+las máquinas al doble o triple al eliminar todas las instrucciones insigniicantes. IBM introdujo la estación de
+trabajo IBM RT PC en 1986, pero la máquina no tuvo
+éxito debido a su microprocesador de baja potencia.
+A pesar de sus problemas, lanzó la estación de trabajo
+RS/6000 en 1989, que captó 18% de la participación de
+mercado para inales de 1991.
+sus mainframe, minicomputadoras, estaciones de trabajo
+y computadoras personales para ofrecer a los clientes un
+paquete de cómputo del todo integrado. Sin embargo, no
+reconoció el mercado para aplicaciones de software y lenguaje operativo más general que se estaba desarrollando.
+Para 1981, 33% de los ingresos totales de la industria de la computación provenía del software y los servicios, una cifra que aumentó alrededor de 50% en 1993.
+Aunque el software y los servicios representaban 33%
+de los ingresos totales de IBM para 1990, 68% de los
+mismos provenía del soporte a los sistemas de cómputo mainframe IBM de los clientes, lo que representó
+una participación de mercado menor en área de computación. Por tanto, IBM vinculada al software que da
+soporte a las mainframes, no estaba en una fuerte posición para competir en el nuevo mercado de software y
+servicios.
+El que IBM no haya podido lograr el potencial que
+ofrecía el software, parece sorprendente, dado que había
+subcontratado el lenguaje operativo de su computadora
+personal a Microsoft y vio el éxito del sistema operativo
+MS-DOS. IBM estaba concentrada en las mainframe, y su
+creencia continua de que su hardware y software comerciales se convertirían en el estándar de la industria parecía
+haber sido la razón de su renuencia a ampliar y expandir sus operaciones de software. En 1980, cuando tuvo la
+oportunidad de controlar de manera indirecta el mercado
+del software al comprar una gran parte de las acciones de
+Microsoft a precio bajo, rehusó hacerlo.
+La competencia en el mercado de las estaciones de
+trabajo estaba en aumento como resultado del crecimiento del mercado. Para 1992, este segmento crecía
+27% anual, en comparación con 5% de la totalidad de
+la industria de la computación. A medida que el precio de las estaciones de trabajo disminuía, cada vez más
+pequeñas empresas, que no podían permitirse comprar
+una mainframe o una minicomputadora, adquirían
+estaciones de trabajo. El mercado de las estaciones de
+trabajo también era muy importante para los grandes
+fabricantes de computadoras, pues éstas podían usarse
+en red con las mainframe. Por tanto, controlar el mercado de las estaciones de trabajo protegía el mercado
+de mainframe de las empresas. Para inales de 1991, el
+valor del mercado de las estaciones de trabajo ascendía
+a $11 300 millones, e IBM enfrentaba la difícil competencia de DEC, Sun, Apollo y HP, todos vendedores de
+estaciones de trabajo RISC.
+De pronto, IBM se dio cuenta de que desarrollar software para nuevas aplicaciones sería un negocio difícil.
+Primero, se le diicultó reclutar programadores talentosos. No se sentían atraídos hacia la cultura corporativa
+conservadora y burocrática de IBM, en la que la toma de
+decisiones centralizada limitaba sus oportunidades para
+ser creativo y asumir riesgos. Segundo, los programadores talentosos de software se percataron de que podrían
+hacer más dinero si se independizaban; cualquier programador que pudiera desarrollar un nuevo sistema solía
+iniciar su propio negocio. Microsoft reconoció desde el
+principio este problema; en consecuencia, Bill Gates, presidente de Microsoft, da a sus programadores cuantiosas
+opciones de compra de acciones para alentarlos a aportar
+su máximo desempeño. Como resultado, muchos de ellos
+se han vuelto millonarios.
+Software y servicios
+En el mercado actual de la computación, desarrollar
+software mejor y más avanzado es crucial para vender
+más hardware o computadoras de todo tipo. Así que,
+tarde como siempre, IBM emprendió un programa para
+forjar alianzas con muchos fabricantes de software
+pequeños e independientes para desarrollar con rapidez
+el software para sus máquinas: mainframe, minicomputadoras, estaciones de trabajo y PC. Una de las metas de
+Diseñar software (las instrucciones que permiten a las
+computadoras desarrollar tareas) y ofrecer servicio al
+cliente, en especial asistencia en el diseño de programas
+para administrar sistemas y bases de datos especíicos de
+la empresa, han sido segmentos en rápida expansión dentro de la industria de la computación durante los pasados 20 años. IBM siempre ha notado la importancia de
+desarrollar software comercial que pueda vincular y unir

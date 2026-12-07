@@ -1,0 +1,44 @@
+Capítulo 3 Probabilidad
+muestral en C1, C2, ..., Cj se obtuvo primero (ocurrió primero) y posteriormente se asoció el evento A. Lo anterior puede expresarse así:
+P(A) 5 P(A/C1)P(C1) 1 P(A/C2)P(C2) 1 … 1 P(A/Cj)P(Cj )
+(3.3)
+La ecuación (3.3) permite calcular la Probabilidad total.
+Si el espacio muestral es dividido en cinco sucesos mutuamente excluyentes y posteriormente se
+asocia este un suceso A, se podrá calcular la probabilidad de A.
+EJEMPLO 11
+P(A) 5 P(A/B1) P(B1) 1 P(A/B2) P(B2) 1 P(A/B3) P(B3) 1 P(A/B4) P(B4) 1 P(A/B5) P(B5)
+Cierto tipo de tabletas son utilizadas para regalar en campañas de ventas de productos, a cambio
+de comprar una determinada cantidad de productos o un consumo mínimo en miles de pesos.
+Estas son manufacturadas en tres fábricas diferentes, la primera está en Sudamérica (SA), la segunda en África (A) y la tercera en Asia (E). La de Sudamérica produce el doble de tabletas que
+las de África y Asia; las dos últimas, producen el mismo número de tabletas. También se sabe
+que 1% de las Tabletas defectuosas (D) son producidas por la fábrica de Sudamérica y el otro 1%
+en África, mientras que 2% de las fabricadas en Asia son defectuosas. La compañía encargada de
+imprimir la publicidad en las tabletas selecciona una tableta al azar. ¿Cuál es la probabilidad de
+encontrar una Tableta defectuosa?
+EJEMPLO 12
+Sucesos
+D: Tabletas defectuosas.
+SA: Artículo de la fábrica en Sudamérica.
+A: Artículo de la fábrica en África.
+E: Artículo de la fábrica en Asia.
+El primer paso es establecer el espacio muestral, para lo que hay que auxiliarse de un diagrama
+de Venn. Por medio de él, se sabe que la fábrica de Sudamérica ocupa la mitad del dibujo, ya que
+produce el doble que las otras dos fábricas; la mitad restante del diagrama se divide en dos partes
+iguales ya que la fábrica de África y la de Europa producen la misma cantidad de tabletas.
+SA 5 1
+F
+Figura 3.3 Espacio muestral.
+A 5 1
+E 5 1
+Del espacio muestral se deduce que la probabilidad de seleccionar una tableta producida por
+una de las tres fábricas es como en el siguiente (cuadro 3.25):
+C
+Cuadro 3.25
+Fábrica
+Probabilidad
+Sudamérica
+P (SA) 5 1/2
+África
+P (A) 5 1/4
+Asia
+P (E ) 5 1/4

@@ -1,0 +1,67 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+25. Fred G. Hire es el gerente de recursos humanos en Crescent Tool and Die, Inc. Como parte de su
+reporte anual para el presidente, se requiere que presente un análisis de los empleados asalariados. Como hay más de 1 000 empleados y no tiene personal para reunir información sobre cada
+uno de ellos, decide seleccionar una muestra aleatoria de 30. Por cada empleado registra su salario mensual, los años de servicio en la compañía, en meses, el género (1  masculino, 0  femenino), y si ocupa un puesto técnico o administrativo. Los puestos técnicos se codifican 1, y los
+administrativos, 0.
+Empleado
+Salario
+Antigüedad en
+muestreado
+mensual
+la compañía
+Edad
+Género
+Puesto
+$1 769
+1 740
+1 941
+o
+o
+o
+o
+o
+o
+1 791
+2 001
+1 874
+a) Determine la ecuación de regresión; use el salario como variable dependiente y las otras cuatro variables como independientes.
+b) ¿Cuál es el valor de R2? Haga un comentario sobre este valor.
+c) Realice una prueba global de hipótesis para determinar si algunas de las variables independientes son diferentes de 0.
+d) Realice una prueba individual de hipótesis para determinar si se pueden omitir algunas variables independientes.
+e) Determine de nuevo la ecuación de regresión; use sólo las variables independientes que sean
+significativas. ¿Cuánto más gana al mes un hombre que una mujer? ¿Hay alguna diferencia si
+el empleado ocupa un puesto técnico o uno administrativo?
+26. Muchas regiones a lo largo de la costa de Carolina del Norte, de Carolina del Sur y Georgia experimentaron un rápido crecimiento poblacional durante los últimos 10 años. Se espera que el desarrollo continúe durante los próximos 10 años. Esto ha motivado a muchas de las cadenas importantes de abarrotes a construir nuevas tiendas en la región. La cadena Kelly’s Super Grocery
+Stores, Inc., no es la excepción, y su director de planeación desea estudiar si es conveniente agregar más tiendas en esta región. El director considera que hay dos factores principales que indican
+la cantidad monetaria que las familias gastan en abarrotes. El primero es su ingreso y el otro es el
+número de personas que las integran. El director reunió la siguiente información muestral.
+Familia
+Alimentos
+Ingreso
+Tamaño
+$5.04
+$ 73.98
+4.08
+54.90
+5.76
+94.14
+o
+o
+o
+o
+4.56
+38.16
+5.40
+43.74
+4.80
+48.42
+Los alimentos y el ingreso se reportan en miles de dólares por año, y la variable tamaño se refiere
+al número de personas en el hogar.
+a) Elabore una matriz de correlación. ¿Detecta algunos problemas con la multicolinealidad?
+b) Determine la ecuación de regresión. Haga un comentario sobre la ecuación de regresión.
+¿Cuánto dinero agrega un miembro familiar adicional a la cantidad que se gasta en alimentos?
+c) ¿Cuál es el valor de R2? ¿Se puede concluir que este valor es mayor que 0?
+d) ¿Consideraría eliminar algunas de las variables independientes?
+e) Trace los residuos en un histograma. ¿Hay algún problema con la suposición de normalidad?
+f) Trace los valores ajustados contra los valores de los residuos. ¿Revela esta gráfica problemas
+con la homoscedasticidad?

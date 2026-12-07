@@ -1,0 +1,119 @@
+Ejemplo 1
+Enrique debe actualmente $34 600 en su tarjeta de crédito. El banco aplica una tasa
+de interés del 2.5% mensual y Enrique realiza un pago mínimo del 12% del saldo total
+que se debe en la fecha de corte.
+a) Plantee una fórmula recursiva que muestre el saldo total no pagado al final del
+mes n. Utilice la fórmula para calcular el saldo al final de los tres primeros meses.
+b) A partir de la fórmula recursiva, obtenga una fórmula general que permita conocer el saldo al final del mes n. Utilice la fórmula para calcular el saldo al final de
+los tres primeros meses y compare con los resultados obtenidos en el inciso a).
+c) Si el saldo total de la deuda es igual o menor que $500, entonces el pago mínimo
+será igual a dicha cantidad y la deuda quedará, por lo tanto, liquidada. ¿En cuánto tiempo se liquidará la deuda, considerando que no se usa la tarjeta en nuevas
+compras y que la comisión anual se paga de forma inmediata en cuanto aparece
+en el estado de cuenta como aplicada?
+Solución
+a) Si Sn es el saldo total no pagado al final del n-ésimo mes, entonces la fórmula
+recursiva es:
+=
++
+−
+−
+−
+−
+S
+S
+I
+P
+n
+n
+n
+n
+1 , con S0 = 34 600
+en donde Sn–1 es el saldo del mes anterior, ln–1 es el interés generado por el saldo
+anterior y Pn–1 es el pago realizado el mes anterior. Como
+=
+−
+−
+I
+S
+0.025
+n
+n
+1 y
+=
+−
+−
+P
+S
+0.12
+n
+n
+Entonces,
+=
++
+−
+−
+−
+−
+S
+S
+S
+S
+0.025
+0.12
+n
+n
+n
+n
+1 , con
+S
+34 600
+Es decir,
+=
+−
+S
+S
+0.905
+n
+n 1 , con
+S
+34 600
+Si n = 0, entonces
+S
+34 600
+Si n = 1, entonces S
+S
+0.905
+$31 313
+Si n = 2, entonces S
+S
+0.905
+$28 338.27
+Si n = 3, entonces S
+S
+0.905
+$25 646.13
+b) La fórmula recursiva anterior muestra que se tiene una sucesión geométrica con
+r = 0.905. Por lo tanto, de acuerdo con la ecuación (4.4) (consulte el capítulo 4) y
+sabiendo que la sucesión comienza con el término
+S
+34 600
+, entonces
+n
+S
+34 600(0.905)
+n
+Si n = 0, entonces S
+34 600(0.905)
+$34 600
+Si n = 1, entonces S
+34 600(0.905)
+$31 313
+Si n = 2, entonces S
+34 600(0.905)
+$28 338.27
+Si n = 3, entonces S
+34 600(0.905)
+$25 646.13
+c) Se desea saber en cuánto tiempo se tendrá un saldo total de $500. Por lo tanto,
+34 600(0.905)n
+Matemáticas financieras

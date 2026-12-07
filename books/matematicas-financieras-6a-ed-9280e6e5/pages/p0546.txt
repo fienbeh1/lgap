@@ -1,0 +1,24 @@
+Formulario
+Capítulo 1 - Preliminares
+Definición de logaritmo: logb N = L si y sólo si b¹ = N
+Leyes de los logaritmos
+log N no existe como número real para toda N ≤ 0
+logb 1 = 0
+logb b = 1
+logb MN = logb M + logb N
+M
+l0gb
+= logb M − logb N
+N
+logb Mⁿ= n logb M
+Leyes del crecimiento y decrecimiento exponencial
+Q=Qoekt
+Q=Q₀e−kt
+Capítulo 2 – Porcentaje y sus aplicaciones
+N2
+cp =
+N1
+(1.1)
+(1.2)
+(1.3)
+(2.1)

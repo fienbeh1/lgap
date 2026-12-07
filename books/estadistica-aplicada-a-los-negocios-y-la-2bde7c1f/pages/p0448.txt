@@ -1,0 +1,94 @@
+12.5 La prueba ANOVA
+Cada uno de estos valores se eleva al cuadrado y después se suman las 22 observaciones.
+Los valores se muestran en la siguiente tabla.
+Northern
+WTA
+Pocono
+Branson
+Total
+45.5625
+10.24
+8.18
+7.5625
+104.04
+0.02
+5.0625
+1.44
+9.86
+52.5625
+23.04
+26.42
+96.04
+50.98
+23.62
+61.78
+Total
+110.7500
+234.80
+180.86
+594.41
+Estadística en acción
+©(X  Xc)2  594.41.
+Por lo tanto, el valor SSE es 594.41. Es decir,
+Por último, se determina SST, la suma de los cuadrados debida a los tratamientos, con la
+resta:
+SST  SS total  SSE
+(12-4)
+En este ejemplo:
+SST
+SS total
+SSE
+1 485.10
+594.41
+890.69
+Para determinar el valor calculado de F, consulte la tabla ANOVA. Los grados de libertad del
+numerador y del denominador son los mismos que en el paso 4 en la página 420, donde se
+determinó el valor crítico de F. El término media cuadrática es otra expresión de la estimación
+de la varianza. La media cuadrática de tratamientos es SST dividido entre sus grados de libertad. El resultado es la media cuadrática de tratamientos, y se escribe MST. Calcule el error
+medio cuadrático de una manera similar. Para ser precisos, divida SSE entre sus grados de
+libertad. Para completar el proceso y obtener F, divida MST entre MSE.
+Sustituya los valores particulares de F en una tabla ANOVA y calcule el valor de F, como
+se muestra a continuación.
+Fuente de variación
+Suma de cuadrados
+Grados de libertad
+Media cuadrática
+F
+¿Alguna vez ha estado
+esperando que se desocupe un teléfono público y la persona que
+lo usa pareciera hablar
+sin parar? Existe evidencia de que la gente
+habla más por un teléfono público cuando
+alguien está esperando
+que lo desocupe. En
+una encuesta reciente
+en un centro comercial,
+los investigadores midieron el tiempo que 56
+compradores pasaron
+hablando por teléfono:
+1) cuando estaban solos,
+2) cuando una persona
+estaba usando el teléfono de al lado y 3) cuando una persona estaba
+usando un teléfono de
+al lado y alguien esperaba su turno. El estudio,
+que aplicó la técnica
+ANOVA de una vía,
+demostró que el tiempo
+medio de uso del teléfono era significativamente menor cuando la
+persona estaba sola.
+Tratamientos
+890.69
+296.90
+8.99
+Error
+594.41
+33.02
+Total
+1 485.10
+El valor calculado de F es 8.99, mayor que el valor crítico de 5.09, por lo que la hipótesis
+nula se rechaza. La conclusión es que no todas las medias poblacionales son iguales. Las calificaciones medias de las cuatro aerolíneas no son iguales. Es probable que las calificaciones
+de los pasajeros se relacionen con una de ellas. En este punto sólo es posible concluir que hay
+una diferencia entre las medias del tratamiento. No se puede determinar cuáles ni cuántos grupos de tratamientos difieren.
+Como se hizo notar en el ejemplo previo, los cálculos son tediosos si la cantidad de observaciones en cada tratamiento es extensa. Hay muchos paquetes de software para generar
+estos resultados. A continuación se presenta la captura de pantalla de Excel en forma de una
+tabla ANOVA para el ejemplo anterior, con las calificaciones de aerolíneas y de pasajeros.

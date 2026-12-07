@@ -1,0 +1,45 @@
+18.2 Prueba de los signos
+18.1 Introducción
+En el capítulo 17 se introdujeron las pruebas de hipótesis de variables en escala nominal.
+Recuerde, del capítulo 1, que un nivel de medición nominal implica que los datos sólo se clasifican en categorías, y éstas no reconocen un orden particular. El propósito de estas pruebas
+es determinar si un conjunto de frecuencias observadas, fo, tiene una diferencia significativa
+con un conjunto correspondiente de frecuencias esperadas, fe. De igual forma, si le interesa la
+relación entre dos características, como la edad de un individuo o su preferencia musical,
+deberá ordenar los datos en una tabla de contingencia y utilizar ji cuadrada como el estadístico de prueba. En estos dos tipos de problemas no es necesario hacer suposiciones acerca
+de la forma de la población. Por ejemplo, no necesita suponer que la población de interés
+sigue la distribución normal, como lo hizo con las pruebas de hipótesis en los capítulos 10 a
+12.
+Este capítulo es una continuación de la prueba de hipótesis diseñada en especial para
+datos no paramétricos. Para realizar estas pruebas no necesita hacer ninguna suposición
+acerca de la distribución de la población. En ocasiones, se usa el término pruebas libres de
+distribución. Además, no requieren que las respuestas estén clasificadas u ordenadas, así que
+deben ser medidas con una escala ordinal, de intervalo o de razón. Un ejemplo de clasificación es el título de ejecutivo. Los ejecutivos corporativos se clasifican como asistente de la
+vicepresidencia, vicepresidente, vicepresidente senior y presidente. Un vicepresidente se clasifica más alto que su asistente, un vicepresidente senior se clasifica más alto que un vicepresidente, etcétera.
+OA1 Definir una prueba no
+paramétrica y saber cuándo
+se ha aplicado una.
+En este capítulo se consideran cinco pruebas sin distribución y coeficiente de correlación
+de los rangos de Spearman. Las pruebas son: de signo, de la mediana, de los rangos con
+signo de Wilcoxon, de la suma de los rangos de Wilcoxon y el análisis de la varianza por rangos de Kruskal-Wallis.
+18.2 Prueba de los signos
+La prueba de los signos se basa en el signo de una diferencia entre dos observaciones relacionadas. En general, se designa con un signo más () una diferencia positiva, y con un signo
+menos (), una negativa. Por ejemplo, una dietista quiere ver si disminuirá el nivel de colesterol de una persona si la dieta se complementa con cierto mineral. Ella selecciona una muestra
+de 20 obreros mayores de 40 años de edad y mide su nivel de colesterol. Después que los 20
+sujetos toman el mineral durante 6 semanas, vuelve a medir su nivel de colesterol; si disminuyó, se registra un signo “”. Si aumentó, se registra un signo “”. Si no hay cambio, se registra cero (y esa persona sale del estudio). En el caso de una prueba de los signos, no interesa
+la magnitud de la diferencia, sino sólo la dirección de ella.
+OA2 Realizar la prueba de
+los signos de muestras
+dependientes con las
+distribuciones binomial y
+normal estándar como
+estadísticos de prueba.
+La prueba de los signos tiene muchas aplicaciones. Una es para
+experimentos de “antes/después”. Para ilustrar este punto, suponga la
+evaluación de un programa nuevo de afinación de automóviles. Se registra el número de millas recorridas por galón de gasolina antes de la afinación y de nuevo después de ésta. Si la afinación no es eficaz, es decir,
+si no tuvo efecto en el desempeño, casi la mitad de los automóviles probados presentará una disminución de las millas por galón, y la otra
+mitad, un aumento. Se asigna “” a un aumento y “” a una disminución.
+Un experimento sobre la preferencia de un producto ilustra otro uso
+de la prueba del signo. Taster’s Choice vende dos clases de café en un
+frasco de 4 onzas: descafeinado y normal. Su departamento de investigación de mercado quiere determinar si los bebedores de café prefieren
+descafeinado o normal, y para saberlo les dan dos tazas de café sin ninguna marca y a cada uno se le pregunta cuál prefiere. La preferencia por
+café descafeinado se codifica “”, y la preferencia por el regular, “”.

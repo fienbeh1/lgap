@@ -1,0 +1,120 @@
+CAPÍTULO 16 Series de tiempo y proyección
+tantes aumentará 10%? Determine la ecuación de tendencia, proyecte el número de visitantes de
+2011 y ajuste estacionalmente la proyección. ¿Qué proyección elegiría?
+Año
+Trimestre
+Visitantes
+Año
+Trimestre
+Visitantes
+I
+I
+II
+II
+III
+III
+IV
+IV
+I
+I
+II
+II
+III
+III
+IV
+IV
+I
+I
+II
+II
+III
+III
+IV
+IV
+I
+II
+III
+IV
+34. Las inscripciones en la facultad de administración de Midwestern University por trimestre desde
+2006 son:
+Trimestre
+Año
+Invierno
+Primavera
+Verano
+Otoño
+2 033
+1 871
+2 318
+2 174
+2 069
+2 413
+2 370
+2 254
+2 704
+2 625
+2 478
+1 136
+3 001
+2 803
+2 668
+—
+—
+Con el método de la razón con promedio móvil:
+a) Determine los cuatro índices trimestrales.
+b) Interprete el patrón trimestral de las inscripciones. ¿Le sorprende la variación estacional?
+c) Calcule la ecuación de tendencia y proyecte las inscripciones para 2011 por trimestre.
+35. El Jamie Farr Kroger Classic es un torneo LPGA (golf profesional femenil) que se juega cada año
+en Toledo, Ohio. En la siguiente tabla aparece la bolsa total y el premio para el ganador durante
+los 22 años de 1988 a 2009. Desarrolle la ecuación de tendencia de las dos variables. ¿Qué variable aumenta más rápido? Proyecte la cantidad de la bolsa y del premio para la ganadora en 2011.
+Encuentre la razón del premio de la ganadora a la bolsa total. ¿Qué encontró? ¿Qué variable estima con más precisión: el tamaño de la bolsa o el premio de la ganadora?
+Año
+Bolsa
+Premio
+Año
+Bolsa
+Premio
+$275 000
+$ 41 250
+$ 800 000
+$120 000
+275 000
+41 250
+1 000 000
+150 000
+325 000
+48 750
+1 000 000
+150 000
+350 000
+52 500
+1 000 000
+150 000
+400 000
+60 000
+1 000 000
+150 000
+450 000
+67 500
+1 200 000
+180 000
+500 000
+75 000
+1 200 000
+180 000
+500 000
+75 000
+1 200 000
+180 000
+575 000
+86 250
+1 300 000
+195 000
+700 000
+105 000
+1 300 000
+195 000
+800 000
+120 000
+1 400 000
+210 000

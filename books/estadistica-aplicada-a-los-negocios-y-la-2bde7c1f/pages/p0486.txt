@@ -1,0 +1,46 @@
+Regresión lineal
+y correlación
+Goals
+When you have completed
+this chapter, you will be
+able to:
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+1 Organize data into a frequency distribution.
+OA1 Definir los términos
+variable dependiente e
+independiente.
+2 Portray a frequency distribution in a histogram, frequency
+polygon, and cumulative frequency polygon.
+3 Present data using such
+graphical techniques as line
+charts, bar charts, and pie
+charts.
+FPO
+OA2 Calcular, probar e
+interpretar la relación entre
+dos variables utilizando el
+coeficiente de correlación.
+OA3 Aplicar un análisis de
+regresión para estimar la
+relación lineal entre dos
+variables.
+OA4 Interpretar el análisis de
+regresión.
+OA5 Evaluar la significancia
+de la pendiente de la ecuación
+de regresión.
+OA6 Evaluar una ecuación de
+regresión para predecir la
+variable dependiente.
+En el ejercicio 61 se enumeran las películas con los mayores ingresos
+mundiales y su presupuesto mundial. Determine la correlación entre
+presupuesto mundial e ingresos mundiales. Comente la asociación
+entre las dos variables (vea ejercicio 61 y objetivo 2).
+OA7 Calcular e interpretar el
+coeficiente de determinación.
+OA8 Calcular e interpretar los
+intervalos de confianza y de
+predicción.

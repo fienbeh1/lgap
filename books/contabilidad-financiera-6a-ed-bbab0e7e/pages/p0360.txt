@@ -1,0 +1,58 @@
+Bajas de activos fi jos
+(continuación)
+Equipo de reparto
+470 000
+Menos: depreciación acumulada equipo de reparto
+(47 000)
+423 000
+Total de activos fi jos
+$3 730 300
+Total de activos
+$4 410 300
+Este método de presentación muestra el costo original de los activos fi jos y el importe total de la
+depreciación a la fecha. La diferencia entre el costo del activo fi jo y su depreciación acumulada representa el valor en libros del activo y no el valor de mercado.
+Reparaciones versus adaptaciones y mejoras
+El mantenimiento y la reparación normales de un activo fi jo se clasifi can como gastos
+generales del negocio , que se conocen como gastos de mantenimiento . Por mantenimiento normal se entiende conservar un activo en su forma de operar acostumbrada,
+sin que con ello se incremente su vida útil original. Engrasar una máquina a intervalos
+regulares, cambiarle un sello o limpiar los fi ltros se considera mantenimiento rutinario.
+Estos gastos se cargan a la cuenta de gastos de mantenimiento o reparación . Las reparaciones ordinarias no se capitalizan, ya que su objetivo es conservar el activo en condiciones normales
+de servicio, lo cual signifi ca que se consideraron implícitamente al estimar la vida útil del activo.
+Mantenimiento normal
+Conservar un activo en su forma de
+operar acostumbrada, sin que con ello
+se incremente su vida útil original.
+Las reparaciones mayores, las mejoras o adiciones a un activo fi jo que incrementan su vida útil,
+o aumentan su productividad o capacidad, o bien ambas cosas, se conocen como
+adaptaciones o mejoras , las cuales se cargan a la cuenta del activo. Por ejemplo,
+cambiar las viejas instalaciones eléctricas o de plomería de un edifi cio o el antiguo techo de un edifi cio por uno nuevo que durará más que el original son adaptaciones o mejoras. Se entiende que las adaptaciones o mejoras de activos fi jos
+son desembolsos que tienen el efecto de aumentar el valor de un activo existente, ya
+sea porque aumentan su capacidad de servicio, su efi ciencia, prolongan su vida útil
+o ayudan a reducir sus costos de operación futuros. La diferencia esencial entre una
+adición al activo fi jo y una adaptación o mejora es que la adición implica un aumento
+de cantidad, en tanto que la mejora solo aumenta la calidad del activo. Al proceso de
+añadir costos al valor histórico del activo se le conoce como capitalización de costos .
+Adaptaciones o mejoras de activos
+fijos
+Reparaciones mayores, mejoras o adiciones a un activo fijo que incrementan su
+vida útil, su productividad o capacidad,
+o bien ambas cosas.
+Se recomienda que el costo de las adaptaciones o mejoras se registre por separado
+del costo del activo. De esta forma, no solo se cuenta con mejor información sobre los
+costos incurridos, sino que también este costo puede estar sujeto a una tasa de depreciación diferente de la que se aplica al costo del activo original.
+Capitalización de costos
+Proceso de añadir costos al valor histórico del activo.
+Bajas de activos fi jos
+A los activos se les puede dar de baja al desecharlos, venderlos o entregarlos a cambio de otro activo. Al
+contabilizar la baja de un activo fi jo se deben eliminar en los libros tanto el activo como la depreciación
+acumulada.
+Sin importar cuál sea la forma de dar de baja un activo, solo existen tres situaciones:
+1. Se obtiene una ganancia.
+2. Se produce una pérdida.
+3. No se produce ganancia ni pérdida.
+Las fórmulas para determinar la ganancia o pérdida generadas por la cancelación de un activo fi jo
+son las siguientes:
+Costo – depreciación acumulada = valor en libros
+Valor de venta > valor en libros = ganancia
+Valor de venta < valor en libros = pérdida
+Valor de venta = valor en libros = ventas al costo

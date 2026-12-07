@@ -1,0 +1,61 @@
+Planifi cación del proyecto 123
+tiempo necesarios para realizar el trabajo. Además, los consultores contratados ya conocen la planta a detalle, por lo
+que el diagnóstico les permitirá darse cuenta de alguna particularidad adicional en la planta, pero no los sorprenderá.
+Por otro lado, el riesgo asociado con el proyecto es relativamente bajo, ya que el equipo de trabajo ha funcionado en
+diversas ocasiones de manera exitosa.
+En consecuencia, las etapas previstas para el proyecto son las siguientes: análisis situacional o diagnóstico; mejora
+de procesos de producción, que incluye el desarrollo de un sistema de indicadores; implantación de los procesos mejorados, y evaluación fi nal de los resultados esperados. Estas etapas se seguirán una a la otra de manera escalonada.
+Ya que la forma de trabajo es en cascada, habrá una planifi cación del proyecto en su conjunto, que se podrá detallar
+en todas sus etapas desde un inicio.
+3. Delimitación del proyecto
+Los subprocesos de producción a considerar son: extruder, laminación, grabado, fl exografía, globeo, bolseo y empaque.
+Podemos defi nir el siguiente alcance para cada etapa del proyecto:
+Etapa 1. Análisis situacional. Cubrirá los procesos siguientes:
+•
+•
+•
+Producción–inventarios de producto terminado
+Mantenimiento preventivo y correctivo
+Relación entre producción y compras y ventas
+Para el análisis situacional del proceso de producción se revisarán los ítems siguientes:
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+•
+Organigrama
+Descripción de puestos
+Productos y sus especifi caciones
+Estructura de materiales
+Especifi caciones de materias primas
+Operaciones unitarias
+Capacidad de los equipos, tiempos de ciclo
+Recursos: equipo, gente, herramientas
+Procesos de producción: fl ujos/ información, set ups
+Layout
+Indicadores:
+Productividad y calidad
+Utilización de equipos
+•
+•
+•
+•
+Programa de producción y control
+Procedimientos y formatos
+Mantenimientos preventivo y correctivo
+Programa de capacitación
+Etapa 2. Mejora de procesos. Se considerarán los siguientes:
+•
+•
+•
+Producción–inventarios de producto terminado
+Mantenimiento preventivo y correctivo
+Relación entre producción y compras y ventas

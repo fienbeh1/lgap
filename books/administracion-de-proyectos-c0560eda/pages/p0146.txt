@@ -1,0 +1,40 @@
+122 Administración de proyectos
+Matriz para registrar los productos entregables de cada etapa asociados con los requisitos.
+Análisis
+situacional
+Mejora de procesos
+Implantación de
+procesos mejorados
+Evaluación fi nal de
+de producción
+resultados
+F01
+F02
+F03
+….
+E01
+E02
+…
+(MARCAR CON UNA X CUANDO ALCANCE EL ESTATUS.)
+Aprobado (línea
+Evaluado y
+base)
+Analizado
+Mejorado
+Implantado
+cerrado
+F01
+F02
+F03
+….
+E01
+E02
+…
+1. Justifi cación del proyecto
+El proyecto responde a las necesidades siguientes:
+Plásticos decorativos no ha obtenido los resultados esperados luego de las fuertes inversiones en equipo en planta
+realizadas en los últimos meses. Necesita defi nir formalmente su proceso de producción y mejorar su desempeño, renovar el proceso de mantenimiento e integrar el área de producción con los procesos de compras y ventas, que trabajan
+de forma descoordinada.
+2. Metodología del proyecto
+Los métodos a aplicar son el de consultoría, que incluye las etapas de diagnóstico, planifi cación de medidas, aplicación y terminación, y el método de mejora de procesos. Ambos se desarrollarán de manera entrelazada.
+El ciclo de vida que consideramos adecuado para este caso es el de tipo cascada, ya que se cuenta con los recursos necesarios para emprender todos los procesos simultáneamente, así como con los conocimientos, experiencia y el

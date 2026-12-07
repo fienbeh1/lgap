@@ -1,0 +1,25 @@
+Ejercicios de la base de datos
+¿Es razonable concluir que la distribución actual concuerda con la distribución esperada? Utilice
+el nivel de significancia 0.05. Realice su propia prueba. Informe al maestro sus resultados.
+Ejercicios de la base de datos
+38. Consulte los datos de bienes raíces que proporcionan información sobre las casas vendidas en el
+área de Goodyear, Arizona, el año pasado.
+a) Seleccione la variable “precio de venta” y utilice el método gráfico para determinar si la suposición de que los precios siguen una distribución normal es razonable. Utilice un nivel de significancia de 0.05.
+b) Elabore una tabla de contingencia que muestre si una casa tiene alberca y si aparece el poblado de su ubicación. ¿Hay alguna asociación entre las variables “alberca” y “poblado”? Utilice
+el nivel de significancia 0.05.
+c) Elabore una tabla de contingencia que muestre si una casa tiene garaje y el poblado de su ubicación. ¿Hay alguna asociación entre las variables “garaje” y “poblado”? Utilice el nivel de significancia 0.05.
+39. Consulte los datos de Baseball 2009, con información sobre los 30 equipos de la Liga Mayor de
+Béisbol de Estados Unidos en la temporada 2009.
+a) Establezca una variable que divida los equipos en dos grupos: los que tuvieron una temporada ganadora y los que no. La temporada se compone de 162 juegos; por lo tanto, defina una
+temporada ganadora con 81 juegos o más. Luego, divida los equipos en dos grupos de salarios. Coloque los 15 equipos con los salarios mayores en un grupo y los otros 15 equipos con
+los salarios menores en el otro. Con un nivel de significancia de 0.05, ¿hay una relación entre los salarios y los juegos ganados?
+b) Utilice un programa de software estadístico para determinar si las variables “salario” y “asistencia” siguen una distribución normal. Utilice un nivel de significancia de 0.05.
+40. Consulte los datos de los autobuses del Distrito Escolar Buena.
+a) Encuentre el costo mediano de mantenimiento y la edad mediana de los autobuses. Organice
+los datos en una tabla de contingencia dos a dos, con los autobuses por encima y por debajo
+de la mediana de cada variable. Determine si la edad del autobús se relaciona con el costo de
+mantenimiento. Utilice un nivel de significancia de 0.05.
+b) ¿Existe una relación entre el costo de mantenimiento y el fabricante del autobús? Utilice el desglose del inciso a) de los autobuses por encima y por debajo del costo mediano de mantenimiento y los fabricantes de los autobuses para crear una tabla de contingencia, con un nivel de
+significancia de 0.05.
+c) Utilice un software estadístico y un nivel de significancia de 0.05 para determinar si es razonable suponer que las distribuciones de edad de los autobuses, el costo de mantenimiento y las
+millas recorridas el mes pasado siguen una distribución normal.

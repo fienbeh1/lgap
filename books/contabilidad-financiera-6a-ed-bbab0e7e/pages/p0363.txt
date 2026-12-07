@@ -1,0 +1,58 @@
+Capítulo 10 Inmuebles, planta y equipo
+El asiento de diario para registrar esta operación es:
+Fecha
+Detalle
+Debe
+Haber
+Marzo 26, 2021
+Bancos
+$375 000
+Depreciación acumulada máquina
+1 025 000
+Pérdida en venta de activos
+100 000
+Máquina
+$1 500 000
+Para registrar la venta de activo fi jo y reconocer la ganancia correspondiente.
+La cuenta pérdida en venta de activos se clasifi ca en la sección otros gastos y se presenta al fi nal
+del estado de resultados después de otros ingresos.
+Para mostrar la presentación en el estado de resultados de otros ingresos y otros gastos, de acuerdo
+con los ejemplos 2 y 3, suponga que la utilidad neta de operación de la Compañía de América Central,
+S. A., fue de $256 700, los gastos de fi nanciamiento fueron de $75 300 y los impuestos fueron de
+$70 500. El estado de resultados parcial se muestra a continuación:
+Compañía de América Central, S. A.
+Estado de resultados parcial para el año que termina el 31 de diciembre de 2014
+Utilidad de operación
+$256 700
+Costo fi nanciero
+(75 300)
+Utilidad antes de otros ingresos y gastos
+181 400
+Otros gastos:
+Pérdida en venta de activos
+(100 000)
+Otros ingresos:
+Ganancia en venta de activos
+25 000
+Utilidad antes de impuestos
+106 400
+Impuesto sobre la renta
+70 500
+Utilidad neta
+35 900
+Intercambio de activo fi jo
+Al adquirir un nuevo activo fi jo, por lo general se entrega el antiguo como pago parcial y a cambio se recibe un crédito para rebajar el costo del nuevo. Existen dos métodos para contabilizar estas operaciones:
+1. El método del reconocimiento de la utilidad o pérdida , que también se conoce como método del
+precio de lista .
+a ) Se produce una utilidad cuando la bonifi cación por la entrega es mayor que el valor en libros del
+activo entregado a cambio.
+b ) Hay pérdida cuando la bonifi cación es menor que el valor en libros del activo entregado a cambio.
+2. Método de no reconocimiento de la utilidad o pérdida . En este caso, cualquier diferencia entre la
+bonifi cación por la entrega y el valor en libros del activo se lleva al costo del nuevo activo.
+Por ejemplo, el equipo de transporte se adquirió a un costo de $200 000 más IVA y su depreciación
+es de $150 000. El valor en libros ascendía a $50 000 ($200 000 – $150 000).
+Ejemplo 4A
+El equipo de transporte antiguo se entregó como pago parcial de uno nuevo que tiene un precio de lista
+de $450 000. La compañía pagó al contado y recibió una bonifi cación de $100 000 por el equipo antiguo.
+Valor en cambio – valor en libros = ganancia obtenida
+$100 000 – $50 000 = $50 000

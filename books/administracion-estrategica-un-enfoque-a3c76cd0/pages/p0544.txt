@@ -1,0 +1,81 @@
+Sección A: Casos de negocios: Nacionales y globales
+C64
+jugador de nicho. Enfrentado a la elección de editar software para trabajar en los sistemas operativos MS-DOS/
+Windows y los microprocesadores Intel (ahora el estándar dominante encontrado en 90% de las computadoras
+personales) o el Mac OS y los procesadores Motorola,
+como es lógico, los desarrolladores optaron por el estándar dominante (la autoedición siguió siendo la excepción a esta regla). Al relexionar sobre esta lógica, Dan
+Eilers, entonces vicepresidente de planeación estratégica
+en Apple, supuestamente airmó que “La empresa estaba
+a punto de hacer historia”.10
+cesador Power PC de IBM, que esta última también utilizaría en sus ofertas. Un segundo fue el establecimiento
+de dos joint ventures: Taligent, para crear un nuevo sistema operativo, y Kaleida para desarrollar aplicaciones
+multimedia. Un tercero fue un proyecto para ayudar a
+que las máquinas IBM y Apple trabajaran mejor juntas.
+Aunque el plan de juego de Sculley ayudó a mejorar su estado de resultados, la utilidad neta se redujo
+en 1993 debido a una combinación de bajos márgenes
+brutos y continuos costos altos. En 1994, Sculley dejó
+Apple. Fue reemplazado por Michael Spindler, un ingeniero alemán que había ganado fama como director de
+Apple Europa.
+Sculley también pensaba que la empresa estaba en
+problemas. Apple parecía estar encajonada en su nicho.
+Tenía una alta estructura de costos, gastaba mucho más
+en investigación y desarrollo como porcentaje de ventas que sus rivales. (En 1990, Apple gastó 8% de las
+ventas en investigación y desarrollo, y Compaq cerca
+de 4%.) Su proveedor de microprocesadores, Motorola,
+carecía de la escala de Intel, lo cual se traducía en costos
+más altos para Apple. Además, la pequeña participación
+de mercado de Apple le diicultó recuperar los costos
+crecientes de desarrollar un nuevo sistema operativo,
+que para 1990 ascendían al menos a $500 millones.
+En 1994 Spindler inalmente dio el paso que por
+mucho tiempo se había estado debatiendo en la empresa:
+decidió licenciar el Mac-OS a unas cuantas empresas, lo
+que les permitió hacer clones de Mac. La licencia del
+Mac-OS tenía un valor de $40 por copia. Era demasiado
+tarde; la industria ya estaba esperando el lanzamiento
+del Windows 95 de Microsoft. Cuando esto sucedió,
+era evidente para todos que Apple estaba en serios problemas. Windows 95 suponía una gran mejora sobre el
+Windows 3.1, y vino a cerrar la brecha entre Windows
+y Mac. Aunque muchos analistas criticaron a Apple por
+no licenciar el Mac-OS en la década de los ochenta,
+cuando aún tenía una gran ventaja sobre Microsoft,
+irónicamente Bill Gates no estaba de acuerdo. En una
+entrevista de 1996 a Fortune, Gates advirtió:
+El plan de ataque de Sculley para abordar estos problemas suponía varios pasos.11 En primer lugar, se nombró él mismo como director de tecnología y CEO, una
+maniobra que sorprendió a muchos, dada la trayectoria
+de Sculley especializada en marketing. Segundo, comprometió a la empresa a producir una versión de bajo
+costo de la Macintosh que compitiera contra los clones
+de IBM. El resultado fue la Mac Classic, lanzada en octubre de 1990 y con un precio de $999. También redujo
+los precios para las Mac y Apple II 30%. La recompensa
+fue un incremento de 60% en volumen de ventas, pero
+márgenes brutos menores. Así que en tercer lugar disminuyó los costos. Redujo la planta laboral de Apple
+10%, redujo los salarios de los altos directivos (incluido
+el de él mismo) hasta 15%, y Apple subcontrató gran
+parte de su manufactura, por ejemplo, la PowerBook tan
+importante para Apple, se comenzó a fabricar en Japón).
+Cuarto, exhortó a la empresa a mantener su liderazgo
+tecnológico al lanzar productos exitosos cada 6 a 10
+meses. Los resultados incluyeron la primera Apple portátil, la notebook PowerBook, que se lanzó a inales de
+1991 y obtuvo críticas muy favorables, y la computadora manual Apple Newton, que fracasó. Quinto, Apple
+pactó una alianza con IBM, cuyos directivos se dieron
+cuenta de que habían perdido su liderazgo en el mercado
+a manos de empresas como Intel, Microsoft y Compaq.
+A medida que Apple ha ido decayendo, la crítica
+básica parece ser que la estrategia de Apple consistente en hacer una combinación única de hardware/software estaba destinada al fracaso. Yo no
+estoy de acuerdo. Al igual que todas las estrategias, éstas fallan si se ejecutan mal. Pero la estrategia puede funcionar, si Apple elige sus mercados
+y marca su innovación en la Macintosh.12
+Spindler respondió al Windows 95 al comprometer
+a Apple a desarrollar un sistema operativo de siguiente
+generación para la Macintosh, algo que hizo platear la
+posibilidad acerca de una alianza de Taligent e IBM. A
+inales de 1995, IBM y Apple se separaron, lo que puso
+in a Taligent, infructuosa después de inversiones por
+$500 millones.
+Para entonces, Spindler tenía otras cuestiones en mente.
+La última mitad de 1995 fue desastrosa para Apple. La
+empresa parecía incapaz de predecir la demanda de sus
+productos. Sobrestimó la demanda de sus computadoras
+de bajo costo Macintosh Performa y se tuvo que quedar
+con un exceso de inventario, pero al mismo tiempo subestimó la demanda de sus computadoras con tecnología de
+La alianza IBM tenía varios elementos. Uno de ellos
+fue la decisión de adoptar la arquitectura del micropro-

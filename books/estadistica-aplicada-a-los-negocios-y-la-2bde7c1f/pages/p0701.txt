@@ -1,0 +1,47 @@
+CAPÍTULO 17 Métodos no paramétricos: pruebas de bondad de ajuste
+A un nivel de significancia de 0.05, ¿es razonable concluir que el género es independiente de la
+posición de una persona con respecto al déficit?
+34. Un estudio acerca de la relación entre la edad y la cantidad de presión que siente el personal de
+ventas en su trabajo reveló la siguiente información de una muestra. Con un nivel de significancia
+de 0.01, ¿hay alguna relación entre la presión en el trabajo y la edad?
+Grado de presión en el trabajo
+Edad (años)
+Bajo
+Medio
+Alto
+Menores de 25
+25 a 40
+40 a 60
+60 y mayores
+35. El departamento de reclamaciones de la Wise Insurance Company cree que los conductores jóvenes tienen más accidentes, por lo cual se les deben cobrar primas mayores. Una muestra de 1 200
+asegurados por Wise reveló el siguiente análisis acerca de las reclamaciones en los últimos tres
+años y la edad del asegurado. ¿Es razonable concluir que hay una relación entre la edad del asegurado y si hizo una reclamación o no? Utilice el nivel de significancia 0.05.
+Grupo de edad
+Sin reclamación
+Reclamación
+16 a 25
+25 a 40
+40 a 55
+55 y mayores
+Total
+1 000
+36. A una muestra de empleados de una gran planta química se le pidió que indicara su preferencia
+por uno de tres planes de pensión. Los resultados aparecen en la siguiente tabla. ¿Parece haber
+una relación entre el plan de pensión seleccionado y la clasificación del trabajo de los empleados?
+Utilice el nivel de significancia 0.01.
+Plan de
+Clase de trabajo
+pensión
+Plan A
+Plan B
+Plan C
+Supervisor
+De oficina
+Obrero
+37. ¿Alguna vez compró una bolsa de chocolates M&M’s y se preguntó acerca de la distribución de
+los colores? Visite el sitio web www.baking.m-ms.com y en el mapa haga clic en United States,
+luego en About M&M´s, después en History of M&M’s Brand, Product Information, y Peanut, y
+encuentre el análisis del porcentaje de acuerdo con el fabricante, así como una historia breve del
+producto. ¿Sabía que al inicio todos los chocolates eran color marrón? En el caso de los M&M’s
+de cacahuate, 12% es color marrón, 15% amarillo, 12% rojo, 23% azul, 23% naranja y 15% verde.
+Una bolsa de 6 onzas comprada en la Book Store en Coastal Carolina University el 1 de noviembre de 2008 tenía 12 chocolates color azul, 14 marrón, 13 amarillo, 14 rojo, 7 naranja y 12 verde.

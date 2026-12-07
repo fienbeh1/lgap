@@ -1,0 +1,42 @@
+17.7 Análisis de tablas de contingencia
+17.7 Análisis de tablas de contingencia
+En el capítulo 4 se analizaron datos bivariados, y se estudió la relación entre dos variables. Se describió una tabla de contingencia,
+que resume de manera simultánea dos variables de interés de escala nominal; por ejemplo, una muestra de estudiantes inscritos en la
+School of Business por género (masculino o femenino) y especialidad (contabilidad, administración, finanzas, marketing o métodos
+cuantitativos). Esta clasificación tiene como base la escala nominal
+debido a que las clasificaciones no siguen un orden natural.
+En el capítulo 5 se estudiaron las tablas de contingencia. En
+la página 163 se ilustró la relación entre la lealtad a una compañía
+y la duración en el trabajo, y se exploró si era probable que los
+empleados con más antigüedad fuesen más leales a la compañía.
+El estadístico ji cuadrada sirve para probar de manera formal si
+hay una relación entre dos variables con escala nominal. En otras
+palabras, ¿es independiente una variable de la otra? Los siguientes son algunos ejemplos interesantes para probar si dos variables
+están relacionadas.
+• La Ford Motor Company opera una planta de ensamble en Dearborn, Michigan. La planta opera tres turnos por día, 5 días a la semana. El gerente de control de calidad quiere
+comparar el nivel de calidad en los tres turnos. Los vehículos se clasifican por sus niveles
+de calidad (aceptable, inaceptable) y por turnos (matutino, vespertino, nocturno). ¿Hay
+alguna diferencia en el nivel de calidad en los tres turnos? Es decir, ¿está relacionada la
+calidad del producto con el turno que lo fabricó? ¿O es independiente la calidad del producto del turno que lo fabricó?
+• Una muestra de 100 conductores detenidos por rebasar los límites de velocidad se clasificó por género y el uso del cinturón de seguridad. En esta muestra, ¿el uso del cinturón
+de seguridad se relaciona con el género?
+• ¿Un hombre liberado de una prisión federal tiene una adaptación diferente a la vida civil
+si regresa a su ciudad natal o si se va a vivir a otra parte? Las dos variables son: adaptación a la vida civil y lugar de residencia. Observe que las dos variables se miden en una
+escala nominal.
+OA6 Realizar la prueba de
+ji cuadrada de la independencia en una tabla de
+contingencia.
+Ejemplo
+La Federal Correction Agency investiga la última pregunta: ¿un hombre liberado de una prisión
+federal se adapta de manera diferente a la vida civil si regresa a su ciudad natal o si va a vivir
+a otra parte? En otras palabras, ¿hay una relación entre la adaptación a la vida civil y el lugar
+de residencia después de salir de prisión?
+Utilice el nivel de significancia 0.01.
+Solución
+Como antes, el primer paso en la prueba de hipótesis es formular las hipótesis nulas y alternativa.
+H0: No hay relación entre la adaptación a la vida civil y el lugar donde se radique el individuo después de salir de la prisión.
+H1: Hay relación entre la adaptación a la vida civil y el lugar donde se radique el individuo
+después de salir de prisión.
+Los psicólogos de la dependencia entrevistaron a 200 exprisioneros seleccionados de
+manera aleatoria. Mediante una serie de preguntas, los psicólogos clasificaron la adaptación
+de cada individuo a la vida civil como sobresaliente, buena, regular o insatisfactoria. Las clasificaciones de los 200 exprisioneros se ordenaron de la siguiente manera. Por ejemplo, Joseph

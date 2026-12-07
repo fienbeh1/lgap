@@ -1,0 +1,40 @@
+Como se observa, mover el punto decimal de un número un lugar hacia la izquierda es equivalente a dividir entre 10; mover el punto decimal dos lugares hacia
+la izquierda es equivalente a dividir entre 100, etc. Por lo tanto, siempre que se mueva
+el punto decimal n lugares hacia la izquierda, se debe compensar multiplicando el
+número resultante por 10n para que el número no se altere.
+Por ejemplo:
+340 000  340  103  34  104  3.4  105  0.34  106
+El procedimiento para transformar números menores que la unidad es semejante.
+Considere las siguientes igualdades:
+0.374  (3.74) (1/10)  3.74  101
+0.00784  0.0784 (1/10)  0.784 (1/10) (1/10)  7.84 (1/10) (1/10) (1/10)  7.84  103
+Como se observa, mover el punto decimal de un número un lugar hacia la derecha equivale a multiplicar por 10; mover el punto decimal dos lugares hacia la
+derecha equivale a multiplicar por 100, etc. Por lo tanto, siempre que se mueva el
+punto decimal n lugares hacia la derecha, se debe compensar dividiendo el número
+resultante entre 10n, o bien, lo que es lo mismo, multiplicar por 10n, para que el
+número no se altere.
+Por ejemplo:
+0.00044  0.044  102  4.4  104  440  106
+Aunque puede colocarse en cualquier posición, por definición el punto decimal se
+debe colocar de tal forma que se tenga un número mayor o igual a 1, pero menor que
+10. Por esta razón, la forma científica de los números 340 000 y 0.00044 es 3.4  105 y
+4.4  104, respectivamente.
+Ejemplo 1.14
+Escriba cada número en notación científica.
+a) 48 350 000
+b) 12 300
+c) 6.3
+d) 0.3361
+e) 0.000 008
+Solución
+a) 48 350 000  4.835  107
+El punto decimal se movió 7 lugares a la izquierda.
+b) 12 300  1.23  104
+El punto decimal se movió 4 lugares a la izquierda.
+c) 6.3  6.3  100
+El punto decimal no se movió.
+d) 0.3361  3.361  101
+El punto decimal se movió 1 lugar a la derecha.
+e) 0.000008  8  106
+El punto decimal se movió 6 lugares a la derecha. ■
+Matemáticas financieras

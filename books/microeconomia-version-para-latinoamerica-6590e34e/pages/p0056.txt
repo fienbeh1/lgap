@@ -1,0 +1,99 @@
+CAPÍTULO 1 ¿Qué es la economía?
+Discontinuidad en los ejes Dos de las gráficas que
+acabamos de ver, (a) y (c) de la figura A1.4, muestran
+discontinuidades en sus ejes, representadas por
+pequeños espacios. Las discontinuidades indican que
+hay saltos entre el origen, 0, y los primeros valores
+registrados.
+En la gráfica (a) de la figura A1.4, las
+discontinuidades se usan porque el valor más bajo de
+consumo supera los 20 mil dólares y el valor más bajo
+de ingreso supera los 20 mil dólares. Si no hubiera
+discontinuidades en los ejes, habría mucho espacio
+vacío, todos los puntos se amontonarían en la esquina
+superior derecha de la gráfica y no podríamos ver si
+existe una relación entre ambas variables. Al hacer un
+corte en los ejes podemos visualizar mejor la relación.
+Introducir discontinuidades en los ejes es como
+utilizar una lente de aumento que nos permite colocar la
+relación en el centro de la gráfica y agrandarla de tal
+forma que la llene por completo.
+Gráficas engañosas Las discontinuidades pueden
+utilizarse para resaltar una relación, pero también para
+engañar, es decir, para realizar una gráfica que mienta.
+La manera más común de hacer que una gráfica mienta
+consiste en utilizar discontinuidades en los ejes ya sea
+para alargar o comprimir una escala. Por ejemplo,
+suponga que en la gráfica (a) de la figura A1.4, el eje y,
+que mide el consumo, va de cero a 35 mil dólares, en
+tanto que el eje x permanece tal como se muestra. La
+gráfica daría entonces la impresión de que, a pesar de un
+enorme aumento del ingreso, el consumo apenas se
+habría modificado.
+Para evitar que se nos engañe es conveniente
+acostumbramos a revisar siempre con atención los
+valores y las leyendas en los ejes de las gráficas antes de
+comenzar a interpretarlas.
+Correlación y causalidad Los diagramas de dispersión
+que muestran una clara relación entre dos variables,
+como los de las gráficas (a) y (b) de la figura A1.4, nos
+indican que entre ambas variables existe una alta
+correlación. Cuando se presenta esta situación podemos
+predecir el valor de una variable a partir del valor de la
+otra. Sin embargo, la correlación no implica causalidad.
+En ocasiones, una correlación alta es una
+coincidencia, pero en otras surge de una relación causal.
+Por ejemplo, es probable que el aumento del ingreso
+cause un aumento del consumo (figura A1.4a) y que la
+baja en el precio de las computadoras ocasione que se
+vendan más computadoras (figura A1.4b).
+Hemos visto cómo se pueden emplear las gráficas
+en la economía para mostrar datos económicos y revelar
+relaciones entre variables. A continuación aprenderemos
+cómo utilizan los economistas las gráficas para construir
+y presentar modelos económicos.
+◆Uso de gráficas en los modelos
+económicos
+Las gráficas que se usan en economía no siempre se diseñan para mostrar datos reales. A menudo se emplean
+para ilustrar relaciones generales entre las variables de
+un modelo económico.
+Un modelo económico es una descripción simplificada y reducida de una economía o de un componente
+de la misma, como una empresa o una familia. Consiste
+en afirmaciones acerca del comportamiento económico
+que pueden expresarse como ecuaciones o curvas en una
+gráfica. Los economistas emplean modelos para explorar
+los efectos de diferentes políticas u otras influencias
+sobre la economía, en forma similar al uso de modelos
+climáticos y modelos de aviones en túneles de viento.
+En los modelos económicos pueden encontrarse
+diversos tipos de gráficas, pero hay algunos patrones que
+se repiten. Una vez que haya aprendido a reconocer
+estos patrones comprenderá al instante el significado de
+una gráfica. Aquí veremos diferentes tipos de curvas que
+se utilizan en los modelos económicos, así como ejemplos cotidianos de cada uno de ellos. Los patrones que
+deben buscarse en las gráficas son cuatro casos en los
+que
+■Las variables se mueven en la misma dirección.
+■Las variables se mueven en direcciones opuestas.
+■Las variables tienen un máximo o un mínimo.
+■Las variables que no están relacionadas.
+Echemos un vistazo a estos cuatro casos.
+Variables que se mueven en la misma
+dirección
+La figura A1.5 muestra gráficas de las relaciones entre
+dos variables que se mueven juntas hacia arriba y hacia
+abajo. La relación entre dos variables que se mueven en
+la misma dirección se denomina relación positiva o
+relación directa. Una línea con una pendiente ascendente
+indica una relación de este tipo.
+La figura A1.5 muestra tres tipos de relaciones, una
+que tiene una línea recta y dos que presentan líneas
+curvas. No obstante, todas las líneas de las tres gráficas
+reciben el nombre de curvas. Cualquier línea que
+aparece en una gráfica recibe el nombre de curva, sin
+importar si es recta o curva.
+Una relación indicada por una línea recta se
+conoce como relación lineal. La gráfica (a) de la figura
+A1.5 muestra una relación lineal entre el número
+de kilómetros recorridos en 5 horas y la velocidad.
+Por ejemplo, el punto A muestra que si nuestra

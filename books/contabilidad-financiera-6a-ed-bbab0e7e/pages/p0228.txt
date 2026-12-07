@@ -1,0 +1,110 @@
+Procedimiento de cierre contable
+(continuación)
+Inventario periódico
+Inventario perpetuo
+Cuenta
+Debe
+Haber
+Debe
+Haber
+Ventas
+250 000
+250 000
+Devoluciones sobre ventas
+1 920
+1 920
+Descuentos sobre ventas
+Compras
+63 200
+Fletes sobre compras
+1 750
+Descuentos sobre compras
+8 650
+Devoluciones sobre compras
+2 350
+Costo de ventas
+47 250
+Fletes sobre ventas
+1 280
+1 280
+Gasto por depreciación edifi cio
+2 450
+2 450
+Gasto por depreciación mobiliario y equipo
+1 320
+1 320
+Gasto por depreciación equipo transporte
+2 100
+2 100
+Gasto por sueldos
+18 000
+18 000
+Gasto por seguro
+1 000
+1 000
+Gasto por servicios públicos
+3 600
+3 600
+Gasto por intereses
+Total
+$1 456 970
+$1 456 970
+$1 445 970
+$1 445 970
+1. Cierre de las cuentas con saldo acreedor
+El primer paso para registrar el cierre contable es dejar en ceros aquellas cuentas de resultados con saldo
+acreedor.
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Ventas
+$250 000
+Ventas
+$250 000
+Descuento
+sobre compras
+8 650
+Pérdidas y
+$250 000
+ganancias
+Devoluciones
+sobre compras
+2 350
+Pérdidas y
+261 000
+ganancias
+Para cerrar las cuentas de resultados con saldo acreedor.
+2. Cierre de las cuentas con saldo deudor
+Posteriormente, hay que dejar con saldo en ceros todas las cuentas de resultados que tengan saldo deudor.
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Pérdidas y
+ganancias
+$97 870
+Pérdidas y
+ganancias
+$80 170
+Devoluciones
+$1 920
+Devoluciones
+$1 920
+sobre ventas
+sobre ventas
+Descuento
+Descuento
+sobre ventas
+sobre ventas
+Compras
+63 200
+Costo de ventas
+47 250
+(continúa)

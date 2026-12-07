@@ -1,0 +1,55 @@
+Planifi cación del proyecto 165
+4.3.4.2 Flujo de caja
+El fl ujo de caja o fl ujo de efectivo es un documento que nos permite dejar en claro cómo
+se moverán los recursos fi nancieros del proyecto, es decir, los ingresos y los egresos, durante su ejecución. Puede determinarse por semana, mes u otro periodo convencional.
+Errores u omisiones cometidos frecuentemente
+•
+Los fl ujos de caja han sido estimados
+de manera optimista, sin considerar los retrasos en los pagos y otros
+imponderables que pueden aparecer
+en el proyecto.
+No se consultó al cliente o a otros
+involucrados sobre sus políticas fi -
+nancieras, procedimientos y tiempos
+de pago.
+•
+Criterios de terminación
+•
+Ha sido aprobado por el cliente y
+el patrocinador, y verifi cado por un
+miembro del equipo de trabajo.
+Se dispone de un documento que
+especifi ca los fl ujos de efectivo del
+proyecto con cierta periodicidad.
+4.3.5 Herramientas de software
+PRODUCTO/
+TIPO DE
+LICENCIA
+Vistas que muestran los costos planeados con fechas de corte confi gurables y periodicidad. Las cuentas están organizadas en una estructura de
+descomposición.
+KPlato
+www.koffi ce.org/kplato
+Open Workbench
+www.openworkbench.org
+Permite registrar el costo presupuestado del trabajo programado (CPTP),
+a partir del cual se realiza el seguimiento y control del costo en fases
+posteriores del proyecto.
+De
+escritorio
+TaskJuggler
+www.taskjuggler.org
+Soporta análisis de costo-benefi cio; las tareas pueden tener costos
+iniciales y fi nales.
+GANTT Project
+www.ganttproject.biz/
+No administra costos.
+Maneja campos de costo, pero no los administra ni realiza cálculos
+automáticos adecuados de costos totales de paquetes de tareas o fases.
+dotProjec
+www.dotproject.net
+Project.net
+www.project.net
+Web
+No administran costos.
+ProjectPier
+www.projectpier.org

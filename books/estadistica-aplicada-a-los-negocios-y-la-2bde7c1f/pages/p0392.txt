@@ -1,0 +1,61 @@
+Ejercicios del capítulo
+querían ir a Europa de vacaciones. ¿Hubo un incremento significativo en el porcentaje de personas que quieren ir a Europa? Lleve a cabo la prueba con un nivel de significancia de 0.05.
+54. Una investigación en la industria del juego reveló que 10% de las máquinas tragamonedas en
+Estados Unidos deja de funcionar cada año. Short’s Game Arcade tiene 60 de estas máquinas y
+sólo 3 fallaron el año pasado. Utilice el procedimiento de cinco pasos de la prueba de hipótesis
+con un nivel de 0.05 para probar si estos datos contradicen el reporte de la investigación.
+a) Por qué es posible emplear z como el estadístico de prueba?
+b) Establezca las hipótesis nula y alternativa.
+c) Evalúe el estadístico de prueba y tome la decisión.
+d) ¿Cuál es el valor p y qué es lo que implica?
+55. Un planeador urbano afirma que, en todo el país, 20% de las familias que rentan condominios se
+muda en el lapso de un año. Una muestra de 200 familias que rentan condominios en Dallas
+Metroplex reveló que 56 se mudaron el año pasado. Con un nivel de significancia de 0.01 ¿sugieren estas evidencias que una proporción mayor de propietarios de condominios se mudaron en
+el área de Dallas? Determine el valor p.
+56. El costo de las bodas en Estados Unidos se disparó en los últimos años. Como resultado, muchas
+parejas optan por casarse en el Caribe. Un centro vacacional caribeño anunció en Bride Magazine
+que el costo de una boda caribeña era inferior a $10 000. En seguida aparece una lista del costo
+total en miles de dólares de una muestra de 8 bodas caribeñas.
+9.7
+9.4
+11.7
+9.0
+9.1
+10.5
+9.1
+9.8
+Con un nivel de significancia de 0.05 ¿Es razonable concluir que el costo medio de una boda es
+inferior a $10 000?
+57. De acuerdo con una encuesta realizada por ABC News, 40% de los estadounidenses no desayuna. Una muestra de 30 estudiantes universitarios reveló que 16 no lo habían hecho ese día. Utilice
+un nivel de significancia de 0.01 para verificar si los estudiantes universitarios son más propensos
+a no desayunar.
+58. Después de perder una temporada, hay un gran clamor para que se despida al director técnico.
+En una muestra aleatoria de 200 alumnos universitarios, 80 están de acuerdo en conservarlo.
+Utilice un nivel de significancia de 0.05 para probar si la proporción de alumnos que apoyan al
+director técnico es menor a 50%.
+59. En la década de los noventa, el índice de mortalidad por cáncer de pulmón era de 80 por cada
+100 000 personas. A la vuelta del siglo y el establecimiento de nuevos tratamientos y ajustes en la
+publicidad de salud pública, una muestra aleatoria de 10 000 personas exhibe sólo seis muertes
+debidas al cáncer de pulmón. A un nivel de 0.05, pruebe si los datos comprueban una reducción
+del índice de mortalidad de ese tipo de cáncer.
+60. La American Water Works Association reporta que el uso de agua per cápita en una casa familiar
+es de 69 galones por día. Legacy Rancho es un desarrollo residencial relativamente nuevo de cien
+viviendas. Los constructores instalaron artefactos para utilizarla de forma más eficiente, como
+sanitarios de bajo consumo, y posteriormente condujeron una encuesta de las residencias.
+Respondieron 36 hogares, y la media muestral del consumo de agua por día fue de 64 galones,
+con una desviación estándar de 8.8 galones diarios. A un nivel de significancia de 0.10, ¿se tiene
+suficiente evidencia para concluir que los residentes de Legacy Rancho usan menos agua en promedio?
+61. Una máquina expendedora de refresco de cola está programada para despachar 9.00 onzas de
+refresco por vaso, con una desviación estándar de 1.00 onza. El fabricante de la máquina desea
+establecer el límite de control de manera que para una muestra de 36, 5% de las medias de la
+muestra sea superior al límite de control superior, y 5% de las medias de las muestras, inferior al
+límite de control inferior.
+a) ¿En qué valor se debe programar el límite de control?
+b) ¿Cuál es la probabilidad de que si la media de la población cambia a 8.9, el cambio no se
+detecte?
+c) ¿Cuál es la probabilidad de que si la media de la población cambia a 9.3, el cambio no se
+detecte?
+62. Los propietarios del centro comercial Franklin Park desean estudiar los hábitos de compra de sus
+clientes. De acuerdo con estudios anteriores, los propietarios tienen la impresión de que un comprador común invierte 0.75 horas en el centro comercial, con una desviación estándar de 0.10
+horas. Hace poco, los propietarios del centro comercial incluyeron algunos restaurantes de especialidades diseñados para que los clientes pasen más tiempo en él. Se contrató a la empresa de
+consultoría Brunner and Swanson Marketing Enterprises para que evaluara los efectos de los res-

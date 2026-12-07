@@ -1,0 +1,57 @@
+6.5 Distribución de probabilidad binomial
+Como se hizo en esta ecuación, con frecuencia se emplea una barra  para dar a entender dado
+que. Así, en esta ecuación se trata de conocer la probabilidad de que x sea igual a 7 dado que
+el número de ensayos es de 12 y la probabilidad de un éxito es de 0.762.
+Para determinar la probabilidad de que los ocupantes de 7 o más de los vehículos utilicen
+su cinturón de seguridad, aplique la fórmula (6-3) de este capítulo, así como la regla especial
+de la adición del capítulo anterior [vea fórmula (5-2), p. 153].
+Como los eventos son mutuamente excluyentes (lo cual significa que una muestra de 12
+vehículos no puede tener un total de 7 ni, al mismo tiempo, un total de 8 vehículos en que
+los ocupantes utilizan cinturón de seguridad), se determina la probabilidad de que en 7 de
+ellos los ocupantes utilizan cinturón de seguridad; la probabilidad de que en 8 de los vehículos los ocupantes utilicen cinturones de seguridad y, así sucesivamente, la probabilidad de que
+en los 12 vehículos de la muestra los ocupantes están utilizando cinturón de seguridad. La probabilidad de cada uno de estos resultados se suma en seguida.
+P(x
+7 ƒ n
+12 y
+.762)
+P(x
+7)
+P(x
+8)
+P(x
+9)
+P(x
+10)
+P(x
+11)
+P(x
+12)
+.0902
+.1805
+.2569
+.2467
+.1436
+.0383
+.9562
+De esta manera, la probabilidad de seleccionar 12 automóviles y hallar que los ocupantes de 7
+o más vehículos utilizaban cinturón de seguridad es de 0.9562. Esta información se muestra en
+la siguiente hoja de cálculo de Excel. Existe una pequeña diferencia en la respuesta con software como consecuencia del redondeo. Los comandos de Excel son similares a los que se
+indican en la página 219, punto 2.
+Suma de
+probabilidades
+de 7 éxitos o más
+Autoevaluación 6-4
+Si n  4 y   0.60, determine la probabilidad de los siguientes eventos.
+a)
+x  2.
+b)
+x 2.
+c)
+x  2.
+Ejercicios
+19. En una distribución binomial, n  8 y   0.30. Determine las probabilidades de los siguientes
+eventos.
+a) x  2.
+b) x 2 (la probabilidad de que x sea igual o menor que 2).
+c) x 
+ 3 (la probabilidad de que x sea igual o mayor que 3).

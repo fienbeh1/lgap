@@ -1,0 +1,65 @@
+Resumen del capítulo
+Resumen del capítulo
+I. La prueba de los signos se basa en la diferencia de signos entre dos observaciones relacionadas.
+A. No es necesario hacer suposiciones acerca de la forma de las dos poblaciones.
+B. Se basa en muestras por pares o dependientes.
+C. En el caso de muestras pequeñas, encuentre el número de signos más () o menos () y consulte la distribución binomial para el valor crítico.
+D. En el caso de una muestra de 10 signos más utilice la distribución normal estándar y la siguiente fórmula.
+z
+(X
+.50)
+.50n
+.501n
+(18-2) (18-3)
+II. La prueba de la mediana se utiliza para probar una hipótesis acerca de la mediana de una población.
+A. Encuentre 
+ y 
+ de una distribución normal.
+B. Se utiliza la distribución z como el estadístico de prueba.
+C. El valor de z se calcula a partir de la siguiente fórmula, donde X es el número de observaciones
+arriba y debajo de la media.
+z  (X 
+ .50) 
+(18-1)
+III. La prueba de Wilcoxon de los rangos con signo es una prueba no paramétrica donde no se requiere la suposición de normalidad.
+A. Los datos deben estar al menos en una escala ordinal, y las muestras deben ser dependientes.
+B. Los pasos para realizar la prueba son:
+1. Clasifique las diferencias absolutas entre las observaciones relacionadas.
+2. Aplique el signo de las diferencias a los rangos.
+3. Sume los rangos negativos y los positivos.
+4. La menor de las dos sumas es el valor T calculado.
+5. Consulte el apéndice B.7 para el valor crítico y tome una decisión respecto de H0.
+IV. La prueba de Wilcoxon de la suma de rangos se usa para probar si dos muestras independientes
+provienen de poblaciones iguales.
+A. No se requiere de una suposición acerca de la forma de la población.
+B. Los datos deben estar al menos en escala ordinal.
+C. Cada muestra debe contener al menos ocho observaciones.
+D. Para determinar el valor del estadístico de prueba W, las observaciones de las muestras se clasifican de bajo a alto como si fueran de una sola población.
+E. Se determina la suma de los rangos de cada una de las dos muestras.
+F. W se utiliza para calcular z, donde W es la suma de los rangos de la primera población.
+A
+W  n1(n1  n2  1)
+z 
+(18-4)
+n1n2(n1  n2  1)
+G. La distribución normal estándar, del apéndice B.1, es el estadístico de prueba.
+V. El análisis de Kruskal-Wallis de la varianza por rangos se usa para probar si varias poblaciones son
+iguales.
+A. No se requieren suposiciones respecto de la forma de las poblaciones.
+B. Las muestras deben ser independientes y al menos de escala ordinal.
+C. Las observaciones de las muestras se clasifican de menor a mayor como si fueran un solo
+grupo.
+D. El estadístico de prueba sigue la distribución ji cuadrada, con la condición de que haya al menos
+5 observaciones en cada muestra.
+E. El valor del estadístico de prueba se calcula a partir de la siguiente fórmula:
+H 
+n(n  1) c (©R1)2
+ (©R2)2
+ . . .  (©Rk )2
+d  3(n  1)
+(18-5)
+n1
+n2
+nk
+VI. El coeficiente de correlación por rangos de Spearman es una medida de la asociación entre dos
+variables en escala ordinal.

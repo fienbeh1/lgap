@@ -1,0 +1,42 @@
+tasa de interés es del 23% compuesto cada mes, calcule el valor del pago
+mensual y el interés total que se paga por el financiamiento.
+16. Calcule el pago trimestral anticipado que se debe hacer para amortizar un
+adeudo de $12 230. La tasa de interés es del 29.25% anual y el adeudo se
+va a liquidar mediante 22 pagos trimestrales.
+17. El ingeniero Uribe deposita $1450 al inicio de cada mes en una cuenta de
+ahorro. Si la tasa de interés es del 9.36% anual capitalizable cada mes, ¿en
+cuánto tiempo logrará ahorrar $172 479.35?
+18. ¿Cuántos depósitos quincenales anticipados de $3500 cada uno deben hacerse a fin de tener un monto de $90 000? La tasa de interés es del 1.3%
+mensual capitalizable cada quincena. En caso de que el número de pagos
+no sea entero,
+a) ¿cuál será el depósito quincenal, si el resultado se redondea hacia arriba?,
+b) ¿cuál será el depósito quincenal, si el resultado se redondea hacia abajo? y
+c) ¿cuál será el valor del depósito complementario realizado una quincena
+después del último depósito completo?
+19. El señor Corona tiene actualmente 30 años de edad y es propietario de
+una empresa. Piensa jubilarse al reunir $50 000 000 mediante depósitos
+mensuales de $40 000. Si el dinero se invierte al 12% anual capitalizable
+cada mes e inicia los depósitos a partir de hoy, ¿a qué edad se jubilará?
+20. Una familia ha heredado medio millón de pesos. Si el dinero se invierte
+al 12.3% anual convertible cada quincena, ¿cuántos retiros quincenales
+de $5560.27 se pueden hacer? El primer retiro se efectúa en el momento de
+invertir el dinero.
+21. Con referencia al problema anterior, ¿cuántos retiros completos de $7000
+quincenales se pueden hacer y cuál sería el valor del último retiro?,
+¿cuántos de $2500 quincenales?
+22. El señor Villa piensa comprar una camioneta solicitando un préstamo
+personal a 3 años de plazo y una tasa de interés del 15% compuesto cada
+mes. Si el precio de contado de la camioneta es de $195 700, ¿cuántos pagos anticipados de $6700 deberán realizarse? ¿Cuánto interés se paga por
+el crédito?
+23. En Muebles Típicos se vende un juego completo de sala y comedor en $32 000
+al contado, o bien, mediante pagos mensuales anticipados de $2195. Si el
+interés es del 30% convertible cada mes, ¿cuántos pagos es necesario realizar? En caso de que el número de pagos no sea entero,
+a) ¿cuál será el pago mensual, si el resultado se redondea al entero más
+cercano? y
+b) ¿cuál será el valor del pago complementario?
+24. ¿A qué tasa de interés anual capitalizable cada semestre equivalen 6 depósitos semes trales anticipados de $16 670 a un valor presente de $70 000?
+¿Cuál es la tasa efectiva?
+25. Para pagar un artículo con valor de contado de $132 800 nos solicitaron
+25 pagos bimestrales de $8148 cada uno. Si el primer pago es de inmediato, obtenga la tasa de interés anual capitalizable cada bimestre y la tasa
+efectiva.
+Anualidades vencidas, anticipadas y diferidas

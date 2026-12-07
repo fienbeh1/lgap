@@ -1,0 +1,81 @@
+Glosario
+s  A
+X  407
+ 81.4,
+4-4
+a)
+mediana = 84
+923.2
+5  1  15.19
+sk  3(81.4  84.0)
+b)
+15.19
+ 0.51
+c)
+X  X
+s
+d
+c X  X
+X
+s
+0.5530
+0.1691
+1.0928
+1.3051
+1.4088
+2.7962
+0.6978
+0.3398
+0.1712
+0.0050
+1.3154
+Repaso de los capítulos 1-4
+sk 
+(4)(3) [1.3154]
+ 0.5481
+d) La distribución es de alguna forma negativamente sesgada.
+4-5
+a) Diagrama de dispersión
+b) 16
+c) $7 500
+d) Fuerte y directa
+Esta sección constituye un repaso de los conceptos y términos más importantes que estructuran los
+capítulos 1 a 4. El capítulo 1 se inició con una descripción del significado y objetivo de la estadística.
+En seguida se describieron los diferentes tipos de variables y los cuatro niveles de medición. El capítulo 2 se centró en la descripción de un conjunto de observaciones y la forma en la que se organizaban en una distribución de frecuencias y en la representación de la distribución de frecuencias como
+un histograma o un polígono de frecuencias. El capítulo 3 comenzó con la descripción de medidas de
+ubicación, como la media, la media ponderada, la mediana, la media geométrica y la moda. Este capítulo también incluyó las medidas de dispersión o propagación. En esta sección se estudiaron el rango,
+la desviación media, la varianza y la desviación estándar. El capítulo 4 incluyó diversas técnicas de graficación, como los diagramas de puntos, los diagramas de caja y los diagramas de dispersión. También
+el coeficiente de sesgo, que indica la falta de simetría que puede existir en un conjunto de datos.
+A lo largo de esta sección se destacó la importancia del software estadístico, como Excel y
+Minitab. En estos capítulos muchas capturas de pantalla demostraron la rapidez y eficacia con la que
+se puede organizar un conjunto de datos en una distribución de frecuencias; mostraron, asimismo, el
+cálculo de diversas medidas de ubicación o de variación y la información que se presenta de forma gráfica.
+Glosario
+Capítulo 1
+Estadística
+Ciencia encargada de recolectar, organizar, analizar e interpretar datos numéricos con el fin de que se tomen
+decisiones más efectivas.
+Estadística descriptiva
+Técnicas que se emplean para describir las características importantes de un conjunto de datos. Éstos
+pueden incluir la organización de los valores en una distribución
+de frecuencias y el cálculo debería ser de ubicación, de dispersión y sesgos.
+Estadística inferencial, también denominada inferencia estadística
+Esta faceta de la estadística se relaciona con el cálculo
+de un parámetro basado en la estadística de una muestra. Por
+ejemplo, si 2 calculadoras de mano de una muestra de 10 calculadoras son defectuosas, podemos inferir que 20% de la producción es defectuosa.
+Medida de intervalo
+Si una observación es mayor que otra por
+una cierta cantidad, y el punto cero es arbitario, la medición
+corresponde a una escala de intervalo. Por ejemplo, la diferencia
+entre las temperaturas de 70 y 80 grados es de 10 grados.
+Asimismo, una temperatura de 90 grados es 10 grados más alta
+que una temperatura de 80 grados, y así sucesivamente.
+Medida de razón
+Si las distancias entre números son de cierto tamaño constante conocido y existe un punto cero real, además de que la razón entre dos valores es significativa, la medida
+es de escala de razón. Por ejemplo, la distancia entre $200 y
+$300 es $100, y en el caso del dinero, existe un punto cero real.
+Si se tienen cero dólares, no hay dinero (no se tiene nada).
+Asimismo, la razón entre $200 y $300 es significativa.
+Medida nominal
+Nivel de medición más bajo. Si los datos se
+clasifican en categorías y el orden de dichas categorías no es

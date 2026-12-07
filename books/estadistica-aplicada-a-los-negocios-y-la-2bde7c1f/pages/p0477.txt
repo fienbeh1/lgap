@@ -1,0 +1,52 @@
+CAPÍTULO 12 Análisis de la varianza
+b) A un nivel de significancia de 0.02, ¿hay alguna diferencia entre la variabilidad de los precios
+de venta de las casas con cochera en comparación con las que no tienen?
+c) A un nivel de significancia de 0.05, ¿hay alguna diferencia entre los precios de venta medios de
+las casas de los cinco municipios?
+50. Consulte los datos de Baseball 2009, donde se reporta información sobre los 30 equipos de la Liga
+Mayor de Béisbol durante la temporada 2009.
+a) A un nivel de significancia de 0.10, ¿hay alguna diferencia entre la variación de los salarios de
+los equipos entre los equipos de la liga Nacional y la Americana?
+b) Establezca una variable que clasifique la asistencia total a los juegos del equipo en tres grupos:
+menos de 2.0 (millones), de 2.0 a 3.0, y de 3.0 o más. Con un nivel de significancia de 0.05,
+¿hay alguna diferencia entre los números medios de juegos ganados en los tres grupos? Utilice
+el nivel de significancia 0.01.
+c) Con la misma variable de asistencia que estableció en el inciso b), ¿hay alguna diferencia entre
+los promedios de bateo medios del equipo? Utilice el nivel de significancia de 0.01.
+d) Con la misma variable de asistencia que estableció en el inciso b), ¿hay alguna diferencia entre
+los salarios medios de los tres grupos? Utilice el nivel de significancia de 0.01.
+51. Consulte los datos de los autobuses escolares del Distrito Escolar Buena.
+a) Realice una prueba de hipótesis para averiguar si los costos medios de mantenimiento de cada
+autobús son iguales. Utilice el nivel de significancia de 0.01.
+b) Realice una prueba de hipótesis para determinar si los números medios de millas que recorrió
+cada autobús son iguales. Utilice el nivel de significancia de 0.05.
+c) Desarrolle un intervalo de confianza de 95% de la disparidad en el costo promedio de mantenimiento entre los autobuses fabricados por Bluebird y Thompson.
+Comandos de software
+1. Los comandos en Excel de la prueba de varianzas de la
+página 415 son:
+a)
+Escriba los datos de la carretera U.S. 25 en la columna
+A y los de la I-75 en la columna B. Ponga nombre a
+ambas columnas.
+b)
+Seleccione la pestaña de Data en la barra de herramientas. En el extremo derecho, seleccione Data Analysis,
+seleccione F-Test: Two-Sample for Variances y haga
+clic en OK.
+c)
+El rango de la primera variable es A1:A8, y B1:B9 el de
+la segunda. Haga clic en Labels, escriba 0.05 para
+Alpha, seleccione D1 para Output Range y haga clic en
+OK.
+2. Los comandos en Excel de la prueba ANOVA de una vía de
+la página 424 son:
+a)
+Escriba los datos en cuatro columnas identificadas:
+Northern, TWA, Pocono y Branson.
+b)
+Seleccione la pestaña Data en la barra de herramientas.
+En el extremo derecho, seleccione Data Analysis. Seleccione ANOVA: Single Factor y haga clic en OK.
+c)
+En el cuadro de diálogo siguiente establezca el rango de
+entrada A1:D8, haga clic en Grouped by Columns, seleccione Labels in first row, el cuadro de texto Alpha es
+0.05, y finalmente seleccione Output Range como F1 y
+haga clic en OK.

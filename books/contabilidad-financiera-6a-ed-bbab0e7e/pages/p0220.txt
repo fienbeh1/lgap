@@ -1,0 +1,62 @@
+Gastos adicionales que forman parte del producto
+El asiento se muestra a continuación:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 20, 2014
+Enero 20, 2014
+Proveedores
+$60 000
+Proveedores
+$60 000
+Bancos
+$58 800
+Bancos
+$58 800
+Descuento sobre compras
+1 200
+Inventarios
+1 200
+Para registrar el pago a proveedores, aprovechando el descuento por pronto pago.
+Si Vidrioclaro, S.A., hubiera pagado su adeudo hasta el 31 de enero de 2014, no tendría derecho al
+descuento por pronto pago y, en ambos sistemas de registro, el asiento sería el mismo. A continuación
+se presenta el análisis de este supuesto:
+Análisis de la información
+Pasivo: la cuenta proveedores disminuye mediante un cargo.
+Activo: la cuenta bancos disminuye por el pago de la cuenta que se tenía pendiente.
+Registro en el diario general
+El asiento para registrar la cancelación de su deuda sería:
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Enero 31, 2014
+Enero 31, 2014
+Proveedores
+$60 000
+Proveedores
+$60 000
+Bancos
+$60 000
+Bancos
+$60 000
+Para registrar el pago a proveedores.
+Gastos adicionales que forman parte
+del producto
+En el momento de realizar una compra de artículos para venderlos, se incurre en gastos que deben
+contabilizarse para que posteriormente formen parte del costo del producto. Los gastos adicionales más
+comunes son:
+a) Fletes.
+b) Seguros.
+c) Impuestos de importación.
+a) Fletes
+Al adquirir el producto siempre existe un costo de embarque, el cual debe ser pagado por el comprador
+o el vendedor según lo hayan acordado antes de la compra. Estos convenios de embarque aparecen en la
+factura como condiciones de embarque o condiciones de envío, en la forma siguiente:
+• Libre a bordo (LAB) punto de embarque: el comprador debe pagar todos los costos de envío.
+• Libre a bordo (LAB) punto de destino: el vendedor debe pagar todos los costos de envío.
+Los cargos por fl etes que paga el comprador son un costo adicional de la mercancía comprada, que
+se carga a una cuenta llamada fl etes sobre compras si se utiliza el sistema periódico ; si se emplea el

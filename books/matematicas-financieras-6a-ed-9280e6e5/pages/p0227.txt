@@ -1,0 +1,35 @@
+Tasa anual (%)
+Tasa mensual (%)
+9.0
+0.7500
+9.5
+0.7917
+10.0
+0.8333
+10.5
+0.8750
+11.0
+0.9167
+11.5
+0.9583
+El problema se resuelve utilizando la función VF.PLAN. Véase la figura 6.17.
+Figura 6.17
+En el cuadro Principal se escribe el capital, y en el cuadro Programación se escribe una matriz con las tasas de interés mensuales en forma decimal, es decir, sin el
+porcentaje, de la siguiente forma:
+{0.0075; 0.007917; 0.008333; 0.00875; 0.009167; 0.009583}
+El resultado se muestra en la parte inferior de los cuadros de datos: $19 679.04549.
+Véase la figura 6.18.
+Para
+saber
+más
+P
+s
+m
+Visite http://www.
+investopedia.com/
+university/excelfinance/ donde
+encontrará una guía
+de Excel para finanzas.
+Figura 6.18
+Matemáticas financieras
+Matemáticas financieras

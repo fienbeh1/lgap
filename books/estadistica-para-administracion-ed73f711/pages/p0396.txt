@@ -1,0 +1,173 @@
+Capítulo 9 Análisis de correlación y regresión lineal simple
+Medidas de variación en la regresión6
+1. La suma total de cuadrados o variación total es igual a la suma de cuadrados de la regresión
+más el error de la suma de cuadrados:
+SST 5 SSR 1 SSE
+(9.7)
+2. La suma total de cuadrados (SST) es igual a la suma del cuadrado de las diferencias entre cada
+valor de Y observado y Y , el valor promedio de Y:
+⎞
+⎛
+n
+∑
+(
+)
+y
+⎠⎟
+SST
+⎝⎜
+n
+i
+i
+n
+Y
+Y
+y
+∑
+∑
+(9.8)
+n
+i
+i
+i
+i
+3. La suma de cuadrados de la regresión (SSR), o variación explicada, es igual a la suma del
+cuadrado de las diferencias entre el valor de predicción de Y ( Y ) y Y observado, el valor promedio de Y:
+⎛
+⎞
+n
+∑
+(
+)
+Y
+⎠⎟
+SSR
+ˆ
+⎝⎜
+n
+i
+i
+n
+n
+Y
+Y
+a
+Y
+b
+XY
+∑
+∑
+∑
+(9.9)
+i
+i
+i
+i
+n
+i
+i
+i
+4. Error de la suma de cuadrados o variación no explicada (SSE) es igual a la suma del cuadrado
+de las diferencias entre el valor observado de Y y el valor de predicción de Y ( Y ):
+n
+n
+n
+n
+i
+∑
+∑
+∑
+∑
+(
+)
+SSE
+ˆ
+(9.10)
+Y
+Y
+Y
+a
+Y
+b
+XY
+i
+i
+i
+i
+i
+i
+i
+i
+i
+Como ejemplo, se calculan las medidas de variación utilizando el cuadro 9.15 del problema de
+antigüedad de las patrullas y los gastos anuales de reparación, en Los Cabos, Baja California Sur.
+C
+Cuadro 9.15 Cálculo de la medidas de variación, en donde y 5 7745.25
+Gastos
+(Y )
+10 569
+8 500
+9 760
+7 458
+9 206
+6 967
+5 449
+4 053
+Antigüedad
+(X )
+SSR 5 Suma
+SSE 5 Suma
+SST 5 Suma
+Y 5 1453.25 1
+1573X
+Error (Y 2 Y )
+(Yi 2 Ymedia )
+(Y 2 Ymedia )
+(Y 2 Y )
+1 0 891.25
+2322.25
+7 973 564.06
+9 897 316
+103 845.06
+9 318.25
+2818.25
+569 647.56
+2 474 329
+669 533.06
+9 318.25
+441.75
+4 059 217.56
+2 474 329
+195 143.06
+7 745.25
+2287.25
+82 512.56
+82 512.56
+7745.25
+1,460.75
+2 133 790.56
+2 133 790.56
+6 172.25
+794.75
+605 673.06
+2 474 329
+631 627.56
+6 172.25
+2723.25
+5 272 764.06
+2 474 329
+523 090.56
+4 599.25
+2546.25
+13 632 710.06
+9 897 316
+298 389.06
+SUMA 5
+0.00
+34 329 879.50
+29 691 948
+4 637 931.50
+Para realizar el cálculo de las medidas de variación (suma de cuadrados de un grupo de desviaciones), al emplear el
+método de mínimos se utiliza el cuadro 9.16.
+6 Una deducción formal de estas medidas se puede revisar en Wheelwright S. C. y Makridakis S. [1980], Forecasting Methods
+for Management, 3a ed., Wiley-Interscience, USA, pp. 19-29.

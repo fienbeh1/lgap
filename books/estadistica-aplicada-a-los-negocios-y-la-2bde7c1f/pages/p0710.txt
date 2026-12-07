@@ -1,0 +1,65 @@
+18.2 Prueba de los signos
+Debe hacerse notar otra vez que si la hipótesis nula no ofrece una dirección, por ejemplo, H0:
+  0.50 y H1:  ≠ 0.50, la prueba de hipótesis es
+de dos colas. En esos casos hay dos regiones de
+rechazo, una en la cola inferior y la otra en la cola
+superior. Si  0.10 y la prueba es de dos colas,
+el área en cada cola es 0.05 (	/2  0.10/2  0.05).
+La autoevaluación 18-1 ilustra lo anterior.
+Autoevaluación 18-1
+Recuerde el ejemplo de Taster’s Choice descrito en la página 681, de una prueba entre consumidores para determinar su preferencia por el café descafeinado en comparación con el normal. Las
+hipótesis nula y alternativa son:
+H1:  
+ .50
+H0:   .50 n  12
+a)
+¿Se trata de una hipótesis de prueba de una o dos colas?
+b)
+Ilustre la regla de decisión en una gráfica.
+c)
+Al designar la preferencia del consumidor por café descafeinado como “” y por café normal
+como “”, se determinó que dos consumidores prefirieron café descafeinado. ¿Cuál es su decisión? Explique su respuesta.
+Ejercicios
+1.
+Se da la siguiente situación de prueba de hipótesis: H0:   0.50 y H1:   0.50. El nivel de significancia es 0.10, y el tamaño de la muestra es 12.
+a) ¿Cuál es su regla de decisión?
+b) Hubo nueve éxitos. ¿Cuál es su decisión respecto de la hipótesis nula? Explique su respuesta.
+2.
+Se da la siguiente situación de prueba de hipótesis: H0:   0.50 y H1:  ≠ 0.50. El nivel de significancia es 0.05, y el tamaño de la muestra es 9.
+a) ¿Cuál es su regla de decisión?
+b) Hubo cinco éxitos. ¿Cuál es su decisión respecto de la hipótesis nula?
+3.
+Calorie Watchers tiene desayunos, comidas y cenas bajas en calorías. Si usted se une al club, recibe dos alimentos empacados al día. Calorie Watchers afirma que usted puede comer todo lo que
+quiera en su tercera comida y aun así perderá al menos cinco libras el primer mes. Los miembros
+del club se pesan antes de comenzar el programa y de nuevo al cabo del primer mes. Las experiencias de una muestra aleatoria de 11 miembros son:
+Nombre
+Cambio de peso
+Nombre
+Cambio de peso
+Foster
+Bajó
+Hercher
+Bajó
+Taoka
+Bajó
+Camder
+Bajó
+Lange
+Subió
+Hinckle
+Bajó
+Rousos
+Bajó
+Hinkley
+Bajó
+Stephens
+Sin cambio
+Justin
+Bajó
+Cantrell
+Bajó
+Lo que interesa saber es si los miembros perdieron peso como resultado del programa de Calorie
+Watchers.
+a) Formule H0 y H1.
+b) Con un nivel de significancia de 0.05, ¿cuál es su regla de decisión?
+c) ¿Cuál es su conclusión respecto del programa de Calorie Watchers?

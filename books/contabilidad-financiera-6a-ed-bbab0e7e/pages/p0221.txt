@@ -1,0 +1,49 @@
+Capítulo 6 Ciclo contable de empresas comerciales
+sistema perpetuo , se carga a la cuenta inventarios . La cuenta fl etes sobre compras , por lo general, tiene
+un saldo deudor.
+Los pagos del embarque que realiza el vendedor se cargan a una cuenta llamada fl etes sobre ventas
+para el caso de ambos sistemas (periódico y perpetuo), la cual representa un gasto de venta del producto
+y se clasifi ca como tal dentro del estado de resultados en la sección de gastos generales.
+En seguida se muestran los asientos de diario relacionados con los gastos de embarque, que forman
+parte del costo del producto o mercancía comprada.
+LAB punto de embarque
+Suponiendo que la compra de mercancía de Vidrioclaro, S.A., haya sido con condiciones LAB punto de
+embarque por un total de $20 000 y concepto de fl etes:
+Análisis de la información
+Activo: aumenta el valor de las compras mediante un cargo a la cuenta fl etes sobre compras si se
+emplea el sistema periódico; si es con el sistema perpetuo se debe aumentar directamente la cuenta
+de inventarios.
+Activo: disminuye la cuenta bancos por el pago del fl ete.
+Registro en el diario general
+Vidrioclaro, S.A.
+Diario general
+Hoja 1
+Sistema de inventario periódico
+Sistema de inventario perpetuo
+Fletes sobre
+compras
+$20 000
+Inventarios
+$20 000
+Bancos
+$20 000
+Bancos
+$20 000
+Para registrar el pago de fl etes sobre compras en los registros del comprador.
+LAB punto de destino
+No se realizan registros en la contabilidad del comprador, puesto que los gastos del fl ete los paga el
+vendedor y, como tal, se especifi can en sus registros contables.
+b) Seguros
+En muchas ocasiones, las empresas desean tener la seguridad de que los bienes lleguen a su destino en
+buenas condiciones. En el proceso de transportación de los artículos se corre el riesgo de que la mercancía sufra algún deterioro o cambio que produzca que los bienes no cumplan las expectativas. Para
+cubrir estos riesgos, las empresas contratan seguros , cuyo gasto es una erogación adicional que debe
+formar parte del costo del producto y se registra en forma similar al concepto fl etes, pero en su cuenta
+contable respectiva.
+c) Impuestos de importación
+Por lo regular, en cada país, si el producto proviene de otra nación, es necesario pagar los impuestos
+correspondientes de importación en la aduana. El pago de un impuesto como este forma parte del costo
+del producto. El costo de los impuestos de importación está compuesto básicamente por dos conceptos:
+• Impuesto del país de donde proviene el producto.
+• Derecho a trámite aduanero.
+El registro contable de esta erogación es similar al concepto fl etes, pero en su cuenta contable
+respectiva.

@@ -1,0 +1,42 @@
+1.6 Niveles de medición
+Datos de nivel ordinal
+El nivel inmediato superior de datos es el nivel ordinal. La tabla 1-1 contiene las calificaciones que los alumnos del profesor James Bruner le otorgaron después de un curso de
+Introducción a las finanzas. Cada estudiante de la clase respondió la pregunta: “En términos
+generales, ¿cómo calificas al profesor del curso?” La calificación variable ilustra el uso de la
+escala ordinal de medición. Una calificación es más alta o mejor, que la siguiente: superior es
+mejor que bueno, bueno es mejor que promedio, etc. Sin embargo, no es posible distinguir la
+magnitud de las diferencias entre los grupos. ¿La diferencia entre superior y bueno es la misma
+que entre malo e inferior? No es posible afirmarlo. Si sustituye 5 por superior y 4 por bueno,
+concluirá que la calificación superior es mejor que la calificación bueno, pero si suma una calificación de superior y una de bueno no espere que el resultado tenga significado. Además, no
+debe concluir que la calificación de bueno (calificación de 4) sea necesariamente dos veces
+más alta que malo (calificación de 2). Sólo tendrá claro que la calificación bueno es mejor que
+la calificación malo, no en qué grado es mejor.
+TABLA 1-1 Calificaciones de un profesor de finanzas
+Calificación
+Frecuencia
+Superior
+Bueno
+Promedio
+Malo
+Inferior
+Otro ejemplo de datos de nivel ordinal es el Homeland Security Advisory System. El Departamento de Seguridad Nacional publica información relativa al riesgo
+de que las autoridades federal, estatal y local, así como los estadounidenses, sean
+víctimas de ataques terroristas. A la izquierda aparecen los primeros cinco niveles
+de riesgo, que van desde el más bajo hasta el más alto y se incluye una descripción
+y códigos de colores.
+Éste es un ejemplo de la escala ordinal, ya que conoce el orden o los grados de
+los niveles de riesgo —el naranja es superior al amarillo—, aunque la diferencia en
+cuanto a riesgo no es necesariamente la misma. En otras palabras, la diferencia
+en cuanto al nivel de riesgo entre el amarillo y el naranja no es la misma que la que
+existe entre el verde y el azul. Consulte los niveles actuales de riesgo y conozca más
+sobre los diversos niveles en la siguiente dirección: www.whitehouse.gov/homeland.
+En resumen, las propiedades del nivel ordinal de los datos son las siguientes:
+1.
+Las clasificaciones de los datos se encuentran representadas por conjuntos de
+etiquetas o nombres (alto, medio, bajo), las cuales tienen valores relativos.
+2.
+En consecuencia, los valores relativos de los datos se pueden clasificar u ordenar.
+Datos de nivel de intervalo
+El nivel de intervalo de medición es el nivel inmediato superior. Incluye todas las características del nivel ordinal, pero, además, la diferencia entre valores constituye una magnitud constante. Un ejemplo de nivel de intervalo de medición es la temperatura. Suponga que las temperaturas altas durante tres días consecutivos de invierno en Boston son de 28, 31 y 20 grados Fahrenheit. Estas temperaturas se clasifican fácilmente, aunque, además, es posible
+determinar la diferencia entre ellas, gracias a que un grado Fahrenheit representa una unidad
+de medición constante. Diferencias iguales entre dos temperaturas son las mismas, sin importar su posición en la escala. Es decir, la diferencia entre 10 y 15 grados Fahrenheit es de 5; la

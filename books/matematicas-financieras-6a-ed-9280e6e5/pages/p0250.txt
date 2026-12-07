@@ -1,0 +1,80 @@
+Observe que el pago de $55 000 está localizado en un momento indeterminado, n,
+que en este caso es la incógnita. Si la fecha focal se establece en el momento actual,
+entonces se puede plantear la siguiente ecuación de valor:
+25 000
+55 000
+36 110
+52 430
+=
++
++
+n
+0.24
+0.24
+0.24
+⎞
+⎞
++
+⎛
+⎞
++
+⎛
++
+⎛
+⎠
+⎟⎟
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎝
+⎜⎜
++
+=
++
+32 045.79152
+42 968.71658
+25 000
+55 000
+(1.01)n
+Por lo tanto,
+55 000
+(1.01)
+50 014.5081
+n
+Es decir,
+(1.01)
+55 000
+50 014.5081
+1.099680914
+n
+Aplicando logaritmos,
+n log 1.01
+log 1.099680914
+Por lo tanto,
+n
+log 1.099680914
+log 1.01
+9.54943719 quincenas
+9 quincenas y 8días
+El pago se debe realizar dentro de 9 quincenas y 8 días a partir de la fecha focal; es
+decir, a partir de hoy.
+■
+La fecha en la cual un conjunto de deudas, con fechas de vencimiento diferentes, puede ser pagado mediante un pago único igual a la suma de las deudas, se llama fecha
+equivalente. El tiempo que debe transcurrir desde el momento actual hasta la fecha
+equivalente se conoce como tiempo equivalente.
+Ejemplo 6.35
+Calcule el tiempo equivalente para el siguiente conjunto de obligaciones:
+r 95 000 dólares para pagar en 2 años,
+r 146 000 dólares para pagar en 3 años y
+r 311 000 dólares para pagar en 5 años.
+La tasa de interés es del 7.7% anual capitalizable cada semestre.
+Solución
+La suma de las 3 obligaciones es de: 95 000 146 000  311 000  552 000 dólares. Por
+lo tanto, se tiene el siguiente diagrama de tiempo, donde la fecha focal se encuentra
+en el momento actual:
+Interés compuesto e inflación

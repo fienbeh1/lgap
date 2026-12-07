@@ -1,0 +1,149 @@
+16.8 Variación estacional
+Factor de corrección
+4.00
+Total de cuatro medias
+(16-3)
+En este ejemplo,
+Factor de corrección
+4.00
+4.009
+0.997755
+Por lo tanto, el índice trimestral ajustado de invierno es .767(.997755)  .765. Cada una de las
+medias se ajusta hacia abajo de modo que el total de nuestras medias trimestrales sea 4.00.
+En general, los índices se reportan como porcentajes, por lo que cada valor en la última fila de
+la tabla 16-8 se multiplica por 100. Así, el índice del trimestre de invierno es 76.5, y del verano,
+151.9. ¿Cómo se interpretan estos valores? Las ventas del trimestre de otoño están 51.9% por
+arriba de un trimestre habitual, y del invierno, 23.5% por debajo (100.0  76.5). Estos resultados no deben sorprender. En el periodo anterior a Navidad (el trimestre de otoño) son más altas
+las ventas de juguetes. Después de Navidad (el trimestre de invierno), las ventas de juguetes
+declinan de forma drástica.
+Como se dijo antes, hay software para realizar los cálculos con salida en pantalla de los
+resultados. La captura de pantalla de MegaStat Excel se muestra en seguida. El uso de software reducirá en gran medida el tiempo de cómputo y la posibilidad de cometer un error en
+los cálculos aritméticos, pero debe comprender los pasos del proceso. Puede haber diferencias ligeras en las respuestas, debido al número de dígitos manejados en los cálculos.
+Promedio móvil centrado y desestacionalización
+Razón para
+Promedio
+el promedio
+móvil
+móvil
+Índices
+Ventas
+t
+Año
+Trimestre
+Ventas
+centrado
+centrado
+estacionales
+desestacionalizadas
+6.70
+0.765
+8.759
+4.60
+0.575
+8.004
+10.00
+8.475
+1.180
+1.141
+8.761
+12.70
+8.450
+1.503
+1.519
+8.361
+6.50
+8.425
+0.772
+0.765
+8.498
+4.60
+8.513
+0.540
+0.575
+8.004
+9.80
+8.675
+1.130
+1.141
+8.586
+13.60
+8.775
+1.550
+1.519
+8.953
+6.90
+8.900
+0.775
+0.765
+9.021
+5.00
+9.038
+0.553
+0.575
+8.700
+10.40
+9.113
+1.141
+1.141
+9.112
+14.10
+9.188
+1.535
+1.519
+9.283
+7.00
+9.300
+0.753
+0.765
+9.151
+5.50
+9.463
+0.581
+0.575
+9.570
+10.80
+9.588
+1.126
+1.141
+9.462
+15.00
+9.625
+1.558
+1.519
+9.875
+7.10
+9.688
+0.733
+0.765
+9.282
+5.70
+9.663
+0.590
+0.575
+9.918
+11.10
+9.713
+1.143
+1.141
+9.725
+14.50
+9.888
+1.466
+1.519
+9.546
+8.00
+9.988
+0.801
+0.765
+10.459
+6.20
+10.075
+0.615
+0.575
+10.788
+11.40
+1.141
+9.988
+14.90
+1.519
+9.809

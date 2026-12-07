@@ -1,0 +1,39 @@
+Capítulo 3 Probabilidad
+Teoremas
+1. Si A es suceso imposible, entonces P(f) 5 0
+2. Si A’ es el suceso complemento de A, entonces: P(A) 5 1 2 P(A’)
+3. La unión de dos o más sucesos nos lleva a la probabilidad de la adición:
+a) Sean los sucesos A y B mutuamente excluyentes. Así la probabilidad de que A o B ocurran
+será igual a la suma de sus probabilidades.
+P(A x B) 5 P(A) 1 P(B)
+b) Sean los sucesos A y B mutuamente no excluyentes, de manera que la probabilidad de que
+A o B ocurran será igual a la suma de la probabilidad de A más la probabilidad de B menos
+la probabilidad de intersección de A y B.
+P(A o B) 5 P(A x B) 1 P(A) 1 P(B) 2 P(A y B)
+c) Sean A, B y C tres sucesos entonces:
+P(A x B x C) 5 P(A) 1 P(B) 1 P(C) 2 P(A y B) 2 P(A y C) 2 P(B y C) 1 P(A y B y C)
+4. Probabilidad de la intersección de sucesos o probabilidad conjunta:
+a) Sean los sucesos A y B mutuamente excluyentes. De lo anterior se deduce que la probabilidad de que A y B ocurra es nula. P(A y B) 5 P(A y B) 5 P(f) 5 0.
+b) Sean los sucesos A y B mutuamente no excluyentes, la probabilidad de que A y B ocurra
+será igual a la probabilidad del nuevo suceso (A y B).
+P(A y B) 5 P(A y B)
+5. Cuando A es subconjunto de B, entonces: P(A) # P(B)
+1. Una agencia que se dedica a rentar locales comerciales de 100 a 300 m2, tiene información
+acerca de los locales comerciales que estarán vacíos para el próximo bimestre. La probabilidad
+de que un local esté desocupado se muestra en el cuadro 3.8. Esta probabilidad se obtuvo por
+el método subjetivo.
+EJEMPLO 2
+C
+Cuadro 3.8
+Local desocupado
+Probabilidad
+0.03
+0.10
+0.18
+0.15
+0.05
+Calcule la probabilidad de los siguientes sucesos:
+A: Hay dos o menos locales comerciales vacíos (x # 2)
+P(A) 5 0.18 1 0.10 1 0.03 5 0.31
+B: Cuando menos hay dos locales comerciales vacíos (x $ 2)
+P(B) 5 0.18 1 0.15 1 0.05 5 0.38

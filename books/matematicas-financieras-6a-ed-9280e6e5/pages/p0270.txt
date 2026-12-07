@@ -1,0 +1,101 @@
+Si al inicio del año cierto artículo costaba $100, a fin de año costará $111.22. Esto
+significa un aumento del 11.22% en el año. Si la tasa de inflación mensual se hubiera
+mantenido constante en el 0.89%, la tasa de inflación acumulada para el 2014 habría sido del 11.22%. Como ya se ha mencionado, la inflación reportada por el inegi
+para el 2014 fue del 4.08%. Esto significa que en los meses siguientes la inflación fue
+más baja.
+■
+La siguiente fórmula permite calcular la inflación acumulada al final de n períodos,
+tomando como constante la tasa de inflación por período:
+O
+O
+(
+)
+=
++
+−
+n
+(6.14)
+en donde l0 es la tasa de inflación por período. Vea la similitud de esta fórmula con la
+utilizada para calcular la tasa efectiva.
+Utilice la fórmula (6.14) para resolver el ejemplo 6.45:
+O =
++
+−
+=
+=
+(1
+0.0089)
+0.1122
+11.22% anual
+Ejemplo 6.46
+¿Cuál fue la tasa de inflación en el primer semestre del 2014 si las inflaciones mensuales fueron las mostradas en la siguiente tabla?
+Mes
+Inflación (%)
+Enero
+0.89
+Febrero
+0.25
+Marzo
+0.27
+Observe que las tasas de
+inflación de abril y mayo
+fueron negativas. Esto significa que en esos meses hubo,
+en general, un descenso en
+los precios, o deflación.
+Abril
+ 0.18
+Mayo
+ 0.31
+Junio
+0.17
+Solución
+Como la tasa de inflación mensual no es constante, la fórmula (6.14) no es aplicable.
+En este caso, la inflación acumulada se obtiene mediante una fórmula semejante a la
+ecuación (6.3):
+O
+O
+O
+O
+O
+=
++
++
++
++
+−
+(1
+)(1
+)(1
+)…(1
+)
+n
+(6.15)
+en donde l1, l2, l3, …, ln son las tasas de inflación variables poar período.
+Sustituyendo los datos en la fórmula (6.15), se obtiene:
+O =
++
++
++
+−
+−
++
+−
+(1
+0.0089)(1
+0.0025)(1
+0.0027)(1
+0.0018)(1
+0.0031)(1
+0.0017)
+O
+0.0109
+1.09% para el primer semestre del 2014
+■
+Si l1  l2  l3  K  ln  l0,
+entonces la ecuación (6.15)
+se convierte en la ecuación
+(6.14).
+Ejemplo 6.47
+Si el índice de precios de junio del 2014 fue de 112.722, y el de diciembre del 2014 fue
+de 116.059, calcule
+Interés compuesto e inflación

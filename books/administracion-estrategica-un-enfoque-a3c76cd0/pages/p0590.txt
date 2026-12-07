@@ -1,0 +1,92 @@
+Sección A: Casos de negocios: Nacionales y globales
+C110
+de procesamiento y almacenamiento en servidores en
+rack dentro de un contenedor estándar: el mismo tipo
+de rack que utilizan los camiones o que se apila en los
+barcos de carga. El primer fabricante estadounidense de
+servidores en anunciar tal solución de bases de datos
+móviles fue Sun; en 2006, lanzó su centro de datos
+“Blackbox” que contenía su coniguración patentada de
+servidor en bastidor Solaris en un contenedor de carga
+de 20 pies. Su Blackbox contendría un centro móvil de
+datos que pudiera ofrecer la capacidad computacional
+de un centro de datos físico de 9 000 pies cuadrados,
+pero que sólo costara alrededor de una quinta parte del
+centro físico. Además, Sun dijo que ahorraría casi 20%
+de los costos de electricidad necesarios para enfriar los
+servidores.
+Los ingenieros de SGI se han esforzado en incrementar la eiciencia en el consumo de energía de sus contenedores de servidores. En 2008, SGI lanzó una nueva
+clase de contenedores avanzados, llamada ICE CubeTM
+Modular Data Center. Se enfría tan sólo con aire y no
+requiere agua helada de un centro de datos externo, lo
+cual signiica que los centros móviles de datos pueden
+ubicarse en cualquier lugar conveniente de bajo costo.
+El sistema ICE Cube es compatible con los servidores
+en racks personalizados de SGI o el mercado de rápido
+crecimiento de los servidores blade. Éstos son servidores
+reducidos a su mínima expresión, diseñados para deslizarse entre los servidores en bastidor existentes. Los
+servidores blade son más pequeños, ofrecen más valor
+por el dinero y consumen menos energía que los servidores tradicionales. Además, los blade son por naturaleza
+diferentes de los servidores en bastidor, pues se utilizan
+para soluciones de cómputo con ines generales, como
+alojamiento de páginas web y administración general de
+bases de datos; los servidores en bastidor personalizados,
+como se dijo antes, están diseñados para aplicaciones
+especíicas de cómputo, donde enormes cantidades de
+datos deben analizarse para ofrecer una solución especíica a cada cliente. Sin embargo, introducir los servidores
+blade en su centro móvil de datos obligó a SGI a ofrecer
+a sus clientes una gama más amplia de soluciones, desde
+computación en nube hasta aplicaciones corporativas,
+como los sistemas ERP.
+Sin embargo, SGI reaccionó con mayor rapidez que
+Sun cuando anunció que su nuevo contenedor de servidores móvil estaría listo para entregarse en la primavera
+de 2007. Sun no esperaba lanzar su primer contenedor
+sino hasta el verano. Los ingenieros de SGI tuvieron que
+utilizar todas sus capacidades de diseño para hacer de
+Concentro el líder del mercado. El primer centro de datos
+autónomo de SGI está basado en sus racks de servidores
+de alta densidad y diseñados a la medida y en su almacenamiento de datos alojado en un gran contenedor de
+carga de 40 por 20 pies. Debido a que los servidores en
+bastidor ahorradores de espacio tienen la mitad de la
+profundidad que un servidor estándar, pueden albergar el
+doble de servidores individuales en un contenedor de 40
+pies que sus competidores, y cuatro veces más que Sun,
+pues su contenedor es más pequeño. Además, el diseño del
+contenedor de SGI aprovecha su habilidad para reducir
+el consumo de energía de los servidores. Cada bastidor de
+servidores está equipado con un gran ventilador que permite a sus ingenieros eliminar la necesidad de que cada
+servidor individual tenga su propio ventilador; entre los
+miles de servidores dentro de un contenedor Concentro,
+esto reduce 80% la cantidad de energía necesaria para
+enfriar los servidores, en relación con un diseño convencional. El inmenso poder de procesamiento de estos contenedores Concentro permite a las empresas replantear
+su necesidad de las costosas instalaciones tradicionales
+para albergar los centros de datos, en especial dados los
+costos operativos relativamente bajos de los contenedores SGI en comparación con los centros de datos físicos.
+Las empresas podrán operar de manera eiciente las redes
+de contenedores de servidores dispersas en varios lugares
+y que permitan una solución de cómputo más segura y
+coniable, que no esté sujeta a los desastres locales o a los
+cortes de electricidad o internet que puedan causar serios
+daños a los centros de datos.
+En 2008, SGI anunció que ofrecería la solución ICE
+Cube, que se decía era la más eiciente en el consumo de
+energía del mercado, en contenedores de 20 o 40 pies.
+Además, permitiría a los usuarios elegir entre microprocesadores Intel o AMD para alimentar los sistemas
+de servidores blade de alto desempeño. Un contenedor
+ICE Cube puede alojar hasta 1 344 servidores blade de
+socket dual con procesadores multinúcleo Intel Xeons
+o 672 servidores blade AMD Opteron de núcleo dual
+y 4 sockets, equivalentes a un centro de base de datos
+tradicional de 20 000 pies cuadrados. Para tratar de
+atraer con rapidez a los clientes, dada la competencia
+de Dell, SGI también irmó un contrato con IBM para
+permitir que sus servidores blade patentados encajaran
+a la perfección dentro de sus contenedores ICE Cube que
+ofrecen el sistema de enfriamiento y el consumo eiciente
+de energía que, según SGI, es la solución de cluster de
+servidores de más bajo costo en el mercado.
+Sin embargo, en 2008, IBM anunció que iba a comprar otra incipiente empresa fabricante de contenedores
+de servidores para ingresar a este segmento del mercado,
+con lo cual convirtió a SGI en su competencia directa en
+el mercado de los servidores blade móviles. En 2009,
+IBM también anunció que, igual que Dell, ingresaría al

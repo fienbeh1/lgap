@@ -1,0 +1,76 @@
+La diferencia se muestra en la siguiente tabla.
+1SÊTUBNP
+DPOEFTDVFOUP	
+1SÊTUBNP
+DPOJOUFSFTFT	
+Sandra solicita
+172 000
+172 000
+Sandra recibe
+162 110
+172 000
+Intereses pagados
+Sandra liquida
+172 000
+181 890
+■
+La práctica del descuento, además de permitir al prestamista disponer de inmediato del dinero correspondiente a los intereses, hace que la tasa de interés que se
+está pagando por el préstamo sea mayor que la indicada. Esta tasa de interés recibe el
+nombre de UBTBEFSFOEJNJFOUP y se representa por la letra r. La tasa de rendimiento
+es la tasa de interés simple que se obtiene mediante el despeje de i en la fórmula del
+monto, como se muestra en el siguiente ejemplo.
+&KFNQMP
+Calcule la tasa de rendimiento del ejemplo 5.24.
+4PMVDJÓO
+El capital recibido por Sandra es de $162 110 y el monto por pagar es de $172 000 al cabo
+de 90 días; por lo tanto, se puede calcular la tasa de interés simple:
+=
+−
+=
+−
+i
+F
+P
+Pt
+172 000
+162 110
+(162 110)(90)
+i
+6.778661951
+0.06778661951% diario
+=
+×
+=
+−
+i
+24.4032% anual
+Como se ve, la tasa de interés simple es mayor que la tasa de descuento. La tasa
+de interés simple es lo que se conoce como tasa de rendimiento y es la tasa de interés
+realmente pagada por Sandra al solicitar el préstamo. Esto es,
+r
+i
+24.4032% anual
+■
+Obtener la fórmula para calcular la tasa de rendimiento es muy sencillo; basta con
+sustituir el capital, P, por el valor efectivo, VE, en la fórmula
+=
+−
+i
+F
+P
+Pt
+Esto es,
+r
+F
+VE
+VE t
+(
+)( )
+=
+−
+
+en donde F es el monto por pagar, VE es el valor efectivo y t es el plazo.
+&KFNQMP
+Un banco le cobra $445 de descuento al señor Aldama por un préstamo bancario a un
+mes de plazo. Si la tasa de descuento es del 30% anual,
+Interés simple y descuento simple

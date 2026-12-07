@@ -1,0 +1,49 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Estadística en acción
+y la probabilidad de que haya visitado Busch Gardens; y 2) reste la probabilidad de que haya
+visitado ambas atracciones turísticas. Por consiguiente:
+P(Disney o Busch)  P(Disney)  P(Busch)  P(tanto Disney como Busch)
+ 0.60  0.50  0.30  0.80
+Cuando dos eventos ocurren al mismo tiempo, la probabilidad se denomina probabilidad
+conjunta. La probabilidad de que un turista visite ambas atracciones turísticas (0.30) es un
+ejemplo de probabilidad conjunta.
+El siguiente diagrama de Venn muestra dos eventos que no son mutuamente excluyentes.
+Ambos se superponen para ilustrar el evento conjunto de que algunas personas hayan visitado ambas atracciones.
+Si usted desea llamar la
+atención en la siguiente
+reunión a la que asista,
+diga que usted cree que
+por lo menos dos personas presentes nacieron en
+la misma fecha; es decir,
+el mismo día, pero no
+necesariamente el mismo
+año. Si hay 30 personas
+en la sala, la probabilidad
+de que las fechas se
+dupliquen es de 0.706. Si
+hay 60 personas en la
+sala, la probabilidad de
+que por lo menos dos
+personas compartan la
+misma fecha de cumpleaños es de 0.994. Si sólo
+hay 23 personas, las probabilidades son iguales,
+es decir, 0.50, de que por
+lo menos dos personas
+cumplan años la misma
+fecha. Sugerencia: Para
+calcularlo, determine la
+probabilidad de que
+todos hayan nacido en
+distintos días y aplique la
+regla del complemento.
+Inténtelo en clase.
+P(Disney) = .60
+P(Busch) = .50
+P(Disney y Busch) = .30
+PROBABILIDAD CONJUNTA Probabilidad que mide la posibilidad de que dos o más eventos
+sucedan simultáneamente.
+OA4 Definir el término
+probabilidad conjunta.
+Esta regla para dos eventos designados A y B se escribe:
+P(A o B)  P(A)  P(B)  P(A y B)
+(5-4)

@@ -1,0 +1,70 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+58. La cantidad de ingresos que se gasta en vivienda es una componente importante del costo de
+vida. Para los propietarios, los costos totales de vivienda incluyen pagos de la hipoteca, impuesto predial y de servicios (agua, calefacción, electricidad). Un economista seleccionó una muestra
+de 20 propietarios en Nueva Inglaterra, hace cinco años y en la actualidad, y después calculó estos
+costos totales de vivienda como porcentaje del ingreso mensual. La información se reporta a continuación. ¿Es razonable concluir que el porcentaje es menor en la actualidad que hace cinco
+años?
+Propietario
+Hace cinco años
+Actualmente
+Propietario
+Hace cinco años
+Actualmente
+17%
+10%
+35%
+32%
+59-60. Utilice la siguiente información para hacer los ejercicios 59 y 60. Muestra los conductores, edades, probabilidades en contra de ganar, fila de posición inicial y número de auto de la carrera de Indianápolis 500 de 2008. Utilice un nivel de significancia de 0.01.
+Número
+Conductor
+Edad
+En contra
+Fila
+de auto
+Dixon
+Wheldon
+Briscoe
+Castroneves
+Patrick
+Kanaan
+Andretti, M
+Meira
+Mutoh
+Carpenter
+Scheckter
+Bell
+Rahal
+Manning
+Junqueira
+Wilson
+Rice
+Número
+Conductor
+Edad
+En contra
+Fila
+de auto
+Hamilton
+Lloyd
+Hunter-Reay
+Andretti, J
+Fisher
+Power
+Simmons
+Servia
+Viso
+Duno
+Moraes
+Bernoldi
+Camara
+Foyt
+Lazier
+Roth
+59. ¿Es razonable concluir que iniciar en las primeras cinco filas aumente significativamente las probabilidades de ganar, en contra de las últimas cuatro filas?
+60. ¿Tener un auto con número 20 o menor cambia significativamente las probabilidades de ganar?
+Ejercicios de la base de datos
+61. Consulte los datos sobre Real State, los cuales reportan información sobre las casas que se vendieron el año pasado en Goodyear, Arizona.
+a) Con un nivel de significancia de 0.05, ¿puede concluir que hay una diferencia entre los precios
+de venta medios de las casas con alberca y sin ella?
+b) Con un nivel de significancia de 0.05, ¿concluye que hay una diferencia entre los precios de
+venta medio de las casas con cochera y sin ella?

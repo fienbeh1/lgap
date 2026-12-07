@@ -1,0 +1,81 @@
+Bimestre
+TIIE más
+Amortización
+Intereses
+Abono
+Saldo
+25 puntos
+($)
+($)
+($)
+insoluto
+($)
+150 000.00
+28.79%
+25 000.00
+7 197.50
+32 197.50
+125 000.00
+28.80%
+25 000.00
+6 000.00
+31 000.00
+100 000.00
+28.77%
+25 000.00
+4 795.00
+29 795.00
+75 000.00
+28.79%
+25 000.00
+3 598.75
+28 598.75
+50 000.00
+28.82%
+25 000.00
+2 401.67
+27 401.67
+25 000.00
+28.80%
+25 000.00
+1 200.00
+26 200.00
+0.00
+Total
+150 000.00
+25 192.92
+175 192.92
+■
+Ejemplo 8.7
+Obtenga el precio de contado de una videocámara digital que se compra a crédito de la
+siguiente forma: sin enganche y 6 mensualidades de $2270.86 que incluyen intereses
+a la tasa del 35.4% anual simple sobre el saldo insoluto.
+Solución
+Si x es el precio de contado de la videocámara, entonces la amortización será:
+x-6
+= 0
+Al sustituir los valores en la ecuación (8.2), se tiene:
+0.354
+(6)
+I =
+2(x)−
+X
+(6-1)
+x-6
+I = 0.0885
+x+
+= 0.10325x
+Por lo tanto, el monto será:
+F = x + 0.10325x = 1.10325x
+Como el abono mensual se conoce y es igual al monto dividido entre el número de
+pagos, entonces,
+1.10325x
+Abono mensual =
+= 2270.86
+Finalmente,
+(6)(2270.86)
+x =
+= $12 350
+■
+1.10325
+Amortización y fondos de amortización 357

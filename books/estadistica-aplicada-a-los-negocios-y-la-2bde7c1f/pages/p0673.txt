@@ -1,0 +1,42 @@
+Objetivos de
+aprendizaje
+Al concluir el capítulo, será
+capaz de:
+OA1 Realizar una prueba de
+hipótesis para comparar un
+conjunto observado de
+frecuencias con una
+distribución esperada.
+OA2 Enumerar y explicar las
+características de la
+distribución ji cuadrada.
+OA3 Realizar una prueba de
+precisión bondad de ajuste
+para frecuencias desiguales
+esperadas.
+OA4 Realizar una prueba de
+hipótesis para verificar que los
+datos agrupados en una
+distribución de frecuencia son
+una muestra de una población
+normal.
+OA5 Utilizar los métodos
+gráficos y estadísticos para
+determinar si un grupo de
+datos muestrales proviene de
+una población normal.
+OA6 Realizar la prueba de ji
+cuadrada de la independencia
+en una tabla de contingencia.
+Métodos no
+paramétricos:
+pruebas de bondad de ajuste
+Durante muchos años, los ejecutivos de televisión dieron crédito a la
+pauta de que 30% de la audiencia veía cada una de las cadenas
+televisivas de mayor audiencia, y 10%, canales de televisión por cable
+durante una noche a la semana. Una muestra aleatoria de 500
+televidentes del área de Tampa-St. Petersburg, Florida, el pasado lunes
+por la noche, reveló que 165 hogares sintonizaron ABC, 140, CBS, 125,
+NBC, y el resto vio un canal de televisión por cable. Con un nivel de
+significancia de .05, ¿es posible concluir que la pauta aún es
+razonable? (Vea ejercicio 12, objetivo 2.)

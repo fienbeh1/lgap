@@ -1,0 +1,9 @@
+CAPÍTULO 16 Series de tiempo y proyección
+• El número de casas prefabricadas enviadas en Estados Unidos presentó un aumento uniforme de 1990 a 1996, luego permaneció casi igual hasta 1999, cuando el número empezó a declinar. En 2002, el número era menor al de 1990 y continuó declinando hasta 2009.
+Esta información se muestra en la siguiente gráfica.
+Variación cíclica
+El segundo componente de una serie de tiempo es la variación cíclica. Un ciclo de negocios
+habitual consiste en un periodo de prosperidad, seguido por periodos de recesión, depresión
+y luego recuperación. Hay fluctuaciones considerables que se desarrollan durante más de un
+año, arriba y debajo de la tendencia secular. Por ejemplo, en una recesión, el empleo, la producción, el Promedio Industrial Dow Jones y muchas otras series tanto en los negocios como
+económicas se encuentran debajo de las líneas de las tendencias de largo plazo. Por el contrario, en periodos de prosperidad se encuentran arriba de ellas.

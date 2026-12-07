@@ -1,0 +1,69 @@
+Sección A: Casos de negocios: Nacionales y globales
+C44
+producción en masa era la forma más eiciente de producir motocicletas. Las partes de motocicletas se fabricaban en grandes lotes y se almacenaban hasta que eran
+requeridas, con lo cual se aseguraba un lujo constante
+de suministros. El proceso de ensamblaje en sí estaba
+organizado en largas corridas de producción; en 1973,
+por ejemplo, la planta de York de Harley operaba una
+banda transportadora de 3.5 millas de largo que corría
+por toda la planta entre material y refacciones apilados.
+el proceso tardaba menos de tres horas, y las partes del
+marco viajaban 200 yardas en una línea recta entre las
+células de trabajo vinculadas por computadoras.
+Además, la manufactura en células, era una forma de
+enriquecer el trabajo. La manufactura de un componente
+entero, de principio a in, en un lugar, era mucho más
+satisfactorio para los trabajadores que realizar operaciones rutinarias limitadas a sólo un paso en la manufactura.
+Esto daba a los empleados un sentimiento de logro y, como
+tal, contribuía a mejorar la productividad y la calidad.13
+Este sistema requería inventarios cuantiosos que ocupaban grandes cantidades de espacio. También requería
+actividades adicionales de envío y manejo. Fabricar los
+componentes en grandes volúmenes generaba también
+muchos defectos, como observó Tom Gelb, vicepresidente de operaciones de Harley: “En ocasiones, ni
+siquiera podemos encontrar la parte que necesitamos en
+la línea de ensamblaje. O si la encontramos, está oxidada o dañada. O había un cambio de ingeniería, dado
+que las partes ya estaban fabricadas y ni siquiera embonaban [ya no lo hacían]”.12
+Participación del empleado (EI)
+Si bien Harley había lanzado antes un programa de “Participación del empleado” (EI, Employee Involvement), no
+lo impuso a los obreros. Por el contrario, la participación
+en el programa era voluntaria. Por lo general, los grupos
+EI estaban conformados por empleados que compartían
+tareas similares y que buscaban soluciones compartidas a
+los problemas relacionados con el trabajo. Los grupos de
+EI también se formaban para trabajar en proyectos sociales; y con frecuencia, una vez que estos proyectos llegaban a su in, dichos grupos involucrados se disolvían.
+Diseñado para coordinar tan estrechamente como
+fuera posible la entrega, el subensamblaje y el ensamblaje
+inal, Harley introdujo el sistema JIT por primera vez como
+programa piloto en una de sus plantas de Milwaukee en
+1981. No se implementó por completo en todas las plantas de Harley sino hasta varios años después. La implementación integral requería un cambio de la producción
+en masa a la “producción esbelta”, un sistema de manufactura lexible diseñado para producir partes y componentes en lotes pequeños. A su vez, la lexibilidad de la
+producción esbelta permitía la diversiicación del producto; mediante el nuevo sistema, las plantas de Harley
+podían generar una variedad de modelos de motocicletas
+sobre una línea de ensambe en sólo un día.
+El programa EI mejoró el clima de las relaciones
+laborales con la gerencia en Harley, aumentó la comunicación entre los operarios de las máquinas, los directivos y los ingenieros. Antes, los ingenieros estaban
+apartados del trabajo real en la fábrica, y los gerentes se
+encerraban en sus oicinas. Con la implementación del
+programa EI de Harley, los gerentes eran más accesibles
+y los ingenieros se involucraron mucho más en el proceso de producción, así que pasaban gran parte de su
+jornada de trabajo en el taller. Esta mejora aumentó la
+interacción para resolver problemas entre los trabajadores y la gerencia, como lo sugiere el siguiente ejemplo: un
+ingeniero que busca reducir el tiempo de coniguración
+de una máquina podría hablar directamente con su operador y preguntarle qué tipo de instalación es necesaria
+para efectuar el cambio.
+Mediante este nuevo sistema, la producción se organizaba en “células” de trabajo. Antes, las partes y los
+componentes se procesaban en máquinas independientes. Al reconigurar el diseño de sus plantas de manufactura, Harley integró las máquinas en células en forma de
+U, donde los grupos de partes y componentes que requerían operaciones mecanizadas similares se procesaran
+en conjunto. Al trabajar en células, los operarios realizaban varios pasos de manufactura en secuencia: procesaban componentes de principio a in y los enviaban “justo
+a tiempo” al área de ensamblaje. Se debe hacer notar que
+la manufactura en células redujo de manera drástica el
+“tiempo de producción total”, es decir, el tiempo necesario para procesar componentes, por ejemplo, los marcos
+de las motocicletas. Construir el marco de una motocicleta en 1982 tomaba 72 días, y las partes del marco viajaban varias millas alrededor de la planta. En 1988, todo
+El programa EI de Harley se extendió más allá del taller.
+Los operarios de máquinas solían reunirse con los proveedores para discutir los problemas de calidad. En ocasiones, a inales de la década de los ochenta, los operarios de
+máquinas se reunían con los ingenieros de producción en
+sus visitas a los proveedores para participar en las primeras ejecuciones de las máquinas antes de su entrega.14
+Control de calidad
+Durante décadas, el programa de control de calidad de
+Harley estaba basado en la inspección formal, la cual
+no eliminaba los defectos; sólo los detectaba antes de

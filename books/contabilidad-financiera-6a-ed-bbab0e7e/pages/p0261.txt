@@ -1,0 +1,46 @@
+Capítulo 7 Efectivo e inversiones temporales
+cada partida depositada. La información relacionada con los depósitos también puede ser necesaria para
+efectos de auditoría. Junto con el estado del banco se incluyen las notas de cargo de todas las deducciones que no sean cheques y las notas de abono correspondientes a los incrementos que no sean depósitos.
+Procedimiento para la conciliación bancaria
+Por lo general, el saldo de efectivo que se presenta en el estado del banco no concuerda con el saldo de
+la cuenta bancos en los registros contables. Existen tres razones básicas por las cuales el saldo del banco
+no concuerda con el que aparece en los libros de una compañía:
+1. Depósitos en tránsito . Los depósitos que realizó a destiempo la empresa, para incluirlos en el estado del banco, se conocen como depósitos en tránsito. Estos depósitos se incluyen en la cuenta de
+la compañía, pero no aparecen en el estado de cuenta actual del banco.
+2. Cheques pendientes de cobro . Durante el mes se extienden cheques a acreedores, empleados y
+otras personas o instituciones. No todos los cheques extendidos se presentan al banco durante el
+periodo que cubre el estado. Los cheques que no se han presentado para su cobro se conocen como
+cheques pendientes . El saldo de la compañía debe incluir estos cheques como deducciones, pero
+mientras no sean presentados al banco para su pago, no aparecerán descontados del estado de cuenta correspondiente al mes en curso.
+3. Errores del banco . En alguna ocasión el banco puede cometer un error. El más frecuente es cargar
+o abonar una cuenta con un cheque de otra compañía.
+Como consecuencia de lo anterior son cinco las razones fundamentales por las que el saldo que
+aparece en los libros no concuerda con el saldo que muestra el estado de cuenta del banco:
+1. Cargos por servicios bancarios . El banco cobra sus honorarios, conocidos como cargos por servicios por el manejo de una cuenta. El monto de los cargos por servicios que descuenta el banco no
+se conoce sino hasta que se recibe el estado de cuenta.
+2. Depósito de cheques sin fondos (SF). El banco puede devolver un cheque depositado en la cuenta
+de un cliente debido a que no tenía sufi cientes fondos en su banco para cubrirlo. Estos cheques que
+no ha logrado cobrar el banco se denominan cheques SF (sin fondos). Cuando una empresa deposita
+un cheque recibido de un cliente, el banco añade su importe a la cuenta de la compañía, pero cuando
+se comprueba que no tiene fondos, el banco elimina el importe de dicha cuenta. El banco envía por
+correo una nota de cargo y el cheque SF al depositante (la compañía) cuando es incobrable. Por lo
+general, la compañía no descuenta este importe en sus libros sino hasta fi n de mes, cuando recibe
+el estado de cuenta del banco.
+3. Cobro de documentos . El banco puede operar como un cobrador de la compañía y obtener el pago
+de un documento que recibió la empresa de un cliente. El banco cobra honorarios por este servicio.
+Cuando se cobra, el banco añade a la cuenta de la compañía el importe del documento más los intereses, si los hubiera, y descuenta de dicha cuenta los honorarios por las gestiones de cobro. Por lo
+general, el depositante (la compañía) no conoce si se cobró el documento hasta recibir el estado de
+cuenta, aunque algunos bancos envían un aviso (una nota de crédito) cuando se cobra el documento.
+4. Pago de documentos . La compañía puede autorizar al banco para que un documento pendiente
+de pago sea pagado a su vencimiento, junto con los intereses que pudieran existir, deduciendo el
+importe de la cuenta de la empresa en el banco. Cuando se paga el documento, el banco acostumbra
+enviar una nota de cargo a la empresa, que sirve para avisar que se ha efectuado el pago. La mayor
+parte de las compañías no hace asiento alguno sino hasta recibir el estado de cuenta del banco.
+5. Errores en los libros . La compañía puede cometer un error al registrar un pago o una recepción
+de efectivo. Por lo general, no se descubre el error sino hasta que se recibe el estado de cuenta del
+banco y se concilia con el saldo que se detalla en los libros de la empresa.
+Elaboración de la conciliación bancaria
+Tan pronto como se recibe el estado de cuenta bancario se prepara un estado de conciliación bancaria.
+La conciliación de la cuenta bancaria se hace para determinar la razón de cualquier diferencia entre el
+saldo que aparece en los libros y el que muestra el estado del banco. Existen tres formas de conciliar los
+saldos del banco y de los registros contables (libros):

@@ -1,0 +1,60 @@
+11.1 Introducción
+Desde el momento mismo en que se adquiere un bien, éste empieza a perder valor.
+Esta pérdida de valor es conocida como depreciación.
+La depreciación se define como la pérdida de valor que sufren los activos fijos
+haciendo que su vida útil resulte limitada. La vida útil se determina con base en la
+experiencia y es determinada por expertos en el tema.
+Las causas de la depreciación son fundamentalmente dos: físicas y funcionales. Las
+causas físicas se refieren al desgaste producido por el uso o a la acción de los elementos naturales. Por ejemplo, la maquinaria se desgasta por el uso; en cambio, los
+edificios sufren la acción de los elementos naturales al estar expuestos a la intemperie. Algunos activos, como los automóviles, se desgastan por una combinación de
+ambos. Las causas físicas son las que predominan en la depreciación de la mayor
+parte de los activos fijos.
+Activos fijos son los bienes
+sujetos a desgaste, descomposturas y cambios en
+la tecnología; por ejemplo:
+edificios, maquinaria, equipo
+de cómputo, mobiliario de
+oficina, etcétera.
+Las causas funcionales se presentan por obsolescencia o por insuficiencia. La
+obsolescencia se presenta cuando el activo fijo se retira no porque se haya desgastado, sino porque resulta anticuado debido a nuevas invenciones, mejoras técnicas,
+etc. Ejemplos de obsolescencia se tienen con las computadoras, las impresoras y los
+teléfonos celulares.
+La insuficiencia se presenta cuando el activo fijo no puede hacer frente al servicio que se le exige. Por ejemplo, suponga que una fábrica tiene una máquina cuyo
+rendimiento es de 1500 artículos/hora, el cual resulta suficiente en ese momento. Un
+año después han aumentado las necesidades de producción y la fábrica necesita una
+nueva máquina con rendimiento mínimo de 4000 artícu los/hora. La máquina no está
+desgastada ni anticuada, pero su vida útil ha terminado, ya que es incapaz de satisfacer las necesidades de la empresa.
+El factor efectivo de depreciación es aquel que actúa primero para acabar la vida
+útil del activo. Así, si una máquina podría durar 10 años antes de desgastarse, pero será
+anticuada en 5 años, se toma como factor efectivo de depreciación la obsolescencia y
+el período de 5 años deberá usarse para los cálculos de depreciación.
+Al terminar la vida útil de un activo fijo, éste se reemplaza invirtiendo en ello cierta
+cantidad de dinero llamada costo de reemplazo. Para llevar a cabo el reemplazo o la reposición de los activos hay que crear un fondo para contar con los recursos necesarios para
+reemplazar dicho activo. Este fondo de reserva para depreciación, como se le llama, se
+forma separando periódicamente cierta suma de dinero de las utilidades de la empresa.
+El costo original de un activo menos la depreciación acumulada a una fecha determinada se llama valor en libros y representa el valor que aún tiene el bien en los
+registros contables de la empresa. Por ejemplo, al final del primer año el valor en libros
+de un activo fijo es igual al costo original menos la depreciación de ese año. El valor
+en libros no tiene relación alguna con el valor de mercado, ya que el valor en libros
+se determina con base en el precio original del bien, mientras que el valor de mercado
+tiende a ser superior debido a la inflación y algunos otros factores.
+Cuando un activo fijo ha llegado al final de su vida útil, por lo general conserva algún valor, así sea como chatarra. Este valor recibe el nombre de valor de salvamento
+o valor de desecho, el cual puede ser negativo. La diferencia entre el costo original
+y el valor de desecho de un activo fijo se llama costo total de depreciación o base a
+depreciar.
+Existen diversos métodos para calcular el cargo periódico por depreciación. Los
+más utilizados son:
+El valor de salvamento es
+positivo cuando el activo
+se vende, ya que hay una
+entrada de dinero para la
+empresa; es negativo si se
+hace un gasto adicional para
+su retiro, como el gasto que
+se hace al desinstalar una
+máquina.
+r método de línea recta,
+r método de la suma de dígitos,
+r método del porcentaje fijo y
+r método del fondo de amortización.
+Matemáticas financieras

@@ -1,0 +1,46 @@
+Distribución muestral de la media aritmética (x)
+c) Si la población de la que se extraen las muestras es normal, la distribución muestral de medias
+será normal, sin importar el tamaño de la muestra (figura 6.8).
+Población
+“Distribución muestral de medias generadas con muestras
+de igual tamaño, obtenidas de una población”
+F
+Figura 6.8 Distribución muestral de medias generadas con muestras de igual tamaño.
+Si la población no se distribuye en forma normal, entonces el tamaño de la muestra debe ser mayor o igual que 30 (n $ 30) para que la distribución muestral tenga una forma de campana, por lo
+que mientras mayor sea el tamaño de la muestra, más cerca estará la distribución muestral de ser
+normal (por ejemplo n $ 50).
+La fórmula para calcular la probabilidad del comportamiento del estadístico (en este caso, la
+media muestral) queda expresada en la siguiente forma:
+Z
+x
+x
+2 m
+s
+x
+n
+Para poblaciones finitas y muestreo con reemplazo la expresión es la siguiente:
+Z
+x
+x
+2 m
+s
+x
+N
+n
+N
+n
+Se puede observar que en la fórmula está incluido el multiplicador de población finita:
+N
+n
+N
+donde:
+N 5 número de elementos de la población.
+n 5 número de elementos que forman la muestra.
+El multiplicador se utilizará si el resultado del cociente de la fracción muestral (n/N) es mayor a
+0.05; en caso contrario (n/N) es menor a 0.05, no es necesario utilizarlo debido a que el valor de
+este multiplicador es 1, y cualquier cantidad multiplicada por 1 es igual a sí misma.
+Por ejemplo, supónganse los datos siguientes: N 5 1 500 y n 5 20.
+Solución
+0.013
+n
+N

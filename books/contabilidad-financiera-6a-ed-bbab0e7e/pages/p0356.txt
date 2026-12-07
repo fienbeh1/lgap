@@ -1,0 +1,47 @@
+Depreciación de activos fi jos
+La NIC núm 16 establece que:
+El valor residual de un activo es el importe estimado que la entidad podría obtener actualmente por desapropiarse del elemento, después de deducir los costos estimados por tal desapropiación, si el activo ya hubiera
+alcanzado la antigüedad y las demás condiciones esperadas al término de su vida útil.
+La estimación de la vida útil y el valor de desecho o recuperación de un activo fi jo no está exenta
+de complejidades técnicas, pero es necesario determinarla antes de calcular el gasto de depreciación de
+un periodo.
+Depreciación de activos fi jos
+A pesar de que los activos fi jos duren muchos años, con el tiempo pueden caer en la obsolescencia o
+quedar fuera de uso por desgaste. A medida que se van deteriorando o gastando, debido al transcurso del
+tiempo o con el uso, la disminución de su valor se carga a un gasto llamado depreciación. La depreciación indica el monto del costo o gasto que corresponde a cada periodo. Se distribuye el costo total del
+activo a lo largo de su vida útil, al asignar una parte del costo del activo a cada periodo fi scal.
+Métodos de depreciación
+Existen dos tipos de métodos para estimar el gasto por depreciación de los activos fi jos tangibles:
+a ) Métodos lineales : el método de línea recta y el de unidades producidas.
+b ) Métodos acelerados : el método de doble saldo decreciente y suma de años dígitos.
+La depreciación de un año varía según el método seleccionado, pero la depreciación total a lo largo
+de la vida útil del activo no puede ir más allá del valor de recuperación. Algunos métodos de depreciación dan como resultado un gasto mayor en los primeros años de vida del activo, lo cual repercute en las
+utilidades netas del periodo. Por lo tanto, el contador debe evaluar con cuidado todos los factores antes
+de seleccionar un método para depreciar los activos fi jos.
+Método
+Cargo por depreciación
+Línea recta
+Igual para todos los periodos
+Se distribuye de acuerdo con el volumen
+de producción
+Doble saldo decreciente
+Mayor los primeros años
+Suma de años dígitos
+Mayor los primeros años
+Unidades producidas
+Métodos de depreciación lineal
+a) Depreciación en línea recta
+Cuando se aplica el método de depreciación en línea recta se supone que el activo se desgasta por igual
+durante cada periodo contable. Este método se emplea con frecuencia debido a que es sencillo y fácil de
+calcular. El método de línea recta se basa en el número de años de vida útil del activo, según la siguiente
+fórmula:
+Años de vida útil
+= Monto de depreciación por año o gasto de depreciación anual
+Costo – valor de desecho
+Con base en este método, la depreciación anual de una máquina con un costo de $760 000, un valor
+de rescate o desecho de $40 000 y una vida útil de seis años es:
+$760 000 – $40 000
+6 años
+= $120 000 de gasto de depreciación anual
+$120 000
+12 meses = $10 000 de depreciación mensual

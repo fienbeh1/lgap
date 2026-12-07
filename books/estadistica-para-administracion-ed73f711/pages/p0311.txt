@@ -1,0 +1,58 @@
+Inferencia estadística con una muestra pequeña
+Las varianzas de las poblaciones de donde se obtienen dichas muestras son iguales (
+)
+s 5s
+2 .
+El intervalo de confianza de la diferencia entre dos medias muestrales pequeñas puede calcularse
+con la relación (7.8):
+⎡
+⎤
+a
+(
+)( )
+(
+)
+⎦
+⎥
+X
+X
+t
+S
+n
+n
+(7.8)
+⎣
+⎢
+donde:
+X 1 5 media aritmética de la muestra 1
+X 2 5 media aritmética de la muestra 2
+ta 5 valor t para a con (n1 1 n2 2 2) grados de libertad
+S
+n
+S
+n
+S
+n
+n
+(
+1)
+(
+1)
+, estimador ponderado de s2
+Los trabajadores administrativos de una universidad pública en México se someterán a un programa de capacitación en un nuevo sistema de información presupuestal que les permitirá solucionar
+cualquier problema de esta índole. La capacitación se realiza mediante dos métodos: un método
+estándar y un método multimedia. La administración de la universidad quiere saber si estos programas influyen en el tiempo de respuesta que da un trabajador a un problema presupuestal. El
+tiempo de capacitación en cada programa es de 30 horas. Se obtienen dos muestras de nueve trabajadores por cada método de capacitación, y se les aplica un problema administrativo con el
+nuevo sistema presupuestal para conocer el tiempo que tardan en darle una solución.
+EJEMPLO 12
+La administración quiere encontrar una estimación por intervalo para la diferencia entre el
+promedio de respuesta de los dos métodos (m1 2 m2) para un nivel de confianza de 95%. Los resultados obtenidos por los grupos de trabajadores de cada muestra para resolver el problema con el
+nuevo sistema de presupuesto se resumen en el cuadro 7.1.
+C
+Cuadro 7.1
+Método estándar de capacitación (tiempo
+Método multimedia de capacitación (tiempo
+en minutos de solución del problema)
+en minutos de solución del problema)
+La solución en Excel del cálculo de los estadísticos descriptivos de cada muestra y del estimador
+ponderado de la varianza se presenta en la figura 7.17.

@@ -1,0 +1,124 @@
+Por lo tanto, el valor de compra del bono es:
+−
+⎤
+⎡
+0.158037
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+PM
+100 1
+0.158037
+3.20
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.158037
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+PM
+$97.27
+■
+Ejemplo 10.6
+Editorial Escorpión, S.A., emitió obligaciones por un total de $6 000 000 las cuales devengan intereses trimestrales y vencen a la par dentro de 4 años. Calcule la tasa de
+cupón si el valor de mercado de la emisión es de $5 544 186 a la tasa de rendimiento
+del 15% capitalizable cada trimestre.
+Solución
+Para calcular la tasa de interés nominal que ofrece el emisor de las obligaciones
+es nece sario obtener primero el valor de los intereses devengados por los cupones.
+Si I es el interés trimestral devengado por los cupones, entonces es posible formar
+la siguiente ecuación de valor:
+−
+⎤
+⎡
+0.15
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+I
+5 544 186
+6 000 000 1
+0.15
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.15
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+=
++
+I
+5 544 186
+3 329 212.865
+11.87016504
+I
+$186 600
+Si los intereses son por $186 500, entonces:
+⎞
+⎛
+I
+i
+(6 000 000)
+(1)
+186 600
+=
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+donde i es la tasa de interés anual nominal.
+Por lo tanto, al despejar i se tiene que:
+i
+(186 600)(4)
+6 000 000
+i
+0.1244
+12.44% anual
+■
+Ejemplo 10.7
+Land Computer Co. ha emitido bonos corporativos con valor nominal de 1000 dólares
+cada uno redimible a la par, a 10 años de plazo y cupones semestrales con tasa de
+interés del 12% anual. Si los bonos pueden reembolsarse después de transcurridos 7 años,
+calcule el precio de compra para que produzcan un rendimiento del 14% anual capitalizable semestralmente.
+Matemáticas financieras

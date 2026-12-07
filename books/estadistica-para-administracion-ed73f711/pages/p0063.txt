@@ -1,0 +1,16 @@
+&QƥB@R
+Gráfica 9
+Calificaciones de 27 estudiantes del examen propedéutico para la maestría en Administración
+Calificaciones promedio
+Fuente: Datos del cuadro 1.34.
+Nota: La escala de calificaciones es de cero a diez puntos.
+F
+Figura 1.22 Polígono porcentual.
+En este último polígono se observa que 30% de los estudiantes que presentaron el examen obtuvieron una calificación promedio de 6.95 puntos y un poco más de 25% de ellos obtuvo en promedio 7.75 puntos.
+Construcción de los polígonos de frecuencias en Excel
+1. Se construye el cuadro de distribución de frecuencias, el cual debe contener la frecuencia absoluta o la frecuencia relativa, de acuerdo con el polígono que se quiera construir.
+Al cuadro de distribución de frecuencias se le debe agregar un intervalo clase antes de la primera clase con frecuencia cero, y otra más, al final, también con frecuencia cero. Esto último
+se hace con la finalidad de tener un gráfico cerrado.
+2. Se selecciona el rango con la información de la gráfica (conjunto de celdas que forman la columna ƒi o ƒi (%) ), de la barra de menú de comandos se selecciona la pestaña de Insertar, después se oprime el botón línea y aparece una ventana de gráficos. En este caso se selecciona línea 2D y la opción subtipo línea con marcadores (es la cuarta alternativa).
+F
+Figura 1.23

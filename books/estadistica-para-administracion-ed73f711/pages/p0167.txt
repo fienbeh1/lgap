@@ -1,0 +1,103 @@
+Experimentos, reglas de conteo y asignación de probabilidades
+¿De cuántas formas puede iniciarse la encuesta si se encuestarán dos municipios a la vez?
+Si del número de permutaciones de los numerales que identifican a los municipios, a, b, c y
+d, se toman dos a la vez, se obtiene un arreglo ordenado de 12 formas diferentes:
+{ab, ac, ad, ba, bc, bd, ca, cb, cd, da, db, dc} N 5 12
+n 5 4
+r 5 2
+4!
+(4
+2)
+4!
+2!
+P 5
+5 3
+4 5 12 formas
+P2
+En el espacio muestral hay parejas semejantes, porque cambian en el orden en que aparecen
+las letras. Si el orden no se considerara y no hubiera diferencia entre ab y ba, entonces las dos
+parejas se tomarían como un solo arreglo, el cual recibe el nombre de combinación.
+n 5 4
+r 5 2
+C 5
+3 5
+4!
+2!(4
+2)!
+4!
+2!2!
+C 5
+Como resultado se obtienen seis combinaciones y como no es importante el orden, el espacio
+muestral sería:
+{(ab, ba), (ac, ca), (ad, da), (bc, cb), (cd, dc), (db, bd)} N 5 6
+Utilizando la función de Excel para permutaciones:
+5COMBINAT(número, tamaño)
+5COMBINAT(4,2); el resultado es 6.
+2. La Editorial Atlántida cuenta para su campaña de promoción de nuevos materiales en el mes
+de junio, cuenta con siete representantes para primaria y secundaria (PS) y cinco para bachillerato y licenciatura (BL), la compañía editorial desea formar un equipo de trabajo para la
+zona norte del país compuesta de tres promotores de PS y 2 de BL, ¿de cuántas formas puede
+estructurarse el equipo de trabajo si:
+Puede pertenecer a este, cualquier PS y BL.
+⎤
+⎡
+C C 5
+⎡
+⎤
+⎤
+⎦⎥
+5!
+2!(5
+2)!
+7!
+3!(7
+3)!
+5!
+2!3!
+7!
+3!4!
+⎡
+⎣⎢
+⎤
+⎦⎥
+⎦⎥
+⎡
+⎣⎢
+⎣⎢
+⎦⎥
+⎣⎢
+5C3
+7 5 350 formas
+C2
+Utilizando la función de Excel para permutaciones:
+5[COMBINAT(5,2)]*[COMBINAT(7,3)]; el resultado es 350 formas.
+No pueden pertenecer a este dos BL determinados.
+C C 5
+⎡
+⎤
+⎡
+⎤
+⎤
+⎦⎥
+3!
+2!(3
+2)!
+7!
+3!(7
+3)!
+3!
+2!1!
+7!
+3!4!
+⎦⎥
+⎡
+⎣⎢
+⎤
+⎦⎥
+⎡
+⎣⎢
+⎣⎢
+⎦⎥
+⎣⎢
+3C3
+7 5 105 formas
+C2

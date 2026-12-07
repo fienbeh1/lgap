@@ -1,0 +1,59 @@
+CAPÍTULO 6 Distribuciones de probabilidad discreta
+Lanzamiento de la moneda
+Resultado
+Número
+posible
+Primero
+Segundo
+Tercero
+de caras
+T
+T
+T
+T
+T
+H
+T
+H
+T
+T
+H
+H
+H
+T
+T
+H
+T
+H
+H
+H
+T
+H
+H
+H
+Observe que el resultado cero caras ocurre sólo una vez; una cara ocurre tres veces; dos
+caras, tres veces, y el resultado tres caras ocurre una sola vez. Es decir, cero caras se presentó una de ocho veces. Por consiguiente, la probabilidad de cero caras es de un octavo; la probabilidad de una cara es de tres octavos, etc. La distribución de probabilidad se muestra en la
+tabla 6-1. Como uno de estos resultados debe suceder, el total de probabilidades de todos los
+eventos posibles es 1.000. Esto siempre se cumple. La gráfica 6-1 contiene la misma información.
+TABLA 6-1 Distribución de probabilidad de los eventos relativos a cero, una, dos y tres caras en tres
+lanzamientos de una moneda
+Número
+Probabilidad
+de caras,
+del resultado,
+x
+P (x)
+8  .125
+8 
+.375
+8 
+.375
+8 
+.125
+Total
+8  1 .000
+P (x)
+Probabilidad
+Número de caras
+GRÁFICA 6-1 Presentación gráfica del número de caras que resultan de tres lanzamientos
+de una moneda y la probabilidad correspondiente

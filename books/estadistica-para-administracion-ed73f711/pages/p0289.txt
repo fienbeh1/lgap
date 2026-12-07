@@ -1,0 +1,11 @@
+Capítulo 7
+Estadística
+inferencial
+Introducción
+Con la estadística se busca explicar muchos de los fenómenos o sucesos que se presentan en una
+población; por ejemplo, se quiere saber si en un mercado determinado un producto novedoso tendrá éxito o no, o bien si un determinado medicamento que cura un malestar será efectivo para una
+población adulta mayor de 40 años. Sin embargo, establecer con precisión si el producto será novedoso para toda una población o si el medicamento será efectivo para esa población adulta será
+muy difícil, ya que ello implicaría estudiar a todos y cada uno de los individuos que son compradores potenciales del nuevo producto, o estudiar el impacto del medicamento propuesto en la población adulta mayor de 40 años que sufre ese padecimiento en una región, un país o en el mundo.
+Como se observa, la solución de estos problemas no es sencilla. Por ello, en estadística se les da una
+solución muy cercana a la que se obtendría si se estudiara cada una de esas poblaciones en su totalidad. Sin embargo, solo se estudia parte de ellas; es decir, se obtiene una muestra de cada población, la cual se estudia, y con este estudio (de cada muestra) se infiere (o deduce) el comportamiento de su respectiva población, esto es, se generaliza el comportamiento de una población solo con
+el estudio de una de sus muestras.

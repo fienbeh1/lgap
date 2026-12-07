@@ -1,0 +1,48 @@
+/NQBDMS@IDR
+OQNONQBHNMDR
+Q@YNMDR
+BNDƥBHDMSDRDHMBQDLDMSNR
+5. Se determina la frecuencia correspondiente a cada intervalo real, tomando como base la clasificación previa en los intervalos ficticios (cuadro 1.31), y creamos el cuadro de distribución de
+frecuencias (cuadro 1.33).
+C
+Cuadro 1.33
+Clase
+Intervalos de clase reales
+Frecuencia absoluta ( fi )
+4.95-5.75
+5.75-6.55
+6.55-7.35
+7.35-8.15
+8.15-8.95
+8.95-9.75
+El cuadro de distribución de frecuencias por lo general se complementa, al realizar el cálculo
+de los siguientes elementos:
+Marca de clase (mi ). Punto medio del intervalo de clase. Para calcularla es necesario sumar
+los dos límites del intervalo real, y dividir esta suma entre dos.
+mi 5
+límite inferior real
+límite superior real
+(1.15)
+Frecuencia acumulada de la clase i (fi ). Se conoce como frecuencia acumulada de la clase i
+al número resultante de sumar la frecuencia de la clase i con la frecuencia de las clases que
+la anteceden. La última clase o intervalo en la tabla de frecuencias contiene como frecuencia acumulada el total de los datos.
+Este cálculo tiene como objetivo informar del número de datos que se encuentran distribuidos en los intervalos que anteceden al intervalo i, incluido este.
+Frecuencia relativa de la clase i ( fR). Es el cociente entre la frecuencia absoluta de la clase i
+( fi ) y el número total de datos (n).
+5 frecuencia en la clase
+total de datos
+f
+f
+n
+i
+i
+(1.16)
+R
+La frecuencia relativa muestra la proporción del número de casos que se han presentado en
+el intervalo i respecto al total de casos en la investigación.
+Cuando a este cociente se le multiplica por 100, entonces, la frecuencia relativa para cada
+clase queda expresada en porcentaje, lo cual permite realizar un análisis del comportamiento
+de los datos.
+Con base en las definiciones de los elementos anteriores, se puede construir un cuadro de
+distribución de frecuencia más completo. Para ello, reestructuraremos el cuadro 1.33 de la
+forma siguiente:

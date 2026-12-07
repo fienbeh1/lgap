@@ -1,0 +1,148 @@
+⎤
+⎡
+−
+0.30
+⎞
+−
++
+⎛
+⎥
+⎥⎥⎥⎥⎥⎥⎥
+⎢
+⎢⎢⎢⎢⎢⎢⎢
+⎠
+⎟⎟
+⎝
+⎜⎜
+20 000
+A
+50 000
++
+=
+0.30
+⎞
++
+⎛
+0.30
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+=
++
+A
+50 000
+9.514208713
+14 871.1177
+A  $3692.25
+■
+Ejemplo 7.17
+Yolanda compra un automóvil usado pagando $10 000 de enganche y el saldo en abonos mensuales durante 3 años. Si los primeros dos años debe pagar $3722.66 cada mes
+y el tercer año $7445.32 cada mes, ¿cuál es el precio de contado del automóvil, si la
+tasa de interés es del 15% anual capitalizable cada mes? ¿Cuál fue el interés total que
+se pagó por el financiamiento?
+Solución
+El diagrama de tiempo es:
+10 000
+3722.66
+3722.66
+3722.66
+7445.32
+7445.32
+7445.32
+36 meses
+P
+…
+…
+P es el precio de contado del automóvil.
+El precio de contado del automóvil es el enganche más el valor presente de los
+abonos. Si se toma el momento actual como fecha focal, se tiene la siguiente ecuación
+de valor:
+−
+−
+⎞
+⎞
+⎤
+⎤
+=
++
+0.15
+0.15
+−
++
+⎛
+−
++
+⎛
+⎠
+⎟⎟
+⎡
+⎠
+⎟⎟
+⎡
+⎝
+⎜⎜
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+−
+0.15
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+7445.32
+P
+10 000
+3722.66
++
+0.15
+0.15
+⎦
+⎣
+⎦
+⎣
+=
++
++
+P
+10 000
+76 777.01285
+61 223.11104
+P
+$148 000
+El interés total pagado por el crédito es la cantidad total pagada menos el precio
+de contado:
+=
++
++
+−
+=
+I
+10 000
+(3722.66)(24)
+(7445.32)(12)
+148 000
+$40 687.68
+■
+Ejemplo 7.18
+Daniela desea abrir su propia pastelería. Para lograrlo, solicitó un crédito a un organismo del gobierno estatal dedicado a apoyar a personas que desean independizarse
+abriendo un negocio. La cantidad solicitada fue por $170 000 a un plazo de 5 años y
+una tasa de interés del 16% anual capitalizable cada mes. El crédito se debe pagar
+mediante abonos mensuales iguales más 4 pagos adicionales de $15 000 cada año.
+Calcule el valor del pago mensual.
+Matemáticas financieras

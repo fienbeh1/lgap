@@ -1,0 +1,85 @@
+Sección A: Casos de negocios: Nacionales y globales
+C106
+son más o menos similares a las “supercomputadoras”
+del pasado; pueden procesar cantidades asombrosas de
+datos para ejecutar aplicaciones de software altamente
+complejas, y pueden acceder y almacenar enormes cantidades de información. Como consecuencia, los servidores son la base de los centros de administración de base
+de datos de la mayoría de las empresas.
+la empresa; sin embargo, los servidores de diferentes
+empresas son incompatibles.
+Con el tiempo, este problema se ha agudizado; las
+ventas de servidores han presentando un enorme aumento
+(el mercado de los servidores es de $25 000 millones al
+año), debido a su poder de cómputo siempre creciente
+y a su bajo costo en comparación con las computadoras mainframe. Conforme las empresas comenzaron a
+comprar cientos y miles de servidores para satisfacer sus
+crecientes necesidades de procesamiento de información,
+los fabricantes comenzaron a diseñar servidores montados en racks o en bastidor. Los servidores en bastidor
+vinculan a un servidor individual a un bastidor de 10
+servidores conectados; 10 racks crean una red de 100 servidores; 100 racks crean una red de 1 000 servidores, y
+así sucesivamente. Mediante software para vincular las
+operaciones de estos servidores en bastidor, las grandes
+empresas desarrollan lo que llaman “granjas de servidores” para administrar sus bases de datos. Las granjas de
+servidores “remotas” son centros físicamente separados
+compuestos por miles de servidores en bastidor unidos
+en red, que están bajo la constante vigilancia, monitoreo,
+mantenimiento y actualización de los ingenieros de TI de
+la empresa.
+Desde sus orígenes, el desarrollo de la industria de los
+servidores se ha visto afectado por la ausencia de estándares industriales comunes; cada fabricante de servidores
+ha buscado obtener una ventaja competitiva a partir de
+sus chips, software o incluso hasta del armazón o chasis
+de los servidores. (En el chasis del servidor se aloja y se
+une cualquier mezcla de componentes, como dispositivos de almacenamiento, microprocesadores, hardware
+de conexión de redes, sistemas de enfriamiento y tarjeta
+madre; un fabricante de servidores elige y, por tanto,
+determina el diseño inal del servidor). La mayoría de
+las empresas importantes que fabrican servidores, como
+IBM, HP y Dell, utilizan chips basados en una arquitectura computacional x86 iniciada por Intel, cuya licencia
+posee su principal competidor, AMD. Sin embargo, Sun,
+que alguna vez dominó el mercado de los servidores, utiliza sus chips y software patentados para alimentar sus
+servidores; en el pasado, Silicon Graphics también era un
+competidor en este mercado, con su solución de servidor
+de “supercómputo”. Los servidores que fabrican diferentes empresas también contienen una amplia variedad
+de sistemas de software, como el Solaris de Sun y el NT de
+Microsoft, patentados por esas empresas; y algunos operan con la plataforma de software abierto Linux. Debido
+a las diferentes coniguraciones de su hardware y software, no es fácil combinar los servidores que producen
+distintas empresas en un sistema integrado.
+Por otra parte, los sistemas interconectados de servidores poderosos que en muchos aspectos semejan la
+forma en que opera una sola computadora reciben el
+nombre de cluster computacional. En el cluster computacional los servidores están conectados entre sí por
+medio de vastas redes de área local (LAN) que pasan
+a través de diferentes divisiones o funciones de una
+empresa para realizar complejas aplicaciones de software, como la planeación de los recursos empresariales
+(ERP), por ejemplo. También se utilizan para manejar
+aplicaciones soisticadas, como el diseño de producto
+asistido por computadora o la administración de relaciones con el cliente dentro de las funciones, como investigación y desarrollo (R&D) o ventas y marketing. Los
+clusters también se implementan con el in de mejorar
+el desempeño computacional de diversas tareas basadas
+en enormes cantidades de información; ofrecer capacidades de respaldo de datos en caso de fallas de cómputo;
+u ofrecer procesamiento adicional de información o
+de capacidad de almacenamiento necesaria para hacer
+frente a los periodos pico de las demandas de los usuarios
+en los servidores; ya sea de usuarios internos de las 9 a
+las 11 a. m. y de 1 a 3 p. m., o de usuarios de internet
+entre 5 y 10 p. m. a diario.
+Esto ocasiona grandes problemas a las grandes o
+medianas empresas, que son los principales compradores de los servidores estandarizados, “de marca” que
+ofrecen los principales fabricantes de computadoras. Los
+directivos de TI de cada empresa deben elegir la marca
+de servidor que pueda desarrollar mejor el conjunto de
+aplicaciones necesarias para administrar sus actividades
+corporativas de la cadena de valor, y procesar y almacenar su base de datos. Una vez que una empresa ha
+elegido una marca de servidor o “plataforma”, por ejemplo, la de Sun o HP, queda cautiva de ese fabricante de
+servidores, debido a los enormes problemas para lograr
+que servidores de diferentes empresas funcionen juntos
+con facilidad. Esto es muy molesto para las empresas.
+Con frecuencia, un servidor producido por un fabricante de computadoras está conigurado de forma tal
+que le permite desarrollar aplicaciones computacionales
+especíicas, como procesar datos, alojar páginas web o
+administrar bases de datos masivas, de manera mucho
+más eiciente que los servidores del fabricante actual de
+Como se observó antes, los enormes racks de servidores o las soluciones de clusters de servidores son mucho
+más lexibles y rentables que utilizar una sola computadora mainframe de velocidad o capacidad comparables.
+Sin embargo, para ofrecer la más alta calidad y la solución
+más rentable, las empresas también deben adaptarse a

@@ -1,0 +1,47 @@
+Leyes de la probabilidad
+La probabilidad de que una empresa seleccionada al azar sea de tamaño pequeño:
+ppe 5 100/630 5 0.16
+Tamaño de empresa 5 pmi 1 ppe 1 pme
+Tamaño de empresa 5 30
+El valor de cada estrato no es equiprobables.
+2. Se lanza un dado cargado, siendo la cara con el número tres la que tiene el doble de posibilidades de ocurrir más veces que cualquiera de las demás caras. Encontrar la probabilidad de los
+siguientes sucesos:
+Espacio muestral
+S 5 {1, 2, 3, 4, 5, 6,} N 5 6
+A: que aparezca el número cuatro.
+A 5 {4}
+nA 5 1
+B: que aparezca un número mayor que cuatro
+B 5 {5,6}
+nB 5 2
+C: que aparezca un número menor que cuatro
+C 5 {1,2,3}
+nC 5 3
+El espacio muestral está formado por seis puntos muestrales mutuamente excluyentes entre sí; por tanto, se tienen seis resultados de probabilidad, de los cuales cinco son iguales y el
+tercero es el doble de los demás.
+P(S) 5 p 1 p 1 2p 1 p 1 p 1 p 5 7p
+Si: 7p 5 1 y despejando p se obtiene la probabilidad para cada punto muestral: p 5 1/7.
+Al sumar las probabilidades de cada punto muestral, estas deben ser igual que uno, porque
+la probabilidad del espacio muestral es de uno. Como la suma de probabilidades es 7p y al
+igualarla a uno se forma una ecuación de primer grado con una incógnita p, al resolver la
+ecuación, el valor de p es igual que 1/7; a su vez, este valor se sustituye en la ecuación:
+P(S) 5 1/7 1 1/7 1 2/7 1 1/7 1 1/7 1 1/7 1 1/7
+P(S) 5 7/7 5 1
+Cálculo de la probabilidad de los sucesos:
+P(A) 5 {p4}
+P(A) 5 1/7
+P(B) 5 {p5, p6}
+P(B) 5 1/7 1 1/7 5 2/7
+P(C) 5 {p1, p2, p3}
+P(C) 5 1/7 1 1/7 1 2/7 5 4/7
+3. En la cafetería móvil de la Universidad, la probabilidad de que un estudiante pida un sándwich
+es el doble que los demás puntos muestrales y el triple de pedir un refresco. ¿Cuál es la probabilidad de que la siguiente persona que atienda el encargado le pida solo un refresco?
+S 5 { sopas, sándwiches, tortas, galletas, cacahuates, chocolates, barras de amaranto,
+refresco} N 5 8
+P(S) 5 p1 1 2p2 1 p3 1 p4 1 p5 1 p6 1 p7 1 3p8 5 11p
+Si: 11p 5 1 y despejando p se obtiene la probabilidad para cada punto muestral: p 5 1/11.
+P(S) 5 (1/11)p 1 (2/11)p 1 (1/11)p 1 (1/11)p 1 (1/11p) 1 (1/11p)
+1 (1/11)p 1 (3/11)p 5 (11/11)p
+Cálculo de la probabilidad del suceso:
+P(R) 5 {p8}
+P(R) 5 3/11 5 0.273

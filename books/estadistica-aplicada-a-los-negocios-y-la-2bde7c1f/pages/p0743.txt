@@ -1,0 +1,86 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Casos
+A.
+El Century National Bank
+¿Hay alguna relación entre la ubicación de la sucursal bancaria y
+el hecho de que un cliente tenga una tarjeta de débito? Con base
+en la información disponible, elabore una tabla que muestre la
+relación entre estas dos variables. Con un nivel de significancia
+de 0.05, ¿es posible concluir que hay una relación entre la ubicación de la sucursal y un cliente con tarjeta de débito?
+la investigación es: ¿Afecta el consumo de alcohol la habilidad
+del conductor y, por lo tanto, aumenta el número de errores de
+conducción?
+Thomas considera que la distribución de las calificaciones
+en la prueba de manejo no sigue una distribución normal, y, en
+consecuencia, deberá utilizar una prueba no paramétrica. Como
+las observaciones son apareadas, decide emplear las pruebas de
+los signos y de Wilcoxon por rangos con signo.
+B.
+Thomas Testing Labs
+John Thomas, propietario de Thomas Testing, durante cierto
+tiempo trabajó como contratista para compañías de seguros en
+lo que concierne a los conductores en estado de ebriedad. Para
+mejorar sus capacidades de investigación, hace poco compró el
+Rupple Driving Simulator. Este dispositivo permite que un sujeto
+haga una “prueba del camino” y proporciona una calificación que
+indica el número de errores de conducción cometidos durante la
+prueba de manejo. Las calificaciones más altas indican más errores, por ejemplo, no detenerse por completo en una señal de
+alto, no utilizar las señales de vuelta, no tener precaución en el
+pavimento húmedo o con nieve, etc. Durante la prueba del camino, los problemas aparecen al azar, y no se presentan todos los
+problemas en cada prueba del camino. Éstas son ventajas
+importantes para el Rupple Driving Simulator debido a que los
+sujetos no tienen ventaja al realizar la prueba varias veces.
+Errores de conducción
+Errores de conducción
+Sin
+Con
+Sin
+Con
+Sujeto
+alcohol
+alcohol
+Sujeto
+alcohol
+alcohol
+Con el nuevo simulador de conducción, Thomas quiere
+estudiar con detalle el problema de la conducción en estado de
+ebriedad. Inicia con una selección de una muestra aleatoria de 25
+conductores, y pide a cada individuo seleccionado tomar la prueba de conducción en el simulador. En la siguiente tabla se registra el número de errores de cada conductor. Luego, pide a cada
+integrante del grupo que beba tres latas de 16 onzas de cerveza
+en un periodo de 60 minutos y regrese al simulador para hacer
+otra prueba de conducción. En la tabla también se muestra el
+número de errores después de beber la cerveza. La pregunta de
+a)
+Compare los resultados que se obtuvieron con los dos procedimientos. Realice una prueba apropiada de hipótesis
+para determinar si el alcohol se relaciona con errores al conducir.
+b)
+Redacte un reporte acerca de sus resultados.
+Test de práctica
+Parte 1: Objetivo
+1. Se requiere un
+nivel de medición para la prueba de bondad de ajuste ji cuadrada.
+1.
+2. ¿Cuál de los siguientes no es una característica de la distribución ji cuadrada? (Sesgo positivo, basada en grados de libertad,
+no puede ser negativa, cuando menos 30 observaciones.)
+2.
+3. En una tabla de contingencia, ¿cuántas colas de cada variable se consideran?
+3.
+4. En una tabla de contingencia, hay cuatro filas y tres columnas; por lo tanto, hay
+grados de libertad.
+4.
+5. En una prueba de bondad de ajuste, el valor crítico de ji cuadrada se basa en
+. (Tamaño de la muestra, número de categorías, número de variables o ninguna de las anteriores.)
+5.
+6. En una prueba de signos, ¿las muestras son dependientes o independientes?
+6.
+7. En una prueba de signos de ocho observaciones apareadas, el estadístico de prueba es la distribución
+(Binomial, z, t
+o ji cuadrada.)
+7.
+8. ¿Cuál es la diferencia principal entre la prueba de Kruskal-Wallis y la de suma de los rangos de Wilcoxon? (Una se basa en muestras dependientes y la otra en muestras independientes, uno sirve para comparar dos muestras independientes y la otra para
+comparar dos o más muestras independientes.)
+8.
+9. ¿Bajo qué condiciones puede el coeficiente de rango de correlación ser menor a 1.00?
+10. La prueba de Kruskal-Wallis se utiliza en vez de la ANOVA cuando no se cumple uno de los siguientes criterios: (población normal, desviaciones estándar normales, más de 12 elementos en la muestra, las poblaciones son independientes.)
+9.
+10.

@@ -1,0 +1,144 @@
+Por lo tanto,
+⎤
+⎠
+⎟⎟
+⎡
+⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢
+⎞
+⎛
+(130 000)
+0.30
+⎝
+⎜⎜
+−
+−
+log 1
+5518.70
+= −
+log 0.4110931922
+⎦
+⎣
+n
+log1.025
+=
+⎞
++
+⎛
+log 1
+0.30
+⎝
+⎜⎜
+⎠
+⎟⎟
+n  36 meses
+■
+Ejemplo 7.14
+Tomás se ganó $9 500 000 en el sorteo Melate. Deberá pagar un 7% de impuesto estatal
+y el resto piensa depositarlo en un fondo de inversión que le da el 8.15% anual compuesto cada mes, e ir retirando $50 000 mensuales a fin de vivir un tiempo sin trabajar
+hasta que el dinero se acabe. ¿Cuántos retiros podrá efectuar?
+Melate es un sorteo realizado
+por Pronósticos para la Asistencia Pública, Organismo
+Público Descentralizado del
+Gobierno Federal.
+Solución
+El 7% de 9 500 000 son $665 000. De este modo, la cantidad que queda después del pago
+del impuesto, y que será invertida, es $8 835 000.
+En el ejemplo 7.13 se despejó n de la fórmula del valor presente; por lo tanto,
+⎡
+⎤
+⎞
+⎛
+(8 835 000)
+0.0815
+⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥
+⎠
+⎟⎟
+⎝
+⎜⎜
+−
+−
+⎡
+⎤
+P i
+−
+−
+log 1
+⎣
+⎢⎢
+⎦
+⎥⎥
+log 1
+50 000
+A
+=
+−
+−
+log(
+0.2)
+log1.006791667
+=
+⎣
+⎦
+n
++
+=
+i
+log(1
+)
++
+⎛
+⎞
+log 1
+0.0815
+⎝
+⎜⎜
+⎠
+⎟⎟
+Al intentar obtener el logaritmo de  0.2, la calculadora marca error. Usted recordará que el logaritmo de un número negativo no existe; por lo tanto, el problema no
+tiene solución. ¿Qué es lo que está pasando? ¿Cómo se puede interpretar el que no haya
+solución?
+Al calcular el interés generado por los $8 835 000 al final del primer mes de inversión, se obtiene,
+⎠
+⎟⎟
+=
+I
+(8 835 000)
+0.0815
+(1)
+$60 004.38
+⎞
+⎛
+⎝
+⎜⎜
+=
+Esto significa que al retirar $50 000 al mes se está retirando una cantidad menor
+que el interés generado por el capital. Por lo tanto, el capital original nunca se terminará; al contrario, irá creciendo, como se puede ver en los primeros cuatro renglones
+de la tabla siguiente:
+Fin de mes
+Capital
+Interés mensual
+Retiro mensual
+($)
+($)
+($)
+Monto
+($)
+8 835 000.00
+60 004.38
+50 000.00
+8 845 004.38
+8 845 004.38
+60 072.32
+50 000.00
+8 855 076.70
+8 855 076.70
+60 140.73
+50 000.00
+8 865 217.43
+8 865 217.43
+60 209.60
+50 000.00
+8 875 427.03
+Anualidades vencidas, anticipadas y diferidas

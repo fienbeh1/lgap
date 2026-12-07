@@ -1,0 +1,40 @@
+CAPÍTULO 1 ¿Qué es la estadística?
+• Una muestra aleatoria de 1 260 graduados de marketing de escuelas que imparten la
+carrera en cuatro años mostró que su sueldo inicial promedio era de 42 694 dólares. Por
+lo tanto, se estima que el sueldo inicial promedio de todos los graduados de contabilidad
+de instituciones que imparten la carrera en cuatro años es de 42 694 dólares.
+La relación entre una muestra y una población se presenta abajo. Por ejemplo, desea
+calcular los kilómetros promedio por litro de los vehículos SUV (sport utility vehicles). Se eligen seis SUV de la población. Se emplea la cantidad promedio de KPL (kilómetros por litro) de
+los seis para calcular la cantidad de MPG en el caso de la población.
+Población
+Todos los elementos
+Muestra
+Elementos elegidos
+entre la población
+En seguida aparece un ejercicio de autoevaluación. Estos ejercicios se encuentran intercalados en cada capítulo. Someten a prueba su comprensión del material precedente. La respuesta y método de solución aparecen al final del capítulo. La respuesta a la siguiente autoevaluación se encuentra en la página 19. El lector debe intentar resolverlos y después comparar su respuesta.
+Le recomendamos que realice
+el ejercicio de autoevaluación.
+Autoevaluación 1-1
+Las respuestas se localizan al final del capítulo.
+La empresa de publicidad Brandon and Associates, con sede en Atlanta, solicitó a una muestra
+de 1 960 consumidores que probaran un platillo con pollo recién elaborado por Boston Market. De
+las 1 960 personas de la muestra, 1 176 dijeron que comprarían el alimento si se comercializaba.
+a)
+¿Qué podría informar Brandon and Associates a Boston Market respecto de la aceptación en la
+población del platillo de pollo?
+b)
+¿Es un ejemplo de estadística descriptiva o estadística inferencial? Explique su respuesta.
+1.5 Tipos de variables
+Existen dos tipos básicos de variables: 1) cualitativas y 2) cuantitativas (vea gráfica 1-2).
+Cuando la característica que se estudia es de naturaleza no numérica, recibe el nombre de
+variable cualitativa o atributo. Algunos ejemplos de variables cualitativas son el género, la
+filiación religiosa, tipo de automóvil que se posee, estado de nacimiento y color de ojos.
+Cuando los datos son de naturaleza cualitativa, importa la cantidad o proporción que caen
+dentro de cada categoría. Por ejemplo, ¿qué porcentaje de la población tiene ojos azules?
+¿Cuántos católicos o cuántos protestantes hay en Estados Unidos? ¿Qué porcentaje del total
+de automóviles vendidos el mes pasado eran SUV? Los datos cualitativos se resumen en
+tablas o gráficas de barras (capítulo 2).
+Variable cualitativa.
+OA4 Distinguir entre una
+variable cualitativa y una
+variable cuantitativa.

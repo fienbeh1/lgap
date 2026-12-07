@@ -1,0 +1,53 @@
+17.5 Prueba de hipótesis de que la distribución de datos proviene de una población normal
+Ejercicios
+9.
+Con las siguientes hipótesis:
+H0: 40% de las observaciones se encuentra en la categoría A, 40% en la categoría B y 20%
+en la C.
+H1: La distribución de las observaciones no es como se describe en H0.
+fo
+Categoría
+Una muestra de 60 dio los resultados que se muestran a la izquierda.
+a) Formule la regla de decisión con el nivel de significancia de 0.01.
+b) Calcule el valor de ji cuadrada.
+c) ¿Cuál es su decisión respecto de H0?
+10. Al jefe de seguridad de Mall of the Dakotas se le pidió estudiar el problema de la pérdida de mercancía. Seleccionó una muestra de 100 cajas que se manipularon de forma indebida y averiguó
+que, en 60 de ellas, los pantalones, zapatos y demás mercancía faltante se debía a hurtos en las
+tiendas. En otras 30 cajas, los empleados sustrajeron las mercancías, y en las restantes 10, lo atribuyó a un control de inventario deficiente. En su reporte a la gerencia del centro comercial, ¿es
+posible que concluyera que tal vez el hurto sea el doble de la causa de la pérdida en comparación
+con el robo por parte de los empleados o un control de inventario deficiente, y que el robo por
+parte de los empleados y el control de inventario deficiente quizá sean iguales? Utilice el nivel de
+significancia 0.02.
+11. El departamento de tarjetas de crédito del Carolina Bank sabe por experiencia que 5% de sus tarjetahabientes terminó algunos años de la preparatoria, 15%, la preparatoria, 25%, algunos años
+de la universidad, y 55%, una carrera. De los 500 tarjetahabientes a quienes se les llamó por no
+pagar sus cargos del mes, 50 terminaron algunos años de preparatoria, 100, la preparatoria, 190,
+algunos años de la universidad, y 160 se graduaron de la universidad. ¿Es posible concluir que la
+distribución de los tarjetahabientes que no pagan sus cargos es diferente a los demás? Utilice el
+nivel de significancia 0.01.
+12. Durante muchos años, los ejecutivos de televisión dieron crédito a la pauta de que 30% de la
+audiencia veía cada una de las cadenas televisivas de mayor audiencia, y 10%, canales de televisión por cable durante una noche a la semana. Una muestra aleatoria de 500 televidentes del área
+de Tampa-St. Petersburg, Florida, el pasado lunes por la noche, reveló que 165 hogares sintonizaron la filial ABC, 140, la filial CBS, 125, la filial NBC, y el resto vio un canal de televisión por cable.
+Con un nivel de significancia de 0.05, ¿es posible concluir que la pauta aún es razonable?
+A
+B
+C
+17.5 Prueba de hipótesis de que
+la distribución de datos proviene
+de una población normal
+En la sección 17.2, a partir de la página 649, utilizamos la prueba de bondad de ajuste para
+comparar un conjunto observado con un conjunto esperado de observaciones. En el ejemplo
+sobre Bubba’s Fish and Pasta, las frecuencias observadas son los platillos seleccionados por
+una muestra de 120 adultos. Determinamos las frecuencias esperadas asumiendo que no
+existe preferencia por ninguno de los cuatro platillos, así que se espera que una cuarta parte,
+o 30 adultos, elijan cada platillo. En esta sección comparamos las frecuencias observadas,
+agrupadas en una distribución de frecuencia, con las esperadas si las observaciones muestrales provienen de una población normal. ¿Por qué es importante esta prueba? En la sección
+11.4, al hacer la prueba para encontrar diferencias entre las medias, asumimos que ambas
+poblaciones seguían la distribución normal. Partimos de la misma suposición en la sección
+12.4 cuando tratamos el tema de ANOVA, y en la sección 13.6, cuando describimos la distribución de los residuos en una ecuación de regresión de mínimos cuadrados. En la sección 13.6 asumimos que la distribución de los residuos seguía una distribución de probabilidad normal.
+OA4 Realizar una prueba de
+hipótesis para verificar que
+los datos agrupados en una
+distribución de frecuencia son
+una muestra de una
+población normal.
+El siguiente ejemplo muestra los detalles de esta prueba de bondad de ajuste.

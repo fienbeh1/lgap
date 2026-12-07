@@ -1,0 +1,54 @@
+17.7 Análisis de tablas de contingencia
+a)
+¿Cómo se denomina esta tabla?
+b)
+Formule las hipótesis nula y alternativa.
+c)
+¿Cuál es su regla de decisión?
+d)
+Determine el valor de ji cuadrada.
+e)
+Tome una decisión respecto de la hipótesis nula. Interprete el resultado.
+Ejercicios
+17. La directora de publicidad del Carolina Sun Times, el periódico más importante de Carolina del
+Norte y del Sur, estudia la relación entre el tipo de comunidad en que residen sus suscriptores y la
+sección del periódico que leen primero. De una muestra de lectores recopiló la siguiente información.
+Noticias
+Tiras
+nacionales
+Deportes
+cómicas
+Ciudad
+Suburbios
+Rural
+Con un nivel de significancia de 0.05, ¿se puede concluir que existe relación entre el tipo de comunidad donde reside la persona y la sección del periódico que lee primero?
+18. Se considera usar cuatro marcas de lámparas en el área de ensamblado final de la planta Saturn
+de Spring Hill, Tennessee. El director de compras pidió muestras de 100 lámparas de cada fabricante. Los números de lámparas aceptables e inaceptables de cada fabricante aparecen en la
+siguiente tabla. Con un nivel de significancia de 0.05, ¿hay una diferencia entre las calidades de
+las lámparas?
+Fabricante
+A
+B
+C
+D
+Inaceptable
+Aceptable
+Total
+19. El departamento de control de calidad de Food Town, Inc., cadena de abarrotes del norte de
+Nueva York, mensualmente compara los precios registrados con los precios anunciados. La
+siguiente tabla resume los resultados de una muestra de 500 artículos del mes pasado. La gerencia de la compañía quiere saber si existe relación entre las tasas de error de los artículos con precios normales y los artículos con precios especiales. Utilice el nivel de significancia 0.01.
+Precio regular
+Precio especial anunciado
+Precio bajo
+Precio mayor
+Precio correcto
+20. El uso de teléfonos celulares en automóviles aumentó de forma impresionante en los últimos años.
+El efecto en los índices de accidentes es de interés para los expertos de tránsito, así como para
+los fabricantes de teléfonos celulares. ¿Es más probable que quien usa un teléfono celular se vea
+involucrado en un accidente de tránsito? ¿Cuál es su conclusión a partir de la siguiente información? Utilice el nivel de significancia 0.05.
+Tuvo un accidente
+No tuvo un accidente
+el año pasado
+el año pasado
+Usa teléfono celular
+No usa teléfono celular

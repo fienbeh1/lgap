@@ -1,0 +1,47 @@
+Capítulo 11 Intangibles
+de amortización, es preciso establecer si tienen vida útil limitada o no. Los activos intangibles cuya
+vida útil es ilimitada o indefi nida se mantienen intactos hasta que pierdan su valor. En ese momento se
+cancelan totalmente.
+Casi siempre, las normas de información fi nanciera establecen que el costo de los activos intangibles debe ser absorbido por medio de la amortización, en los costos y gastos de los periodos que resulten benefi ciados de ellos. La amortización deberá hacerse mediante un método racional, sistemático y
+consistente durante el término de vida útil estimada del intangible.
+En el caso de que la vida útil del activo intangible esté limitada por ley, reglamento, contrato o su
+misma naturaleza, su periodo de amortización no podrá ser mayor al que establece dicho documento o
+contrato y, por lo general, se realiza aplicando el método de línea recta .
+En el caso de que la vida útil de los activos intangibles no esté limitada a un periodo fi jo, puede
+hacerse una estimación de ese periodo para ser amortizados durante este. Aun en los casos en que no
+exista evidencia de que el intangible vaya a perder valor para la entidad porque, debido a sus características, pudiera subsistir durante un tiempo, es necesario amortizarlo observando el criterio prudencial .
+Cuando se determine que el activo intangible ha perdido su valor, su importe no amortizado debe
+cancelarse con cargo a los resultados de operación del periodo en que ocurre. Cuando se establece que
+el término de vida del intangible ha cambiado, su valor no amortizado debe amortizarse durante el nuevo
+término de vida.
+Los procedimientos contables para amortizar activos intangibles son semejantes a los que se emplean con los activos tangibles depreciables. En este caso, el costo de los intangibles debe amortizarse
+de una manera sistemática durante su vida útil estimada. El método de amortización en línea recta es el
+que generalmente se utiliza, a menos que la administración juzgue necesario emplear otro. Por ejemplo,
+si existe evidencia de que la utilización de activos intangibles es más intensa en los primeros años de su
+vida útil, debe emplearse un método de amortización acelerada .
+Para amortizar el costo de un activo intangible se requiere de un cargo a la cuenta gastos de amortización y un abono a la cuenta del activo intangible en cuestión, el cual se presenta en el balance. Para
+los activos intangibles no es necesario mantener una cuenta del activo intangible que represente el costo
+no amortizado, como en el caso de los activos fi jos para los que es indispensable mantener una cuenta
+de depreciación acumulada . El asiento de diario necesario para registrar esta transacción se ilustra en
+seguida con la amortización de un activo intangible :
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31
+Gastos de amortización/Activo intangible
+$35 000
+Activo intangible
+$35 000
+Para registrar la amortización de un activo intangible.
+El gasto por amortización del activo intangible puede ser un costo de fabricación o gasto de operación, según la naturaleza del activo intangible. Por ejemplo, la amortización de la patente de un proceso
+de manufactura es parte de los costos de fabricación, mientras que la amortización de una marca registrada, utilizada para promover algún producto, es un gasto de ventas.
+Presentación de los activos intangibles
+De acuerdo con las normas internacionales de información fi nanciera , los activos intangibles deberán
+presentarse en el último grupo de activos del balance general. Cuando sean importantes, deberán distinguirse los diferentes conceptos de activos intangibles, ya sea en el mismo balance general o en una
+nota, especifi cando el método y el plazo de amortización empleado para cada uno. Cuando un intangible
+haya perdido su valor económico, y por tanto se cargue a resultados, deben revelarse las circunstancias
+que obligaron a ello.
+En lo referente a la amortización de los activos intangibles, debe informarse en los estados fi nancieros el método de amortización utilizando la vida útil estimada, así como el monto de la amortización
+por el presente año.
+El periodo que ha servido como base para amortizar el costo de los activos intangibles debe revisarse regularmente para determinar si se han presentado circunstancias que indiquen un cambio en la

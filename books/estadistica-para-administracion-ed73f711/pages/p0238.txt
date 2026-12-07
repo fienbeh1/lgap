@@ -1,0 +1,53 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Distribuciones continuas de probabilidad
+Hay una gran variedad de variables que tienen una distribución de probabilidad de este tipo, entre
+las que destacan:
+La distribución de probabilidad uniforme.
+La distribución de probabilidad exponencial.
+La distribución de probabilidad normal.
+La distribución de probabilidad X2(Ji-cuadrada).
+Distribución t de Student.
+En este capítulo se revisarán las tres primeras, y de manera muy particular la distribución de probabilidad normal, tal vez la más importante de todas ellas.
+Distribución de probabilidad uniforme
+Es la distribución continua de probabilidad en la cual todos los valores que toma la variable en el
+intervalo o rango que la define tienen el mismo valor de probabilidad.
+Un ejemplo clásico de esta distribución de probabilidad lo representa el lanzamiento de un
+dado. En este experimento, el lado de valor 1 tendría una probabilidad de 1/6, el lado de valor 2
+también 1/6, y así sucesivamente, hasta el lado de valor 6, cuya probabilidad de ocurrencia también
+sería 1/6 .
+Al tratarse de una distribución de probabilidad de una variable aleatoria continua, la medición
+de la probabilidad de ocurrencia de un valor específico (x) de la variable dentro de un intervalo de
+medición de esta (Y1-Y2), se define como
+#
+#
+(
+)
+intervalo de definición
+P Y
+x
+Y
+Y
+Y
+Para explicar esta probabilidad, suponga una compañía que elabora vinos de mesa. Su producto principal es el vino de mesa de 125 ml, pero su línea de envasado llena las botellas entre 120
+y 130 ml. La compañía desea saber la probabilidad de que una sola botella (x) pueda contener
+entre 125 y 128 ml.
+Para este ejemplo la solución podría presentarse como:
+Intervalo de definición 5 130 2 120 5 10 ml
+Intervalo de medición de la probabilidad: Y1 2 Y2 5 128 2 125 5 3 ml
+#
+#
+(125
+128)
+P
+x
+P(125 # x # 128) 5 0.30
+En este problema puede observarse que la media de llenado es 125 ml, producto de sumar los límites del intervalo de definición de la variable y de dividirlo entre dos. Con base en ello puede
+establecerse que la media (valor esperado) para una distribución de probabilidad uniforme se
+calcula mediante la siguiente relación:
+( )
+E x
+a
+b
+donde:
+a 5 límite inferior del intervalo de definición.
+b 5 límite superior del intervalo de definición.

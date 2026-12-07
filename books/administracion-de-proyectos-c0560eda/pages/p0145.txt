@@ -1,0 +1,108 @@
+Planifi cación del proyecto 121
+La mayoría de los requisitos del proyecto fueron plasmados en el contrato. A continuación se lista un subconjunto de ellos.
+ID
+FUENTE
+P01
+Los pagos al cliente se realizarán a través de depósitos bancarios en los plazos
+pactados en el contrato, previa entrega de los reportes planeados.
+Proveedor
+Media
+P02
+Se revisará semanalmente el avance del proyecto con la participación de al menos
+el representante del cliente y del proveedor (lo especifi ca el contrato).
+Cliente
+Alta
+P03
+Cualquier cambio del consultor deberá ser aprobado por el cliente.
+Cliente
+Alta
+P04
+Los resultados intermedios y fi nales se entregarán en medios electrónicos y en
+papel, fi rmados por ambas partes, una vez aprobados.
+Cliente y proveedor
+Alta
+P05
+Los consultores, en acuerdo con los clientes, evaluarán la capacidad de directores y gerentes para implantar los nuevos procesos y prever capacitación, si fuera
+necesario.
+Otros proyectos
+exitosos del
+proveedor
+Media
+P06
+El consultor senior que encabece el proyecto deberá estar certifi cado con ISO 9000
+(muy deseable).
+Cliente
+Media
+P07
+Toda la información del proyecto es estrictamente confi dencial sin límite de tiempo y
+sólo el cliente tiene autoridad para comunicar su contenido.
+Cliente
+Alta
+Cliente
+Alta
+P08
+Los retrasos respecto del cronograma mayores a una semana causarán penalización
+a la fi rma consultora si los mismos no tienen como causa problemas o incumplimientos del cliente (lo especifi ca el contrato).
+…
+…
+…
+…
+Matriz de rastreo de objetivos de negocio involucrados en el proyecto vs requisitos de productos/servicios.
+ID
+REQUISITOS DE PRODUCTOS/SERVICIOS
+B02.1
+B03.1
+B03.2
+B04
+F01
+La fi rma consultora determinará los procesos que deben ser mejorados para lograr
+los objetivos del proyecto y sus aportaciones a los objetivos del negocio.
+X
+X
+X
+X
+F02
+La fi rma consultora deberá determinar los problemas actuales para cada proceso
+objeto de estudio, empleando el método de su elección e involucrando a los clientes.
+X
+X
+X
+X
+F03
+La fi rma consultora deberá determinar, para cada proceso objeto de estudio, los indicadores a evaluar, así como su medición actual (línea base) para, una vez implantados los nuevos procesos, medir la mejora. Involucrará a los clientes para este fi n.
+X
+X
+X
+X
+F04
+En colaboración con los clientes, la fi rma consultora deberá proponer mejoras a
+los procesos analizados.
+X
+X
+X
+X
+F05
+La fi rma consultora deberá elaborar un informe de resultados para las fases de
+análisis, propuesta de mejoras e implantación.
+X
+X
+X
+X
+E01
+La empresa consultora deberá entregar el nuevo Manual de procesos.
+X
+E02
+La fi rma consultora deberá entregar el nuevo Manual organizacional.
+X
+E03
+Clientes y consultores evaluarán los logros de forma conjunta de acuerdo con el
+cronograma del proyecto.
+X
+X
+X
+X
+E04
+Los manuales seguirán los formatos sugeridos por ISO 9000.
+X
+…
+…….

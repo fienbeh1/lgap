@@ -1,0 +1,39 @@
+6 Administración de proyectos
+(Entendemos por línea base el estado en que se encuentran los documentos en el momento de su aprobación al fi nal de la planifi cación, previo al arranque de la ejecución
+del proyecto.)
+1. Enunciado del trabajo a realizar.
+2. Acta (o carta) constitutiva del proyecto.
+3. Estrategia metodológica.
+4. Enunciado del alcance.
+5. Estructura de desglose del trabajo (EDT) del proyecto.
+6. Cronograma.
+7. Presupuesto y flujo de efectivo (o flujo de caja).
+8. Recurso humano requerido y su costo.
+9. Plan de riesgos.
+10. Planes subsidiarios: de calidad, comunicaciones, contrataciones y adquisiciones.
+Los documentos 1 y 2 están asociados con el proceso de iniciación. El primero es la entrada del mismo, y nos permite describir el objetivo del proyecto y las especifi caciones
+del producto a lograr; el segundo es la salida del proceso, y constituye el acta formal de
+aprobación del proyecto.
+Los escritos 3, 4 y 5 —ya en el dominio del proceso de planifi cación— están relacionados con la formulación del proyecto y nos permiten dejar en claro sus alcances.
+El documento 6, el cronograma, es un diagrama de barras que nos muestra las actividades del proyecto y los tiempos en que se llevarán a cabo. Puede incluir un cronograma
+de hitos (un hito es “un punto o evento signifi cativo dentro de un proyecto”).
+El presupuesto y fl ujo de efectivo o fl ujo de caja (documento 7) especifi can los costos
+y la manera en que se recibirán y entregarán los recursos fi nancieros del proyecto.
+El recurso humano requerido (documento 8) lista a las personas que participarán en
+el equipo de trabajo y sus tasas de costo por hora.
+Los expedientes 9 y 10 son planes de trabajo desarrollados para atender los aspectos
+relacionados con los riesgos, calidad, comunicaciones y adquisiciones asociados con el
+proyecto.
+Hay que aclarar que es común que se identifi que el plan del proyecto solamente con
+el cronograma, lo cual constituye una visión muy estrecha. Por otro lado, se suele llamar
+“calendario” al cronograma. Esto es un error, ya que el calendario de un proyecto permite
+especifi car solamente los días del año laborables y los horarios de trabajo.
+En los capítulos correspondientes del libro estudiaremos la manera concreta de producir cada uno de estos documentos.
+Interesados en el proyecto
+Personas y organizaciones, como clientes, patrocinadores, organización ejecutante y el
+público, involucrados activamente en el proyecto, o cuyos intereses pueden verse afectados de manera positiva o negativa por su ejecución o conclusión. Pueden infl uir en
+el proyecto y sus productos entregables. También son conocidos como los involucrados en el
+proyecto.
+Es conveniente enfatizar la fi gura del patrocinador, quien brinda apoyo fi nanciero y
+de autoridad al director del proyecto, y sin cuya intervención difícilmente éste se puede
+sacar adelante.

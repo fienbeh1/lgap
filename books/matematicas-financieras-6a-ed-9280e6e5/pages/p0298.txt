@@ -1,0 +1,98 @@
+n  10 años  120 meses
+(
+)
+=
++
+−
+⎡
+⎤
+⎦
+⎥⎥
+F
+0.007
+0.007
+2.309598381
+0.007
+⎤
+⎥⎥⎥=
+−
+⎡
+⎢⎢⎢
+⎣
+⎢⎢
+⎣
+⎦
+F  %654 799.19
+b) En 10 años el papá deposita un total de ($3500 por mes) (120 meses)  $420 000.
+Por lo tanto, el interés ganado será:
+=
+−
+=
+I
+654 799.19
+420 000
+$234 799.19
+■
+Ejemplo 7.4
+Con referencia al ejemplo anterior, suponga que el depósito de $3500 mensuales se efectúa únicamente por los primeros 5 años y el resto del tiempo se depositan $4000 mensuales, con el fin de compensar la inflación. Obtenga el monto final y el interés ganado.
+Solución
+El diagrama de tiempo es:
+meses
+F
+…
+…
+donde F es el monto obtenido al final del plazo.
+El problema se resuelve en dos partes.
+1a. parte
+Se calcula el monto de los $3500 mensuales por 5 años (60 meses):
+=
++
+−
+⎡
+⎤
+=
+F
+(1
+0.007)
+0.007
+$259 868.14
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+2a. parte
+Al final de los 5 años se tiene un monto, llamado F1, de $259 868.14. El diagrama de
+tiempo ahora es el siguiente:
+…
+259 868.14
+meses
+F
+Para obtener el monto final, F, se forma la siguiente ecuación de valor, tomando
+como fecha focal el final del mes número 120:
+(
+)
+=
++
++
++
+−
+⎡
+⎤
+⎥⎥⎥
+F
+259 868.14 1
+0.007
+(1
+0.007)
+0.007
+⎢⎢⎢
+⎣
+⎦
+=
++
+F
+394 931.0421
+296 992.1638
+F
+$691 923.21
+Anualidades vencidas, anticipadas y diferidas

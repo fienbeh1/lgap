@@ -1,0 +1,31 @@
+mano de obra directa de grado B trabajadas fueron 550. Las 104 1/2 horas de deficiencia a un
+costo estándar de $200 cada una, equivalen a $20 900, que es la variación de eficiencia de
+mano de obra de grado B. Como en este caso no se supone o calcula ninguna variación de
+tasa o precio, las variaciones de eficiencia de la mano de obra pueden calcularse con más
+facilidad de la siguiente manera:
+Mano de obra directa de grado A: 891 unidades equivalentes producidas multiplicadas por
+$250 de costo estándar de mano de obra directa por unidad de producción, equivalen a $222
+750. El costo real de mano de obra incurrido, $275 000 menos el costo estándar de la mano de
+obra, $222 750, equivale a $52 250 de variación de eficiencia en la mano de obra directa de
+grado A.
+Mano de obra directa de grado B: 891 unidades equivalentes producidas multiplicadas por
+$100 de costos estándar de mano de obra directa por unidad de producción, equivalen a $89
+100. EJ costo real de mano de obra incurrido —$110 000— menos el costo estándar de la mano
+de obra $89 100, equivale a $20 900 de variación de eficiencia de mano de obra directa de
+grado B.
+Para mostrar la forma en que aparecería el asiento 4 si variara la tasa de mano de obra,
+supongamos que la tasa real para la mano de obra de grado A era $270 y que la tasa estándar
+era $250. El asiento sería:
+Trabajos en proceso-mano de obra directa 311 850
+Variación de la tasa de la mano de obra-grado A
+22 000
+Variación de eficiencia de la mano de obra-grado A
+Variación de la eficiencia de la mano de obra-grado B 20 900*
+Nómina de mano de obra directa
+407 000
+*redondeado
+El informe de variación de eficiencia que aparece en el anexo 11-7 se prepara diariamente para
+propósitos de control. Debido a que los inventarios de trabajos en proceso tienden a ser iguales
+al comienzo y al final de cada día, las horas y costos de la mano de obra real incurridos cada
+día compararse con las horas y costos estándar de mano de obra para las unidades terminadas
+cada día. Cuando hay un cambio importante en el inventarío de trabajos en proceso, éste se

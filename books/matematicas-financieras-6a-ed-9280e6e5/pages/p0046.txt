@@ -1,0 +1,64 @@
+27. Si la máquina del ejercicio anterior se depreciara de forma continua y
+no cada año, entonces la fórmula para calcular su valor al cabo de
+n años sería
+=
+−
+V
+e
+95 000
+n
+0.162519 6UJMJDFFTUBGÓSNVMBQBSBSFTQPOEFSMBT
+preguntas del ejercicio anterior y así verificar que se obtiene el mismo
+resultado.
+ 6OGBCSJDBOUFFODVFOUSBRVFMBDBOUJEBEEFEJOFSPFOEÓMBSFTRVFEFCF
+gastar en publicidad cada mes a fin de vender q unidades por semana
+de su producto viene dada por la ecuación
+=
+−
+G
+q
+8000 log
+.
+a) Calcule el gasto mensual que debe hacer el fabricante en publicidad
+para vender 1000 unidades cada semana. Interprete el resultado.
+C
+ y$VÃOUBTVOJEBEFTFTQFSBWFOEFSDBEBTFNBOBTJTVHBTUPFOQVCMJcidad es de 4816 dólares?
+29. La única manera precisa para medir un terremoto consiste en cuantificar la energía liberada por las ondas sísmicas. Con este fin se han
+desarrollado diferentes escalas, siendo la escala Richter una de las más
+VUJMJ[BEBT&TUBFTDBMBFTMPHBSÎUNJDBZGVFEFTBSSPMMBEBFOQPSFM
+sismólogo Charles Richter.
+La magnitud de un terremoto en la escala de Richter está dada por
+M
+E
+E
+3 log
+, donde E es la energía liberada por el terremoto, medida
+en joules, y E0 es la energía liberada por el terremoto más pequeño que
+puede registrarse a través de un sismógrafo y que se ha estandarizado
+como E0  104.40 joules.
+B
+ &MUFSSFNPUPRVFTBDVEJÓBMB$JVEBEEF.ÊYJDPFMEFTFQUJFNCSF
+EFUVWPVOBNBHOJUVEEFFOMBFTDBMB3JDIUFS&ODVFOUSFMB
+energía liberada por el terremoto.
+C
+ y$VÃOUBTWFDFTNÃTJOUFOTPFTVOUFSSFNPUPEFNBHOJUVERVF
+otro de magnitud 5.5?
+Para resolver los ejercicios 30 al 35, utilice las ecuaciones (1.2) o (1.3),
+según corresponda.
+30. La población mundial total alcanzaba la cifra de 7216.23 millones de
+habitantes a finales del 2014. Si la tasa media de crecimiento en ese
+año fue del 1.62% anual, y suponiendo que se mantiene constante, encuentre la población mundial a finales del 2018.
+ 6OBQSPZFDDJÓOSFQPSUBEBQPSMBonu indica que la población mundial
+para el 2050 será de 9 600 millones de habitantes. Si la población mundial en el 2014 fue de 7216.23 millones de habitantes, encuentre la tasa
+media de crecimiento anual para que el pronóstico se cumpla.
+ 6OBJNQPSUBOUFDJVEBEBSSPKBEJBSJBNFOUFUPOFMBEBTEFCBTVSB
+y crece a razón del 5.4% anual. Si continúa este ritmo de crecimiento,
+B
+yDVÃOUBTUPOFMBEBTEJBSJBTIBCSÃRVFQSPDFTBSEFOUSPEFBÒPT 4J
+la capacidad instalada actual de la planta procesadora de basura perNJUFNBOFKBSIBTUBUPOFMBEBTEJBSJBT
+C
+yIBTUBDVÃOEPTFSÃTVàciente para procesar la basura?
+ 6O SPCPU JOEVTUSJBM DPTUÓ    EÓMBSFT y$VÃM TFSÃ TV QSFDJP EF
+venta después de 6 años de uso, sabiendo que se deprecia de forma
+continua a una tasa del 25% anual?
+Preliminares

@@ -1,0 +1,22 @@
+8.5 Teorema central del límite
+Ed Spence fundó su negocio de engranes hace 20 años. El negocio creció a lo largo del tiempo y ahora cuenta con 40 empleados. Spence Sprockets, Inc., encara algunas decisiones
+importantes relacionadas con la atención médica de su personal. Antes de tomar una decisión
+definitiva sobre el programa de atención médica que va a comprar, Ed decide formar un comité de cinco empleados. Se pedirá al comité que estudie el tema del cuidado de la salud y haga
+alguna recomendación sobre el plan que mejor convenga a los empleados. Ed cree que el
+punto de vista de los empleados más recientes en relación con el cuidado de la salud difiere
+de los empleados con más experiencia. Si Ed selecciona al azar este comité, ¿qué puede esperar en términos del promedio de años que llevan con Spence Sprockets los miembros del comité? ¿Cuál es la forma de la distribución de los años de experiencia de todos los empleados (la
+población) en comparación con la forma de la distribución muestral de la media? Los tiempos
+de servicio (redondeados al año inmediato) de los 40 empleados que actualmente están en
+nómina en Spence Sprockers, Inc., son los siguientes:
+Ejemplo
+Solución
+La gráfica 8-3 muestra la distribución de los años de experiencia de la población de los 40
+empleados. La distribución de tiempos de servicio tiene un sesgo positivo, pues unos cuantos empleados han laborado en Spence Sprockets por un periodo extenso. En específico, seis
+empleados han laborado en la compañía 10 años o más. Sin embargo, como el negocio creció, el número de empleados se incrementó en los últimos cinco años. De los 40 empleados,
+18 han laborado en la compañía dos años o menos.
+Frecuencia
+Años de servicio
+GRÁFICA 8-3 Tiempo de servicio de los empleados en Spence Sprockets
+Considere el primero de los problemas de Ed Spence. A él le gustaría formar un comité de
+cinco empleados con el objeto de que estudien la cuestión del cuidado de la salud y sugieran
+el tipo de cobertura de gastos médicos más adecuada para la mayoría de ellos. ¿Cómo elegiría al comité? Si lo selecciona al azar, ¿qué puede esperar respecto del tiempo medio de servicio de quienes forman parte del comité?

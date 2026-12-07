@@ -1,0 +1,41 @@
+Distribución muestral de la media aritmética (x)
+preciso tener un conocimiento previo de la población. Los estratos más heterogéneos tienen mayor variabilidad (la muestra será más grande). Otro criterio para decidir el tamaño es tomar una
+muestra proporcional al estrato: a mayor tamaño de este, mayor número de elementos; si el estrato es pequeño, la muestra también lo será. Imagine que, en un estudio de opinión, la población
+objeto de estudio está formada por niñas y niños; los niños constituyen un estrato y las niñas otro
+(internamente, hay homogeneidad en cada estrato). Se toma una muestra de cada uno; así, si la
+población está formada por 60% de niñas y 40% niños, la muestra representativa de la población
+se integrará con esa misma proporción.
+La desventaja del muestreo estratificado consiste en que es complejo y costoso, pero su gran
+ventaja es que permite obtener resultados efectivos.
+Muestreo por conglomerados
+En la selección de la muestra por conglomerados, la población es finita y hay que dividirla de
+manera natural en grupos o conglomerados (los estratos ya se han identificado). Si se toma como
+ejemplo la Universidad Autónoma Metropolitana, se verá que está dividida en cinco conglomerados naturales: unidades Iztapalapa, Azcapotzalco, Xochimilco, Cuajimalpa y Lerma. Si el conglomerado es pequeño, internamente será más heterogéneo; pero si es más grande, será más homogéneo en su interior. De manera aleatoria, se selecciona entre la población uno o más
+conglomerados (ello depende del estudio); después, se analiza cada uno de ellos en su totalidad, es
+decir, se realiza un censo (entrevistar o contabilizar a todos los elementos del conglomerado o
+conglomerados). Cuando todos los elementos del (de los) conglomerado(s) elegido(s) forman la
+muestra representativa de la población, se dice que es una muestra por conglomerados unietápica
+(supóngase que se ha seleccionado en forma aleatoria la Unidad Xochimilco). Una vez hecho
+esto, hay posibilidad de hacer una segunda selección dentro de cada conglomerado elegido, es
+decir, de ellos se toman muestras aleatorias para llegar a un número aún más reducido de unidades
+muestrales. A la muestra obtenida de esta segunda etapa se le llama muestra por conglomerados
+bietápica (la unidad Xochimilco tiene tres divisiones: Ciencias Sociales y Humanidades, Ciencias
+Biológicas y de la Salud y Ciencias y Artes para el Diseño. En esta etapa se elige en forma aleatoria la División de Ciencias Sociales y Humanidades). Por último, si el estudio requiere tres o más
+etapas se le llama muestreo polietápico.
+La ventaja del muestreo por conglomerados es que evita al investigador la tarea de listar todos
+los elementos de la población, lo que en muchos casos es imposible llevar a cabo. Su desventaja es
+que, al efectuar el muestreo en dos o más etapas, los errores muestrales de cada una se acumulan,
+lo cual deriva en mayor error respecto a los otros métodos.
+Distribución muestral de la media aritmética (x )
+De una población se pueden obtener diferentes muestras aleatorias de igual tamaño. Al respecto,
+se esperaría que el valor de la media muestral de cada una de ellas sea distinto; sin embargo, los
+resultados pueden ser muy parecidos y la probabilidad de que sean iguales es mínima. Imagine
+que de cinco subdirecciones de una secretaría de Estado se toman cinco muestras aleatorias de 20
+empleados, y se obtienen las siguientes medias muestrales de sus edades: 34, 36, 33, 35 y 37; la
+media general de las cinco muestras resulta de efectuar las operaciones que se observan en la siguiente expresión matemática:
+Media de muestras 5
+Entonces, la media de la población es m 5 35.
+Las diferencias o variabilidades entre las medias muestrales (lo que se obtiene) y la media de
+la población (lo que se espera) se conoce como error por muestreo debido al azar. El valor estadístico (la media muestral) calculado a partir de una muestra aleatoria varía de una muestra a otra;
+por lo anterior, es necesario estudiar la distribución de todos los valores de las medias muestrales.
+Esto es importante en la estadística inferencial, porque a partir de los estadísticos muestrales se

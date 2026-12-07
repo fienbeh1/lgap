@@ -1,0 +1,34 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+TABLA 14-2 Costo de calefacción de las casas, temperatura, aislamiento y garaje de una muestra
+ejemplo, suponga que
+una mujer afirma que los
+salarios de la compañía X
+son injustos para ellas.
+Para afirmar su reclamo,
+la demandante presenta
+datos para demostrar
+que, en promedio, las
+mujeres ganan menos
+que los hombres. En respuesta, la compañía X
+argumenta que sus salarios se basan en experiencia, capacitación y
+aptitudes, y que sus
+empleadas femeninas en
+promedio son más jóvenes y con menos capacitación que los varones.
+También, como argumento adicional, la compañía podría afirmar que
+la situación actual en realidad se debe a sus esfuerzos exitosos para
+contratar a más mujeres.
+de 20 casas
+Costo,
+Temperatura,
+Aislamiento,
+Garaje,
+Y
+X1
+X2
+X4
+$250
+La captura de pantalla de Minitab es:
+¿Cuál es el efecto de la variable “garaje”? ¿Se debe incluir en el análisis? Para mostrar el
+efecto de la variable, suponga que se tienen dos casas exactamente iguales, una al lado de la
+otra, en Buffalo, Nueva York; una tiene garaje, y la otra no. Las dos casas tienen 3 pulgadas
+de aislamiento y la temperatura media en enero en Buffalo es de 20 grados. Para la casa sin

@@ -1,0 +1,35 @@
+Capítulo 8 Pruebas de hipótesis
+El procedimiento estadístico de decisión que comprende una prueba de hipótesis puede resumirse en los pasos siguientes:
+1. Establecer las hipótesis nula y alternativa.
+2. Establecer el nivel de significancia, es decir, indicar la probabilidad de no aceptar la hipótesis
+nula cuando en realidad es verdadera. El nivel de significancia es el riesgo que se asume de no
+aceptar la hipótesis nula cuando en realidad debe aceptarse por ser verdadera. Este se denota
+mediante la letra griega alfa (a).
+3. Seleccionar el valor estadístico de prueba. Este es un valor determinado a partir de la información muestral, el cual se utiliza para aceptar o rechazar la hipótesis nula. Hay una gran variedad de estadísticos de prueba: el desvío normal o valor Z, la prueba t, la prueba F y la Ji
+cuadrada (x2).
+4. Establecer la regla de decisión. Esta es una afirmación acerca de la condición en que se acepta
+o se rechaza la hipótesis nula. La zona o área de rechazo define la ubicación de todos los valores, que son demasiado grandes o demasiado pequeños, por lo que la probabilidad de que
+ocurran según una hipótesis nula verdadera es muy remota.
+5. Tomar una decisión. El último paso en una prueba de hipótesis es tomar la decisión de aceptar
+o rechazar la hipótesis nula.
+Pruebas con una sola muestra
+A continuación se describen las pruebas de hipótesis que se realizan con una sola muestra. En el
+tipo de prueba de hipótesis se especificará si se trata de una muestra grande (n $ 30) o bien de una
+pequeña (n , 30).
+Prueba de hipótesis de media cuando se conoce la desviación estándar
+de la población (s) y cuando esta se desconoce (estimación con S)
+En la realización de pruebas de hipótesis, los procedimientos de prueba para la media como
+para una proporción son muy similares. En esta sección se hará referencia a las pruebas de hipótesis para una media poblacional (m) tanto para muestras grandes (n $ 30) como para pequeñas (n , 30), en el supuesto de que se conoce la desviación estándar poblacional (s). En caso de
+que este parámetro poblacional (s) se desconozca, deberá estimarse mediante la desviación estándar de una muestra (S).
+Prueba de hipótesis para una media poblacional en muestras grandes (n $ 30)
+Como ya se indicó, el supuesto en esta prueba es que se conoce la desviación estándar poblacional; por tanto, la prueba puede resumirse en los pasos siguientes:
+1. Establecer las hipótesis nula y alternativa.
+H0 : m 5 X
+donde:
+X es un valor supuesto de la media poblacional.
+Las hipótesis alternativas pueden ser la prueba de dos extremos (bilateral o de dos colas):
+H1 : m Z X
+la prueba de un extremo (unilateral o de una cola):
+H1 : m . X
+o bien:
+H1 : m , X

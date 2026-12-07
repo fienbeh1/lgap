@@ -1,0 +1,51 @@
+Ejemplo 2
+¿Cuánto se acumulará en una cuenta que paga el 10% anual capitalizable cada mes
+si se realizan 10 depósitos mensuales crecientes en 5% mensual, empezando con el
+primer depósito de $2000? Resuelva mediante el uso de Excel.
+Solución
+Se tiene un gradiente geométrico creciente, donde j  5%.
+2315.25
+3102.66
+11 meses
+…
+F
+El monto se puede calcular mediante la siguiente ecuación de valor.
+=
++
+⎛
+F
+2000 1
+0.10
+2100 1+ 0.10
+2205 1+ 0.10
+…
+3102.66
+⎛
+⎛
+⎞
+⎞
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+⎝
+⎜⎜
+⎠
+⎟⎟
++
++
+Existen varias formas de resolver el problema utilizando la hoja de cálculo. A continuación se muestra una de ellas, que es muy semejante a como se resolvió el ejemplo
+anterior.
+En la celda B7 se introduce la cantidad base, $2000, y en la B8 se introduce la fórmula que calcula el siguiente abono mensual:
+B7*1.05
+y esta fórmula se copia a lo largo de la columna. Vea la figura 9.6.
+Figura 9.6
+Otras anualidades
+Otras anualidades

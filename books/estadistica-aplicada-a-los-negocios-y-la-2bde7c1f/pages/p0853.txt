@@ -1,0 +1,230 @@
+H0: 2  0 H1: 2  0
+c)
+H0 se rechaza si F > 2.65.
+Rechace H0 si t < 2.179 o bien t > 2.179.
+Como 2.50 es mayor que 2.179, rechace la hipótesis nula y
+concluya que la membresía del sindicato es relevante y se debe
+incluir.
+d) Cuando usted considera la variable interacción, la ecuación de
+F  7504
+50035  13.125
+Se rechaza H0. Al menos una 1 no es igual a cero.
+15.
+a) n  26
+b) R2  100/140  .7143
+c) 1.4142, calculado por
+d) H0: 1  2  3  4  5  0
+regresión es Desempeño  38.7  3.80 Aptitud  0.1 Sindicato
+ 3.61 X1X2
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+38.69
+15.62
+2.48
+0.031
+Aptitude
+3.802
+2.179
+1.74
+0.109
+Union
+0.10
+23.14
+0.00
+0.997
+X1X2
+3.610
+3.473
+1.04
+0.321
+H1: No todas las  son 0.
+H0: se rechaza si F > 2.71.
+F  10.0 calculada. Rechace H0. Al menos un coeficiente de
+regresión no es cero.
+e) H0 se rechaza en cada caso si t < 2.086 o bien t > 2.086. Se
+El valor correspondiente al término interacción es 1.04. Esto no
+es relevante. Por lo tanto, concluya que no hay interacción entre
+aptitud y membresía en sindicato cuando se predice el
+desempeño laboral.
+11.
+a) La ecuación de regresión es
+deben eliminar X1 y X2.
+17.
+a) $28 000
+284.62
+R2
+SSR
+SS total
+3 050
+5 250
+.5809
+b)
+c) 9.199, determinado mediante
+d) Se rechaza H0 si F > 2.97 (aproximadamente)
+Precio  3 080  54.2 Licitadores  16.3 Edad
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+3080.1
+343.9
+8.96
+0.000
+Bidders
+54.19
+12.28
+4.41
+0.000
+Age
+16.289
+3.784
+4.30
+0.000
+F calculada
+1 016.67
+84.62
+12.01
+Se rechaza H0. Al menos un coeficiente de regresión no es cero.
+e) Si la t calculada está a la derecha de 2.056 o a la derecha de
+2.056, se rechaza la hipótesis nula en cada uno de estos casos.
+La t calculada para X2 y X3 sobrepasa el valor crítico. Por lo
+tanto, “población” y “gastos en publicidad” se deben conservar
+y eliminar “número de competidores,” X1.
+19.
+a) La correlación más fuerte es entre GPA y legal. No hay
+El precio disminuye 54.2 conforme participa un licitador
+adicional. En tanto que el precio aumenta 16.3 conforme la
+pintura envejece. ¡Aunque uno podría esperar que las pinturas
+antiguas valgan más, es inesperado que el precio disminuya
+conforme participen más licitadores!
+b) La ecuación de regresión es
+problema con multicolinealidad.
+R2  4.3595
+Precio  3 972  185 Licitadores  6.35 Edad  1.46 X1X2
+5.0631  .8610
+b)
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+3971.7
+850.2
+4.67
+0.000
+Bidders
+185.0
+114.9
+1.61
+0.122
+Age
+6.353
+9.455
+0.67
+0.509
+X1X2
+1.462
+1.277
+1.15
+0.265
+c) Se rechaza H0 si F > 5.41.
+F  1.4532
+0.1407  10.328
+Al menos un coeficiente no es cero.
+d) Se rechaza cualquier H0 si t < 2.571 o bien t > 2.571. Parece
+El valor t correspondiente al término interacción es 1.15. Esto
+no es relevante. Por lo tanto, concluya que no hay interacción.
+c) En el procedimiento por pasos, el número de licitadores ingresa
+que sólo GPA es relevante. Se pueden eliminar Verbal y
+Matemáticas.
+R2  4.2061
+5.0631  .8307
+e)
+primero a la ecuación. Luego ingresa el término interacción. La
+variable edad no se debe incluir ya que no es significativa.
+Respuesta es Precio en 3 factores de predicción, con N  25.
+R2 sólo se ha reducido 0.0303.
+f)
+Los residuos parecen ligeramente sesgados (positivos), pero
+aceptables.
+g) No parece haber un problema con la gráfica.
+21.
+a) La matriz de correlación de Pantalla y Precio es 0.893. Así que
+Step
+Constant
+4,507
+4,540
+Bidders
+57
+256
+T-Value
+3.53
+5.59
+P-Value
+0.002
+0.000
+no parece haber una relación lineal entre ambas.
+b) Precio es la variable “dependiente”.
+c) La ecuación de regresión es Precio  2 484  101 Pantalla.
+X1X2
+2.25
+T-Value
+4.49
+P-Value
+0.000
+Por cada pulgada de aumento de tamaño de la pantalla, el
+precio se eleva $101 en promedio.
+d) Usando variables indicadoras “ficticias” para Sharp y Sony, la
+ecuación de regresión es Precio  2308  94.1 Pantalla  15
+fabricante Sharp  381 fabricante Sony. Sharp puede obtener,
+en promedio, $15 más que Samsung, y Sony puede obtener
+una ganancia adicional de $381 más que Samsung.
+e) A continuación, una parte de la salida:
+S
+R-Sq
+35.11
+66.14
+R-Sq(adj)
+32.29
+63.06
+13.
+a) n  40
+b) 4
+sy # 1234  250035  3.7796
+Predictor
+Coef SE Coef
+T
+P
+Constant
+–2308.2
+492.0 -4.69
+0.000
+Screen
+94.12
+10.83
+8.69
+0.000
+Manufacturer_Sharp
+15.1
+171.6
+0.09
+0.931
+Manufacturer_Sony
+381.4
+168.8
+2.26
+0.036
+R2
+1 250
+.60
+c)
+d)
+e) H0: 1  2  3  4  0
+H1: No todas las  son iguales a cero.

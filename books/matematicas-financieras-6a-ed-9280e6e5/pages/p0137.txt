@@ -1,0 +1,106 @@
+F
+P
+it
+(1
+)
+=
++
+F
+P
+Pit
+=
++
+F
+P
+Pit
+−
+=
+t
+F
+P
+Pi
+=
+−
+Sustituyendo,
+t
+x
+x
+x
+x
+( )(0.20)
+0.20
+0.20
+5 años
+=
+−
+=
+=
+=
+■
+x
+&KFNQMP
+Sofía compra un televisor con pantalla lcd que cuesta $14 600 de contado. Da un anticipo del 10% del precio de contado y acuerda pagar $14 569 tres meses después. ¿Qué
+tasa de interés simple anual paga?
+El saldo por pagar es el
+capital que se queda a deber,
+el cual será cubierto, con sus
+correspondientes intereses,
+al final del periodo.
+T
+4PMVDJÓO
+Enganche = 10% de $14 600 = $1460
+Saldo a pagar = $14 600 – $1460 = $13 140
+Intereses = F – P = $14 569 – $13 140 = $1429
+Se despeja i de la ecuación (5.2):
+i
+I
+Pt
+(13 140)(3)
+0.0362506342por mes
+3.62506342% mensual
+Para convertir la tasa de interés mensual a tasa de interés anual, el resultado anterior se multiplica por 12.
+1BSB
+TBCFS
+más
+m
+i = (3.62506342) (12) = 43.5% anual
+■
+&KFNQMP
+Sergio invirtió cierta cantidad de dinero en una cuenta bancaria que le proporciona el
+5.4% anual, y el doble de la cantidad anterior, en otra cuenta que le da el 7.62% anual.
+¿Qué cantidad invirtió en cada cuenta si el interés total obtenido de ambas cuentas
+fue de $13 003.20 al cabo de un año?
+En las siguientes
+páginas de Internet
+se muestran dos
+videos acerca de
+la importancia
+de la matemática
+financiera en la vida
+personal, académica y
+profesional.
+r www.youtube.
+com/watch?
+v=PinnNC9DQvk
+r www.youtube.com/
+4PMVDJÓO
+Sea x la cantidad de dinero que se invierte al 5.4% anual y sea 2x la cantidad invertida
+al 7.62% anual. Como el total de interés ganado en ambas cuentas es de $13 003.20,
+entonces al usar la fórmula (5.2) se plantea la siguiente ecuación:
+watch?v=1OKnd_
+1FICQ
+En la siguiente
+dirección se puede
+ver un video sobre el
+interés simple.
+r www.youtube.
+com/watch?
+v=EyztVi4BaXk
+x
+x
+( )(0.054)(1)
+(2 )(0.0762)(1)
+13 003.20
++
+=
+Matemáticas financieras

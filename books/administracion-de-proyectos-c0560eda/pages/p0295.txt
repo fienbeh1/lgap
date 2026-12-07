@@ -1,0 +1,64 @@
+Ejecución y control del proyecto 271
+5.5 Herramientas de software
+LICENCIA
+TIPO DE
+PRODUCTO/REFERENCIA
+KPlato
+www.koffi ce.org/kplato
+No permite visualizar ejecución y seguimiento
+del proyecto.
+PERT, rutas críticas, seguimiento de estatus, porcentaje de completitud y estimaciones para completitud,
+análisis del valor ganado; defi nición, comparación y
+reinicio de conjuntos de línea base, personalización
+de vistas del proyecto (fi ltros,
+ordenamiento, formatos basados en reglas).
+Open Workbench
+www.openworkbench.org
+De
+escritorio
+TaskJuggler
+www.taskjuggler.org
+Vistas y reportes comprensibles y fl exibles , reporteo
+de seguimiento y estatus, número ilimitado de escenarios (líneas base) del mismo proyecto
+para análisis what-if
+Código abierto
+dotProject
+www.dotproject.net
+Permite el seguimiento de problemas, de actividades por usuario y del estatus del proyecto; muestra
+gráfi camente con código de colores los proyectos
+que están en zona de peligro; permite cambios
+relacionados con múltiples proyectos.
+Web
+Project.net
+www.project.net
+Permite el seguimiento de problemas.
+ProjectPier
+www.projectpier.org
+Da seguimiento a tareas e hitos; sus facilidades de
+colaboración ayudan a que cada usuario actualice el
+estatus y visualice el progreso.
+Primavera
+www.primavera.com
+Permite controlar el calendario, el presupuesto y las
+adquisiciones; da visibilidad a múltiples involucrados, lo que facilita la colaboración y el cumplimiento
+de las tareas. Ofrece poderosas herramientas de grafi cación y reportes; el plan inicial se captura en una
+línea base y le permite a todo el equipo actualizar
+el proyecto y conocer sus indicadores de desempeño, como varianzas y valor devengado.
+De
+escritorio
+Comercial
+Microsoft Project
+www.offi ce.microsoft.com
+PERT, rutas críticas, seguimiento de estatus, porcentaje de completitud y estimaciones para completitud,
+análisis del valor ganado; defi nición, comparación y
+reinicio de conjuntos de línea base , personalización
+de vistas del proyecto.
+OmniPlan
+www.omnigroup.com
+Permite guardar una línea base de todo el proyecto
+o de una porción seleccionada, y registrar los resultados reales del proyecto de manera sencilla.
+Web
+@task
+www.attask.com
+Seguimiento de hitos y del progreso de tareas;
+retroalimentación de tareas y tablero de control.

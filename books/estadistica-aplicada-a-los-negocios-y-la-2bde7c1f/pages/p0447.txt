@@ -1,0 +1,108 @@
+CAPÍTULO 12 Análisis de la varianza
+Luego se encuentra la desviación de cada observación a la media total: se elevan al
+cuadrado estas desviaciones y se suma el resultado de las 22 observaciones. Por ejemplo,
+el primer pasajero encuestado tenía una calificación de 94, y la media global o total es
+75.64. Por lo tanto,
+En el caso del último pasajero, (X 
+)
+XG
+(X  XG)  94  75.64  18.36.
+ 65  75.64 
+Los cálculos relativos a los otros pasajeros son:
+10.64.
+Northern
+WTA
+Pocono
+Branson
+7.64
+5.64
+0.64
+18.36
+14.36
+9.36
+1.36
+0.36
+4.36
+7.36
+2.36
+12.36
+4.36
+3.64
+5.64
+2.64
+7.64
+1.64
+10.64
+10.64
+7.64
+10.64
+Después se eleva al cuadrado cada una de estas diferencias y se suman todos los valores. Así,
+en el caso del primer pasajero:
+(X  XG)2  (94  75.64)2  (18.36)2  337.09
+Por último, se suman todas las diferencias elevadas al cuadrado, como se indica en la fórmula (12-2). El valor SS total es 1 485.10.
+Northern
+WTA
+Pocono
+Branson
+Total
+337.09
+0.41
+31.81
+58.37
+206.21
+58.37
+6.97
+31.81
+87.61
+1.85
+0.13
+13.25
+19.01
+54.17
+5.57
+113.21
+152.77
+19.01
+2.69
+58.37
+113.21
+113.21
+Total
+649.92
+267.57
+235.07
+332.54
+1 485.10
+Para calcular el término SSE se encuentra la desviación entre cada observación y su media de
+tratamiento. En el ejemplo, la media del primer tratamiento (es decir, los pasajeros en Northern
+Airlines) es 87.25, determinada mediante
+El subíndice N se refiere a Northern Airlines.
+XN  3494.
+El primer pasajero calificó a Northern con 94, por lo que
+El primer pasajero del grupo de TWA respondió con una calificación total de 75, por lo cual
+(X  X N)  (94  87.25)  6.75.
+El detalle de todos los pasajeros es:
+(X  XW)  (75  78.20)  3.2.
+Northern
+WTA
+Pocono
+Branson
+6.75
+3.2
+2.86
+1
+2.75
+10.2
+0.14
+2.25
+1.2
+3.14
+7.25
+4.8
+5.14
+4
+9.8
+7.14
+4.86
+4
+7.86

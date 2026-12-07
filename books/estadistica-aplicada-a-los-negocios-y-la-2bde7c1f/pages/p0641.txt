@@ -1,0 +1,29 @@
+CAPÍTULO 16 Series de tiempo y proyección
+En el capítulo 13 se trazó una recta por los puntos en un diagrama de dispersión para
+aproximar la recta de regresión. Sin embargo, cabe observar que este método para determinar la ecuación de regresión tiene una desventaja importante: la posición de la recta depende
+del criterio del individuo que la trace. Es probable que tres personas tracen tres rectas distintas de las gráficas de dispersión. De igual forma, la recta que se traza según los datos
+de ventas en la gráfica 16-5 quizá no sea la recta de mejor ajuste. Debido al criterio subjetivo,
+este método sólo se debe emplear cuando se necesite una aproximación rápida de la ecuación de la recta, o para verificar si la recta de mínimos cuadrados es razonable, tema que se
+analiza en seguida.
+16.6 Método de los mínimos cuadrados
+En el análisis de una regresión lineal simple, en el capítulo 13, se mostró el método de los mínimos cuadrados para determinar la mejor relación lineal entre dos variables. En los métodos de
+proyección, el tiempo es la variable independiente, y el valor de la serie de tiempo, la dependiente. Además, con frecuencia se codifica la variable independiente (tiempo), para facilitar la
+interpretación de las ecuaciones. En otras palabras, se hace que t sea 1 en el primer año, 2 en
+el segundo, y así en lo sucesivo. Si una serie de tiempo incluye las ventas de General Electric
+para cinco años iniciando en 2002 hasta 2006, se codifica el año 2002 como 1, 2003 como 2,
+y 2006 como 5.
+OA4 Utilizar la ecuación de
+la tendencia para calcular
+proyecciones.
+Ejemplo
+Las ventas de Jensen Foods, una pequeña cadena de abarrotes ubicada en el suroeste de
+Texas, desde 2005 son:
+Ventas (en
+Año
+millones de dólares)
+Determine la ecuación de regresión. ¿Cuál es el incremento anual de las ventas? ¿Cuál es la
+proyección de las ventas para 2012?
+Solución
+Para determinar la ecuación de la tendencia puede utilizar la fórmula (13-4) para encontrar
+la pendiente, o valor de b, y la fórmula (13-5) para ubicar la intercepción, o valor de a. Se sustituye t, los valores codificados del año, por X en estas ecuaciones. Otra aproximación es emplear un paquete de software, como Minitab o Excel. En la gráfica 16-6 aparece la captura de
+GRÁFICA 16-6 Ventas y recta de la tendencia, 2005-2009

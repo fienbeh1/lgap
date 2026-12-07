@@ -1,0 +1,83 @@
+Solución
+En primer lugar, se calcula el valor del abono quincenal:
+(65 000)
+0.26
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+$2190.11
+=
+−
+A
+=
+0.26
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+Posteriormente se calcula la cantidad de dinero que Liliana ha pagado hasta el
+momento en que efectúa el abono número 24, inclusive. Para esto, se calcula el saldo
+insoluto de la deuda cuando faltan 12 pagos por cumplir, y este valor se resta del capital inicial.
+−
+⎤
+⎡
+0.26
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+$24 520.56
+P
+2190.11
+=
+=
+0.26
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+Entonces,
+Cantidad pagada  65 000  24 520.56 $40 479.44
+Por lo tanto,
+40 479.44
+65 000
+0.6228
+62.28%
+Liliana ha liquidado el 62.28% de su deuda.va■
+Ejemplo 8.13
+Un laboratorio de análisis químicos compra una centrífuga en 3100 dólares, que se va
+a pagar de la siguiente manera:
+r sin enganche,
+r 4 pagos quincenales iguales y
+r 1000 dólares que se entregarán junto con el último pago.
+Si la tasa de interés es del 10% anual capitalizable cada quincena,
+a) calcule el valor del pago quincenal,
+b) elabore la tabla de amortización y
+D
+ yDVÃMFTFMQPSDFOUBKFEFMPTEFSFDIPTBERVJSJEPTQPSFMEFVEPSBMSFBMJ[BSFM
+QBHPOÙNFSP
+Solución
+a)
+A
+A
+A
+A
+4 quincenas
+Matemáticas financieras

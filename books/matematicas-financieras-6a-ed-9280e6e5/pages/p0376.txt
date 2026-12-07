@@ -1,0 +1,46 @@
+Ejercicios
+1. En un periódico local se publicó el siguiente anuncio:
+¿Quiere estrenar automóvil?
+r -FPGSFDFNPTFMOVFWPNPEFMPEFQPSUJWP4QFFEm4
+r 1SFDJPEFDPOUBEP
+r y%FTFBDPNQSBSMPBDSÊEJUP
+− Pague sólo el 15% de enganche y el resto en 48 abonos mensuales.
+− La mejor tasa de financiamiento del mercado: 17% anual sobre saldos
+insolutos.
+Usted está interesado en adquirir el automóvil a crédito y desea saber cuál será
+el valor de los pagos mensuales, así como la cantidad total de interés que pagaría. Utilice la hoja de cálculo Excel y elabore la tabla de amortización.
+2. En México, los intereses ordinarios y moratorios de créditos personales, automotrices, de tarjeta de crédito, etc., así como las comisiones y anualidades que se
+cobran a los tarjetahabientes, deben pagar el impuesto al valor agregado (iva).
+Resuelva el ejercicio anterior introduciendo dos nuevas columnas: una con el iva
+del 16% de los intereses y otra con el abono total que se deberá realizar, el cual
+es la suma del abono más el iva de los intereses. Así, la tabla de amortización
+deberá tener los siguientes encabezados:
+Mes
+Amortización
+Intereses
+Abono
+Saldo
+insoluto
+iva de los
+Abono
+intereses
+total
+3. Una casa se vende en $1 100 000 de contado. A crédito, se da un enganche del
+30% y el resto a pagar en 5 años mediante abonos mensuales iguales. Si la tasa
+de interés es del 11.4% sobre saldos insolutos, elabore la tabla de amortización y
+calcule el valor del abono mensual.
+8.3 Amortización gradual
+En esta sección se estudia el método de amortización gradual, el cual consiste en pagar una deuda de tal manera que la cantidad destinada a reducir el capital aumenta
+gradualmente, y los abonos o cuotas realizadas son siempre iguales. Este es el método
+de amortización más usual en la práctica financiera.
+Al método de amortización
+gradual también se le conoce
+como método francés.
+En la amortización gradual el abono o cuota constante se calcula despejando A
+de la fórmula del valor presente de una anualidad, sea vencida o anticipada. Cada
+abono efectuado se divide en dos partes: en primer lugar se pagan los intereses que
+se adeudan al momento en que se efectúa el pago, y el resto se aplica a disminuir
+el capital de la deuda. Como cada pago reduce el capital, los intereses que se pagan
+en cada período van disminuyendo; por lo tanto, resulta evidente que la amortización gradual de una deuda se lleva a cabo calculando los intereses sobre el saldo
+insoluto.
+Amortización y fondos de amortización

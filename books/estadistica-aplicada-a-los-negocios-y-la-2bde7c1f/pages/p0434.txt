@@ -1,0 +1,99 @@
+Respuestas a las autoevaluaciones
+6  7.00 s1  A
+6  1  1.4142
+8  10.00 s2  A
+8  1  2.2678
+H0: d  0, H1: d 7 0
+11-5 a)
+.
+b) Se rechaza H0 si t 
+ 2.998.
+c)
+c) X1  42
+Nombre
+Antes Después d
+(d 
+) (d  d )2
+X2  80
+d
+Hunter
+7.875
+62.0156
+Cashman
+12.125
+147.0156
+Mervine
+6
+14.875
+221.2656
+Massa
+3.875
+15.0156
+Creola
+6.125
+37.5156
+Peterson
+5.125
+26.2656
+Redding
+5.125
+26.2656
+Poust
+1.875
+3.5156
+p  (6  1)(1.4142)2  (8  1)(2.2678)2
+s2
+6  8  2
+A3.8333a1
+ 3.8333
+t 
+7.00  10.00
+ 2.837
+6  1
+8 b
+d) Se rechaza H0 porque 2.837 es menor que el valor
+538.8750
+crítico.
+e) El valor p es menor que 0.02.
+f ) El número medio de defectos no es el mismo en los
+sd  A
+d  71
+8  8.875
+dos turnos.
+g) Poblaciones independientes, las poblaciones siguen la
+538.875
+8  1
+ 8.774
+t 
+8.875
+8.77418  2.861
+distribución normal, las poblaciones tienen desviaciones estándares iguales.
+11-4 a)
+H0: c 
+ a H1: c 6 a
+gl
+[(3562 10)
+(8572 8)]2
+8.93
+b)
+(3562 10)2
+(8572 8)2
+d) No se rechaza H0. No se puede concluir que los estu8
+diantes bajaron de peso. El valor p es menor que
+0.025 pero mayor que 0.01.
+e) La distribución de las diferencias debe seguir una disasí que gl  8.
+c) Se rechaza H0 si t 
+ 1.860.
+tribución normal.
+t
+$1 568
+$1 967
+399.00
+323.23
+1.234
+d)
+A
+e) No se rechaza H0.
+f ) No hay diferencia entre los saldos medios de la cuenta
+de los que solicitaron la tarjeta de crédito o fueron
+contactados por teléfono por un agente.

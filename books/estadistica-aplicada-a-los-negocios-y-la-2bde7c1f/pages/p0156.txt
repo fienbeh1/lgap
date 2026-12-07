@@ -1,0 +1,71 @@
+Ejercicios del capítulo
+Compañía
+Año de fundación
+Empleados
+Gannett Co.
+49 675
+General Dynamics Corp.
+81 000
+Genworth Financial Inc.
+7 200
+Harman International Industries Inc.
+11 246
+Host Hotels & Resorts Inc.
+Legg Mason Inc.
+3 800
+Lockheed Martin Corp.
+140 000
+Marriott International Inc.
+151 000
+MedImmune Inc.
+2 516
+NII Holdings Inc.
+7 748
+Norfolk Southern Corp.
+30 594
+Pepco Holdings Inc.
+5 057
+Sallie Mae
+11 456
+Sprint Nextel Corp.
+64 000
+T. Rowe Price Group Inc.
+4 605
+The Washington Post Co.
+17 100
+31. En años recientes, como consecuencia de las bajas tasas de interés, muchos propietarios de
+casas refinanciaron sus créditos. Linda Lahey es agente hipotecaria de Down River Federal
+Savings and Loan. A continuación aparecen las sumas refinanciadas de 20 préstamos a los que
+les dio curso la semana pasada. Los datos se expresan en miles de dólares y se encuentran ordenados de menor a mayor.
+59.2
+59.5
+61.6
+65.5
+66.6
+72.9
+74.8
+77.3
+79.2
+83.7
+85.6
+85.8
+86.6
+87.0
+87.1
+90.2
+93.3
+98.6
+100.2
+100.7
+a) Calcule la mediana, el primer cuartil y el tercer cuartil.
+b) Determine los percentiles 26o. y 83o.
+c) Trace un diagrama de caja de los datos.
+32. La industria disquera de Estados Unidos lleva a cabo un estudio sobre el número de discos compactos de música que poseen las personas de la tercera edad y los adultos jóvenes. La información aparece en seguida.
+Adultos de la tercera edad
+Adultos jóvenes
+a) Calcule la mediana y el primer y tercer cuartiles del número de compactos que poseen los ciudadanos de la tercera edad. Diseñe un diagrama de caja de la información.
+b) Calcule la mediana, el primer y tercer cuartiles del número de compactos que poseen los adultos jóvenes. Diseñe un diagrama de caja de la información.
+c) Compare el número de compactos que poseen ambos grupos.
+33. Las oficinas centrales de la empresa Bank.com, una empresa nueva de internet que realiza todas
+las transacciones bancarias a través de la red, se localizan en el centro de Filadelfia. El director de
+recursos humanos lleva a cabo un estudio relacionado con el tiempo que invierten los empleados en llegar al trabajo. La ciudad hace planes para ofrecer incentivos a las empresas que se ubiquen en el centro si estimulan a sus empleados a utilizar el transporte público. A continuación apa-

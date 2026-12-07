@@ -1,0 +1,61 @@
+8.1 Amortización de deudas
+Muchas deudas se liquidan mediante un pago único en la fecha de vencimiento; sin
+embargo, es común que los créditos se contraten para pagarlos mediante abonos o
+pagos parciales. En ambos casos se dice que el préstamo se amortiza.
+Desde el punto de vista financiero, amortizar significa pagar una deuda y sus intereses mediante un pago único o mediante una sucesión de pagos parciales que, por
+lo general, son periódicos, los cuales pueden ser iguales o diferentes en cantidad. A
+los pagos parciales también se les llama abonos, cuotas, mensualidades (si los pagos son
+mensuales), etcétera.
+La parte del abono, pago parcial o cuota que se destina a reducir la deuda recibe el
+nombre de amortización. En general, se tiene que:
+Abono  Amortización  Interés generado en el período.
+De la igualdad anterior se deduce que la amortización es la parte del abono o pago
+parcial que reduce el capital original de la deuda.
+En teoría, el número de métodos de amortización de deudas que se pueden crear
+o diseñar es prácticamente infinito; todo depende de la creatividad de la persona que
+los diseñe. Sin embargo, los métodos de amortización más comunes son:
+La palabra amortización
+viene del del latín ad, hacia,
+y mortus, muerte. Literalmente, amortizar una deuda
+significa darle muerte. En
+este mismo sentido se utiliza
+la frase liquidar una deuda.
+r amortización con interés global,
+r amortización constante y
+r amortización gradual.
+Amortización con interés global
+Este método de amortización se basa en el interés simple, utilizando las ecuaciones (5.2) y (5.3). El método consiste en que los intereses se calculan sobre el capital
+inicial que se va a financiar, sin tomar en cuenta los pagos parciales efectuados.
+Ejemplo 8.1
+La señora Sandoval compra una lavadora que tiene un precio de contado de $12 000. La
+compra la efectúa a crédito, sin enganche, pagando 6 mensualidades con una tasa de
+interés del 36% anual. Utilizando el método de amortización con interés global, calcule
+el valor del abono mensual, así como el interés total que se paga por el uso del crédito.
+Solución
+El monto de la deuda es:
+⎠
+⎟⎟
+⎡
+⎤
+=
+F
+12 000 1
+0.36
+(6)
+$14 160
+⎛
+⎞
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+⎝
+⎜⎜
+=
++
+Al dividir este monto entre los 6 meses de plazo, se obtiene el valor del abono
+mensual:
+Abonomensual
+14 160
+$2360
+Matemáticas financieras

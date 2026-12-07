@@ -1,0 +1,111 @@
+El n-ésimo término se obtuvo al observar que el exponente de r en cada término es
+uno menos que el correspondiente número de orden del término. Por lo tanto, el n-ésimo término de una sucesión geométrica está dado por la siguiente ecuación.
+an  a1r n1
+(4.4)
+Ejemplo 4.12
+Encuentre el n-ésimo término y el decimoquinto término de la sucesión geométrica 7,
+14, 28, 56,. . .
+Solución
+La razón común es
+r
+2 . Al sustituir a1  7 y r  2 en la ecuación (4.4), se obtiene
+la fórmula para el n-ésimo de la sucesión.
+n 1
+=
+−
+a
+(7)(2
+)
+n
+El término en la posición número 15 se obtiene al sustituir n  15 en la expresión
+anterior.
+a
+(7)(2
+)
+(7)(2
+)
+114 688
+15-1
+■
+Ejemplo 4.13
+Encuentre el número de términos que hay en la sucesión 5, 2, 4
+5 ,…,
+Solución
+Se despeja n de la ecuación (4.4):
+n
+−
+a
+a r
+=
+n
+a
+a
+n
+r
+log
+log
+(
+1)log
+=
++
+−
+n
+a
+a
+n
+r
+log
+log
+(
+1)log
+−
+=
+−
+n
+a
+a
+r
+n
+log
+log
+log
+−
+=
+−
+n
+Por lo tanto,
+=
+−
++
+n
+a
+a
+r
+log
+log
+log
+n
+Sustituyendo los datos a1  5, an 
+3 125 y r  2
+5, se tiene
+log
+3 125
+log 5
+−
+1.688670048
+0.698970004
+0.397940008
++
+= −
+−
+−
++
+n
+=
+log 2
+n  7 términos
+■
+La suma de los términos de una sucesión geométrica se llama serie geométrica. A
+continuación se procede a deducir una fórmula para obtener la suma de los primeros
+n términos de una sucesión geométrica.
+Matemáticas financieras

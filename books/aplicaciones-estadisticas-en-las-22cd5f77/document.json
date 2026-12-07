@@ -1,0 +1,192 @@
+{
+  "meta": {
+    "id": "aplicaciones-estadisticas-en-las-22cd5f77",
+    "title": "Aplicaciones estadísticas en las Ciencias Sociales",
+    "subtitle": null,
+    "authors": [
+      "Juan Camacho Rosales"
+    ],
+    "publisher": "Curso Universitario Interdisciplinar “Sociedad, Ciencia, Tecnología y Matemáticas”",
+    "year": "2003",
+    "edition": null,
+    "isbn": null,
+    "language": "es",
+    "source_path": "data/raw/books/JCamacho.pdf",
+    "sha256": "22cd5f772072a094f3ee5dcdebe73747ea8e793f94c0a0fad31dbae832c0a7b8",
+    "page_count": 6,
+    "text_layer_ratio": 1.0,
+    "ocr_pages": 0,
+    "cover_path": null,
+    "source_kind": "other",
+    "notes": "Módulo 1: Matemáticas y Sociedad. No venía en la hoja; se agregó a partir de la portada y la página 6.",
+    "created_at": "2026-12-06T15:32:39+00:00"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "char_count": 3116,
+      "quality": 0.811,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0001.txt"
+    },
+    {
+      "page_no": 2,
+      "char_count": 3107,
+      "quality": 0.804,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0002.txt"
+    },
+    {
+      "page_no": 3,
+      "char_count": 3332,
+      "quality": 0.799,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0003.txt"
+    },
+    {
+      "page_no": 4,
+      "char_count": 4044,
+      "quality": 0.781,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0004.txt"
+    },
+    {
+      "page_no": 5,
+      "char_count": 3275,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0005.txt"
+    },
+    {
+      "page_no": 6,
+      "char_count": 3192,
+      "quality": 0.775,
+      "ocr": false,
+      "width": 595.0,
+      "height": 842.0,
+      "text_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/pages/p0006.txt"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "ordinal": 1,
+      "level": 1,
+      "title": "Aplicaciones estadísticas en las Ciencias Sociales",
+      "start_page": 1,
+      "end_page": 6,
+      "parent_id": null,
+      "topics": [
+        "variables",
+        "estadística",
+        "ciencias",
+        "sociales",
+        "relación",
+        "datos",
+        "variable",
+        "matemáticas",
+        "estudio",
+        "diferencia"
+      ],
+      "sections": []
+    }
+  ],
+  "tables": [],
+  "figures": [
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--fig01-356a19",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "page_no": 1,
+      "caption": null,
+      "image_path": "data/derived/books/aplicaciones-estadisticas-en-las-22cd5f77/figures/p0001_f7bbe7b041.jpeg",
+      "width": 184,
+      "height": 133,
+      "kind": "figure"
+    }
+  ],
+  "bibliography": [],
+  "topics": [
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t01-bc5af2",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "variables",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t02-d85ff9",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "estadística",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t03-e7c20f",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "ciencias",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t04-d3b689",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "sociales",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t05-208e50",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "relación",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t06-ca7492",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "datos",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t07-b46d01",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "variable",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t08-df9841",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "matemáticas",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t09-c08f84",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "estudio",
+      "weight": 1.0
+    },
+    {
+      "id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed--t10-42a31a",
+      "book_id": "aplicaciones-estadisticas-en-las-22cd5f77",
+      "chapter_id": "aplicaciones-estadisticas-en-las-22cd5f77--ch01-2607ed",
+      "name": "diferencia",
+      "weight": 1.0
+    }
+  ]
+}

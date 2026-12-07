@@ -1,0 +1,37 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+b) A continuación aparecen los 10 primeros renglones de cinco dígitos del apéndice B.6.
+Suponga que se trata de 10 muestras aleatorias de cinco valores cada una. Determine la media
+de cada muestra y trace una gráfica similar a la 8-3. Compare la media de la distribución muestral de las medias con la media poblacional.
+12. Scrapper Elevator Company tiene 20 representantes de ventas, que distribuyen su producto en
+Estados Unidos y Canadá. La cantidad de unidades que el mes pasado vendió cada representante
+se incluye a continuación. Suponga que estas cifras representan los valores de la población.
+a) Trace una gráfica que muestre la distribución de la población.
+b) Calcule la media de la población.
+c) Seleccione cinco muestras aleatorias de 5 cada una. Calcule la media de cada muestra. Utilice
+los métodos descritos en el capítulo y en el apéndice B.6 para determinar los elementos que
+deben incluirse en la muestra.
+d ) Compare la media de la distribución muestral de medias con la media poblacional. ¿Esperaría
+que los dos valores fueran aproximadamente iguales?
+e) Trace un histograma de las medias muestrales. ¿Nota alguna diferencia en la forma de la distribución muestral de las medias en comparación con la forma de la distribución de la población?
+13. Considere que todas las monedas (un centavo, 25 centavos, etc.) que tenga en el bolsillo o monedero constituyen una población. Elabore una tabla de frecuencias, comience por el año en curso
+y cuente de manera regresiva, para registrar la antigüedad (en años) de las monedas. Por ejemplo,
+si el año en curso es 2009, una moneda que tiene impreso el año 2007 tiene dos años de antigüedad.
+a) Trace un histograma u otro tipo de gráfica que muestre la distribución de la población.
+b) Seleccione de manera aleatoria cinco monedas y registre la antigüedad media de las monedas
+seleccionadas. Repita el proceso 20 veces. Ahora trace un histograma u otro tipo de gráfica
+que muestre la distribución muestral de las medias.
+c) Compare las formas de los dos histogramas.
+14. Considere los dígitos de los números telefónicos de una página seleccionada al azar del directorio telefónico local como una población. Elabore una tabla de frecuencias con el último dígito de
+30 números telefónicos seleccionados al azar. Por ejemplo, si el número telefónico es 5-55-97-04,
+registre un 4.
+a) Trace un histograma u otro tipo de gráfica que muestre la distribución de la población. Con la
+distribución uniforme, calcule la media de la población y la desviación estándar de la población.
+b) Registre, asimismo, la media de la muestra de los últimos cuatro dígitos (97-04 daría una
+media de 5). Ahora elabore un histograma u otro tipo de gráfica que muestre la distribución
+muestral de las medias.
+c) Compare la forma de los dos histogramas.
+8.6 Uso de la distribución muestral de la media
+El análisis anterior reviste importancia, pues la mayoría de las decisiones que se toman en los
+negocios tienen como fundamento los resultados de un muestreo. He aquí algunos ejemplos.
+1.
+Arm and Hammer Company desea cerciorarse de que su detergente para lavandería contiene realmente 100 onzas líquidas, como indica la etiqueta. Los registros de los procesos

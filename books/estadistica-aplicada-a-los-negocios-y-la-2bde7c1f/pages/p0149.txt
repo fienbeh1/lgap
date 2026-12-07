@@ -1,0 +1,46 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+4.6 Descripción de la relación entre dos variables
+En el capítulo 2 y en la primera sección de éste se han
+expuesto técnicas gráficas para resumir la distribución de
+una sola variable. En el capítulo 2 se empleó un histograma
+para resumir las ganancias por vehículos vendidos en
+Applewood Auto Group. En este capítulo las herramientas
+que se usaron fueron los diagramas de puntos y las gráficas
+de tallo y hojas para representar visualmente un conjunto de
+datos. En tanto que aparece una sola variable, se habla
+de datos univariables.
+Hay situaciones en las que se estudia y representa
+visualmente la relación entre dos variables. Al estudiar la
+relación entre ellas, se hace referencia a los datos como
+bivariados. Con frecuencia, los analistas de datos tratan de
+entender la relación entre dos variables. He aquí algunos
+ejemplos:
+• Tybo and Associates es una firma de abogados que se anuncia mucho en televisión. Los
+socios están considerando la forma de incrementar su presupuesto publicitario. Antes de
+hacerlo, les gustaría conocer la relación entre la cantidad que se gasta al mes en publicidad y la cantidad total de cuentas por cobrar en dicho mes. En otras palabras, ¿un incremento de la suma que se gasta en publicidad dará como resultado un incremento de las
+cuentas por cobrar?
+• Coastal Realty estudia sus precios de venta de casas. ¿Qué variables parecen estar relacionadas con ellos? Por ejemplo, ¿las casas más grandes se venden a un precio superior
+que las más pequeñas? Es probable. Por ello, Coastal tendría que estudiar la relación
+entre el área en pies cuadrados y el precio de venta.
+• El doctor Stephen Givens es experto en desarrollo humano. Estudia la relación entre la
+altura de los padres y la de sus hijos. Es decir, ¿los padres altos tienden a tener hijos
+altos? ¿Esperaría usted que Shaquille O’Neal, el basquetbolista profesional de siete pies
+y una pulgada de altura y 335 libras de peso tuviera hijos relativamente altos?
+Una técnica gráfica útil para mostrar la relación entre variables es el diagrama de dispersión.
+Para trazar un diagrama de dispersión son necesarias dos variables. Se escala una de las
+variables sobre el eje horizontal (eje X) de una gráfica y la otra variable a lo largo del eje vertical (eje Y ). Por lo general, una de las variables depende hasta cierto grado de la otra. En el tercer ejemplo citado, la altura del hijo depende de la altura del padre. Así que se representa la
+altura del padre en el eje horizontal y la del hijo sobre el eje vertical.
+OA6 Trazar e interpretar un
+diagrama de dispersión.
+Un software de estadística, como Excel, sirve para ejecutar la función de trazo. Precaución: siempre se debe tener cuidado en la escala. Al cambiar la escala, ya sea del eje vertical o del eje horizontal, se afecta la fuerza de la relación visual.
+A continuación aparecen tres diagramas de dispersión (gráfica 4-2). El de la izquierda
+muestra una mayor relación entre el tiempo de uso y el costo de mantenimiento durante el año
+pasado de una muestra de 10 autobuses propiedad de la ciudad de Cleveland, Ohio. Observe
+que a medida que se incrementa el tiempo de uso del autobús, también aumenta el costo
+anual de mantenimiento. El ejemplo del centro, relativo a una muestra de 20 vehículos, muestra una fuerte relación indirecta entre la lectura del odómetro y el precio de venta de remate.
+Es decir, conforme aumente el número de millas recorridas, el precio de venta de remate se
+reduce. El ejemplo de la derecha describe la relación entre la altura y el salario anual de una
+muestra de 15 supervisores de turno. Esta gráfica indica que existe poca relación entre la altura y el salario anual.
+El diagrama de dispersión se
+usa como forma de entender
+la relación entre dos variables.

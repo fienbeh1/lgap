@@ -1,0 +1,24 @@
+CAPÍTULO 2 Descripción de datos: tablas de frecuencias
+89%
+95%
+0%
+Gastos de operación
+Bonos/
+comisiones
+Premios
+Educación
+75%
+25%
+60%
+50%
+GRÁFICA 2-2 Gráfica de pastel de los gastos de la lotería del estado de Ohio en 2009
+nada entre 89 y 95% representa los pagos en bonos. El restante 5% corresponde a gastos de
+operación.
+Dado que cada rebanada de pastel representa la porción relativa de cada componente, es
+posible compararlas con facilidad:
+• El gasto más cuantioso de la lotería de Ohio se canaliza hacia premios.
+• Cerca de una tercera parte de los fondos recaudados se transfieren a educación.
+• Los gastos de operación apenas significan 5% de los fondos recaudados.
+Es posible utilizar un software para elaborar con rapidez una gráfica de pastel visualmente atractiva e informativa. La siguiente gráfica usa la información de la tabla 2-3 para representar los usos de los gastos de la Lotería de Ohio en 2009.
+Las gráficas de pastel y las de barras cumplen casi la misma función. ¿Cuáles son los criterios para elegir una u otra? En la mayoría de los casos, las gráficas de pastel son las más
+informativas cuando se trata de comparar la diferencia relativa en el porcentaje de observacio-

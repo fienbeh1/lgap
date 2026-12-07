@@ -1,0 +1,44 @@
+mensuales. ¿Durante cuántos meses recibirá el señor Ford esta renta? El
+banco abona el 8.5% anual capitalizable cada mes.
+Si el resultado no es exacto, obtenga el valor del último pago.
+15. Esteban pidió un préstamo de $27 000 a Pablo y, para saldar esta deuda junto con los intereses correspondientes, conviene en que después de
+transcurrido un año pagará a Pablo $1149.81 mensuales durante 3 años.
+¿Cuál es la tasa de interés anual pagada por Esteban?
+16. Un banco financió un equipo de bombeo mediante el pago de 32 abonos
+bimestrales de $75 222.30 cada uno. Si el precio de contado del equipo es
+de $1 250 000 y se dio un período de gracia de 10 meses, ¿cuál fue la tasa de
+interés nominal anual aplicada?
+17. El valor de contado de una copiadora es de $12 000. Se puede comprar a
+crédito mediante 6 pagos bimestrales de $2810, el primero de los cuales
+debe realizarse 6 meses después de la compra. Calcule la tasa de interés
+anual capitalizable cada bimestre.
+18. Si se depositan hoy $100 000 en una cuenta de inversiones que paga el
+11.16% capitalizable cada mes, pasado cierto tiempo se pueden efectuar
+60 retiros mensuales de $4 210.56 cada uno. Calcule el tiempo que deberá
+transcurrir.
+19. Por un depósito inmediato de $250 000, una institución bancaria ofrece
+pagar, transcurrido cierto tiempo, una renta de $4961.50 mensuales, durante 10 años. Si la tasa de interés es del 10% capitalizable en forma mensual, ¿cuánto tiempo debe transcurrir para que el banco empiece a pagar
+la renta mensual?
+20. El dueño de servicio autoeléctrico La Bandera compró un aparato en $83 675,
+que debe pagar mediante un abono de $20 000 dentro de 4 meses, y el
+resto en 15 pagos mensuales iguales consecutivos, siendo el primer pago
+un mes después de efectuado el abono de $20 000. Si el interés al que se
+contrató el crédito es 27% convertible cada mes, obtenga el valor del pago
+mensual.
+21. Resuelva el ejercicio anterior si los 15 pagos mensuales se empezarán a
+pagar 3 meses después de realizado el abono de $20 000.
+22. Encuentre el valor de A en el siguiente diagrama de flujo de efectivo.
+Utilice una tasa de interés de 18% anual capitalizable cada mes.
+A
+2A
+3A
+4A
+meses
+60 000
+23. Al cumplir Víctor los 10 años de edad, su padre depositó cierta cantidad de
+dinero en un fondo universitario que paga el 12.4% capitalizable semestralmente. Cuando Víctor cumpla los 15 años, su padre depositará en el fondo
+una cantidad igual a la depositada inicialmente y, al cumplir los 18 años,
+empezará a recibir del fondo $65 000 cada semestre, empezando en ese
+momento, durante 5 años, a fin de pagar su carrera universitaria. Calcule el
+valor de los 2 depósitos que se harán al fondo universitario.
+Anualidades vencidas, anticipadas y diferidas

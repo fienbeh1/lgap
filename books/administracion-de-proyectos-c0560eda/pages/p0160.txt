@@ -1,0 +1,202 @@
+136 Administración de proyectos
+Añadir vasos,
+tazas para café y
+servilletas de tela
+Iniciación
+Planificación
+Poner mantel,
+platos y cubiertos
+Disponer las jarras
+de leche fría y agua
+No olvidar el pan
+Preparar el arreglo
+Llevarlo a la mesa
+Cierre
+integral
+2 h
+5 h
+1 h
+0.6 h
+0.8 h
+0.5 h
+0.5 h
+0.2 h
+0.2 h
+13/08/07
+13/08/07
+13/08/07
+13/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+15/08/07
+15/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+Llevar los platillos
+Elaborar la salsa
+Prepara la
+Insertar el CD
+Colocar la lectora
+Cocinar la omelet
+a la mesa
+ensalada
+0.2 h
+0.4 h
+0.67 h
+0.33 h
+0.25 h
+0.4 h
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+14/08/07
+Preparar el café
+gourmet
+1 h
+14/08/07
+14/08/07
+Figura 4.8 Diagrama de red del proyecto
+Posteriormente, considerando los tiempos especifi cados en las recetas de los platillos y la disponibilidad
+de los recursos necesarios para este fi n, estimarán el tiempo, en horas o minutos, que tomará realizar
+las actividades del proyecto. Así, pueden ya desarrollar el cronograma obteniendo el diagrama de
+barras de la fi gura 4.7, donde encontramos las actividades propias de la administración del proyecto
+—iniciación, planifi cación, control y cierre, y ejecución—, las cuales permiten obtener los productos a
+entregar del proyecto: la mesa puesta, el desayuno servido, el lector y CD disponibles y el arreglo de
+frutas y fl ores.
+Id
+Nombre de tarea
+Duración
+Trabajo
+Costo
+mar 14 ago
+mié 15 ago
+89101212 34567
+891012 12345
+678910112123
+45678
+910121 23456
+78910121234
+$7 555.00
+2.85 días
+16.4 h
+Desayuno
+2.85 días
+13.6 h
+$5 930.00
+Admón. del proyecto
+2 h
+2 h $1 000.00
+Señora
+Iniciación
+Señor, Señora
+$4 250.00
+5 h
+10 h
+Planificación
+Control
+0.03 días
+0 h
+$0.00
+Señor, S
+$680.00
+Cierre
+1.6 h
+0.8 h
+0.28 días
+0.7 h
+$350.00
+La mesa puesta
+Señora [50%]
+Poner mantel, platos
+Añadir vasos, tazas
+$125.00
+0.25 h
+0.5 h
+Señora [50%]
+$125.00
+0.25 h
+0.5 h
+Señora [50%]
+Disponer las ja rras d
+$50.00
+0.1 h
+0.2 h
+Señora [50%]
+$50.00
+0.1 h
+0.2 h
+No olvidar el pan inte
+0.38 días
+1.35 h
+$472.50
+El desa yuno servido
+Señor [75%]
+Cocinar la omelet
+$175.00
+0.67 h
+0.5 h
+Señor
+Elaborar la salsa
+$87.50
+0.25 h
+0.25 h
+Señor [75%]
+$87.50
+Preparar la ensalada
+Hacer el café gourmet
+0.25 h
+0.25 h
+0.33 h
+Señor [25%]
+$87.50
+1 h
+Señor [25%]
+0.1 h
+Llevar los platillos a
+$35.00
+0.4 h
+0.08 días
+0.15 h
+$52.50
+Lector y CD disponib
+Señor [25%]
+$35.00
+Colocar la lectora
+Inser tar el CD
+0.4 h
+0.1 h
+Señor [25%]
+$17.50
+0.2 h
+0.05 h
+Arreglo de fr uta y flor
+0.2 días
+0.6 h
+$300.00
+Señora [50%]
+$250.00
+Preparar el ar reglo
+Llevarlo a la mesa
+1 h
+0.5 h
+Señora [17%]
+0.6 h
+$50.00
+0.1 h
+Figura 4.9 Cronograma del proyecto

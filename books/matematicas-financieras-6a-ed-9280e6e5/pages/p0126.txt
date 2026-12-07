@@ -1,0 +1,101 @@
+Examen del capítulo
+1. ¿Qué es una sucesión aritmética? ¿Qué es una sucesión geométrica?
+2. ¿Cuál es la diferencia entre una sucesión y una
+el mes precedente. ¿Cuántas copias espera vender el
+mes 12? ¿Cuántas copias espera vender en total el primer año?
+serie?
+3. Encuentre los seis primeros términos de la sucesión
+dada por la siguiente fórmula general:
+9.
+El kilogramo de carne para asar cuesta actualmente
+$105. Si el aumento al precio del kilogramo de carne
+será de $1.50 cada mes, ¿dentro de cuántos meses el
+kilogramo de carne para asar costará $130.50?
+n
+a)
+=
+−
+a
+n
+10. Una persona realizó 30 depósitos cada fin de mes:
+el primero por $15 000; el segundo por $15 900; el
+tercero por $16 854; el cuarto por $17 865.24, y así
+sucesivamente. ¿Cuánto depositó en total?
+n 1
+−
+a
+n
+⎞
+⎛
+b)
+=
+⎝⎜
+⎠⎟
+4. Encuentre los cinco primeros términos de la sucesión definida recursivamente,
+11. Armando está enfermo y al visitar al médico éste
+le dio la siguiente receta: deberá tomar una pastilla diaria de 1000 mg del medicamento, durante
+5 días. Del trigésimo primero al trigésimo quinto
+día, deberá tomar una pastilla diaria de 250 mg del
+mismo medicamento. Si la dosis disminuye en forma aritmética cada 5 días, determine la dosis de
+la pastilla diaria para el segundo, tercero, cuarto,
+quinto y sexto periodos de 5 días.
+a)
+(
+)
+=
+=
+−
+−
+a
+a
+a
+3,
+n
+n
+b)
+=
+=
+=
+−
+−
+a
+a
+a
+a
+a
+1,
+2,
+3(
+)(
+)
+n
+n
+n
+5.
+Para las siguientes sucesiones, calcule el término
+número treinta y la suma de los primeros treinta
+términos.
+a) 200, 170, 144.5, …
+12. ¿Cuánto habrá ahorrado Raymundo, sin tomar en
+cuenta el interés ganado, si realiza depósitos semanales en una cuenta de ahorros, durante un año
+(52 semanas), comenzando con $150 depositados al
+final de cada semana e incrementando los siguientes depósitos en $100 después de cada cuatro depósitos semanales?
+b) 65, 73, 81, 89, …
+6.
+¿De cuántos términos consta la sucesión: 3125, 625,
+125,…, 0.0016?
+7.
+Calcule la suma de la sucesión geométrica infinita
+8, 2,1
+2 ,1
+8 ,…
+13. Una compañía tuvo ventas por $122 000 000 durante
+su primer año de operaciones. Las ventas se incrementaron sucesivamente en 7.5% anual. ¿Cuáles
+fueron las ventas de la empresa en el quinto año?
+¿Cuáles fueron las ventas totales en los cinco primeros años?
+8.
+Una empresa fabricante de software estima vender
+1000 copias de un programa el primer mes y que
+cada mes venderá 500 copias más que las vendidas
+Sucesiones y series
+Sucesiones y series

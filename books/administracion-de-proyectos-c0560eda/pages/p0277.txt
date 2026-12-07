@@ -1,0 +1,27 @@
+Planifi cación del proyecto 253
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Selección e implantación de un software
+1. Política de adquisiciones
+Para el software se deberán solicitar tres cotizaciones de paquetes comerciales conocidos con base en el rango de
+precio decidido por la dirección de la empresa, y que cumplan con un porcentaje mayor a 80% de los requisitos
+especifi cados. Para tomar la decisión se considerará el precio, la satisfacción de los requisitos, el servicio ofrecido,
+y la estabilidad y currículo de la empresa fabricante del software.
+Los consultores deberán ser personal califi cado y experimentado en la selección e implantación de tecnologías
+de información.
+2. Objetivos del plan
+Adquirir un software comercial que cumpla con los requisitos predefi nidos y cuyo costo esté en un rango de precio
+accesible para la empresa.
+Contratar un despacho de consultores que garantice la implantación del software.
+3. Qué adquirir externamente
+Por una parte, el software comercial, y por la otra el servicio de consultoría. La empresa no desea meterse en un
+proyecto de desarrollo de software a la medida, por razones de riesgo.
+4. Listado de posibles proveedores
+Paquetes de software: Intelisis, Parnet5, AdminPaq.
+Despacho de consultoría: Instituto de Tecnología de Software, S. C.
+5. Tipos de contratos a emplear
+Contrato de compra-venta de software.
+Contrato de servicios profesionales.
+6. Programa de compras
+El despacho de consultoría deberá ser contratado a más tardar una semana antes al inicio del proyecto. La selección e implantación del software están previstas en el cronograma del proyecto.
+7. Responsables
+El encargado de las adquisiciones es el administrador interno del proyecto.

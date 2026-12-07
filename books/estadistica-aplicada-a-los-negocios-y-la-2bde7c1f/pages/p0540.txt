@@ -1,0 +1,50 @@
+14.2 Análisis de regresión múltiple
+TABLA 14-1 Factores del costo de calefacción en enero de una muestra de 20 casas
+Costo de
+Temperatura externa
+Aislamiento del
+Antigüedad del
+Casa
+calefacción ($)
+media (°F)
+ático (pulgadas)
+calentador (años)
+$250
+Estadística en acción
+Muchos estudios indican
+que una mujer ganará
+cerca de 70% de lo que
+ganaría un hombre en el
+mismo puesto.
+Investigadores de la
+University of Michigan
+Institute for Social
+Research determinaron
+que alrededor de un tercio de la diferencia se
+explica por factores sociales, como diferencias en
+educación, experiencia e
+interrupciones en el trabajo. Los dos tercios restantes no se explican por
+estos factores sociales.
+Los datos de la tabla 14-1 están disponibles en formato de Excel y Minitab en el sitio web
+del libro, www.mhhe.com/lind15e. Las instrucciones básicas de Excel y Minitab para aprovechar estos datos se encuentran en la sección de comandos de software, al final de este capítulo.
+Determine la ecuación de regresión múltiple. ¿Cuáles son las variables independientes?
+¿Cuál es la variable dependiente? Analice los coeficientes de regresión. ¿Qué indica si algunos coeficientes son positivos y otros negativos? ¿Cuál es el valor de la intersección? ¿Cuál
+es el costo de calefacción estimado de una casa si la temperatura externa media es de 30 grados, si el ático tiene 5 pulgadas de aislamiento y el calentador tiene 10 años?
+Solución
+Inicie el análisis definiendo la variable dependiente y las independientes. La variable dependiente es el costo de calefacción en enero, y se representa con Y. Hay tres variables independientes:
+• La temperatura externa media en enero, representada por X1.
+• El número de pulgadas de aislamiento del ático, representado por X2.
+• La antigüedad en años del calentador, representada por X3.
+Con estas definiciones, la forma general de la ecuación de regresión múltiple es la siguiente.
+El valor
+se emplea para estimar el valor de Y.
+Yˆ
+Yˆ  a  b1X1  b2X2  b3X3
+Ahora que definió la ecuación de regresión, calcule con Excel o Minitab todas las estadísticas
+necesarias para el análisis. Las capturas de pantalla de ambos sistemas de software se muestran a continuación.
+Para predecir el costo de calefacción en enero con la ecuación de regresión es necesario
+conocer los valores de los coeficientes de regresión, bj. Estos coeficientes están resaltados en
+los reportes del software. Observe que en el software se emplearon los nombres de variables
+o identificadores asociados con cada variable independiente. La intersección de la ecuación
+de regresión, a, se identifica como “constante” en la captura de pantalla de Minitab, y como
+“intersección” en la captura de pantalla en Excel.

@@ -1,0 +1,21 @@
+Figura 8.6
+Al hacer clic en Aceptar, el resultado se copia en la celda D4. Vea la figura 8.7.
+Figura 8.7
+Una vez que se tiene el valor del depósito mensual, la siguiente tabla muestra las
+celdas y las fórmulas que deben insertarse en dichas celdas para poder elaborar la
+tabla de capitalización.
+Celda
+Fórmula
+C8
+B8*0.01
+D8
+-$D$4
+E8
+B8C8D8
+B9
+E8
+Observe que en la fórmula de la celda D8 después del signo igual hay un signo
+negativo a fin de hacer positivo el valor tomado de la celda D4, el cual es negativo.
+Asimismo, la fórmula contiene referencias de celda absoluta, la cual se indica utilizando el signo $.
+Matemáticas financieras
+Matemáticas financieras

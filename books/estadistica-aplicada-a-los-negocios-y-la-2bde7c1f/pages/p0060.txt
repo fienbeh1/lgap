@@ -1,0 +1,79 @@
+2.5 Distribución de frecuencias relativas
+dividiendo 23 entre 180. Es decir que las ganancias del 12.8% de los vehículos que vendió
+Applewood Auto Group se encuentra entre $1 000 y $1 400. Las frecuencias relativas del resto
+de las clases aparecen en la tabla 2-8.
+TABLA 2-8 Distribución de frecuencias relativas de las ganancias por los vehículos vendidos
+el mes pasado en Applewood Auto Group
+Ganancia
+Frecuencia
+Frecuencia relativa
+Determinada por
+$ 200 a $ 600
+0.044
+8180
+600 a 1 000
+0.061
+11180
+1 000 a 1 400
+0.128
+23180
+1 400 a 1 800
+0.211
+38180
+1 800 a 2 200
+0.250
+45180
+2 200 a 2 600
+0.178
+32180
+2 600 a 3 000
+0.106
+19180
+3 000 a 3 400
+0.022
+4180
+Total
+1.000
+Autoevaluación 2-4
+Consulte la tabla 2-8, la cual muestra la distribución de frecuencias relativas de los vehículos que
+se vendieron el mes pasado en Applewood Auto Group.
+a)
+¿Cuántos vehículos están en la clase $1 800 a $2 200?
+b)
+¿Qué porcentaje de vehículos se vendió con una ganancia de entre $1 800 y $2 200?
+c)
+¿Qué porcentaje de vehículos se vendió con una ganancia de $2 200 o más?
+Ejercicios
+7. Un conjunto de datos consta de 38 observaciones. ¿Cuántas clases recomendaría para la distribución de frecuencias?
+8. Un conjunto de datos consta de 45 observaciones entre $0 y $29. ¿Qué tamaño recomendaría
+usted para el intervalo de clase?
+9. Un conjunto de datos consta de 230 observaciones entre $235 y $567. ¿Qué intervalo de clase
+recomendaría?
+10. Un conjunto de datos contiene 53 observaciones. El valor más bajo es 42 y el más alto 129.
+Los datos se van a organizar en una distribución de frecuencias.
+a)
+¿Cuántas clases sugeriría?
+b)
+¿Qué cantidad sugeriría como límite inferior de la primera clase?
+11. Wachesaw Manufacturing, Inc., produjo la siguiente cantidad de unidades los pasados 16 días.
+Este ícono (data file) indica que los datos están disponibles en el sitio web del libro: www.mhhe.com/lind15e.
+Usted podrá descargar los datos directamente a Excel o Minitab desde el sitio.
+La información se organizará en una distribución de frecuencias.
+a)
+¿Cuántas clases recomendaría?
+b)
+¿Qué intervalo de clase sugeriría?
+c)
+¿Qué límite inferior recomendaría para la primera clase?
+d)
+Organice la información en una distribución de frecuencias y determine la distribución de
+frecuencias relativas.
+e)
+Comente la forma de la distribución.
+12. Quick Change Oil Company cuenta con varios talleres en el área metropolitana de Seattle. Las
+cantidades diarias de cambios de aceite que se realizaron en el taller de Oak Street los pasados veinte días son las siguientes:
+Los datos se organizarán en una distribución de frecuencias.
+a)
+¿Cuántas clases recomendaría usted?
+b)
+¿Qué intervalo de clase sugeriría?

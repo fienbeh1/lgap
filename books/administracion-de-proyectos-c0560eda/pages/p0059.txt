@@ -1,0 +1,42 @@
+Métodos de trabajo 35
+Se emplearon activos de procesos organizacionales propiedad de los consultores para:
+Reporte de hallazgos.
+Plan de acciones.
+Descripción de procesos propuestos (cumplen con ISO 9000).
+•
+•
+•
+C. Análisis
+El análisis se llevó a cabo empleando las siguientes técnicas:
+Cuestionario.
+Análisis documental.
+Entrevista.
+Observación de procesos in situ.
+•
+•
+•
+•
+Las tareas realizadas fueron:
+1. Identifi cación del alcance.
+2. Cuestionario de evaluación del proceso actual de administración de requisitos.
+a) Diseño y selección del cuestionario.
+b) Planifi cación de la evaluación.
+c) Entrenamiento del aplicador del cuestionario.
+d) Aplicación del cuestionario.
+e) Revisión de respuestas.
+3. Entrevistas.
+a) Diseño y selección de las entrevistas para administrador de proyectos, desarrolladores y
+clientes.
+b) Planifi cación de las entrevistas.
+c) Aplicación de entrevistas, registro y transcripción resumida.
+d) Revisión de respuestas.
+4. Análisis de la estructura organizacional actual.
+5. Recolección y revisión de documentación actual de procesos y sus interrelaciones con
+otros procesos.
+6. Estudio de la infraestructura actual de hardware y software.
+7. Observación del equipo de desarrollo durante su trabajo.
+8. Consolidación de información de cuestionario, entrevistas, documentos y observación.
+9. Modelado de los procesos actuales.
+10. Elaboración del Reporte de hallazgos.
+11. Elaboración de recomendaciones.
+12. Presentación de resultados.

@@ -1,0 +1,50 @@
+Ejemplo 2.19
+El precio neto de un escritorio, sin iva, fue de $4284.52 después de habérsele descontado 14 y 6%. Halle el precio de lista.
+Solución
+Al despejar PL de la ecuación (2.4), se tiene:
+=
+−
+−
+PL
+PN
+d
+d
+(1
+)(1
+)
+=
+−
+−
+=
+PL
+4284.52
+(1
+0.14)(1
+0.06)
+$5300
+■
+Ejercicios 2.3
+1. Un portafolio, con precio de lista de $950, se vende a un minorista con
+un descuento del 16%. Encuentre el descuento aplicado y el precio neto.
+2. Un fabricante de artículos de plástico concede un descuento del 30%
+a todo aquel que compre mercancía con valor mayor que 40 000 dólares. ¿Qué precio neto paga un mayorista que compra 45 000 dólares en
+mercancía?
+3. El señor Arce compró en $7463 una cámara fotográfica digital cuyo precio de lista es $8780. Calcule el porcentaje de descuento comercial que
+se le hizo.
+4. Una empresa editorial fija un precio neto de $235 para un libro de cálculo. ¿Cuál debe ser el precio de lista del libro si la editorial concede a la
+librería un descuento comercial del 30%?
+5. Un comerciante compra cierta mercancía con un descuento comercial
+del 25% del precio de lista y la vende en un 25% más que el precio de
+lista. ¿Cuál es su porcentaje de ganancia sobre el costo?
+6. Sobre una factura de $360 000 se conceden los siguientes descuentos
+en cadena: el 15% por compra al por mayor, el 8% por promoción especial y el 5% por pago de contado. Encuentre la cantidad a pagar.
+7. ¿Cuánto paga el dueño de una ferretería por la compra de 100 pinzas
+de presión, cuyo precio de lista es de $55 cada pinza, si se obtiene descuentos comerciales de 10, 7 y 3%?
+8. Dos compañías competidoras tienen el mismo precio de lista para un
+artículo. Una de las compañías ofrece descuentos comerciales en serie
+del 30 y 20%; la otra ofrece descuentos en serie del 23.5, 15 y 13%. ¿Cuál
+compañía le conviene más a un comprador?
+9. Un vendedor nuevo que no conocía el significado de los descuentos
+comerciales en cadena que ofrece su compañía, y que son del 18 y 13%,
+los sumó al efectuar un descuento en su primera venta. Si la cantidad
+Porcentaje y sus aplicaciones

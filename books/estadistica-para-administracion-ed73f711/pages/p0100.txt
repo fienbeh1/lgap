@@ -1,0 +1,34 @@
+Capítulo 2 Estadística descriptiva Parte 2
+De la ecuación (2.6) y de la figura 2.9 se desprende los siguientes:
+1. El producto de cada marca de clase (o punto medio) con su frecuencia respectiva.
+2. La sumatoria de estos productos.
+3. La división de la sumatoria entre el total de datos, es decir:
+Media
+(5.35)(3)
+(6.15)(4)
+(6.95)(8)
+(7.75)(7)
+(8.55)(4)
+(9.35)(1)
+Media 5 7.19 puntos
+F
+Figura 2.9
+Al calcular la media directamente a partir de los datos que dan origen al cuadro de la figura 2.9,
+se encuentra que dicho valor es: 7.2. Esta pequeña diferencia no es rara, y es a causa de que los
+datos no se distribuyen de manera simétrica en cada intervalo. Por tanto, el cálculo de la media
+para datos no agrupados así como agrupados diferirá siempre en una pequeña cifra.
+Media ponderada
+Este estadístico permite obtener el promedio de un conjunto de datos, en el cual se toma en
+cuenta la importancia que tiene cada dato dentro del cálculo global.
+Cuando se realiza el cálculo de la media aritmética, se asigna el mismo peso a cada uno de los
+datos de la serie, como se muestra en los casos siguientes:
+EJEMPLO 8
+a) Cada dato tiene un mismo peso (de 1) en el cálculo global.
+16.00
+17.50
+20.00
+26.00
+30.50
+X 5
+X 5 $110.00
+b) En este caso, cada dato tiene un mismo peso (de 1/5) en el cálculo global.

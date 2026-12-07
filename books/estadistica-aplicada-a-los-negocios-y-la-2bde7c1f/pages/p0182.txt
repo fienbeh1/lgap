@@ -1,0 +1,47 @@
+5.4 Algunas reglas para calcular probabilidades
+En el caso de la expresión P(A o B), la conjunción o sugiere que puede ocurrir A o puede ocurrir B. Esto también incluye la posibilidad de que A y B ocurran. Tal uso de o a veces se denomina inclusivo. También es posible escribir P(A o B o ambos) para hacer hincapié en el hecho
+de que la unión de dos eventos incluye la intersección de A y B.
+Si comparamos las reglas general y especial de la adición, la diferencia que importa consiste en determinar si los eventos son mutuamente excluyentes. Si lo son, entonces la probabilidad conjunta P(A y B) es 0 y podríamos aplicar la regla especial de la adición. De lo contrario, debemos tomar en cuenta la probabilidad conjunta y aplicar la regla general de la adición.
+Ejemplo
+¿Cuál es la probabilidad de que una carta escogida al azar de una baraja convencional sea rey
+o corazón?
+Solución
+Quizá se sienta tentado a sumar la probabilidad de sacar un rey y la probabilidad de sacar un
+corazón. Sin embargo, este enfoque crea problemas. Al hacerlo así, cuenta al rey de corazones con los reyes y lo mismo sucede con los corazones. De esta manera, si suma la probabilidad de sacar un rey (hay 4 en una baraja de 52 cartas) a la probabilidad de sacar un corazón
+(hay 13 en una baraja de 52 cartas) 17 de 52 cartas cumplen con el requisito, pero ha contado
+dos veces el rey de corazones. Necesita restar una carta de las 17, de tal manera que el rey de
+corazones sólo se cuente una vez. Por lo tanto, hay 16 cartas que son corazones o reyes. Así
+que la probabilidad es de 16/52  0.3077.
+Carta
+Probabilidad
+Explicación
+Rey
+P(A)
+
+4/52
+4 reyes en una baraja de 52 cartas
+Corazón
+P(B)
+ 13/52
+13 corazones en una baraja de 52 cartas
+Rey de corazones
+P(A y B)  1/52
+1 rey de corazones en una baraja de 52 cartas
+De acuerdo con la fórmula (5-4):
+P(A o B)
+P(A)
+P(B)
+P(A y B)
+4/52
+13/52
+1/52
+16/52, o .3077
+Un diagrama de Venn representa estos resultados, que no son mutuamente excluyentes.
+Corazones
+Reyes
+A
+B
+A
+y
+B
+Ambos

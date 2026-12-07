@@ -1,0 +1,64 @@
+PARTE 2 | IDENTIFICACIÓN DE LAS OPORTUNIDADES DE MERCADO
+Sector industrial (servicios de información)
+Subsector industrial (radiodifusión y telecomunicaciones)
+Grupo industrial (telecomunicaciones)
+51332
+Industria (telecomunicaciones inalámbricas, excepto satelitales)
+513321
+Industria nacional (búsqueda de personas en Estados Unidos)
+Una empresa puede comprar directorios de negocios para cada número NAICS de seis dígitos, los cuales proporcionan perfiles completos de millones de establecimientos subclasificados por ubicación, número de empleados, ventas
+anuales y activos netos.
+Para utilizar el sistema NAICS, el fabricante de tornos debe determinar, en primer lugar, los códigos de seis dígitos de
+NAICS que representan los productos cuyos fabricantes podrían comprar su maquinaria. Para obtener una imagen completa de tales fabricantes, la empresa puede 1) determinar los códigos NAICS de clientes anteriores; 2) revisar el manual
+NAICS e identificar todos los sectores de seis dígitos que podrían estar interesados en adquirir tornos o 3) enviar cuestionarios a una amplia gama de empresas preguntándoles si estarían interesadas en adquirir un torno para madera.
+La tarea siguiente es determinar una base apropiada para calcular el número de tornos que utilizará cada sector.
+Supongamos que las ventas de los clientes son un buen indicador para realizar este cálculo. Una vez que la empresa
+haya calculado la proporción entre las ventas de las empresas-clientes y el número de tornos que tienen, podrá estimar
+el potencial de mercado.
+Método del índice multifactorial. Igual que los mercados industriales, las empresas de consumo también tienen
+que calcular el mercado potencial de diferentes zonas, pero como sus clientes son demasiado numerosos, por lo general
+utilizan un índice directo. Un fabricante de productos farmacéuticos, por ejemplo, podría suponer que el mercado
+potencial de medicamentos está directamente relacionado con el tamaño de la población. Si el estado de Virginia
+tiene el 2.55 por ciento de la población estadounidense, la empresa podría dar por hecho que ese estado constituye un
+mercado que representa el 2.55 por ciento de la venta total de fármacos.
+Sin embargo, un factor único rara vez constituye un indicador confiable de las oportunidades de venta. Las ventas
+de medicamentos por región dependen también del ingreso per cápita y del número de médicos por cada 10 mil habitantes. Por esta razón, tiene lógica desarrollar un índice multifactorial en el que se asigna una ponderación relativa a
+cada factor. Supongamos que Virginia tiene el 2 por ciento del ingreso personal disponible de Estados Unidos, el 1.96
+por ciento de las ventas al detalle, el 2.28 por ciento de la población estadounidense, y que las ponderaciones relativas
+son 0.5, 0.3 y 0.2, respectivamente. El índice de poder adquisitivo para Virginia sería de 2.04 [0.5(2.00) + 0.3(1.96) +
+0.2(2.28)]. Por lo tanto, cabría esperar que el 2.04 por ciento de las ventas nacionales de medicamentos (no el 2.28 por
+ciento) tuvieran lugar en Virginia.
+Las ponderaciones que se utilizan en este método son, en cierto modo, arbitrarias y las empresas podrían asignar otras
+si fuese más apropiado. Un fabricante podría ajustar el mercado potencial a factores adicionales, como la presencia de otros
+competidores en el mercado, los costos locales de promoción, los factores estacionales y la idiosincrasia del mercado.
+Muchas empresas calculan índices de zona para asignar los recursos de marketing. Supongamos que la empresa
+farmacéutica está analizando las ciudades de la tabla 3.5. Las dos primeras columnas indican el porcentaje de las ventas
+nacionales de la marca y las ventas de la categoría en las seis ciudades. En la columna 3 se muestra el índice de desarrollo de marca (IDM), que es la relación existente entre las ventas de la marca y las ventas por categoría. Seattle tiene un
+TABLA 3.5 Cálculo del índice de desarrollo de marca (IDM)
+(a) Porcentaje de la marca
+(b) Porcentaje de la categoría
+IDM
+en Estados Unidos
+en Estados Unidos
+Territorio
+Ventas
+Ventas
+(a ÷ b) × 100
+Seattle
+3.09
+2.71
+Portland
+6.74
+10.41
+Boston
+3.49
+3.85
+Toledo
+0.97
+0.81
+Chicago
+1.13
+0.81
+Baltimore
+3.12
+3.00

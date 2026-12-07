@@ -1,0 +1,30 @@
+6.5 Producción
+cliente. Existen diversas formas de sistemas de producción, desde la
+producción doméstica, la artesanal y la producción en serie, hasta 
+la producción mecanizada y robotizada.
+Las funciones básicas de la administración de la producción son:
+localización de la planta, estudio del trabajo, control de inventarios,
+planeación y control de manufactura, diseño del producto, control de
+procesos, seguridad industrial y calidad.
+Las actividades básicas que se desempeñan en el área de producción son:
+• Programación de producción.
+• Diseño del producto o ingeniería de desarrollo.
+• Procesos o administración de manufactura.
+• Control de calidad.
+• Mantenimiento.
+El proceso de producción es el conjunto de etapas requeridas para
+elaborar el producto o prestar el servicio.
+El diagrama de flujo de proceso de producción es la representación gráfica de la secuencia de operaciones.
+Programación de la producción
+Una de las herramientas más importantes para representar los procesos de producción es el diagrama de flujo de proceso. 
+En el proceso de producción intervienen instalaciones, insumos, equipos,
+maquinaria, tecnología y mano de obra. Los sistemas de producción
+más utilizados son:
+• Procesos. El producto pasa a través de una secuencia de procesos y se produce de manera intermitente.
+Figura 6.10 Organigrama del área de producción
+Diseño de producto
+Procesos
+Control de calidad
+Mantenimiento
+Programación de la producción
+Producción

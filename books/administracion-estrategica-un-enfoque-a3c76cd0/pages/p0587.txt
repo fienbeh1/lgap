@@ -1,0 +1,80 @@
+C107
+Caso 7 SGI frente a Dell: La competencia en la industria de los servidores y de la computación en nube
+dos), que tenían una densidad computacional superior,
+lo cual signiicaba que se podían integrar muchos más
+chips en la misma cantidad de espacio físico, en comparación con sus competidores. Segundo, enfatizó la superior eiciencia térmica e hizo todo lo posible por diseñar
+servidores en bastidor que operaran a las temperaturas
+más bajas posibles, con lo que redujo los costos de energía eléctrica, una fuente importante de ahorro para una
+empresa grande. Tercero, sus ingenieros desarrollaron
+un diseño que compitiera en cuanto a la coniabilidad y
+funcionalidad superiores. Se enfocaron en simpliicar los
+componentes en sus servidores para reducir el potencial
+de fallas; si ocurría alguna descompostura, sus servidores estaban conigurados para detectar el problema y
+resolverlo con facilidad.
+los requerimientos especíicos de cada empresa al elegir
+la mezcla de hardware y software que permita que sus
+aplicaciones y servicios computacionales funcionen de la
+manera más eiciente y eicaz. Cada vez es más frecuente
+la necesidad de que se mezclen el hardware y el software de diferentes empresas, de manera que marcas y
+servidores distintos trabajen en conjunto. Esta compleja
+tarea computacional requiere el desarrollo de software de
+cómputo intermedio que permita que diferentes marcas
+o modelos de servidores operen juntos sin contratiempos. Este costoso software intermedio lo ofrecen empresas como IBM, EDS y Accenture, que han ampliado sus
+servicios de consultoría de cómputo para atender al creciente y lucrativo mercado de los servidores.
+Desde el principio, el mayor enfoque del modelo de
+negocio de SGI fue anunciar sus soluciones de servidores eicientes en el consumo de energía y su capacidad
+para crear centros de bases de datos verdes y “ecológicos” que pudieran reducir de forma signiicativa los costos de la electricidad asociados con enfriar los cientos,
+miles, o decenas de miles de servidores, que las empresas
+debían monitorear de manera constante para proteger
+sus sistemas de datos e información. Para una empresa
+grande, los costos de electricidad pueden ascender a
+muchos miles de dólares al año; SGI estaba ofreciendo a
+las empresas una forma importante de reducir costos, en
+especial a las de internet, cuyo uso de servidores estaba
+aumentando de forma exponencial.
+SGI/Rackable Systems, 1999-2009
+Rackable Systems (SGI) se fundó en 1999 en Milpitas,
+en Silicon Valley, California, como empresa especializada en servidores. La pregunta a la que se enfrentaba
+el equipo de la alta gerencia de la incipiente empresa era
+cómo incursionar en el mercado de los servidores dominado por IBM, HP y Sun, los principales proveedores de
+servidores a las grandes y medianas empresas. La pregunta para SGI era cómo ofrecer a las que compraban
+servidores algo único: ¿cómo diseñar sus servidores para
+entrar al mercado y evitar la competencia frontal con los
+Tres Grandes? En esa época, los mayores competidores
+de SGI seguían pensando en los servidores como productos estandarizados; competían por comprar los mejores
+hardware y software disponibles para servidores, como
+los chips de Intel o el software de administración de
+bases de datos de Oracle, y después los integraban a sus
+servidores para ofrecer a los clientes una solución computacional más poderosa, que la fuerza nacional de ventas de SGI podía vender.
+Con el tiempo, SGI trabajó para mejorar sus competencias distintivas y así aumentar su ventaja competitiva.
+Una de sus primeras innovaciones fue crear servidores
+de la mitad de tamaño que permiten la instalación concatenada de los servidores sobre un bastidor. Esto signiica que dos servidores pueden operar en el espacio que
+antes ocupaba sólo uno, así que es posible compactar el
+doble de poder de procesamiento computacional en un
+espacio físico menor. Segundo, SGI trabajó para diseñar
+un “bastidor de servidores de alta densidad”, mediante
+su chasis altamente diferenciado y patentado para los
+servidores en bastidor y su gabinete para alojar miles
+de servidores individuales que construye especialmente
+para satisfacer las necesidades especíicas de cada cliente
+de capacidad de procesamiento y desempeño computacional. Tercero, SGI trabajó para mejorar el diseño físico
+de estos servidores en bastidor con el in de reducir las
+emisiones calientes de los microprocesadores centrales y
+para encontrar formas innovadoras de enfriar todos los
+demás componentes. Una de las principales formas en
+que lo logró fue reducir el número de componentes individuales en cada servidor. Fue una de las primeras empresas en reconocer que era posible eliminar el hardware de
+almacenamiento, creación de redes y enfriamiento necesario para que cada servidor trabajara como una entidad
+SGI podía ofrecer a los clientes un servidor igualmente
+poderoso, porque cualquier fabricante de servidores
+podía comprar el último chip de AMD o el software más
+reciente de Microsoft. Sin embargo, decidió además enfocarse en brindar una solución personalizada. Mediante
+las habilidades de sus ingenieros, la estrategia que desarrollaron sus directivos consistió en ofrecer a los clientes
+una solución de servidor en bastidor/cluster computacional, cuyo diseño se podía personalizar en función de los
+requerimientos individuales de cada empresa; así pudieron ofrecer a sus clientes la máxima lexibilidad y valor
+por su dinero. En otras palabras, la estrategia consistió en
+ofrecer a los clientes una solución de servidor única que
+satisfaría sus necesidades mejor que la competencia; de
+esta forma podría ganar una participación rentable en el
+mercado de los servidores.
+¿Qué tenía de especial esta estrategia? Primero, SGI
+se enfocó en fabricar servidores a la medida (customiza-

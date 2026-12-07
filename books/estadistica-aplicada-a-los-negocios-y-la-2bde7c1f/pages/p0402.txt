@@ -1,0 +1,59 @@
+11.2 Pruebas de hipótesis de dos muestras: muestras independientes
+Autoevaluación 11-1
+Tom Sevits, propietario de Appliance Patch, observó una diferencia en el total en dólares de las
+ventas entre los hombres y las mujeres que emplea como agentes de ventas. Una muestra de 40
+días reveló que los hombres venden una media de $1 400 por concepto de venta de aparatos por
+día. En una muestra de 50 días, las mujeres vendieron una media de $1 500 por concepto de venta
+de aparatos por día. Suponga que la desviación estándar de los hombres es de $200 y la de las
+mujeres de $250. Con un nivel de significancia de 0.05, ¿puede el señor Sevits concluir que la cantidad media que venden por día las mujeres es mayor?
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuál es la regla de decisión?
+c)
+¿Cuál es el valor del estadístico de prueba?
+d)
+¿Cuál es su decisión respecto de la hipótesis nula?
+e)
+¿Cuál es el valor p?
+f)
+Interprete el resultado.
+Ejercicios
+1.
+Considere una muestra de 40 observaciones de una población con una desviación estándar de la
+población de 5. La media muestral es 102. Otra muestra de 50 observaciones de una segunda población tiene una desviación estándar de la población de 6. La media muestral es 99. Realice la
+prueba de hipótesis siguiente con el nivel de significancia de 0.04.
+H0: 1  2
+H1: 1  2
+a) ¿Se trata de una prueba de una o de dos colas?
+b) Formule la regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de H0?
+e) ¿Cuál es el valor p?
+2.
+Considere una muestra de 65 observaciones de una población con una desviación estándar de la
+población de 0.75. La media muestral es 2.67. Otra muestra de 50 observaciones de una segunda población tiene una desviación estándar de la población de 0.66. La media muestral es 2.59.
+Realice la prueba de hipótesis siguiente con el nivel de significancia de 0.08.
+H0: 1  2
+H1: 1 7 2
+a) ¿Se trata de una prueba de una o de dos colas?
+b) Formule la regla de decisión.
+c) Calcule el valor del estadístico de prueba.
+d) ¿Cuál es su decisión respecto de H0?
+e) ¿Cuál es el valor p?
+Nota: Para resolver los ejercicios siguientes utilice el procedimiento de prueba de hipótesis de cinco
+pasos.
+3.
+La compañía Gibbs Baby desea comparar el aumento de peso de bebés que consumen su producto en comparación con el producto de su competidor. Una muestra de 40 bebés que consumen los productos Gibbs reveló un aumento de peso medio de 7.6 libras en sus primeros tres
+meses de vida, con una desviación estándar de la población de la muestra de 2.3 libras. Una
+muestra de 55 bebés que consumen la marca del competidor reveló un aumento medio de 8.1
+libras, con una desviación estándar de la población de 2.9 libras. Con un nivel de significancia de
+0.05, ¿es posible concluir que los bebés que consumieron la marca Gibbs ganaron menos peso?
+Calcule el valor p e interprételo.
+4.
+Como parte de un estudio de empleados corporativos, el director de recursos humanos de PNC,
+Inc., desea comparar la distancia que deben cubrir para ir al trabajo los empleados de su oficina
+del centro de Cincinnati con la distancia que recorren quienes trabajan en el centro de Pittsburgh.
+Una muestra de 35 empleados de Cincinnati muestra que viajan una media de 370 millas al mes.
+Por su parte, una muestra de 40 empleados de Pittsburgh indica que viajan una media de 380
+millas al mes. La desviación estándar de la población de los empleados de Cincinnati y Pittsburgh

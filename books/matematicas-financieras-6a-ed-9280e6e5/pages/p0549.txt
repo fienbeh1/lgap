@@ -1,0 +1,66 @@
+Capítulo 7 - Anualidades
+Anualidades vencidas
+(1 + i)n −1
+F = A
+i
+1−(1 + i)−n
+P = A
+ein_1
+F = A
+e{−1
+1-e−in
+P = A|
+e{-1
+Anualidades anticipadas
+(1 + i)n−1]
+(1 + i)
+F = A
+i
+1−(1+i)-n
+P = A
+(1 + i)
+i
+Capítulo 8 – Amortización y fondos de amortización
+P-n
+= 0
+ni
+[2P−a(n−1)]
+I =
+i(n + 1)
+~80
+2n
+Capítulo 9 - Otras anualidades
+Rentas perpetuas
+A
+P
+i
+A
+P
+(1 + i)n − 1
+Gradiente aritmético
+1 −(1 + i)−n
+G_
+1 + in
+P = A
++
+(1 + i)n
+(1+ i)n −1
+G
+[(1+i)n −in−1]
+F = A
++
+i2
+536Matemáticas financieras
+(7.1)
+(7.2)
+(.ε)
+(7.4)
+(7.5)
+(7.6)
+(8.1)
+(8.2)
+(8.3)
+(9.1)
+(9.2)
+(9.3)
+(9.4)

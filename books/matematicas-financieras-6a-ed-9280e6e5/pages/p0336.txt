@@ -1,0 +1,115 @@
+Teóricamente se necesitan 18.36801581 meses. En la práctica, el resultado se debe
+ajustar de una manera semejante a como se hizo en las anualidades ordinarias. Una
+solución es redondear el resultado a 18 mensualidades y calcular el abono mensual.
+Esto es,
+(29 900)(0.025)
+[1
+(1
+0.025)
+](1
+0.025)
+n
+=
+−
++
++
+=
+−
++
++
+−
+−
+A
+P i
+i
+i
+[1
+(1
+)
+](1
+)
+A
+$2032.33
+Otra solución es pagar 18 mensualidades anticipadas de $2000 cada una y al inicio
+del mes número 19 dar un pago final que liquide totalmente la deuda. Si x representa
+el valor del pago efectuado al inicio del mes número 19 y se toma como fecha focal el
+momento actual, entonces se tiene la siguiente ecuación de valor:
+x
+19 bimestres
+…
+29 000
+=
+−
++
+⎡
+⎤
+−
+x
+29 900
+(1
+0.025)
+0.025
+(1
+0.025)
+(1
+0.025)
+⎢⎢⎢
+⎥⎥⎥
++
++
++
+⎣
+⎦
+x
+$741.78
+■
+Ejemplo 7.28
+El doctor Silva desea reunir 12 000 dólares para realizar un viaje en compañía de su
+familia a Disney World dentro de un año y medio. Con este fin, invierte 628.33 dólares
+cada mes, empezando de inmediato, en una cuenta de ahorro que le paga una tasa de
+interés del 0.62% mensual.
+El día que fue a depositar la novena mensualidad, se le informó que la tasa de interés bajó al 0.56% mensual a partir de ese momento. ¿Qué cantidad deberá depositar
+cada mes, a partir del próximo mes, a fin de lograr acumular el monto deseado?
+Solución
+Si la tasa de interés no hubiera cambiado, el Dr. Silva lograría acumular 12 000 dólares
+mediante 18 depósitos mensuales de 628.33 dólares, pero debido a la baja en la tasa
+de interés el doctor Silva deberá incrementar la cantidad a depositar. A continuación
+se muestra el diagrama de tiempo que ilustra esta situación.
+628.33
+628.33
+628.33
+628.33
+A
+A
+A
+…
+18 meses
+12 000
+0.62% mensual
+0.56% mensual
+…
+donde A representa la nueva cantidad que deberá ser depositada para compensar la
+baja en la tasa de interés.
+En primer lugar se calcula la cantidad que se tiene acumulada al inicio del noveno
+mes. Esta cantidad se representará como F1.
+=
++
+−
+⎡
+⎤
++
++
+=
+F
+628.33 (1
+0.0062)
+0.0062
+(1
+0.0062)
+628.33
+$5797.26
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+Anualidades vencidas, anticipadas y diferidas

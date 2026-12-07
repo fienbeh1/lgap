@@ -1,0 +1,49 @@
+6. Si y varía en forma directamente proporcional a la cuarta potencia de x e
+inversamente proporcional al cuadrado de w, y si w  9 cuando x  1
+y y  8, encuentre x cuando
+y
+9 y w  12.
+7. La resistencia eléctrica de un conductor es directamente proporcional
+a la longitud del conductor e inversamente proporcional al cuadrado
+de su diámetro. Escriba la fórmula que relaciona a las tres variables.
+8. La renta semanal de películas en el video club Arka varía en forma
+directamente proporcional al gasto en publicidad e inversamente proporcional al precio de renta por día. Cuando el gasto por publicidad es
+de $6000 mensuales y el precio de renta diaria es de $30, se rentan en
+promedio 1200 películas por semana. ¿Cuántas películas se rentarían
+por semana si se incrementa la publicidad a $8000 y se eleva el precio
+de renta a $32?
+9. El índice de masa corporal (imc) es un indicador de la relación entre
+el peso y la estatura de una persona, que se utiliza normalmente para
+identificar si las personas tienen sobrepeso. En la siguiente tabla se
+muestra la relación del imc con el estado físico de la persona.
+imc
+Estado físico
+Menor que 18.5
+Desnutrición
+De 18.5 a 24.9
+Peso adecuado
+De 25 a 29.9
+Sobrepeso
+Más que 29.9
+Obesidad
+El imc es directamente proporcional al peso de la persona e inversamente proporcional al cuadrado de su estatura. Si una persona de
+65 kg y 1.70 m de estatura tiene un imc de 22.49, calcule el imc de otra
+cuyo peso es de 82 kg y 1.80 metros de estatura y diga cuál es su estado
+físico.
+10. La cantidad de pintura necesaria para cubrir una columna cilíndrica
+varía conjuntamente con el radio y la altura de la columna. Compare la
+cantidad de pintura necesaria para pintar una columna de 7 m de alto y
+60 cm de radio con la cantidad de pintura requerida para una columna
+de 8 m de alto y 45 cm de radio.
+11. Un estudiante recibe una calificación de 50 en su primer examen parcial de matemáticas, después de haber estudiado 15 horas por semana
+y faltado a 5 clases. Si la calificación varía directamente con el número
+de horas de estudio e inversamente a la raíz cuadrada del número de
+faltas, encuentre cuantas horas por semana tendrá que estudiar para el
+próximo examen parcial si desea una calificación de 70 y piensa faltar
+3 veces a clases.
+12. El gerente de una tienda departamental estima que el total de ventas es
+directamente proporcional a los gastos de publicidad e inversamente
+proporcional al número de competidores presentes en la misma zona.
+Actualmente invierte $300 000 mensuales en publicidad y las ventas
+mensuales promedio son de $15 000 000. Tiene dos competidores importantes. Si incrementa la publicidad a $450 000 cada mes a fin de
+Matemáticas financieras

@@ -1,0 +1,62 @@
+3.14 Interpretación y usos de la desviación estándar
+Por el contrario, si sabe que el rango es de 60, puede aproximar la desviación estándar
+dividiendo el rango entre 6. En este caso: rango  6  60  6  10, la desviación estándar.
+Ejemplo
+Una muestra de tarifas de renta de los departamentos University Park se asemeja a una distribución simétrica con forma de campana. La media de la muestra es de $500; la desviación
+estándar de $20. De acuerdo con la regla empírica conteste las siguientes preguntas:
+1.
+¿Entre qué dos cantidades se encuentra aproximadamente 68% de los gastos mensuales
+en alimentos?
+2.
+¿Entre qué dos cantidades se encuentra alrededor de 95% de los gastos mensuales en alimentos?
+3.
+¿Entre qué dos cantidades se encuentran casi todos los gastos mensuales en alimentos?
+Solución
+1.
+Cerca de 68% se encuentra entre $480 y $520, calculado de la siguiente manera:
+X  1s  $500  1($20).
+2.
+Aproximadamente 95% se encuentra entre $460 y $540, calculado de la siguiente manera:
+3.
+Casi todas (99.7%) se encuentra entre $440 y $560, calculado de la siguiente manera:
+X  2s  $500  2($20).
+3($20).
+X  3s  $500 
+Autoevaluación 3-9
+Pitney Pipe Company es uno de los fabricantes nacionales de tubos PVC. El departamento de control de calidad tomó una muestra de 600 tubos de 10 pies de longitud. A una distancia de 1 pie del
+extremo del tubo, se midió el diámetro externo. La media fue de 14.0 pulgadas y la desviación
+estándar de 0.1 pulgadas.
+a)
+Si no conoce la forma de la distribución, ¿por lo menos qué porcentaje de las observaciones se
+encontrará entre 13.85 y 14.15 pulgadas?
+b)
+Si supone que la distribución de los diámetros es simétrica y tiene forma de campana, ¿entre qué
+dos valores se encontrará aproximadamente 95% de las observaciones?
+Ejercicios
+53. De acuerdo con el teorema de Chebyshev, ¿por lo menos qué porcentaje de cualquier conjunto de
+observaciones se encontrará a 1.8 desviaciones estándares de la media?
+54. El ingreso medio de un grupo de observaciones de una muestra es de $500; la desviación estándar es de $40. De acuerdo con el teorema de Chebyshev, ¿por lo menos qué porcentaje de ingresos se encontrará entre $400 y $600?
+55. La distribución de pesos de una muestra de 1 400 contenedores de carga es simétrica y tiene
+forma de campana. De acuerdo con la regla empírica, ¿qué porcentaje de pesos se encontrará:
+a) entre
+y
+?
+b) ¿entre
+y
+? ¿Debajo de
+?
+56. La siguiente gráfica representa la distribución del número de refrescos tamaño gigante que vendió
+el restaurante Wendy los recientes 141 días. La cantidad promedio de refrescos vendidos por día
+es de 91.9 y la desviación estándar de 4.67.
+Estadística en acción
+Joe Mauer, de los
+Gemelos de Minnesota,
+ostentó el máximo proX  2s
+X  2s
+X  2s
+X  2s
+X
+Ventas
+Si utiliza la regla empírica, ¿entre cuáles dos valores de 68% de los días se encontrarán las ventas?
+¿Entre cuáles dos valores de 95% de los días se encontrarán las ventas?
+(continúa)

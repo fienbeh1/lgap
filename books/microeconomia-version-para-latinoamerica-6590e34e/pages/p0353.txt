@@ -1,0 +1,92 @@
+Regulación de precios tope Debido a la razón que
+acabamos de examinar, la regulación de la tasa de rendimiento es reemplazada cada vez más por la regulación
+de precios tope. Una regulación de precios tope es un
+límite de precios (una regla que especifica el precio más
+alto que la empresa tiene permitido establecer). Este
+tipo de regulación da a la empresa un incentivo para
+operar eficientemente y mantener los costos bajo control. La regulación de precios tope se ha vuelto común
+para las industrias de la electricidad y las telecomunicaciones, y está reemplazando a la regulación de la tasa
+de rendimiento.
+Para ver cómo funciona un precio tope, imagine que
+la empresa de televisión por cable está sujeta a este tipo
+de regulación. La figura 13.12 muestra que, sin regulación, la empresa maximiza sus utilidades al dar servicio
+a 5 millones de familias y cobrar un precio de 60 dólares
+por mes. Si se establece un precio tope en 30 dólares por
+mes, la empresa tiene permitido vender cualquier cantiFIGURA 13.12
+Regulación de precios
+tope
+Precio y costo (dólares por familia)
+Resultado que
+maximiza las
+utilidades
+Resultado con
+el precio tope
+Precio tope
+CPLP
+La regulación
+de precios tope
+reduce el precio...
+... y
+aumenta la
+producción
+CMg
+D
+IMg
+Cantidad (millones de familias)
+Un proveedor de televisión por cable, que es un monopolio
+natural, enfrenta la curva de demanda D. El costo marginal
+de la empresa es constante a 10 dólares por familia por
+mes, como muestra la curva CMg. La curva de costo promedio a largo plazo está representada por CPLP.
+Sin regulación, la empresa da servicio a 5 millones de
+familias a un precio de 60 dólares por mes. Un precio tope
+establece el precio máximo en 30 dólares por mes. La
+empresa tiene un incentivo para minimizar el costo y da
+servicio a la cantidad de familias que lo demandan al precio tope. La regulación de precio tope disminuye el precio
+y aumenta la cantidad.
+animación
+Regulación de monopolios
+dad que elija a ese precio o a un precio más bajo. Al dar
+servicio a 5 millones de familias, la empresa incurre
+ahora en una pérdida económica. La empresa puede
+disminuir la pérdida aumentando su producción a
+8 millones de familias. Para hacerlo, la empresa tendría
+que reducir el precio e incurriría de nuevo en una pérdida. Así que la cantidad que maximiza las utilidades
+es de 8 millones de familias, la misma que con la fijación de precios según el costo promedio.
+Observe que un precio tope disminuye el precio y
+aumenta la producción. Este resultado contrasta fuertemente con el efecto de un precio tope en un mercado
+competitivo, el cual se analizó en el capítulo 6 (pp. 130132). La razón es que en un monopolio, la producción
+de equilibrio no regulada es menor que la producción de
+equilibrio competitiva, y la regulación de precios tope
+reproduce las condiciones de un mercado competitivo.
+En la figura 13.12, el precio tope proporciona una
+fijación de precios según el costo promedio. En la práctica, el organismo regulador podría establecer un tope
+demasiado alto. Por esta razón, la regulación de precios
+tope se combina frecuentemente con la regulación de
+la participación en los beneficios, una regulación que
+requiere que las empresas realicen reembolsos a sus
+clientes cuando las utilidades aumenten por encima
+de un nivel meta.
+Preguntas de repaso ◆
+1 ¿Cuál es la regla de fijación de precios que
+logra un resultado eficiente para un monopolio
+regulado? ¿Cuál es el problema con esta regla?
+2 ¿Cuál es la regla de fijación de precios según el
+costo promedio? ¿Por qué no es una manera
+eficiente de regular un monopolio?
+3 ¿Qué es un precio tope? ¿Por qué podría ser una
+forma más eficaz de regular un monopolio que
+la regulación de la tasa de rendimiento?
+4 Compare el excedente del consumidor, el excedente del productor y la pérdida irrecuperable
+que surgen de la fijación de precios según el costo
+promedio con los que resultan de la fijación de
+precios que maximiza las utilidades y la fijación
+de precios según el costo marginal.
+Trabaje en el plan de estudio 13.5 y
+obtenga retroalimentación al instante.
+◆Ya hemos completado el estudio del monopolio.
+La Lectura entre líneas de las páginas 316-317 analiza el
+combate del monopolio del transporte aéreo en Bolivia.
+En el siguiente capítulo estudiaremos los mercados que
+se encuentran entre los extremos de la competencia
+perfecta y el monopolio, y que mezclan elementos
+de ambos.

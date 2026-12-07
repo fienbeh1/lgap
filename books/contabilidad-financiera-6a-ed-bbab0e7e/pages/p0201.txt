@@ -1,0 +1,205 @@
+Capítulo 5 Estados fi nancieros y cierre
+Clasifi cación en el mayor general
+Compunet, S.A.
+1040-1 Accesorios de ofi cina
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+08 octubre
+3 D-1
+$5 200
+$5 200
+14 octubre
+8 D-1
+3 500
+8 700
+Saldo antes de ajustes
+8 700
+31 octubre
+3 A-3
+$1 450
+7 250
+Saldo ajustado
+7 250
+Compunet, S.A.
+1060-2 Seguro pagado por anticipado
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+02 octubre
+2 D-1
+$30 000
+$30 000
+Saldo antes de ajustes
+30 000
+31 octubre
+1 A-3
+$5 000
+25 000
+Saldo ajustado
+25 000
+Compunet, S.A.
+1070-5 Depreciación acumulada de equipo de transporte
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+4 D-3
+$916.66
+$916.66
+Saldo ajustado
+916.66
+Compunet, S.A.
+1070-7 Depreciación acumulada de mobiliario y equipo de
+ofi cina
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+5 D-3
+$175
+Saldo ajustado
+$175
+Compunet, S.A.
+1070-9 Depreciación acumulada de equipo de cómputo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+6 D-3
+$625
+$625
+Saldo ajustado
+Compunet, S.A.
+2050-3 Anticipos de clientes
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+13 octubre
+7 D-1
+$53 500
+$53 500
+Saldo antes de ajustes
+53 500
+31 octubre
+7 A-3
+$26 750
+26 750
+Saldo ajustado
+26 750
+Compunet, S.A.
+2040-1 Intereses por pagar
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+2 A-3
+$156.25
+$156.25
+Saldo ajustado
+156.25
+Compunet, S.A.
+4010-2 Ingreso por servicios
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+11 octubre
+6 D-1
+$28 000
+$28 000
+17 octubre
+13 D-2
+145 500
+173 500
+22 octubre
+16 D-2
+25 000
+198 500
+Saldo antes de ajustes
+198 500
+31 octubre
+7 A-3
+26 750
+225 250
+Saldo ajustado
+225 250
+Compunet, S.A.
+5020-2 Gasto por seguro
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+1 A-3
+$5 000
+$5 000
+Saldo ajustado
+5 000
+Compunet, S.A.
+5030-1 Resultado integral de fi nanciamiento
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+2 A-3
+$156.25
+$156.25
+Saldo ajustado
+156.25
+Compunet, S.A.
+5020-3 Gastos por accesorios de ofi cina
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+3 A-3
+$1 450
+$1 450
+Saldo ajustado
+1 450
+Compunet, S.A.
+5010-9 Gasto por depreciación equipo transporte
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+4 A-3
+$916.66
+$916.66
+Saldo ajustado
+916.66
+Compunet, S.A.
+5020-8 Gastos por depreciación mobiliario de ofi cina
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+5 A-3
+$175
+$175
+Saldo ajustado

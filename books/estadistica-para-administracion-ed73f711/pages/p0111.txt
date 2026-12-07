@@ -1,0 +1,49 @@
+Medidas de tendencia central y de posición
+La cuarta clase es la modal (o cuarto intervalo de clase), ya que presenta la mayor frecuencia
+absoluta ( f4 5 5).
+Se calculan los valores de las variables de la ecuación de interpolación.
+Linf 5	22.5
+d1 5	5 2 3 5 2
+d2 5	5 2 4 5 1
+ti 5	5
+Se calcula el valor de la moda.
+
+
+22.5
+1 (5)
+Mo
+
+
+
+
+Mo 5 25.83
+El dato con mayor frecuencia (cuadro 2.9) es 25.83 pesos.
+En ocasiones, cuando la distribución de frecuencias es bimodal o plurimodal es recomendable ampliar el tamaño de los intervalos de clase (ti), de tal modo que la distribución de frecuencias se
+convierta en unimodal. En caso contrario, si en el cuadro de distribución de frecuencias aparece un
+intervalo de clase con frecuencia cero, se sugiere aumentar el tamaño de los intervalos de clase (ti).
+3. Otro método para calcular la moda es el llamado empírico, que solo se utiliza cuando la distribución de frecuencias presenta una asimetría moderada (muy pequeña). Su cálculo es a
+partir de los valores de la media y la mediana.
+Mo 5 X  2 3(X  2 Me) 5 3Me 2 2X
+(2.14)
+Esta expresión indica que las distribuciones de frecuencia con poca asimetría presentan las
+siguientes características: la distancia que hay entre la media y la mediana es un tercio de la
+distancia que hay entre la media y la moda.
+Encontrar el valor de la moda de los datos agrupados (cuadro 2.9) de los ingresos (en pesos) por
+tiempo extra, de 20 trabajadores de una compañía manufacturera.
+EJEMPLO 24
+Mo 5 X  2 3(X  2 Me) 5 3Me 2 2X
+Mo 5 3(24.5) 2 2(24)
+Mo 5 25.5
+Encontrar el valor de la moda de los datos agrupados (cuadro 2.13) a la pregunta de la Evaluación
+Docente 2016-2 del grupo EA-51 de Estadística FCA-UNAM, Asigna tareas y trabajos que favorezcan el aprendizaje.
+EJEMPLO 25
+C
+Cuadro 2.13
+Clase
+Dato
+Frecuencia
+Siempre
+Casi siempre
+Pocas veces
+Nunca
+La clase modal es la uno, la frecuencia absoluta es 31 y el valor de la moda es Siempre.

@@ -1,0 +1,50 @@
+Estadística inferencial
+a 5 0.025 nivel de significancia (área en la cola derecha de la distribución).
+gl 5 n 2 1 5 34.
+t(a,gt) 5 2.0322 (valor crítico de t en tablas o calculado con la función t de Excel).
+Y el intervalo de confianza sería:
+⎛
+⎝⎜
+⎞
+⎠⎟
+α
+6 ( ,
+)
+X
+t
+S
+n
+gl
+⎛
+⎝⎜
+⎞
+⎠⎟
+$1122.92
+2.0322 $295.47
+$1 122.92 6 101.50
+$1 021.42 d $1 122.92 S $1 224.42
+$1 021.42 # m # $1 224.42
+Obsérvese que con una distribución t el intervalo es mayor que con una distribución normal, debido a que la distribución es más abierta en sus extremos (las colas). Sin embargo, el intervalo de
+solución es muy similar.
+Distribución
+Intervalo
+Error muestral
+Normal
+1025.04
+1220.80
+195.76
+t
+1021.42
+1224.42
+203.00
+Solución en Excel
+En Excel se utiliza la distribución t para establecer los niveles de confianza, lo cual se debe a que
+dicha distribución de probabilidad permite usar muestras pequeñas (n , 30) y muestras grandes
+(n $ 30) al realizar una estimación de parámetros. Cuando las muestras son grandes, esta distribución se comporta como una distribución normal.
+Para el ejemplo 5, primero se capturan en Excel los datos de la muestra. Posteriormente, se
+utiliza el subprograma “Estadística descriptiva”2 de Excel, como se muestra en la figura 7.6.
+F
+Figura 7.6
+2 Este subprograma se obtiene del menú Datos S Análisis de datos S Estadística descriptiva. El subprograma “Análisis de
+datos” en muchos casos deberá activarse, ya que no se instala automáticamente al instalar Excel. Para ello debe utilizarse el
+menú Archivo S Opciones S Complementos S Herramientas para análisis (ver Anexo I).

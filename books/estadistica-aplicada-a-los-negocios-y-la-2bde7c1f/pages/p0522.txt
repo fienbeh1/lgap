@@ -1,0 +1,35 @@
+13.9 Transformación de datos
+Para calcular las ganancias de un golfista con una calificación media de 70, se utiliza primero
+la ecuación de regresión para calcular el logaritmo de ganancias.
+Yˆ  37.198  .43944X  37.198  .43944(70)  6.4372
+El valor 6.4372 es el logaritmo base 10 de las ganancias. El antilogaritmo de 6.4372 es
+2 736 528. Por lo tanto, un golfista con una calificación media de 70 puede esperar ganar
+$2 736 528. También se puede evaluar el cambio en las calificaciones. El golfista anterior tenía
+una calificación media de 70, y ganancias estimadas de $2 736 528. ¿Cuánto menos esperaría
+ganar un golfista si su calificación media es 71? De nuevo, al despejar la ecuación de regresión:
+Yˆ  37.198  .43944X  37.198  .43944(71)  5.99776
+El antilogaritmo de este valor es $994 855. Entonces, con base en el análisis de regresión,
+existe un incentivo financiero cuantioso para que un golfista profesional disminuya su calificación media incluso en un golpe. Los jugadores de golf, o quienes conozcan a un golfista, comprenden qué difícil sería ese cambio. Ese golpe vale más de $ 1 700 000.
+Ejercicios
+35. Con las siguientes observaciones muestrales, trace un diagrama de dispersión. Calcule el coeficiente de correlación. ¿La relación entre las variables parece lineal? Intente elevar al cuadrado la
+variable X y después determine el coeficiente de correlación.
+X
+8
+16
+Y
+36. De acuerdo con la economía básica, conforme aumenta la demanda de un producto, el precio disminuye. A continuación se presenta el número de unidades de demanda y su precio.
+Demanda
+Precio
+$120.0
+90.0
+80.0
+70.0
+50.0
+45.0
+31.0
+30.0
+25.0
+21.0
+a) Determine la correlación entre precio y demanda. Trace los datos en un diagrama de dispersión. ¿La relación parece lineal?
+b) Transforme el precio en un logaritmo base 10. Trace el logaritmo del precio y de la demanda.
+Determine el coeficiente de correlación. ¿Parece mejorar la relación entre las variables?

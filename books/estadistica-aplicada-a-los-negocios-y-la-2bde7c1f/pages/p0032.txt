@@ -1,0 +1,48 @@
+1.4 Tipos de estadística
+que éstas son inferencias relacionadas con una población (todos los estudiantes de último
+grado de secundaria), basadas en datos de la muestra, se trata de estadística inferencial. Se
+podría considerar a la estadística inferencial como la mejor conjetura que es posible obtener
+del valor de una población sobre la base de la información de una muestra.
+ESTADÍSTICA INFERENCIAL Métodos que se emplean para determinar una propiedad de una
+población con base en la información de una muestra de ella.
+Preste atención a las palabras población y muestra en la definición de estadística inferencial. Con frecuencia hacen referencia a la población de 308.8 millones de personas que viven
+en Estados Unidos o a la población de 1 310 millones de habitantes de China. No obstante,
+en estadística, la palabra población posee un significado más amplio. Una población puede
+constar de individuos —como los estudiantes matriculados de la Universidad Estatal de Utah,
+los estudiantes de Contabilidad 201 o los presidentes de las compañías de Fortune 500—.
+También puede consistir en objetos, tales como las llantas Cobra G/T producidas en Cooper
+Tire and Rubber Company en la planta de Findlay, Ohio; las cuentas por cobrar al finalizar
+octubre por Lorrange Plastics, Inc.; o los reclamos de seguro de automóvil archivados durante el primer trimestre de 2010 en la Oficina Regional del Noreste de State Farm Insurance. Las
+medidas de interés podrían ser los resultados en el primer examen de los estudiantes de
+Contabilidad 201, el desgaste de la banda de rodamiento de las llantas Cooper, el monto en
+dólares de las notas por cobrar de Lorrange Plastics o la cantidad de reclamos de seguro de
+automóvil en State Farm. De esta manera, desde una perspectiva estadística, una población
+no siempre tiene que ver con personas.
+POBLACIÓN Conjunto de individuos u objetos de interés o medidas que se obtienen a partir
+de todos los individuos u objetos de interés.
+Con el objeto de inferir algo sobre una población, lo común es que tome una muestra de
+ella.
+OA3 Comprender las
+diferencias entre muestra y
+población.
+MUESTRA Porción o parte de la población de interés.
+¿Por qué tomar una muestra en lugar de estudiar a cada miembro de la población? Una
+muestra de votantes registrados se hace necesaria en virtud de los costos prohibitivos de
+ponerse en contacto con millones de electores antes de una elección. Las pruebas sobre el
+trigo acerca de la humedad que lo destruye, hacen imprescindible la toma de una muestra. Si
+los catadores de vino probaran todo el vino, no quedaría una gota para vender. En la práctica
+resulta imposible que unos cuantos biólogos marinos capturaren y rastreen a todas las focas
+en el océano. (Éstas y otras razones para tomar muestras se estudian en el capítulo 8.)
+Razones por las que se toman
+muestras.
+La toma de muestras para aprender algo sobre una población es de uso frecuente en
+administración, agricultura, política y acciones de gobierno, según lo muestran los siguientes
+ejemplos:
+• Las cadenas de televisión hacen un monitoreo continuo de la popularidad de sus programas contratando a Nielsen y a otras organizaciones con el fin de que éstas tomen muestras sobre las preferencias de los telespectadores. Por ejemplo, en una muestra de 800
+televidentes que ven televisión a la hora de mayor audiencia, 320, o 40%, señaló que vio
+American Idol en Fox la semana pasada. Estos índices de audiencia se emplean para
+establecer tarifas de publicidad o para suspender programas.
+• Gamous and Associates, una firma de contadores públicos, realiza una auditoría a Pronto
+Printing Company. Para comenzar, la firma contable elige una muestra aleatoria de 100
+facturas y verifica la exactitud de cada una de ellas. Por lo menos hay un error en cinco facturas; por consiguiente, la firma de contadores calcula que 5% de la población de
+facturas contiene al menos un error.

@@ -1,0 +1,53 @@
+3.5 Media ponderada
+3.5 Media ponderada
+La media ponderada, que constituye un caso especial de la media aritmética, se presenta
+cuando hay varias observaciones con el mismo valor. Para entender este tema, suponga que
+el Wendy’s Restaurant vende refrescos medianos, grandes y gigantes a $0.90, $1.25 y $1.50.
+De las 10 últimas bebidas que se vendieron 3 eran medianas, 4 grandes y 3 gigantes. Para
+determinar el precio promedio de las últimas 10 bebidas vendidas recurra a la fórmula (3-2).
+OA3 Calcular e interpretar
+la media ponderada.
+X  $.90  $.90  $.90  $1.25  $1.25  $1.25  $1.25  $1.50  $1.50  $1.50
+X  $12.20
+ $1.22
+El precio promedio de venta de las últimas 10 bebidas es de $1.22.
+Una forma más fácil de calcular el precio promedio de venta consiste en determinar la
+media ponderada: multiplique cada observación por el número de veces que aparece. La
+media ponderada se representa como X
+—
+w, que se lee: “X subíndice w”.
+Xw  3($0.90)  4($1.25)  3($1.50)
+ $12.20
+ $1.22
+En este caso, las ponderaciones son conteos de frecuencias. Sin embargo, cualquier medida
+de importancia podría utilizarse como una ponderación. En general, la media ponderada del
+conjunto de números representados como X1, X2, X3, …, Xn con las ponderaciones correspondientes w1, w2, w3, … , wn, se calcula de la siguiente manera:
+(3-3)
+Xw  w1X1  w2 X2  w3 X3  # # #  wn Xn
+w1  w2  w3  # # #  wn
+Que se abrevia de la siguiente manera:
+Xw  (wX)
+w
+Observe que el denominador de una media ponderada siempre es la suma de las ponderaciones.
+Ejemplo
+Carter Construction Company paga a sus empleados que trabajan por hora $16.50, $19.00 o
+$25.00. Hay 26 empleados contratados para trabajar por hora, 14 de los cuales reciben la tarifa de $16.50; 10 la tarifa de $19.00 y 2 la de $25.00. ¿Cuál es la tarifa promedio por hora que
+se paga a los 26 empleados?
+Solución
+Para determinar la tarifa media por hora, multiplique cada una de las tarifas por hora por el
+número de empleados que ganan dicha tarifa. De acuerdo con la fórmula (3-3), la tarifa media
+por hora es
+Xw  14($16.50)  10($19.00)  2($25.00)
+14  10  2
+ $471.00
+ $18.1154
+El salario promedio ponderado por hora se redondea a $18.12.
+Autoevaluación 3-2
+Springers vendió 95 trajes para caballero Antonelli a un precio normal de $400. Durante la venta de
+primavera rebajaron los trajes a $200 y vendieron 126. Al final de la venta de liquidación, redujeron
+el precio a $100 y se vendieron los restantes 79 trajes.
+a)
+¿Cuál fue el precio promedio ponderado de un traje Antonelli?
+b)
+Springers pagó $200 por cada uno de los 300 trajes. Haga algún comentario sobre la ganancia
+de la tienda por traje, si un vendedor recibe $25 de comisión por cada uno que vende.

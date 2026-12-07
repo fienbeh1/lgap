@@ -1,0 +1,40 @@
+Evaluación de las suposiciones
+Supuestos para el análisis de regresión lineal
+Las suposiciones para la regresión son similares a las consideradas en el análisis de varianza, ya
+que ambos casos están dentro de los modelos lineales.
+La importancia de las suposiciones es que están incluidas dentro de la validez de cualquier
+conclusión encontrada; es decir, permiten determinar la significancia (o importancia estadística)
+de la relación entre X y Y.
+Existen cuatro suposiciones para la regresión lineal:
+1. La linealidad. Establece que la relación entre dos variables debe ser lineal bajo el modelo de
+regresión supuesto:
+Yi 5 b0 1 b1Xi 1 ei
+El error ei es una variable aleatoria con media o valor esperado igual a cero (E[ei] 5 0).
+Esto implica que b0 y b1 sean constantes; por tanto, E(b0) 5 b0 y E(b1) 5 b1.
+Con base en lo anterior, el valor esperado de Y es:
+E(y) 5 b0 1 b1x
+donde E(y) 5 b0 1 b1x es la ecuación de regresión.
+2. Independencia de errores. Se refiere a que los errores ei son independientes entre sí, sobre todo
+cuando los datos son recolectados dentro de un periodo. Así, los errores de un periodo determinado con frecuencia se relacionan con los del periodo anterior.
+3. Normalidad. Establece que los errores ei se distribuyen normalmente en cada valor de X, al
+igual que en la prueba t y F con Anova.
+En este caso, el análisis de regresión es significativo a las desviaciones de la suposición de
+normalidad. Si la distribución de errores en cada nivel de X no es muy distinto a la distribución
+normal, las suposiciones b0 y b1 no se ven afectadas de manera significativa.
+4. Igualdad de varianza u homocedasticidad. Requiere que la varianza de los errores sea constante
+para todos los valores de X.
+Si se explica de otra forma, se establece que la variabilidad de los valores de Y deberá ser la
+misma cuando X es un valor bajo que cuando X es un valor alto, así como la suposición de
+varianza si se realizan inferencias de b0 y b1.
+Cuando existen grandes desviaciones de esta suposición se utiliza la transformación de datos o el método de mínimos cuadrados ponderados.
+Análisis del residual
+El residual o error de valor estimado ei es la diferencia entre los valores observados de la variable
+dependiente (Yi) y los valores previstos de la variable independiente para un valor dado de Xi.
+El residuo es igual a la diferencia entre el valor observado de Yi y el valor previsto de Yi:
+ei 5 Yi 2 Yi
+(9.19)
+En un diagrama de dispersión, el residuo aparece como la distancia vertical entre el valor observado de Y y la línea de predicción Y.
+Evaluación de las suposiciones
+Linealidad
+Cuando se desea evaluar la linealidad, se grafican los residuos en el eje de las ordenadas y los valores correspondientes de Xi de la variable independiente en el eje de las abscisas.
+Si el modelo lineal es adecuado para los datos no existirá un patrón de comportamiento aparente (figura 9.30).

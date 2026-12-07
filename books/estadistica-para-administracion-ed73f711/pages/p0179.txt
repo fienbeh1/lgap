@@ -1,0 +1,58 @@
+Leyes de la probabilidad
+El espacio muestral está formado por ocho servicios públicos:
+S 5 {a, c, s, ct, e, f, se, pt} N 5 8
+Conociendo el espacio muestral y el de los sucesos se procede a calcular las probabilidades.
+número total de resultados posibles de
+P A
+n
+( )
+números de casos favorables del suceso
+A
+S
+A
+N
+Calcular la probabilidad del suceso A: seleccionar el servicio de comunicaciones y transportes.
+P(A) 5 nA/N 5 1/8
+El resultado de la probabilidad del suceso A se interpreta como la probabilidad de seleccionar un solo servicio público de un total de ocho.
+El valor de la probabilidad de los sucesos B y C tiene el mismo resultado, y se interpreta
+como: la probabilidad de seleccionar dos servicios públicos de un total de ocho, para cada
+suceso.
+P(B) 5 nB /N 5 2/8 5 0.25
+P(C) 5 nC /N 5 2/8 5 0.25
+4. Al lanzar un dado normal, se pide encontrar la probabilidad de los sucesos A, B y C:
+Primero se encuentra el tamaño del espacio muestral; se sabe que un dado está formado
+por seis caras y cada una tiene un número, del 1 al 6, que la identifica.
+Espacio muestral
+S 5 {1, 2, 3, 4, 5, 6} N 5 6
+Sucesos:
+A: que aparezca el número cuatro.
+A 5 {4}
+nA 5 1
+B: que aparezca un número mayor que cuatro.
+B 5 {5,6}
+nB 5 2
+C: que aparezca un número menor que cuatro.
+C 5 {1,2,3}
+nC 5 3
+Las probabilidades de los sucesos A, B, y C son:
+P(A) 5 nA /N 5 1/6
+P(B) 5 nB /N 5 2/6
+P(C) 5 nC /N 5 3/6
+En el caso del suceso A, la probabilidad de que aparezca la cara identificada con el número
+uno de un total de seis caras posibles es de 0.1666. Para el suceso B, la probabilidad de aparezca la cara identificada con el número 5 o 6 es de dos posibilidades de un total de seis (0.3333).
+En el suceso C, la probabilidad de aparezca la cara identificada con el número 1 o 2 o 3, es de
+tres posibilidades de un total de seis (0.5).
+5. En la cafetería móvil de la Universidad ofrece los siguientes alimentos: sopas, sándwiches,
+tortas, galletas, cacahuates, chocolates, barras de amaranto y refrescos. ¿Cuál es la probabilidad de que la siguiente persona que atienda el encargado le pida solo una torta?
+S 5 { sopas, sándwiches, tortas, galletas, cacahuates, chocolates, barras de amaranto,
+refrescos} N 5 8
+T
+(
+)
+{Tortas}
+P T
+n
+(
+)
+0.125
+P T

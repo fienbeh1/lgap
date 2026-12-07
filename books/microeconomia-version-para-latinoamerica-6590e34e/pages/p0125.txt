@@ -1,0 +1,106 @@
+Cálculo de la elasticidad precio de la
+demanda
+Para calcular la elasticidad precio de la demanda utilizamos
+la fórmula:
+Cambio porcentual en la
+Elasticidad precio
+cantidad demandada
+Cambio porcentual en el precio
+de la demanda
+Para emplear esta fórmula necesitamos conocer las
+cantidades demandadas a diferentes precios cuando
+todos los demás factores que influyen en los planes de
+los compradores permanecen constantes. Imagine que
+contamos con los datos de precios y las cantidades
+demandadas de pizza, y que calculamos la elasticidad
+precio de la demanda de este bien.
+En la figura 4.2 se observa con más detalle la curva
+de demanda de pizza y se muestra cómo la cantidad demandada responde a un pequeño cambio en el precio.
+En principio, cada pizza tiene un precio de 20.50
+dólares y se venden 9 pizzas por hora (el punto inicial
+en la figura). Después, el precio baja a 19.50 dólares por
+pizza y la cantidad demandada aumenta a 11 pizzas
+por hora (el punto nuevo en la figura). Cuando el precio
+baja en 1 dólar por pizza, la cantidad demandada
+aumenta en 2 pizzas por hora.
+Para calcular la elasticidad precio de la demanda,
+expresamos los cambios en el precio y la cantidad demandada como porcentajes del precio promedio y
+la cantidad promedio. Con el precio promedio y la
+cantidad promedio, calculamos la elasticidad en un
+punto de la curva de demanda a medio camino entre
+el punto inicial y el punto nuevo. El precio original es
+de 20.50 dólares y el nuevo de 19.50 dólares, así que
+el precio promedio es 20 dólares. La disminución del
+precio, de 1 dólar, equivale al 5 por ciento del precio
+promedio. Es decir,
+¢P>Pprom = 1$1>$202 * 100 = 5%.
+La cantidad demandada original es de 9 pizzas y la
+nueva cantidad demandada es de 11, así que la cantidad
+demandada promedio es de 10 pizzas. El aumento de
+2 pizzas en la cantidad demandada equivale al 20 por
+ciento de la cantidad promedio. Es decir,
+¢Q>Qprom = 12>102 * 100 = 20%.
+Por lo tanto, la elasticidad precio de la demanda, que
+es el cambio porcentual en la cantidad demandada (20
+por ciento) dividida entre el cambio porcentual en el
+precio (5 por ciento) es igual a 4. Es decir,
+%¢Q
+Elasticidad precio de la demanda =
+%¢P
+= 20%
+5% = 4.
+Elasticidad precio de la demanda
+FIGURA 4.2
+Cálculo de la elasticidad de
+la demanda
+Precio (dólares por pizza)
+Punto
+inicial
+20.50
+ΔP = $1
+20.00
+Elasticidad = 4
+Pprom
+= $20
+Punto
+nuevo
+19.50
+D
+ΔQ = 2
+Q prom
+= 10
+Cantidad (pizzas por hora)
+La elasticidad de la demanda se calcula utilizando la
+fórmula:*
+Cambio porcentual en la
+cantidad demandada
+Elasticidad precio
+de la demanda
+Cambio porcentual en el precio
+%¢Q
+=
+%¢P
+¢Q>Qprom
+=
+¢P>Pprom
+2>10
+=
+1>20 = 4.
+Este cálculo mide la elasticidad a un precio promedio de 20
+dólares por pizza y a una cantidad promedio de 10 pizzas
+por hora.
+* En la fórmula, la letra griega delta (Δ) significa “cambio en”
+y %Δ significa “cambio porcentual en”.
+animación
+Precio promedio y cantidad promedio Observe que
+utilizamos el precio promedio y la cantidad promedio.
+Esto es porque de esta manera se obtiene una medida
+más precisa de la elasticidad, justo en el punto medio
+entre el precio original y el nuevo precio. Si el precio
+baja de 20.50 a 19.50 dólares, el cambio de precio de
+1 dólar equivale a 4.9 por ciento de 20.50 dólares.
+El cambio de 2 pizzas en la cantidad es igual a 22.2 por
+ciento de 9 pizzas, la cantidad original. Por lo tanto, si
+usamos estas cifras, la elasticidad precio de la demanda
+es igual a 22.2 entre 4.9, es decir, 4.5. Si el precio sube
+de 19.50 a 20.50 dólares, el cambio de precio de 1 dólar

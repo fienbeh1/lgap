@@ -1,0 +1,61 @@
+Capítulo 2 Estadística descriptiva Parte 2
+A partir de la ecuación (2.2) puede afirmarse que, el promedio aritmético de una serie es igual
+que la suma de los valores de sus términos, dividida entre el número de ellos. Esta medida se conoce como de tendencia central o de posición.
+Como ya se indicó, estas medidas tienen por objeto encontrar el punto central, o bien un punto específico en la distribución de un conjunto de datos. Estas pueden clasificarse en:
+Media aritmética.
+Media ponderada.
+Media geométrica.
+Mediana.
+Moda.
+Cuartiles, deciles y percentiles.
+Media aritmética
+En estadística es muy común utilizar las medidas de tendencia central; como es el caso de la media
+aritmética o simplemente media o promedio que es muy utilizada para fines inferenciales. Por lo
+regular, el valor central de la media se calcula a partir de los datos de una muestra representativa
+de la población, y con base en este resultado se pueden realizar inferencias verdaderas acerca de
+la población.
+La media aritmética se define como la suma de los valores observados de una variable cuantitativa (discreta o continua), dividida por el número total de las observaciones; se simboliza con
+una X que tiene una raya en su parte superior, y se lee equis barra (X ). De manera formal, se dice
+que, si x1, x2, x3, x4, ... xn, son n observaciones numéricas del fenómeno en estudio, entonces la
+media aritmética o promedio de estas n observaciones se expresa como:
+n
+(2.3)
+$
+X
+x
+x
+x
+x
+x
+n
+en donde:
+X 5 media aritmética de la muestra.
+n 5 tamaño de la muestra.
+xi 5 i-ésima observación de la variable cuantitativa.
+En estadística esta media o promedio se llama media muestral (2.3), ya que su cálculo proviene
+precisamente de una muestra de la variable cuantitativa.
+Cuando las observaciones del fenómeno en estudio corresponden a los datos de una población
+(N), entonces la media aritmética se denomina media poblacional (2.4), la cual constituye un parámetro que se denota como:
+n
+m5
+(2.4)
+
+x
+x
+x
+x
+x
+N
+en donde:
+m 5 media aritmética de la población (letra griega mu).
+N 5 tamaño de la población.
+xi 5 i-ésima observación de la variable cuantitativa.
+Si se utiliza la notación de sumatoria d, las ecuaciones (2.3) y (2.4) se especifican como:
+n
+∑
+(2.3a)
+x
+i
+i
+X
+n

@@ -1,0 +1,43 @@
+Planifi cación del proyecto 185
+Enunciado del alcance
+EDT
+Cronograma
+Planificación
+de la calidad
+Plan de calidad
+del proyecto
+Figura 4.24 Documentos del proceso de planifi cación de la calidad
+4.4.4 Documentos de la planifi cación de la calidad
+En el proceso de administración de la calidad encontramos como entradas el Enunciado
+del alcance, la EDT y el Cronograma, y como salida principal el plan de calidad del proyecto.
+Al fi nal de este capítulo se presenta el plan de calidad de tres casos de estudio. Se sugiere elegir para su lectura y discusión el caso concreto que se prefi era: de administración,
+de ingeniería o de tecnologías de información.
+Plan de calidad
+Un plan de esta naturaleza está constituido por los elementos siguientes:
+1. Política de calidad
+2. Objetivos de calidad
+3. Listado de estándares o normas aplicables
+4. Métricas del proyecto
+5. Programa de calidad, en el cual se especifica qué se hará en relación con el aseguramiento y control de la calidad, quién realizará las tareas, y cuándo y con qué
+técnicas y herramientas.
+Errores y omisiones cometidos frecuentemente
+La política de calidad es redactada de manera abstracta y no constituye una guía
+para que el equipo de trabajo pueda dar seguimiento al control de calidad del
+proyecto.
+Los objetivos no son específi cos ni medibles, o no fueron acordados con el cliente.
+El listado de estándares y normas no es pertinente al proyecto, o los que se incluyen muestran un alcance excesivo para el esfuerzo en cuestión.
+Se obvia defi nir métricas de calidad para el proyecto.
+El programa de trabajo sólo incluye actividades de control de productos y
+olvida la verifi cación de los procesos; además, es demasiado optimista o está
+incompleto.
+•
+•
+•
+•
+•
+Criterios de terminación
+Se cuenta con un documento completo y pertinente que incluye política y objetivos de calidad, listado de estándares o normas aplicables, métricas del proyecto
+y el programa de calidad.
+El cliente o destinatario está de acuerdo con sus contenidos.
+•
+•

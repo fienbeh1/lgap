@@ -1,0 +1,35 @@
+Ejercicios 8.2
+Todos los ejercicios de esta sección se resuelven mediante el método de amortización constante.
+1. Víctor debe $14 150, los cuales pagará mediante 5 abonos mensuales. Los
+intereses serán calculados sobre el saldo insoluto a la tasa de interés simple del 2.5% mensual. Elabore la tabla de amortización.
+2. El Banco Agropecuario concede un crédito por $40 000 000 a un año de
+plazo y una tasa de interés del 5% trimestral sobre saldos insolutos. Si
+los pagos se realizan en cuotas trimestrales, calcule el valor de las cuotas
+elaborando una tabla de amortización.
+3. Resuelva el ejercicio anterior calculando el interés total mediante la ecuación (8.2) y calcule el valor constante de las cuotas trimestrales.
+4. El señor Romero solicitó a una sofom (sociedad financiera de objeto
+múltiple) un préstamo personal por $180 000 a dos años de plazo y una tasa
+de interés simple del 25% sobre saldos insolutos. Si va a liquidar el adeudo
+mediante abonos mensuales iguales, calcule el valor del abono mensual.
+5. Se obtiene un préstamo por $20 000 a un año de plazo, el cual se pagará en
+abonos semanales iguales y el 27% de interés simple sobre saldos insolutos. ¿Cuál es el valor del abono semanal?
+6. Una tienda departamental vende un equipo de sonido en $5300, precio de
+contado. Para promover sus ventas, lo ofrece a crédito con un enganche
+del 10% sobre el precio de contado y el saldo en 8 pagos mensuales iguales. Si la tasa de interés es del 30% anual sobre saldos insolutos, calcule el
+valor de los pagos mensuales mediante una tabla de amortización.
+7. En una agencia automotriz el modelo Light se vende en $265 700 si la
+compra es al contado. A crédito, el automóvil se ofrece mediante un enganche del 20%, 36 mensualidades iguales y una tasa de interés simple del
+11% anual sobre el saldo insoluto. Calcule el abono mensual.
+8. Muebles El Roble ofrece el siguiente plan de financiamiento: 20% de enganche, 18 meses de plazo y abonos quincenales con una tasa de interés del
+28% sobre saldos insolutos.
+Si un cliente compra una recámara con valor de $19 700, diga cuál es el
+valor de los abonos quincenales y cuál es el interés total que se ha pagado
+al cabo de:
+a) 5 meses y
+b) 10 meses.
+9. Se compra a crédito una tablet que cuesta $3950 de contado, con la condición de pagar $395 cada mes para amortizar la tablet más el interés mensual sobre el saldo no pagado. Si la tasa de interés es del 31%, calcule:
+a) el valor del primer pago,
+b) el valor del último pago,
+b) el interés total pagado y
+c) la cantidad total pagada por la tablet.
+Matemáticas financieras

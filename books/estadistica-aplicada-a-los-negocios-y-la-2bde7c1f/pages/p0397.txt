@@ -1,0 +1,87 @@
+CAPÍTULO 11 Pruebas de hipótesis de dos muestras
+11.1 Introducción
+En el capítulo 10 se inició el estudio de las pruebas de hipótesis. Se describió su naturaleza y
+se realizaron algunas pruebas de hipótesis en las cuales se compararon los resultados de una
+sola muestra con un valor poblacional. Es decir, se seleccionó una sola muestra aleatoria
+de una población y se realizó una prueba para ver si era razonable el valor propuesto de la
+población. Recuerde que en el capítulo 10 se seleccionó una muestra del número de escritorios ensamblados por semana en la Jamestown Steel Company para determinar si había
+un cambio en la tasa de producción. De modo similar, se muestrearon votantes en un área de
+Estadística en acción
+un estado para determinar si la proporción de la
+población que apoyaría al gobernador para su reelección era menor que 0.80. En ambos casos, se
+compararon los resultados estadísticos de una
+sola muestra con un parámetro de la población.
+En este capítulo se amplía la idea de pruebas
+de hipótesis para dos muestras. Se seleccionan
+muestras aleatorias de dos poblaciones distintas
+para determinar si son iguales las medias o las
+proporciones de la población. Algunas interrogantes por probar son:
+1.
+¿Hay alguna diferencia entre el valor medio de los bienes raíces residenciales que vendieron los agentes hombres y los que negociaron las mujeres en el sur de Florida?
+2.
+¿Hay alguna diferencia entre los números medios de defectos producidos en los turnos
+matutino y vespertino en Kimble Products?
+3.
+¿Hay alguna diferencia entre el número de días de ausentismo de los trabajadores jóvenes (menores de 21 años de edad) y los trabajadores mayores (mayores de 60 años) en la
+industria de comida rápida?
+4.
+¿Hay alguna diferencia entre la proporción de estudiantes de maestría de la Ohio State
+University y la University of Cincinnati que aprobaron el examen de certificación de contador público en el primer intento?
+5.
+¿Hay un aumento de la tasa de producción si se toca música en el área de producción?
+Este capítulo se inicia con el caso en el que se seleccionan muestras aleatorias de dos poblaciones independientes y se desea investigar si tienen la misma media.
+La elección presidencial
+de Estados Unidos en
+2000 fue una de las más
+cerradas de la historia.
+Los medios de información fueron incapaces de
+hacer una proyección del
+ganador. La decisión
+final, con recuentos y
+decisiones judiciales,
+tardó más de cinco semanas. Ésta no fue la única
+elección en la cual hubo
+controversia. Poco antes
+de la elección presidencial de 1936, el New York
+Times publicó el encabezado: “La encuesta de
+Digest da a Landon 32
+estados: Landon va
+ganando 4-3.” Sin embargo, Alfred Landon, de
+Kansas, no resultó electo
+presidente. En realidad,
+Roosevelt ganó por más
+de 11 millones de votos y
+recibió 523 votos en el
+Colegio Electoral. ¿Por
+qué el encabezado estuvo
+tan errado?
+11.2 Pruebas de hipótesis de dos muestras:
+muestras independientes
+Un especialista en planeación urbana de Florida desea saber si hay alguna diferencia entre los
+salarios medios por hora de los plomeros y los electricistas en el centro de ese estado. Un
+contador financiero quiere saber si la tasa de recuperación media de los fondos mutualistas
+de alto rendimiento es distinta que la tasa de recuperación media de los fondos mutualistas globales. En cada uno de estos casos hay dos poblaciones independientes. En el primero, los plomeros representan una población, y los electricistas, otra. En el segundo caso, los
+fondos mutualistas de alto rendimiento son una población, y los fondos mutualistas globales,
+otra.
+En cada uno de los casos, para despejar la duda, se debería seleccionar una muestra
+aleatoria de cada población y calcular la media de las dos muestras. Si las dos medias poblacionales son iguales, es decir, si el salario medio por hora de los plomeros y los electricistas
+es igual, se esperaría que la diferencia entre las dos medias poblacionales fuese de cero. Pero,
+¿qué pasaría si los resultados produjeran una diferencia distinta de cero? ¿La diferencia se
+debe a la casualidad o a que existe una diferencia real entre los salarios por hora? Una prueba de las medias de dos muestras ayudará a responder la pregunta.
+El Literary Digest
+recopiló una muestra de
+votantes entre las listas
+de números telefónicos,
+registros automovilísticos
+y sus lectores. En 1936
+no muchas personas tenían teléfono o automóvil. Además, quienes
+leían el Digest solían ser
+más ricos y votaban por
+los republicanos. Por
+todo ello, la población de
+la muestra no representaba a la población de
+votantes. Un segundo
+problema fue la falta de
+respuestas. Se enviaron
+encuestas a más de 10
+(continúa)

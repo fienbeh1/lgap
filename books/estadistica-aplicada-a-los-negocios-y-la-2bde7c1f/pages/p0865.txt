@@ -1,0 +1,120 @@
+b)
+13.
+c =
+= 0.545
+LCS = 46.53
+0.545 ± 3 √0.545 = 0.545 ± 2.215
+Los límites de control son de 0 a 2.760, por lo que no hay recibos
+fuera de control.
+Medias
+x=30.57
+15.
+Porcentaje
+Probabilidad de
+defectuoso
+aceptar el lote
+LCl= 14.61
+.889
+.558
+.253
+Subgrupo
+.083
+LCS= 40.16
+17. P(X ≤ 1 |n = 10, π = .10) = .736
+P(X ≤ 1 |n = 10, π = .20) = .375
+Rangos
+P(X ≤ 1 |n = 10, π = .30) = .149
+R=15.60
+P(X ≤ 1 |n = 10, π = .40) = .046
+1.00
+Probabilidad de aceptación
+LCl= 0.000
+.80
+(10, .736)
+c)
+Todos los puntos parecen estar dentro de los límites de control.
+No es necesario hacer ajustes.
+.60
+25.
+= 418.3
+.40
+R =
+= 16.2
+(30, .149)
+.20
+LCS = 418.3 + (0.577)(16.2) = 427.65
+LC/ = 418.3 − (0.577)(16.2) = 408.95
+LCS = 2.115(16.2) = 34.26
+Todos los puntos están en control, tanto en el caso de la media
+como del rango.
+19.
+27. a)
+p =
+10(50)
+= 0.08
+Conteo
+Porcentaje
+0.08(0.92)
+= 0.115
+LCS = 0.08 + 0.115 = 0.195
+LC/ = 0.08 - 0.115 = 0
+b)
+0.2
+Porcentaje defectuoso
+Razón
+Alambrado
+Bobina con
+Bujía
+Otra
+0.15
+Conteo
+pobre
+corto circuito defectuosa
+Porcentaje
+5.0
+% acumulado
+40.0
+30.0
+25.0
+100.0
+0.1
+40.0
+70.0
+95.0
+21. a) LCS = 10.0 + 0.577(0.25) = 10.0 + 0.14425
+0.05
+= 10.14425
+LCI = 10.0 - 0.577(0.25) = 10.0 - 0.14425
+= 9.85575
+LCS = 2.115(0.25) = 0.52875
+Muestras
+LCI = 0(0.25) = 0
+b)
+La media es 10.16, que está arriba del límite de control superior
+c) No hay puntos que sobrepasen los límites.
+y fuera de control. Hay demasiada cola en las bebidas
+29.
+Gráfica P de C1
+gaseosas. La variación del proceso está bajo control; es
+0.5
+necesario un ajuste.
+611.3333
+LCS = 0.4337
+23. a)
+x
+=
+= 30.57
+0.4
+R =
+= 15.6
+Proporción
+0.3
+P=0.25
+LCS = 30.5665 + (1.023)(15.6) = 46.53
+0.2
+LCI = 30.5665 – (1.023)(15.6) = 14.61
+LCS = 2.575(15.6) = 40.17
+0.1
+LCl= 0.06629
+0.0
+Número de muestra

@@ -1,0 +1,27 @@
+Prueba F
+donde:
+gn 5 (número de variables en la regresión 21) 5 (k 21).
+gd 5 (total de pares de datos 2número de variables en la regresión).
+También se pueden usar los cuadros de la distribución F que se muestran en los anexos.
+Para el ejemplo (a 5 0.05), al sustituir valores en 5DISTR.F.INV(0.05,1,6) se obtiene
+5.987378.
+La regla de decisión sería:
+Si F . Fu, rechazar H0; de otra manera, se acepta H0.
+En general, pueden utilizarse los siguientes criterios de decisión empíricos al usar el estadístico F:
+Si el número de observaciones (tamaño de la muestra) está entre 6 y 10, entonces el valor de F
+debe ser mayor que 6 para que exista significancia entre las variables a un nivel de 95%.
+Si el número de observaciones (tamaño de la muestra) es mayor que 10, entonces el valor de F
+debe ser mayor que 5 para que exista significancia entre las variables a un nivel de 95%.
+El estadístico F de la regresión puede calcularse mediante los paquetes Excel y SPSS de la siguiente manera:
+En Excel, el estadístico F y su valor p correspondiente son reportados en la sección Análisis de
+varianza (figura 9.45).
+F Figura 9.45 Análisis de varianza.
+Los valores de F y p para el problema de la antigüedad de las patrullas y los gastos de reparación serían:
+F 5 38.4118
+Valor crítico de F (valor p) 5 0.00081
+Con base en la regla de decisión, puesto que F . Fu (38.4118 . 5.987), debe rechazarse H0; es
+decir, ambas variables están relacionadas de manera significativa.
+Mediante el criterio empírico se observa que como el número de pares de datos es 8 en el problema, entonces el valor de F debe ser mayor que 6, lo que confirma nuevamente que hay una
+relación significativa entre la antigüedad de la patrulla y el gasto para su reparación.
+En SPSS, el valor del estadístico F (38.412) se reporta en el cuadro resumen del análisis de
+varianza (Anova), así como el valor p (0.001) para este estadístico (figura 9.46).

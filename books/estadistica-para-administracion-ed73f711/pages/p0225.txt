@@ -1,0 +1,49 @@
+Distribución de probabilidad de Poisson
+Solución
+La probabilidad de que la muestra se componga de siete carátulas negras y cinco carátulas grises es:
+C
+C
+( )
+P x
+y
+x N
+y
+n
+x
+C
+N
+n
+C
+C
+( )
+7 500
+P x
+C
+5 DISTR.HIPERGEOM(7,12,300,500)
+5 0.229801
+Al extraer 60 muestras de tamaño 12, el promedio de muestras que presenta esta composición es de:
+m 5 np
+m 5 60(0.229801)
+m 5 13.79
+De lo anterior se deduce que aproximadamente 14 muestras presentarán esta característica.
+Distribución de probabilidad de Poisson
+Esta distribución de probabilidad se aplica para variables aleatorias discretas, ya que mide la frecuencia relativa de un evento en función a una unidad de tiempo, a una de espacio, o bien a una
+de volumen.
+Esta distribución fue ideada por el matemático y físico francés Siméon Denise Poisson
+(1781-1840), quien la publicó en 1837. A esta distribución también se le conoce como ley de eventos improbables, ya que a medida que sucedan más eventos por tiempo, espacio o volumen, es
+menor su probabilidad de ocurrencia.
+La distribución de Poisson permite describir el comportamiento de la probabilidad en problemas como:
+Número de llegadas de clientes por hora a un banco, un restaurante o una tienda.
+Número de accidentes por semana en una escuela, empresa o carretera.
+Número de imperfecciones por centímetro2 en los toldos de las carrocerías de automóviles
+nuevos.
+Número de bacterias por mililitro de agua en un depósito de agua potable de la ciudad.
+Esta distribución de probabilidades de Poisson es el resultado de las siguientes hipótesis:
+Los eventos suceden uno a la vez, es decir, la probabilidad de que ocurran dos o más eventos
+en el mismo instante es cero.
+La probabilidad de ocurrencia del evento de interés es constante para dos intervalos distintos
+de tiempo, espacio o volumen.
+El número de eventos por tiempo, espacio o volumen permanece constante. Esto significa que
+el número esperado de eventos en un lapso de tiempo, espacio o volumen es el mismo en cualquier otro lapso de tiempo, espacio o volumen. Por ejemplo, si a un banco llegan 12 clientes
+por hora, este mismo comportamiento se observa en cualquier hora laborable.
+La ocurrencia de un evento de interés en un lapso de tiempo, espacio o volumen es independiente de su ocurrencia en algún otro lapso de tiempo, espacio o volumen.

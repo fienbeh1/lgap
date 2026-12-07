@@ -1,0 +1,112 @@
+Solución
+En la sección 10.1 se mencionó que los bonos reembolsables son aquellos que contienen una cláusula de redención anticipada, la cual permite al emisor redimir el bono
+antes de su fecha de vencimiento.
+Para determinar el precio de compra de un bono reembolsable, se deben calcular
+todos los precios de compra posibles que correspondan al rendimiento deseado por el
+inversionista y se paga el mínimo de ellos. En este caso, se calcularán los precios de
+compra a la fecha de vencimiento y después de transcurridos 7 años.
+El interés semestral de cada cupón es:
+I
+(1000)
+0.12
+(1)
+60 dólares
+=
+⎞
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+El precio de compra a la fecha de vencimiento es:
+−
+⎡
+⎤
+0.14
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+PM
+1000 1
+0.14
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.14
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+PM
+894.06 dólares
+El precio de compra después de transcurridos 7 años:
+−
+⎡
+⎤
+0.14
+⎞
+−
++
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎢⎢⎢⎢⎢⎢⎢⎢
+⎥⎥⎥⎥⎥⎥⎥⎥
+−
+PM
+1000 1
+0.14
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
++
+0.14
+⎞
+⎛
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎣
+⎦
+PM
+912.55 dólares
+En este caso, el precio por pagar por cada bono debe ser de 894.06 dólares. Al comprar el bono a este precio, el inversionista garantiza el rendimiento deseado, independientemente de si el bono se reembolsa o no a los 7 años.
+■
+Ejemplo 10.8
+Una empresa necesita dinero para financiar un proyecto y sus directivos han pensado
+emitir bonos de cupón cero con valor nominal de $100 que vencen en 10 años. ¿Cuál
+debe ser el precio de compra del bono para que los inversionistas tengan un rendimiento del 15% anual capitalizable cada semestre?
+Solución
+Los bonos cupón cero se colocan entre los inversionistas utilizando una tasa de descuento. Normalmente, en los instrumentos financieros a plazo menor a un año, el
+descuento que se aplica es el descuento simple o descuento bancario, como en los
+cetes.
+En los bonos a largo plazo, el descuento que se lleva a cabo, normalmente, es el
+descuento de tipo racional. En este caso la tasa de descuento es igual a la tasa de
+Bonos y obligaciones

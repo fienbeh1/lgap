@@ -1,0 +1,55 @@
+Pasos de una prueba de hipótesis
+Zona de
+rechazo
+Zona de
+rechazo
+Zona de aceptación
+0.025
+0.025
+22.365
+2.365
+1.118
+F
+Figura 8.5
+Paso 5: Tomar la decisión. Como el valor de prueba se encuentra dentro de la zona de aceptación, Producción deberá aceptar la hipótesis nula (H0), ya que hay evidencia estadística de que el proceso de llenado trabaja de manera adecuada y los botes contienen en
+promedio la cantidad marcada en la etiqueta. Las quejas en Ventas han sido fortuitas.
+Prueba de hipótesis para proporciones (muestras grandes)
+Las pruebas de hipótesis para una proporción se fundamentan en la diferencia entre la proporción
+de la muestra (pm ) y la proporción supuesta de una población (px ). Los métodos empleados anteriormente para probar hipótesis de la media se pueden aplicar aquí, con la única diferencia que se
+usa la proporción de la muestra (pm ) y su desviación estándar (Sm) para determinar el estadístico
+de prueba.
+A continuación se resumen los pasos de la prueba de hipótesis para una proporción.
+1. Establecer las hipótesis nula y alternativa.
+H0: pp 5 px, donde px es un valor supuesto de la proporción poblacional y pp la verdadera
+proporción poblacional.
+Las hipótesis alternativas pueden ser:
+a) prueba de dos extremos (bilateral o de dos colas):
+H1 : pp Z px
+b) prueba de un extremo (unilateral o de una cola):
+H1 : pp . px
+o bien,
+H1 : pp , px
+2. Establecer el nivel de significancia (a). Es decir, indicar la probabilidad de rechazar la hipótesis
+nula cuando en realidad es verdadera.
+3. Seleccionar el valor estadístico de prueba. Dado que n . 30, y si npx y n(1 2px) son mayores
+o iguales que 5, se puede suponer una distribución normal, por lo que el estadístico de prueba es:
+s
+Z
+p
+p
+m
+x
+m
+donde:
+s 5
+(1
+)
+p
+p
+n
+m
+x
+x
+Como ya se mencionó, la estadística de prueba Z tiene una distribución de probabilidad normal estandarizada, lo que permite usar la tabla de esta distribución para hallar el valor de Z
+con un nivel de significancia de a/2 para pruebas de hipótesis de dos extremos (bilaterales o de
+dos colas), y de a para pruebas de hipótesis de un extremo (unilaterales o de una cola).

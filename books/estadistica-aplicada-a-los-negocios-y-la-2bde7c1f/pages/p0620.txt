@@ -1,0 +1,85 @@
+15.10 Cambio de base
+Ejemplo
+Suponga que el Índice de Precios al Consumidor de este mes es 200.0 (1982-1984  100).
+¿Cuál es el poder de compra del dólar?
+Solución
+De acuerdo con la fórmula (15-10), es 50 centavos, determinado por:
+Poder de compra del dólar
+$1
+200.0
+(100)
+$0.50
+El IPC de 200.0 indica que los precios se incrementaron al doble desde 1982-1984 hasta este
+mes. Por ello, el poder de compra de un dólar disminuyó a la mitad. Es decir, un dólar de 19821984 vale sólo 50 centavos este mes. En otras palabras, si usted perdió $1 000 en el periodo
+1982-1984 y los acaba de encontrar, con ellos sólo podrá comprar la mitad de lo que pudo
+comprar en 1982, 1983 y 1984.
+Ajustes del costo de vida
+El Índice de Precios al Consumidor (IPC) también es la base
+para realizar ajustes del costo de vida (COLA, en inglés), en muchos contratos entre empresas
+y sindicatos. Con frecuencia, a la cláusula específica del contrato se le denomina “cláusula
+escaladora”. Cerca de 31 millones de beneficiarios de la seguridad social, 2.5 millones de militares y empleados del servicio civil federal jubilados y pensionistas, y 600 000 trabajadores del
+servicio postal tienen sus ingresos o pensiones basadas en el IPC.
+El IPC se usa para ajustar
+salarios, pensiones, etcétera.
+Este índice también se utiliza para ajustar los pagos de pensión alimentaria y manutención; honorarios de abogados; pagos de compensaciones a trabajadores; rentas de departamentos, casas y edificios de oficinas; pagos del seguro de desempleo, etc. En resumen,
+digamos que una persona jubilada recibe una pensión de $500 al mes y el IPC aumenta 5 puntos de 165 a 170. Suponga que por cada punto de aumento del IPC los beneficios de la pensión aumentan 1.0%; por lo tanto, el aumento mensual de los beneficios será de $25,
+determinado por $500 (5 puntos)(0.01). Ahora la persona jubilada recibirá $525 al mes.
+Autoevaluación 15-6
+Suponga que el Índice de Precios al Consumidor del mes pasado fue 195.4 (1982-1984  100).
+¿Cuál es el poder de compra del dólar? Interprete su respuesta.
+15.10 Cambio de base
+Si dos o más series tienen el mismo periodo base, se pueden comparar de manera directa.
+Como ejemplo, suponga que tiene interés en la tendencia de los precios de alimentos y bebidas, vivienda, servicios médicos, etc., desde el periodo base, 1982-1984. Observe en la tabla
+15-8 que en todos los índices de precios al consumidor se utiliza la misma base. De aquí, se
+TABLA 15-8 Tendencia de los precios al consumidor hasta 2009 (1982-1984  100)
+Todos los
+Alimentos
+Ropa y
+Servicios
+Año
+artículos
+y bebidas
+Vivienda
+manutención
+médicos
+1982-1984
+100.0
+100.0
+100.0
+100.0
+100.0
+130.7
+132.1
+128.5
+124.1
+162.8
+152.4
+148.9
+148.5
+132.0
+220.5
+172.2
+168.4
+169.6
+129.6
+260.8
+188.9
+186.6
+189.5
+120.4
+310.1
+195.3
+191.2
+195.7
+119.5
+323.2
+207.392
+203.300
+209.586
+118.257
+369.302
+214.537
+218.249
+217.057
+120.078
+375.613

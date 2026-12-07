@@ -1,0 +1,70 @@
+Ejercicios del capítulo
+a) Estime la ecuación de la tendencia lineal de la serie de producción trazando la recta de los
+datos.
+b) ¿Cuál es el decremento anual promedio de la producción?
+c) Con base en la ecuación de la tendencia, ¿cuál es la proyección para 2014?
+18. Consulte el siguiente diagrama.
+a) Estime la ecuación de la tendencia lineal de la serie de ingreso personal.
+b) ¿Cuál es el aumento anual promedio del ingreso personal?
+Ingreso personal (en dólares)
+18 000
+16 000
+14 000
+12 000
+10 000
+8 000
+6 000
+4 000
+2 000
+19. El movimiento de los activos, excepto inversiones en efectivo y de corto plazo, de RNC Company
+de 2000 a 2010 es:
+1.11
+1.28
+1.17
+1.10
+1.06
+1.14
+1.24
+1.33
+1.38
+1.50
+1.65
+a) Trace los datos.
+b) Determine la ecuación de la tendencia de mínimos cuadrados.
+c) Calcule los puntos de la recta de tendencia de 2003 y 2008, y trace la recta en la gráfica.
+d) Estime el movimiento de los activos en 2015.
+e) ¿Cuánto aumentó el movimiento de activos por año, en promedio, de 2000 a 2010?
+20. Las ventas, en miles de millones de dólares, de Keller Overhead Door, Inc., de 2005 a 2010 son:
+Año
+Ventas
+Año
+Ventas
+7.45
+7.94
+7.83
+7.76
+8.07
+7.90
+a) Trace los datos.
+b) Determine la ecuación de la tendencia de mínimos cuadrados.
+c) Utilice la ecuación de la tendencia para calcular los puntos de 2007 y 2010. Trace los puntos
+en la gráfica y la recta de regresión.
+d) Estime las ventas netas de 2013.
+e) ¿Cuánto aumentaron (o disminuyeron) las ventas por año, en promedio, durante el periodo?
+21. El número de empleados, en miles, de Keller Overhead Door, Inc., de 2005 a 2010 es:
+Año
+Empleados
+Año
+Empleados
+45.6
+39.3
+42.2
+34.0
+41.1
+30.0
+a) Trace los datos.
+b) Determine la ecuación de la tendencia de mínimos cuadrados.
+c) Con la ecuación de la tendencia, calcule los puntos de 2007 y 2010. Trace los puntos en la gráfica y la recta de regresión.
+d) Estime el número de empleados en 2013.
+e) ¿En cuánto aumentó (o disminuyó) el número de empleados por año, en promedio, durante el
+periodo?

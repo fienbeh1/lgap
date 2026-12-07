@@ -1,0 +1,38 @@
+Capítulo 7 Estadística inferencial
+F
+Figura 7.18
+Un programa gubernamental de apoyo a las personas de la tercera edad analiza establecer un
+bono que permita a esas personas reducir su gasto en el consumo mensual de agua. Se toma una
+muestra aleatoria de gasto en agua de 36 personas del último mes en las oficinas de la Tesorería.
+El gasto observado se muestra en el cuadro 7.3. La dirección desea determinar un intervalo del
+gasto medio mensual con un nivel de confianza de 90%.
+EJEMPLO 18
+Solución
+C
+Cuadro 7.3 Gasto mensual ($) en agua de las personas de la
+tercera edad
+Se calculan los estimadores de la muestra en la hoja electrónica de Excel (figura 7.19).
+X 5 $122.58; Z 5 1.64; S 5 $19.12; y n 5 36
+A continuación se sustituye en la ecuación (7.3):
+122.58
+(1.64)(3.187)
+X
+Z
+S
+⎤
+⎦⎥
+122.58
+(1.64) 19.12
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+⎣⎢
+n
+5 122.58 6 5.226
+El intervalo de gasto medio mensual en agua es:
+$117.35 d $122.58 S $127.81
+$117.35 # m # $127.81
+La dirección puede estar 90% segura de que el verdadero gasto medio mensual de agua de las
+personas de la tercera edad se encuentra entre $117.35 y $127.81.

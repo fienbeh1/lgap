@@ -1,0 +1,90 @@
+CAPÍTULO 18 Métodos no paramétricos: análisis de datos ordenados
+Millas por galón
+Millas por galón
+Ejecutivo
+Regular
+Alto octanaje
+Ejecutivo
+Regular
+Alto octanaje
+Bowers
+Rau
+Demars
+Greolke
+Grasser
+Burns
+DeToto
+Snow
+Kleg
+Lawless
+A un nivel de significancia de 0.05, ¿hay alguna diferencia entre las millas que recorren por galón
+con gasolina normal y con la de alto octanaje?
+13. El señor Mump sugiere un nuevo procedimiento para incrementar la producción de la línea de
+ensamblado. Para probar si el nuevo procedimiento es mejor que el anterior, selecciona una muestra aleatoria de 15 trabajadores de la línea. Se determina el número de unidades que se producen
+en una hora con el procedimiento anterior y luego se aplica el nuevo procedimiento de Mump.
+Después de un periodo prudente para que los operarios se familiarizaran con el nuevo procedimiento, se midió de nuevo su producción. Los resultados son:
+Producción
+Producción
+Empleado Sistema anterior Sistema de Mump
+Empleado
+Sistema anterior
+Sistema de Mump
+A
+I
+B
+J
+C
+K
+D
+L
+E
+M
+F
+N
+G
+O
+H
+A un nivel de significancia de 0.05, ¿es posible concluir que la producción aumenta con el sistema de Mump?
+a) Formule las hipótesis nula y alternativa.
+b) Formule la regla de decisión.
+c) Llegue a una decisión respecto de la hipótesis nula.
+14. Se sugirió que la producción diaria de una parte de subensamblado aumentaría si se instalara una
+mejor iluminación, se tocara música de fondo y se ofreciera café y rosquillas gratis durante el día.
+La gerencia acordó probar el esquema durante cierto tiempo. El número de subensamblados que
+producen por día una muestra de empleados es el siguiente.
+Registro de la
+Producción
+Registro de la
+Producción
+producción
+después de
+producción
+después de
+Empleado
+Record
+los cambios
+Empleado
+anterior
+los cambios
+JD
+WWJ
+SB
+OP
+MD
+CD
+RCF
+PA
+MF
+RRT
+UHH
+AT
+IB
+QQ
+Aplique la prueba de rangos con signo de Wilcoxon y determine si los cambios sugeridos valen la
+pena.
+a) Formule la hipótesis nula.
+b) Decida sobre la hipótesis alternativa.
+c) Elija un nivel de significancia.
+d) Formule la regla de decisión.
+e) Calcule T y tome una decisión.
+f) ¿Qué supuso acerca de la distribución de las diferencias?

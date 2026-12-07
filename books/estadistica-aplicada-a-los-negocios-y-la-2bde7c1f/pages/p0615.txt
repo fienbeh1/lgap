@@ -1,0 +1,16 @@
+CAPÍTULO 15 Números índice
+Índice S&P 500
+Su nombre completo es Índice Compuesto de Precios Accionarios de Standard & Poor’s. Se
+trata de un índice agregado de los precios de 500 acciones comunes. También es probable
+que sea un mejor reflejo del mercado que el DJIA. Puede acceder a la información de S&P 500
+en el sitio web de Merill Lynch. El siguiente es un resumen reciente.
+Hay muchos otros índices que sirven para conocer el comportamiento económico y de
+negocios, como el Nasdaq, el Russell 2000 y el Wilshire 5000.
+Autoevaluación 15-4
+Como pasante en la Fulton County Economic Development Office, le piden desarrollar un índice
+para propósitos especiales de su condado. Tres series económicas parecen prometedoras como
+bases de un índice. Estos datos son el precio del algodón (por libra), el número de automóviles
+nuevos vendidos en el condado, y la tasa de movimientos de dinero (publicada por el banco local).
+Después de analizar el proyecto con su supervisor y el director, decide que la tasa de movimiento
+de dinero deberá tener una ponderación de 0.60, el número de automóviles nuevos vendidos, una
+ponderación de 0.30, y el precio del algodón, de 0.10. El periodo base es 1999.

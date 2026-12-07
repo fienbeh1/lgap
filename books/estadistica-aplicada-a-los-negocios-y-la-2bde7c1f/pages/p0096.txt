@@ -1,0 +1,88 @@
+3.9 Posiciones relativas de la media, la mediana y la moda
+do, como la distribución de fuerzas de tensión que se muestran en la gráfica 3-4, la media no
+se utilizaría para representar a los datos.
+y
+Sesgada
+a la izquierda
+(sesgo
+negativo)
+Frecuencia
+x
+Fuerza de
+tensión
+Media
+2 600
+Mediana
+2 800
+Moda
+3 000
+GRÁFICA 3-4 Distribución con sesgo negativo
+Autoevaluación 3-4
+Las ventas semanales de una muestra de tiendas de suministros electrónicos de alta tecnología se
+organizaron en una distribución de frecuencias. La media de las ventas semanales que se calculó
+fue de $105 900, la mediana de $105 000 y la moda de $104 500.
+a)
+Trace una gráfica de las ventas con forma de polígono de frecuencias suavizado. Observe la ubicación de la media, la mediana y la moda sobre el eje x.
+b)
+¿La distribución es simétrica, tiene un sesgo positivo o un sesgo negativo? Explique su respuesta.
+Ejercicios
+25. La tasa de desempleo en el estado de Alaska durante los 12 meses de 2004 aparece en la siguiente tabla:
+Ene
+Feb
+Mar
+Abr
+May
+Jun
+Jul
+Ago
+Sep
+Oct
+Nov
+Dic
+8. 7
+8.8
+8.7
+7.8
+7.3
+7.8
+6.6
+6.5
+6.5
+6.8
+7.3
+7.6
+a) ¿Cuál es la media aritmética de la tasa de desempleo en Alaska?
+b) Encuentre la media y la moda de la tasa de desempleo.
+c) Calcule la media aritmética y la mediana sólo de los meses de invierno (de diciembre a marzo).
+¿Es muy diferente?
+26. Big Orange Trucking diseña un sistema de información que se utiliza para comunicaciones en cabina. Debe resumir datos de ocho sitios de cierta zona para describir condiciones típicas. Calcule
+una medida adecuada de ubicación central de cada una de las tres variables que aparecen en la
+siguiente tabla:
+Ciudad
+Dirección del viento
+Temperatura
+Pavimento
+Anniston, AL
+Oeste
+Seco
+Atlanta, GA
+Noroeste
+Mojado
+Augusta, GA
+Suroeste
+Mojado
+Birmingham, AL
+Sur
+Seco
+Jackson, MS
+Suroeste
+Seco
+Meridian, MS
+Sur
+Sendero
+Monroe, LA
+Suroeste
+Mojado
+Tuscaloosa, AL
+Suroeste
+Sendero

@@ -1,0 +1,24 @@
+Nombre
+Años
+de servicio
+Número
+de faltantes
+Gratificación
+($)
+Víctor
+16 981.13
+Rosa María
+29 716.98
+Rogelio
+30. Se premiará a dos niños en relación directa con su calificación e inversa con sus reportes. Utilizando la información de la siguiente tabla,
+encuentre la calificación de Armando.
+Nombre
+Calificación
+Reportes
+Premio ($)
+Hugo
+9.8
+418.80
+Armando
+581.20
+Variación proporcional

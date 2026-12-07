@@ -1,0 +1,74 @@
+Capítulo 8 Cuentas y documentos por cobrar
+existente en la cuenta estimación por cuentas incobrables provenientes de periodos anteriores para determinar el importe de ajuste de cuentas malas.
+Para ilustrar el método del estado de resultados de ajuste de pérdidas en cuentas incobrables, suponga que Mármoles Italianos, S.A., realizó ventas a crédito en el periodo por $550 000 y recibió devoluciones sobre ventas por $50 000. De acuerdo con la experiencia en periodos anteriores, se estimó
+que 2% de las ventas netas a crédito pueden resultar incobrables. El cálculo de la provisión por cuentas
+incobrables es:
+$550 000
+Ventas a crédito
+– 50 000
+Devoluciones sobre ventas
+500 000
+Ventas ajustadas
+2%
+Porcentaje estimado de incobrables
+$10 000
+Estimación por incobrables
+El saldo de la cuenta de estimación por cuentas incobrables era de $18 950 antes del ajuste de fi n
+de periodo. Al saldo anterior se le sumarán $10 000, estimados por las ventas a crédito realizadas en el
+periodo.
+El asiento de ajuste necesario será:
+Fecha
+Detalle
+Debe
+Haber
+Gasto por cuentas incobrables
+$10 000
+Estimación por cuentas incobrables
+$10 000
+Pérdidas en cuentas malas estimadas con base en 2% de las ventas netas a crédito.
+Cuentas del mayor general después de pasar el asiento de ajuste:
+Nombre: estimación por cuentas incobrables
+Cuenta núm. 1030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo
+$18 950
+1 D-1
+$10 000
+Saldo fi nal
+28 950
+Nombre: gasto por cuentas incobrables
+Cuenta núm. 1030-2
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo
+$0
+1 D-1
+$10 000
+Saldo fi nal
+10 000
+Presentación en el balance general
+Activo circulante:
+Cuentas por cobrar/clientes
+$486 000
+Menos: estimación por cuentas incobrables
+28 950
+Cuentas por cobrar/neto
+$457 050
+Después de cierto tiempo el saldo de la cuenta de estimación por cuentas incobrables puede convertirse en una cantidad importante, lo cual se corrige mediante un asiento de ajuste, y cuando resulte
+excesiva, mediante un cargo a estimación por cuentas incobrables y un abono a gastos por cuentas incobrables. Este asiento se muestra a continuación:
+Fecha
+Detalle
+Debe
+Haber
+Estimación por cuentas incobrables
+XXXX
+Gasto por cuentas incobrables
+XXXX
+Asiento de ajuste para corregir el saldo de estimación por cuentas incobrables.

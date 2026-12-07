@@ -1,0 +1,82 @@
+Juegos repetidos y juegos secuenciales
+FIGURA 15.8
+Aerolíneas Veloz contra Aviones, S. A.: un juego secuencial de entrada
+en un mercado disputable
+Primera etapa
+Segunda etapa
+Recompensas
+Entra
+Precio de monopolio
+Aviones, S. A.
+No entra
+Aerolíneas Veloz
+Entra
+Aviones, S. A.
+Precio competitivo
+No entra
+Si Aerolíneas Veloz fija el precio de monopolio, Aviones, S. A.
+obtiene 90 000 dólares si entra al mercado, pero nada si
+no lo hace. Por lo tanto, si Aerolíneas Veloz fija el precio
+de monopolio, Aviones, S. A. entra al mercado.
+Si Aerolíneas Veloz fija el precio competitivo, Aviones, S. A.
+no gana nada si decide no entrar al mercado e incurre en
+una pérdida si lo hace. Por lo tanto, si Aerolíneas Veloz fija
+el precio competitivo, Aviones, S. A. no entra al mercado.
+animación
+Ahora supongamos que Aerolíneas Veloz fija el precio
+competitivo. Si Aviones, S. A. no entra al mercado, no
+obtendrá ganancias, pero si entra, perderá 10 000; por
+lo tanto, Aviones, S. A. permanece fuera del mercado.
+En este caso, Aerolíneas Veloz obtendrá utilidades económicas de cero.
+(100 000 dólares al precio de monopolio es mejor que
+cero al precio competitivo). Pero Aviones, S. A. puede
+calcular la reacción de Aerolíneas Veloz, así que el precio
+fijado en la primera etapa no le afecta. Aerolíneas Veloz
+fija el precio de monopolio y Aviones, S. A. podría
+tomar la decisión de entrar o no al mercado.
+La mejor estrategia de Aerolíneas Veloz es fijar su precio en el nivel competitivo y obtener utilidades económicas de cero. La opción de ganar 100 000 dólares fijando el precio de monopolio mientras Aviones, S. A. se
+queda fuera del mercado, no está al alcance de Aerolíneas
+Veloz. Si ésta fija el precio de monopolio, Aviones, S. A.
+entra al mercado, fija un precio menor al de Aerolíneas
+Veloz y se adueña del negocio.
+Hemos visto dos de los muchos juegos repetidos y
+secuenciales que existen, y usted se ha dado cuenta de
+cómo estos tipos de juego pueden ayudarnos a comprender las complejas fuerzas que determinan los precios y
+las utilidades.
+Preguntas de repaso ◆
+En este ejemplo, Aerolíneas Veloz fija su precio en el
+nivel competitivo y obtiene utilidades económicas de
+cero. Una estrategia menos costosa, llamada fijación de
+precios límite, fija el precio al nivel más alto, mismo que
+inflige una pérdida a la empresa que entra al mercado.
+Cualquier pérdida es suficiente para disuadir a la empresa de entrar al mercado, así que no siempre es necesario
+fijar un precio tan bajo como el precio competitivo.
+En este ejemplo, al precio competitivo, Aviones, S. A.
+incurre en una pérdida de 10 000 dólares si entra al
+mercado. Incluso una pérdida más pequeña mantendría
+a Aviones, S. A. fuera del mercado.
+1 Si un juego del dilema de los prisioneros se efectúa
+de manera repetitiva, ¿qué estrategias de castigo
+podrían emplear los jugadores y cómo cambia el
+equilibrio a causa de dicha repetición?
+2 Si un mercado es disputable, ¿cómo difiere su
+equilibrio del de un monopolio?
+Trabaje en el plan de estudio 15.4 y
+obtenga retroalimentación al instante.
+Hasta el momento hemos estudiado el oligopolio con
+un poder de mercado no regulado. Empresas como Treta
+y Engranaje consideran que tienen la libertad de coludirse para maximizar sus utilidades, sin preocuparse ni
+por los consumidores ni por la ley.
+Este juego es interesante porque señala la posibilidad
+de que un monopolio se comporte como una industria
+competitiva y sirva al interés social sin necesidad de regulación. Pero el resultado no es general y depende de una
+característica muy importante de la configuración del
+juego: en la segunda etapa, Aerolíneas Veloz está comprometida con el precio fijado en la primera etapa.
+Sin embargo, cuando las empresas se coluden para
+lograr un resultado monopólico, también producen los
+mismos efectos en la eficiencia y en el interés social que
+un monopolio. Generan utilidades a expensas del excedente del consumidor y surge una pérdida irrecuperable.
+Nuestra siguiente tarea es analizar cómo la ley antimonopolio limita el poder de mercado.
+Si Aerolíneas Veloz pudiera cambiar su precio en
+la segunda etapa, lo fijaría en el precio de monopolio
+si Aviones, S. A. permaneciera fuera del mercado

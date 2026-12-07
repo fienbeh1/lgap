@@ -1,0 +1,43 @@
+10. Se va a constituir un fideicomiso mediante un solo depósito, de manera
+que al final de 15 años se tenga tres millones de pesos en el fondo. Si
+el interés se capitaliza continuamente a una tasa anual del 9% durante
+los primeros 10 años, y al 10.7% capitalizable continuamente el resto del
+tiempo, ¿cuánto se debe depositar en el fondo?
+11. Una persona depositó $12 000 en una cuenta de ahorros, hace 14 meses.
+En este momento retira su dinero y recibe $12 915.22. Si la capitalización
+de intereses fue continua, calcule la tasa de interés anual nominal y la
+tasa anual efectiva.
+12. Una determinada cantidad de dinero se invierte a tasa fija y el interés se
+compone continuamente. Después de 70 meses, el dinero se ha triplicado.
+Obtenga la tasa de interés nominal y la tasa efectiva.
+13. Un banco ofrece una tasa nominal del 25% compuesto cada cuatrimestre
+para un cierto tipo de inversión. Un banco de la competencia ofrece una
+tasa del 23% capitalizable continuamente, para el mismo tipo de inversión. ¿Qué banco elegiría usted?
+14. Hugo compró un diamante hace 11 años en $935 000. Hoy ese diamante
+está valuado en $3 258 000. Si el diamante aumenta de valor de manera continua, ¿cuál fue la tasa anual a la que se incrementó el precio del
+diamante?
+15. ¿Qué tasa nominal capitalizable continuamente será equivalente a una
+tasa efectiva del 22% anual?
+16. El Banco del Este ofrece una tasa de interés del 15% capitalizable cada
+mes. ¿Qué tasa nominal, capitalizable de manera continua, debe ofrecer
+el Banco del Oeste para que las tasas efectivas de los dos bancos sean
+iguales?
+17. ¿Qué tasa de interés anual capitalizable de manera continua produce un
+monto igual, al cabo de 2 años, al que produce una tasa nominal del 20%
+anual capitalizable cada mes?
+18. ¿Qué tiempo se tardará en triplicarse un capital si la tasa de interés es del
+23% con capitalización continua?
+19. ¿En cuánto tiempo un capital de $18 600 se transformará en $23 526.13 si
+la tasa de interés es el 0.635% quincenal capitalizable continuamente?
+20. ¿Qué cantidad deberá pagarse dentro de 9 meses, en lugar de pagar $35 710
+dentro de 4 meses si la tasa de reestructuración de la deuda es del 2.8%
+mensual capitali zable en forma continua?
+21. Enrique debe pagar $50 000 dentro de 10 meses. Encuentre el valor de dos
+pagos iguales, a 3 y 6 meses, que sustituyan la deuda original. La tasa de
+interés es del 23% capitalizable continuamente.
+22. Gustavo desea vender un terreno y recibe dos ofertas:
+1) $50 000 de contado, y $180 221 al final de 10 meses y
+2) $30 000 de contado, $70 000 al final de 5 meses, y $112 890 al final de
+10 meses.
+¿Cuál de las dos ofertas le conviene aceptar si la tasa de interés del mercado financiero es del 16% con capitalización continua?
+Interés compuesto e inflación

@@ -1,0 +1,86 @@
+xviii
+Contenido
+Ejercicios
+3.13 Solución con software
+Ejercicios
+3.14 Interpretación y usos de la desviación
+estándar
+Teorema de Chebyshev
+La regla empírica
+Ejercicios
+3.15 Media y desviación estándar de datos
+agrupados
+Media aritmética
+Desviación estándar
+Ejercicios
+3.16 Ética e informe de resultados
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+4 Descripción de datos: presentación
+y análisis de datos
+4.1 Introducción
+4.2 Diagramas de puntos
+4.3 Gráficas de tallo y hojas
+Ejercicios
+4.4 Otras medidas de posición
+Cuartiles, deciles y percentiles
+Ejercicios
+Diagramas de caja
+Ejercicios
+4.5 Sesgo
+Ejercicios
+4.6 Descripción de la relación entre dos
+variables
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Repaso de los capítulos 1-4
+Glosario
+Problemas
+Casos
+Test de práctica
+Capítulo
+5 Estudio de los conceptos
+de la probabilidad
+5.1 Introducción
+5.2 ¿Qué es la probabilidad?
+5.3 Enfoques para asignar probabilidades
+Probabilidad clásica
+Probabilidad empírica
+Probabilidad subjetiva
+Ejercicios
+5.4 Algunas reglas para calcular
+probabilidades
+Reglas de la adición
+Ejercicios
+Reglas de la multiplicación
+5.5 Tablas de contingencias
+5.6 Diagramas de árbol
+Ejercicios
+5.7 Teorema de Bayes
+Ejercicios
+5.8 Principios de conteo
+Fórmula de la multiplicación
+Fórmula de las permutaciones
+Fórmula de las combinaciones
+Ejercicios
+Resumen del capítulo
+Clave de pronunciación
+Ejercicios del capítulo
+Ejercicios de la base de datos
+Comandos de software
+Respuestas a las autoevaluaciones
+Capítulo
+6 Distribuciones de probabilidad
+discreta
+6.1 Introducción
+6.2 ¿Qué es una distribución de probabilidad?

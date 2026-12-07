@@ -1,0 +1,32 @@
+}
+Pricing Mechanisms
+Fixed “Menu” Pricing
+Predefined prices are based on static variables
+Dynamic Pricing
+Prices change based on market conditions
+List price
+Fixed prices for individual products, services,
+Price negotiated between two or more partners
+Negotiation
+or other Value Propositions
+depending on negotiation power and/or negotiation skills
+(bargaining)
+Price depends on the number or quality of
+Yield management
+Price depends on inventory and time of purchase
+Product feature
+Value Proposition features
+(normally used for perishable resources such as hotel
+dependent
+rooms or airline seats)
+Price depends on the type and characteristic
+Real-time-market
+Price is established dynamically based on supply
+Customer segment
+of a Customer Segment
+and demand
+dependent
+Volume dependent
+Price as a function of the quantity purchased
+Auctions
+Price determined by outcome of competitive bidding

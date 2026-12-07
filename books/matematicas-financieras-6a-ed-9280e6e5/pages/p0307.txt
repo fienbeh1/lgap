@@ -1,0 +1,122 @@
+…
+x
+11 bimestres
+20 000
+en donde x es el valor del depósito complementario. Tomando el momento actual
+como fecha focal, se tiene la siguiente ecuación de valor:
+−
++
+⎡
+⎤
+−
+x
+1655 1
+(1
+0.025)
+0.025
+(1
+0.025)
+20 000
+(1
+0.025)
+⎢⎢⎢
+⎥⎥⎥
++
++
+=
++
+⎣
+⎦
++
+=
+x
+14 484.66581
+1.312086658
+15 242.89564
+Por lo tanto,
+x
+$994.86
+Si se depositan $1655 al final de cada bimestre durante 10 bimestres y $994.86 al
+final del bimestre número 11, se tendrá un monto de $20 000.
+■
+Cualquiera de las dos alternativas mencionadas en el ejemplo anterior se puede utilizar cuando se tiene un valor de n fraccionario de la ecuación (7.2).
+Ejemplo 7.13
+Ramiro solicitó un préstamo personal a un banco por $130 000. ¿Cuántos pagos mensuales de $5518.70 se deberán realizar para liquidar el préstamo si la tasa de interés
+es del 30% anual capitalizable cada mes?
+Solución
+En este problema se conoce la anualidad y el valor presente de la anualidad, y se pide
+calcular n, la cual deberá ser despejada de la ecuación (7.2).
+P
+A
+i
+i
+(1
+)
+n
+=
+−
++
+⎡
+⎤
+−
+⎢⎢⎢
+⎥⎥⎥
+⎣
+⎦
+=
+−
++
+−
+P i
+A
+i
+(1
+)
+n
++
+=
+−
+−
+i
+P i
+A
+(1
+)
+n
+Tomando logaritmos a ambos lados de la igualdad anterior, se tiene:
+A
+log(1
+)
+log 1
+−
++
+=
+−
+⎡
+⎤
+n
+i
+P i
+⎣
+⎢⎢⎢
+⎦
+⎥⎥⎥
+Entonces,
+−
+−
+⎡
+⎤
+P i
+⎣
+⎢⎢
+⎦
+⎥⎥
+log 1
+A
+i
+n
+log(1
+)
+=
++
+Matemáticas financieras

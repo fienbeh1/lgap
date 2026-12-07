@@ -1,0 +1,2737 @@
+{
+  "meta": {
+    "id": "libro-microeconomia-e8b61861",
+    "title": "Microeconomía",
+    "subtitle": null,
+    "authors": [
+      "Baldemar Quiroz Calderón"
+    ],
+    "publisher": "Utex",
+    "year": "2016",
+    "edition": "1a",
+    "isbn": "9786124308048",
+    "language": "es",
+    "source_path": "data/raw/books/Libro MICROECONOMIA.pdf",
+    "sha256": "e8b6186181b80cb10d95b5b51d386aea5c2bc3f06b0e980fbdb3643ee5067445",
+    "page_count": 169,
+    "text_layer_ratio": 0.935,
+    "ocr_pages": 11,
+    "cover_path": null,
+    "source_kind": "book",
+    "notes": null,
+    "created_at": "2026-12-06T15:33:14+00:00"
+  },
+  "pages": [
+    {
+      "page_no": 1,
+      "char_count": 58,
+      "quality": 0.41,
+      "ocr": true,
+      "width": 493.2279968261719,
+      "height": 694.4879760742188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0001.txt"
+    },
+    {
+      "page_no": 2,
+      "char_count": 46,
+      "quality": 0.891,
+      "ocr": true,
+      "width": 493.2279968261719,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0002.txt"
+    },
+    {
+      "page_no": 3,
+      "char_count": 1327,
+      "quality": 0.688,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0003.txt"
+    },
+    {
+      "page_no": 4,
+      "char_count": 1030,
+      "quality": 0.788,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0004.txt"
+    },
+    {
+      "page_no": 5,
+      "char_count": 515,
+      "quality": 0.64,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0005.txt"
+    },
+    {
+      "page_no": 6,
+      "char_count": 1337,
+      "quality": 0.652,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0006.txt"
+    },
+    {
+      "page_no": 7,
+      "char_count": 1368,
+      "quality": 0.606,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0007.txt"
+    },
+    {
+      "page_no": 8,
+      "char_count": 1516,
+      "quality": 0.587,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0008.txt"
+    },
+    {
+      "page_no": 9,
+      "char_count": 1582,
+      "quality": 0.629,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0009.txt"
+    },
+    {
+      "page_no": 10,
+      "char_count": 1592,
+      "quality": 0.562,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0010.txt"
+    },
+    {
+      "page_no": 11,
+      "char_count": 887,
+      "quality": 0.829,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0011.txt"
+    },
+    {
+      "page_no": 12,
+      "char_count": 1465,
+      "quality": 0.809,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0012.txt"
+    },
+    {
+      "page_no": 13,
+      "char_count": 0,
+      "quality": 0.0,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0013.txt"
+    },
+    {
+      "page_no": 14,
+      "char_count": 689,
+      "quality": 0.79,
+      "ocr": false,
+      "width": 493.2279968261719,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0014.txt"
+    },
+    {
+      "page_no": 15,
+      "char_count": 1745,
+      "quality": 0.784,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0015.txt"
+    },
+    {
+      "page_no": 16,
+      "char_count": 1588,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0016.txt"
+    },
+    {
+      "page_no": 17,
+      "char_count": 1161,
+      "quality": 0.793,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0017.txt"
+    },
+    {
+      "page_no": 18,
+      "char_count": 1958,
+      "quality": 0.732,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0018.txt"
+    },
+    {
+      "page_no": 19,
+      "char_count": 1608,
+      "quality": 0.779,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0019.txt"
+    },
+    {
+      "page_no": 20,
+      "char_count": 1694,
+      "quality": 0.792,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0020.txt"
+    },
+    {
+      "page_no": 21,
+      "char_count": 1354,
+      "quality": 0.762,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0021.txt"
+    },
+    {
+      "page_no": 22,
+      "char_count": 884,
+      "quality": 0.776,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0022.txt"
+    },
+    {
+      "page_no": 23,
+      "char_count": 1110,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0023.txt"
+    },
+    {
+      "page_no": 24,
+      "char_count": 1389,
+      "quality": 0.75,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0024.txt"
+    },
+    {
+      "page_no": 25,
+      "char_count": 1264,
+      "quality": 0.705,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0025.txt"
+    },
+    {
+      "page_no": 26,
+      "char_count": 1000,
+      "quality": 0.72,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0026.txt"
+    },
+    {
+      "page_no": 27,
+      "char_count": 1229,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0027.txt"
+    },
+    {
+      "page_no": 28,
+      "char_count": 745,
+      "quality": 0.76,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0028.txt"
+    },
+    {
+      "page_no": 29,
+      "char_count": 1423,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0029.txt"
+    },
+    {
+      "page_no": 30,
+      "char_count": 1440,
+      "quality": 0.689,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0030.txt"
+    },
+    {
+      "page_no": 31,
+      "char_count": 1053,
+      "quality": 0.763,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0031.txt"
+    },
+    {
+      "page_no": 32,
+      "char_count": 1098,
+      "quality": 0.708,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0032.txt"
+    },
+    {
+      "page_no": 33,
+      "char_count": 1258,
+      "quality": 0.735,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0033.txt"
+    },
+    {
+      "page_no": 34,
+      "char_count": 884,
+      "quality": 0.599,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0034.txt"
+    },
+    {
+      "page_no": 35,
+      "char_count": 1203,
+      "quality": 0.727,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0035.txt"
+    },
+    {
+      "page_no": 36,
+      "char_count": 876,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0036.txt"
+    },
+    {
+      "page_no": 37,
+      "char_count": 562,
+      "quality": 0.737,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0037.txt"
+    },
+    {
+      "page_no": 38,
+      "char_count": 550,
+      "quality": 0.667,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0038.txt"
+    },
+    {
+      "page_no": 39,
+      "char_count": 838,
+      "quality": 0.699,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0039.txt"
+    },
+    {
+      "page_no": 40,
+      "char_count": 1208,
+      "quality": 0.764,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0040.txt"
+    },
+    {
+      "page_no": 41,
+      "char_count": 996,
+      "quality": 0.731,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0041.txt"
+    },
+    {
+      "page_no": 42,
+      "char_count": 1278,
+      "quality": 0.749,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0042.txt"
+    },
+    {
+      "page_no": 43,
+      "char_count": 913,
+      "quality": 0.702,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0043.txt"
+    },
+    {
+      "page_no": 44,
+      "char_count": 1090,
+      "quality": 0.687,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0044.txt"
+    },
+    {
+      "page_no": 45,
+      "char_count": 1372,
+      "quality": 0.714,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0045.txt"
+    },
+    {
+      "page_no": 46,
+      "char_count": 805,
+      "quality": 0.704,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0046.txt"
+    },
+    {
+      "page_no": 47,
+      "char_count": 899,
+      "quality": 0.711,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0047.txt"
+    },
+    {
+      "page_no": 48,
+      "char_count": 1350,
+      "quality": 0.738,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0048.txt"
+    },
+    {
+      "page_no": 49,
+      "char_count": 527,
+      "quality": 0.74,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0049.txt"
+    },
+    {
+      "page_no": 50,
+      "char_count": 692,
+      "quality": 0.75,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0050.txt"
+    },
+    {
+      "page_no": 51,
+      "char_count": 954,
+      "quality": 0.712,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0051.txt"
+    },
+    {
+      "page_no": 52,
+      "char_count": 1341,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0052.txt"
+    },
+    {
+      "page_no": 53,
+      "char_count": 1063,
+      "quality": 0.73,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0053.txt"
+    },
+    {
+      "page_no": 54,
+      "char_count": 859,
+      "quality": 0.697,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0054.txt"
+    },
+    {
+      "page_no": 55,
+      "char_count": 655,
+      "quality": 0.668,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0055.txt"
+    },
+    {
+      "page_no": 56,
+      "char_count": 929,
+      "quality": 0.69,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0056.txt"
+    },
+    {
+      "page_no": 57,
+      "char_count": 702,
+      "quality": 0.689,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0057.txt"
+    },
+    {
+      "page_no": 58,
+      "char_count": 851,
+      "quality": 0.772,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0058.txt"
+    },
+    {
+      "page_no": 59,
+      "char_count": 1385,
+      "quality": 0.729,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0059.txt"
+    },
+    {
+      "page_no": 60,
+      "char_count": 1158,
+      "quality": 0.725,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0060.txt"
+    },
+    {
+      "page_no": 61,
+      "char_count": 872,
+      "quality": 0.689,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0061.txt"
+    },
+    {
+      "page_no": 62,
+      "char_count": 951,
+      "quality": 0.641,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0062.txt"
+    },
+    {
+      "page_no": 63,
+      "char_count": 677,
+      "quality": 0.718,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0063.txt"
+    },
+    {
+      "page_no": 64,
+      "char_count": 769,
+      "quality": 0.609,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0064.txt"
+    },
+    {
+      "page_no": 65,
+      "char_count": 909,
+      "quality": 0.593,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0065.txt"
+    },
+    {
+      "page_no": 66,
+      "char_count": 800,
+      "quality": 0.665,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0066.txt"
+    },
+    {
+      "page_no": 67,
+      "char_count": 1122,
+      "quality": 0.636,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0067.txt"
+    },
+    {
+      "page_no": 68,
+      "char_count": 1517,
+      "quality": 0.779,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0068.txt"
+    },
+    {
+      "page_no": 69,
+      "char_count": 1377,
+      "quality": 0.775,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0069.txt"
+    },
+    {
+      "page_no": 70,
+      "char_count": 939,
+      "quality": 0.695,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0070.txt"
+    },
+    {
+      "page_no": 71,
+      "char_count": 1015,
+      "quality": 0.722,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0071.txt"
+    },
+    {
+      "page_no": 72,
+      "char_count": 1011,
+      "quality": 0.704,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0072.txt"
+    },
+    {
+      "page_no": 73,
+      "char_count": 987,
+      "quality": 0.714,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0073.txt"
+    },
+    {
+      "page_no": 74,
+      "char_count": 597,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0074.txt"
+    },
+    {
+      "page_no": 75,
+      "char_count": 1819,
+      "quality": 0.791,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0075.txt"
+    },
+    {
+      "page_no": 76,
+      "char_count": 1034,
+      "quality": 0.731,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0076.txt"
+    },
+    {
+      "page_no": 77,
+      "char_count": 1343,
+      "quality": 0.75,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0077.txt"
+    },
+    {
+      "page_no": 78,
+      "char_count": 1305,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0078.txt"
+    },
+    {
+      "page_no": 79,
+      "char_count": 1184,
+      "quality": 0.746,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0079.txt"
+    },
+    {
+      "page_no": 80,
+      "char_count": 1350,
+      "quality": 0.706,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0080.txt"
+    },
+    {
+      "page_no": 81,
+      "char_count": 1322,
+      "quality": 0.728,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0081.txt"
+    },
+    {
+      "page_no": 82,
+      "char_count": 866,
+      "quality": 0.701,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0082.txt"
+    },
+    {
+      "page_no": 83,
+      "char_count": 1086,
+      "quality": 0.694,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0083.txt"
+    },
+    {
+      "page_no": 84,
+      "char_count": 1038,
+      "quality": 0.698,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0084.txt"
+    },
+    {
+      "page_no": 85,
+      "char_count": 24,
+      "quality": 0.792,
+      "ocr": true,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0085.txt"
+    },
+    {
+      "page_no": 86,
+      "char_count": 1439,
+      "quality": 0.797,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0086.txt"
+    },
+    {
+      "page_no": 87,
+      "char_count": 1689,
+      "quality": 0.798,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0087.txt"
+    },
+    {
+      "page_no": 88,
+      "char_count": 1386,
+      "quality": 0.79,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0088.txt"
+    },
+    {
+      "page_no": 89,
+      "char_count": 1371,
+      "quality": 0.757,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0089.txt"
+    },
+    {
+      "page_no": 90,
+      "char_count": 1495,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0090.txt"
+    },
+    {
+      "page_no": 91,
+      "char_count": 1472,
+      "quality": 0.767,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0091.txt"
+    },
+    {
+      "page_no": 92,
+      "char_count": 419,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0092.txt"
+    },
+    {
+      "page_no": 93,
+      "char_count": 1504,
+      "quality": 0.783,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0093.txt"
+    },
+    {
+      "page_no": 94,
+      "char_count": 914,
+      "quality": 0.63,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0094.txt"
+    },
+    {
+      "page_no": 95,
+      "char_count": 1147,
+      "quality": 0.684,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0095.txt"
+    },
+    {
+      "page_no": 96,
+      "char_count": 1519,
+      "quality": 0.798,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0096.txt"
+    },
+    {
+      "page_no": 97,
+      "char_count": 703,
+      "quality": 0.744,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0097.txt"
+    },
+    {
+      "page_no": 98,
+      "char_count": 1660,
+      "quality": 0.78,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0098.txt"
+    },
+    {
+      "page_no": 99,
+      "char_count": 793,
+      "quality": 0.74,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0099.txt"
+    },
+    {
+      "page_no": 100,
+      "char_count": 1429,
+      "quality": 0.761,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0100.txt"
+    },
+    {
+      "page_no": 101,
+      "char_count": 1339,
+      "quality": 0.742,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0101.txt"
+    },
+    {
+      "page_no": 102,
+      "char_count": 1092,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0102.txt"
+    },
+    {
+      "page_no": 103,
+      "char_count": 1374,
+      "quality": 0.789,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0103.txt"
+    },
+    {
+      "page_no": 104,
+      "char_count": 1175,
+      "quality": 0.74,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0104.txt"
+    },
+    {
+      "page_no": 105,
+      "char_count": 1148,
+      "quality": 0.743,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0105.txt"
+    },
+    {
+      "page_no": 106,
+      "char_count": 946,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0106.txt"
+    },
+    {
+      "page_no": 107,
+      "char_count": 1291,
+      "quality": 0.795,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0107.txt"
+    },
+    {
+      "page_no": 108,
+      "char_count": 1214,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0108.txt"
+    },
+    {
+      "page_no": 109,
+      "char_count": 1110,
+      "quality": 0.729,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0109.txt"
+    },
+    {
+      "page_no": 110,
+      "char_count": 1428,
+      "quality": 0.783,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0110.txt"
+    },
+    {
+      "page_no": 111,
+      "char_count": 994,
+      "quality": 0.672,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0111.txt"
+    },
+    {
+      "page_no": 112,
+      "char_count": 799,
+      "quality": 0.774,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0112.txt"
+    },
+    {
+      "page_no": 113,
+      "char_count": 1153,
+      "quality": 0.765,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0113.txt"
+    },
+    {
+      "page_no": 114,
+      "char_count": 849,
+      "quality": 0.538,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0114.txt"
+    },
+    {
+      "page_no": 115,
+      "char_count": 1267,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0115.txt"
+    },
+    {
+      "page_no": 116,
+      "char_count": 1234,
+      "quality": 0.772,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0116.txt"
+    },
+    {
+      "page_no": 117,
+      "char_count": 1078,
+      "quality": 0.802,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0117.txt"
+    },
+    {
+      "page_no": 118,
+      "char_count": 1090,
+      "quality": 0.749,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0118.txt"
+    },
+    {
+      "page_no": 119,
+      "char_count": 1228,
+      "quality": 0.695,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0119.txt"
+    },
+    {
+      "page_no": 120,
+      "char_count": 1153,
+      "quality": 0.755,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0120.txt"
+    },
+    {
+      "page_no": 121,
+      "char_count": 1018,
+      "quality": 0.705,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0121.txt"
+    },
+    {
+      "page_no": 122,
+      "char_count": 1043,
+      "quality": 0.779,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0122.txt"
+    },
+    {
+      "page_no": 123,
+      "char_count": 1122,
+      "quality": 0.758,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0123.txt"
+    },
+    {
+      "page_no": 124,
+      "char_count": 1394,
+      "quality": 0.776,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0124.txt"
+    },
+    {
+      "page_no": 125,
+      "char_count": 802,
+      "quality": 0.765,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0125.txt"
+    },
+    {
+      "page_no": 126,
+      "char_count": 958,
+      "quality": 0.75,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0126.txt"
+    },
+    {
+      "page_no": 127,
+      "char_count": 594,
+      "quality": 0.728,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0127.txt"
+    },
+    {
+      "page_no": 128,
+      "char_count": 1167,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0128.txt"
+    },
+    {
+      "page_no": 129,
+      "char_count": 916,
+      "quality": 0.753,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0129.txt"
+    },
+    {
+      "page_no": 130,
+      "char_count": 1359,
+      "quality": 0.769,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0130.txt"
+    },
+    {
+      "page_no": 131,
+      "char_count": 1114,
+      "quality": 0.762,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0131.txt"
+    },
+    {
+      "page_no": 132,
+      "char_count": 1423,
+      "quality": 0.788,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0132.txt"
+    },
+    {
+      "page_no": 133,
+      "char_count": 1374,
+      "quality": 0.773,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0133.txt"
+    },
+    {
+      "page_no": 134,
+      "char_count": 1574,
+      "quality": 0.787,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0134.txt"
+    },
+    {
+      "page_no": 135,
+      "char_count": 1446,
+      "quality": 0.776,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0135.txt"
+    },
+    {
+      "page_no": 136,
+      "char_count": 1390,
+      "quality": 0.792,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0136.txt"
+    },
+    {
+      "page_no": 137,
+      "char_count": 1212,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0137.txt"
+    },
+    {
+      "page_no": 138,
+      "char_count": 1276,
+      "quality": 0.752,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0138.txt"
+    },
+    {
+      "page_no": 139,
+      "char_count": 848,
+      "quality": 0.757,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0139.txt"
+    },
+    {
+      "page_no": 140,
+      "char_count": 1001,
+      "quality": 0.751,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0140.txt"
+    },
+    {
+      "page_no": 141,
+      "char_count": 1127,
+      "quality": 0.744,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0141.txt"
+    },
+    {
+      "page_no": 142,
+      "char_count": 1130,
+      "quality": 0.735,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0142.txt"
+    },
+    {
+      "page_no": 143,
+      "char_count": 1517,
+      "quality": 0.792,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0143.txt"
+    },
+    {
+      "page_no": 144,
+      "char_count": 1543,
+      "quality": 0.775,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0144.txt"
+    },
+    {
+      "page_no": 145,
+      "char_count": 1454,
+      "quality": 0.786,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0145.txt"
+    },
+    {
+      "page_no": 146,
+      "char_count": 1187,
+      "quality": 0.746,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0146.txt"
+    },
+    {
+      "page_no": 147,
+      "char_count": 1613,
+      "quality": 0.739,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0147.txt"
+    },
+    {
+      "page_no": 148,
+      "char_count": 1261,
+      "quality": 0.746,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0148.txt"
+    },
+    {
+      "page_no": 149,
+      "char_count": 1122,
+      "quality": 0.785,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0149.txt"
+    },
+    {
+      "page_no": 150,
+      "char_count": 1125,
+      "quality": 0.778,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0150.txt"
+    },
+    {
+      "page_no": 151,
+      "char_count": 1053,
+      "quality": 0.76,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0151.txt"
+    },
+    {
+      "page_no": 152,
+      "char_count": 929,
+      "quality": 0.74,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0152.txt"
+    },
+    {
+      "page_no": 153,
+      "char_count": 1655,
+      "quality": 0.791,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0153.txt"
+    },
+    {
+      "page_no": 154,
+      "char_count": 1298,
+      "quality": 0.714,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0154.txt"
+    },
+    {
+      "page_no": 155,
+      "char_count": 1553,
+      "quality": 0.768,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0155.txt"
+    },
+    {
+      "page_no": 156,
+      "char_count": 1290,
+      "quality": 0.725,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0156.txt"
+    },
+    {
+      "page_no": 157,
+      "char_count": 1313,
+      "quality": 0.716,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0157.txt"
+    },
+    {
+      "page_no": 158,
+      "char_count": 1331,
+      "quality": 0.673,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0158.txt"
+    },
+    {
+      "page_no": 159,
+      "char_count": 1375,
+      "quality": 0.71,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0159.txt"
+    },
+    {
+      "page_no": 160,
+      "char_count": 1569,
+      "quality": 0.747,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0160.txt"
+    },
+    {
+      "page_no": 161,
+      "char_count": 1552,
+      "quality": 0.753,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0161.txt"
+    },
+    {
+      "page_no": 162,
+      "char_count": 1324,
+      "quality": 0.696,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0162.txt"
+    },
+    {
+      "page_no": 163,
+      "char_count": 941,
+      "quality": 0.686,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0163.txt"
+    },
+    {
+      "page_no": 164,
+      "char_count": 802,
+      "quality": 0.593,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0164.txt"
+    },
+    {
+      "page_no": 165,
+      "char_count": 655,
+      "quality": 0.607,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0165.txt"
+    },
+    {
+      "page_no": 166,
+      "char_count": 1699,
+      "quality": 0.63,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0166.txt"
+    },
+    {
+      "page_no": 167,
+      "char_count": 1038,
+      "quality": 0.698,
+      "ocr": false,
+      "width": 986.4569702148438,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0167.txt"
+    },
+    {
+      "page_no": 168,
+      "char_count": 40,
+      "quality": -0.067,
+      "ocr": true,
+      "width": 493.2279968261719,
+      "height": 691.6539916992188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0168.txt"
+    },
+    {
+      "page_no": 169,
+      "char_count": 661,
+      "quality": 0.778,
+      "ocr": true,
+      "width": 493.2279968261719,
+      "height": 694.4879760742188,
+      "text_path": "data/derived/books/libro-microeconomia-e8b61861/pages/p0169.txt"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "book_id": "libro-microeconomia-e8b61861",
+      "ordinal": 1,
+      "level": 1,
+      "title": "CAPITULO II: LA EMPRESA, PRODUCCIÓN, COSTOS Y MERCADOS",
+      "start_page": 85,
+      "end_page": 169,
+      "parent_id": null,
+      "topics": [
+        "mercado",
+        "empresa",
+        "precio",
+        "producción",
+        "trabajo",
+        "costo",
+        "costos",
+        "oferta",
+        "competencia",
+        "empresas"
+      ],
+      "sections": [
+        {
+          "id": "libro-microeconomia-e8b61861--ch01-0c8e80--s01-4b5638",
+          "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+          "ordinal": 1,
+          "title": "p.123)",
+          "start_page": 129,
+          "end_page": 169
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "id": "libro-microeconomia-e8b61861--tab01-12c6fc",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 22,
+      "caption": "Tabla 1.1. Medición de la utilidad cardinal",
+      "n_rows": 2,
+      "n_cols": 3,
+      "data": [
+        [
+          "Cantidad de fruta Mandarina",
+          "Utilidad total (UT)",
+          "Utilidad marginal (UMg x)"
+        ],
+        [
+          "0 1 2 3 4 5 6",
+          "0 10 16 20 22 22 20",
+          "- 10 6 4 2 0 -2"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab02-4d134b",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 24,
+      "caption": "Tabla 1.2. Canastas de consumo de naranjas y manzanas",
+      "n_rows": 2,
+      "n_cols": 3,
+      "data": [
+        [
+          "Canastas",
+          "Naranjas/mes",
+          "Manzanas/mes"
+        ],
+        [
+          "A B C D",
+          "20 35 25 15",
+          "25 20 25 30"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab03-887309",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 26,
+      "caption": "Tabla 1.3. Combinaciones de jugos y helados",
+      "n_rows": 2,
+      "n_cols": 13,
+      "data": [
+        [
+          null,
+          "COMBINACIONES",
+          null,
+          null,
+          "JUGOS",
+          null,
+          null,
+          "HELADOS",
+          null,
+          null,
+          null,
+          null,
+          null
+        ],
+        [
+          "A B C D",
+          null,
+          null,
+          "4 7 12 20",
+          null,
+          null,
+          "14 10 6 2",
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab04-972a67",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 35,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "consumidor, asociado a la combinación de bienes que decide comprar. También la variación de la renta llevará a que el consumidor modifique sus combinaciones posibles de compra de bienes y servicios. En conclusión, la línea de presupuesto y las posibilidades de compra del consumidor se mueven cuando cambian los determinantes de la demanda como: los precios, la renta disponible, los gustos y preferencias."
+        ],
+        [
+          "sabe lo que puede comprar con los 42 ingresos que dispone y los precios que lo establece el mercado de competencia perfecta o competencia imperfecta. Sin embargo estas condiciones pueden cambiar, es decir los precios cambian con cierta frecuencia y los ingresos o renta disponible también. De hecho al variar los precios puede cambiar el gasto del",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab05-cb7a1d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 37,
+      "caption": "Figura 1.11. Muestra la disminución del consumo",
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "Figura 1.11 Muestra la disminución del consumo jugos por efecto de la subida en el precio del bien (X); así mismo muestra el desplazamiento de la recta de presupuesto hacia la izquierda, disminuyendo el consumo de bienes (X) de 30 a 20 unidades."
+        ],
+        [
+          "𝟏𝟏 𝟎𝟎 Figura 1.10 Muestra e𝑷𝑷l𝒙𝒙 desplaz𝑷𝑷a𝒙𝒙miento de la recta de presupuesto de derecha a izquierda por el lado del bien X, por efecto del incremento en el precio; presentándose una disminución en las compras debido a la disminución de la renta real del consumidor.",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab06-7d7116",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 83,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          "Verdadero. 1.17 Refere Verdadero. Falso. Están caracterizadas por un mapa de curvas de indiferencia. Blanco, M. (20 Falso. Dos curvas de indiferencia no pueden Blanco, cortarse. 79). Falso. Es indiferente a todas ellas. No confundir HILL/IN preferir con elegir. Chaparro, M. ( Falso. La preferencia no depende de los microec precios. microec 1.16.9 Marque la respuesta correcta http://fc es/docs 1 A 6 A cinve. (lunes 2 D 7 A Investig 3 A 8 B Centro 4 D 9 B http://w 5 B 10 B 2finaldr Econlink. (lune Obtenid http://w Enciclopedia fi",
+          null
+        ],
+        [
+          null,
+          "20 o, IN . ( ec ec /fc cs es tig ro /w ldr ne nid /w fi"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab07-7d7116",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 83,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          "n1c.i1a7s Referencias",
+          null
+        ],
+        [
+          null,
+          "bibliográficasb"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab08-be461a",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 84,
+      "caption": null,
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "Salas, M. (lunes de enero de 2012). slidehare. Obtenido de slideshare: http://es.slideshare.net/salasvelasco/microeco nomia-capitulo-1 Vásquez, F. (2004). Microeconomía. En F. Vásquez, Microeconomía (pág. 23). Chimbote: ULADECH."
+        ],
+        [
+          "de Competencia monopolística: http://www.enciclopediafinanciera.com/mercad os-financieros/estructura/competencia- monopolistica.htm Kotler, P. (viernes de agosto de 2001). Dirección de mercadotécnia. Obtenido de Dirección de mercadotécnia: http://es.slideshare.net/CesauriOz/kotler- 27131769 La gran Enciclopedia de Economía. (lunes de diciembre de 2008). Exonomía 48.com. Obtenido de Exonomía 48.com: http://www.economia48.com/spa/d/empresa/e mpresa.htm Parkin, M. (2010). Macroeconomía. En M. Parkin, Macroeconomía (pág. 56). México D.F.: Pearson Educación de México. S.A. de C.V. República, L. (Lunes de Marzo de 2009). Mercados oligopólicos y precios altos. Obtenido de Mercados oligopólicos y precios altos: http://www.larepublica.pe/columnistas/cristal- de-mira/mercados-oligopolicos-y-precios- altos-02-03-2009",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab09-812ed4",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 97,
+      "caption": "Tabla 2.1. Producción del bien (X)",
+      "n_rows": 5,
+      "n_cols": 5,
+      "data": [
+        [
+          "K L",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "50",
+          "65",
+          "73"
+        ],
+        [
+          "2",
+          "0",
+          "80",
+          "100",
+          "228"
+        ],
+        [
+          "3",
+          "0",
+          "105",
+          "130",
+          "150"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab10-9a79be",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 99,
+      "caption": "Tabla 2.2. Producción del bien (X) en el corto plazo",
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "mano de obra o el factor trabajo. manteniéndose fijo el factor capital (K). La tabla (2.2) explica los niveles de productividad en el corto plazo, teniendo en cuanta la variación de la mano de obra o el factor trabajo."
+        ],
+        [
+          "los dos enfoques. 2.7.4 La producción en el corto plazo. Es un enfoque económico que permite explicar la producción de bienes teniendo en cuenta la utilización de factores fijos y variables. Este análisis permite medir la productividad del factor variable (L). Para el análisis suponemos que la empresa utiliza dos factores de producción, el factor capital (K) que permanece fijo y el factor trabajo (L) que es variable. La función de producción a corto plazo se expresa de la siguiente manera: X = f (L) La producción de bienes depende del factor trabajo,",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab11-9a79be",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 99,
+      "caption": "Tabla 2.2. Producción del bien (X) en el corto plazo",
+      "n_rows": 3,
+      "n_cols": 5,
+      "data": [
+        [
+          "K L",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "60",
+          "65",
+          "73"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab12-9a79be",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 99,
+      "caption": "Tabla 2.2. Producción del bien (X) en el corto plazo",
+      "n_rows": 3,
+      "n_cols": 5,
+      "data": [
+        [
+          "K L",
+          "0",
+          "1",
+          "2",
+          "3"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "1",
+          "0",
+          "60",
+          "65",
+          "73"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab13-310b86",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 100,
+      "caption": null,
+      "n_rows": 4,
+      "n_cols": 5,
+      "data": [
+        [
+          "2",
+          "0",
+          "90",
+          "100",
+          "228"
+        ],
+        [
+          "3",
+          "0",
+          "115",
+          "130",
+          "150"
+        ],
+        [
+          "2",
+          "0",
+          "90",
+          "100",
+          "228"
+        ],
+        [
+          "3",
+          "0",
+          "115",
+          "130",
+          "150"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab14-c8306a",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 102,
+      "caption": "Tabla 2.4. Rendimientos marginales del trabajo",
+      "n_rows": 8,
+      "n_cols": 5,
+      "data": [
+        [
+          "K",
+          "L",
+          "(",
+          null,
+          null
+        ],
+        [
+          "1",
+          "1",
+          "2 , 5 P",
+          "2 ,5 P",
+          "2 ,5 P"
+        ],
+        [
+          "1",
+          "2",
+          "11",
+          "5,5",
+          "8,5"
+        ],
+        [
+          "1",
+          "3",
+          "21",
+          "7",
+          "10"
+        ],
+        [
+          "1",
+          "4",
+          "28",
+          "7",
+          "7"
+        ],
+        [
+          "1",
+          "5",
+          "30",
+          "6",
+          "2"
+        ],
+        [
+          "1",
+          "6",
+          "30",
+          "5",
+          "0"
+        ],
+        [
+          "1",
+          "7",
+          "28",
+          "4",
+          "-2"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab15-7224f9",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 106,
+      "caption": "Figura 2.7. Muestra la evolución de la producción de la",
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "2.8 Costos Al costo se define como el sacrificio material o no para lograr algo, que también puede ser material o no. Desde el punto de vista de las empresas, los costos pueden ser, industriales, comerciales, etc. 2.8.1 Tipos de costos. Desde el enfoque del análisis microeconómico se presentan los siguientes tipos de costos: a) Costos explícitos: se refiere a todos los costos desembolsados y registrados contablemente, ejemplo: la compra de una impresora en la empresa, etc. b) Costos implícitos: son los costos que forman parte del negocio, pero sin embargo no son registrados"
+        ],
+        [
+          "decreciente. Producción Rendimientos crecientes Rendimientos constantes Rendimientos decrecientes L Figura 2.7 Muestra la evolución de la producción de la empresa con rendimientos a escala crecientes, constantes, decrecientes. Para el análisis se parte del enfoque de la producción de largo plazo, en donde los factores productivos se incrementan proporcionalmente.",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab16-ecb793",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 114,
+      "caption": "Tabla 2.8. Cálculo del costo, en el corto plazo.",
+      "n_rows": 12,
+      "n_cols": 10,
+      "data": [
+        [
+          "K",
+          "L",
+          "PT",
+          "CF",
+          "CV",
+          "CT",
+          "CMeF",
+          "CMeV",
+          "CMeT",
+          "CMg"
+        ],
+        [
+          "1",
+          "1",
+          "0",
+          null,
+          "0",
+          "25",
+          "….",
+          "….",
+          "….",
+          "…."
+        ],
+        [
+          "1",
+          "2",
+          "1",
+          "25",
+          "10",
+          "35",
+          "25.00",
+          "10.00",
+          "35.00",
+          "10.00"
+        ],
+        [
+          "1",
+          "3",
+          "2",
+          "25",
+          "16",
+          "41",
+          "12.5",
+          "8.00",
+          "20.5",
+          "6.00"
+        ],
+        [
+          "1",
+          "4",
+          "3",
+          "25",
+          "20",
+          "45",
+          "8.33",
+          "6.67",
+          "15.00",
+          "4.00"
+        ],
+        [
+          "1",
+          "5",
+          "4",
+          "25",
+          "22",
+          "47",
+          "6.25",
+          "5.50",
+          "11.75",
+          "2.00"
+        ],
+        [
+          "1",
+          "6",
+          "5",
+          "25",
+          "24",
+          "49",
+          "5.00",
+          "4.80",
+          "9.80",
+          "2.00"
+        ],
+        [
+          "1",
+          "7",
+          "6",
+          "25",
+          "27",
+          "52",
+          "4.17",
+          "4.50",
+          "8.67",
+          "3.00"
+        ],
+        [
+          "1",
+          "8",
+          "7",
+          "25",
+          "32",
+          "57",
+          "3.57",
+          "4.57",
+          "8.14",
+          "5.00"
+        ],
+        [
+          "1",
+          "9",
+          "8",
+          "25",
+          "40",
+          "65",
+          "3.13",
+          "5.00",
+          "8.13",
+          "8.00"
+        ],
+        [
+          "1",
+          "10",
+          "9",
+          "25",
+          "54",
+          "79",
+          "2.78",
+          "6.00",
+          "8.78",
+          "14.00"
+        ],
+        [
+          "1",
+          "11",
+          "10",
+          "25",
+          "75",
+          "100",
+          "2.50",
+          "7.50",
+          "10.00",
+          "21.00"
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab17-91dfde",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 132,
+      "caption": "Figura 2.16. Muestra que al precio de ( Px1) la empresa decide",
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "2.10.7 Equilibrio de la empresa con ganancia extraordinaria en el largo plazo. Siempre dentro de un enfoque de comportamiento racional, el empresario elige el sector económico y establece el nivel de producción que maximice la ganancia. De manera que si las ganancias son negativas en un sector, significa que las empresas están percibiendo menos ingresos de lo que estarían percibiendo en otra alternativa de inversión. Por lo tanto deciden trasladarse a otro sector que genere mejores expectativas. De otro lado, una ganancia extraordinaria significa que las empresas en ese sector están obteniendo ingresos superiores a los que estarían obteniendo en otras alternativas de inversión. Un mercado de competencia perfecta que opera en el largo plazo, se mantiene en equilibrio cuando no se presentan expectativas motivadoras que orienten la entrada o salida de empresas a"
+        ],
+        [
+          "Figura 2.16 Muestra que al precio de ) la empresa decide X1 X2 X3 producir ( en el punto (A) dan d o 1como resultado una ( P x ganancia ne g1a tiva, dado que el precio es inferior al CMeT. X ) Cuando la empresa decide producir y vender en el punto (B) su ganancia económica es normal dado que el precio de mercado es igual al CMeT. Cuando el precio de mercado es de ( ) la empresa decide producir una máxima cantidad de ubic n a d3ose P x en el punto (C). En este punto la empresa gen er3a ganancias X extraordinarias dado que el precio de mercado está por encima del CMeT.",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--tab18-3fcfb9",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 146,
+      "caption": "Tabla 2.7. Perú 2006: Índice de concentración de algunos",
+      "n_rows": 2,
+      "n_cols": 2,
+      "data": [
+        [
+          null,
+          "precios que más les convienen. Uno de los métodos más conocidos es el Índice de Hirchsman-Herfindahl (IHH), muy usado por las autoridades de regulación de la competencia en EE. UU. Y la Unión Europea y cuyo rango va de 0 a 1. Si el IHH es 0, el mercado no es concentrado. Si pasa de 0.18, es un mercado concentrado. Si el IHH es de 0.40, 0.50 o más, entonces está muy concentrado. (República, 2009) Tabla 2.7 Perú 2006: Índice de concentración de algunos mercados Fuente: http://www.connuestroperu.com En el Perú, la consultora Maximixe calculó"
+        ],
+        [
+          "en estas circunstancias estas empresas prefieren mantener constantes los precios y orientar sus esfuerzos a otras estrategias de mercado, como publicidad, atención personalizada al cliente, mejorar la calidad de los productos, con el objeto de mantenerse o crecer en el mercado. 2.13.3 Mercados oligopólicos en el Perú. En el Perú se desarrollan varios mercados oligopólicos, tales como: - Mercado de bebidas rehidratantes. - Mercado de telecomunicaciones. - Mercado de cervezas. - Mercado de detergentes. - Mercado de productos fármacos, etc. Cómo se puede saber si un mercado está dominado por pocas empresas que, por ello, pueden fijar los",
+          null
+        ]
+      ],
+      "image_path": null,
+      "source": "pdfplumber"
+    }
+  ],
+  "figures": [
+    {
+      "id": "libro-microeconomia-e8b61861--fig01-da4b92",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 2,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0002_36effd9d2c.png",
+      "width": 343,
+      "height": 496,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig02-0716d9",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 17,
+      "caption": "Figura 1.1. Muestra el diagrama simple del flujo circular de",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0017_521046d3f5.jpeg",
+      "width": 420,
+      "height": 346,
+      "kind": "diagram"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig03-d435a6",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 23,
+      "caption": "Figura 1.2. Explica la utilidad total y la utilidad marginal a",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0023_033b410e1a.jpeg",
+      "width": 384,
+      "height": 406,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig04-f1f836",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 34,
+      "caption": "Figura 1.7. Muestra la recta de presupuesto representado",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0034_8323646483.png",
+      "width": 321,
+      "height": 266,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig05-fc074d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 36,
+      "caption": "Figura 1.8. Muestra las variaciones en el conjunto",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0036_26d194c3c8.png",
+      "width": 329,
+      "height": 279,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig06-fc074d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 36,
+      "caption": "Figura 1.9. Muestra un desplazamiento de la recta de",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0036_70f681fded.png",
+      "width": 331,
+      "height": 289,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig07-cb7a1d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 37,
+      "caption": "Figura 1.10. Muestra el desplazamiento de la",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0037_8d3bfe7dd2.png",
+      "width": 363,
+      "height": 297,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig08-cb7a1d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 37,
+      "caption": "Figura 1.11. Muestra la disminución del consumo",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0037_4e9f698a8b.png",
+      "width": 362,
+      "height": 259,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig09-2e01e1",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 49,
+      "caption": "Figura 1.22. Muestra el comportamiento de compra",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0049_b33a9ec0aa.png",
+      "width": 304,
+      "height": 424,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig10-2e01e1",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 49,
+      "caption": "Figura 1.22. Muestra el comportamiento de compra",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0049_7a098ed294.png",
+      "width": 341,
+      "height": 245,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig11-e1822d",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 50,
+      "caption": "Figura 1.24. Muestra la curva de demanda individual (𝑑𝑑𝑥𝑥) y",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0050_f18a0d55c2.jpeg",
+      "width": 385,
+      "height": 294,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig12-80e28a",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 54,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0054_28f48f8150.jpeg",
+      "width": 318,
+      "height": 381,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig13-8effee",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 55,
+      "caption": "Figura 1.27. Muestra los cambios en la demanda del bien",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0055_4c4e097ff9.jpeg",
+      "width": 368,
+      "height": 432,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig14-54ceb9",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 56,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0056_888081ff04.jpeg",
+      "width": 304,
+      "height": 342,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig15-9109c8",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 57,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0057_96bf174224.jpeg",
+      "width": 313,
+      "height": 354,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig16-667be5",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 58,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0058_08b99cac98.jpeg",
+      "width": 268,
+      "height": 345,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig17-a17554",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": null,
+      "page_no": 63,
+      "caption": "Figura 1.31. Muestra las cantidades demandadas del bien,",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0063_21a2020265.jpeg",
+      "width": 384,
+      "height": 400,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig18-8ee51c",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 92,
+      "caption": "Figura 2.1. Muestra la curva de oferta y las ofertas",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0092_207a93effa.png",
+      "width": 357,
+      "height": 420,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig19-8ee51c",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 92,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0092_bdf967d58b.png",
+      "width": 343,
+      "height": 311,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig20-9a79be",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 99,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0099_1d237c76f6.png",
+      "width": 312,
+      "height": 197,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig21-310b86",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 100,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0100_4083371777.png",
+      "width": 387,
+      "height": 135,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig22-e114c4",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 105,
+      "caption": "Figura 2.6. Muestra la relación existen te entre el Producto",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0105_214d4d544c.png",
+      "width": 371,
+      "height": 534,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig23-ecb793",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 114,
+      "caption": "Figura 2.9. Muestra la distribución de los costos medio total",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0114_1d82f77360.jpeg",
+      "width": 358,
+      "height": 437,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig24-8bd795",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 121,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0121_6d3eb70c2f.jpeg",
+      "width": 268,
+      "height": 202,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig25-0ca927",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 125,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0125_6b1e7a0f0e.png",
+      "width": 236,
+      "height": 207,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig26-b4182b",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 128,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0128_a466eb8b71.jpeg",
+      "width": 229,
+      "height": 178,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig27-8b7471",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 129,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0129_1e7cb519b8.jpeg",
+      "width": 321,
+      "height": 340,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig28-91dfde",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 132,
+      "caption": "Figura 2.16. Muestra que al precio de ( Px1) la empresa decide",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0132_5926eaec2a.jpeg",
+      "width": 399,
+      "height": 352,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig29-d30f79",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 133,
+      "caption": "Figura 2.17. Muestra una empresa en un mercado de",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0133_2fab8bf20e.jpeg",
+      "width": 383,
+      "height": 182,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig30-95e815",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 134,
+      "caption": "Figura 2.18. Muestra el comportamiento de una empresa",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0134_389484acc3.jpeg",
+      "width": 381,
+      "height": 178,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig31-40f7c0",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 135,
+      "caption": "Figura 2.19. Muestra los cambios en el equilibrio de",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0135_1fad440604.jpeg",
+      "width": 382,
+      "height": 166,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig32-e1a864",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 137,
+      "caption": "Figura 2.20. Muestra la curva de demanda a la que se",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0137_e8da8b60fa.jpeg",
+      "width": 412,
+      "height": 203,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig33-fa7557",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 139,
+      "caption": "Figura 2.22. Se observa que los ingresos dependen de la",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0139_bf4a761e6b.png",
+      "width": 323,
+      "height": 501,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig34-c28aca",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 140,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0140_a4cc16a496.jpeg",
+      "width": 396,
+      "height": 281,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig35-f47aea",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 143,
+      "caption": "Figura 2.24. Muestra las empresas que operan en un",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0143_5e9c00a4f3.jpeg",
+      "width": 409,
+      "height": 238,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig36-f47aea",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 143,
+      "caption": "Figura 2.24. Muestra las empresas que operan en un",
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0143_47f07e387a.jpeg",
+      "width": 385,
+      "height": 162,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig37-3fcfb9",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 146,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0146_9649428e4f.jpeg",
+      "width": 439,
+      "height": 164,
+      "kind": "figure"
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--fig38-f76b2e",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "page_no": 168,
+      "caption": null,
+      "image_path": "data/derived/books/libro-microeconomia-e8b61861/figures/p0168_ef64b8a9d0.png",
+      "width": 262,
+      "height": 187,
+      "kind": "figure"
+    }
+  ],
+  "bibliography": [],
+  "topics": [
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t01-a822bd",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "mercado",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t02-9403f4",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "empresa",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t03-363da8",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "precio",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t04-637468",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "producción",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t05-09d2e3",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "trabajo",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t06-85d2df",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "costo",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t07-9929ad",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "costos",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t08-69f939",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "oferta",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t09-1f4861",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "competencia",
+      "weight": 1.0
+    },
+    {
+      "id": "libro-microeconomia-e8b61861--ch01-0c8e80--t10-e95f0a",
+      "book_id": "libro-microeconomia-e8b61861",
+      "chapter_id": "libro-microeconomia-e8b61861--ch01-0c8e80",
+      "name": "empresas",
+      "weight": 1.0
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+Capítulo 12 Pasivos
+Registro de cuentas por pagar a proveedores
+En la mayor parte de las compañías se emite una orden de compra cada vez que se compran mercancías.
+Existen distintos modelos de órdenes de compra, pero en general contienen la misma información que
+la que se presenta en la fi gura 12.7.
+Pasteles y Chocolates, S. A.
+Simón Bolívar 1010
+México, D. F.
+Orden núm. 107
+Fecha 8 de marzo de 2014
+A Confi tes y Coberturas, S. A.
+Embarcar vía aérea
+Centenario 1979, Col. República,
+Condiciones 2/10, n/30
+Veracruz, Ver.
+Favor de recibir nuestro pedido por:
+Cantidad
+Detalle
+Precio
+Total
+20 kilos
+Cobertura de chocolate
+$200
+$4 000
+15 bolsas
+Nuez de Castilla
+1 500
+Total
+$5 500
+Autorizado por: Lic. Felipe Torres
+Figura 12.7 Orden de compra.
+Después de que la empresa Confi tes y Coberturas, S. A., recibe la orden de compra, se embarca
+la mercancía y se envía una factura al comprador, en este caso Pasteles y Chocolates, S. A. Algunas
+compañías preparan un informe de recepción cuando llega la mercancía. Este informe muestra el tipo
+de mercancía recibida, la cantidad y si se recibió en buenas condiciones. Antes de efectuar el pago se
+compara la factura con un informe de recepción, como el que se presenta en la fi gura 12.8, para confi rmar el recibo de los materiales. Para obtener la información necesaria, con el fi n de anotar las compras
+en los registros contables, se utilizan la factura y el informe de recepción.
+Pasteles y Chocolates, S. A.
+Simón Bolívar 1010
+México, D. F.
+Recibido por:
+Confi tes y Coberturas, S. A.
+Centenario 1979, Col. República,
+Veracruz, Ver.
+Fecha: 13 de marzo de 2014
+Orden de compra: 107
+Factura de proveedor núm.: 1035
+Recibido vía: Aerolíneas Azteca
+Condiciones: 2/10, n/30
+Cantidad
+Detalle
+Condiciones
+20 kilos
+Cobertura de chocolate
+Excelente
+15 bolsas
+Nuez de Castilla
+Buen estado
+Total
+Figura 12.8 Informe de recepción.
+Siempre que se devuelve mercancía se hace un cargo a proveedores y se acredita la cuenta devoluciones y bonifi caciones sobre compras en el sistema de registro periódico . Por ejemplo, el 1 de abril
+la empresa Colchones El Descanso, S. A., compró a la empresa Bases y Resortes, S. A., mercancía por
+$60 000, bajo condiciones de 2/10, n/30, mientras que el 8 de febrero, dicha empresa devolvió mercancías y se le abonaron $5 000 a cuenta. En seguida se muestran los asientos de diario:
+Fecha
+Detalle
+Debe
+Haber
+Abril 1
+Compras
+$60 000
+Proveedores
+$60 000
+Para registrar la compra de mercancía en condiciones 2/10, n/30.

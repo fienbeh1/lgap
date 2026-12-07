@@ -1,0 +1,45 @@
+Uso de las funciones estadísticas en Excel
+En ambas relaciones, el coeficiente de curtosis se interpreta de la manera siguiente:
+Si CC 5 3, entonces los datos (de la curva) se distribuyen de manera simétrica en forma de una
+curva de distribución normal estandarizada, como la que se muestra en la figura 2.18. El número 3 se establece de manera teórica en estudios de estadística matemática.
+Si CC . 3, entonces los datos (de la curva) presentan un pico mayor que los de la curva de
+distribución normal estandarizada (figura 2.23), (curva leptocúrtica).
+Si CC , 3, entonces los datos (de la curva) se presentan más aplanados que los de la curva
+distribución normal (figura 2.24), (curva platocúrtica).
+En la figura 2.25 se muestra una comparación de las tres curvas: simétrica, sesgo positivo y
+sesgo negativo.
+Sesgo positivo
+Simétrica
+Sesgo negativo
+x
+x
+Media
+Mediana
+Moda
+x
+Media
+Mediana
+Moda
+Media
+Mediana
+Moda
+F
+Figura 2.25
+Cálculo del coeficiente de curtosis para datos no agrupados en Excel
+La función para este cálculo en Excel es:
+5CURTOSIS(rango de datos)
+El conjunto de datos es: 3, 4, 5, 2, 3, 4, 5, 6, 4, 7. El coeficiente de curtosis se calcula con la función:
+EJEMPLO 47
+5CURTOSIS(3,4,5,2,3,4,5,6,4,7)
+o bien, si los datos ocupan las celdas C4 a C13:
+5CURTOSIS(C4:C13)
+En ambos casos, el resultado es CC 5 20.1518; con ello se muestra que los datos forman una
+curva platocúrtica.
+Uso de las funciones estadísticas en Excel
+El cálculo de las medidas de estadística descriptiva en Excel es muy sencillo, ya que basta con
+capturar los datos de la variable (o variables) que habrán de analizarse, y utilizar las funciones
+estadísticas adecuadas que permitan calcular las medidas de tendencia central y de posición (media, mediana, moda, cuartil, percentil), las medidas de dispersión (amplitud, desviación absoluta
+promedio, varianza, desviación estándar y coeficiente de variación); el coeficiente de sesgo; y el
+coeficiente de curtosis.
+En la figura 2.26 se muestran las estaturas de 20 alumnos del grupo SC17B del Módulo de Historia y Sociedad de División de Ciencias Sociales y Humanidades UNAM-Xochimilco. Estos datos
+EJEMPLO 48

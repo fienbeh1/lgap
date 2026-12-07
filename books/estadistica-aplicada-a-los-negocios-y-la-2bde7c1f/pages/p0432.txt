@@ -1,0 +1,44 @@
+Comandos de software
+c) Con un nivel de significancia de 0.05, ¿puede concluir que hay una diferencia entre los precios
+de venta medios de las casas en Township 1 y Township 2?
+d) Determine el precio de venta mediano de las casas. Divida las casas en dos grupos: las que se
+vendieron en una cantidad mayor (o igual) al precio mediano y las que se vendieron en una cantidad menor que el precio mediano. Utilice el nivel de significancia de 0.05.
+e) Redacte un reporte en el cual resuma sus hallazgos en los incisos a), b), c) y d). Dirija el reporte a todos los corredores de bienes raíces que venden propiedades en Goodyear.
+62. Consulte los datos de Baseball 2009, en los cuales se proporciona información sobre los 30 equipos de la Liga Mayor de Béisbol de la temporada 2009.
+a) Con un nivel de significancia de 0.05, ¿puede concluir que hay una diferencia en el salario
+medio de los equipos en la Liga Americana en comparación con los de la Nacional?
+b) Con un nivel de significancia de 0.05, ¿concluye que hay una diferencia entre las asistencias
+medias como local de los equipos en la Liga Americana en comparación con los equipos de la
+Nacional?
+c) Calcule la media y la desviación estándar del número de juegos que ganaron los 10 equipos de
+salarios más altos. Haga lo mismo con los 10 equipos de salarios más bajos. Con un nivel
+de significancia de 0.05, ¿hay una diferencia entre los números medios de juegos ganados de
+ambos grupos?
+63. Consulte los datos de los autobuses escolares del Distrito Escolar Buena. ¿Existe alguna diferencia entre los costos medios de mantenimiento de los que utilizan diesel versus los que utilizan
+gasolina? Aplique un nivel de significancia de 0.05.
+Comandos de software
+1. Los comandos de Minitab para la prueba de proporciones
+de dos muestras en la página 381 son:
+a)
+En la barra de herramientas, seleccione Stat, Basic Statistics y después 2 Proportions.
+b)
+En el cuadro de diálogo siguiente seleccione Summarized data, en la fila denominada First escriba 100 para
+Trials y 19 para Events. En la fila denominada Second
+ponga 200 para Trials y 62 para Events. Haga clic en
+Options y seleccione Use pooled estimate of p test, y
+haga clic dos veces en OK.
+2. Los comandos en Excel para la prueba t de dos muestras en
+la página 386 son:
+a)
+Escriba los datos en las columnas A y B (o cualesquiera
+otras columnas) en la hoja de cálculo. Utilice la primera fila de cada columna para escribir el nombre de la variable.
+b)
+En la barra de menú seleccione Data. Seleccione Data
+Analysis en el extremo derecho. Seleccione t-Test: Two
+Sample Assuming Equal Variances, después haga clic
+en OK.
+c)
+En el cuadro de diálogo indique que el rango de la Variable 1 es de A1 a A6, y de la Variable 2, de B1 a B7; la
+Hypothesized Mean Difference es 0, haga clic en
+Labels, Alpha es 0.05, y el Output Range es D1. Haga
+clic en OK.

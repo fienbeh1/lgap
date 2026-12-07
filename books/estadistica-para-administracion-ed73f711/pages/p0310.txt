@@ -1,0 +1,58 @@
+Capítulo 7 Estadística inferencial
+Retome el ejemplo 9 y determine el tamaño de muestra que debe tomar la gerencia de la empresa
+si se quiere un intervalo de confianza de 95% para el gasto en transporte y un error no mayor que
+$1.25.
+EJEMPLO 11
+Recuerde que se desconoce la desviación estándar poblacional (s) y que la empresa cuenta con
+250 trabajadores.
+Datos
+N 5 250
+S 5 $3.75 (como se desconoce s se utilizará S de la muestra que tomó inicialmente la gerencia).
+n 5 es desconocida y no se pueden calcular los grados de libertad.
+(1 2 ~) 5 95%
+Z 5 1.96
+E 5 $1.25
+Solución
+n
+Z
+s
+(
+) ( )
+(
+)
+(1.96) (3.75)
+(3.842)(14.0625)
+1.5625
+54.028
+1.5625
+E
+(1.25)
+n 5 34.578 trabajadores
+Al considerar el tamaño de la población, el tamaño de la muestra queda expresado de la siguiente
+manera:
+n
+n N
+n
+N
+En este caso, n 5 34.57, y se sustituye este valor en la expresión anterior:
+2 5
+34.58(250)
+34.58
+283.58
+30.48
+n
+La empresa debe tomar una muestra de 30 trabajadores para obtener un intervalo de confianza de
+95% y un error no mayor que $1.25 en su estimación.
+Observe que en este último ejemplo se usó el valor de Z y no el valor de la distribución t, como
+se había utilizado para los 16 trabajadores de la muestra original del estudio. La razón de esto
+último es que se desconocen los (n 2 1) grados de libertad requeridos para usar la distribución t y
+que se supone que n sea mayor o igual a 30, por lo que es conveniente usar la distribución normal.
+Estimación de intervalos de confianza mediante
+la diferencia entre dos medias
+En algunas ocasiones el analista enfrenta el hecho de que cuenta con dos muestras de tamaño
+pequeño (n1 y n2 , 30) para un mismo problema y quiere compararlas mediante una diferencia
+entre ellas. Esto le permite establecer un intervalo de confianza de dicha diferencia para poder
+obtener una primera conclusión acerca de dichas muestras.
+La estimación de intervalos de confianza mediante la diferencia entre dos medias se fundamenta en los supuestos siguientes:
+Las muestras se seleccionan aleatoriamente y de manera independiente cada una.
+Las muestras seleccionadas presentan una distribución normal o casi normal.

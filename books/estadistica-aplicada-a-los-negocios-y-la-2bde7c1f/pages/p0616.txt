@@ -1,0 +1,63 @@
+15.8 Índices para propósitos especiales
+Precio
+Automóviles
+Movimientos
+Año
+del algodón
+vendidos
+de dinero
+$0.20
+1 000
+0.25
+1 200
+0.50
+a)
+Elabore el índice de 2004 y 2009.
+b)
+Interprete el índice de 2004 y 2009.
+Ejercicios
+11. El índice de los principales indicadores económicos, compilado y publicado por el U.S. National
+Bureau of Economic Research, se compone de 12 series de tiempo, como las horas laborales promedio de producción en manufactura, los nuevos pedidos a los fabricantes y la oferta de dinero.
+Este índice y otros similares se diseñan para fluctuar hacia arriba o hacia abajo antes de que la
+economía cambie de igual forma. Con esta herramienta, un economista tiene evidencia estadística para predecir tendencias.
+Usted desea elaborar el indicador principal de Erie County, en el norte de Nueva York. El índice tendrá como base datos de 2000. Debido al tiempo y al trabajo implicado, decide emplear sólo
+cuatro series de tiempo. Como experimento, seleccione estas cuatro series: desempleo en el condado, el índice compuesto de precios accionarios del condado, el Índice de Precios del Condado
+y las ventas al menudeo. Las siguientes son las cifras de 2000 y 2009.
+Tasa de desempleo
+5.3
+6.8
+Acciones compuestas del condado
+265.88
+362.26
+Índice de Precios del Condado (1982  100)
+109.6
+125.0
+Ventas al menudeo (millones de dólares)
+529 917.0
+622 864.0
+Las ponderaciones que asigna son: tasa de desempleo 20%, precios accionarios 40%, Índice de
+Precios del Condado 25% y ventas al menudeo 15%.
+a) Con 2000 como periodo base, elabore un indicador económico principal para 2009.
+b) Interprete su índice principal.
+12. Usted es empleado en la oficina estatal de desarrollo económico. Se necesita un índice económico principal para revisar la actividad económica pasada y para predecir las tendencias económicas
+que afectarán al estado. Usted decide que se deben incluir varios factores claves: número de
+negocios nuevos iniciados durante el año, número de negocios fallidos, recibos de impuesto al
+ingreso en el estado, inscripciones en universidades y los recibos de los impuestos sobre las ventas en el estado. Éstos son los datos de 2000 y 2009.
+Negocios nuevos
+1 088
+1 162
+Negocios fallidos
+Recibos de impuestos al ingreso
+en el estado (en millones de dólares)
+191.7
+162.6
+Inscripciones en las universidades
+242 119
+290 841
+Impuesto sobre las ventas
+en el estado (en millones de dólares)
+41.6
+39.9
+a) Establezca las ponderaciones que se van a aplicar a cada elemento del índice principal.
+b) Calcule el indicador económico principal de 2009.
+c) Interprete los índices.

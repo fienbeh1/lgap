@@ -1,0 +1,12 @@
+1.8 Aplicaciones de la computadora
+de software de estadística, como Minitab, se encuentran disponibles en la mayoría de los laboratorios de computadoras. El paquete Microsoft Excel viene incluido en muchas computadoras domésticas. En el texto se emplea tanto Excel como Minitab para las aplicaciones.
+También se utiliza un complemento de Excel llamado MegaStat, que proporciona a Excel la
+capacidad para generar informes estadísticos adicionales.
+El siguiente ejemplo muestra la aplicación de las computadoras en el análisis estadístico.
+En los capítulos 2, 3 y 4 aparecen los métodos para resumir y describir datos. Un ejemplo que
+se utiliza en dichos capítulos se refiere al precio, expresado en miles de dólares, de 180 vehículos vendidos el mes pasado por el Applewood Auto Group. La siguiente presentación de
+Excel revela, entre otras cosas, que: 1) se vendieron 180 vehículos el mes pasado; 2) la ganancia media (promedio) por vehículo fue de $1 843.17; 3) las ganancias iban desde un mínimo
+de $294 hasta un máximo de $3 292.
+La siguiente captura de pantalla se toma del sistema Minitab; contiene mucha de la misma
+información.
+Si hubiera empleado una calculadora para llegar a estas medidas y otras que se necesitan para analizar plenamente los precios de venta, se hubieran requerido horas de cálculos.

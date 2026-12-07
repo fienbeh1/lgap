@@ -1,0 +1,43 @@
+NMX-CC-9001-IMNC-2015
+ISO 9001:2015
+A.5 Aplicabilidad
+Esta norma mexicana no hace una referencia a las “exclusiones” en relación con la aplicabilidad de sus requisitos
+para el sistema de gestión de la calidad de la organización. Sin embargo, una organización puede revisar la
+aplicabilidad de los requisitos debido al tamaño o la complejidad de la organización, el modelo de gestión que
+adopte, el rango de las actividades de la organización y la naturaleza de los riesgos y oportunidades que
+encuentre.
+Los requisitos para la aplicabilidad se tratan en el apartado 4.3, que define las condiciones bajo las que una
+organización puede decidir que un requisito no se puede aplicar a ninguno de los procesos dentro del alcance de
+su sistema de gestión de la calidad. La organización sólo puede decidir que un requisito no es aplicable si su
+decisión no tuviera como resultado el fracaso a la hora de alcanzar la conformidad de los productos y servicios.
+A.6 Información documentada
+Como parte de la alineación con otras normas de sistemas de gestión, se ha adoptado un capítulo común sobre
+“información documentada” sin ningún cambio o adición significativa (ver 7.5). Cuando sea apropiado, el texto de
+esta norma mexicana se ha alineado con sus requisitos. Consecuentemente, “información documentada” se
+utiliza para todos los requisitos de documentos.
+Donde la NMX-CC-9001-IMNC-2008 utilizaba una terminología específica como “documento” o “procedimientos
+documentados”, “manual de la calidad” o “plan de la calidad”, la presente edición de esta norma mexicana define
+requisitos para “mantener la información documentada”.
+Donde la NMX-CC-9001-IMNC-2008 utilizaba el término “registros” para denotar los documentos necesarios para
+proporcionar evidencia de la conformidad con los requisitos, esto ahora se expresa como un requisito para
+“conservar la información documentada”. La organización es responsable de determinar qué información
+documentada se necesita conservar, el periodo de tiempo por el que se va a conservar y qué medios se van a
+utilizar para su conservación.
+Un requisito para “mantener” información documentada no excluye la posibilidad de que la organización también
+podría necesitar “conservar” la misma información documentada para un propósito particular, por ejemplo, para
+conservar versiones anteriores de ella.
+Donde esta norma mexicana hace referencia a “información” en lugar de “información documentada” (por
+ejemplo, en el apartado 4.1: “La organización debe realizar el seguimiento y la revisión de la información sobre
+estas cuestiones externas e internas”), no hay ningún requisito de que esa información se tenga que documentar.
+En tales situaciones, la organización puede decidir si es necesario o no, o si es apropiado mantener información
+documentada.
+A.7 Conocimientos de la organización
+En el apartado 7.1.6 de esta norma mexicana se considera la necesidad de determinar y gestionar los
+conocimientos mantenidos por la organización, para asegurarse de la operación de sus procesos y que puede
+lograr la conformidad de sus productos y servicios.
+Los requisitos relativos a los conocimientos de la organización se introdujeron con el propósito de:
+a) salvaguardar a la organización de la pérdida de conocimientos, por ejemplo:
+ por causa de rotación de personal;
+ fracaso a la hora de capturar y compartir información;
+b) fomentar que la organización adquiera conocimientos, por ejemplo:
+Derechos reservados © IMNC 2015

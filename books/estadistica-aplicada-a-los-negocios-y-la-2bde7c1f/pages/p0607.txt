@@ -1,0 +1,33 @@
+CAPÍTULO 15 Números índice
+cio del pan en 2009, es decir, $1.28(50). El resultado es $64.00. Haga el mismo cálculo con
+cada artículo y sume el resultado. El total es $695.72. Debido a la naturaleza repetitiva de estas
+operaciones, una hoja de cálculo es útil para realizarlos. La siguiente es una reproducción de
+la captura de pantalla de Excel.
+El índice de precios ponderado de 2009 es 137.0, determinado por:
+P  ©pt q0
+(100)  $695.72
+$507.64 (100)  137.0
+©p0q0
+Con base en este análisis se concluye que el precio de este grupo de artículos aumentó
+37.0% en el periodo de diez años. La ventaja de este método sobre el índice agregado simple
+es que se considera la ponderación de cada artículo. En el índice agregado simple, el café
+representaba alrededor de 40% de la ponderación para determinar el índice. En el índice de
+Laspeyres, el artículo con la ponderación mayor es la leche, debido a que el precio del producto y las unidades que se vendieron son los mayores.
+Índice de precios de Paasche
+La desventaja principal del índice de Laspeyres es que se supone que las cantidades en el
+periodo base aún son reales en el periodo dado. Es decir, las cantidades empleadas de los
+seis artículos son casi las mismas en 1999 y 2009. En este caso observe que la cantidad de
+huevos comprados declinó 23%, mientras que la cantidad de leche aumentó casi 28% y el
+número de manzanas subió 33%.
+OA4 Elaborar e interpretar
+un índice de precios de
+Paasche.
+El índice de Paasche es una alternativa. El procedimiento es similar, pero en lugar de
+emplear cantidades del periodo base como ponderaciones, se utilizan cantidades del periodo
+actual. Se emplea la suma de los productos de los precios en 1999 y las cantidades en 2009.
+Esto tiene la ventaja de emplear las cantidades más recientes. Si hubiera un cambio en las
+cantidades consumidas desde el periodo base, se reflejaría en el índice Paasche.
+(15-5)
+P  ©ptqt
+ 100
+©p0qt

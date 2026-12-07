@@ -1,0 +1,24 @@
+Unidad VI Áreas funcionales de la empresa
+Las principales funciones del área de sistemas son: análisis y diseño
+de sistemas, programación, operación, soporte técnico, capacitación,
+seguridad informática, asesoría técnica, y métodos y procedimientos.
+Software es un conjunto de programas informáticos que indican
+al hardware o CPU cómo operar.
+Hardware es el conjunto de componentes físicos de la computadora: procesador, chips de memoria, dispositivos de entrada y
+de salida, discos y cables, entre otros.
+Los sistemas y las pequeñas empresas
+Aún en las micro y pequeñas empresas es indispensable la utilización
+del equipo de cómputo, no sólo para la captura de la información sino para el registro, el análisis y el archivo de la misma; lo que facilitará la toma de decisiones y la simplificación del trabajo e incidirá en
+el logro de una mayor competitividad.
+Tipos de hardware y software
+Un sistema de cómputo está integrado por el hardware y el software.
+Figura 6.12 Organigrama del área de sistemas
+Como su nombre lo indica, el hardware es el equipo duro o físico; es como el esqueleto, el cuerpo y la columna vertebral del área de sistemas. 
+El software es la inteligencia que permite a estos componentes procesar la información. Los productos de software pueden ser: sistemas
+Sistemas
+Análisis y diseño
+Procesamiento
+Redes
+Mantenimiento de sistemas
+Seguridad informática
+Telecomunicaciones

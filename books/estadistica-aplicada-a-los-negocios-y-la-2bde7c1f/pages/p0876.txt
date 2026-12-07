@@ -1,0 +1,106 @@
+Índice
+tipo I, 337
+tipo II, 337, 359-362
+Estadística, 137
+aplicación de las computadoras,
+14-16
+definición de, 5
+descriptiva, 6, 58-92
+ética y, 14
+inferencial, 6-7
+muestra, 7-8
+población, 7
+razones para estudiar, 2-4
+tipos de, 6-8
+Estadística descriptiva, 6, 137
+diagramas de caja, 116-119
+diagrama de dispersión, 124-128
+diagrama de puntos, 103-104
+diagrama de tallo y hojas, 105-108
+gráfica de tallo y hojas, 105-110
+media de una muestra, 60
+media geométrica, 72-73
+media poblacional, 58-59
+media ponderada, 63
+mediana, 64-65
+medidas de dispersión, 58, 74-92
+medidas de ubicación, 58-74
+moda, 65-67
+percentiles, 111
+tabla de contingencia, 126
+Estadística en acción, 4, 31, 38, 58, 74,
+85, 87-88, 105, 120, 162, 167,
+177, 230, 235, 266, 268, 298,
+307, 314, 335, 339, 346, 376,
+423, 462-463, 479-480,
+490-491, 515, 537-538, 592,
+598, 607, 617, 629, 651, 656,
+668, 683, 705, 723, 733
+Estadística inferencial, 7, 137, 145
+conjunto colectivamente exhaustivo,
+conjuntos mutuamente excluyentes,
+dependencia, 160-161
+diagramas de árbol, 164-167
+distribución de probabilidad, 187-189,
+evento, 147
+eventos mutuamente excluyentes,
+154-155
+experimento, 146
+frecuencia relativa. Véase probabilidad
+empírica
+fórmula de la multiplicación, 171
+fórmula de las combinaciones,
+174-176
+fórmula de las permutaciones,
+172-173
+independencia, 159
+ley de los grandes números, 149-150
+permutación, 173
+probabilidad, 146
+probabilidad a posteriori, 167-168
+probabilidad a priori, 167
+probabilidad binomial, 195-204
+probabilidad clásica, 148-149
+probabilidad condicional, 160-161
+probabilidad conjunta, 156
+probabilidad empírica, 149-150
+probabilidad objetiva, 148
+probabilidad subjetiva, 150-151
+regla del complemento, 154-155
+regla especial de la adición, 153-154
+regla especial de la multiplicación,
+159-160
+regla general de la adición, 155-159
+regla general de la multiplicación,
+161-162
+resultado, 146-147
+teorema de Bayes, 167-171
+teoría de la probabilidad, 145
+variable aleatoria, 189-191
+Estadísticas, 4
+Estadístico, 60
+Estadístico de prueba
+de medias sin diferencia, 338
+para comparar dos varianzas, 412
+Estados de la naturaleza, 756
+Estimador
+de intervalo, 330
+puntual, 298-299, 330
+Ética
+e informe de resultados, 92
+y estadística, 14
+Evaluación
+de coeficientes de regresión, 526-530
+de una ecuación de regresión múltiple,
+Evento, 147, 259
+Exhaustivo, 138
+Experiencia en los negocios, 2
+Experimento, 146, 196, 259
+de dos factores, 433
+de probabilidad de Poisson, 208
+F
+Factor de corrección
+de continuidad, 242-246, 260
+de una población finita, 321, 330
+para ajustar medias trimestrales, 625
+Factor de inflación de la varianza, 535

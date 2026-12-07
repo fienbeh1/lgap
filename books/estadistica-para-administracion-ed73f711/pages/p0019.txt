@@ -1,0 +1,40 @@
+Variables
+sirve como orientación a quienes deben tomar una decisión acerca del tema objeto de estudio.
+Esto último permite al investigador establecer una conclusión acerca del problema y, en algunas ocasiones, elaborar sugerencias para su solución.
+Por ejemplo en la investigación Estudio longitudinal sobre el desarrollo de la cultura de calidad en Mipyme de la Ciudad de Rioverde, S.L.P. periodo 2007 a 2013.7 ¿Existe un avance en el
+nivel percibido de cultura de calidad de las pequeñas organizaciones en el periodo 2007 a 2013?
+El concepto “cultura de calidad” es un vector; CC (X1,X2,….X10), integrado por 10 dimensiones
+en que interviene directamente el empleado entonces, se realiza una composición de medias, se
+tiene que confrontar de manera ordenada una a una las 10 dimensiones de calidad de la etapa 1
+(2007) con las de las etapas 2 (2013). Hipótesis: el nivel de cultura de calidad percibido por los
+empleados en la etapa 1 debería ser igual a nivel de cultura de calidad percibido por los empleados
+en la etapa 2. Esta primera hipótesis se planteó de esta manera: no existe diferencia en el nivel del
+vector cultura de calidad (CC) observado por los empleados en el estudio del año 2007 con respecto al nivel del vector cultura de calidad observado por los empleados en el estudio del año
+2013. C Empleados año 2007 5 C Empleados año 2013. El análisis estadístico de la prueba de hipótesis, contempla utilizar la prueba t de Student auxiliados con un sofware especializado.
+En estadística, un investigador debe contar con elementos que le permitan probar sus hipótesis; dichos elementos son las variables de la investigación.
+Diseño del experimento
+Formulación del problema
+Recolección de datos
+Proceso de datos y
+Nuevo problema
+descripción
+Inferencia estadística
+Nuevo conocimiento
+y conclusiones
+F
+Figura 1.2 Elementos para realizar una investigación.
+Variables
+Como se observa en la figura 1.2, la primera etapa en el desarrollo de una investigación estadística
+es la formulación del problema, en la cual deben señalarse las hipótesis de investigación y, por
+tanto, las variables de estudio que permitan comprobarlas. Independientemente del área de la
+ciencia y de la terminología que en ella se utilice para describir a las variables, estas son susceptibles de clasificarse de acuerdo con la taxonomía establecida para su uso estadístico. Por tanto, no
+solo es importante identificarlas y clasificarlas, sino también deben definirse de manera adecuada
+a partir del criterio establecido por el investigador. En estadística, las variables se clasifican en dos
+grandes grupos, las variables cuantitativas o métricas y las variables cualitativas o no métricas.
+Las variables cuantitativas o métricas son aquéllas cuya determinación está asociada con una
+unidad de medida (se necesita un instrumento de medición); por ejemplo, ingreso mensual de los
+obreros de una fábrica (en pesos), las utilidades de una empresa en un sexenio (en dólares), la altura de un edificio (en metros); el peso de un costal de arroz (en kilogramos); la cantidad de farmacias en la ciudad de Mérida (en número); etcétera. Estas variables se subclasifican, a su vez, en
+variables discretas y continuas.
+Variables discretas o discontinuas. Son aquellas que cuantifican la característica por medio de
+valores enteros y nunca mediante fracciones de los mismos; por lo regular, el resultado se obtiene de contar. Como ejemplo, el número de farmacias de similares en ciudad Juárez, el núme7 Revista Ciencias Administrativas Teoría y Praxis, Academia de Ciencias Administrativas A.C., enero-junio, 2015, Núm. 1,
+Año 11, México, p. 28.

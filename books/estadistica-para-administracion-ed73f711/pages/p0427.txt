@@ -1,0 +1,126 @@
+Respuestas
+Estadísticas de la regresión
+0.996913031
+0.993835591
+0.992294489
+0.479919641
+Coeficiente de correlación múltiple
+Coeficiente de determinación R^2
+R^2 ajustado
+Error típico
+Observaciones
+Grados de libertad
+Suma de
+cuadrados
+Promedio de los
+cuadrados
+F
+Valor crítico de F
+148.5320419
+0.230322862
+644.886228
+1.42794E-05
+148.5320419
+0.921291449
+149.4533333
+Regresión
+Residuos
+Total
+Coeficientes
+Error típico
+Estadístico t
+Probabilidad
+Inferior 95%
+Superior 95%
+15.02809773
+21.247120419
+0.551618919
+0.04910965
+27.24362273
+225.39461022
+1.0794E-05
+1.4279E-05
+13.49655808
+21.383470666
+16.55963738
+21.110770172
+Intercepción
+X
+11. a) Y 5 1.17 1 1.72x. Cuando las ventas de casas aumenta 1000 unidades, las ventas de persianas y cortinas se incrementan en 1720 unidades.
+b) Se 5 0.374; 14.89 6 0.69
+Estadísticas de la regresión
+Coeficiente de correlación múltiple
+Coeficiente de determinación R^2
+R^2 ajustado
+Error típico
+Observaciones
+0.979094337
+0.958625721
+0.953453936
+0.373716539
+Grados de libertad
+Suma de
+cuadrados
+Promedio de los
+cuadrados
+F
+Valor crítico de F
+Regresión
+Residuos
+Total
+25.88768759
+1.117312415
+27.005
+25.88768759
+0.139664052
+185.356842
+8.14886E-07
+Coeficientes
+Error típico
+Estadístico t
+Probabilidad
+Inferior 95%
+Superior 95%
+1.168144611
+1.715552524
+0.483419436
+0.126008461
+2.416420449
+13.61458196
+0.04208448
+8.1489E-07
+0.053377393
+1.424976491
+2.282911829
+2.006128556
+Intercepción
+X
+12. a) Y 5 2.7317 1 0.198x,
+b) 0.7881
+Estadísticas de la regresión
+Coeficiente de correlación múltiple
+Coeficiente de determinación R^2
+R^2 ajustado
+Error típico
+Observaciones
+0.92957388
+0.864107598
+0.836929117
+0.788176637
+Grados de libertad
+Suma de
+cuadrados
+Promedio de los
+F
+Valor crítico de F
+cuadrados
+Regresión
+Residuos
+Total
+19.7510308
+3.106112054
+2285714286
+19.7510308
+0.62122411
+31.7938156
+0.002433342

@@ -1,0 +1,45 @@
+CAPÍTULO 10 Pruebas de hipótesis de una muestra
+Paso 1: Se establece la hipótesis nula (H0)
+y la hipótesis alternativa (H1)
+El primer paso consiste en establecer la hipótesis que se debe probar. Ésta recibe el nombre
+de hipótesis nula, la cual se designa H0, y se lee “H subíndice cero”. La letra mayúscula H
+representa la hipótesis, y el subíndice cero implica que “no hay diferencia”. Por lo general se
+incluye un término no en la hipótesis nula, que significa que “no hay cambio”. Por ejemplo, la
+hipótesis nula que se refiere a la cantidad media de millas que recorre cada neumático con cinturón de acero no es diferente de 60 000. La hipótesis nula se escribiría H0:   60 000. En
+términos generales, la hipótesis nula se formula para realizar una prueba. O se rechaza o no
+se rechaza. Es una afirmación que no se rechaza a menos que la información de la muestra
+ofrezca evidencia convincente de que es falsa.
+OA2 Describir el
+procedimiento de prueba de
+una hipótesis en cinco pasos.
+Cabe hacer hincapié en que, si la hipótesis nula no se rechaza con base en los datos de
+la muestra, no es posible decir que la hipótesis nula sea verdadera. En otras palabras, el hecho
+de no rechazar una hipótesis no prueba que H0 sea verdadera, sino que no rechazamos H0.
+Para probar sin lugar a dudas que la hipótesis nula es verdadera, sería necesario conocer el
+parámetro poblacional. Para determinarlo, habría que probar, entrevistar o contar cada elemento de la población. Esto no resulta factible. La alternativa consiste en tomar una muestra
+de la población.
+También debe destacarse que con frecuencia la hipótesis nula inicia con las expresiones:
+“No existe diferencia significativa entre…” o “La resistencia media del vidrio a los impactos no
+es significativamente diferente de…” Al seleccionar una muestra de una población, el estadístico de la muestra es numéricamente distinto del parámetro poblacional hipotético. Como
+ejemplo, suponga que la hipótesis de la resistencia de un platón de vidrio a los impactos es
+de 70 psi, y que la resistencia media de una muestra de 12 platones de vidrio es de 69.5 psi.
+Se debe tomar la decisión con la diferencia de 0.5 psi. ¿Se trata de una diferencia real, es decir,
+una diferencia significativa, o la diferencia entre el estadístico de la muestra (69.5) y el parámetro poblacional hipotético (70.0) es aleatorio y se debe al error de muestreo? Según se dijo,
+la respuesta a esta pregunta implica una prueba de significancia, que recibe el nombre de
+prueba de hipótesis. Una hipótesis nula es:
+Se establecen la hipótesis
+nula y la hipótesis alternativa.
+HIPÓTESIS NULA Enunciado relativo al valor de un parámetro poblacional que se formula con
+el fin de probar evidencia numérica.
+La hipótesis alternativa describe lo que se concluirá si se rechaza la hipótesis nula. Se
+representa H1 y se lee “H subíndice uno”. También se le conoce como hipótesis de investigación. La hipótesis alternativa se acepta si la información de la muestra ofrece suficiente evidencia estadística para rechazar la hipótesis nula.
+HIPÓTESIS ALTERNATIVA Enunciado que se acepta si los datos de la muestra ofrecen suficiente
+evidencia para rechazar la hipótesis nula.
+El siguiente ejemplo aclara los términos hipótesis nula y alternativa. Un artículo reciente
+indicó que el tiempo de uso medio de los aviones comerciales estadounidenses es de 15 años.
+Para llevar a cabo una prueba estadística relacionada con esta afirmación, el primer paso consiste en determinar las hipótesis nula y alternativa. La hipótesis nula representa el estado
+actual o reportado. Se escribe: H0:   15. La hipótesis alternativa se refiere al hecho de que
+la afirmación no es verdadera, es decir, H1:   15. Es necesario recordar que, sin que importe la manera de plantear el problema, la hipótesis nula siempre incluirá el signo de igual. Este
+signo () nunca aparecerá en la hipótesis alternativa. ¿Por qué? Porque es la afirmación que
+se va a probar, y es necesario un valor específico para incluir en los cálculos. Se recurre a la
+hipótesis alternativa sólo si la información sugiere que la hipótesis nula es falsa.

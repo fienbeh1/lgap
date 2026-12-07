@@ -1,0 +1,50 @@
+CAPÍTULO 5 Estudio de los conceptos de la probabilidad
+Esta probabilidad, que recibe el nombre de probabilidad conjunta, aparece como P(A1 y
+B1). Hay 10 ejecutivos que permanecerían en la compañía y que cuentan con menos de 1
+año de experiencia, así que P(A1 y B1)  10/200  0.05. Estas 10 personas están en
+ambos grupos, los que se quedarían con la compañía y los que tienen menos de 1 año con
+la compañía. En realidad se les está contando dos veces, así que es necesario restar este
+valor.
+4.
+Sustituya estos valores en la fórmula (5-4) y el resultado es el siguiente:
+P(A1 o B1)  P(A1)  P(B1)  P(A1 y B1)
+ .60  .175  .05  .725
+Por lo tanto, la probabilidad de que un ejecutivo elegido permanezca en la compañía o haya
+laborado en ella menos de 1 año es de 0.725.
+Autoevaluación 5-7
+Consulte la tabla 5-1 en la página 163 para calcular las siguientes probabilidades.
+a)
+De seleccionar a un ejecutivo con más de 10 años de servicio.
+b)
+De seleccionar a un ejecutivo que no permanezca en la compañía, dado que cuenta con más de
+10 años de servicio.
+c)
+De seleccionar a un ejecutivo con más de 10 años de servicio o a uno que no permanezca en la
+compañía.
+5.6 Diagramas de árbol
+El diagrama de árbol es una gráfica útil para organizar cálculos que implican varias etapas.
+Cada segmento del árbol constituye una etapa del problema. Las ramas del árbol se ponderan por medio de probabilidades. Utilizaremos los datos de la tabla 5-1 para mostrar la construcción de un diagrama de árbol.
+1.
+Para construir un diagrama de árbol, comenzamos dibujando un punto grueso a la izquierda para representar la raíz del árbol (vea gráfica 5-2).
+2.
+En este problema, dos ramas principales salen de la raíz: la rama superior representa el
+evento “permanecería” y la rama inferior el evento “no permanecería”. Sus probabilidades
+se anotan sobre las ramas, en este caso, 120/200 y 80/200. Estas probabilidades también
+se denotan P(A1) y P(A2).
+3.
+De cada una de las ramas principales salen cuatro ramas, las cuales representan el tiempo de servicio: menos de 1 año, 1 a 5 años, 6 a 10 años y más de 10 años. Las probabilidades condicionales de la rama superior del árbol, 10/120, 30/120, 5/120, etc., se
+anotan en las ramas adecuadas, que son P(B1|A1), P(B2|A1), P(B3|A1) y P(B4|A1), en las
+cuales B1 se refiere a menos de 1 año de servicio; B2, a 1 a 5 años de servicio, B3, a 6 a
+10 años de servicio y B4, a más de 10 años. En seguida, anotamos las probabilidades condicionales en la rama inferior.
+4.
+Por último, las probabilidades conjuntas relativas al hecho de que los eventos A1 y Bi o los
+eventos A2 y Bi ocurrirán al mismo tiempo aparecen al lado derecho. Por ejemplo, de
+acuerdo con la fórmula (5-6), la probabilidad conjunta de seleccionar al azar a un ejecutivo que permanecería en la compañía y que tenga más de 1 año de servicio es:
+P(A1 y B1)
+P(A1)P(B1 ƒ A1)
+a120
+200b a 10
+120b
+0.05
+Como las probabilidades conjuntas representan todos los posibles resultados (permanecería, 6 a 10 años de servicio, no permanecería, más de 10 años de servicio, etc.),
+deben sumar 1.00 (vea gráfica 5-2).

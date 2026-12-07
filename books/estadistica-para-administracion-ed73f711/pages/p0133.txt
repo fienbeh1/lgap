@@ -1,0 +1,34 @@
+Medidas de forma
+dividida exactamente en dos partes iguales, siendo la parte derecha espejo de la parte izquierda.
+Por ejemplo, una distribución simétrica es la curva de distribución normal o de campana (figura
+2.18).
+F
+Figura 2.18
+El sesgo permite comprender la relación de la media, la mediana y la moda, en una distribución de una sola cima o moda (unimodal)4. La media es el valor central o el que divide en dos
+partes iguales a la distribución. Cuando la distribución es simétrica (no tiene sesgo), la media, la
+mediana y la moda se ubicarán en el centro de la distribución. En este caso, estas tienen el mismo
+valor 5 Me 5 Mo, (figura 2.19).
+Media
+Mediana
+Moda
+F
+Figura 2.19
+Distribución
+simétrica (cero
+asimetría)
+x
+Por otro lado, las curvas de las figuras 2.20 y 2.21 son sesgadas porque los valores de sus distribuciones de frecuencias se concentran en el extremo inferior o en el extremo superior de la escala de medición situada sobre el eje de las abscisas, por tanto, los valores no pueden tener una
+distribución igual (simétrica).
+Distribución con asimetría positiva
+(a la derecha)
+x
+Media
+Mediana
+Moda
+F
+Figura 2.20
+Distribución con asimetría negativa
+a la izquierda)
+Media
+Moda
+Mediana

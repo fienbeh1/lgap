@@ -1,0 +1,96 @@
+C99
+Caso 6 Intel Corporation: 1968-2008
+hasta $3 000 millones cada una (para 2008, Intel tenía
+15 de estas plantas en todo el mundo). Para equipar
+estas plantas, Intel trabaja muy de cerca con los proveedores de equipo. Debido a su escala, Intel disfruta
+de un apalancamiento considerable gracias estos agentes. En algunos casos, la misma Intel diseñará una nueva
+máquina y después hará que los proveedores de equipo
+la fabriquen. En otros, Intel trabaja de cerca con los
+proveedores en el diseño de una pieza. En consecuencia,
+maneja cientos de patentes relacionadas con el proceso de
+fabricación de semiconductores. Siempre que el equipo
+se desarrolle especíicamente para los requerimientos de Intel, suele prohibirse a los proveedores vender
+ese equipo a otras empresas, como AMD, durante un
+periodo determinado.
+Figura 1 Chips de Intel
+Chip de Intel
+Número de
+transistores
+Año de
+lanzamiento
+Intel 4004
+2 300
+Intel 8088
+29 000
+Intel 80286
+134 000
+Intel 80386
+275 000
+Intel 80486
+1 200 000
+Pentium
+3 100 000
+Pentium II
+7 500 000
+Pentium III
+9 500 000
+Pentium 4
+42 000 000
+Cuando se instala nuevo equipo, la meta es lograr
+eiciencias de manufactura por medio de mayores rendimientos u otras mejoras en el proceso. Por ejemplo, en
+la primera década de este siglo, Intel sustituyó las obleas
+de 200 mm por las de 300 mm en sus procesos de manufactura, lo cual le permitió colocar más microprocesadores en una, aumentó la producción y redujo los costos.
+El equipo de siguiente generación, cuyo lanzamiento está
+programado para 2012, utilizará obleas de 400 mm.
+Core 2 Duo
+291 000 000
+Core 2 Quad
+582 000 000
+Fuente: Intel Corporation.
+Con base en la ley de Moore, las generaciones posteriores de chips Intel han utilizado geometrías de micras
+cada vez más pequeñas para comprimir más transistores que nunca en un chip (igura 1). El tamaño mínimo
+de detalle en el chip Core 2 Quad, por ejemplo, es de
+0.065 micrones (un micrón es una millonésima de un
+metro) y las versiones rápidas pueden correr a 3.33 GHz
+(3 330 millones de ciclos por segundo). En cambio, el
+Intel 80286 utilizaba un tamaño mínimo de detalle de
+1.5 micrones y el modelo más rápido corría a 25 MHz
+(millón de ciclos por segundo). Para 2007, Intel estaba
+trabajando con chips que tenían un tamaño mínimo de
+detalle de sólo 0.045 micrones. Pero hacer evolucionar
+el diseño de los chips requería una gran inversión en
+investigación y desarrollo. Para mediados de la primera
+década de este siglo, Intel estaba gastando más de $5 500
+millones al año en investigación y desarrollo o 15% de
+las ventas. Este gasto se dividió entre el diseño de chips y
+el mejoramiento de procesos de manufactura.
+Para aumentar los rendimientos, incrementar el porcentaje de procesadores que salían de la línea funcionando
+a la perfección, Intel utiliza soisticados procedimientos
+estadísticos de control de procesos. Con el tiempo, Intel
+ha convertido esto en una ciencia precisa; con cada generación sucesiva de geometría de microprocesadores, la
+empresa parece capaz de lograr una curva de aprendizaje
+más pronunciada (igura 2). Al constantemente trascender los límites de la tecnología de manufactura, el diseño
+de producto y los rendimientos, Intel supuestamente ha
+podido reducir sus costos unitarios de manufactura por
+un procesador hasta 25 a 30% por año.
+Propiedad intelectual
+Del chip i386 en adelante, Grove estaba determinado a
+asegurar que Intel fuera el único proveedor en el mundo
+de esta arquitectura. Sin embargo, AMD creía que según
+los términos del convenio de cooperación tecnológica
+de 1982 entre las dos empresas, tenía derecho sobre los
+diseños de Intel. Esta última simplemente rehusó transmitir a AMD las especiicaciones técnicas de su i386,
+lo cual hizo estallar entre las dos una larga batalla en
+los tribunales que persistió hasta 1995. Al inal, los dos
+fabricantes de chips accedieron a abandonar las demandas pendientes en contra de ambos, pusieron in a las
+demandas existentes y irmaron un acuerdo de licenciamiento cruzado. Independientemente del acuerdo inal,
+Procesos de manufactura
+El diseño y la manufactura de estos dispositivos requiere
+que se trasciendan de manera constante los límites de la
+física y la tecnología. Los microprocesadores están construidos en capas de obleas de silicio por medio de varios
+procesos que utilizan químicos, gases y luz. Es un proceso muy demandante que involucra más de 300 pasos.
+En los chips modernos, 20 capas están conectadas a una
+microcircuitería para formar una compleja estructura
+tridimensional.
+Las plantas de manufactura de alta tecnología que se
+requieren para fabricar los microprocesadores costaron

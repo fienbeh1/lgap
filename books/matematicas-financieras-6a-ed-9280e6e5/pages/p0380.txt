@@ -1,0 +1,99 @@
+Entonces, la amortización correspondiente es:
+Amortización 
+−
+=
+15 228.93
+12 958.53
+$2270.40
+El saldo insoluto, una vez efectuado el pago número 7, viene dado por la diferencia:
+−
+=
+1 586 758.61
+2270.40
+$1 584 488.21
+Usted puede verificar los resultados obtenidos observando la fila correspondiente
+al mes 7 de la tabla de amortización.
+Para encontrar la distribución del pago número 120, se debe calcular el saldo insoluto al final del mes número 119, después de haber efectuado el pago número 119. El
+saldo insoluto es el valor presente de 121 pagos que faltan por realizar.
+−
+0.098
+⎞
+−
++
+⎛
+⎤
+⎡
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎥⎥⎥⎥⎥⎥⎥⎥
+⎢⎢⎢⎢⎢⎢⎢⎢
+$1 167 800.07
+P
+15 228.93
+=
+=
+0.098
+⎛
+⎞
+⎠
+⎟⎟
+⎝
+⎜⎜
+⎦
+⎣
+El interés correspondiente al pago número 120 es:
+⎠
+⎟⎟
+=
+I
+(1 167 800.07)
+0.098
+(1)
+$9537.03
+⎞
+⎛
+⎝
+⎜⎜
+=
+Por lo tanto,
+Amortización 
+−
+=
+$15 228.93
+$9537.03
+$5691.90
+El saldo insoluto una vez efectuado el pago número 120 es:
+−
+=
+1 167 800.07
+5691.90
+$1 162 108.17
+Observe que, a pesar de que el pago número 120 representa la mitad de los pagos
+totales para realizar, todavía se debe más de la mitad del capital inicial.
+■
+Cuando una persona solicita un crédito para comprar un bien, va adquiriendo cada vez
+más derechos sobre el bien que compró a medida que efectúa los abonos. Es decir, con
+cada abono que realiza, aumenta la parte proporcional del bien que ya le pertenece. La
+parte que pertenece al deudor se conoce como derechos adquiridos por el deudor y el
+resto es lo que aun pertenece al acreedor, y se denomina derechos del acreedor.
+En el ejemplo anterior, al pagar la mensualidad número 120 Fernando ha pagado un
+total de 1 600 000  1 162 108.17  $437 891.83 de la deuda, más el enganche de $200 000.
+Esto es, ha pagado un total de $637 891.83, que son los derechos adquiridos por Fernando.
+Ello significa que Fernando es dueño, en ese momento, del 35.44% de la casa:
+637 891.83
+1 800 000
+0.3544
+35.44%
+Si se toma en cuenta sólo la deuda, sin considerar el enganche, Fernando ha pagado el
+y al acreedor le pertenece el 64.56%
+437 891.83
+1 600 000
+0.2737
+27.37%
+Ejemplo 8.12
+Liliana solicita un crédito de nómina por $65 000, el cual será pagado en un año y medio
+mediante pagos quincenales, con una tasa de interés del 26% capitalizable cada quincena.
+Calcule los derechos adquiridos por Liliana, en porcentaje, al pagar el abono número 24.
+Amortización y fondos de amortización

@@ -1,0 +1,55 @@
+CAPÍTULO 20 Introducción a la teoría de decisiones
+2.
+Este verano, Wilhelms Cola Company planea introducir al mercado un nuevo refresco de cola con
+sabor a lima. La decisión recae sobre embotellar el refresco en envases retornables o en no retornables. En la actualidad, la legislatura estatal considera eliminar los envases no retornables. Tybo
+Wilhelms, presidente de la empresa, analizó el problema con su representante estatal y estableció
+que la probabilidad de que se eliminaran los envases no retornables es 0.70. En la siguiente tabla
+aparecen las ganancias mensuales estimadas (en miles de dólares) si el refresco se embotella en
+envases retornables o en no retornables. Por supuesto, si la ley se aprueba y la decisión es embotellar el refresco en envases no retornables, todas las ganancias provendrán de las ventas en otros
+estados. Calcule la ganancia esperada que generará cada una de las dos decisiones de embotellado. ¿Qué decisión recomienda?
+Ley aprobada
+Ley no aprobada
+(miles de dólares),
+(miles de dólares),
+Alternativa
+S1
+S2
+Envase retornable
+Envase no retornable
+Pérdida de oportunidad
+Otro método para analizar una decisión acerca de qué acciones comunes se deben comprar
+se basa en determinar la ganancia que se perdería debido al desconocimiento del estado de
+la naturaleza (el comportamiento del mercado) en el momento en que el inversionista compró
+las acciones. Esta pérdida potencial se denomina pérdida de oportunidad, o arrepentimiento. Para ilustrar esta situación, suponga que el inversionista compró las acciones comunes de
+Rim Homes y que el mercado subió. Además, suponga que el valor de sus acciones de Rim
+Homes aumentó de $1 100 a $2 200, como se anticipó. Pero si el inversionista hubiera comprado acciones de Kayser Chemicals y aumentaran los valores del mercado, el valor de sus
+acciones de Kayser Chemicals sería $2 400 (de la tabla 20-1). Por lo tanto, el inversionista perdió la oportunidad de obtener una ganancia adicional de $200 al comprar acciones de Rim
+Homes en lugar de acciones de Kayser Chemicals. En otras palabras, los $200 representan la
+pérdida de oportunidad por no conocer el estado de la naturaleza correcto. Si los precios del
+mercado aumentan, el inversionista se arrepentiría de comprar acciones de Rim Homes. Sin
+embargo, si hubiese comprado acciones de Kayser Chemicals y los precios del mercado
+hubieran aumentado, no se habría arrepentido; es decir, no habría pérdida de oportunidad.
+OA3 Explicar e interpretar
+la pérdida de oportunidad.
+Las pérdidas de oportunidad de este ejemplo se dan en la tabla 20-4. Cada cantidad es
+resultado (pérdida de oportunidad) de una combinación particular de acciones y un estado de
+la naturaleza, es decir, la compra de acciones y la reacción del mercado.
+Observe que las acciones de Kayser Chemicals serían una buena inversión en un mercado al alza, Texas Electronics sería la mejor compra en un mercado a la baja, mientras que Rim
+Homes, en cierto modo, representa un punto intermedio.
+TABLA 20-4 Pérdidas de oportunidad para diversas combinaciones de compra de acciones
+y movimientos del mercado
+Pérdida de oportunidad
+Compra
+Mercado al alza
+Mercado a la baja
+Kayser Chemicals
+$
+$150
+Rim Homes
+Texas Electronics
+Autoevaluación 20-2
+Consulte la tabla 20-4. Verifique que la pérdida de oportunidad en el caso de:
+a)
+Rim Homes, con un mercado a la baja, es de $50.
+b)
+Texas Electronics, con un mercado al alza, es de $500.

@@ -1,0 +1,185 @@
+Apéndice 5.1
+(continuación)
+Gasto por accesorios ofi cina
+5020-3
+1 450.00
+Gasto depreciación equipo transporte
+5010-9
+916.66
+Gasto depreciación mobiliario ofi cina
+5020-8
+175.00
+Gasto depreciación equipo cómputo
+5010-8
+625.00
+Impuesto sobre la renta
+5050-1
+15 000.00
+Cierre de las cuentas de gastos.
+31 octubre
+Pérdidas y ganancias
+5060-1
+92 427.09
+Utilidades retenidas
+3020-1
+92 427.09
+Cierre de la cuenta de utilidades retenidas.
+31 octubre
+Utilidades retenidas
+3020-1
+12 000.00
+Dividendos
+3030-2
+12 000.00
+Cierre de la cuenta de dividendos pagados
+Clasifi cación en el mayor general
+Compunet, S.A.
+3030-2 Dividendos
+Compunet, S.A.
+5010-7 Gastos por reparación de equipo de cómputo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+23 D-2
+$12 000
+$12 000
+20 octubre
+14 D-2
+$2 000
+$2 000
+Saldo ajustado
+12 000
+Saldo ajustado
+2 000
+31 octubre
+4 C-4
+$12 000
+31 octubre
+2 C-4
+$2 000
+Saldo al cierre
+Saldo al cierre
+Compunet, S.A.
+3020-1 Utilidades retenidas
+Compunet, S.A.
+5010-4 Gastos por publicidad
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+3 C-4
+$92 427.09
+$92 427.09
+14 octubre
+10 D-2
+$13 000
+$13 000
+31 octubre
+4 C-4
+$12 000
+80 427.09
+Saldo ajustado
+13 000
+Saldo al cierre
+80 427.09
+31 octubre
+2 C-4
+$13 000
+Compunet, S.A.
+4010-2 Ingreso por servicios
+Saldo al cierre
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Compunet, S.A.
+5020-2 Gasto por seguro
+11 octubre
+6 D-1
+$28 000
+$28 000
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+17 octubre
+13 D-2
+145 500
+173 500
+22 octubre
+16 D-2
+25 000
+198 500
+31 octubre
+1 A-3
+$5 000
+$5 000
+Saldo antes de ajustes
+198 500
+Saldo ajustado
+5 000
+31 octubre
+7 A-3
+26 750
+225 250
+31 octubre
+2 C-4
+$5 000
+Saldo ajustado
+225 250
+Saldo al cierre
+31 octubre
+1 C-4
+$225 250
+Compunet, S.A.
+5020-3 Gastos por accesorios de ofi cina
+Saldo al cierre
+Compunet, S.A.
+5010-1 Gastos por sueldos y salarios
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+31 octubre
+3 A-3
+$1 450
+$1 450
+Fecha
+Referencia
+Debe
+Haber
+Saldo
+Saldo ajustado
+1 450
+15 octubre
+12 D-2
+$85 500
+$85 500
+31 octubre
+2 C-4
+$1 450
+Saldo ajustado
+85 500
+Saldo al cierre
+31 octubre
+2 C-4
+$85 500
+Saldo al cierre

@@ -1,0 +1,234 @@
+Al sustituir los datos resulta
+=
+−−
++
+=
+n
+( 7)
+■
+La suma de los términos de una sucesión aritmética recibe el nombre de serie
+aritmética. A continuación se procede a deducir una fórmula para encontrar la suma
+de los n primeros términos de una sucesión aritmética.
+Sea a
+a
+a
+a
+a
+,
+,
+,
+,
+,
+,
+n
+4 …
+… una sucesión aritmética cuya diferencia común es d, y
+sea
+=
++
++
++
++
+S
+a
+a
+a
+a
+n
+n
+…
+la n-ésima suma parcial.
+Como:
+a
+a
+=
++
+a
+a
+d
+=
++
+a
+a
+d
+o
+=
+−
+−
+a
+a
+d
+n
+n
+=
+−
+−
+a
+a
+d
+n
+n
+a
+a
+n
+n
+Entonces,
+S
+a
+a
+d
+a
+d
+a
+d
+a
+d
+a
+(
+)
+(
+2 )
+(
+2 )
+(
+)
+n
+n
+n
+n
+…
+=
++
++
++
++
++
++
+−
++
+−
++
+(1)
+Escribiendo en orden inverso los términos del segundo miembro de (1), se obtiene
+=
++
+−
++
+−
++
++
++
++
++
++
+S
+a
+a
+d
+a
+d
+a
+d
+a
+d
+a
+(
+)
+(
+2 )
+(
+2 )
+(
+)
+n
+n
+n
+n
+…
+(2)
+Sumando las ecuaciones (1) y (2), se obtiene
+=
++
++
++
++
++
++
++
++
++
++
++
++
+S
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+a
+(
+)
+(
+)
+(
+)
+(
+)
+(
+)
+(
+)
+n
+n
+n
+n
+n
+n
+n
+…
+Es decir
+=
++
+S
+n a
+a
+(
+)
+n
+n
+en donde n es el número total de binomios en la suma. Al despejar Sn se obtiene la fórmula general para calcular la n-ésima suma parcial, es decir, la suma de los n primeros
+términos de una sucesión aritmética:
+S
+n a
+a
+n
+n
+(
+)
+=
++
+(4.2)
+Ejemplo 4.8
+Encuentre la suma de los primeros 50 términos de la sucesión aritmética 5, 12, 19, …
+Solución
+En primer lugar, es necesario calcular la diferencia común y el término número
+cincuenta:
+=
+−
+=
+d
+=
++
+−
+=
+a
+(50
+1)(7)
+Matemáticas financieras

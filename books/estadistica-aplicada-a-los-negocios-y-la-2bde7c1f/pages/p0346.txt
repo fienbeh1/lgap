@@ -1,0 +1,53 @@
+9.6 Factor de corrección de una población finita
+Este ajuste recibe el nombre de factor de corrección de una población finita. Con frecuencia se le abrevia FCP, el cual es:
+FPC  C
+N  n
+N  1
+¿Por qué es necesario aplicar un factor y cuál es el efecto de hacerlo? Por lógica, si la
+muestra es un porcentaje significativo de la población, el estimador es más preciso. Observe
+el efecto del término (N  n)/(N  1). Suponga que la población es de 1 000 y que la muestra
+es de 100. Entonces esta razón es de (1 000  100)/(1 000  1), o 900/999. Al extraer la raíz
+cuadrada se obtiene el factor de corrección 0.9492. Al multiplicar este factor de corrección por
+el error estándar, se reduce el error estándar aproximadamente 5% (1  0.9492  0.0508).
+Esta reducción de la magnitud del error estándar da como resultado un intervalo menor de
+valores al calcular la media poblacional o la proporción poblacional. Si la muestra es de 200,
+el factor de corrección es de 0.8949, lo cual significa que el error estándar se redujo más de
+10%. La tabla 9-2 muestra los efectos de diversos tamaños de muestras.
+TABLA 9-2 Factor de corrección de una población finita de muestras seleccionadas cuando
+la población es de 1 000.
+Tamaño de
+Fracción de
+Factor de
+la muestra
+la población
+corrección
+.010
+.9955
+.025
+.9879
+.050
+.9752
+.100
+.9492
+.200
+.8949
+.500
+.7075
+Así, si quisiera construir un intervalo de confianza de una media a partir de una población finita sin conocer la desviación estándar de la población, la fórmula (9-2) se ajusta de la siguiente manera:
+1n °C
+N  n
+N  1 ¢
+X  t s
+Haría un ajuste similar en la fórmula (9-3), en caso de una proporción.
+El siguiente ejemplo resume los pasos para determinar un intervalo de confianza de una
+media.
+Ejemplo
+Hay 250 familias en Scandia, Pennsylvania. Una muestra aleatoria de 40 de estas familias revela que la contribución anual media a la iglesia fue de $450, y la desviación estándar, de $75.
+¿La media poblacional puede ser de $445 o $425?
+1.
+¿Cuál es la media de la población? ¿Cuál es el mejor estimador de la media poblacional?
+2.
+Construya el intervalo de confianza de 90% de la media de la población. ¿Cuáles son los
+puntos extremos del intervalo de confianza?
+3.
+Interprete el intervalo de confianza.

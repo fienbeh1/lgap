@@ -1,0 +1,25 @@
+CAPÍTULO 3 Descripción de datos: medidas numéricas
+Número de encuestados
+Amor
+Lamoure
+Soothing
+Smell Nice
+Far Out
+Moda
+Aceite para año
+GRÁFICA 3-1 Número de encuestados que prefieren ciertos aceites para baño
+Ejemplo
+Recuerde los datos con respecto a la distancia en millas entre las salidas en la I-75 que atraviesa Kentucky. Esa información se repite a continuación.
+¿Cuál es la distancia modal?
+Solución
+El primer paso es organizar las distancias en una tabla de frecuencias. Esta tarea le ayudará a
+determinar la distancia que se presenta más a menudo.
+Distancia en millas entre salidas
+Frecuencia
+Total
+La distancia que se presenta con mayor frecuencia es una milla. Se repite ocho veces, es
+decir, hay 8 salidas separadas por una milla. Así que la distancia modal entre salidas es una
+milla.
+¿Cuál de estas tres medidas de ubicación (media, mediana o moda) representa mejor la
+ubicación central de estos datos? ¿Es la moda la mejor medida de ubicación para representar
+los datos de Kentucky? No. La moda sólo toma en cuenta la escala nominal de medición, y la

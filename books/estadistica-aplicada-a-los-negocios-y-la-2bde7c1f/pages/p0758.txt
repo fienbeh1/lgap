@@ -1,0 +1,59 @@
+19.5 Objetivo y tipos de diagramas de control de calidad
+Puesto que la teoría estadística se basa en la normalidad de muestras grandes, los diagramas de control deben tener como base un proceso estable, es decir, una muestra muy
+grande tomada durante un periodo extenso. Una regla básica es diseñar el diagrama después
+de seleccionar al menos 25 muestras.
+Diagrama de rangos
+Estadística en acción
+Además de la ubicación central en una muestra, también debe supervisar la cantidad de variación de muestra en muestra. Un diagrama de rangos presenta la variación de los rangos de
+las muestras. Si los puntos que representan los rangos se encuentran entre los límites superior e inferior, concluya que la operación está bajo control. De acuerdo con la casualidad, casi
+997 de 1 000 veces el rango de las muestras estará dentro de los límites. Si el rango cae arriba de los límites, concluya que una causa asignable afectó la operación y es necesario ajustar el proceso. ¿Por qué no interesa el límite de control inferior del rango? Con frecuencia, en
+muestras pequeñas el límite inferior es cero. En realidad, en cualquier muestra de seis o
+menos, el límite de control inferior es 0. Si el rango es cero, entonces por lógica todas las partes son iguales y no hay problema con la variabilidad de la operación.
+X
+Los límites de control superior e inferior del diagrama de rangos se determinan a partir de
+las siguientes ecuaciones.
+(19-5)
+LCS
+D4R LCI
+D3R
+Con ayuda de los diagramas de control, se consignó a una persona que
+sobornaba a jugadores de
+hai-alai para que perdieran. Las gráficas
+y R
+revelaron patrones de
+apuestas inusuales y que
+algunos apostadores no
+ganaron cuando hicieron
+ciertas apuestas. Un
+experto en calidad “bajo
+control” pudo identificar
+las ocasiones en que cesó
+la variación asignable y
+los fiscales las relacionaron con la detención del
+sospechoso.
+Los valores de D3 y D4, que reflejan los límites habituales 3 (sigma) de varios tamaños de la
+muestra, aparecen en el apéndice B.8 o en la tabla de la página 731.
+Ejemplo
+El tiempo que los clientes de Statistical Software, Inc., esperaron desde que entró su llamada
+hasta que un representante técnico respondió su pregunta o resolvió su problema se encuentra registrado en la tabla 19-1. Elabore un diagrama de control de rangos. ¿Parece que hay
+algún momento en el que es demasiada la variación en la operación?
+Solución
+El primer paso es encontrar la media de los rangos de la muestra. El rango de las cinco llamadas de la muestra de las 7 a.m. es 11 minutos. La llamada de mayor duración seleccionada en
+esa hora fue de 15 minutos, y la más breve, de 4 minutos; la diferencia es 11 minutos. A las 8
+a.m., el rango es de 4 minutos. El total de los 16 rangos es 102 minutos, por lo que el rango
+promedio es de 6.375 minutos, determinado por
+. Con referencia al apéndice B.8
+o a la tabla parcial de la página 731, D3 y D4 son 0 y 2.115, respectivamente. Los límites de
+control superior e inferior son 0 y 13.483.
+R  10216
+LCS
+D4R
+2.115(6.375)
+13.483
+LCI
+D3R
+0(6.375)
+El diagrama del trazo de los 16 rangos de las muestras aparece en la gráfica 19-5. Este diagrama indica que todos los rangos están dentro de los límites de control. De aquí, se concluye que
+la variación en el tiempo para atender las llamadas de los clientes está dentro de los límites normales, es decir, “bajo control”. Por supuesto, debe determinar los límites de control con base
+en un conjunto de datos y luego aplicarlos para evaluar datos futuros, no los datos que ya
+conoce.

@@ -1,0 +1,9 @@
+CAPÍTULO 14 Análisis de correlación y regresión múltiple
+En este caso, la ecuación de regresión estimada es:
+Yˆ  427.194  4.583X1  14.831X2  6.101X3
+Ahora puede estimar o predecir el costo de calefacción en enero de una casa si conoce la
+temperatura externa media, las pulgadas de aislamiento y la antigüedad del calentador. Por
+ejemplo, para una casa con temperatura externa media por mes de 30 grados (X1), hay 5 pulgadas de aislamiento en el ático (X2) y el calentador tiene 10 años (X3). Al sustituir los valores
+de las variables independientes:
+Yˆ  427.194  4.583(30)  14.831(5)  6.101(10)  276.56
+El costo estimado de calefacción en enero es de $276.56.

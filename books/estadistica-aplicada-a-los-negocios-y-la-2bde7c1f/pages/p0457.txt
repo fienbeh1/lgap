@@ -1,0 +1,69 @@
+CAPÍTULO 12 Análisis de la varianza
+En este caso, los conductores son la variable de bloqueo, y al eliminar el efecto de los conductores del término SSE cambiará la razón F de la variable de tratamiento. Primero, es necesario determinar la suma de los cuadrados debida a los bloques.
+En una ANOVA de dos vías, la suma de los cuadrados debida a los bloques se determina
+mediante la siguiente fórmula.
+SSB  k©(Xb  XG)2
+(12-6)
+donde:
+k es el número de tratamientos.
+b es el número de bloqueos.
+Xb
+es la media muestral del bloque b.
+XG
+es la media global o total.
+A partir de los siguientes cálculos, las medias de los conductores respectivos son 19.5 minutos, 21 minutos, 22.5 minutos, 24.75 minutos y 26.25 minutos. La media global es 22.8 minutos, determinada por la suma del tiempo de recorrido de los 20 conductores (456 minutos) y
+su división entre 20.
+Tiempo de recorrido de Starbrick a Warren (minutos)
+Sumas de los
+Medias de los
+Conductor Carretera 6
+West End
+Hickory St.
+Ruta 59
+conductores
+conductores
+Deans
+19.5
+Snaverly
+Ormson
+22.5
+Zollaco
+24.75
+Filbeck
+26.25
+Al sustituir esta información en la fórmula (12.6), se determina SSB, y la suma de los cuadrados debida a los conductores (la variable de bloqueo) es 119.7.
+ 4(24.75  22.8)2  4(26.25  22.8)2
+ 4(19.5  22.8)2  4(21.0  22.8)2  4(22.5  22.8)2
+SSB  k©(Xb  XG)2
+ 119.7
+Se utiliza el mismo formato en la tabla ANOVA de dos vías, como en el caso de una vía,
+excepto que hay una fila adicional para la variable de bloqueo. SS total y SST se calculan
+como se hizo antes, y SSB se determina con la fórmula (12-6). El término SSE se calcula
+mediante una resta.
+(12-7)
+SSE  SS total  SST  SSB
+Los valores de los varios componentes de la tabla ANOVA se calculan como sigue.
+Fuente de
+Suma de los
+variación
+cuadrados
+Grados de libertad
+Media cuadrática
+F
+Tratamientos
+SST
+k  1
+SST(k  1)  MST
+MSTMSE
+Bloques
+SSB
+b  1
+SSB(b  1)  MSB
+MSBMSE
+Error
+SSE
+(k  1)(b  1)
+SSE(k  1)(b  1)  MSE
+Total
+SS total
+n  1

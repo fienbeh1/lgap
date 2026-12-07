@@ -1,0 +1,76 @@
+Ejercicios del capítulo
+41. En la ciudad de Tucson, Arizona, se emplean personas para valuar las casas con el fin de establecer el impuesto predial. El administrador municipal envía a cada valuador a las mismas cinco casas
+y después compara los resultados. La información se presenta a continuación, en miles de dólares. ¿Puede concluir que hay una diferencia entre los avalúos, con   0.05?
+Valuador
+Casa
+Zawodny
+Norman
+Cingle
+Holiday
+A
+$53.0
+$55.0
+$49.0
+$45.0
+B
+50.0
+51.0
+52.0
+53.0
+C
+48.0
+52.0
+47.0
+53.0
+D
+70.0
+68.0
+65.0
+64.0
+E
+84.0
+89.0
+92.0
+86.0
+a) ¿Hay alguna diferencia entre las medias de tratamiento?
+b) ¿Hay alguna diferencia entre las medias de bloqueo?
+42. El concesionario Martin Motors tiene tres automóviles de la misma marca y modelo. El director
+desea comparar el consumo de combustible de ellos (designados automóvil A, B y C) con cuatro
+tipos de gasolina. En cada prueba se puso un galón de gasolina al tanque vacío de los automóviles y se condujeron hasta que se agotó. En la siguiente tabla se muestra el número de millas que
+se recorrieron en cada prueba.
+Distancia (millas)
+Tipos de gasolina
+Automóvil A
+Automóvil B
+Automóvil C
+Regular
+22.4
+20.8
+21.5
+Súper regular
+17.0
+19.4
+20.7
+Sin plomo
+19.2
+20.2
+21.2
+Premium sin plomo
+20.3
+18.6
+20.4
+A un nivel de significancia de 0.05:
+a) ¿Hay alguna diferencia entre los tipos de gasolina?
+b) ¿Hay alguna diferencia entre los automóviles?
+43. Una empresa de investigación desea comparar el rendimiento, en millas por galón, de gasolina
+regular, de grado medio y de Premium. Con base en el desempeño de los diversos automóviles,
+se seleccionan y tratan como bloques siete automóviles. Por lo tanto, cada tipo de gasolina se
+probó en cada tipo de automóvil. Los resultados de las pruebas, en millas por galón, se muestran
+en la siguiente tabla. Con un nivel de significancia de 0.05, ¿hay alguna diferencia entre las gasolinas o entre los automóviles?
+Automóvil
+Regular
+De grado medio
+Premium
+44. Tres cadenas de supermercados del área de Denver, Colorado, afirman tener los precios más
+bajos. Como parte de un estudio de investigación sobre la publicidad de los supermercados, el
+Denver Daily News realizó un estudio. Primero seleccionó una muestra aleatoria de nueve artículos. Luego, verificó el precio de cada artículo seleccionado en cada una de las tres cadenas el

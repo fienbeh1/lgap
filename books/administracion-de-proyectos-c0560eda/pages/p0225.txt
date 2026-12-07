@@ -1,0 +1,65 @@
+Planifi cación del proyecto 201
+Errores u omisiones cometidos frecuentemente
+Se omiten las políticas o los objetivos del plan relativos al proyecto, o
+se redactan de manera equívoca.
+El plan no atiende la legislación en la
+materia o el contrato colectivo de la
+organización.
+Las fechas de entrada o de salida del
+proyecto no son exactas.
+No hay contrato formal, sólo verbal,
+y no quedan claramente especifi cadas las condiciones laborales.
+Se olvida el entrenamiento que será
+necesario para lograr los objetivos
+del proyecto.
+•
+•
+•
+•
+•
+Criterios de terminación
+•
+El cliente o destinatario y el patrocinador del proyecto están de acuerdo
+con su redacción.
+El documento logrado está completo
+y redactado con claridad.
+•
+4.5.5 Herramientas de software
+PRODUCTO/
+TIPO DE
+LICENCIA
+Vista de recursos con asignación de tareas por recurso. Éstos se organizan en una estructura de descomposición. No permite la nivelación de
+recursos.
+KPlato
+www.koffi ce.org/kplato
+Open Workbench
+www.openworkbench.org
+Defi nición de recursos humanos; asignación de recursos a tareas.
+De
+escritorio
+TaskJuggler
+www.taskjuggler.org
+Administración de recursos y costos en un solo paquete; nivelación
+automática de recursos.
+GANTT Project
+www.ganttproject.biz/
+Defi nición de recursos y generación de diagramas de carga de trabajo.
+Los recursos humanos se manejan como usuarios registrados en el
+proyecto.
+dotProjec
+www.dotproject.net
+Project.net
+www.project.net
+Análisis de habilidades y nivelación de recursos.
+Web
+ProjectPier
+www.projectpier.org
+Permite registrar a los involucrados en el proyecto y asignarles permisos.
+Incluye el proceso de solicitud del equipo de trabajo (staff), tanto desde
+una perspectiva de planifi cación de arriba hacia abajo, como una
+asignación de abajo hacia arriba. Permite defi nir roles y habilidades, y
+planear las capacidades de los recursos y sus funciones.
+Primavera
+www.primavera.com
+De
+escritorio

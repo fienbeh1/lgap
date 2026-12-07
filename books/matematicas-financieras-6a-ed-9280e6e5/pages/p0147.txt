@@ -1,0 +1,67 @@
+4PMVDJÓO
+Este pagaré, a diferencia del pagaré mostrado anteriormente, muestra un valor nominal igual al valor de vencimiento o monto, ya que la cantidad indicada incluye los
+intereses.
+a) Del 19 de noviembre del 2015 al 14 de febrero del 2016, que es la fecha de vencimiento, hay 87 días. Por lo tanto,
+=
+P
+64 685.42
+$61 000
+=
+1+
+0.25
+(87)
+⎛
+⎞
+⎝⎜
+⎠⎟
+b) Si Alejandro Chávez pagara en la fecha de vencimiento (14 de febrero del 2016)
+tendría que pagar $64 685.42, ya que el valor nominal incluye los intereses,
+pero como decide liquidar de manera anticipada su deuda, tiene derecho a la
+consiguiente reducción de intereses, esto es, no pagar los intereses correspondientes del 23 de diciembre del 2015 al 14 de febrero del 2016. Por lo tanto, la
+cantidad por pagar deberá ser el valor presente del documento 53 días antes de
+su vencimiento.
+=
+VP
+64 685.42
+$62 389.15
+■
+=
+1+
+0.25
+(53)
+⎛
+⎞
+⎝⎜
+⎠⎟
+El proceso de pagar anticipadamente un pagaré, como se muestra en el ejemplo
+5.19, recibe el nombre de EFTDVFOUPSBDJPOBM. El nombre se debe porque se lleva a
+cabo el descuento de los intereses correspondientes a los días que faltan para que venza el documento. A la diferencia entre el valor de vencimiento de la deuda y el valor
+presente se le llama EFTDVFOUPSFBM o EFTDVFOUPKVTUP. En el ejemplo 5.19, el descuento real fue:
+$64 685.42 – $62 389.15 = $2296.27
+Existe otro tipo de descuento muy utilizado en el ámbito financiero, llamado EFTDVFOUPCBODBSJP o EFTDVFOUPTJNQMF
+ el cual será estudiado en la sección 5.4.
+La tasa de interés aplicable al descuento racional, llamada, como ya se mencionó
+anteriormente, tasa de descuento racional, puede ser la tasa original empleada en el
+cálculo del monto, o bien, se puede utilizar una tasa de descuento racional diferente,
+vigente en el mercado financiero al momento de llevar a cabo el proceso de descuento
+racional.
+&KFNQMP
+Resuelva el ejemplo 5.19, inciso b) si la tasa de descuento racional fuera del 22% anual.
+4PMVDJÓO
+En este caso se utiliza una tasa de interés diferente de la usada originalmente en el
+pagaré. Observe que la tasa de interés utilizada, menor que la tasa de interés original,
+hace que el valor presente sea mayor que el anterior. ¿Qué pasaría si la tasa de descuento racional fuera mayor que la tasa de interés original del 25%?
+=
+VP
+64 685.42
+62 656.06
+■
+=
+1+
+0.22
+(53)
+⎛
+⎞
+⎝⎜
+⎠⎟
+Matemáticas financieras

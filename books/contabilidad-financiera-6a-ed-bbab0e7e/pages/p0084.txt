@@ -1,0 +1,59 @@
+Efecto de las operaciones de negocios en la ecuación contable básica
+Transacción 8: pago de sueldos
+En la primera quincena de inicio de operaciones se debe pagar los sueldos a los empleados que trabajan
+en Offi ceMart. Para ello se extiende el cheque número 0004 por un total de $25 000. El efecto en la
+ecuación contable básica es de dos formas: disminuye la cuenta de bancos, y disminuye la cuenta de
+capital contable por los gastos efectuados:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
+–$25 000
+Gasto por sueldos
+–$25 000
+=
+Total –$25 000
+Total –$25 000
+Transacción 9: pago de mercancía comprada a crédito
+Ha transcurrido un mes desde que Offi ceMart, S.A., compró a su proveedor los muebles de ofi cina,
+y por ello Offi ceMart expide el cheque número 0005 de la cuenta de la empresa para liquidar la cuenta
+por pagar que tenía pendiente por $50 000. El efecto en la ecuación se analiza en el siguiente cuadro:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
+–$50 000
+Cuentas por pagar
+–$50 000
+=
+Total –$50 000
+Total –$50 000
+Transacción 10: pago de préstamo bancario
+Debido al éxito que ha tenido Offi ceMart, S.A., los dueños deciden liquidar el total del préstamo bancario que obtuvieron para iniciar el negocio. Por ello, del saldo que se tiene en la cuenta de cheques, se
+pagan los $200 000 del préstamo bancario, y el efecto de esta transacción en la ecuación es:
+=
+Activo
++
+Pasivo
+Capital contable
+=
+Bancos
+–$200 000
+Préstamo bancario
+–$200 000
+=
+Total –$200 000
+Total –$200 000
+Antes de entrar al registro contable es primordial que te asegures de que dominas la forma en que las diferentes
+operaciones que efectúa una organización económica afectan a la ecuación contable básica . ¿Quieres practicar?
+Visita la página web del libro y encontrarás una amplia gama de operaciones que cotidianamente efectúan los
+negocios para poder analizar el efecto que estas tienen sobre la ecuación contable básica.
+Ahí podrás visualizar el efecto de algunas transacciones de negocios en ambos lados de la igualdad contable
+y también encontrarás otras listas que podrás analizar para que posteriormente procedas a validar si acertaste
+la respuesta.

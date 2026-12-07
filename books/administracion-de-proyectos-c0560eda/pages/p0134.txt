@@ -1,0 +1,39 @@
+110 Administración de proyectos
+8) Inspeccione la siguiente EDT para un proyecto que le han encargado a una agencia
+de ceremonias. El proyecto debe incluir el matrimonio civil, el enlace religioso, la
+fiesta de bodas y la luna de miel. Cada aspecto tiene un presupuesto separado,
+pues será pagado por diferentes personas: madre de la novia, madre del novio,
+padre de la novia y padrinos, respectivamente.
+a) Reporte los defectos que identifique en la EDT. Use la lista de verificación propuesta.
+b) Elabore una EDT para este proyecto que no contenga los defectos detectados.
+Lista de verifi cación para EDT
+Cada elemento subordinado debe tener un solo padre.
+Los elementos deben refl ejar todo el alcance del proyecto.
+Si el elemento se descompone, debe representar a todos los subordinados como un agregado.
+Todos los entregables deben estar incluidos explícitamente.
+Todos los elementos relacionados con reportes deben estar incluidos como juntas de revisión, reportes mensuales, reportes de pruebas, etcétera.
+Los elementos deben estar codifi cados de manera que se puedan identifi car fácilmente.
+Los elementos de la EDT deben estar enfocados en entregables para el destinatario o patrocinador.
+Cada elemento debe tener asignada a una persona claramente responsable de su realización.
+Si un elemento se descompone, al menos debe ser en dos.
+Si hay riesgos importantes, debe asociarse algún elemento de la EDT a las actividades de
+contingencia correspondientes.
+Los elementos son compatibles con el presupuesto.
+A. Boda
+B.
+Ceremonia
+C.
+Ceremonia
+D. Fiesta
+Comida y
+Requisitos
+bebida
+Ceremonia
+Testigos
+Fotos y video
+Firma de actas
+Música
+Luna de miel
+Brindis
+Salón
+Figura 4.5 Documentos de la defi nición del alcance

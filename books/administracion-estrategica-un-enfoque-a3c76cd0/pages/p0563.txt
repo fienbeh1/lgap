@@ -1,0 +1,81 @@
+Caso 5 Búsquedas en internet y la fuerza inexorable de Google
+C83
+de noticias clasiicados por relevancia en respuesta a una
+consulta mediante palabras clave. Escriba el término “precios del petróleo” (oil prices) en Google News, por ejemplo, y la búsqueda arrojará noticias sobre los cambios en
+los precios del petróleo, con la más relevante al principio
+de la lista. Un algoritmo soisticado determina la relevancia sobre una base de tiempo real, al analizar la calidad
+de la fuente noticiosa (por ejemplo, The New York Times
+tiene una mayor caliicación que los periódicos locales),
+fecha de publicación, número de personas que hicieron
+clic sobre esa fuente y otros factores. El proyecto fue idea
+de Krishna Bharat, un ingeniero de software de India, que
+en respuesta a los acontecimientos del 11 de septiembre
+de 2001, tenía el deseo de saber lo que se había escrito y
+dicho en todo el mundo. Otros dos empleados trabajaron con Bharat para construir una demostración que se
+lanzaría dentro de Google. La reacción positiva pronto
+llevó a Bharat frente a Brin y Page, que quedaron impresionados y dieron luz verde al proyecto; Bharat comenzó
+a trabajar tiempo completo en él.30
+basada en equipos. Los grandes proyectos se dividen y se
+asignan a equipos estrechamente enfocados. Éstos suelen producir nuevo software en seis semanas o menos y
+horas más tarde buscan cómo responden los usuarios.
+Google puede probar una nueva interfaz de usuario, o
+algún otro ajuste, con sólo 0.1% de sus usuarios y recibir retroalimentación masiva con gran rapidez, lo cual
+decide el destino de un proyecto en semanas.27
+Un aspecto de la organización de Google que ha
+atraído considerable atención es el enfoque de la empresa
+hacia el desarrollo de productos. Se espera que los empleados pasen 20% de su tiempo en algo que les interese,
+lejos de sus trabajos principales. Al parecer, basada en la
+famosa regla de 3M de 15%, la regla de 20% de Google
+está diseñada para fomentar la creatividad. La empresa
+ha establecido foros en su red interna donde cualquiera
+puede publicar sus ideas, discutirlas y solicitar ayuda de
+otros empleados. Como parte natural de este proceso, el
+talento tiende a gravitar hacia los proyectos que parecen
+ser los más prometedores, al darles a aquellos que publiquen las ideas más interesantes la capacidad de elegir a
+un equipo talentoso para llevarlas al siguiente nivel.
+Otra característica de la organización de Google es
+su estrategia de contratación. Al igual que Microsoft,
+Google ha hecho de contratar personas con coeicientes
+intelectuales altos una virtud. El proceso de contratación es muy riguroso. Cada prospecto tiene que hacer
+un “examen” para probar sus habilidades conceptuales.
+Éste es seguido por entrevistas con ocho o más personas,
+cada una de las cuales caliica al solicitante del empleo
+en una escala de 1 a 4 (4 equivale a “contrataría a esta
+persona”). Los solicitantes también pasan por exámenes detallados de su trayectoria para saber cómo es el
+trabajo con ellos. Supuestamente, algunos prospectos
+brillantes no son aceptados cuando este examen revela
+diicultad para trabajar con ellos. En esencia, toda la
+contratación en Google se realiza mediante comités,
+y este proceso puede ser lento, la empresa insiste en que el
+esfuerzo produce dividendos.
+Al igual que 3M, Google ha establecido un proceso
+por el cual pueden evaluarse los proyectos que salen de
+20% del tiempo, recibir la retroalimentación de los compañeros de trabajo y inalmente conseguir inanciamiento.
+Marissa Myer, una de las primeras empleadas de Google,
+actúa como vigilante, al ayudar a decidir cuándo están listos los proyectos para ser presentados a la alta dirección
+(y eso suele signiicar a Brin y Page). Una vez que se presentan a los fundadores, los promotores de los proyectos
+tienen 20 minutos, y no más, para venderlos.28 Myer también ha articulado otros principios que guían el desarrollo de producto en Google.29 Entre éstos se encuentran:
+1. Las ideas pueden provenir de cualquier parte: establecer un sistema donde las buenas ideas puedan
+llegar a la alta dirección.
+2. Enfocarse en los usuarios, no en el dinero: el dinero
+Si bien el recuento de la organización y la cultura
+de Google tienden a enfatizar sus aspectos positivos, no
+todos comparten esa visión optimista. Brian Reid, reclutado como alto directivo en Google en 2002 y despedido
+dos años más tarde, contó al autor John Battelle que
+“Google es una monarquía con dos reyes, Larry y Sergey.
+Eric es una marioneta. Larry y Sergey son personas arbitrarias y caprichosas... manejan a la empresa con mano
+de hierro... Que yo recuerde, nadie en Google tenía autoridad para hacer nada trascendental salvo Larry y Sergey”.31 De acuerdo con Battelle, varios empleados han
+hecho declaraciones similares a ésta.
+viene como añadidura y los anunciantes también.
+Si uno amasa una gran cantidad de consumidores,
+encontrará formas de hacer que sus ideas sean rentables.
+3. Innovación, no perfección instantánea: colocar los
+productos en el mercado, aprender y repetir.
+4. No matar los proyectos, transformarlos: si una idea
+se las ha arreglado para salir, suele contener una
+semilla de verdad. No se aleje de las ideas; piense en
+formas de reemplazarlas o rejuvenecerlas.
+Otros empleados anteriores han observado que en la
+práctica 20% del tiempo resulta ser 120% del tiempo,
+Uno de los primeros productos que salieron de 20% del
+tiempo fue Google News, que genera listas de artículos

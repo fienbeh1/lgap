@@ -1,0 +1,43 @@
+Capítulo 13 Capital contable
+de accionistas, elegir la junta de directores y votar sobre otros asuntos del negocio; cada acción tiene
+derecho a un voto. Los accionistas ordinarios tienen también lo que se conoce como el derecho de prioridad , gracias al cual pueden comprar las nuevas emisiones de acciones en tal forma que la distribución
+del capital mantenga la proporción original.
+En el permiso de constitución también se autoriza la cantidad de acciones que puede emitir la sociedad anónima. Esta provisión permite a la compañía emitir acciones adicionales , según vaya creciendo la
+empresa, sin tener que solicitar una nueva autorización al Estado. Las acciones autorizadas que se han
+emitido y están en poder de los accionistas se conocen como acciones suscritas y pagadas .
+Valor par o nominal
+Las acciones ordinarias son una de las fuentes de capital más importantes para la sociedad anónima .
+Una vez vendidas a los accionistas, se contabilizan como capital aportado o permanente. Las acciones
+pueden emitirse con valor par o sin él. El valor par es el que se establece en el permiso de constitución y
+está impreso en el certifi cado de acciones. Algunos directores asignan un valor prefi jado a las acciones
+(sin valor par), un valor arbitrario que se utiliza con propósitos de registro.
+Siempre que se emitan y vendan acciones, el importe que se lleve a la cuenta de capital en acciones
+se obtiene multiplicando el número de acciones emitidas por el valor par o nominal. Si se venden a un
+valor por encima del par o del establecido, la suma en exceso se acredita a la cuenta primas en acciones
+ordinarias . No se permite vender acciones por menos del valor par o establecido, valor que no representa el verdadero valor de la acción en el mercado de valores .
+Emisión de las acciones ordinarias con valor nominal
+Cuando se emiten acciones, se acredita la cuenta capital social en acciones ordinarias , por el valor par
+de estas. Si se venden por más del valor par , el importe en exceso se acredita a primas en acciones ordinarias . A continuación se ejemplifi can dos situaciones distintas:
+El 18 de abril de 2014, Compañía Interamericana, S. A., obtuvo autorización para emitir 2 000 000 de
+acciones ordinarias con un valor nominal de $10.
+Ejemplo 1
+El 29 de abril de 2014 se vendieron 500 000 acciones a su valor par. El pago total de las acciones fue
+en efectivo.
+500 000 acciones × $10 = $5 000 000
+El asiento de diario es:
+Fecha
+Detalle
+Debe
+Haber
+Abril 29, 2014
+Bancos
+$5 000 000
+Capital social común
+$5 000 000
+Emisión de 500 000 acciones con valor nominal de $10, totalmente pagadas.
+Ejemplo 2
+El 17 de mayo de 2014 se colocaron 600 000 acciones con un valor de $16 cada una.
+600 000 acciones × $10 valor nominal = $6 000 000
+600 000 acciones × $6 prima = $3 600 000
+600 000 acciones × $16 valor de la acción = $9 600 000
+El asiento de diario es:

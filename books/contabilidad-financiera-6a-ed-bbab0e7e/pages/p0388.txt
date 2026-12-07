@@ -1,0 +1,59 @@
+Patente
+puede renovarse, pero con frecuencia a su término se le hacen algunas modifi caciones al diseño original
+y se presenta como un nuevo producto.
+Una patente tiene valor solo si la protección otorgada por el gobierno respecto a la competencia, se
+utiliza para generar futuras utilidades con base en una reducción de costos de manufactura o en la obtención de un mayor precio de venta del producto. Casi siempre la vida económica de una patente es un
+poco más corta que el periodo de exclusividad de uso concedido por la ley; por lo tanto, la amortización
+de este activo intangible debe hacerse de acuerdo con el periodo que mejor represente el potencial de
+servicio de la patente.
+Patente adquirida externamente
+Si la patente se adquiere externamente, su costo se integra por el precio de compra más todas las erogaciones efectuadas para concretar la transacción. La compra de una patente que ya existe en el mercado
+se registra de la siguiente manera:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 26, 2014
+Patente
+$1 300 000
+Bancos
+$1 300 000
+Para registrar la adquisición de una patente, más todos los gastos relacionados con su compra.
+Patente desarrollada internamente
+También puede ocurrir que una empresa desarrolle un nuevo producto y registre la patente. En esta
+situación, el costo de la patente solo incluye los costos legales y otros relacionados con el proceso legal
+de su obtención sobre el producto desarrollado. Los gastos de investigación y desarrollo que efectúa la
+compañía para desarrollar un nuevo producto no se asignan al costo de la patente porque se enfrentan
+a resultados en el periodo en que se incurren (de los gastos de investigación y desarrollo se habla en
+secciones posteriores del capítulo). En el caso del registro contable de una patente desarrollada internamente , se efectúa el siguiente asiento:
+Fecha
+Detalle
+Debe
+Haber
+Octubre 26, 2014
+Patente
+$1 550 000
+Bancos
+$1 550 000
+Para registrar el pago de los gastos legales efectuados en la obtención de la patente.
+La existencia de una patente no signifi ca protección automática contra el uso ilegal por parte de
+otras personas. Por lo tanto, los propietarios de patentes deben efectuar algunos gastos para garantizar el
+derecho exclusivo que tiene su invento. En consecuencia, tales erogaciones son capitalizables, es decir,
+incrementan el valor inicialmente considerado en el registro contable de la patente.
+Amortización de la patente
+La amortización de la patente tiene como base el plazo legal de que se disfruta para explotarla o el periodo que representa realmente su vida útil. El método que se emplea es el de línea recta : se divide su
+costo entre el número de años que se considere como vida útil.
+El registro contable de esta transacción es el siguiente:
+$1 550 000
+10 años
+= $155 000 por año
+10 años
+Fecha
+Detalle
+Debe
+Haber
+Diciembre 31, 2014 Gasto por amortización de patente
+$155 000
+Patente
+$155 000
+Para registrar la amortización de la patente del año 2014.

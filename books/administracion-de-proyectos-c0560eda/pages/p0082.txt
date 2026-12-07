@@ -1,0 +1,41 @@
+58 Administración de proyectos
+implantación para todos los procesos que incluye el alcance del proyecto. Cada fase tiene
+un conjunto de objetivos bien defi nidos, y las actividades que incluye contribuyen a la
+consecución de esos objetivos. Las fl echas indican el sentido del fl ujo de la información
+entre las fases.
+Esta forma de trabajo puede admitir actividades de retroalimentación —indicadas por las
+fl echas punteadas—, y entonces hablamos del ciclo de vida en cascada retroalimentado.
+Se recomienda utilizar este ciclo de vida, como podemos apreciar en la tabla 2.6,
+cuando en un caso específi co se dispone de tiempo y recursos sufi cientes para efectuar
+el proyecto, se tienen conocimientos en la tecnología a aplicar y experiencia en el área de
+aplicación, y el riesgo implícito en el esfuerzo es relativamente bajo.
+Análisis
+Diseño e
+implantación 1
+Diseño e
+implantación 2
+Figura 2.6 Ciclo de vida incremental
+Ciclo de vida incremental
+Consiste en el proceso de ejecutar un proyecto por subconjuntos de requisitos o necesidades previamente identifi cadas. En la fi gura 2.6 se muestra el ciclo de vida para la
+situación en que se realiza el análisis de todos los procesos considerados en el proyecto, y
+luego se procede al diseño e implantación de la mejora por subconjuntos de procesos.
+Se sugiere elegir este ciclo de vida, como se ve en la tabla 2.6, en el caso en que no
+se disponga de los recursos necesarios para ejecutar todo el proyecto de una sola vez,
+o cuando se tienen que atender ciertas prioridades dictadas por el cliente en un tiempo
+perentorio. Se puede usar también en proyectos grandes en que hay implícito un riesgo
+por el tamaño y la complejidad del esfuerzo, ya que permite reducir la incertidumbre al
+trabajar sólo una parte del proyecto a la vez.
+Análisis
++
+Requerimientos
+Diseño e
+implantación
+Proceso 1
+Diseño e
+implantación
+Proceso 1
+Figura 2.7 Ciclo de vida evolutivo
+Ciclo de vida evolutivo
+Consiste en un proceso mediante el cual se van obteniendo versiones más grandes o más
+adecuadas de un proceso o de un sistema. A diferencia del ciclo de vida incremental, en
+este caso no se conocen todos los requisitos a satisfacer desde un inicio, sino que se van

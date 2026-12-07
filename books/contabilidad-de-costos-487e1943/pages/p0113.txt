@@ -1,0 +1,27 @@
+materiales se agregan en una determinada etapa del procesamiento. En el ejemplo, suponiendo
+que los materiales se incorporan en la etapa del 30% del procesamiento, el costo de los
+materiales de $720 000 se asignaría a las 5 000 unidades del inventario final y sólo a 15 000 de
+las 25 000 unidades terminadas y transferidas. Las otras 10 000 unidades pasaron la etapa del
+30% en un periodo anterior. El costo unitario de las 20 000 unidades es de 36 pesos. Por lo
+tanto, se asignarían $540 000 (15 000 X $36) a los productos terminados y $180 000 (5 000 X
+$36) al inventario final.
+Costos del Proceso y el Método de Flujo de Costos UEPS
+Al ilustrar los efectos que tienen sobre los costos los distintos patrones para agregar los
+materiales al proceso de producción, se supuso la aplicación de un método de costeo de
+primeras entradas, primeras salidas. Otros métodos de costeo, son el método de las últimas
+entradas, primeras salidas, y el método del costo promedio que producen distintos costeos de
+la producción transferida y del inventario final. Los métodos de costeo alternativos son
+importantes cuando los niveles de precio de los insumes de producción cambian.
+El efecto del método de costeo UEPS en el proceso 1 de la compañía La Luna se ha descubierto
+en base a los datos para un determinado periodo.
+Costo de materiales. En contraste con PEPS, bajo el método UEPS, los costos del inventario
+inicial se encuentran en el inventario final más bien que en el costo de los artículos terminados.
+El método UEPS costea el elemento materiales del inventario final de la siguiente manera:
+15 000 unidades de producto, a medio terminar:
+10 000 unidades de inventario inicial a un costo de materiales de
+$360 000
+5 000 unidades a un nivel de costo en el periodo vigente de
+$ 72. 1 440 000 / 20 000
+360 000
+El costo de materiales de los productos terminados es: 15 000 unidades de producto al ultimo
+costo de 72 pesos

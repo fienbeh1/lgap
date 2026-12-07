@@ -1,0 +1,43 @@
+Planifi cación del proyecto 105
+4.1.6 Ejercicios sugeridos
+1) Se listan más abajo requisitos para diferentes proyectos. Para cada uno de ellos
+especifique cuáles de las siguientes propiedades no se cumplen y por qué.
+a) No ambiguo (se puede medir y verificar)
+b) Correcto
+c) Legible
+PROYECTO
+Diseño de sistema de software
+para levantamiento de terrenos
+El sistema minimizará los errores en las entradas de datos.
+El producto tiene que ser amigable.
+Debe ser mejor que los productos de la competencia.
+El sistema deberá ser capaz de grafi car el terreno en tercera dimensión
+tanto en pantalla como en impresora.
+Diseño de proceso para atención de usuarios en ofi cina de
+Las respuestas deben ser rápidas.
+El usuario debe quedar satisfecho.
+cobro del impuesto predial
+El proyecto no debe durar más de dos meses.
+El proceso quedará documentado según los estándares ISO.
+Construcción de una escuela
+Deberá cumplir la legislación vigente.
+primaria rural
+Incluirá un mínimo de seis salones para 40 niños cada uno.
+El costo del proyecto no debe exceder los 800,000.00 pesos.
+Deberá tener servicios sanitarios.
+2) Clasifique la siguiente lista en requisitos de producto o requisitos de proyecto.
+a) El sistema de software dará mantenimiento (alta, baja, cambios) a las casas y
+departamentos que renta la agencia.
+b) Los pagos se entregarán al desarrollador en moneda nacional mediante cheques
+o transferencia electrónica.
+c) El proveedor deberá contar con la aprobación del cliente para cualquier cambio
+en el equipo de trabajo que realizará la instalación de los equipos.
+d) Las consultas de saldos no deben demorar más de 1.5 segundos.
+e) Sólo participarán doctores con más de cinco años de experiencia en cirugías a
+corazón abierto.
+f) El reloj incluirá capacidad para contener una memoria que pueda ser leída y
+escrita desde un puerto USB.
+g) La embarcación que se construirá debe poder alojar hasta 20 personas.
+3) A continuación se presenta un fragmento extraído del resumen de una entrevista
+realizada a un cliente que solicitó un proyecto de selección y adquisición de un
+sistema de software para su negocio.

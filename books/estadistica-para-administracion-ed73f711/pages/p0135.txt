@@ -1,0 +1,33 @@
+Medidas de forma
+n 5 número total de datos en la muestra.
+k 5 número total de clases o intervalos.
+En ambas relaciones de cálculo del coeficiente de sesgo, la interpretación debe realizarse de la
+siguiente manera:
+Si CS 5 0, entonces los datos (de la curva) se distribuyen de manera simétrica (figura 2.19).
+Si CS . 0, entonces los datos (de la curva) son sesgados a la derecha (figura 2.20).
+Si CS , 0, entonces los datos (de la curva) son sesgados a la izquierda (figura 2.21).
+Cálculo del coeficiente de sesgo para datos no agrupados en Excel
+Este se calcula mediante la función:
+5COEFICIENTE.ASIMETRIA(rango de datos)
+Si el conjunto de datos es: 3, 4, 5, 2, 3, 4, 5, 6, 4, 7 su coeficiente de sesgo se encuentra por medio
+de la función:
+EJEMPLO 46
+5COEFICIENTE.ASIMETRIA(3,4,5,2,3,4,5,6,4,7)
+o bien, si los datos ocupan las celdas C4 a C13:
+5COEFICIENTE.ASIMETRIA(C4:C13)
+En ambos casos, el resultado es CS 5 0.359, con ello se muestra que los datos tienen un pequeño
+sesgo a la derecha.
+Medida de curtosis (afilamiento)
+Es la medida estadística de un conjunto de observaciones, que permite determinar su grado de pico
+en la curva de distribución; es decir, las curvas de distribuciones de frecuencias que se construyen
+difieren en muchos casos, solo por el hecho de que una tiene un pico mayor que otra (figura 2.22).
+En esta figura, las dos curvas (A y B) tienen la misma localización y dispersión, y ambas son simétricas; sin embargo, presentan diferente grado de pico, es decir, tienen diferentes grados de curtosis.
+B
+A
+11 13 15 17 19 21 23 25 27 29 31
+F
+Figura 2.22
+En estadística por lo regular se utilizan tres diferentes grados de curtosis. Cuando la curva se
+distribuye simétricamente de forma normal (figura 2.18) recibe el nombre de curva mesocúrtica.
+Una curva que tenga más pico (figura 2.23) se nombra curva leptocúrtica, y una que tenga menos
+pico (figura 2.24), curva platocúrtica.

@@ -1,0 +1,54 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+b) más de 60 segundos?
+c) entre 30 y 45 segundos?
+d) ¿Cuál es el punto debajo del cual ocurre sólo 10% de los buteos?
+72. En Estados Unidos, el tiempo entre visitas a una sala de urgencias de un miembro de la población
+general sigue una distribución exponencial, con una media de 2.5 años. ¿Qué proporción de la
+población visitará una sala de urgencias:
+a) dentro de los próximos seis meses?
+b) no visitará la sala de urgencias en los próximos seis años?
+c) el siguiente año, pero no éste?
+d) Encuentre el primer y el tercer cuartiles de esta distribución.
+73. Los tiempos entre fallas en una computadora personal siguen una distribución exponencial, con
+una media de 300 000 horas. ¿Cuál es la probabilidad de que:
+a) ocurra una falla en menos de 100 000 horas?
+b) no haya fallas en las siguientes 500 000 horas?
+c) la siguiente falla ocurra dentro de 200 000 a 350 000 horas?
+d) ¿Cuáles son la media y la desviación estándar del tiempo entre fallas?
+Ejercicios de la base de datos
+74. Consulte los datos de Real Estate, que incluyen información sobre las casas que se vendieron en
+la zona de Goodyear, Arizona, el año pasado.
+a) El precio de venta medio (en miles de dólares) de las casas se calculó en $221.10, con una desviación estándar de $47.11. Utilice la distribución normal para calcular el porcentaje de casas
+que se vende en más de $280.0. Compare con los resultados reales. ¿La distribución normal
+genera una buena aproximación de los resultados reales?
+b) La distancia media desde el centro de la ciudad es de 14.629 millas, con una desviación estándar de 4.874 millas. Utilice la distribución normal para calcular la cantidad de casas que se ubican a 18 o más millas y a menos de 22 millas del centro de la ciudad. Compare con los resultados reales. ¿La distribución normal ofrece una buena aproximación de los resultados reales?
+75. Consulte los datos de Baseball 2009, que incluyen información sobre los 30 equipos de la Liga
+Mayor de Béisbol de la temporada 2009.
+a) La asistencia media por equipo en la temporada fue de 2 448 millones, con una desviación
+estándar de 0.698 millones. Utilice la distribución normal para calcular el número de equipos
+con asistencias superiores a 3.5 millones. Compare este resultado con el número real. Comente
+sobre la exactitud del cálculo.
+b) El salario medio por equipo fue de $88.51 millones, con una desviación estándar de $33.90
+millones. Utilice la distribución normal para calcular el número de equipos con un salario superior a los $50 millones. Compare este resultado con la cantidad real. Comente sobre la exactitud de su aproximación.
+76. Consulte los datos de los autobuses del Distrito Escolar Buena.
+a) Refiérase a la variable del costo de mantenimiento. El costo medio de mantenimiento del año
+pasado fue de $450.29, con una desviación estándar de 53.69. Estime el número de autobuses
+con un costo de más de $500. Compare con el número real.
+b) Refiérase a la variable del número de millas recorridas. La media es 830.11 y la desviación
+estándar 42.19 millas. Estime el número de autobuses que viajan más de 900 millas. Compare
+con el número del valor real.
+Comandos de software
+b)
+En el cuadro de diálogo escriba 1100 en el cuadro
+correspondiente a X; 1000 para la Mean; 100 para la
+Standard_dev; True en el cuadro Cumulative y haga
+clic en OK.
+c)
+El resultado aparecerá en el cuadro de diálogo. Si hace
+clic en OK, la respuesta aparecerá en su hoja de cálculo.
+1. Los comandos de Excel que se requieren para generar la
+pantalla de la página 235 son los siguientes:
+a)
+Haga clic en la pestaña de Formulas en la barra de
+herramientas, y seleccione Insert Function fx en el
+extremo izquierdo. Del recuadro de categorías, seleccione Statistical, y debajo, NORMDIST, y haga clic en OK.

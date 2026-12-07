@@ -1,0 +1,83 @@
+Registro contable
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Intereses por cobrar
+$1 000
+Ingreso por intereses
+$1 000
+Reconocimiento de los intereses devengados.
+Descuento del documento:
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Bancos
+$99 910
+Pérdida en venta de documentos
+1 090
+Documentos por cobrar
+$100 000
+Intereses por cobrar
+1 000
+Descuento de documentos por cobrar con una tasa de 18% anual.
+En este asiento es necesario dar de baja los intereses por cobrar registrados para reconocer los intereses devengados; sin embargo, en la práctica se podría omitir el registro de los ingresos por intereses si
+estos no se han registrado en la fecha del descuento. La diferencia se registraría como un ingreso o gasto
+por intereses, en este caso el registro del descuento sería el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Bancos
+$99 910
+Gasto por interés
+Documentos por cobrar
+$100 000
+Descuento de documento por cobrar con una tasa de 18% anual.
+2. Descuento con recursos cuando
+califi ca como préstamo
+El reconocimiento de los intereses devengados se registra igual que en el ejemplo anterior.
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Intereses por cobrar
+$1 000
+Ingreso por intereses
+$1 000
+Reconocimiento de los intereses devengados.
+El descuento de documentos se registra de la siguiente forma:
+Fecha
+Detalle
+Debe
+Haber
+Junio 30, 2014
+Bancos
+$99 910
+Gasto por intereses
+1 090
+Documentos por cobrar descontados
+$100 000
+Intereses por cobrar
+1 000
+Descuento de documentos por cobrar con una tasa de 18% anual.
+Cuando el descuento recibe el tratamiento de préstamo no debe darse de baja el documento por
+cobrar de los registros contables y es necesario crear el pasivo contingente y los documentos por cobrar
+descontados.
+Si el deudor paga el documento en la fecha de vencimiento, el registro contable para dar de baja el
+pasivo contingente y los documentos por cobrar es:
+Fecha
+Detalle
+Debe
+Haber
+Agosto 30, 2014
+Documentos por cobrar descontados
+$100 000
+Documentos por cobrar
+$100 000
+Para dar de baja el pasivo contingente y los documentos por cobrar descontados.

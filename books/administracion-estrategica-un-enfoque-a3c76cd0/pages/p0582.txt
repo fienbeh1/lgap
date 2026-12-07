@@ -1,0 +1,79 @@
+Sección A: Casos de negocios: Nacionales y globales
+C102
+6% del mercado de los chips utilizados en mecanismos
+de redes y 7% del mercado de chips de procesamiento
+dentro de teléfonos inalámbricos. Parte del problema
+fue que Intel se involucró en una fuerte competencia con
+participantes arraigados en esas industrias. En el mercado de los chips de teléfonos inalámbricos, por ejemplo, Intel estaba compitiendo contra empresas como
+Texas Instruments y Qualcomm, ambas con una fuerte
+posición tecnológica y de mercado.
+noventa al impulsar a la empresa para adoptar un enfoque más agresivo hacia la segmentación de mercados. A
+inales de la década de los noventa, los precios de las PC
+de baja tecnología habían caído a menos de $1 000, y en
+este mercado de productos de consumo, los OEM estaban
+en busca de opciones más baratas de microprocesadores y tarjetas madre. Otellini tuvo la idea de reservar la
+marca Pentium para los chips de vanguardia tecnológica
+y crear una nueva marca, Celeron, para los chips de desempeño menor, orientados a las PC de bajo costo.
+Además, la gestión de Barrett estuvo manchada por
+algunos vergonzosos retrasos de productos, restricciones de capacidad que llevaron a algunos clientes a recurrir a AMD y a los retiros de productos del mercado.
+Para empeorar las cosas, a principios de este siglo, AMD
+por primera vez asumió el liderazgo en diseño de chips.
+Durante dos años, AMD pudo hacer alarde de ser el
+líder tecnológico en la industria hasta que Intel recuperó
+el liderazgo con chips más nuevos. Para complicar las
+cosas, la industria de las PC estaba pasando por una
+fuerte contracción en 2001 que generó el colapso de las
+ventas y utilidades para Intel. Aunque la industria se
+recuperó en 2002, las tasas de crecimiento desde ese año
+han sido más bajas que en la década de los noventa.
+Durante los primeros años de este siglo, Otellini
+impulsó la creación de la plataforma de chip Centrino
+para las computadoras laptop. Aunque los ingenieros
+de Intel estaban enfocados en diseñar procesadores más
+rápidos y poderosos, Otellini argumentaba que a los
+usuarios de laptops les preocupaba más la generación
+de calor, la duración de la batería y las capacidades inalámbricas. La plataforma Centrino estaba diseñada para
+esos usuarios. Combinaba un microprocesador Intel con
+un chip Wi-Fi (para la creación de redes inalámbricas)
+y software asociado. Al principio, los fabricantes de
+computadoras personales se mostraron escépticos en
+cuanto al valor de la plataforma Centrino. Por un tiempo
+continuaron comprando a Intel los microprocesadores,
+mientras compraban los chips Wi-Fi a otras empresas.
+Pero cuando las pruebas de desempeño mostraron que la
+plataforma Centrino funcionaba bien, la mayoría de los
+fabricantes la adoptó para sus laptop y Centrino pronto
+se volvió una marca reconocida.
+Algunos observadores han culpado de los conlictos
+de la era Barrett a los problemas administrativos en Intel.
+La empresa, dicen, se ha vuelto demasiado grande, burocrática y ha dejado de ser la entidad igualitaria de sus primeros años. La “confrontación constructiva” de los años
+Grove, que había mantenido a los directivos bien alerta,
+ha sido reemplazada por una cultura autocrática dominada por personas promovidas para administrar hacia
+arriba. El vacío directivo que siguió a la salida de Grove
+ha generado una falta de rendición de cuentas y control.
+Para citar a un crítico, “En la era Grove, cada líder que
+encabezaba un intento fallido abandonaba la empresa
+después de que el proyecto fracasaba. Sin embargo, en
+la era Barrett cada supuesto directivo ha permanecido en
+Intel después del fracaso del proyecto”.5
+Lanzada en 2003, Centrino fue un éxito rotundo
+y ayudó a sacar a Intel del colapso en sus ventas. De
+hecho, para 2008, Intel ya dominaba el mercado de los
+chips para laptop con sus ofertas de conjuntos de chips.
+Después de suceder a Barrett, Otellini pidió que la estrategia Centrino se aplicara a otras áreas de la industria
+del cómputo. Deseaba que Intel diseñara “plataformas”
+separadas para computadoras corporativas, computadoras para el hogar y computadoras laptop. Cada plataforma combinaba varios chips y se enfocaba en ofrecer
+utilidad a un conjunto especíico de clientes. Las plataformas para las computadoras corporativas empacaban
+un microprocesador con chips y software, lo que mejoraba la seguridad de las computadoras, protegiéndolas
+de los virus, y permitía la administración y reparación
+remota de las mismas (que podría traer grandes ahorros
+de costos a las corporaciones). La plataforma para las
+computadoras para el hogar debía combinar un microprocesador con chips y software para una estación inalámbrica (para las redes del hogar), chips para desplegar
+películas digitales y chips para el procesamiento de gráicas tridimensionales (para juegos computacionales).
+La estrategia de plataformas
+de Paul Otellini
+En 2005, Barrett fue nombrado presidente del consejo y reemplazado como CEO por Paul Otellini. Otro
+empleado de larga trayectoria en Intel, Otellini fue el primer director en esa empresa que no tenía una formación
+en ingeniería (Otellini era un graduado de la maestría en
+administración con una carrera en inanzas y marketing).
+Como director de ventas y marketing, Otellini ganó prominencia en Intel durante la última parte de los años

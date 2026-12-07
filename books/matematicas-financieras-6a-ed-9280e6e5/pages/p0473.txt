@@ -1,0 +1,67 @@
+Solución
+Para calcular el interés acumulado, perteneciente al vendedor del bono, se utiliza una
+regla de tres directa o de variación proporcional directa. Del 3 de marzo al 3 de abril
+hay 31 días, y en ese período se devengan $110 de intereses; como el bono se vendió
+17 días (del 3 al 20 de marzo) después del pago del último cupón, el vendedor tiene
+derecho de cobrar el interés de esos 17 días. Entonces, si por 31 días se devengan $110
+de interés, por 17 días el interés devengado será:
+(110)(17)
+(31)
+$60.32
+Por lo tanto, de los $110, $60.32 pertenecen al vendedor, y $49.68, al comprador del
+bono.
+■
+El precio que se paga por un bono sin incluir el interés acumulado se llama precio de
+mercado, o precio limpio, y es el precio usado generalmente en los mercados financieros. Cuando al precio de mercado se le incluye el interés acumulado se llama precio
+neto, o precio sucio.
+Para determinar el precio de mercado o precio limpio de un bono que se negocia
+entre fechas de pago de cupón, se utilizan dos métodos: el método exponencial, o
+método teórico, basado en el uso de la fórmula del interés compuesto, y el método
+lineal, o método práctico, que será mostrado en el ejemplo 10.12. El método lineal, o
+práctico, es el que se usa normalmente al negociar bonos y será el método a utilizar en
+los ejemplos y ejercicios de este libro, excepto que se indique lo contrario.
+El precio limpio no incluye
+los intereses acumulados. El
+precio sucio es el valor real
+de un bono, ya que incluye
+los intereses acumulados,
+es decir, el precio sucio es la
+suma del precio de mercado
+más la parte proporcional
+del interés del cupón que
+está por vencerse y que le
+corresponde al vendedor del
+título.
+Ejemplo 10.12
+Un bono con valor nominal de $1000 y tasa de cupón del 13% anual pagadero cada
+semestre los días 11 de marzo y 11 de septiembre de cada año, vence a la par el 11 de
+marzo del 2020. Si el bono se compra el 15 de julio del 2015, utilizando el método práctico calcule el precio de mercado o precio limpio, utilizando una tasa de rendimiento
+del 15% anual capitalizable cada semestre.
+Solución
+El interés semestral del cupón es:
+I
+(1000)
+0.13
+(1)
+$65
+=
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+El diagrama de tiempo es el siguiente:
+184 días
+…
+11 marzo
+11 sept.
+11 marzo
+11 sept.
+11 sept.
+15 julio del 2015
+Fecha de compra del bono
+días
+Matemáticas financieras
+11 marzo

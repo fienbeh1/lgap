@@ -1,0 +1,67 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+III. El error de muestreo es la diferencia entre un parámetro poblacional y un estadístico de la muestra.
+IV. La distribución muestral de la media es una distribución de probabilidad de todas las posibles
+medias muestrales del mismo tamaño de muestra.
+A. Para un tamaño de muestra dado, la media de todas las posibles medias muestrales tomadas
+de una población es igual a la media de la población.
+B. Existe una menor variación en la distribución de las medias muestrales que en la distribución de
+la población.
+C. El error estándar de la media mide la variación de la distribución muestral de las medias. El error
+ X 
+
+1n
+estándar se calcula de la siguiente manera:
+(8-1)
+D. Si la población se rige por una distribución normal, la distribución muestral de la media también
+se regirá por la distribución normal con muestras de cualquier tamaño. Suponga que conoce la
+desviación estándar de la población. Para determinar la probabilidad de que una media muestral caiga dentro de determinada región, se aplica la fórmula:
+1n
+z  X  
+(8-2)
+Clave de pronunciación
+SÍMBOLO
+X
+Media de la distribución muestral
+mu subíndice X barra
+de la media
+X
+Error estándar de la población
+sigma subíndice X barra
+de la media muestral
+Ejercicios del capítulo
+19. Las tiendas de venta al menudeo en el centro comercial de North Towne Square son las siguientes:
+Elder-Beerman
+Lion Store
+County Seat
+Sears
+Bootleggers
+Kid Mart
+Deb Shop
+Formal Man
+Lerner
+Frederick’s of Hollywood
+Leather Ltd.
+Coach House Gifts
+Petries
+B Dalton Bookseller
+Spencer Gifts
+Easy Dreams
+Pat’s Hallmark
+CPI Photo Finish
+Summit Stationers
+Things Remembered
+Regis Hairstylists
+E. B. Brown Opticians
+Pearle Vision Express
+Kay-Bee Toy & Hobby
+Dollar Tree
+a) Si selecciona los números aleatorios 11, 65, 86, 62, 06, 10, 12, 77 y 04, ¿con qué tiendas es
+necesario ponerse en contacto para realizar una encuesta?
+b) Seleccione una muestra aleatoria de cuatro tiendas. Utilice el apéndice B.6.
+c) Debe aplicar un procedimiento de muestreo sistemático. Es necesario ponerse en contacto con
+la primera tienda y a continuación con cada tercer establecimiento. ¿Con qué tiendas entrará
+en contacto?
+20. Medical Mutual Insurance investiga el costo de una visita de rutina a consultorios de médicos familiares en el área de Rochester, Nueva York. La siguiente constituye una lista de médicos familiares
+de la región. Se debe seleccionar a los médicos de forma aleatoria y establecer comunicación con
+ellos para conocer el monto de sus honorarios. Los 39 médicos se codificaron del 00 al 38.
+También se indica si cuentan con consultorio propio (P), si tienen un socio (S) o si tienen un consultorio en grupo (G).

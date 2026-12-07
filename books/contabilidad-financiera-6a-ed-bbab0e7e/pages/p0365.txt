@@ -1,0 +1,58 @@
+Capítulo 10 Inmuebles, planta y equipo
+Precio de lista del equipo nuevo
+$450 000
+– Bonifi cación recibida
+(15 000)
+= Efectivo a pagar
+435 000
++ Valor en libros de equipo antiguo
+50 000
+= Costo del nuevo camión
+$485 000
+El asiento de diario es el siguiente:
+Fecha
+Detalle
+Debe
+Haber
+Equipo de transporte (nuevo)
+$485 000
+Depreciación acumulada equipo de transporte (usado)
+150 000
+Bancos
+$435 000
+Equipo de transporte (usado)
+200 000
+Para registrar la entrega del activo a cuenta del equipo de transporte nuevo, sin reconocer la utilidad.
+En síntesis, cuando se utilice el método del precio de lista (ejemplos 4A y 4B) se reconoce la ganancia o pérdida y el nuevo activo se registra a su precio de lista. Si se emplea el segundo método (ejemplos
+5A y 5B) no se reconoce la utilidad o la pérdida. Si con el método de la operación de cambio resulta
+una ganancia, el nuevo activo se registra al precio de lista menos la ganancia. Si la operación da como
+resultado una pérdida, el nuevo activo se registra al precio de lista más la pérdida.
+Para fi nes contables, así como para elaborar estados fi nancieros, puede utilizarse indistintamente
+cualquiera de los dos métodos.
+Deterioro de valor de los activos fi jos
+Las normas internacionales de información fi nanciera establecen que los activos en general sean sujetos a un análisis meticuloso para evaluar si el valor al que están registrados no se ha deteriorado. En el
+caso concreto de propiedades, planta y equipo, para determinar si se ha visto deteriorado su valor, la
+entidad aplicará la NIC núm. 36 , “Deterioro del valor de los activos”. En dicha norma se explica cómo
+debe proceder la entidad para la revisión del importe en libros de sus activos, cómo ha de determinar el
+importe recuperable de un activo y cuándo debe proceder a reconocer o, en su caso, revertir, las pérdidas
+por deterioro del valor.
+El efecto de la infl ación en propiedades,
+planta y equipo
+Se conoce como infl ación al aumento sostenido del nivel general de precios de los
+bienes y servicios comercializados en la economía de un país determinado. Dicho incremento de los precios normalmente es medido por el Índice General de Precios al
+Consumidor .
+El efecto más signifi cativo de la infl ación en propiedades, planta y equipo es el
+aumento de valor al que están registrados, ello se debe a que una inversión de este tipo
+no pierde su poder adquisitivo sino que es de esperarse que incremente su valor al
+ritmo de la infl ación.
+Inflación
+Aumento sostenido del nivel general
+de precios de los bienes y servicios
+comercializados en la economía de un
+país determinado.
+El problema principal de los activos fi jos como consecuencia de la infl ación es que pueden quedar
+subvaluados en los estados fi nancieros porque, como se mencionó, los precios aumentaron su valor
+(infl ación) y aquellos aún están registrados a su costo histórico.
+Métodos de actualización de propiedades,
+planta y equipo
+Las normas internacionales de información fi nanciera contemplan procedimientos para ajustar esta partida por efectos de la infl ación pero solo en aquellos países con economías hiperinfl acionarias (más

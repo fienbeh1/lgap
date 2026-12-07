@@ -1,0 +1,115 @@
+Solución
+a) En primer lugar se calcula el monto de la inversión; posteriormente, el monto
+se corrige eliminando la inflación ocurrida en el período.
+⎠
+⎟⎟
+=
+F
+104 000 1 + 0.07
+$111 518.1684
+⎛
+⎞
+⎝
+⎜⎜
+=
+$111 518.1684 son pesos
+corrientes.
+Por lo tanto,
+VR
+111 518.1684
+(1 + 0.00334)
+$107 144.0625
+b) Se comienza con un capital de $104 000 y se llega a un monto, expresado en
+pesos constantes (o valor real), de $107 144.0625; por lo tanto, utilizando la
+fórmula del interés compuesto se obtiene la tasa real mensual:
+(
+)
+=
++ i
+107 144.0625
+104 000 1
+R
+=
+−
+i
+107 144.0625
+104 000
+R
+i
+0.002485
+0.2485%
+R
+mensual
+i
+2.982%
+R
+anual capitalizable cada mes
+La tasa real efectiva es,
+anual real efectiva
+(
+)
+=
++
+−
+=
+i
+0.002485
+3.023%
+e
+La tasa real es positiva; por lo tanto, la inversión de Rodolfo tuvo un crecimiento real.
+Otra forma de obtener la tasa real es utilizando la fórmula de Fisher:
+0.07
+0.00334
+−
++
+=
+i
+0.00334
+0.2485%
+R
+mensual
+=
+Mediante la ecuación (6.5) se convierte la tasa real mensual a tasa real anual
+efectiva:
+anual real efectiva
+■
+(
+)
+=
++
+−
+=
+=
+i
+0.002485
+0.03023
+3.023%
+R
+Ejemplo 6.57
+Comenzando enero del 2000, Mayra invirtió cierta cantidad de dinero en oro, a través
+de la compra de centenarios en $3550 cada uno. A principios de julio del 2015 los
+vendió en $23 000 cada uno. Calcule el rendimiento obtenido en términos reales en el
+período de inversión.
+Solución
+El período de inversión fue de 15 años y 6 meses. La tasa efectiva en el período fue:
+El Centenario es una moneda de 50 pesos oro, ley 0.900.
+Tiene un diámetro de 37 mm
+y pesa 41.666 gramos, de los
+cuales 37.5 gramos son de
+oro puro. Fue emitida por
+primera vez en 1921 para
+conmemorar el centenario
+de la Independencia de
+México.
+=
+−
+=
+=
+i
+23 000
+3 550
+5.47887
+547.887%
+e
+en el período
+Matemáticas financieras

@@ -1,0 +1,83 @@
+Problemas
+P
+Problemas
+1. La refinación diaria en una pequeña refinería de Centroamérica registra, en los últimos 50 días, una producción
+promedio de 971 toneladas de productos petroquímicos
+y una desviación estándar de 21 toneladas. El gerente de
+planta quiere probar, con un nivel de significancia de
+0.05, la hipótesis de que la producción diaria en su planta tiene una media de 980 toneladas.
+con un nivel de significancia de 0.05, ¿el supervisor tiene
+la razón?
+7. El inventario en una embotelladora de refrescos no debe
+exceder de 3 000 cajas diarias. El encargado del almacén
+considera que el inventario se encuentra dentro del parámetro establecido y reporta a la gerencia que se manejan
+un menor número de cajas al día. La gerencia toma una
+muestra de ocho días y encuentra los niveles de inventario siguientes: 2 925, 2 705, 2 835, 3 065, 2 890, 3 010,
+2 830 y 2 610 cajas. Si la gerencia realiza una prueba de
+hipótesis con un nivel de significancia de 0.05, ¿tendrá
+razón el encargado del almacén?
+2. Una máquina llenadora de cereal trabaja con sacos de 20
+kg. El jefe de producción ha notado que algunos sacos
+pesan más del llenado estándar de la máquina, por lo que
+toma una muestra de 100 sacos, de la cual obtiene un
+peso promedio de 20.35 kg y una desviación estándar de
+1.6 kg. Si el jefe de producción considera un nivel de
+significancia de 0.05, ¿está en lo correcto y deberá ajustar la máquina?
+8. La Procuraduría Federal del Consumidor (Profeco), en
+México, revisa las quejas de algunos consumidores de
+refrescos. Algunos consumidores dicen que la presentación pequeña contiene 250 mililitros de producto, mientras que otros afirman que tiene más. El laboratorio de
+Profeco toma una muestra de 25 refrescos y encuentra
+que en promedio contienen 230 mililitros, con una desviación estándar de 60 mililitros. Si el nivel de significancia que usa la Profeco en sus pruebas es de 0.05, ¿a qué
+conclusión llega el laboratorio?
+3. Un estudiante en la Ciudad de México gasta en promedio
+diariamente $16.00 (con base en un estudio realizado
+dos años antes). Por otro lado, el Banco de México indica
+que tiene un control muy estricto sobre la inflación y los
+precios. Un economista tiene la hipótesis de que si esto
+es cierto, el gasto promedio del estudiante ha disminuido. Decide tomar una muestra aleatoria de 35 estudiantes. El promedio de gasto diario en esa muestra fue de
+$15.50 y una desviación estándar de $1.65. Si la hipótesis se prueba con un nivel de significancia de 0.10,
+¿tendrá razón el economista?
+9. Una compañía de computadoras lanzará al mercado un
+notebook científico, ya que considera que 60% de sus
+clientes realiza actividades orientadas a la ciencia y la
+tecnología. Una muestra de 800 clientes indica que 492
+de ellos se dedican a alguna de estas actividades. Con un
+nivel de significancia de 0.05, ¿se puede afirmar que la
+proporción de clientes estimada por la compañía es correcta?
+4. La Secretaría de Salubridad y Asistencia (SSA) hace
+pruebas de un medicamento genérico que contiene 100
+cm3. La acción de dicho medicamento es tal que el cuerpo soporta dosis excesivas sin sufrir daño. Una dosis insuficiente no produce el efecto médico deseado. La SSA
+ha adquirido este medicamento durante varios años y
+sabe que la desviación estándar de la población es de 2
+cm3. Control de calidad revisa de manera aleatoria 50
+dosis de un pedido grande, y encuentra que la media de
+contenido es de 99.75 cm3. Si la SSA establece un nivel
+de significancia de 0.10, ¿las dosis que han sido recibidas en almacén son demasiado pequeñas?
+10. La gerencia de capacitación de un banco debe garantizar
+que al menos 75% de los empleados en las sucursales ha
+concluido un curso avanzado de “buen trato al cliente”.
+Se toma una muestra aleatoria de 1 200 empleados, de
+la cual se observa que 875 de ellos ya tomó el curso de
+capacitación. Con un nivel de significancia de 5%, ¿la
+gerencia de capacitación puede confirmar lo que ha estimado?
+5. El director regional del Sistema de Ahorro para el Retiro
+(SAR) para el Edomex considera que los empleados afiliados en el Estado de México tienen en promedio un
+ahorro de $31 000.00 en sus cuentas de pensiones. Al
+tomar una muestra de 100 empleados, el director encuentra una media de $31 366.00 y una desviación estándar muestral de $1 894.00. Si el nivel de significancia es de 0.05, ¿piensa el director que tal vez el ahorro a
+la fecha sea mayor?
+11. Greenpeace, preocupada por la contaminación ambiental
+al norte de la ciudad, afirma en una audiencia pública
+que “menos de 60% de las industrias de la zona cumple
+con los estándares de cuidado ambiental”. Un funcionario de la Dirección General de Protección al Ambiente
+asiste a la reunión y cree que 60% de la planta industrial
+sí cumple con la norma. Decide probar esta hipótesis al
+nivel de significancia de 0.02, para lo cual muestrea 60
+plantas en una zona que tiene 10 000, y encuentra que
+33 de ellas cumplen con el estándar de cuidado ambiental. ¿Es válido lo que afirma Greenpeace?
+6. Una compañía que produce alimento vitaminado para perro indica que su paquete económico contiene cinco kilogramos. El supervisor de producción considera que se
+están entregando paquetes con más producto. Toma una
+muestra de seis paquetes y encuentra que los pesos son
+4.6, 6.1, 5.2, 4.8, 5.7 y 5.4 kg. Si prueba su hipótesis
+12. La Secretaría de Energía evalúa a sus empleados para
+llevar a cabo ascensos. El director de Recursos Humanos
+dice al subsecretario de Administración que aproximadamente 80% de los empleados de la Secretaría es apto

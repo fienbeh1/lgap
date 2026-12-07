@@ -1,0 +1,36 @@
+39. Resuelva el ejercicio anterior si las mensualidades son creciente en sucesión geométrica, siendo 20% el valor del gradiente.
+40. Se estima que uno de los pozos que una compañía petrolera mantiene
+en operación producirá petróleo durante 25 años más. La producción del
+pozo al final del presente año será de 40 millones de barriles e ira disminuyendo en 1 600 000 barriles por año. Si el precio actual del petróleo es
+de 54 dólares por barril y este precio se mantiene constante durante los
+próximos 5 años y de 70 dólares por barril del sexto año en adelante, calcule el valor presente de la producción total del pozo utilizando una tasa
+de interés del 14% anual.
+41. Un banco le presta a un empresario $5 000 000 con un interés del 22%
+capitali zable cada mes. El deudor tiene un plazo de 10 años para amortizar
+la deuda mediante pagos mensuales. El primer pago vence dentro de un
+mes y de ahí en adelante cada pago se aumentará en 2% mensual durante
+10 meses, de tal manera que a partir del doceavo mes, y hasta la total liquidación de la deuda, los pagos se mantendrán del mismo valor que el pago
+número 11. Calcule la cantidad que se deberá pagar al final del primer mes.
+42. Los padres de Luis deciden hacer depósitos anuales iguales en una cuenta
+bancaria y realizan el primer depósito en el quinto cumpleaños de su hijo
+y el último depósito será en el decimoquinto cumpleaños. El monto obtenido servirá para efectuar los retiros anuales mostrados en el siguiente
+diagrama de tiempo:
+175 692
+132 000
+145 200
+120 000
+159 720
+22 cumpleaños de Luis
+Si la tasa de interés anual es del 12% capitalizable cada mes,
+a) ¿qué tipo de serie forman los retiros anuales?,
+b) ¿cuál es el valor del gradiente?,
+c) ¿en qué porcentaje aumentan los retiros anuales? y
+d) ¿cuál es el valor de los depósitos anuales en los años cinco al quince,
+inclusive?
+Ejercicios especiales
+1. Deduzca la fórmula del valor futuro de una serie con gradiente geométrico g, a partir de la ecuación (9.5) y de la fórmula del interés compuesto.
+2. Utilice la fórmula desarrollada en el ejercicio anterior para resolver el siguiente ejercicio: ¿Cuánto se acumula en un año en un fondo de ahorro con depósitos mensuales vencidos que comienzan con $200 y crecen
+duplicándose sucesivamente? La tasa de interés es del 10.4% compuesto
+cada mes. Calcule, también, el valor del último depósito.
+3. Gabriela compra una casa, cuyo precio de contado es de $940 000, mediante un enganche del 25% y el resto mediante un crédito hipotecario con
+Otras anualidades

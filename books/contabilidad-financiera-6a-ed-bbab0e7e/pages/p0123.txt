@@ -1,0 +1,52 @@
+Capítulo 4 Ajustes
+Ajustes a las cuentas de ingresos
+Los ajustes que se realizan a las cuentas de ingresos son necesarios para asegurar que se hayan registrado en la contabilidad todos los ingresos obtenidos en el periodo, para que la utilidad neta sea expresada
+en forma correcta en el estado de resultados. Existen dos tipos de ajuste de ingresos:
+1. Ingresos acumulados no cobrados.
+2. Anticipos de clientes que se registran como pasivo y que, cuando se devengan, se convierten en
+ingresos.
+Todos los ajustes de ingresos acumulados pendientes de cobro e ingresos que en el momento del
+pago se registraron como pasivos, ya que no habían sido devengados, requieren de un cargo a una cuenta
+de activo o pasivo y un abono a una cuenta de ingresos. Veamos con detalle el registro contable de estos
+dos tipos de asientos de ajuste relativos a los ingresos.
+Ingresos acumulados no registrados
+Los ingresos pueden ser ganados (devengados) antes de que se reciba efectivo del cliente o se registre la
+operación en los registros contables, en otras palabras, son ingresos que se han ganado pero que aún no
+se ha cobrado el efectivo correspondiente.
+El ajuste por dichos ingresos requiere de un cargo a una cuenta por cobrar (activo) y un abono a
+una cuenta de ingresos. Algunos ejemplos típicos son las cuentas por cobrar por concepto de servicios
+realizados y las regalías por cobrar por derechos devengados por publicaciones.
+Ejemplo 1. Ingresos acumulados no registrados
+El 1 de junio Offi ce Clean, S.A., fi rmó un contrato de prestación de servicios con la empresa Limpia,
+S.A. Se acordó cobrar $15 000 mensuales, pagaderos los días 10 de cada siguiente mes. Hasta el 30
+de junio, Offi ce Clean, S.A., no había registrado asiento contable alguno en sus libros para mostrar los
+$15 000 mensuales devengados en dicho mes.
+Análisis de la información
+Aplicando la metodología de este módulo se analizará dicha transacción:
+Activo: la cuenta de clientes , que es parte de los activos de la organización, sufre un aumento, por lo
+que debe realizarse un cargo por los $15 000. Recuerda que esta cuenta forma parte de la estructura
+del balance general.
+Ingresos: la cuenta de ingresos por servicios que, como su nombre lo dice, representa un ingreso, sufre un aumento; por tanto, debe abonarse en $15 000. Esta cuenta se refl eja en el estado de resultados.
+Registro en el diario general
+El 30 de junio Offi ce Clean, S.A., deberá realizar el siguiente registro contable, que representa un
+asiento de ajuste porque afecta a una cuenta de balance y a una del estado de resultados, como ya se
+analizó:
+Offi ce Clean, S.A.
+Diario general
+Hoja 3
+Fecha
+Detalle
+Referencia
+Debe
+Haber
+Junio 30, 2014
+Clientes
+1030-1
+$15 000
+Ingresos por servicios
+4010-2
+$15 000
+Registro de los ingresos ganados pendientes de cobro el día 10 de julio de 2014.
+Clasifi cación en el mayor general
+Después de registrar en el diario general el ajuste, es necesario hacer el traspaso de los movimientos que
+afectan a cada cuenta:

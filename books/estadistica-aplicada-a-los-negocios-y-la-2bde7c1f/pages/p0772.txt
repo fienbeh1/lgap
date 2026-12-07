@@ -1,0 +1,68 @@
+Ejercicios del capítulo
+3. Una gráfica de líneas c se refiere al número de defectos por unidad.
+a) Se basa en la distribución de Poisson.
+b) El número medio de defectos por unidad es .
+c) Los límites de control se determinan a partir de la siguiente ecuación.
+c
+LCI, LCS
+c
+31c
+(19-9)
+V. El muestreo de aceptación es un método para determinar si el lote de entrada de un producto cumple con los estándares especificados.
+A. Se basa en técnicas de muestreo aleatorio.
+B. Se selecciona una muestra de n unidades de una población de N unidades.
+C. c es el número máximo de unidades defectuosas que se pueden encontrar en la muestra de n
+unidades y aún considerar aceptable el lote.
+D. Una curva CO (característica de operación) se elabora con la distribución de probabilidad binomial para determinar la probabilidad de aceptar lotes con varios niveles de calidad.
+Clave de pronunciación
+SÍMBOLO
+X
+Media de las medias muestrales
+X doble barra
+s
+Error estándar de la media
+s subíndice X
+˛X
+A2
+Constante de determinar los límites de control
+A subíndice 2
+superior e inferior de la media
+R
+Media de los rangos de las muestras
+R barra
+D4
+Constante para determinar el límite
+D subíndice 4
+de control superior del rango
+c
+Número medio de defectos por unidad
+c barra
+Ejercicios del capítulo
+19. El supervisor de producción de Westburg Electric, Inc., observó un incremento del número de
+motores eléctricos rechazados en el momento de la inspección final. De los últimos 200 motores
+rechazados, 80 defectos se debieron a un cableado deficiente, 60 tenían un cortocircuito en la
+bobina, 50 bujías defectuosas y 10 padecían otras fallas. Desarrolle un diagrama de Pareto que
+muestre las principales áreas problemáticas.
+20. Un fabricante de zapatos deportivos realizó un estudio acerca de sus nuevos zapatos para trotar.
+Los siguientes son el tipo y frecuencia de las discrepancias y fallas que se encontraron. Desarrolle
+el diagrama de Pareto que indique las principales áreas problemáticas.
+Tipo de discrepancia
+Frecuencia
+Tipo de discrepancia
+Frecuencia
+Separación de la suela
+Ruptura de agujetas
+Separación del tacón
+Defecto en ojal
+Abertura en la suela
+Otro
+21. En Rumsey’s Old Fashion las bebidas gaseosas se sirven con una máquina automática cuya operación se basa en el peso de la bebida. Cuando el proceso está bajo control, la máquina llena cada
+vaso de modo que la media total es de 10.0 onzas y el rango medio de 0.25 en el caso de muestras de 5.
+a) Determine los límites de control superior e inferior del proceso tanto de la media como del
+rango.
+b) El gerente de la tienda I-280 probó cinco bebidas gaseosas servidas la hora pasada y encontró que la media fue de 10.16 onzas y el rango de 0.35 onzas. ¿Está bajo control el proceso?
+¿Debe tomarse otra acción?
+22. Recientemente se instaló una máquina nueva para cortar y desbastar piezas grandes. Luego las
+piezas se transfieren a una pulidora de precisión. Una de las medidas críticas es el diámetro exterior. El inspector de calidad selecciona al azar cinco piezas cada media hora, mide el diámetro
+exterior y registra los resultados. Las mediciones (en milímetros) del periodo de las 8:00 a.m. a las
+10:30 a.m. son los siguientes.

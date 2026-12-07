@@ -1,0 +1,93 @@
+a una tasa nominal anual i capitalizable m veces al año. La tasa efectiva es la tasa de rendimiento que se obtiene al cabo de un año debido a la capitalización de los intereses; es
+decir, en la tasa efectiva se refleja el efecto de la reinversión de los intereses. A la tasa
+efectiva también se le llama rendimiento anual efectivo.
+Si un determinado capital es invertido a una tasa de interés anual capitalizable
+cada año, entonces el monto compuesto al final del primer año es el mismo que el
+monto obtenido por interés simple a un año de plazo. Por tal motivo, la tasa efectiva
+también puede definirse como la tasa de interés simple que produce el mismo monto en un
+año que la tasa nominal capitalizada m veces al año.
+En Estados Unidos, la tasa
+efectiva se conoce como
+apy, por sus siglas en inglés:
+annual percentage yield.
+La fórmula para obtener la tasa efectiva se obtiene de la ecuación (6.4), simplemente haciendo q  1. Esto es,
+m
+=
++
+⎛
+⎞
+⎠
+⎟⎟
+−
+i
+i
+m
+⎝
+⎜⎜
+e
+(6.5)
+Ejemplo 6.22
+¿Cuál es la tasa efectiva del dinero invertido a la tasa nominal del 22.3% capitalizable
+en forma trimestral?
+Solución
+i  22.3% anual
+m  4 períodos de capitalización en el año
+Por lo tanto,
+⎠
+⎟⎟
+−
+=
+−
+=
+=
+i
+0.223
+1.242351133
+0.242351
+24.2351%anual
+e
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Si una persona invierte dinero al 22.3% anual capitalizable cada trimestre, entonces la tasa de interés realmente ganada por la inversión es del 24.2351% anual. La tasa
+efectiva toma en cuenta la reinversión de los intereses.
+Lo anterior puede ser verificado de la siguiente forma: Si se invierten, por ejemplo,
+$500 al 22.3% capitalizable cada trimestre, durante un año, el monto es
+⎠
+⎟⎟
+=
+F
+500 1
+0.223
+$621.1755665
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Por lo tanto, la tasa de interés simple ganada en el año fue de
+=
+−
+=
+−
+=
+=
+i
+F
+P
+P t
+621.1755665
+(500)(1)
+0.242351
+24.2351% anual
+■
+Ejemplo 6.23
+¿En cuál banco invertiría usted su dinero: en el banco ABC que ofrece el 26% con capitalización diaria o en el banco XYZ que ofrece el 27.5% capitalizable cada 28 días?
+Solución
+Cuando un inversionista tiene dos o más alternativas de inversión con distintas tasas
+nominales y diferentes períodos de capitalización, la forma de decidir cuál inversión
+Matemáticas financieras

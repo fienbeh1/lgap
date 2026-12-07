@@ -1,0 +1,64 @@
+Ejercicios del capítulo
+32. La Greater Jacksonville, Florida, Real Estate Association afirma que la mediana de la renta de condominios de tres recámaras es mayor a $1 200 por mes. Una muestra de 149 unidades reveló que
+5 se rentaban exactamente por $1 200 por mes y 75 por más de esa cifra. A un nivel de significancia de 0.05, ¿es posible concluir que la mediana de la renta es mayor a $1 200 por mes?
+a) Formule H0 y H1.
+b) Establezca la regla de decisión.
+c) Haga los cálculos necesarios y tome una decisión.
+33. El Citrus Council of America quiere determinar si los consumidores prefieren jugo de naranja sin
+pulpa o con ella. Se seleccionó una muestra aleatoria de 212 consumidores. Cada miembro de la
+muestra probó un vaso pequeño, sin identificación, de una clase de jugo y luego la otra. Doce
+clientes dijeron que no tenían preferencia, 40 preferían el jugo sin pulpa y al resto le gustó el jugo
+con pulpa. Pruebe con un nivel de significancia de 0.05 que las preferencias por jugo sin pulpa y
+para jugo con pulpa son iguales.
+34. El objetivo de un proyecto de investigación comunitario es determinar si las mujeres tienen más
+conciencia respecto de la comunidad antes de casarse o después de cinco años de matrimonio.
+Se aplicó una prueba diseñada para medir la conciencia comunitaria a una muestra de mujeres
+solteras, y se les aplicó la misma prueba después de cinco años de matrimonio. Las calificaciones
+de la prueba son:
+Antes de
+Después de
+Antes de
+Después de
+Nombre
+casarse
+casarse
+Nombre
+casarse
+casarse
+Beth
+Carol
+Jean
+Lisa
+Sue
+Sandy
+Cathy
+Petra
+Mary
+Pruebe con un nivel de significancia de 0.05. H0 es: no hay diferencia en la conciencia comunitaria antes ni después del matrimonio. H1 es: hay una diferencia.
+35. ¿Hay alguna diferencia entre las tasas de divorcios anuales en condados predominantemente rurales de tres regiones geográficas, suroeste, sureste y noroeste? Pruébelo con un nivel de significancia de 0.05. Las tasas de divorcio anuales por 1 000 habitantes de los condados seleccionados al
+azar son:
+Suroeste
+5.9, 6.2, 7.9, 8.6, 4.6
+Sureste
+5.0, 6.4, 7.3, 6.2, 8.1, 5.1
+Noroeste
+6.7, 6.2, 4.9, 8.0, 5.5
+36. El gerente de producción de MPS Audio Systems, Inc., tiene interés en el tiempo de inactividad de
+los trabajadores. En particular le gustaría saber si hay una diferencia entre los minutos inactivos
+de los trabajadores del turno diurno y del turno nocturno. La información a la izquierda es el número de minutos de inactividad del día de ayer de los trabajadores en cinco días a la semana y de los
+trabajadores en seis noches a la semana. Utilice un nivel de significancia de 0.05.
+37. Los doctores Trythall y Kerns estudian la movilidad de los ejecutivos en ciertas industrias. Su
+investigación mide la movilidad a partir de una calificación basada en el número de veces que un
+ejecutivo se ha mudado, cambiado de compañía o de trabajo durante los últimos 10 años. El
+mayor número de puntos se otorga a los que se mudan y cambian de compañías, y el menor
+número de puntos a los que cambian de trabajo en la misma compañía sin mudarse. La distribución de las calificaciones no sigue la distribución normal de probabilidad. Desarrolle una prueba
+adecuada para determinar si hay una diferencia entre las calificaciones de movilidad en las cuatro
+industrias. Utilice el nivel de significancia 0.05.
+Turno
+Turno
+diurno
+nocturno
+Química
+Detallista
+Internet
+Espacial

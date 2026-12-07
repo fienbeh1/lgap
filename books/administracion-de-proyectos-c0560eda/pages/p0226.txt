@@ -1,0 +1,45 @@
+202 Administración de proyectos
+Microsoft Project
+www.offi ce.microsoft.com
+En su hoja de recursos se defi nen tanto los de trabajo (sean
+personas o no) como los materiales. Permite analizar el uso de
+recursos y grafi carlo. Incluye facilidades para la nivelación
+automática de recursos.
+WBS Chart Pro
+www.criticaltools.com
+Permite registrar recursos y asignarlos a las tareas.
+OmniPlan
+www.omnigroup.com
+Identifi ca cuellos de botella, hace seguimiento de presupuestos, distribuye las cargas de trabajo, clasifi ca los recursos y permite controlar su
+disponibilidad con un cronograma.
+Permite especifi car detalles de recursos, competencias y cronogramas por
+recursos.
+Web
+@task
+www.attask.com
+4.5.6 Ejercicios sugeridos
+1) Suponga que junto con dos amigos y una amiga han decidido realizar el proyecto
+de escalar la montaña más famosa de su país.
+a) Defina los requisitos del equipo de trabajo (tome en cuenta a todos los involucrados).
+b) Elabore la lista de involucrados.
+c) Defina roles y responsabilidades.
+d) Elabore la matriz de conocimientos y habilidades requeridos.
+e) Prepare un plan de entrenamiento tomando en cuenta los requisitos del equipo
+de trabajo, la matriz de conocimientos y las habilidades requeridas para su equipo de trabajo.
+f) Asigne roles a todos los involucrados en cada fase del proyecto.
+g) Asigne los recursos humanos a cada tarea.
+2) ¿Qué forma de pago emplearía para el equipo técnico de cada uno de los cuatro
+proyectos que se muestran en la siguiente tabla si existiera en todos los casos un
+objetivo financiero de minimizar los costos?
+Considere:
+•
+Pago mensual con contrato de
+tiempo completo por la duración del
+proyecto.
+Otro (describir).
+Pago por hora trabajada comprobado con bitácora y entregables. No hay
+acuerdo previo de número de horas.
+No hay pago de incentivo. La hora
+tiene un precio fi jo pactado.
+•
+•

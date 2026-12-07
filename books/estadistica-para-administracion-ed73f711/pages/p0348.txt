@@ -1,0 +1,61 @@
+Capítulo 8 Pruebas de hipótesis
+extremo, unilaterales o de una cola. En el cuadro 8.3 se muestra un resumen de las pruebas de
+hipótesis para diferencias entre medias cuando las muestras son grandes (n1 $ 30 y n2 $ 30).
+C
+Cuadro 8.3
+No hay diferencia entre los
+parámetros de las poblaciones
+H0 : m1 5 m2
+H1 : m1 Z m2
+El valor de la diferencia es
+menor que cero
+H0 : m12 m2 # 0
+H1 : m1 2 m2 . 0
+El valor de la diferencia es
+mayor que cero
+H0 : m1 2 m2 $ 0
+H1 : m1 2 m2 , 0
+Para probar las hipótesis establecidas en el cuadro 8.3 se utiliza el estadístico de prueba Z, el
+cual se define con la ecuación siguiente:
+2 m 2 m
+(
+)
+(
+)
+Z
+X
+X
+s 1 s
+n
+n
+donde:
+X 1 5 media de muestra 1 con n1 elementos.
+X 2 5 media de muestra 2 con n2 elementos.
+m1 5 supuesta media poblacional de la población 1.
+m2 5 supuesta media poblacional de la población 2.
+s1 5 desviación estándar conocida de la población 1.
+s2 5 desviación estándar conocida de la población 2.
+En la práctica, las desviaciones estándar de la población 1 y 2 (s1 y s2) no se conocen, por lo que
+se sustituyen en la ecuación con las desviaciones estándar calculadas de las muestras de ambas
+poblaciones (s1 y s2), y se obtiene el siguiente estadístico de prueba Z:
+2 m 2 m
+(
+)
+(
+)
+Z
+X
+X
+S
+S
+n
+n
+Finalmente, otra consideración importante para este tipo de pruebas de hipótesis consiste en suponer que las muestras se obtienen en forma independiente de dos poblaciones que se distribuyen
+normalmente.
+Los pasos para la realización de esta prueba de hipótesis son similares a los de las pruebas de
+hipótesis para una sola muestra, pero con la consideración de que el estadístico de prueba es una
+distribución de probabilidad normal estandarizada Z, la cual se define para probar la diferencia
+entre medias poblacionales mediante dos muestras grandes.
+El área de capacitación de una gran empresa aplica un examen de evaluación a dos grupos de
+empleados de la gerencia de ventas que han sido capacitados en el mismo programa de marketing,
+EJEMPLO 12

@@ -1,0 +1,95 @@
+Capítulo 3 Probabilidad
+c)
+P(F ∪ CH) =
+= 0.682;
+c) P(A) =
+d) P(H ∩ F) =.
+d)P(F|CH) =
+= 0.748
+e) P(H ∪ F) =
+28. a) P(H/C)
+二
+b) P(E/M)
+二
+f) P(F|H) =
+g) Son sucesos independientes.
+c) P(H∩C)
+二
+34. a) P(I) =
+b) P(I ∩ F)
+二
+29. a)P(H/S) =
+b) P(M /Q)
+二
+c) P(I ∪ F) =
+d) P(F|IN)=
+c) P(H ∩ T)
+二
+d) P(H∪M)=
+=1;
+e) Son independientes
+35. a) P(H∩AM)=
+b) P(M|A) =
+e) P(T ∪C∪S) =
+c) P(H∪AM)=
+d) Son independientes
+0.10
+30. a) P(A/B)
+二
+b) P(A ∩ B) = 0.10
+0.30
+，
+36. a) P(F)=
+b) P(F∩C) =
+31. a) Sin reemplazo P(A∩ B) =
+c) P(E∪C)=
+b) Con reemplazo P(A∩ B) =
+d) P(F|C) =
+e) Son independientes
+32. a) Sin sustitución P(A ∩ B) = 0.81;
+b) con sustitución P(A ∩ B) = 0.81
+37. a) P(M∩E) =
+b) P(M) =
+33. a) Cuadrode contingencia.
+Fumar
+c) P(E) =
+d) P(E/M)
+Sexo
+Fuma (F)
+No fuma (FN)
+Total
+e) Son sucesos independientes
+Hombre (H)
+Mujer (M)
+38. a) P(A)
+=
+b) P(as ∩ sd)
+二
+= 0.00452
+Total
+39. Q = (as ∩ as) = 564 / 663 = 0.8506
+b) Cuadro de probabilidad.
+40. P(C) = 0.169 o 16.9%
+41. a) P(D) = 0.0162 o 1.62%;
+Fumar
+b) P(B/D) = 0.2315 o 23.15%
+Sexo
+Fuma (F)
+No fuma (FN)
+Total
+42. a) P(D) = 0.8833; b) P(B/D) = 0.3584 o 35.84%
+Hombre (H)
+85/250
+65/250
+150/250
+43. P(M/R) = 0.02/0.10 = 0.20
+Mujer (M)
+45/250
+55/250
+100/250
+44. a) 0.4615; b) 0.325
+Total
+130/250
+120/250
+250/250
+45. a) 0.52

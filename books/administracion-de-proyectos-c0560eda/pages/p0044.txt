@@ -1,0 +1,33 @@
+20 Administración de proyectos
+El señor, a su vez, seleccionará previamente los CD de jazz que sean del aprecio de sus amigos e
+instalará el lector correspondiente.
+Discusión. ¿Cuál es la receta para preparar la omelet? ¿Qué métodos se describen?
+¿Qué importancia tienen los gustos de los invitados? ¿De qué les sirve a los anfi triones
+disponer de experiencia y los recursos adecuados? ¿Cuál es la estrategia o metodología
+general del desayuno? Si se tratara de un evento para 100 personas, ¿sería la misma receta? ¿La trabajarían igual? ¿Sería la misma metodología?
+2.1 Propósito del capítulo
+Para planifi car un proyecto es necesario saber qué se va a producir y cómo se logrará el
+producto. En este capítulo se ofrecen al lector diferentes métodos de trabajo empleados
+en la realización de proyectos para que sepa cuál de ellos elegir ante un problema determinado. El propósito es que desarrolle la habilidad para establecer —ante un entorno
+específi co— una estrategia de trabajo que le permita planifi car y ejecutar un proyecto
+concreto con las mayores posibilidades de éxito.
+2.2 Métodos de trabajo
+En el capítulo anterior defi nimos el método como una “forma de trabajo que implica un
+arreglo ordenado de manera lógica, generalmente con pasos a seguir”. Hemos elegido,
+para tratarlos aquí de forma breve, los métodos de desarrollo de productos, consultoría,
+mejora de procesos, desarrollo de software, implantación de software y evaluación de proyecto, porque nos parece que son idóneos para elaborar proyectos con mayor impacto
+económico y social.
+En un proyecto, estos métodos no necesariamente se manejan de forma independiente
+unos de otros porque, por ejemplo, se puede hacer consultoría utilizando el método de
+mejora de procesos.
+A continuación se describe sucintamente cada uno de ellos, y se menciona el documento que se tomó como referencia. (Sugerimos al lector acudir a las fuentes para
+un estudio a mayor profundidad.) Se incluye, asimismo, un ejemplo de aplicación
+de cada método para su mejor comprensión. Los métodos que trabajaremos son los
+siguientes:
+2.2.1 Desarrollo de productos con los modelos de Ulrich y Valdivia.
+2.2.2 Consultoría empresarial con la propuesta de Kubr.
+2.2.3 Mejora de procesos de negocios a partir de los métodos planteados por Harrington, y Guzmán, Pedroza y Rivera.
+2.2.4 Desarrollo de software de aplicación con base en los modelos de Rumbaugh,
+Jacobson y Booch.
+2.2.5 Implantación de software de aplicación a partir del método de Shelly.
+2.2.6 Formulación y evaluación de proyectos con el modelo de Arreola y Zambrano.

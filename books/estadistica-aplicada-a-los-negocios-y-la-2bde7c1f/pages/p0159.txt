@@ -1,0 +1,41 @@
+CAPÍTULO 4 Descripción de datos: presentación y análisis de datos
+38. En la siguiente lista aparece la cantidad de comisiones que ganaron el mes pasado los ocho miembros del personal de ventas de Best Electronics. Calcule el coeficiente de sesgo utilizando ambos
+métodos. Sugerencia: El uso de una hoja de cálculo agilizará los cálculos.
+980.9
+1 036.5
+1 099.5
+1 153.9
+1 409.0
+1 456.4
+1 718.4
+1 721.2
+39. La siguiente tabla contiene la cantidad de robos de automóviles en una ciudad grande la semana
+pasada. Calcule el coeficiente de sesgo utilizando ambos métodos. Sugerencia: El uso de una hoja
+de cálculo agilizará las operaciones.
+40. El gerente de Servicios de Información de Wilkin Investigations, una empresa privada, estudia la
+relación entre el tiempo de uso (en meses) de una máquina compuesta de impresora, copiadora y
+fax, y el costo de mantenimiento mensual de ella. El gerente elaboró el siguiente diagrama sobre
+una muestra de 15 máquinas. ¿Qué puede concluir el gerente sobre la relación entre las variables?
+$130
+Costo mensual de mantenimiento
+Meses
+41. Una compañía de seguros de automóvil arrojó la siguiente información relacionada con la edad de
+un conductor y el número de accidentes registrados el año pasado. Diseñe un diagrama de dispersión con los datos y redacte un breve resumen.
+Edad
+Accidentes
+Edad
+Accidentes
+42. Wendy’s ofrece ocho diferentes condimentos (mostaza, catsup, cebolla, mayonesa, pepinillos,
+lechuga, tomate y guarnición) para hamburguesas. El administrador de una de las tiendas recogió
+la siguiente información relativa al número de condimentos que se pidieron y el grupo de edad de
+los clientes. ¿Qué puede concluir respecto de la información? ¿Quién tiende a ordenar la mayor o
+la menor cantidad de condimentos?
+Edad
+Cantidad de condimentos
+Menos de 18
+De 18 a 40
+De 40 a 60
+60 o mayores
+3 o más
+43. La siguiente lista muestra el número de trabajadores empleados y desempleados de 20 años o
+mayores, de acuerdo con su género en Estados Unidos.

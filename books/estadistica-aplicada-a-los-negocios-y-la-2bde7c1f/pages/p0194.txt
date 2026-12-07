@@ -1,0 +1,75 @@
+5.7 Teorema de Bayes
+• Las probabilidades a priori son:
+P(A3)  .50
+P(A2)  .20
+P(A1)  .30
+La probabilidad de que Hall Electronics haya fabricado el LS-24.
+La probabilidad de que Schuller Sales haya fabricado el LS-24.
+La probabilidad de que Crawford Components haya fabricado el LS-24.
+• La información adicional es la siguiente:
+B1: el LS-24 parece defectuoso; o
+B2: el LS-24 no parece defectuoso.
+• Se dan las siguientes probabilidades condicionales.
+P(B1 ƒ A1)  .03
+La probabilidad de que un chip LS-24 fabricado por Hall Electronics
+se encuentre defectuoso.
+La probabilidad de que un chip LS-24 fabricado por Schuller Sales se
+encuentre defectuoso.
+La probabilidad de que un chip LS-24 fabricado por Crawford Components se encuentre defectuoso.
+P(B1 ƒ A2)  .05
+P(B1 ƒ A3)  .04
+• Se selecciona un chip del depósito. Como el fabricante no identificó los chips, no se está
+seguro de qué proveedor los fabricó. Desea determinar la probabilidad de que el chip
+defectuoso haya sido fabricado por Schuller Sales. La probabilidad se expresa como
+P(A2 ƒ B1).
+Observe el registro de calidad de Schuller. Es el peor de los tres proveedores. Ahora que
+ha encontrado un chip LS-24 defectuoso, sospecha que
+es mayor que
+Es decir,
+la probabilidad revisada es mayor que 0.20. Pero, ¿cuán mayor? El teorema de Bayes ofrece la
+respuesta. Como primer paso considere el diagrama de árbol de la gráfica 5-3.
+P(A2).
+P(A2 ƒ B1)
+Los eventos son dependientes, así que la probabilidad a priori de la primera rama se multiplica por la probabilidad condicional de la segunda para obtener la probabilidad conjunta. La
+probabilidad conjunta figura en la última columna de la gráfica 5-3. Para construir el diagrama
+de árbol de la gráfica 5-3, se empleó una sucesión de etapas que iban del proveedor hacia la
+determinación de si el chip era o no aceptable.
+Lo que necesita hacer es invertir el proceso. Esto es, en lugar de desplazarse de izquierda a derecha en la gráfica 5-3, necesita hacerlo de derecha a izquierda. Tiene un chip defectuoso, y quiere determinar la probabilidad de que se le haya comprado a Schuller Sales. ¿Cómo
+se consigue este objetivo? Primero considere las probabilidades conjuntas como frecuencias
+relativas de entre 1 000 casos. Por ejemplo, la posibilidad de que Hall Electronics haya fabricado un chip LS-24 defectuoso es de 0.009. Así que de 1 000 casos es de esperar 9 chips defectuosos fabricados por Hall Electronics. Observe que en 39 de 1 000 casos el chip LS-24 seleccionado será defectuoso, lo cual se calcula sumando 9  10  20. De estos 39 chips defectuosos, 10 fueron fabricados por Schuller and Sales. Por consiguiente, la probabilidad de que
+se le haya comprado un chip LS-24 es de 10/39  0.2564. Ha determinado la probabilidad revisada de
+Antes de encontrar el chip defectuoso, la probabilidad de que se le haya
+comprado a Schuller Sales era de 0.20. Esta posibilidad se ha incrementado a 0.2564.
+P(A2 ƒ B1).
+Esta información se resume en la siguiente tabla:
+Probabilidad
+Probabilidad
+Probabilidad
+Probabilidad
+Evento,
+a priori,
+condicional,
+conjunta,
+a posteriori,
+P(Ai y B1)
+P(Ai ƒ B1)
+P(B1 ƒ Ai)
+P(Ai)
+Ai
+.020/.039  .5128
+.010/.039  .2564
+.009/.039  .2308
+Hall
+.30
+.03
+.009
+Schuller
+.20
+.05
+.010
+Crawford
+.50
+.04
+.020
+1.0000
+P (B1)  .039

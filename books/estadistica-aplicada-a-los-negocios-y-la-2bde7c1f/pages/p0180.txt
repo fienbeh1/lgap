@@ -1,0 +1,50 @@
+5.4 Algunas reglas para calcular probabilidades
+Ejemplo
+Recuerde que la probabilidad de que una bolsa de verduras mixtas pese menos es de 0.025 y
+la probabilidad de que pese más es de 0.075. Aplique la regla del complemento para demostrar que la probabilidad de una bolsa con un peso satisfactorio es de 0.900. Muestre la solución en un diagrama de Venn.
+Solución
+La probabilidad de que la bolsa no tenga un peso satisfactorio es igual a la probabilidad de que
+tenga mayor peso más la probabilidad de que pese menos. Es decir que P(A o C)  P(A)  P(C)
+ .025  .075  .100. La bolsa tiene un peso satisfactorio si no tiene menos peso ni más peso;
+así que P(B)  1  [P(A)  P(C)]  1  [.025  .075]  0.900. El diagrama de Venn que representa este caso es el siguiente:
+A
+.025
+C
+.075
+no A o C
+.90
+Autoevaluación 5-3
+Se va a encuestar a una muestra de empleados de Worldwide Enterprises sobre un nuevo plan de
+cuidado de la salud. Los empleados se clasifican de la siguiente manera:
+Clasificación
+Evento
+Número de empleados
+Supervisores
+A
+Mantenimiento
+B
+Producción
+C
+1 460
+Administración
+D
+Secretarias
+E
+a)
+¿Cuál es la probabilidad de que la primera persona elegida sea:
+i)
+de mantenimiento o secretaria?
+ii ) que no sea de administración?
+b)
+Dibuje un diagrama de Venn que ilustre sus respuestas al inciso a).
+c)
+¿Los eventos del inciso a)i) son complementarios, mutuamente excluyentes o ambos?
+Regla general de la adición
+Los resultados de un experimento pueden no ser mutuamente excluyentes. Como ilustración, supongamos que Florida Tourist Commission seleccionó una muestra de 200 turistas que visitaron el estado durante el año. La encuesta reveló que
+120 turistas fueron a Disney World y 100 a Busch Gardens, cerca de Tampa. ¿Cuál es la probabilidad de que una persona seleccionada haya visitado Disney World o Busch Gardens? Si
+se emplea la regla especial de la adición, la probabilidad de seleccionar un turista que haya
+ido a Disney World es de 0.60, que se determina mediante la división 120/200. De manera similar, la probabilidad de que un turista vaya a Busch Gardens es de 0.50. La suma de estas probabilidades es de 1.10. Sin embargo, sabemos que esta probabilidad no puede ser mayor que 1.
+La explicación es que muchos turistas visitaron ambas atracciones turísticas y se les ha contado dos veces. Una revisión de las respuestas de la encuesta reveló que 60 de los 200
+encuestados visitó, en realidad, ambas atracciones turísticas.
+Para responder cuál es la probabilidad de elegir a una persona que haya visitado Disney
+World o Busch Gardens, 1) sume la probabilidad de que un turista haya visitado Disney World

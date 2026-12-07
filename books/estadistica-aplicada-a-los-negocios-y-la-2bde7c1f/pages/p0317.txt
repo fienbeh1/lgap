@@ -1,0 +1,60 @@
+CAPÍTULO 8 Métodos de muestreo y teorema central del límite
+b) ¿Qué sucede con la distribución muestral de la media si aumenta el tamaño de la muestra?
+c) Cuando se utiliza la distribución de la media muestral para aproximar la media poblacional,
+¿cuál es el beneficio de utilizar tamaños muestrales más grandes?
+25. Hay 25 moteles en Goshen, Indiana. El número de habitaciones en cada motel es el siguiente:
+90 72 75 60 75 72 84 72 88 74 105 115 68 74 80 64 104 82 48 58 60 80 48 58 100
+a) De acuerdo con la tabla de números aleatorios (apéndice B.6), seleccione una muestra aleatoria de cinco moteles de esta población.
+b) Obtenga una muestra sistemática seleccionando un punto de partida aleatorio entre los primeros cinco moteles y después haga una selección cada quinto motel.
+c) Suponga que los últimos cinco moteles son de tarifas rebajadas. Describa la forma en que
+seleccionaría una muestra aleatoria de tres moteles normales y dos de tarifas rebajadas.
+26. Como parte de su programa de servicio al cliente, United Airlines seleccionó de forma aleatoria a
+10 pasajeros del vuelo de hoy que parte de Chicago a Tampa a las nueve de la mañana. A cada
+pasajero de la muestra se le hará una entrevista a fondo en relación con las instalaciones, servicios, alimentos, etc., en los aeropuertos. Para identificar la muestra, a cada pasajero se le proporcionó un número al abordar la nave. Los números comenzaron por 001 y terminaron en 250.
+a) Seleccione al azar 10 números con ayuda del apéndice B.6.
+b) La muestra de 10 pudo seleccionarse con una muestra sistemática. Elija el primer número con
+ayuda del apéndice B.6 y, después, mencione los números con los que se entrevistará.
+c) Evalúe ambos métodos. Señale las ventajas y posibles desventajas.
+d ) ¿De qué otra forma se puede seleccionar una muestra aleatoria de los 250 pasajeros?
+27. Suponga que el profesor de estadística le aplicó seis exámenes durante el semestre. Usted obtuvo las siguientes calificaciones (porcentaje corregido): 79, 64, 84, 82, 92 y 77. En lugar de promediar las seis calificaciones, el profesor le indicó que escogería dos al azar y calcularía el porcentaje final con base en dos porcentajes.
+a) ¿Cuántas muestras de dos calificaciones se pueden tomar?
+b) Enumere todas las muestras posibles de tamaño 2 y calcule la media de cada una.
+c) Calcule la distribución muestral de la media y compárela con la media de la población.
+d ) Si usted fuera estudiante, ¿le gustaría este sistema? ¿Sería diferente el resultado si se eliminara la calificación más baja? Redacte un breve informe.
+28. En la oficina del First National Bank, ubicada en el centro de la ciudad, hay cinco cajeros automáticos. La semana pasada cada uno de los cajeros incurrió en el siguiente número de errores: 2, 3,
+5, 3 y 5.
+a) ¿Cuántas muestras de dos cajeros se pueden seleccionar?
+b) Escriba todas las muestras posibles de tamaño 2 y calcule la media de cada una.
+c) Calcule la distribución muestral de la media y compárela con la media de la población.
+29. El departamento de control de calidad tiene cinco empleados técnicos en el turno matutino. A continuación aparece el número de veces que cada técnico indicó al supervisor de producción que
+interrumpiera el proceso durante la última semana.
+Técnico
+Interrupciones
+Técnico
+Interrupciones
+Taylor
+Rousche
+Hurley
+Huang
+Gupta
+a) ¿Cuántas muestras de dos técnicos se forman con esta población?
+b) Enumere todas las muestras de dos observaciones que se pueden tomar y calcule la media de
+cada muestra.
+c) Compare la media de la distribución muestral de la media con la media de la población.
+d) Compare la forma de la distribución de la población con la forma de la distribución muestral de
+la media.
+30. The Appliance Center cuenta con seis representantes de ventas en su sucursal del norte de
+Jacksonville. A continuación aparece el número de refrigeradores que vendió cada uno de ellos el
+último mes.
+Refrigeradores
+Refrigeradores
+Vendedor
+vendidos
+Vendedor
+vendidos
+Zina Craft
+Jan Niles
+Woon Junge
+Molly Camp
+Ernie DeBrul
+Rachel Myak

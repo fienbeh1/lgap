@@ -1,0 +1,70 @@
+CAPÍTULO 7 Distribuciones de probabilidad continua
+.5000
+Neumático reemplazado
+si no llega a esta
+cantidad de millas
+.4600
+4% o .0400
+Escala en millas
+μ
+67 900
+X
+?
+Al sustituir estos valores en la fórmula (7-5), se obtiene:
+z
+X
+X
+67 900
+2 050
+Observe que hay dos incógnitas, z y X. Para determinar X, primero calcule z, y después despeje X. Observe que el área que se encuentra por debajo de la curva normal a la izquierda de
+ es de 0.5000. El área entre  y X es de 0.4600 y se determina al restar 0.5000 – 0.0400. En
+seguida consulte el apéndice B.1. Busque en la tabla el área más próxima a 0.4600. El área
+más cercana es 0.4599. Siga por los márgenes de este valor y lea el valor z de 1.75. Como el
+valor se encuentra a la izquierda de la media, en realidad es de –1.75. Estos pasos se ilustran
+en la tabla 7-3.
+TABLA 7-3 Áreas seleccionadas debajo de la curva normal
+z …
+.03
+.04
+.05
+.06
+1.5
+.4370
+.4382
+.4394
+.4406
+1.6
+.4484
+.4495
+.4505
+.4515
+1.7
+.4582
+.4591
+.4599
+.4608
+1.8
+.4664
+.4671
+.4678
+.4686
+A partir de que sabe que la distancia entre  y X es de –1.75, o z  –1.75, puede despejar X (millaje mínimo garantizado):
+z
+X
+67 900
+2 050
+1.75
+X
+67 900
+2 050
+1.75(2 050)
+X
+67 900
+X
+67 900
+1.75(2 050)
+64 312
+Por consiguiente, Layton puede anunciar que reemplazará de forma gratuita cualquier neumático que se desgaste antes de llegar a las 64 312 millas, y la empresa sabrá que sólo 4% de los
+neumáticos se sustituirá de acuerdo con este plan.
+Excel también puede encontrar el valor del millaje. Vea la siguiente captura de pantalla. Los
+comandos necesarios se dan en la sección Comandos de software, al final del capítulo.

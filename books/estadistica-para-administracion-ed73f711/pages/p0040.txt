@@ -1,0 +1,51 @@
+Capítulo 1 Estadística descriptiva Parte 1
+En las proporciones no se multiplica el cociente resultante por 100, ya que la relación se establece
+con respecto a la unidad. Los porcentajes y las proporciones ofrecen la misma información, aunque los primeros se emplean más por ser más fácil su comprensión.
+Matemáticamente, la proporción se define como:
+Proporción de
+Número de elementos de
+Total de elementos en el universo
+n
+n
+N
+(1.2)
+En una unidad habitacional de cuatro edificios de una colonia de Celaya, Guanajuato, el total de
+personas que aparecen en el padrón electoral es de 80.
+EJEMPLO 9
+C
+Cuadro 1.23
+Sexo
+Número de personas en el padrón electoral
+Mujeres
+Hombres
+Total
+Utiliza la definición de porcentaje y calcula las proporciones.
+Proporción mujeres
+Número de mujeres
+Total de personas
+En el cuadro 1.23 se muestra que del número de personas de la unidad habitacional que aparecen en el padrón electoral hay tres mujeres por cada cuatro habitantes, y un hombre por cada
+cuatro habitantes.
+C
+Cuadro 1.24
+Sexo
+Número de personas en el padrón electoral
+Proporción
+Fracción decimal
+Mujeres
+3/4
+0.75
+Hombres
+1/4
+0.25
+Total
+4/4
+1.0
+Fuente: Datos hipotéticos.
+La suma de todas las proporciones de un conjunto universal suma uno, siempre y cuando los
+subconjuntos sean mutuamente excluyentes entre sí (cuadro 1.24)
+proporción de mujeres + proporción de hombres 5 1
+0.75 1 0.25 5 1
+Las proporciones se utilizan mucho en los cálculos estadísticos; sin embargo, al presentar un
+reporte preliminar o la presentación final de las cifras se acostumbra emplear porcentajes.
+Razones
+La relación o razón de dos cantidades es el resultado de la comparación de estas. Las cantidades pueden compararse de dos formas:

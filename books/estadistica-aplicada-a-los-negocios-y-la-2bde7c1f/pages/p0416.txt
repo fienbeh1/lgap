@@ -1,0 +1,63 @@
+11.4 Comparación de medias poblacionales con desviaciones estándares desconocidas
+Autoevaluación 11-4
+Con frecuencia para las compañías es útil saber quiénes son sus clientes y cómo se convirtieron en
+lo que son. Una compañía de tarjetas de crédito tiene interés en saber si el tarjetahabiente la solicitó por interés propio o si fue contactado por teléfono por un agente. La compañía obtuvo la información muestral siguiente respecto de los saldos al final del mes de los dos grupos.
+Fuente
+Media
+Desviación estándar
+Tamaño de la muestra
+Solicitantes
+$1 568
+$356
+Contactados
+1 967
+¿Es razonable concluir que el saldo medio de los tarjetahabientes que fueron contactados por teléfono es mayor que el de quienes solicitaron la tarjeta por cuenta propia? Suponga que las desviaciones estándares de las poblaciones no son iguales. Utilice el nivel de significancia 0.05.
+a)
+Formule las hipótesis nula y alternativa.
+b)
+¿Cuántos grados de libertad hay?
+c)
+¿Cuál es la regla de decisión?
+d)
+¿Cuál es el valor del estadístico de prueba?
+e)
+¿Cuál es su decisión respecto de la hipótesis nula?
+f)
+Interprete el resultado.
+Ejercicios
+En los ejercicios 19 y 20 suponga que las poblaciones muestrales no tienen desviaciones estándares
+iguales y utilice el nivel de significancia 0.05: a) determine el número de grados de libertad, b) formule
+la regla de decisión, c) calcule el valor del estadístico de prueba y d) tome su decisión acerca de la hipótesis nula.
+19. Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1  2
+Una muestra aleatoria de 15 elementos de la primera población reveló una media de 50 y una desviación estándar de 5. Una muestra de 12 elementos para la segunda población reveló una media
+de 46 y una desviación estándar de 15.
+20. Las hipótesis nula y alternativa son:
+H0: 1  2
+H1: 1 7 2
+Una muestra aleatoria de 20 elementos de la primera población reveló una media de 100 y una
+desviación estándar de 15. Una muestra de 16 elementos de la segunda población reveló una
+media de 94 y una desviación estándar de 8. Utilice un nivel de significancia de 0.05.
+21. En un artículo reciente en The Wall Street Journal se comparó el costo de adopción de niños de
+China con el de Rusia. En una muestra de 16 adopciones de China, el costo medio fue $11 045,
+con una desviación estándar de $835. En una muestra de 18 adopciones de niños de Rusia, el
+costo medio fue $12 840, con una desviación estándar de $1 545. ¿Puede concluir que el costo
+medio de adoptar niños es mayor en Rusia? Suponga que las dos desviaciones estándares poblacionales no son iguales. Utilice el nivel de significancia de 0.05.
+22. Suponga que usted es un experto en la industria de la moda y desea reunir información para comparar la cantidad mensual que ganan las modelos que vistieron ropa de Liz Claiborne con respecto a las que modelaron ropa de Calvin Klein. La siguiente es la cantidad (en miles de dólares) que
+gana al mes por una muestra de modelos de Liz Claiborne:
+$5.0
+$4.5
+$3.4
+$3.4
+$6.0
+$3.3
+$4.5
+$4.6
+$3.5
+$5.2
+4.8
+4.4
+4.6
+3.6
+5.0

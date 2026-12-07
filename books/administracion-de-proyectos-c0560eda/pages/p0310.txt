@@ -1,0 +1,58 @@
+286 Administración de proyectos
+6.5 Herramientas de software
+TIPO DE
+PRODUCTO/REFERENCIA
+LICENCIA
+KPlato
+No cubren el proceso de cierre
+www.koffi ce.org/kplato
+Open Workbench
+www.openworkbench.org
+De escritorio
+TaskJuggler
+www.taskjuggler.org
+Código abierto
+GANTT Project www.
+ganttproject.biz
+dotProject
+Se puede hacer un ejercicio de lecciones
+aprendidas.
+www.dotproject.net
+Permite modelar el proceso de cierre, así como
+la documentación asociada; se puede hacer un
+ejercicio de lecciones aprendidas.
+Project.net
+Web
+www.project.net
+ProjectPier
+Se puede efectuar un ejercicio de lecciones
+aprendidas.
+www.projectpier.org
+Primavera
+www.primavera.com
+Cubre el ciclo de vida completo desde el inicio
+hasta el cierre.
+De escritorio
+Se puede efectuar un ejercicio de lecciones
+aprendidas si se conecta con Project Server y
+Share Point.
+Microsoft Project
+Comercial
+www.offi ce.microsoft.com
+@task
+www.attask.com
+Permite modelar el proceso de cierre, así como
+la documentación asociada.
+Web
+Permite modelar el proceso de cierre y la
+documentación asociada. Se puede efectuar un
+ejercicio de lecciones aprendidas.
+Agilsuite
+www.interagil.com
+6.6 Ejercicios sugeridos
+1) Durante la junta de revisión para cierre del proyecto “Presentación de prótesis de
+mano M8b en feria estudiantil” se produjo el reporte de cierre que se muestra enseguida.
+a) Diseñe una lista de verificación para cierre de proyectos, aplíquela y sugiera
+cómo mejorar este reporte.
+b) Diseñe una lista de verificación que ayude a los miembros del equipo y a otros
+involucrados a registrar las lecciones aprendidas en este proyecto.

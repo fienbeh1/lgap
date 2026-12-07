@@ -1,0 +1,36 @@
+Por lo tanto,
+Valor en libros = 184 000 – 163 927.27 = 20 072.73 dólares
+■
+Ejercicios 11.3
+Use el método de depreciación de la suma de dígitos en cada uno de los siguientes ejercicios.
+1. Un agricultor compró un tractor en $640 000. Tiene una vida estimada
+de 6 años y un valor de desecho del 18% del costo. Elabore la tabla de
+depreciación.
+2. Un despacho de abogados renueva el mobiliario de la oficina con una inversión de $175 000. Suponiendo una vida útil de 5 años y un valor de
+salvamento de 0, elabore la tabla de depreciación.
+3. Calcule la depreciación anual de una laptop que cuesta $19 400, su valor de
+desecho es de $2500 y tiene una vida útil de 4 años.
+4. Un edificio de oficinas cuesta $5 000 000 y se le estima una vida útil de
+60 años, con un valor de salvamento del 20% de su costo inicial. Determine
+la depreciación anual para los primeros 3 años y los últimos 3 años.
+5. Un hospital adquiere un equipo de rayos X con valor de $1 465 000. La vida útil
+de este equipo es de 18 años y su valor de salvamento se calcula en $300 000.
+¿Cuál es la depreciación acumulada y el valor en libros después de 10 años?
+6. La cafetería de una universidad compró mobiliario y equipo por $970 000.
+Se estima una vida útil de 5 años y un valor de desecho de $50 000. Sin
+elaborar la tabla de depreciación, determine la depreciación acumulada y
+el valor en libros al cabo de 3 años.
+11.4 Método del porcentaje fijo
+Este método consiste en utilizar un porcentaje de depreciación constante, llamado
+tasa de depreciación, sobre el valor en libros. Como el valor en libros es una cantidad
+que disminuye cada año, la base sobre la cual se aplica la tasa de depreciación es variable y, por lo tanto, los cargos anuales por depreciación son mayores en los primeros
+años de vida del activo y van disminuyendo cada año.
+La depreciación anual viene dada por la siguiente ecuación:
+D  Vd
+(11.6)
+en donde d es la tasa de depreciación y V es el valor en libros del año inmediato anterior al del año cuya depreciación anual se desea calcular.
+Ejemplo 11.11
+Un laboratorio de análisis clínicos compró un aparato para realizar análisis de biometría
+hemática. El costo del aparato fue de 60 000 dólares y tiene una vida útil de 5 años. Si se
+aplica una tasa de depreciación del 35% anual, elabore la tabla de depreciación.
+Depreciación

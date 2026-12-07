@@ -1,0 +1,192 @@
+Capítulo 2
+Estadística descriptiva
+Parte 2
+29.
+Frecuencia
+Poligono de Frecuencias
+Frecuencia
+Histograma de trecuencias
+Media =7.37
+Mediana =7.54
+Moda =8.03
+d1=2
+d2=3
+Varianza =1.1629
+Desviación Estándar=1.0784
+Desviación media = 2.23
+4.86
+5.65
+6.35
+7.05
+0.45
+9.15
+4.9
+6.0
+6.7
+7.4
+3.8
+Intervalos de ciase
+Marca de clase
+30.
+t= 4
+Media = 49.87
+d1= 8
+Mediana = 49.71
+Núm.
+Intervalos de clase
+x
+f
+Error = 0.5
+Varianza = 116.22
+d2= 3
+22.5
+26.5
+24.5
+Desviación estándar 10.78
+Mada = 49.41
+26.5
+30.5
+28.5
+30.5
+34.5
+32.5
+Sesgo= positivo o la derecha
+moda < mediana < media
+9.45< 49.71 <49.8
+34.5
+38.5
+36.5
+38.5
+42.5
+40.5
+42.5
+46.5
+44.5
+Primer examen de Teoria del Módulo
+46.5
+50.5
+48.5
+Historia y Sociedad
+Frecuencia
+50.5
+54.5
+52.5
+54.5
+58.5
+56.5
+58.5
+62.5
+60.5
+62.5
+66.5
+64.5
+66.5
+70.5
+68.5
+70.5
+74.5
+72.5
+74.5
+78.5
+76.5
+25 5 2 5 5 5 155
+Total
+Calificaciones
+31.
+33.
+Estadísticos
+Resultados
+Estadisticos
+Resultados
+Media
+4.43
+Media
+24.3
+Mediana
+4.5
+Error tipico
+1.91
+Moda
+Mediana
+Desviación estándar
+1.68
+Moda
+Varianza de la muestra
+2.81
+Desviación estándar
+8.54
+Curtosis
+-0.40
+Varianza de la muestra
+72.85
+Coeficiente de asimetria
+0.01
+Curtosis
+-0.45
+Rango
+Coeficiente de asimetria
+0.12
+Cuartil 1
+Rango
+Cuartil 3
+5.75
+Nivel de confianza (95.0%)
+3.99
+Desviación promedio
+1.37
+32.
+34.
+Hombres
+Resultados
+Mujeres
+Resultados
+Estadísticos
+Resultados
+Media
+170.02
+Media
+62.68
+Media
+58.05
+Mediana
+Mediana
+Mediana
+58.5
+Moda
+Moda
+Moda
+Desviación estándar
+12.65
+Desviación estándar
+16.59
+Desviación estándar
+15.77
+Varianza de la muestra
+160.15
+Varianza de la muestra
+275.25
+Varianza de la muestra
+248.72
+Curtosis
+-0.18
+Curtosis
+-0.38
+Curtosis
+-0.66
+Coeficiente de asimetria
+-0.32
+Coeficiente de asimetria
+0.11
+Coeficiente de asimetria
+-0.22
+Rango
+Rango
+Rango
+Minimo
+Minimo
+Cuartil 1
+Máximo
+Máximo
+Cuartil 2
+Suma
+Suma

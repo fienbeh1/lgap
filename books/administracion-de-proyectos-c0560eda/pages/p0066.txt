@@ -1,0 +1,33 @@
+42 Administración de proyectos
+GPS
+(from actors)
+Capturar atributos del camino
+<<include>>
+<<extend>>
+<<communicate>>
+Trazar un camino
+Usuario
+(from actors)
+GuardarBD
+(from GuardarBD)
+<<include>>
+<<communicate>>
+Editar información/eliminar camino
+Figura 2.2 Diagrama de caso de uso refi nados en el análisis.
+El modelo de análisis se refi nó para obtener el modelo de diseño, que resultó en seis paquetes o
+módulos. El primero de ellos es un módulo de interfaz, que contiene las clases para la conexión
+al receptor GPS; el segundo es un paquete de control para análisis de los mensajes; el tercero se
+encarga de la conexión con la base de datos; el cuarto es responsable de toda la interfaz con el
+usuario, y los otros dos módulos contienen la codifi cación de las clases del dominio del problema
+e implementan casi todos los requerimientos del usuario.
+3. Implementación
+En esta fase se codifi có el sistema en lenguaje Java tomando como entrada el modelo de diseño
+y el prototipo aprobado. El tamaño del producto fue de 6 000 líneas de código Java estructuradas
+en tres capas: interfaces, control y negocio.
+Las pruebas de unidad y la depuración de las anomalías resultantes se realizaron en tres semanas.
+4. Pruebas
+Las pruebas de integración y de estrés se realizaron externamente.
+Como podemos apreciar, esta forma de trabajo propuesta tiene elementos en común con el
+método de desarrollo de productos. Considerando en este caso actividades propias de la ingeniería
+de software; podemos ver también que el desarrollo de software constituye una labor muy compleja
+y, en consecuencia, de riesgo.

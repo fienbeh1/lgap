@@ -1,0 +1,42 @@
+Medidas de dispersión o de variabilidad
+Cálculo de la desviación estándar muestral o poblacional en Excel
+Este cálculo se obtiene por medio de las funciones:
+Desviación estándar muestral:
+5DESVEST(rango de datos de la muestra)
+Desviación estándar poblacional:
+5DESVESTP(rango de datos de la población)
+La fórmula para calcular la desviación estándar muestral se modifica en el denominador de n
+a n21; es decir, esta desviación se calcula con la varianza corregida o cuasivarianza.
+Para la muestra de datos del ejemplo 2.35, el cálculo de la desviación estándar de la muestra
+en una hoja electrónica que tiene los datos capturados en las celdas C4 a C13 es:
+5DESVEST(C4:C13)
+cuyo resultado en la celda F9 es 2.31.
+Distribución de frecuencia normal
+Cuando un conjunto de valores está normalmente distribuido, de acuerdo con la línea discontinua
+de la curva normal de la figura 2.16, se deben cumplir las siguientes características para que la
+curva tenga dicha forma:
+La media, la mediana y la moda coinciden en el centro de la distribución, y tendrán el mismo
+valor.
+Es simétrica con respecto al valor central, tiene forma de campana.
+Es unimodal.
+Tiene dos colas que se extienden: una hacia el lado derecho y otra hacia el izquierdo en forma
+indefinida desde el centro y se aproximan al eje de las abscisas, pero nunca lo tocan.
+Los porcentajes de todos los valores de la población se encuentran en: 61s, 62s, 63s (desviaciones estándar), de la media (m).
+99%
+95%
+68%
+m 2 3s
+m 1 3s
+m 2 2s
+m 1 2s
+m 2 s
+m
+m 1 s
+F
+Figura 2.16
+Cuando se describe una población estadística mediante la curva normal perfectamente simétrica, entonces puede utilizarse la regla empírica para expresar el porcentaje aproximado de los
+valores de la población que se encuentran dentro de un número determinado de desviaciones estándar desde la media de la población. La regla empírica se usa para 1s, 2s y 3s desviaciones
+estándar.
+Cuando los valores se encuentran distribuidos normalmente o en forma de campana, aproximadamente 68% de los valores se encuentra dentro de más menos una desviación estándar (61s)
+de la media (m). Aproximadamente 95% está dentro de más menos dos desviaciones estándar, y
+casi todos los valores están dentro de más menos tres desviaciones estándar de la media.

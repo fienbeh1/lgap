@@ -1,0 +1,55 @@
+17.2 Prueba de bondad de ajuste: frecuencias esperadas iguales
+empleados de una aerolínea en una de tres categorías: personal de vuelo, apoyo terrestre
+y personal administrativo, tendría k  1  3  1  2 grados de libertad.
+3.
+La distribución ji cuadrada tiene un sesgo positivo. Sin embargo, a medida que aumenta el número de grados de libertad, la distribución comienza a aproximarse a la distribución
+normal. La gráfica 17-2 muestra las distribuciones de grados de libertad seleccionados. Observe que, para los 10 grados de libertad, la curva se aproxima a una distribución
+normal.
+La forma de la distribución
+2 se aproxima a una distribución normal conforme gl
+aumenta.
+.40
+gl = 1
+.30
+Probabilidad
+.20
+gl = 3
+gl = 5
+gl = 10
+.10
+.00
+0 1 2 3 4 5 6 7 8 9 10
+11 12 13 14 15 16 17 18 19
+Valores ji cuadrada (2)
+GRÁFICA 17-2 Distribuciones ji cuadrada de grados de libertad seleccionados
+Autoevaluación 17-1
+La directora de recursos humanos de Georgetown Paper, Inc., está preocupada por el absentismo
+entre los trabajadores por hora, por lo que decide tomar una muestra de los registros de la compañía y determinar si el absentismo está distribuido de manera uniforme en toda la semana de seis
+días. Las hipótesis son:
+H0: El absentismo está distribuido de manera uniforme en toda la semana de trabajo.
+H1: El absentismo no está distribuido de manera uniforme en toda la semana de trabajo.
+Los resultados de la muestra son:
+Número de ausencias
+Número de ausencias
+Lunes
+Jueves
+Martes
+Viernes
+Miércoles
+Sábado
+a)
+¿Cómo se denominan los números 12, 9, 11, 10, 9 y 9?
+b)
+¿Cuántas categorías (celdas) hay?
+c)
+¿Cuál es la frecuencia esperada de cada día?
+d)
+¿Cuántos grados de libertad hay?
+e)
+¿Cuál es el valor crítico de ji cuadrada con un nivel de significancia de 1%?
+f)
+Calcule el estadístico de prueba 2.
+g)
+¿Cuál es su regla de decisión respecto de la hipótesis nula?
+h)
+Específicamente, ¿qué le indica lo anterior a la directora de recursos humanos?

@@ -1,0 +1,33 @@
+15.2 Números índice simples
+Ejemplo
+De acuerdo con el Bureau of Labor Statistics, en 2000 el salario promedio por hora de los obreros en Estados Unidos era de $14.02. En 2009, fue $18.62. ¿Cuál es el índice de salarios por
+hora de los obreros en 2009 con base en los datos de 2000?
+Solución
+Es 132.81, determinado por:
+P
+Salario por hora en 2009
+Salario por hora en 2000 (100)
+$18.62
+$14.02 (100)
+132.81
+Por lo tanto, el salario por hora de 2009 comparado con el de 2000 fue de 132.81%. Esto significa que el salario aumentó en 32.81% por hora durante el periodo, determinado por 132.81
+ 100.0  32.81.
+Puede revisar la información más reciente sobre salarios, los Índices de Precios al
+Consumidor y otros valores relacionados con los negocios en el sitio de internet del Bureau of
+Labor Statistics (BLS), http://www.bls.gov, haga clic en Wages. En la siguiente tabla se muestran algunos estadísticos del BLS.
+Ejemplo
+Un índice también compara un artículo con otro. La población de la provincia canadiense de
+Columbia Británica en 2010 fue de 4 494 232, y en Ontario, 13 069 182. ¿Cuál es el índice de
+población de la Columbia Británica comparado con el de Ontario?
+Solución
+El índice de población de Columbia Británica es 34.4, determinado por:
+P
+Población de Columbia Británica
+Población de Ontario
+(100)
+4 494 232
+13 069 182 (100)
+34.4
+Esto indica que la población de Columbia Británica suma 34.4% (cerca de un tercio) de
+la población de Ontario, o que la población de la Columbia Británica es 65.6% menor que la
+población de Ontario (100  34.4  65.6).

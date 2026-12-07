@@ -1,0 +1,78 @@
+C111
+Caso 7 SGI frente a Dell: La competencia en la industria de los servidores y de la computación en nube
+empresa puede pedir un centro de datos en un contenedor, agregar energía, agua fría y una conexión de red y
+actualizar su centro existente de datos. Algunos de los primeros contenedores de Dell estaban destinados a un nuevo
+centro de datos de Microsoft en Chicago. Microsoft había
+estado ejerciendo presión para que se elaborara una plataforma basada en su software para servidor; y Dell es el
+comprador más grande de software de Microsoft. Esto
+fue un duro golpe para SGI; después de haber vendido
+algunos cuantos sistemas ICE Cube a Microsoft, estaba
+compitiendo directamente con Dell por el negocio de sus
+principales clientes como Amazon.com y Facebook. Dell
+estaba listo y dispuesto a pelear con este rival menor por
+los pedidos de estos clientes, a pesar de los márgenes de
+utilidad mínimos, quizá para sacar a SGI del mercado.
+mercado de los servidores a la medida, lo cual suponía
+una competencia frontal con SGI. Para 2009, los ingresos mundiales por los servidores blade había aumentado
+a más de $5 000 millones a pesar de la recesión; no obstante, IBM y HP controlaban 80% del mercado.
+Por tanto, a pesar de sus avances en el desarrollo de
+soluciones vanguardistas de enfriamiento y personalización de servidores, SGI aún seguía luchando por competir con sus rivales más grandes, como Dell, que tenía en la
+mira la base de clientes de SGI con ofertas de productos
+de precio bajo. Pero, como Mark Barrenechea comentó
+en 2008: “Sin lugar a dudas, no considero a Dell un innovador; lo veo más bien como un depredador de precios”.
+Barrenechea culpó a Dell debido a su estrategia de derrotar a SGI mediante ofertas de servidores a precios cada
+vez más bajos, además de estar fabricando servidores a
+la medida de las necesidades de los clientes. Como consecuencia, los márgenes de utilidad en el segmento del
+mercado de servidores hechos a la medida se redujeron al
+mínimo. De hecho, Dell pudo utilizar sus habilidades de
+administración de la cadena de suministro de bajo costo,
+debido a su enorme poder de compra, para contrarrestar
+la ventaja competitiva de SGI basada en sus habilidades
+únicas para diseñar de servidores de alta densidad, compactos y eicientes en el consumo de energía.
+Otra señal de que Dell no estaba dispuesto a dar un
+respiro a su pequeño rival se observó en mayo de 2009,
+cuando Dell anunció que estaba expandiendo su gama
+de potentes servidores blade para incluir un nuevo producto orientado a los negocios de internet, como Amazon y Google, el cual promovía la computación en nube.
+El nuevo Dell XS11-VX8 consume sólo una décima parte
+de la energía de un servidor típico, pero tiene una enorme
+capacidad de procesamiento que puede manejar millones
+de solicitudes de usuarios de internet para páginas web
+de negocios basados en internet. Este nuevo servidor utiliza un chip ahorrador de energía de Via Technologies,
+una empresa taiwanesa que es prácticamente el único
+fabricante de los chips X86 cuya patente controla Intel
+y que ha licenciado a AMD y a VIA Technologies. El
+nuevo servidor de Dell pondrá a prueba la airmación de
+SGI de ser el fabricante de servidores hecho a la medida
+(customizados) más ecológicos y eicientes en el consumo de energía en el mercado. A pesar de la recesión,
+las empresas esperan gastar alrededor de $100 mil millones en 2009 en hardware y software de centros de datos,
+así que hay mucho en juego para SGI, y Dell.
+Los ingresos de SGI colapsaron a $39 millones de
+$111 millones en el último trimestre de 2008, en comparación con 2007, y sus márgenes brutos pasaron de 25%
+positivo a 15% negativo. La empresa advirtió que la
+baja cantidad de pedidos de sus dos clientes más grandes
+habían ocasionado una caída de 21% en los ingresos.
+Sin embargo, Barrenechea airmó que en el segmento de
+servidores hechos a la medida, el descuento de precios
+no era una estrategia a largo plazo y que SGI seguiría
+siendo un competidor viable, aunque se necesitaran dos,
+cuatro u ocho trimestres para obligar a Dell a abandonar su política de reducción de precios.
+Algunos analistas pensaron que Dell podría intentar
+una toma hostil de SGI para ganar acceso a su tecnología patentada. No obstante, en diciembre de 2008, Dell
+anunció que también ingresaría al mercado de contenedores móviles de centros de datos con un diseño de servidor
+único de dos pisos con el nombre código “Humidor”. Un
+contenedor Dell almacena 1 300 servidores y sus sistemas
+de redes y almacenamiento asociados; el otro contenedor almacena toda la energía necesaria y los dispositivos
+de enfriamiento. Dell adoptó esta solución debido a que
+puede equipar su par de contenedores con hardware y
+software estándar y evitar la necesidad de utilizar tecnología patentada como la de SGI. Una vez más, en lugar
+de pagar por instalaciones tradicionales costosas, una
+La fusión entre Rackable Systems y
+Silicon Graphics
+En el primer trimestre de 2009, las ventas de SGI disminuyeron 35% para llegar a los $44.3 millones. Aunque
+la empresa se había visto obligada a reducir su estructura
+de costos en 2008 para competir con Dell, al disminuir
+su gasto en investigación y desarrollo y despedir empleados en los departamentos de investigación y desarrollo,
+ventas y marketing, la empresa sufrió una pérdida de
+$13 millones. Sin embargo, esto no fue tan malo como
+el cuarto trimestre de 2008, cuando la recesión afectó
+tanto las ventas que disminuyeron 65% para llegar a los

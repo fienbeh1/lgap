@@ -1,0 +1,246 @@
+33.
+La imagen de la captura de pantalla es la siguiente:
+35.
+a) La ecuación de regresión es
+Mantenimiento  102  5.94 Edad  0.374 Millas
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+38.71
+39.02
+.99
+.324
+Bedrooms
+7.118
+2.551
+2.79
+0.006
+Size
+0.03800
+0.01468
+2.59
+0.011
+Pool
+18.321
+6.999
+2.62
+0.010
+Distance
+0.9295
+0.7279
+1.28
+0.205
+Garage
+35.810
+7.638
+4.69
+0.000
+Baths
+23.315
+9.025
+2.58
+0.011
+ 11.8 indicador de gasolina.
+Cada año adicional de edad agrega $5.94 al costo de
+mantenimiento.
+Cada milla extra añade $0.374 al mantenimiento total.
+Los autobuses de gasolina son más baratos de mantener que
+los de diésel por $11.80 por año.
+b) El coeficiente de determinación es 0.286, calculado por
+65 135/227 692. 29% de la variación del costo de
+mantenimiento se explica por estas variables.
+c) La matriz de correlación es:
+S  33.21
+R-Sq  53.2%
+R-Sq (adj)  50.3%
+Analysis of Variance
+SOURCE
+DF
+SS
+MS
+F
+P
+Regression
+6 122676 20446 18.54 0.000
+Residual Error
+98 108092
+Total
+104 230768
+Mantenimiento
+Edad
+Millas
+Edad
+0.465
+Millas
+0.450
+0.522
+Indicador de gasolina
+0.118
+0.068
+0.025
+a)
+Cada recámara adicional agrega $7 000 al precio de venta, cada
+pie cuadrado agrega $38, una alberca agrega al valor $18 300,
+un garaje aumenta $35 800 el valor y cada milla que la casa
+está alejada del centro de la ciudad reduce $929 al precio de
+venta.
+b)
+El valor R al cuadrado es 0.532.
+c)
+La matriz de correlación es como sigue:
+Edad y millas tienen correlaciones moderadamente fuertes con
+el costo de mantenimiento. La correlación más alta entre las
+variables independientes es 0.522, entre edad y millas. Ésta es
+menos que 0.70, así que puede no ser un problema de
+multicolinealidad.
+d)
+Precio Recámaras Tamaño Alberca Distancia Garaje
+Analysis of Variance
+Source
+DF
+SS
+MS
+F
+P
+Regression
+65135
+21712
+10.15
+0.000
+Residual Error
+162558
+Total
+227692
+Recámaras
+0.467
+Tamaño
+0.371
+0.383
+Alberca
+0.294
+0.005
+0.201
+Distancia
+0.347
+0.153
+0.117
+0.139
+Garaje
+0.526
+0.234
+0.083
+0.114
+0.359
+Baños
+0.382
+0.329
+0.024
+0.055
+0.195
+0.221
+El valor p es cero. Rechace la hipótesis nula de que todos los
+coeficientes son cero y afirme que al menos uno es importante.
+e)
+La variable independiente garaje tiene la correlación más fuerte
+con el precio. La distancia está inversamente relacionada, como
+se esperaba, y parece haber un problema con la correlación
+entre las variables independientes.
+d)
+Los resultados de la prueba global sugieren que algunas de las
+variables independientes tienen coeficientes de regresión netos
+diferentes a cero.
+e)
+Podemos eliminar distancia.
+f)
+La imagen de la captura de pantalla de la nueva regresión es la
+siguiente.
+Predictor
+Coef SE Coef
+T
+P
+Constant
+102.3
+112.9
+0.91 0.368
+Age
+5.939
+2.227
+2.67 0.009
+Miles
+0.3740
+0.1450
+2.58 0.012
+GasolineIndicator 11.80
+10.99
+1.07 0.286
+El valor p del indicador de gasolina es mayor a 0.10. Considere
+eliminarlo.
+f)
+La ecuación de regresión condensada es
+Mantenimiento  106  6.17 Edad  0.363 Millas.
+Predictor
+Coef
+SE Coef
+T
+P
+Constant
+17.01
+35.24
+.48
+.630
+Bedrooms
+7.169
+2.559
+2.80
+0.006
+Size
+0.03919
+0.01470
+2.67
+0.009
+Pool
+19.110
+6.994
+2.73
+0.007
+Garage
+38.847
+7.281
+5.34
+0.000
+Baths
+24.624
+8.995
+2.74
+0.007
+g)
+Histograma
+Porcentaje
+S  33.32
+R-Sq  52.4%
+R-Sq(adj)  50.0%
+Analysis of Variance
+SOURCE
+DF
+SS
+MS
+F
+P
+Regression
+5 120877 24175 21.78 0.000
+Residual Error
+99 109890
+Total
+104 230768
+Residuos
+Al revisar los valores p de los diversos coeficientes de regresión,
+todos son menores que 0.05. Deje todas las variables
+independientes.
+g) y h) El análisis de los residuos, que no se muestra, indica que la
+La conjetura de normalidad parece ser realista.
+suposición de normalidad es razonable. Además, no hay un
+patrón en las gráficas de los residuos y los valores ajustados
+de Y.

@@ -1,0 +1,39 @@
+Capítulo 7 Estadística inferencial
+acuerdo con el apoyo otorgado. El contador desea establecer un intervalo de confianza de 95%
+para la proporción de trabajadores del laboratorio que no estan de acuerdo con el pago otorgado.
+Solución
+La estimación de la proporción de trabajadores que están en desacuerdo con el apoyo para transporte al mes.
+p
+x
+n
+ˆ
+0.446
+es decir, el 44.6% de trabajadores están en desacuerdo con los $255 de apoyo de transporte al mes.
+El intervalo de confianza de 95% para ˆp será:
+⎦⎥
+p
+Z
+pq
+ˆ
+(
+)
+ˆ ˆ
+⎡
+⎤
+n
+, y al sustituir se tiene:
+⎣⎢
+⎡
+⎤
+⎦⎥
+0.446
+(1.96)
+(0.446)(0.554)
+0.446
+(1.96)(0.04059)
+0.446
+(0.0795)
+⎣⎢
+0.366 d 0.446 S 0.525
+0.366 # p # 0.525
+Es decir, el contador puede estar 95% seguro de que la verdadera proporción de los de trabajadores que están en desacuerdo con el apoyo de transporte al mes esta entre 36.6% y 52.5%.

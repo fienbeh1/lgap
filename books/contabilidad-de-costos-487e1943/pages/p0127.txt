@@ -1,0 +1,27 @@
+fabricación. Es aconsejable mostrar por separado tanto el costo de cada proceso como el costo
+acumulativo, lo cual facilita la fijación de precios de los inventarios y materiales de desecho.
+El anexo 10-1 es un ejemplo de una tarjeta de costo estándar de la compañía Nielsen. Sin
+embargo, en la actualidad mediante paquetes computarizados se puede manejar perfectamente
+esta información.
+Tipos de Variaciones de Mano de Obra
+Durante el proceso de cosido del mes de marzo, la producción real fue $ 160 000 unidades, y
+las horas de mano de obra directa reales trabajadas fueron 640. Las horas estándar de mano de
+obra directa trabajadas fueron 571 4 (es decir, 160 000 unidades producidas X
+.357 de hora estándar d mano de obra directa para 100 unidades). Debe recalcarse que las horas
+estándar de mano de obra directa para el mes equivalen al número de hora que deberían haberse
+trabajado, sobre la base de los artículos realmente producidos.
+El trabajo estándar efectuado se mide por la producción real de 160 000 pañuelos cosidos. A
+veces se les llama horas estándar productivas
+El costo real de mano de obra directa incurrido en el proceso del cosido durante marzo fue de
+$179 200. El costo estándar de mano de obra directa (que es la cantidad que se debería haber
+incurrido para hacer el trabajo, es decir, la producción de los 160 000 pañuelos cosidos)
+asciende a $160 000. Esta cantidad se calcula ya sea como 571 3/7 de horas estándar X $280,
+o como 160 000 pañuelos X $100 por cada 100 unidades.
+La diferencia aritmética entre los $160 000 de costo estándar de mano de obra directa y los
+$179 200 de costo real de mano de obra directa incurridos en el proceso de costura durante el
+mes de marzo es de $19 200 y se les llama variación del costo estándar de mano de obra directa.
+Es suficiente señalar que la variación del costo estándar de mano de obra directa puede
+analizarse, o subdividirse, en dos factores: variación en cantidad de mano de obra (o eficiencia)
+y variación en tarifa de mano de obra (o precio).
+En este ejemplo, como las tarifas reales y estándar de mano de obra son idénticas, solo se
+produce una variación en la cantidad de mano de obra, tal como se demuestra a continuación:

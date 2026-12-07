@@ -1,0 +1,64 @@
+Solución
+De acuerdo con el enunciado, la ecuación que relaciona a las variables es
+yw
+kx
+z
+Sustituyendo los valores y  8.75, x  5, z  2 y w  4, se obtiene el valor de k.
+k
+(8.75)(4)
+(5)(2)
+k
+(8.75)(4)
+(5)(2)
+3.5
+Por lo tanto, la ecuación que relaciona a y con x, z y w es
+yw
+x
+3.5
+z
+El valor de y para los nuevos valores de x, z y w será
+=
+=
+−
+= −
+y
+x
+w
+3.5
+(3.5)(7)(
+4)
+(2)
+z
+■
+Ejemplo 3.12
+El total de gasolina consumida por un automóvil que viaja a velocidad constante varía
+de forma conjunta con la distancia recorrida y con el cuadrado de la velocidad. Si un
+automóvil consume 25 litros al recorrer 230 km a la velocidad de 60 km/h, ¿cuánto
+consumirá si recorre 530 km a 75 km/h?
+Solución
+Sea G el total de gasolina consumida, s la distancia recorrida y v la velocidad. La ecuación de variación es
+G
+ksv2
+Por lo tanto,
+=
+=
+=
+×
+k
+G
+sv
+(230)(60)
+3.0193 10
+El valor de G para los nuevos valores de distancia y velocidad es
+=
+×
+G
+(3.0193 10 )(530)(75)
+G  90 litros
+■
+Ejemplo 3.13
+Una fábrica produce 6000 camisas en 5 días utilizando 30 trabajadores. ¿Cuántas camisas se producirán en 3 días con 25 trabajadores?
+Solución
+Si 6000 camisas se producen en 5 días con 30 trabajadores, entonces C camisas serán
+producidas en 3 días con 25 trabajadores.
+Variación proporcional

@@ -1,0 +1,82 @@
+Es decir,
+x
+$27 916.91
+Javier tendrá que pagar $27 916.91 el día de hoy y saldar así su deuda. Al plantear
+la ecuación de valor, lo que se hizo fue descontar el interés incluido en los $16 400.
+Los $27 916.91 son una cantidad equivalente a la deuda original, ya que al recibir
+ésta, el acreedor puede tomar los $12 200 que vencen en este momento y el resto,
+$15 716.91, al invertirlo a la tasa del 25.8% capitalizable cada mes, por 2 meses, proporcionará la cantidad que hubiera recibido originalmente si no se hubiese cambiado
+la forma de saldar la deuda original, como se puede observar:
+■
+⎠
+⎟⎟
+=
+F
+15 716.91 1
+0.258
+$16 400
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+Ejemplo 6.29
+A fin de mostrar que la elección de la fecha focal no influye en el resultado, resuelva
+el ejemplo anterior utilizando el final del mes dos como fecha focal.
+Solución
+El diagrama de tiempo es:
+Deuda original
+12 200
+16 400
+meses
+x
+Deuda propuesta
+Las flechas muestran que las cantidades $12 200 y $x deben ser trasladadas a la
+nueva fecha focal; mientras que $16 400 se encuentra ya en la fecha focal.
+Como la fecha focal se encuentra en el futuro con respecto a las cantidades que
+están siendo trasladadas, se calcula el monto (F1) de $12 200 y el monto (F2) de $x, a
+2 meses de plazo.
+12 200 1
+0.258
+$12 730.24
+=
++
+⎛
+⎞
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+F
+0.258
+$1.04346225
+⎞
+=
++
+⎛
+⎝
+⎜⎜
+⎠
+⎟⎟
+=
+F
+x
+x
+Al realizar el cambio de las cantidades a la fecha focal, las tres cantidades se encuentran en un punto común del tiempo, siendo posible plantear la ecuación de valor:
+Valor total de las deudas originales  Valor total de las deudas propuestas
+Esto es,
++
+=
+F
+F
+16 400
+Por lo tanto,
++
+=
+x
+12 730.24
+16 400
+1.04346225
+Matemáticas financieras

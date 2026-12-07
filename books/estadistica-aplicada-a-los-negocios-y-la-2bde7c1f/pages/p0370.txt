@@ -1,0 +1,65 @@
+10.7 Valor p en la prueba de hipótesis
+Prueba de una cola
+En el ejemplo anterior sólo se destacó el interés por informar al vicepresidente si ocurrió un
+cambio en la cantidad media de escritorios armados en la planta de Fredonia. No importaba
+si el cambio era un incremento o una disminución de la producción.
+Para ilustrar la prueba de una cola, vea otro problema. Suponga que el vicepresidente
+desea saber si hubo un incremento de la cantidad de unidades que se armaron. ¿Puede concluir, debido al mejoramiento de los métodos de producción, que la cantidad media de escritorios que se ensamblaron en las pasadas 50 semanas fue superior a 200? Observe la
+diferencia al formular el problema. En el primer caso deseaba conocer si había una diferencia
+en la cantidad media armada; en cambio, ahora desea saber si hubo un incremento. Como se
+investigan diferentes cuestiones, se plantea la hipótesis de otra manera. La diferencia más
+importante se presenta en la hipótesis alternativa. Antes se enunció la hipótesis alternativa
+como “diferente de”; ahora se enuncia como “mayor que”. En símbolos:
+OA5 Distinguir entre las
+pruebas de hipótesis de una y
+dos colas.
+Prueba de dos colas:
+Prueba de una cola:
+H0:  
+H0:   200
+H1:  7 200
+H1:   200
+Los valores críticos en una prueba de una cola son diferentes a los de una prueba de dos
+colas en el mismo nivel de significancia. En el ejemplo anterior, se dividió el nivel de significancia a la mitad y se colocó una mitad en la cola inferior y la otra en la cola superior. En una prueba de una cola, toda la región de rechazo se coloca en una cola. Vea la gráfica 10-5.
+En el caso de la prueba de una cola, el valor crítico es de 2.33, que se calcula: 1) se resta
+0.01 de 0.5000 y 2) se determina el valor z correspondiente a 0.4900.
+Prueba de una cola
+Prueba de dos colas
+H0: μ = 200
+H1: μ ≠ 200
+H0: μ ≤ 200
+H1: μ > 200
+.005
+Región
+de rechazo
+.01
+Región
+de rechazo
+.005
+Región
+de rechazo
+H0 no se
+H0 no se
+rechaza
+rechaza
+.99
+.99
+Escala de z
+2.58
+Valor
+crítico
+2.33
+Valor
+crítico
+–2.58
+Valor
+crítico
+GRÁFICA 10-5 Regiones de rechazo de las pruebas de una y dos colas;   0.01
+10.7 Valor p en la prueba de hipótesis
+Cuando se desea probar una hipótesis, se compara el estadístico de la prueba con un valor
+crítico. Se toma la decisión de rechazar la hipótesis nula o de no hacerlo. Así, por ejemplo, si
+el valor crítico es de 1.96 y el valor calculado del estadístico de prueba es de 2.19, la decisión
+consiste en rechazar la hipótesis nula.
+En años recientes, debido a la disponibilidad del software de computadora, con frecuencia se da información relacionada con la seguridad del rechazo o aceptación. Es decir, ¿cuánta confianza hay en el rechazo de la hipótesis nula? Este enfoque indica la probabilidad (en el
+OA7 Calcular e interpretar
+el valor p.

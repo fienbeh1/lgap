@@ -1,0 +1,101 @@
+#"/$"5"1"5±"
+&45"%0%&$6&/5"
+*OGPSNBDJÓOEFMBDVFOUB
+3FTVNFOEFTBMEPTZNPWJNJFOUPT
+$4350.00
+$2561.00
+$2000.00
+Saldo anterior
++ Compras y otros cargos
+– Pagos y depósitos
++ Intereses por crédito
++ iva
+Saldo actual
+$30 000.00
+$24 820.32
+05/febrero/2015
+25/febrero/2015
+$517.97
+Límite de crédito
+Crédito disponible
+Fecha de corte
+Días del periodo
+Favor de pagar antes de
+Pago mínimo
+$231.62
+$37.06
+$5179.68
+'FDIBEFSFHJTUSP
+%FUBMMFEFMBTUSBOTBDDJPOFT
+$BOUJEBE	
+630.00
+460.00
+1123.00
+2000.00
+$348.00
+Papelería El Gozne, Zapopan, Jal.
+Rest. Los Camachos, Guadalajara, Jal.
+Cd. Store, Guadalajara, Jal.
+Su Pago – Gracias
+Dulces Azteca, San Luis Potosí, SLP
+Intereses
+iva por intereses y comisiones
+8 de enero
+16 de enero
+21 de enero
+23 de enero
+2 de febrero
+5 de febrero
+5 de febrero
+283.50
+42.53
+3FTVNFOàOBODJFSP
+$PNQSBT
+ZEJTQPTJDJPOFT
+4BMEPQSPNFEJPEJBSJP
+
+5BTBEFJOUFSÊTBOVBM
+
+*OUFSFTFTEFMNFT
+
+Mes anterior
+Mes actual
+2315.40
+3446.77
+46.68
+46.68
+93.07
+138.55
+'JHVSB
+Cálculo del saldo promedio diario sin compras
+y disposiciones del mes actual
+La figura 5.1 muestra que el ciclo de corte va del 6 de febrero al 5 de marzo del 2015,
+y la fecha de corte es el 5 de marzo.
+Al inicio del periodo (6 de febrero del 2015) el usuario de la tarjeta tenía un saldo
+anterior de $5179.68 y dentro del periodo se realizó un abono el 22 de febrero por
+$1800. Por lo tanto, entre el 6 de febrero y el 21 de febrero (16 días), inclusive, el usuario de la tarjeta mantuvo un saldo insoluto por $5179.68. Después de dar el abono, el
+nuevo saldo, $5179.68 – $1800 = $3379.68, se mantuvo por 12 días (del 22 de febrero
+al 5 de marzo, inclusive). Por lo tanto, el saldo promedio diario sin compras y disposiciones del mes actual es:
+SPD
+(5179.68)(16)
+(3379.68)(12)
+$4408.25
+=
++
+=
+El interés por pagar es:
+⎠
+⎟⎟
+=
+I
+(4408.25)
+0.4548
+(28)
+$155.93
+⎞
+⎛
+⎝
+⎜⎜
+=
+La tasa de interés del mes se muestra en el estado de cuenta actual.
+Matemáticas financieras

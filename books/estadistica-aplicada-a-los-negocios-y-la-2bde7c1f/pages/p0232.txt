@@ -1,0 +1,41 @@
+6.7 Distribución de probabilidad de Poisson
+Autoevaluación 6-5
+Horwege Discount Brokers hace planes para contratar este año a 5 analistas financieros. Hay un
+grupo de 12 candidatos aprobados, y George Horwege, el propietario, decide elegir al azar a quienes va a contratar. De los solicitantes aprobados, 8 son hombres y 4 mujeres. ¿Cuál es la probabilidad de que 3 de los 5 contratados sean hombres?
+Ejercicios
+25. Una población consta de 10 elementos, 6 de los cuales se encuentran defectuosos. En una muestra de 3 elementos, ¿cuál es la probabilidad de que exactamente 2 sean defectuosos? Suponga
+que las muestras se toman sin reemplazo.
+26. Una población consta de 15 elementos, 10 de los cuales son aceptables. En una muestra de 4 elementos, ¿cuál es la probabilidad de que exactamente 3 sean aceptables? Suponga que las muestras se toman sin reemplazo.
+27. Kolzak Appliance Outlet acaba de recibir un cargamento de 10 reproductores de DVD. Poco después de recibirlo, el fabricante se comunicó para reportar un envío de tres unidades defectuosas.
+La señorita Kolzac, propietaria de la tienda, decidió probar 2 de los 10 reproductores de DVD que
+recibió. ¿Cuál es la probabilidad de que ninguno de los 2 reproductores de DVD que se probaron
+esté defectuoso? Suponga que las muestras no tienen reemplazo.
+28. El departamento de sistemas de computación cuenta con ocho profesores, de los cuales seis son
+titulares. La doctora Vonder, directora, desea formar un comité de tres profesores del departamento con el fin de que revisen el plan de estudios. Si selecciona el comité al azar:
+a) ¿Cuál es la probabilidad de que todos los miembros del comité sean titulares?
+b) ¿Cuál es la probabilidad de que por lo menos un miembro del comité no sea titular? (Sugerencia: Aplique la regla del complemento para responder esta pregunta.)
+29. Keith’s Florists tiene 15 camiones de entrega, que emplea sobre todo para entregar flores y arreglos florales en la zona de Greenville, Carolina del Sur. De estos 15 camiones, 6 presentan problemas con los frenos. En forma aleatoria se seleccionó una muestra de 5 camiones. ¿Cuál es la probabilidad de que 2 de los camiones probados presenten frenos defectuosos?
+30. El juego de Lotto, patrocinado por la Comisión de la Lotería de Louisiana, otorga el premio mayor
+a un concursante que hace coincidir 6 de los posibles números. Suponga que hay 40 pelotas de
+ping-pong numeradas del 1 al 40. Cada número aparece una sola vez y las pelotas ganadoras se
+seleccionan sin reemplazo.
+a) La comisión informa que la probabilidad de que coincidan todos los números es de 1 en
+3 838 380. ¿Qué significa esto en términos de probabilidad?
+b) Aplique la fórmula de la distribución de probabilidad hipergeométrica para determinar esta probabilidad.
+La comisión de la lotería también otorga un premio si un concursante hace coincidir 4 o 5 de los
+6 números ganadores. Sugerencia: Divida los 40 números en dos grupos: números ganadores y
+no ganadores.
+c) Calcule la probabilidad, de nuevo con la fórmula de la distribución de probabilidad hipergeométrica, para hacer coincidir 4 de los 6 números ganadores.
+d ) Calcule la probabilidad de que coincidan 5 de los 6 números ganadores.
+6.7 Distribución de probabilidad de Poisson
+La distribución de probabilidad de Poisson describe el número de veces que se presenta
+un evento durante un intervalo específico. El intervalo puede ser de tiempo, distancia, área o
+volumen.
+OA7 Describir y calcular las
+probabilidades de una
+distribución de Poisson.
+La distribución se basa en dos supuestos. El primero consiste en que la probabilidad es
+proporcional a la longitud del intervalo. El segundo supuesto consiste en que los intervalos son
+independientes. En otras palabras, cuanto más grande sea el intervalo, mayor será la probabilidad; además, el número de veces que se presenta un evento en un intervalo no influye en
+los demás intervalos. La distribución también constituye una forma restrictiva de la distribución binomial cuando la probabilidad de un éxito es muy pequeña y n es grande. A ésta se le
+conoce por lo general con el nombre de ley de eventos improbables, lo cual significa que la

@@ -1,0 +1,74 @@
+Capítulo 3 Registro contable
+Reglas del cargo y el abono
+Para aumentar o disminuir las cuentas se ha establecido un par de reglas muy sencillas que son bási -
+cas para el registro de las operaciones, y que se reducen a saber qué movimiento contable debe realizarse para aumentar o disminuir cada cuenta. A estas reglas se les conoce también como reglas del cargo
+y del abono y son las siguientes:
+• Cargo . Movimiento del lado izquierdo de la cuenta. Representa un aumento en las cuentas de activo y gasto, y una disminución en las cuentas de pasivo, capital e ingreso.
+• Abono . Movimiento del lado derecho de la cuenta. Representa una disminución en las cuentas de
+activo y gasto, y un aumento en las cuentas de pasivo, capital e ingreso.
+Las reglas del cargo y el abono son fundamentales para el registro contable de las transacciones de
+negocios; el término cargo tiene los sinónimos débito y debe, mientras que el término abono, crédito
+y haber. Para comprender mejor esta regla contable se presenta la fi gura 3.2, en la cual se indica cómo
+aumenta y disminuye cada cuenta contable y cuál debe ser su saldo normal.
+Activo
+=
+Pasivo
++
+Capital
+Cargo para
+Abono para
+Cargo para
+Abono para
+Cargo para
+Abono para
+aumentar
+disminuir
+disminuir
+aumentar
+disminuir
+aumentar
+Saldo normal
+Saldo normal
+Saldo normal
+ACREEDOR
+ACREEDOR
+DEUDOR
+Ingresos
+Gastos
+Cargo para
+Abono para
+Cargo para
+Abono para
+disminuir
+aumentar
+aumentar
+disminuir
+Saldo normal
+Saldo normal
+ACREEDOR
+DEUDOR
+Figura 3.2 Reglas del cargo y el abono.
+Manual contable
+El manual contable , también llamado guía de contabilización, representa la estructura del sistema de contabilidad de una entidad económica. Se trata de un documento
+independiente en el que, además de los números y títulos de las cuentas, se describe de
+manera detallada lo que debe registrarse en cada una de ellas, junto con los documentos que dan soporte a la transacción, así como lo que representa su saldo.
+Este manual sirve de referencia al registrar las transacciones contables. Mediante
+el catálogo de cuentas (que por lo general se detalla en las primeras páginas del manual
+contable) y el manual o guía contabilizadora puede lograrse una excelente visión del
+sistema contable y determinar cómo deben registrarse las transacciones.
+Antes de estudiar la contabilización de las transacciones de negocios, es necesario que el alumno
+se familiarice con determinados conceptos que integran el material básico para el registro de las tranManual contable o guía de contabilización
+Documento independiente en el que se
+describe de manera detallada lo que
+debe registrarse en cada cuenta, junto
+con los documentos que dan soporte a
+la transacción, así como lo que representa su saldo.
+sacciones. En seguida se defi nen las siguientes herramientas: diario general, mayor
+general y balanza de comprobación.
+Concepto de diario general
+El diario general es un libro o medio magnético en el cual quedan registradas, cronológicamente, todas las transacciones efectuadas en un negocio según los principios
+Diario general
+Libro o medio magnético en el cual
+quedan registradas, cronológicamente,
+todas las transacciones efectuadas en
+un negocio.

@@ -1,0 +1,52 @@
+Respuestas
+18. H0 : m1 2 m2 # 0; H1 : m1 2 m2 . 0. Valor t 5 27.2915. En tablas: 21.7139. No aceptar la
+hipótesis nula. La máquina entrega más café con el ajuste.
+19. H0 : mH $ mM $ 0; H1 : mM , mH. Valor t 5 20.2472. En tablas: 22.6245, S1
+2 5 0.433, S2
+2 5
+0.8026, Sc 5 0.8026, sx1 2 x2 5 0.4045. Aceptar la hipótesis nula. El profesor está en un error.
+20. H0 : m1 2 m2 # 0; H1 : m1 2 m2 . 0, S1
+2 5 225, S2
+2 5 361, Sc 5 17.35, sx1 2 x2 5 6.7245. Valor
+t 5 1.1903. En tablas: 1.7081. Aceptar la hipótesis nula. Los niveles de sensibilidad logrados
+por los dos programas parecen ser iguales.
+21. H0 : p1 2 p2 50; H1 : p1 2 p2 Z 0. Valor Z 5 22.4433. En tablas: 21.96. No aceptar la hipótesis nula. Las proporciones de preferencia por la fragancia del perfume son distintas entre
+mujeres jóvenes y adultas.
+22. H0 : p1 2 p2 # 0; H1 : p1 2 p2 . 0. Valor Z 5 5. En tablas: 62.24. Aceptar la hipótesis nula. Las
+proporciones de errores en el corte son similares en ambas máquinas.
+23. H0 : m 5 33; H1 :m Z 33. Valor Z 5 20.9064. En tablas: 21.282. No se aceptar la hipótesis
+nula. Las mangas son más grandes.
+24. H0 : m # 105; H1 : m . 105. Valor t 5 89.44. En tablas: 2.539. No se aceptar la hipótesis nula.
+Las cajas no son las adecuadas.
+25. H0 : m 5 25; H1 : m Z 22. Valor Z 5 22.4. En tablas: 1.96. No se aceptar la hipótesis nula. Es
+falsa la afirmación del fabricante.
+26. a) Valor crítico de x2
+(20,0.025) 5 34.1696
+b) Valor crítico de x2
+(20,0.025) 5 234.1696
+c) Valor crítico de x2
+(20,0.099) 5 8.2604
+d) Valor crítico de x2
+(20,0.90) 5 12.4426
+e) Valor crítico de x2
+(20,0.10) 5 28.4120
+27. a) Valor crítico de x2
+(15,0.025) 5 27.4884
+b) Valor crítico de x2
+(15,0.95) 5 7.26094
+c) Valor crítico de x2
+(15,0.90) 5 5.22935
+d) Valor crítico de x2
+(15,0.90) 5 8.54676
+28. a) x2
+(15,0.05) 5 24.9958
+b) x2
+(30,0.99) 5 14.9535
+c) x2
+(20,0.01) 5 37.5662
+d) x2
+(25,0.95) 5 14.6114
+29. a) n 5 g 1 1 5 9 1 1 5 10
+b) n 5 g 1 1 5 8 1 1 5 9
+c) n 5 g 1 1 5 16 1 1 5 17
+d) n 5 g 1 1 5 21 1 1 5 22

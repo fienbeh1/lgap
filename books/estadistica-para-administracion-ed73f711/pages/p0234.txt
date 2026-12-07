@@ -1,0 +1,86 @@
+Capítulo 4 Variable aleatoria y distribuciones discretas de probabilidad
+Poisson. Control de calidad ha determinado un promedio
+de ocho chispas por galleta. Un analista desea determinar
+b) ¿cuál es la probabilidad de que el número de llamadas
+no respondidas sea entre tres y cinco, inclusive?
+37. Sony ha diseñado una nueva memoria USB de 1 GB que
+fabrica en una de sus plantas de China. El departamento
+de calidad envía algunas notas de inconformidad por la
+fabricación, ya que considera que estas presentan algún
+defecto. En un lote de 500 memorias, cinco están defectuosas. Si se selecciona una muestra de 300 memorias,
+a) ¿qué probabilidad hay de seleccionar una galleta sin
+chispas de chocolate?
+b) Si se considera que una galleta es aceptable cuando
+contiene al menos cinco chispas de chocolate, ¿qué
+porcentaje de galletas es aceptable?
+a) ¿qué probabilidad hay de que una esté defectuosa?
+32. Farmacéutica Nueva, S.A., está probando un nuevo medicamento que desea lanzar al mercado en dos meses.
+Selecciona una muestra de 1 000 pacientes. La probabilidad de que un paciente presente efectos colaterales es
+de 0.001. ¿Qué probabilidad hay de que ninguno de los
+pacientes presente efectos colaterales?
+b) ¿qué probabilidad hay de que ninguna esté defectuosa?
+38. La probabilidad de que un cajero de BANMEX se equivoque al dar un cambio es de 0.02. ¿Cuál es la probabilidad de que se equivoque cinco veces en 200?
+39. En un centro comercial se determinó que 2% de los negocios instalados fracasaron. Si se estudian 70 de ellos,
+¿cuál es la probabilidad de que cuatro fracasen?
+33. El gerente de crédito de la sucursal Taxqueña de un banco, por su experiencia de 10 años, estima que un cliente
+tiene una probabilidad de no pagar un crédito de 0.025.
+El gerente autoriza 40 créditos al mes.
+40. BANCOM recibe un promedio de tres cheques sin fondos
+por día. ¿Cuál es la probabilidad de que en cierto día reciba cuatro o cinco cheques sin fondos?
+a) ¿Qué probabilidad hay de que tres préstamos no se
+paguen oportunamente?
+41. La compañía Wall realizó un estudio acerca de las cajas
+registradoras en un supermercado, y determinó que en
+un cierto periodo el número promedio de clientes es de
+cuatro. ¿Cuál es la probabilidad que durante ese periodo:
+b) ¿Cuál es la probabilidad de que menos de cuatro créditos no se paguen a tiempo?
+34. TRIBASA obtiene un contrato con el ayuntamiento de
+Puebla para dar mantenimiento a la vía Hermanos Serdán. Las vías recientemente pavimentadas por TRIBASA
+demostraron un promedio de dos defectos por kilómetro
+después de haber sido usadas un año. Si el municipio
+sigue con esta compañía,
+a) no haya clientes en espera?
+b) haya cuatro clientes en espera?
+c) haya cuatro o menos clientes en espera?
+42. La compañía DOLVA determinó que el número promedio
+de defectos en un rollo fotográfico de color es de 0.1
+defectos/rollo. La distribución que se sigue para determinar el número de defectos es la de Poisson. ¿Cuál es la
+probabilidad de que cualquier rollo fotográfico de color
+presente uno o más defectos?
+a) ¿cuál es la probabilidad de que se presenten tres defectos por kilómetro, en cualquier kilómetro de esta
+vía, después de haber tenido un año de tráfico?
+b) ¿qué probabilidad hay de que no tenga defectos?
+35. Una peligrosa intersección en la ciudad de Guadalajara
+muestra, según los registros policiacos, un promedio de
+siete accidentes mensuales. El Departamento de Tránsito
+desea saber primero:
+43. Una impresora modelo CALCA-123C no imprime todas
+las páginas. En promedio, 1% sale en blanco. Si se sacan
+100 copias, ¿cuál es la probabilidad de que una quede
+en blanco?
+a) ¿cuál es la probabilidad de que en cualquier mes se
+44. El número promedio de computadoras que vende la compañía Sistemas de Cómputo, S. A., por día se aproxima
+mediante el método de Poisson, con una media de 1.5.
+presenten cero accidentes?
+b) ¿cuál es la probabilidad de que en cualquier mes se
+presenten tres accidentes?
+a) ¿Cuál es la probabilidad de que la compañía venda
+c) ¿cuál es la probabilidad de que en cualquier mes se
+por lo menos cuatro computadoras durante un periodo
+de dos días?
+presenten cuatro accidentes?
+d) ¿cuál es la probabilidad de que se presenten cinco o
+b) ¿Cuál es la probabilidad de que la compañía venda
+más accidentes en un mes?
+por lo menos cuatro computadoras durante un periodo
+de tres días?
+36. En el conmutador de una universidad llegan llamadas en
+un promedio de tres por minuto, y se sabe que se distribuyen de acuerdo con la distribución de Poisson. Si la
+operadora se distrae por un minuto,
+45. El número de automóviles que llegan por minuto a la
+caseta de cobro de la carretera México-Querétaro tiene
+un comportamiento de una distribución probabilística de
+Poisson, con l 5 2.5. ¿Cuál es la probabilidad de que en
+cualquier minuto dado no lleguen automóviles?
+a) ¿cuál es la probabilidad de que el número de llamadas
+no respondidas sea cero?

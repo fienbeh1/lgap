@@ -1,0 +1,66 @@
+172 Administración de proyectos
+Presentación de los casos de estudio
+Plásticos decorativos, S. A. de C. V.
+Proyecto. Mejora de procesos de administración
+En relación con el costeo del proyecto, el administrador necesita conocer los costos directos, es decir, lo que cuesta
+la fuerza de trabajo, y también los costos indirectos, los cuales incluyen gastos de equipo, ofi cinas y autos a utilizar
+durante el trabajo de consultoría.
+A continuación se muestra la hoja de recursos que proporciona el MS Project, donde encontramos —entre otros— las
+columnas de los recursos, su tipo, y las tasas estándar y de horas extra obtenidas del tabulador correspondiente. Ésta
+le permitirá costear cada actividad del proyecto una vez que asigne los recursos a cada tarea defi nida, de las cuales
+ya conocemos el trabajo necesario en horas para llevarlas a cabo.
+RECURSO
+TIPO
+GRUPO
+TASA
+ACUMULAR
+Consultor 1
+Trabajo
+C1
+Consultores
+100%
+$300.00/h
+$500.00/h
+Fin
+Consultor 2
+Trabajo
+C2
+Consultores
+100%
+$300.00/h
+$500.00/h
+Fin
+Consultor 3
+Trabajo
+C3
+Consultores
+100%
+$300.00/h
+$500.00/h
+Fin
+Trabajo
+D
+Administradores
+100%
+$500.00/h
+$700.00/h
+Prorrateo
+Administrador
+del proyecto
+Uso de ofi cinas
+Material
+Ofnas.
+“$1 000.00”
+Prorrateo
+Uso de equipo
+Material
+Equipo
+$500.00
+Prorrateo
+Uso de autos
+Material
+Autos
+“$2 500.00”
+Prorrateo
+Entre los recursos, tenemos los de trabajo, o sea los consultores y el administrador del proyecto, así como los materiales o indirectos. Estos últimos los puede asignar una sola vez en la primera tarea y podrán quedar a nivel de todo el
+proyecto, como podemos ver en el Diagrama de Gantt.

@@ -1,0 +1,49 @@
+13.5 Análisis de regresión
+do de estas ecuaciones. En la columna G se utilizó la ecuación Y*  19  1.2X para determinar el valor pronosticado. Observe que esta ecuación es muy similar a la de mínimos cuadrados. En la columna H se determinan los residuos y se elevan al cuadrado. En el caso del primer
+vendedor, Tom Keller.
+Y *  19  1.2(20)  43
+(Y  Y *)2  (43  30)2  169
+Se realiza este procedimiento con los otros nueve representantes de ventas y se obtiene el
+total de los residuales al cuadrado. El resultado es 786, un valor mayor (786 contra 784.2105)
+que los residuales de la recta por mínimos cuadrados.
+En las columnas I y J de la captura de pantalla se repite el proceso anterior para otra ecuación Y**  20  X. De nuevo, esta ecuación es similar a la de mínimos cuadrados. Los detalles de Tom Keller son:
+Y **  20  X  20  20  40
+(Y  Y **)2  (30  40)2  100
+Se repite este procedimiento con los otros nueve representantes de ventas y se obtiene el total
+de los residuales. El resultado es 900, también mayor que los valores de los mínimos cuadrados.
+¿Qué demuestra este ejemplo? La suma de los residuales al cuadrado
+de la
+ecuación de los mínimos cuadrados es menor que la de otras rectas seleccionadas. En resumen, no se encuentra una recta que pase por estos puntos de datos donde la suma de los
+residuales al cuadrado sea menor.
+[©(Y
+Yˆ )2]
+Autoevaluación 13-3
+Consulte la autoevaluación 13-1, donde el propietario de Haverty’s Furniture Company estudió la
+relación entre las ventas y la cantidad que gastaba en publicidad. La información de las ventas de
+los cuatro últimos meses se repite a continuación.
+Gastos en publicidad
+Ganancias por ventas
+Mes
+(millones de dólares)
+(millones de dólares)
+Julio
+Agosto
+Septiembre
+Octubre
+a)
+Determine la ecuación de regresión.
+b)
+Interprete los valores de a y b.
+c)
+Estime las ventas cuando se gastan $3 millones en publicidad.
+Ejercicios
+13. Las siguientes observaciones muestrales se seleccionaron al azar.
+X:
+Y:
+a) Determine la ecuación de regresión.
+b) Encuentre el valor de
+cuando X es 7.
+Yˆ
+14. Las siguientes observaciones muestrales se seleccionaron al azar.
+X:
+Y:

@@ -1,0 +1,53 @@
+Capítulo 5 Distribuciones continuas de probabilidad
+Varianza y desviación estándar en una distribución
+de probabilidad uniforme
+La varianza en una distribución de probabilidad uniforme está definida como:
+b
+a
+s 5
+(
+)
+y su desviación estándar como:
+b
+a
+s 5
+(
+)
+El tiempo de retraso del tren suburbano entre la Ciudad de México y Cuautitlán Izcalli está programado mediante una distribución de probabilidad uniforme entre 0 y 10 minutos. ¿Cuál es la
+probabilidad de que el tren llegue por lo menos con ocho minutos de retraso? ¿Cuál es la desviación estándar del tiempo de retraso de este tren?
+EJEMPLO 3
+Solución
+Intervalo de definición 5 10 2 0 5 10 minutos
+Intervalo de medición 5 10 2 8 5 2 minutos
+$
+(
+8)
+P x
+P(x ≥ 8) 5 0.20
+La probabilidad de que el tren suburbano llegue con al menos ocho minutos de retraso es de 0.20
+o 20 por ciento.
+La desviación estándar del tiempo de retraso es
+b
+a
+, es decir, s5
+(10
+0)
+2.887
+s5
+(
+)
+Distribución de probabilidad exponencial
+Mientras que la distribución de Poisson es una distribución discreta de probabilidad que mide el
+número de sucesos u ocurrencias sobre algún intervalo de tiempo o espacio, la distribución de
+probabilidad exponencial mide el paso del tiempo entre un suceso y otro, de ahí que esta última
+distribución sea una distribución de probabilidad continua.
+Por ejemplo, una distribución de Poisson describe la tasa de llegada de personas, vehículos,
+llamadas telefónicas, personas atendidas en una ventanilla bancaria, foto infracciones vehiculares
+en un mes, etc., dentro de algún periodo dado, y la distribución exponencial, el lapso de tiempo
+que se presenta entre tales arribos.
+La probabilidad de que un lapso de tiempo X sea menor que o igual que cierto valor x es:
+P(X # x) 5 1 2 e2mt
+donde:
+e 5 base de los logaritmos naturales (neperianos) 2.71828.
+m 5 tasa promedio de ocurrencia de un suceso.
+t 5 lapso de tiempo entre sucesos.

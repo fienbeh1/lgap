@@ -1,0 +1,100 @@
+Inferencia estadística para muestras grandes
+Se despeja n, y la expresión para determinar el tamaño de muestra de una proporción es:
+[
+]
+⎛
+⎝⎜
+⎞
+⎠⎟
+n
+Z
+E
+p
+p
+(1
+)
+Con este tamaño de muestra (n) se obtiene el margen deseado de error con el nivel de confianza
+que se ha seleccionado.
+Por otro lado, la ecuación requiere el valor de la proporción real de éxitos ( p), el cual puede
+estimarse con base en datos anteriores de los archivos o experiencias, y en caso de no tenerlos se
+debe usar p 5 0.5. En el asunto de querer ser lo más conservador para estimar p, se usa un valor
+de p que hace a p(1 2 p) lo más grande posible, por lo que cuando p 5 0.5, entonces p(1 2 p) está
+a su máximo valor.
+El presidente de México quiere que se estime la proporción poblacional que está de acuerdo con
+su política económica actual, así como que esa estimación esté dentro de una aproximación de
+62% de la proporción verdadera, con un nivel de confianza de 95%. El secretario de Gobernación
+estimó que la proporción que apoya la política económica es de 0.7.
+EJEMPLO 15
+a) ¿Qué tan grande debe ser la muestra?
+b) ¿Qué tan grande debe ser la muestra si el secretario de Gobernación no realizara esa estimación?
+Datos
+(1 2 ~) 5 95%
+Z 5 1.96
+E 5 2% 5 0.02
+Solución
+a) P 5 0.7
+n
+Z
+E
+p
+p
+n
+[
+]
+[
+]
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+⎣⎢
+(1
+)
+1.96
+0.02
+[(0.7)(1
+0.7)]
+[9604][0.21]
+1.96
+0.02
+0.7(1
+0.7)
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎤
+⎦⎥
+n 5 2 017 personas
+La Presidencia debe tomar una muestra de 2 017 personas para poder obtener una estimación de
+la proporción real de personas que están de acuerdo con su política económica, con una confianza
+de 95%.
+b) Sin la estimación del secretario de Gobernación, p 5 0.5; por tanto, el tamaño de la muestra es:
+n
+Z
+E
+p
+p
+[
+]
+⎛
+⎝⎜
+⎞
+⎠⎟
+⎡
+⎣⎢
+(1
+)
+1.96
+0.02
+[(0.5)(1
+0.5)]
+[9604][0.25]
+⎤
+⎦⎥
+n 5 2 401 personas
+Estimación de la media de una población cuando la muestra es grande
+Cuando se quiere elaborar una estimación por intervalo y la muestra que se ha tomado de la población es mayor o al menos igual que 30 datos, se podrá suponer (aunque siempre se presentan
+casos raros) que la media aritmética (X ) de esta tendrá aproximadamente una distribución normal, y que la desviación estándar muestral S proporcionará una aproximación adecuada a la
+desviación estándar poblacional (s).

@@ -1,0 +1,41 @@
+7.4 Anualidades diferidas
+Una anualidad diferida es aquella cuyos pagos comienzan después de transcurrido
+un determinado intervalo de tiempo desde el momento en que la operación quedó
+formalizada. El momento en que la operación queda formalizada recibe el nombre de
+momento inicial o de convenio.
+En esta sección se estudiarán las anualidades ciertas, simples y diferidas, conocidas simplemente como anualidades diferidas, las cuales pueden ser analizadas
+como vencidas o anticipadas.
+El intervalo de tiempo que transcurre entre el momento inicial y el inicio de los
+pagos o depósitos se llama período de gracia o período de diferimiento. El período
+de gracia se mide, usualmente, en las mismas unidades de tiempo que el período de
+pago.
+Por ejemplo, si dentro de 4 meses se hará el primer pago de una anualidad vencida
+de $1000 mensuales y cuyo plazo es de 6 meses, se tendrá el siguiente diagrama de
+tiempo:
+P
+Comienzo del plazo
+de la anualidad vencida
+9 meses
+meses
+Período de gracia
+Plazo de la anualidad vencida
+En este ejemplo el período de gracia es de 4 meses, y el final del tercer mes coincide
+con el comienzo del plazo de la anualidad vencida, el cual es de 6 meses.
+Si la anualidad del ejemplo anterior se considera anticipada, entonces el diagrama
+de tiempo sería el siguiente:
+Comienzo del plazo
+de la anualidad anticipada
+1 000
+1 000
+10 meses
+P
+meses
+Plazo de la anualidad anticipada
+Período de gracia
+Para resolver problemas de anualidades diferidas no es necesario deducir fórmulas
+nuevas, ya que éstas pueden ser tratadas como anualidades vencidas o anticipadas,
+como se vio en el ejemplo anterior. En este libro, las anualidades diferidas serán tratadas desde el punto de vista de anualidades vencidas, ya que esta es la forma más
+usual de analizarlas, excepto que se indique lo contrario.
+El diagrama de tiempo general de una anualidad vencida, diferida m períodos, es
+el siguiente:
+Anualidades vencidas, anticipadas y diferidas
