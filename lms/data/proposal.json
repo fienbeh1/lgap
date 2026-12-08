@@ -1,0 +1,4108 @@
+{
+  "source": "C:\\Users\\fienb\\Downloads\\Propuesta_Unidades_Temas_y_Bibliografia_46_Materias_PyME.txt",
+  "count": 46,
+  "subjects": [
+    {
+      "key": "07141101",
+      "number": 1,
+      "name": "ESTADÍSTICA BÁSICA",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "EBAS",
+      "competency": "Aplica técnicas de estadística descriptiva e inferencial básica mediante el análisis de datos empresariales para sustentar decisiones de gestión en la PyME.",
+      "books": [
+        "Rodríguez Franco (2016); Lind et al. (2012)."
+      ],
+      "suggested": [
+        "Levin, R., & Rubin, D. Estadística para administración y economía (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos y organización de datos",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Conceptos básicos, variables y escalas de medición"
+            },
+            {
+              "number": "1.2",
+              "title": "Fuentes de datos y muestreo (INEGI, DENUE)"
+            },
+            {
+              "number": "1.3",
+              "title": "Tablas de frecuencia y representación gráfica"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Medidas descriptivas",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Medidas de tendencia central"
+            },
+            {
+              "number": "2.2",
+              "title": "Medidas de dispersión y posición"
+            },
+            {
+              "number": "2.3",
+              "title": "Forma de la distribución y análisis exploratorio"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Probabilidad y distribuciones",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Probabilidad básica y reglas"
+            },
+            {
+              "number": "3.2",
+              "title": "Distribuciones discretas (binomial, Poisson)"
+            },
+            {
+              "number": "3.3",
+              "title": "Distribución normal y distribuciones muestrales"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Inferencia y relación entre variables",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Estimación por intervalos de confianza"
+            },
+            {
+              "number": "4.2",
+              "title": "Pruebas de hipótesis"
+            },
+            {
+              "number": "4.3",
+              "title": "Correlación y regresión lineal simple"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141102",
+      "number": 2,
+      "name": "CONTEXTO SOCIOECONÓMICO DE MÉXICO",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "CSEM",
+      "competency": "Analiza el contexto histórico, económico y social de México mediante indicadores oficiales para identificar su efecto en la operación de las PyME.",
+      "books": [],
+      "suggested": [
+        "Moreno-Brid, J. C., & Ros, J. Desarrollo y crecimiento en la economía mexicana: una perspectiva histórica (FCE); Tello, C. Estado y desarrollo económico: México 1920-2006 (UNAM); publicaciones y bases de INEGI, Banxico y Secretaría de Economía; texto vigente del T-MEC."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Marco histórico y modelos de desarrollo",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "De la economía agroexportadora a la industrialización"
+            },
+            {
+              "number": "1.2",
+              "title": "Crisis, apertura comercial y reformas estructurales"
+            },
+            {
+              "number": "1.3",
+              "title": "Integración regional y T-MEC"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Estructura económica y sectores",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Sectores primario, secundario y terciario"
+            },
+            {
+              "number": "2.2",
+              "title": "Regiones y desarrollo regional"
+            },
+            {
+              "number": "2.3",
+              "title": "Empleo, informalidad y productividad"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Población, desigualdad y desarrollo social",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Demografía, migración y urbanización"
+            },
+            {
+              "number": "3.2",
+              "title": "Pobreza, desigualdad y distribución del ingreso"
+            },
+            {
+              "number": "3.3",
+              "title": "Educación, salud y seguridad social"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Las PyME en la economía mexicana",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Estratificación y aportación económica (Censos Económicos)"
+            },
+            {
+              "number": "4.2",
+              "title": "Problemática y políticas de fomento"
+            },
+            {
+              "number": "4.3",
+              "title": "Retos actuales: digitalización, sustentabilidad y reubicación de cadenas productivas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141103",
+      "number": 3,
+      "name": "FUNDAMENTOS DE INVESTIGACIÓN",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "FINV",
+      "competency": "Distingue los elementos del conocimiento científico y del proceso de investigación mediante la revisión de fuentes confiables para elaborar planteamientos básicos de problemas administrativos.",
+      "books": [],
+      "suggested": [
+        "Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación (McGraw-Hill); Bernal, C. Metodología de la investigación (Pearson); Tamayo y Tamayo, M. El proceso de la investigación científica (Limusa)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Ciencia y conocimiento",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Tipos de conocimiento"
+            },
+            {
+              "number": "1.2",
+              "title": "El método científico"
+            },
+            {
+              "number": "1.3",
+              "title": "La investigación en administración"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Planteamiento del problema",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Problema, preguntas y objetivos"
+            },
+            {
+              "number": "2.2",
+              "title": "Justificación e hipótesis"
+            },
+            {
+              "number": "2.3",
+              "title": "Revisión de literatura y marco teórico"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Enfoques y diseños",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Enfoques cuantitativo, cualitativo y mixto"
+            },
+            {
+              "number": "3.2",
+              "title": "Técnicas e instrumentos de recolección"
+            },
+            {
+              "number": "3.3",
+              "title": "Población y muestra"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Comunicación de resultados",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Organización y análisis básico de datos"
+            },
+            {
+              "number": "4.2",
+              "title": "Estructura del reporte"
+            },
+            {
+              "number": "4.3",
+              "title": "Citas y referencias APA 7 e integridad académica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141104",
+      "number": 4,
+      "name": "DESARROLLO HUMANO",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "DHUM",
+      "competency": "Reconoce sus capacidades personales y sociales mediante herramientas de autoconocimiento y comunicación para fortalecer su desarrollo profesional.",
+      "books": [],
+      "suggested": [
+        "Goleman, D. Inteligencia emocional (Kairós); Covey, S. Los 7 hábitos de la gente altamente efectiva (Paidós); Sen, A. Desarrollo y libertad (Planeta); Max-Neef, M. Desarrollo a escala humana."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Autoconocimiento y proyecto de vida",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Identidad, valores y fortalezas"
+            },
+            {
+              "number": "1.2",
+              "title": "Metas personales y profesionales"
+            },
+            {
+              "number": "1.3",
+              "title": "Autoestima y autoeficacia"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Inteligencia emocional y comunicación",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Reconocimiento y regulación emocional"
+            },
+            {
+              "number": "2.2",
+              "title": "Comunicación asertiva y escucha activa"
+            },
+            {
+              "number": "2.3",
+              "title": "Empatía y relaciones interpersonales"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Trabajo en equipo y liderazgo",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Equipos y roles"
+            },
+            {
+              "number": "3.2",
+              "title": "Liderazgo personal"
+            },
+            {
+              "number": "3.3",
+              "title": "Manejo constructivo de conflictos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Bienestar y desarrollo humano sostenible",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Hábitos, gestión del tiempo y bienestar"
+            },
+            {
+              "number": "4.2",
+              "title": "Desarrollo humano y libertades (enfoque de capacidades)"
+            },
+            {
+              "number": "4.3",
+              "title": "Compromiso social y profesional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141105",
+      "number": 5,
+      "name": "FUNDAMENTOS DE ADMINISTRACIÓN",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "FADM",
+      "competency": "Explica los principios y el proceso administrativo mediante el análisis de enfoques teóricos para su aplicación en la gestión de una PyME.",
+      "books": [
+        "Robbins y Coulter (2010); Münch (2007)."
+      ],
+      "suggested": [
+        "Koontz, H., Weihrich, H., & Cannice, M. Administración, una perspectiva global y empresarial (McGraw-Hill); Chiavenato, I. Introducción a la teoría general de la administración."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "La administración y su evolución",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, importancia y niveles directivos"
+            },
+            {
+              "number": "1.2",
+              "title": "Escuelas y enfoques del pensamiento administrativo"
+            },
+            {
+              "number": "1.3",
+              "title": "La empresa y su entorno"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Planeación y organización",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Planeación y toma de decisiones"
+            },
+            {
+              "number": "2.2",
+              "title": "Estructuras y departamentalización"
+            },
+            {
+              "number": "2.3",
+              "title": "Autoridad, delegación y descentralización"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Dirección y control",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Liderazgo y motivación"
+            },
+            {
+              "number": "3.2",
+              "title": "Comunicación y trabajo en equipo"
+            },
+            {
+              "number": "3.3",
+              "title": "Control, indicadores y retroalimentación"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Áreas funcionales y emprendimiento",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Áreas funcionales de la PyME"
+            },
+            {
+              "number": "4.2",
+              "title": "Tipos de empresas y clasificación"
+            },
+            {
+              "number": "4.3",
+              "title": "Espíritu emprendedor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141106",
+      "number": 6,
+      "name": "INTRODUCCIÓN A LA CONTABILIDAD",
+      "semester": 1,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "ICON",
+      "competency": "Registra operaciones económicas básicas mediante la técnica de partida doble para elaborar información financiera elemental de una PyME.",
+      "books": [
+        "Guajardo Cantú (2014) (parcial)."
+      ],
+      "suggested": [
+        "Romero López, J. Principios de contabilidad (McGraw-Hill); Elizondo López, A. Proceso contable (Thomson/Cengage); Normas de Información Financiera (CINIF)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "La contabilidad y su entorno",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, objetivos y usuarios de la información"
+            },
+            {
+              "number": "1.2",
+              "title": "Marco normativo: NIF y CINIF"
+            },
+            {
+              "number": "1.3",
+              "title": "Entidad económica y postulados básicos"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Ecuación contable y cuentas",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Activo, pasivo y capital"
+            },
+            {
+              "number": "2.2",
+              "title": "Cuentas, naturaleza y catálogo"
+            },
+            {
+              "number": "2.3",
+              "title": "Partida doble"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Registro contable",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Libro diario y mayor"
+            },
+            {
+              "number": "3.2",
+              "title": "Balanza de comprobación"
+            },
+            {
+              "number": "3.3",
+              "title": "Ajustes y comprobación de saldos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Estados financieros básicos y ciclo contable",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Balance general"
+            },
+            {
+              "number": "4.2",
+              "title": "Estado de resultados"
+            },
+            {
+              "number": "4.3",
+              "title": "Ciclo contable completo (caso de PyME)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141207",
+      "number": 7,
+      "name": "MATEMÁTICAS ADMINISTRATIVAS",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "MATA",
+      "competency": "Resuelve problemas empresariales mediante modelos algebraicos y cálculo básico para apoyar decisiones de costos, precios y operación.",
+      "books": [],
+      "suggested": [
+        "Haeussler, E. F., Paul, R. S., & Wood, R. J. Matemáticas para administración y economía (Pearson); Budnick, F. S. Matemáticas aplicadas para administración y economía (Prentice Hall)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Álgebra y funciones aplicadas",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Números, razones y porcentajes en la empresa"
+            },
+            {
+              "number": "1.2",
+              "title": "Funciones lineales (costo, ingreso, utilidad)"
+            },
+            {
+              "number": "1.3",
+              "title": "Funciones no lineales (cuadráticas, exponenciales)"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Ecuaciones, sistemas y punto de equilibrio",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Ecuaciones e inecuaciones"
+            },
+            {
+              "number": "2.2",
+              "title": "Sistemas de ecuaciones"
+            },
+            {
+              "number": "2.3",
+              "title": "Punto de equilibrio y análisis marginal"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Matrices y programación lineal",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Matrices y operaciones"
+            },
+            {
+              "number": "3.2",
+              "title": "Planteamiento de modelos de programación lineal"
+            },
+            {
+              "number": "3.3",
+              "title": "Solución gráfica e interpretación"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cálculo diferencial aplicado",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Límites y razones de cambio"
+            },
+            {
+              "number": "4.2",
+              "title": "Derivadas y costo marginal"
+            },
+            {
+              "number": "4.3",
+              "title": "Optimización de utilidades y costos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141208",
+      "number": 8,
+      "name": "COMPORTAMIENTO ORGANIZACIONAL",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "COOR",
+      "competency": "Analiza el comportamiento individual, grupal y organizacional mediante teorías y casos para mejorar el clima y el desempeño en la PyME.",
+      "books": [
+        "Robbins y Judge (2017)."
+      ],
+      "suggested": [],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos del comportamiento organizacional",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, disciplinas y modelos"
+            },
+            {
+              "number": "1.2",
+              "title": "Diversidad, actitudes y satisfacción laboral"
+            },
+            {
+              "number": "1.3",
+              "title": "Personalidad y valores"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Percepción, motivación y decisiones",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Percepción y toma de decisiones individuales"
+            },
+            {
+              "number": "2.2",
+              "title": "Teorías de la motivación"
+            },
+            {
+              "number": "2.3",
+              "title": "Aplicación de la motivación en la PyME"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Grupos, comunicación y liderazgo",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Grupos y equipos de trabajo"
+            },
+            {
+              "number": "3.2",
+              "title": "Comunicación organizacional"
+            },
+            {
+              "number": "3.3",
+              "title": "Liderazgo"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Poder, conflicto, cultura y cambio",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Poder y política en las organizaciones"
+            },
+            {
+              "number": "4.2",
+              "title": "Conflicto y negociación"
+            },
+            {
+              "number": "4.3",
+              "title": "Cultura y cambio organizacional"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141209",
+      "number": 9,
+      "name": "MICROECONOMÍA",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "MICR",
+      "competency": "Explica el funcionamiento de los mercados y la conducta de consumidores y empresas mediante modelos microeconómicos para interpretar decisiones de precios y producción.",
+      "books": [
+        "Parkin (2010); Quiroz (2016)."
+      ],
+      "suggested": [],
+      "units": [
+        {
+          "number": 1,
+          "title": "El problema económico y los mercados",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Escasez, costo de oportunidad y frontera de posibilidades"
+            },
+            {
+              "number": "1.2",
+              "title": "Demanda y oferta"
+            },
+            {
+              "number": "1.3",
+              "title": "Equilibrio y alteraciones del mercado"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Elasticidad y consumidor",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Elasticidad precio, ingreso y cruzada"
+            },
+            {
+              "number": "2.2",
+              "title": "Utilidad y elección del consumidor"
+            },
+            {
+              "number": "2.3",
+              "title": "Excedente del consumidor y del productor"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Producción y costos",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Producción a corto y largo plazo"
+            },
+            {
+              "number": "3.2",
+              "title": "Costos de producción"
+            },
+            {
+              "number": "3.3",
+              "title": "Economías y deseconomías de escala"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Estructuras de mercado y fallas",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Competencia perfecta y monopolio"
+            },
+            {
+              "number": "4.2",
+              "title": "Competencia monopolística y oligopolio"
+            },
+            {
+              "number": "4.3",
+              "title": "Externalidades y bienes públicos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141210",
+      "number": 10,
+      "name": "FUNDAMENTOS DE MERCADOTECNIA",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "FMER",
+      "competency": "Identifica los elementos de la mercadotecnia mediante el análisis del mercado y del consumidor para diseñar acciones básicas de posicionamiento de una PyME.",
+      "books": [
+        "Kotler y Keller (2016) (nivel avanzado)."
+      ],
+      "suggested": [
+        "Kotler, P., & Armstrong, G. Fundamentos de marketing (Pearson); Lamb, C., Hair, J., & McDaniel, C. Marketing (Cengage); Fischer, L., & Espejo, J. Mercadotecnia (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Marketing y su entorno",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y evolución del marketing"
+            },
+            {
+              "number": "1.2",
+              "title": "Macroentorno y microentorno"
+            },
+            {
+              "number": "1.3",
+              "title": "Sistema de información de mercadotecnia"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Mercado y consumidor",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Comportamiento del consumidor"
+            },
+            {
+              "number": "2.2",
+              "title": "Segmentación, mercado meta y posicionamiento"
+            },
+            {
+              "number": "2.3",
+              "title": "Investigación de mercados básica"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Producto y precio",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Producto, marca y ciclo de vida"
+            },
+            {
+              "number": "3.2",
+              "title": "Estrategias de precio"
+            },
+            {
+              "number": "3.3",
+              "title": "Empaque y valor para el cliente"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Plaza, promoción y marketing digital",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Canales de distribución"
+            },
+            {
+              "number": "4.2",
+              "title": "Comunicación integral de marketing"
+            },
+            {
+              "number": "4.3",
+              "title": "Marketing digital y redes sociales para la PyME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141211",
+      "number": 11,
+      "name": "ÉTICA",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "ETIC",
+      "competency": "Analiza dilemas morales mediante teorías éticas para fundamentar decisiones responsables en su vida personal y profesional.",
+      "books": [],
+      "suggested": [
+        "Cortina, A., & Martínez, E. Ética (Akal); Sánchez Vázquez, A. Ética (Grijalbo); Savater, F. Ética para Amador (Ariel)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de ética y moral",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Ética, moral y valores"
+            },
+            {
+              "number": "1.2",
+              "title": "Libertad y responsabilidad"
+            },
+            {
+              "number": "1.3",
+              "title": "Conciencia moral"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Teorías éticas",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Ética de virtudes y deontología"
+            },
+            {
+              "number": "2.2",
+              "title": "Utilitarismo y justicia"
+            },
+            {
+              "number": "2.3",
+              "title": "Ética del discurso"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ética profesional",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Códigos de ética"
+            },
+            {
+              "number": "3.2",
+              "title": "Dilemas éticos en la administración"
+            },
+            {
+              "number": "3.3",
+              "title": "Conflicto de intereses y corrupción"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Ética y sociedad",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Ética en la PyME y en la empresa familiar"
+            },
+            {
+              "number": "4.2",
+              "title": "Derechos humanos y dignidad"
+            },
+            {
+              "number": "4.3",
+              "title": "Ciudadanía y compromiso social"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07141212",
+      "number": 12,
+      "name": "INTRODUCCIÓN AL DERECHO",
+      "semester": 2,
+      "module": 1,
+      "credits": 6.5,
+      "siglas": "IDER",
+      "competency": "Reconoce los fundamentos del orden jurídico mexicano mediante el estudio de normas y fuentes para comprender el marco legal de la actividad empresarial.",
+      "books": [
+        "Reyes (2012)."
+      ],
+      "suggested": [
+        "García Máynez, E. Introducción al estudio del derecho (Porrúa); Constitución Política de los Estados Unidos Mexicanos (texto vigente)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Concepto y fuentes del derecho",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Derecho, norma jurídica y sociedad"
+            },
+            {
+              "number": "1.2",
+              "title": "Fuentes formales del derecho"
+            },
+            {
+              "number": "1.3",
+              "title": "Jerarquía normativa"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Constitución y Estado",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Estructura del Estado mexicano"
+            },
+            {
+              "number": "2.2",
+              "title": "Derechos humanos y garantías"
+            },
+            {
+              "number": "2.3",
+              "title": "Poderes y órdenes de gobierno"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ramas del derecho",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Derecho civil y mercantil"
+            },
+            {
+              "number": "3.2",
+              "title": "Derecho laboral y fiscal"
+            },
+            {
+              "number": "3.3",
+              "title": "Derecho administrativo y penal"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Personas, obligaciones y contratos",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Personas físicas y morales"
+            },
+            {
+              "number": "4.2",
+              "title": "Obligaciones"
+            },
+            {
+              "number": "4.3",
+              "title": "Contratos básicos para la PyME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142313",
+      "number": 13,
+      "name": "ADMINISTRACIÓN ACTIVA",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "AADM",
+      "competency": "Gestiona los recursos y procesos operativos de una PyME mediante herramientas de planeación, organización y control para lograr resultados eficientes.",
+      "books": [
+        "Robbins y Coulter (2010); Münch (2007)."
+      ],
+      "suggested": [
+        "Hellriegel, D., Jackson, S., & Slocum, J. Administración: un enfoque basado en competencias (Cengage); Drucker, P. La gerencia efectiva."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Gestión operativa en la PyME",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Funciones del administrador operativo"
+            },
+            {
+              "number": "1.2",
+              "title": "Planes y objetivos operativos"
+            },
+            {
+              "number": "1.3",
+              "title": "Toma de decisiones diarias"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Procesos y organización del trabajo",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Mapeo y estandarización de procesos"
+            },
+            {
+              "number": "2.2",
+              "title": "Asignación de recursos y responsabilidades"
+            },
+            {
+              "number": "2.3",
+              "title": "Manuales y procedimientos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Liderazgo y dirección de equipos",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Delegación y supervisión"
+            },
+            {
+              "number": "3.2",
+              "title": "Comunicación y reuniones efectivas"
+            },
+            {
+              "number": "3.3",
+              "title": "Motivación del personal"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Control y mejora",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Indicadores de desempeño"
+            },
+            {
+              "number": "4.2",
+              "title": "Tablero de control"
+            },
+            {
+              "number": "4.3",
+              "title": "Acciones correctivas y mejora continua"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142314",
+      "number": 14,
+      "name": "MATEMÁTICAS FINANCIERAS",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "MFIN",
+      "competency": "Calcula el valor del dinero en el tiempo mediante modelos de interés y anualidades para evaluar alternativas de financiamiento e inversión en la PyME.",
+      "books": [
+        "Vidaurri (2017)."
+      ],
+      "suggested": [
+        "Díaz Mata, A., & Aguilera, V. Matemáticas financieras (McGraw-Hill); Villalobos, J. L. Matemáticas financieras (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Interés simple y descuento",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Interés simple y monto"
+            },
+            {
+              "number": "1.2",
+              "title": "Descuento comercial y racional"
+            },
+            {
+              "number": "1.3",
+              "title": "Ecuaciones de valor"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Interés compuesto",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Monto y capitalización"
+            },
+            {
+              "number": "2.2",
+              "title": "Tasas nominal, efectiva y equivalentes"
+            },
+            {
+              "number": "2.3",
+              "title": "Inflación y tasa real"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Anualidades y amortización",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Anualidades vencidas y anticipadas"
+            },
+            {
+              "number": "3.2",
+              "title": "Amortización de créditos"
+            },
+            {
+              "number": "3.3",
+              "title": "Fondos de amortización"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Evaluación de inversiones",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Valor presente neto"
+            },
+            {
+              "number": "4.2",
+              "title": "Tasa interna de retorno"
+            },
+            {
+              "number": "4.3",
+              "title": "Depreciación y decisiones de crédito"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142315",
+      "number": 15,
+      "name": "MACROECONOMÍA",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "MACR",
+      "competency": "Interpreta el comportamiento de los agregados económicos mediante modelos y datos oficiales para anticipar su efecto en las decisiones de la PyME.",
+      "books": [],
+      "suggested": [
+        "Parkin, M. Macroeconomía (Pearson); Mankiw, N. G. Macroeconomía (Antoni Bosch); Blanchard, O. Macroeconomía (Pearson); datos de INEGI y Banxico."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Agregados económicos",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "PIB y medición de la actividad económica"
+            },
+            {
+              "number": "1.2",
+              "title": "Inflación y precios"
+            },
+            {
+              "number": "1.3",
+              "title": "Empleo y desempleo"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Demanda y oferta agregadas",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Consumo, inversión y gasto"
+            },
+            {
+              "number": "2.2",
+              "title": "Modelo de demanda y oferta agregadas"
+            },
+            {
+              "number": "2.3",
+              "title": "Ciclos económicos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Políticas macroeconómicas",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Política fiscal"
+            },
+            {
+              "number": "3.2",
+              "title": "Política monetaria y Banxico"
+            },
+            {
+              "number": "3.3",
+              "title": "Tasas de interés y crédito"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Economía abierta",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Balanza de pagos"
+            },
+            {
+              "number": "4.2",
+              "title": "Tipo de cambio"
+            },
+            {
+              "number": "4.3",
+              "title": "Comercio internacional y crecimiento"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142316",
+      "number": 16,
+      "name": "METODOLOGÍA DE LA INVESTIGACIÓN",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "METI",
+      "competency": "Diseña un proceso de investigación mediante métodos y técnicas formales para generar conocimiento aplicable a problemas de la PyME.",
+      "books": [],
+      "suggested": [
+        "Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación: las rutas cuantitativa, cualitativa y mixta (McGraw-Hill); Bernal, C. Metodología de la investigación (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Diseño y planteamiento",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Idea, problema y objetivos"
+            },
+            {
+              "number": "1.2",
+              "title": "Alcance de la investigación"
+            },
+            {
+              "number": "1.3",
+              "title": "Hipótesis y variables"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Marco teórico y diseño",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Revisión de literatura y bases de datos académicas"
+            },
+            {
+              "number": "2.2",
+              "title": "Diseños experimentales y no experimentales"
+            },
+            {
+              "number": "2.3",
+              "title": "Diseños cualitativos y mixtos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Recolección y análisis",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Instrumentos, validez y confiabilidad"
+            },
+            {
+              "number": "3.2",
+              "title": "Muestreo"
+            },
+            {
+              "number": "3.3",
+              "title": "Análisis cuantitativo y cualitativo"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Resultados y reporte",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Interpretación de resultados"
+            },
+            {
+              "number": "4.2",
+              "title": "Redacción del informe"
+            },
+            {
+              "number": "4.3",
+              "title": "Ética de la investigación y APA 7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142317",
+      "number": 17,
+      "name": "ADMINISTRACIÓN DEL CAPITAL HUMANO",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "ACHU",
+      "competency": "Administra los procesos de gestión del talento mediante políticas y herramientas de recursos humanos para fortalecer el desempeño de la PyME.",
+      "books": [
+        "Robbins y Judge (2017) (apoyo); Münch (2007) (apoyo)."
+      ],
+      "suggested": [
+        "Chiavenato, I. Administración de recursos humanos: el capital humano de las organizaciones (McGraw-Hill); Dessler, G. Administración de recursos humanos (Pearson); Werther, W., & Davis, K. Administración de recursos humanos (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Gestión estratégica del talento",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Evolución de la función de RH"
+            },
+            {
+              "number": "1.2",
+              "title": "Planeación de recursos humanos"
+            },
+            {
+              "number": "1.3",
+              "title": "Análisis y descripción de puestos"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Integración del personal",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Reclutamiento"
+            },
+            {
+              "number": "2.2",
+              "title": "Selección y contratación"
+            },
+            {
+              "number": "2.3",
+              "title": "Inducción"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Desarrollo y compensación",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Capacitación y desarrollo"
+            },
+            {
+              "number": "3.2",
+              "title": "Evaluación del desempeño"
+            },
+            {
+              "number": "3.3",
+              "title": "Sueldos, salarios y prestaciones"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Relaciones laborales y bienestar",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Clima y cultura laboral"
+            },
+            {
+              "number": "4.2",
+              "title": "Seguridad e higiene"
+            },
+            {
+              "number": "4.3",
+              "title": "Retención y administración del cambio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142318",
+      "number": 18,
+      "name": "NORMATIVIDAD LABORAL",
+      "semester": 3,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "NLAB",
+      "competency": "Aplica la legislación laboral y de seguridad social mediante el análisis de normas y casos para cumplir las obligaciones del patrón en una PyME.",
+      "books": [],
+      "suggested": [
+        "Ley Federal del Trabajo, Ley del Seguro Social, Ley del INFONAVIT (textos vigentes, DOF); Dávalos, J. Derecho del trabajo I (Porrúa)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Derecho del trabajo y relación laboral",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Principios y sujetos de la relación de trabajo"
+            },
+            {
+              "number": "1.2",
+              "title": "Contratos individuales de trabajo"
+            },
+            {
+              "number": "1.3",
+              "title": "Modalidades y subcontratación de servicios especializados"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Condiciones de trabajo",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Jornada, descansos y vacaciones"
+            },
+            {
+              "number": "2.2",
+              "title": "Salario, aguinaldo y prestaciones"
+            },
+            {
+              "number": "2.3",
+              "title": "Reparto de utilidades"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Seguridad social",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "IMSS: afiliación y cuotas"
+            },
+            {
+              "number": "3.2",
+              "title": "INFONAVIT y SAR"
+            },
+            {
+              "number": "3.3",
+              "title": "Riesgos de trabajo"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Terminación y relaciones colectivas",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Rescisión y terminación"
+            },
+            {
+              "number": "4.2",
+              "title": "Finiquito, liquidación y conflictos"
+            },
+            {
+              "number": "4.3",
+              "title": "Sindicatos, contratos colectivos y NOM laborales"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142419",
+      "number": 19,
+      "name": "CONTABILIDAD FINANCIERA",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "CFIN",
+      "competency": "Elabora y presenta estados financieros mediante las Normas de Información Financiera para reflejar la situación de una PyME.",
+      "books": [
+        "Guajardo Cantú (2014)."
+      ],
+      "suggested": [
+        "Normas de Información Financiera vigentes (CINIF)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Marco conceptual",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "NIF A (marco conceptual)"
+            },
+            {
+              "number": "1.2",
+              "title": "Características de la información financiera"
+            },
+            {
+              "number": "1.3",
+              "title": "Estados financieros básicos"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Activo circulante",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Efectivo y equivalentes"
+            },
+            {
+              "number": "2.2",
+              "title": "Cuentas por cobrar y estimaciones"
+            },
+            {
+              "number": "2.3",
+              "title": "Inventarios"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Activo no circulante, pasivo y capital",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Propiedad, planta y equipo"
+            },
+            {
+              "number": "3.2",
+              "title": "Pasivos"
+            },
+            {
+              "number": "3.3",
+              "title": "Capital contable"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Estados financieros completos",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Estado de resultados"
+            },
+            {
+              "number": "4.2",
+              "title": "Estado de flujos de efectivo y cambios en el capital"
+            },
+            {
+              "number": "4.3",
+              "title": "Notas y presentación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142420",
+      "number": 20,
+      "name": "ESTUDIOS DE MERCADO",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "EMER",
+      "competency": "Diseña y aplica estudios de mercado mediante métodos de investigación para identificar oportunidades comerciales de la PyME.",
+      "books": [
+        "Kotler y Keller (2016) (apoyo); Lind et al. (2012) y Rodríguez Franco (2016) (apoyo estadístico)."
+      ],
+      "suggested": [
+        "Malhotra, N. Investigación de mercados (Pearson); Kinnear, T., & Taylor, J. Investigación de mercados (McGraw-Hill); Benassini, M. Introducción a la investigación de mercados (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la investigación de mercados",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y proceso"
+            },
+            {
+              "number": "1.2",
+              "title": "Objetivos y diseño de investigación"
+            },
+            {
+              "number": "1.3",
+              "title": "Fuentes de información primaria y secundaria"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Instrumentos y muestreo",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Cuestionarios y entrevistas"
+            },
+            {
+              "number": "2.2",
+              "title": "Observación y grupos focales"
+            },
+            {
+              "number": "2.3",
+              "title": "Tamaño y tipos de muestra"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Trabajo de campo y análisis",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Aplicación y control de calidad"
+            },
+            {
+              "number": "3.2",
+              "title": "Análisis estadístico de datos"
+            },
+            {
+              "number": "3.3",
+              "title": "Interpretación de resultados"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Demanda, oferta y reporte",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Análisis de demanda y oferta"
+            },
+            {
+              "number": "4.2",
+              "title": "Segmentación y perfil del consumidor"
+            },
+            {
+              "number": "4.3",
+              "title": "Informe de investigación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142421",
+      "number": 21,
+      "name": "PLANEACIÓN ESTRATÉGICA",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "PEST",
+      "competency": "Formula planes estratégicos mediante diagnósticos y herramientas de análisis para orientar el crecimiento de una PyME.",
+      "books": [
+        "Hill y Jones (2011); Osterwalder y Pigneur; Münch (2007); Robbins y Coulter (2010)."
+      ],
+      "suggested": [
+        "David, F. R. Conceptos de administración estratégica (Pearson); Kaplan, R., & Norton, D. Cuadro de mando integral (Gestión 2000); Porter, M. Estrategia competitiva."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la estrategia",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y niveles de estrategia"
+            },
+            {
+              "number": "1.2",
+              "title": "Proceso de planeación estratégica"
+            },
+            {
+              "number": "1.3",
+              "title": "Misión, visión y valores"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Diagnóstico estratégico",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Análisis externo (PESTEL, cinco fuerzas)"
+            },
+            {
+              "number": "2.2",
+              "title": "Análisis interno (cadena de valor, recursos)"
+            },
+            {
+              "number": "2.3",
+              "title": "FODA y matrices de decisión"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Formulación de estrategias",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Objetivos estratégicos"
+            },
+            {
+              "number": "3.2",
+              "title": "Estrategias genéricas y de crecimiento"
+            },
+            {
+              "number": "3.3",
+              "title": "Modelo de negocio y propuesta de valor"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Implementación y control",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Plan de acción y presupuesto"
+            },
+            {
+              "number": "4.2",
+              "title": "Cuadro de mando integral"
+            },
+            {
+              "number": "4.3",
+              "title": "Evaluación y ajuste"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142422",
+      "number": 22,
+      "name": "ANÁLISIS E INTERPRETACIÓN FINANCIERA",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "AIFI",
+      "competency": "Interpreta estados financieros mediante métodos de análisis para diagnosticar la situación financiera y apoyar decisiones de la PyME.",
+      "books": [
+        "Guajardo Cantú (2014) (apoyo)."
+      ],
+      "suggested": [
+        "Gitman, L., & Zutter, C. Principios de administración financiera (Pearson); Perdomo Moreno, A. Análisis e interpretación de estados financieros (Ediciones Contables); Ross, S., Westerfield, R., & Jordan, B. Fundamentos de finanzas corporativas (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos del análisis",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Objetivos y usuarios"
+            },
+            {
+              "number": "1.2",
+              "title": "Estados financieros como base del análisis"
+            },
+            {
+              "number": "1.3",
+              "title": "Normas y limitaciones"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Métodos de análisis",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Análisis vertical"
+            },
+            {
+              "number": "2.2",
+              "title": "Análisis horizontal y tendencias"
+            },
+            {
+              "number": "2.3",
+              "title": "Estados financieros comparativos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Razones financieras",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Liquidez y actividad"
+            },
+            {
+              "number": "3.2",
+              "title": "Apalancamiento"
+            },
+            {
+              "number": "3.3",
+              "title": "Rentabilidad y modelo Du Pont"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Diagnóstico financiero",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Flujo de efectivo y capital de trabajo"
+            },
+            {
+              "number": "4.2",
+              "title": "Punto de equilibrio y planeación financiera"
+            },
+            {
+              "number": "4.3",
+              "title": "Informe de diagnóstico"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142423",
+      "number": 23,
+      "name": "CONTABILIDAD DE COSTOS",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "CCOS",
+      "competency": "Determina el costo de productos y servicios mediante sistemas de costeo para apoyar la fijación de precios y el control de la PyME.",
+      "books": [
+        "Tobar et al. (2023)."
+      ],
+      "suggested": [
+        "Ramírez Padilla, D. Contabilidad administrativa (McGraw-Hill); Horngren, C. Contabilidad de costos: un enfoque gerencial (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de costos",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y clasificación de costos"
+            },
+            {
+              "number": "1.2",
+              "title": "Elementos del costo de producción"
+            },
+            {
+              "number": "1.3",
+              "title": "Estado de costo de producción y ventas"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Costeo por órdenes de producción",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Materiales y mano de obra"
+            },
+            {
+              "number": "2.2",
+              "title": "Costos indirectos y su aplicación"
+            },
+            {
+              "number": "2.3",
+              "title": "Hoja de costos por orden"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Costeo por procesos",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Producción equivalente"
+            },
+            {
+              "number": "3.2",
+              "title": "Informe de costos por departamento"
+            },
+            {
+              "number": "3.3",
+              "title": "Producción conjunta y subproductos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Costeo para decisiones",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Costeo directo y absorbente"
+            },
+            {
+              "number": "4.2",
+              "title": "Costos estándar y variaciones"
+            },
+            {
+              "number": "4.3",
+              "title": "Costo-volumen-utilidad y decisiones de precio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07142424",
+      "number": 24,
+      "name": "NORMATIVIDAD CORPORATIVA",
+      "semester": 4,
+      "module": 2,
+      "credits": 6.0,
+      "siglas": "NCOR",
+      "competency": "Aplica el marco jurídico mercantil y corporativo mediante el análisis de normas para constituir y operar legalmente una PyME.",
+      "books": [],
+      "suggested": [
+        "Ley General de Sociedades Mercantiles; Código de Comercio; Ley General de Títulos y Operaciones de Crédito; Ley de Concursos Mercantiles (textos vigentes); Cervantes Ahumada, R. Derecho mercantil (Porrúa)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Comerciantes y sociedades mercantiles",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Comerciante y actos de comercio"
+            },
+            {
+              "number": "1.2",
+              "title": "Tipos de sociedades mercantiles"
+            },
+            {
+              "number": "1.3",
+              "title": "Constitución y registro"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Organización y gobierno corporativo",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Asambleas y órganos de administración"
+            },
+            {
+              "number": "2.2",
+              "title": "Socios, capital y utilidades"
+            },
+            {
+              "number": "2.3",
+              "title": "Gobierno corporativo en empresas familiares"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Contratos y títulos de crédito",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Contratos mercantiles"
+            },
+            {
+              "number": "3.2",
+              "title": "Títulos de crédito"
+            },
+            {
+              "number": "3.3",
+              "title": "Garantías y financiamiento"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cumplimiento y protección empresarial",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Propiedad industrial y marcas"
+            },
+            {
+              "number": "4.2",
+              "title": "Protección de datos personales"
+            },
+            {
+              "number": "4.3",
+              "title": "Insolvencia y concursos mercantiles"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143525",
+      "number": 25,
+      "name": "AUDITORÍA ADMINISTRATIVA",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "AAUD",
+      "competency": "Evalúa la gestión de una organización mediante metodologías de auditoría administrativa para proponer mejoras en sus procesos y áreas funcionales.",
+      "books": [
+        "Münch (2007) (apoyo: áreas funcionales); IMNC NMX-CC-9001 (apoyo)."
+      ],
+      "suggested": [
+        "Franklin Fincowsky, E. B. Auditoría administrativa: gestión estratégica del cambio (Pearson); ISO 19011 (directrices para la auditoría de sistemas de gestión)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la auditoría administrativa",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, objetivos y alcance"
+            },
+            {
+              "number": "1.2",
+              "title": "Tipos de auditoría"
+            },
+            {
+              "number": "1.3",
+              "title": "Perfil del auditor y ética"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Planeación de la auditoría",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Diagnóstico preliminar"
+            },
+            {
+              "number": "2.2",
+              "title": "Programa y plan de trabajo"
+            },
+            {
+              "number": "2.3",
+              "title": "Instrumentos de recolección"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Ejecución",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Evaluación de áreas funcionales"
+            },
+            {
+              "number": "3.2",
+              "title": "Papeles de trabajo y evidencias"
+            },
+            {
+              "number": "3.3",
+              "title": "Hallazgos y análisis de causas"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Informe y seguimiento",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Informe de auditoría"
+            },
+            {
+              "number": "4.2",
+              "title": "Plan de mejora"
+            },
+            {
+              "number": "4.3",
+              "title": "Seguimiento y control"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143526",
+      "number": 26,
+      "name": "DESARROLLO SUSTENTABLE",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "DSUS",
+      "competency": "Propone estrategias de sustentabilidad mediante el análisis ambiental, social y económico para reducir el impacto de la PyME y generar valor.",
+      "books": [],
+      "suggested": [
+        "Informe Brundtland, Nuestro futuro común (ONU); Agenda 2030 y ODS (ONU); Leff, E. Saber ambiental (Siglo XXI); Sachs, J. La era del desarrollo sostenible (Deusto); ISO 14001 (NMX-SAA-14001-IMNC)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos del desarrollo sustentable",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Evolución del concepto"
+            },
+            {
+              "number": "1.2",
+              "title": "Agenda 2030 y ODS"
+            },
+            {
+              "number": "1.3",
+              "title": "Triple resultado: economía, sociedad y ambiente"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Recursos y economía circular",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Recursos naturales y cambio climático"
+            },
+            {
+              "number": "2.2",
+              "title": "Economía circular"
+            },
+            {
+              "number": "2.3",
+              "title": "Huella de carbono y de agua"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Gestión ambiental empresarial",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Marco normativo ambiental en México"
+            },
+            {
+              "number": "3.2",
+              "title": "Sistemas de gestión ambiental (ISO 14001)"
+            },
+            {
+              "number": "3.3",
+              "title": "Residuos, energía y eficiencia"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Estrategias sustentables en la PyME",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Diagnóstico de sustentabilidad"
+            },
+            {
+              "number": "4.2",
+              "title": "Certificaciones y financiamiento verde"
+            },
+            {
+              "number": "4.3",
+              "title": "Plan y reporte de sustentabilidad"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143527",
+      "number": 27,
+      "name": "CANALES DE VENTA",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "CVEN",
+      "competency": "Diseña y gestiona canales de venta mediante el análisis del mercado y de los intermediarios para incrementar la cobertura y la rentabilidad de la PyME.",
+      "books": [
+        "Kotler y Keller (2016)."
+      ],
+      "suggested": [
+        "Coughlan, A., et al. Canales de comercialización (Pearson); Stanton, W., Etzel, M., & Walker, B. Fundamentos de marketing (McGraw-Hill); Fischer, L., & Espejo, J. Mercadotecnia (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de los canales",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y funciones de los canales"
+            },
+            {
+              "number": "1.2",
+              "title": "Tipos de canales (directo, indirecto)"
+            },
+            {
+              "number": "1.3",
+              "title": "Costos y márgenes de distribución"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Diseño y selección",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Análisis de necesidades de servicio"
+            },
+            {
+              "number": "2.2",
+              "title": "Selección de intermediarios"
+            },
+            {
+              "number": "2.3",
+              "title": "Contratos y conflictos de canal"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Gestión comercial",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Fuerza de ventas"
+            },
+            {
+              "number": "3.2",
+              "title": "Proceso de venta y negociación"
+            },
+            {
+              "number": "3.3",
+              "title": "Indicadores de ventas"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Omnicanalidad",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Comercio electrónico y marketplaces"
+            },
+            {
+              "number": "4.2",
+              "title": "Logística de entrega"
+            },
+            {
+              "number": "4.3",
+              "title": "Estrategia omnicanal para la PyME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143528",
+      "number": 28,
+      "name": "HABILIDADES DIRECTIVAS",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "HDIR",
+      "competency": "Desarrolla competencias directivas mediante la práctica de liderazgo, comunicación y toma de decisiones para dirigir equipos en una PyME.",
+      "books": [
+        "Robbins y Judge (2017) (apoyo); Robbins y Coulter (2010) (apoyo)."
+      ],
+      "suggested": [
+        "Whetten, D., & Cameron, K. Desarrollo de habilidades directivas (Pearson); Hellriegel, D., et al. Administración: un enfoque basado en competencias (Cengage)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Autoconocimiento y liderazgo",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Estilos de liderazgo"
+            },
+            {
+              "number": "1.2",
+              "title": "Inteligencia emocional del directivo"
+            },
+            {
+              "number": "1.3",
+              "title": "Integridad y ética"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Comunicación y motivación",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Comunicación directiva"
+            },
+            {
+              "number": "2.2",
+              "title": "Motivación y empoderamiento"
+            },
+            {
+              "number": "2.3",
+              "title": "Retroalimentación y coaching"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Equipos y conflicto",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Construcción de equipos"
+            },
+            {
+              "number": "3.2",
+              "title": "Manejo de conflictos"
+            },
+            {
+              "number": "3.3",
+              "title": "Negociación"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Decisión, tiempo y cambio",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Toma de decisiones"
+            },
+            {
+              "number": "4.2",
+              "title": "Gestión del tiempo y delegación"
+            },
+            {
+              "number": "4.3",
+              "title": "Liderazgo del cambio"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143529",
+      "number": 29,
+      "name": "ADMINISTRACIÓN DE LA PRODUCCIÓN",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "APRO",
+      "competency": "Planea y controla los procesos productivos mediante técnicas de gestión de operaciones para mejorar la eficiencia y la calidad en la PyME.",
+      "books": [
+        "IMNC NMX-CC-9001 (apoyo)."
+      ],
+      "suggested": [
+        "Heizer, J., & Render, B. Principios de administración de operaciones (Pearson); Chase, R., & Jacobs, F. Administración de operaciones (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Función de operaciones",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Estrategia de operaciones"
+            },
+            {
+              "number": "1.2",
+              "title": "Diseño de productos y procesos"
+            },
+            {
+              "number": "1.3",
+              "title": "Productividad"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Planeación de capacidad y pronósticos",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Pronósticos de demanda"
+            },
+            {
+              "number": "2.2",
+              "title": "Capacidad y localización"
+            },
+            {
+              "number": "2.3",
+              "title": "Distribución de planta"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Programación e inventarios",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Planeación agregada y programación"
+            },
+            {
+              "number": "3.2",
+              "title": "Administración de inventarios"
+            },
+            {
+              "number": "3.3",
+              "title": "Planeación de requerimientos de materiales"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mejora de la producción",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Producción esbelta (lean)"
+            },
+            {
+              "number": "4.2",
+              "title": "Mantenimiento productivo"
+            },
+            {
+              "number": "4.3",
+              "title": "Seguridad, calidad e indicadores de operación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143530",
+      "number": 30,
+      "name": "NORMATIVIDAD FISCAL",
+      "semester": 5,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "NFIS",
+      "competency": "Aplica la normatividad fiscal vigente mediante el análisis de obligaciones y contribuciones para cumplir adecuadamente como contribuyente PyME.",
+      "books": [],
+      "suggested": [
+        "Código Fiscal de la Federación; Ley del ISR; Ley del IVA; Ley del IEPS; Resolución Miscelánea Fiscal (textos y versión vigentes; SAT/DOF); Carrasco Iriarte, H. Derecho fiscal I (Iure)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Sistema tributario mexicano",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Contribuciones y principios constitucionales"
+            },
+            {
+              "number": "1.2",
+              "title": "Autoridades fiscales y facultades"
+            },
+            {
+              "number": "1.3",
+              "title": "Derechos y obligaciones del contribuyente"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Obligaciones formales",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Inscripción al RFC y firma electrónica"
+            },
+            {
+              "number": "2.2",
+              "title": "Comprobantes fiscales digitales (CFDI)"
+            },
+            {
+              "number": "2.3",
+              "title": "Contabilidad electrónica y declaraciones"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Impuesto sobre la renta",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Personas morales"
+            },
+            {
+              "number": "3.2",
+              "title": "Personas físicas y esquemas simplificados"
+            },
+            {
+              "number": "3.3",
+              "title": "Deducciones, pagos provisionales y declaración anual"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "IVA, otros impuestos y defensa",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Impuesto al valor agregado"
+            },
+            {
+              "number": "4.2",
+              "title": "Otros impuestos y contribuciones"
+            },
+            {
+              "number": "4.3",
+              "title": "Revisiones, recursos y medios de defensa"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143631",
+      "number": 31,
+      "name": "PLANEACIÓN DE LA LOGÍSTICA",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "PLOG",
+      "competency": "Diseña esquemas logísticos mediante el análisis de la cadena de suministro para optimizar costos y niveles de servicio de la PyME.",
+      "books": [],
+      "suggested": [
+        "Ballou, R. Logística: administración de la cadena de suministro (Pearson); Chopra, S., & Meindl, P. Administración de la cadena de suministro (Pearson); Mora García, L. A. Gestión logística integral (Ecoe)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de logística y cadena de suministro",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y evolución"
+            },
+            {
+              "number": "1.2",
+              "title": "Actores y flujos"
+            },
+            {
+              "number": "1.3",
+              "title": "Nivel de servicio al cliente"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Transporte, almacenes e inventarios",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Modos de transporte"
+            },
+            {
+              "number": "2.2",
+              "title": "Diseño y operación de almacenes"
+            },
+            {
+              "number": "2.3",
+              "title": "Gestión de inventarios"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Red logística y costos",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Diseño de la red"
+            },
+            {
+              "number": "3.2",
+              "title": "Costos logísticos"
+            },
+            {
+              "number": "3.3",
+              "title": "Tecnología logística"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Logística inversa e indicadores",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Logística inversa"
+            },
+            {
+              "number": "4.2",
+              "title": "Indicadores clave (KPI)"
+            },
+            {
+              "number": "4.3",
+              "title": "Plan logístico para la PyME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143632",
+      "number": 32,
+      "name": "NEGOCIACIÓN EMPRESARIAL",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "NEMP",
+      "competency": "Conduce procesos de negociación mediante estrategias y técnicas de comunicación para alcanzar acuerdos favorables y sostenibles para la PyME.",
+      "books": [
+        "Robbins y Judge (2017) (apoyo)."
+      ],
+      "suggested": [
+        "Fisher, R., & Ury, W. Obtenga el sí (Gedisa); Lewicki, R., Saunders, D., & Barry, B. Negociación (McGraw-Hill); Voss, C. Rompe la barrera del no (Planeta)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la negociación",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Conflicto y negociación"
+            },
+            {
+              "number": "1.2",
+              "title": "Tipos y enfoques (distributiva e integrativa)"
+            },
+            {
+              "number": "1.3",
+              "title": "Estilos de negociación"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Preparación y estrategia",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Intereses, posiciones y alternativas (MAPAN/BATNA)"
+            },
+            {
+              "number": "2.2",
+              "title": "Planeación y análisis de la contraparte"
+            },
+            {
+              "number": "2.3",
+              "title": "Zona de posible acuerdo"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Comunicación y tácticas",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Comunicación persuasiva"
+            },
+            {
+              "number": "3.2",
+              "title": "Tácticas, presiones y manipulación"
+            },
+            {
+              "number": "3.3",
+              "title": "Ética en la negociación"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Negociaciones empresariales",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Proveedores y clientes"
+            },
+            {
+              "number": "4.2",
+              "title": "Negociación laboral y con socios"
+            },
+            {
+              "number": "4.3",
+              "title": "Negociación intercultural y cierre de acuerdos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143633",
+      "number": 33,
+      "name": "CALIDAD EN PROCESOS",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "CPRO",
+      "competency": "Aplica sistemas y herramientas de calidad mediante normas y métodos de mejora para optimizar los procesos de una PyME.",
+      "books": [
+        "IMNC NMX-CC-9001-IMNC-2015."
+      ],
+      "suggested": [
+        "Gutiérrez Pulido, H. Calidad total y productividad (McGraw-Hill); Evans, J., & Lindsay, W. Administración y control de la calidad (Cengage); Summers, D. Administración de la calidad (Pearson)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la calidad",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y evolución"
+            },
+            {
+              "number": "1.2",
+              "title": "Aportes de Deming, Juran, Crosby e Ishikawa"
+            },
+            {
+              "number": "1.3",
+              "title": "Costos de la calidad"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Sistemas de gestión de calidad",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Estructura de ISO 9001 (NMX-CC-9001-IMNC-2015)"
+            },
+            {
+              "number": "2.2",
+              "title": "Enfoque basado en procesos y riesgos"
+            },
+            {
+              "number": "2.3",
+              "title": "Documentación y requisitos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Herramientas de calidad",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Siete herramientas básicas"
+            },
+            {
+              "number": "3.2",
+              "title": "Control estadístico de procesos"
+            },
+            {
+              "number": "3.3",
+              "title": "Análisis de causa raíz y AMEF"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Mejora continua",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Ciclo PHVA"
+            },
+            {
+              "number": "4.2",
+              "title": "Lean y Six Sigma"
+            },
+            {
+              "number": "4.3",
+              "title": "Auditorías internas y certificación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143634",
+      "number": 34,
+      "name": "TECNOLOGÍAS DE LA INFORMACIÓN Y LAS COMUNICACIONES",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "TICS",
+      "competency": "Selecciona y utiliza tecnologías de la información mediante el análisis de necesidades para mejorar la gestión y la competitividad de la PyME.",
+      "books": [],
+      "suggested": [
+        "Laudon, K., & Laudon, J. Sistemas de información gerencial (Pearson); O'Brien, J., & Marakas, G. Sistemas de información gerencial (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Sistemas de información en la empresa",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y tipos de sistemas"
+            },
+            {
+              "number": "1.2",
+              "title": "Información y toma de decisiones"
+            },
+            {
+              "number": "1.3",
+              "title": "TIC y ventaja competitiva"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Infraestructura tecnológica",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Hardware, software y redes"
+            },
+            {
+              "number": "2.2",
+              "title": "Computación en la nube"
+            },
+            {
+              "number": "2.3",
+              "title": "Herramientas de productividad y colaboración"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Sistemas empresariales",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "ERP y CRM"
+            },
+            {
+              "number": "3.2",
+              "title": "Comercio electrónico y pagos digitales"
+            },
+            {
+              "number": "3.3",
+              "title": "Seguridad informática y protección de datos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Transformación digital",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Estrategia digital para la PyME"
+            },
+            {
+              "number": "4.2",
+              "title": "Gobierno y costos de TI"
+            },
+            {
+              "number": "4.3",
+              "title": "Tendencias: automatización e inteligencia artificial"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143635",
+      "number": 35,
+      "name": "CONSULTORÍA Y GESTIÓN DE FINANCIAMIENTO",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "CGFI",
+      "competency": "Elabora diagnósticos y propuestas de consultoría y financiamiento mediante metodologías profesionales para apoyar el crecimiento de una PyME.",
+      "books": [],
+      "suggested": [
+        "Kubr, M. La consultoría de empresas: guía para la profesión (OIT/Limusa); Block, P. Consultoría infalible (Pearson); Gitman, L., & Zutter, C. Principios de administración financiera (Pearson); programas vigentes de NAFIN, Secretaría de Economía y banca de desarrollo."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la consultoría",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, tipos y ética del consultor"
+            },
+            {
+              "number": "1.2",
+              "title": "Ciclo de un proyecto de consultoría"
+            },
+            {
+              "number": "1.3",
+              "title": "Contratación y propuesta de servicios"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Diagnóstico organizacional",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Recolección de información"
+            },
+            {
+              "number": "2.2",
+              "title": "Análisis de problemas"
+            },
+            {
+              "number": "2.3",
+              "title": "Informe de diagnóstico"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Fuentes de financiamiento",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Financiamiento bancario y de corto plazo"
+            },
+            {
+              "number": "3.2",
+              "title": "Programas públicos y capital semilla"
+            },
+            {
+              "number": "3.3",
+              "title": "Fintech, crowdfunding y capital de riesgo"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Gestión del financiamiento",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Evaluación de capacidad de pago"
+            },
+            {
+              "number": "4.2",
+              "title": "Expediente y solicitud de crédito"
+            },
+            {
+              "number": "4.3",
+              "title": "Propuesta final de consultoría"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07143636",
+      "number": 36,
+      "name": "INTELIGENCIA DE NEGOCIOS",
+      "semester": 6,
+      "module": 3,
+      "credits": 6.0,
+      "siglas": "INEG",
+      "competency": "Analiza datos empresariales mediante herramientas de inteligencia de negocios para generar información que apoye decisiones estratégicas de la PyME.",
+      "books": [
+        "Rodríguez Franco (2016) y Lind et al. (2012) (apoyo estadístico)."
+      ],
+      "suggested": [
+        "Sharda, R., Delen, D., & Turban, E. Business intelligence y analítica de datos para la toma de decisiones (Pearson); Provost, F., & Fawcett, T. Data science for business (O'Reilly)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de inteligencia de negocios",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y evolución"
+            },
+            {
+              "number": "1.2",
+              "title": "Datos, información y conocimiento"
+            },
+            {
+              "number": "1.3",
+              "title": "Arquitectura de BI"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Gestión de datos",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Fuentes y calidad de datos"
+            },
+            {
+              "number": "2.2",
+              "title": "Bases de datos y almacenes de datos"
+            },
+            {
+              "number": "2.3",
+              "title": "Extracción, transformación y carga"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Análisis y visualización",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Análisis descriptivo y exploratorio"
+            },
+            {
+              "number": "3.2",
+              "title": "Visualización con hojas de cálculo y herramientas de BI"
+            },
+            {
+              "number": "3.3",
+              "title": "Introducción a analítica predictiva"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Indicadores y decisiones",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "KPI y tableros de control"
+            },
+            {
+              "number": "4.2",
+              "title": "Narrativa de datos"
+            },
+            {
+              "number": "4.3",
+              "title": "Ética, privacidad y gobierno de datos"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144737",
+      "number": 37,
+      "name": "DESARROLLO E INNOVACIÓN DE PRODUCTOS",
+      "semester": 7,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "DIPR",
+      "competency": "Desarrolla propuestas de productos y servicios mediante metodologías de innovación para responder a necesidades del mercado en una PyME.",
+      "books": [
+        "Kotler y Keller (2016); Osterwalder y Pigneur."
+      ],
+      "suggested": [
+        "Ulrich, K., & Eppinger, S. Diseño y desarrollo de productos (McGraw-Hill); Osterwalder, A., et al. Diseñando la propuesta de valor (Deusto); Ries, E. El método Lean Startup (Deusto)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Innovación y ciclo de vida",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Tipos de innovación"
+            },
+            {
+              "number": "1.2",
+              "title": "Ciclo de vida del producto"
+            },
+            {
+              "number": "1.3",
+              "title": "Identificación de oportunidades"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Ideación y propuesta de valor",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Generación y filtro de ideas"
+            },
+            {
+              "number": "2.2",
+              "title": "Lienzo de propuesta de valor"
+            },
+            {
+              "number": "2.3",
+              "title": "Análisis del cliente"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Diseño, prototipo y validación",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Diseño centrado en el usuario"
+            },
+            {
+              "number": "3.2",
+              "title": "Prototipos y producto mínimo viable"
+            },
+            {
+              "number": "3.3",
+              "title": "Pruebas de mercado"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Lanzamiento y protección",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Plan de lanzamiento"
+            },
+            {
+              "number": "4.2",
+              "title": "Costos y precio del nuevo producto"
+            },
+            {
+              "number": "4.3",
+              "title": "Propiedad industrial (marcas, patentes, diseños)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144738",
+      "number": 38,
+      "name": "RESPONSABILIDAD SOCIAL Y ÉTICA EMPRESARIAL",
+      "semester": 7,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "RSEE",
+      "competency": "Integra criterios de responsabilidad social y ética mediante marcos y normas internacionales para una gestión empresarial sostenible.",
+      "books": [],
+      "suggested": [
+        "ISO 26000 (en México NMX-SAST-26000-IMNC); Pacto Mundial de la ONU; Cortina, A. Ética de la empresa (Trotta); Carroll, A., & Buchholtz, A. Business & Society."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la RSE",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y evolución"
+            },
+            {
+              "number": "1.2",
+              "title": "Enfoques y modelos"
+            },
+            {
+              "number": "1.3",
+              "title": "Responsabilidad social y rentabilidad"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Grupos de interés y gobierno",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Identificación y mapeo de stakeholders"
+            },
+            {
+              "number": "2.2",
+              "title": "Gobierno corporativo y transparencia"
+            },
+            {
+              "number": "2.3",
+              "title": "Códigos de ética y conducta"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Normas y estándares",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "ISO 26000"
+            },
+            {
+              "number": "3.2",
+              "title": "Pacto Mundial y criterios ESG"
+            },
+            {
+              "number": "3.3",
+              "title": "Anticorrupción y cumplimiento"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Implementación en la PyME",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Diagnóstico de RSE"
+            },
+            {
+              "number": "4.2",
+              "title": "Programas con la comunidad, el personal y el ambiente"
+            },
+            {
+              "number": "4.3",
+              "title": "Reportes y medición de impacto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144739",
+      "number": 39,
+      "name": "FRANQUICIAS",
+      "semester": 7,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "FRAN",
+      "competency": "Evalúa y estructura esquemas de franquicia mediante el análisis legal, comercial y financiero para decidir sobre su adquisición o desarrollo.",
+      "books": [],
+      "suggested": [
+        "Ley Federal de Protección a la Propiedad Industrial (disposiciones sobre franquicia, texto vigente); Asociación Mexicana de Franquicias (documentos del sector). PENDIENTE: buscar un libro de texto específico de franquicias; no tengo uno que pueda confirmar con certeza."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Concepto y marco legal",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, historia y tipos de franquicia"
+            },
+            {
+              "number": "1.2",
+              "title": "Marco legal y circular de oferta de franquicia"
+            },
+            {
+              "number": "1.3",
+              "title": "Ventajas y riesgos"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Evaluación de una franquicia",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Análisis del franquiciante"
+            },
+            {
+              "number": "2.2",
+              "title": "Inversión, regalías y retorno"
+            },
+            {
+              "number": "2.3",
+              "title": "Selección del modelo"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Cómo franquiciar un negocio",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Sistematización del negocio"
+            },
+            {
+              "number": "3.2",
+              "title": "Manuales y capacitación"
+            },
+            {
+              "number": "3.3",
+              "title": "Estructura de cuotas y regalías"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Contratos, operación y casos",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Contrato de franquicia"
+            },
+            {
+              "number": "4.2",
+              "title": "Operación y supervisión"
+            },
+            {
+              "number": "4.3",
+              "title": "Casos de franquicias mexicanas"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144740",
+      "number": 40,
+      "name": "CULTURA EMPRESARIAL",
+      "semester": 7,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "CEMP",
+      "competency": "Analiza la cultura de una organización mediante modelos de diagnóstico para proponer acciones que fortalezcan su identidad y desempeño.",
+      "books": [
+        "Robbins y Judge (2017) (apoyo)."
+      ],
+      "suggested": [
+        "Schein, E. La cultura empresarial y el liderazgo; Hofstede, G. Culturas y organizaciones (Alianza); Kotter, J., & Heskett, J. La cultura corporativa y el rendimiento empresarial."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos de la cultura organizacional",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto y niveles de cultura"
+            },
+            {
+              "number": "1.2",
+              "title": "Funciones y disfunciones"
+            },
+            {
+              "number": "1.3",
+              "title": "Cultura y clima"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Modelos y tipologías",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Modelo de Schein"
+            },
+            {
+              "number": "2.2",
+              "title": "Dimensiones de Hofstede"
+            },
+            {
+              "number": "2.3",
+              "title": "Tipologías de cultura"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Diagnóstico y gestión",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Instrumentos de diagnóstico"
+            },
+            {
+              "number": "3.2",
+              "title": "Valores, rituales y comunicación"
+            },
+            {
+              "number": "3.3",
+              "title": "Liderazgo y cultura"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Cultura y cambio en la PyME",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Empresa familiar y cultura"
+            },
+            {
+              "number": "4.2",
+              "title": "Cultura de innovación y ética"
+            },
+            {
+              "number": "4.3",
+              "title": "Plan de cambio cultural"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144741",
+      "number": 41,
+      "name": "PROYECTO TERMINAL I",
+      "semester": 7,
+      "module": 4,
+      "credits": 5.0,
+      "siglas": "PTE1",
+      "competency": "Elabora el anteproyecto de un proyecto empresarial mediante la integración de conocimientos y metodologías de la carrera para resolver un problema real de una PyME.",
+      "books": [
+        "Rivera (2010); Osterwalder y Pigneur."
+      ],
+      "suggested": [
+        "Hernández Sampieri, R., & Mendoza, C. Metodología de la investigación (McGraw-Hill); Project Management Institute. Guía de los fundamentos para la dirección de proyectos (PMBOK)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Identificación y diagnóstico",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Selección de la organización y problema"
+            },
+            {
+              "number": "1.2",
+              "title": "Diagnóstico empresarial"
+            },
+            {
+              "number": "1.3",
+              "title": "Objetivos y justificación"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Marco teórico y metodológico",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Fundamentación teórica"
+            },
+            {
+              "number": "2.2",
+              "title": "Diseño metodológico"
+            },
+            {
+              "number": "2.3",
+              "title": "Instrumentos y fuentes"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Propuesta de solución",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Alternativas de solución"
+            },
+            {
+              "number": "3.2",
+              "title": "Plan de trabajo y cronograma"
+            },
+            {
+              "number": "3.3",
+              "title": "Presupuesto y recursos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Anteproyecto",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Integración del documento"
+            },
+            {
+              "number": "4.2",
+              "title": "Validación con el asesor"
+            },
+            {
+              "number": "4.3",
+              "title": "Presentación del anteproyecto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144842",
+      "number": 42,
+      "name": "FORMULACIÓN Y EVALUACIÓN DE PROYECTOS",
+      "semester": 8,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "FEPR",
+      "competency": "Formula y evalúa proyectos de inversión mediante estudios de mercado, técnico y financiero para determinar su viabilidad en una PyME.",
+      "books": [
+        "Rivera (2010); Vidaurri (2017) (apoyo financiero)."
+      ],
+      "suggested": [
+        "Baca Urbina, G. Evaluación de proyectos (McGraw-Hill); Sapag Chain, N., & Sapag Chain, R. Preparación y evaluación de proyectos (McGraw-Hill)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Ciclo de proyectos y estudio de mercado",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Ciclo de vida del proyecto"
+            },
+            {
+              "number": "1.2",
+              "title": "Estudio de mercado"
+            },
+            {
+              "number": "1.3",
+              "title": "Pronóstico de ventas"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Estudio técnico y organizacional",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Tamaño y localización"
+            },
+            {
+              "number": "2.2",
+              "title": "Ingeniería del proyecto"
+            },
+            {
+              "number": "2.3",
+              "title": "Organización y aspectos legales"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Estudio financiero",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Inversiones y costos"
+            },
+            {
+              "number": "3.2",
+              "title": "Presupuestos y estados proyectados"
+            },
+            {
+              "number": "3.3",
+              "title": "Financiamiento"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Evaluación",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "VPN, TIR y relación beneficio-costo"
+            },
+            {
+              "number": "4.2",
+              "title": "Análisis de sensibilidad y riesgo"
+            },
+            {
+              "number": "4.3",
+              "title": "Informe final del proyecto"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144843",
+      "number": 43,
+      "name": "COMERCIO INTERNACIONAL Y PLAN DE EXPORTACIÓN",
+      "semester": 8,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "CIPE",
+      "competency": "Elabora un plan de exportación mediante el análisis del entorno, la normatividad y la logística internacional para llevar productos de una PyME a mercados externos.",
+      "books": [],
+      "suggested": [
+        "Krugman, P., Obstfeld, M., & Melitz, M. Economía internacional (Pearson); Daniels, J., et al. Negocios internacionales (Pearson); Cateora, P., et al. Marketing internacional (McGraw-Hill); Incoterms 2020 (ICC); Ley Aduanera; Ley de Comercio Exterior; texto vigente del T-MEC."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Fundamentos del comercio internacional",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Teorías del comercio"
+            },
+            {
+              "number": "1.2",
+              "title": "Organismos y bloques (OMC, T-MEC)"
+            },
+            {
+              "number": "1.3",
+              "title": "Balanza comercial de México"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Marco normativo y operativo",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Aduanas, aranceles y regulaciones no arancelarias"
+            },
+            {
+              "number": "2.2",
+              "title": "Tratados de libre comercio y reglas de origen"
+            },
+            {
+              "number": "2.3",
+              "title": "Incoterms y contratos internacionales"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Mercado meta y logística",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Selección y análisis del mercado meta"
+            },
+            {
+              "number": "3.2",
+              "title": "Documentación y transporte internacional"
+            },
+            {
+              "number": "3.3",
+              "title": "Empaque, etiquetado y certificaciones"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Financiamiento y plan de exportación",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Medios de pago internacionales"
+            },
+            {
+              "number": "4.2",
+              "title": "Financiamiento y seguros de exportación"
+            },
+            {
+              "number": "4.3",
+              "title": "Elaboración del plan de exportación"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144844",
+      "number": 44,
+      "name": "PLAN DE NEGOCIOS",
+      "semester": 8,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "PNEG",
+      "competency": "Elabora un plan de negocios integral mediante el análisis de mercado, operación y finanzas para evaluar la viabilidad de un emprendimiento.",
+      "books": [
+        "Osterwalder y Pigneur; Rivera (2010)."
+      ],
+      "suggested": [
+        "Weinberger, K. Plan de negocios: herramienta para evaluar la viabilidad de un negocio; Alcaraz Rodríguez, R. El emprendedor de éxito (McGraw-Hill); Ries, E. El método Lean Startup (Deusto)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Idea, oportunidad y modelo de negocio",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Identificación de oportunidades"
+            },
+            {
+              "number": "1.2",
+              "title": "Lienzo de modelo de negocio"
+            },
+            {
+              "number": "1.3",
+              "title": "Validación de la idea"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Plan de mercadotecnia y operaciones",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Análisis del mercado y la competencia"
+            },
+            {
+              "number": "2.2",
+              "title": "Estrategia comercial"
+            },
+            {
+              "number": "2.3",
+              "title": "Plan de operaciones y recursos"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Organización y aspectos legales",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Estructura organizacional"
+            },
+            {
+              "number": "3.2",
+              "title": "Constitución, trámites y obligaciones"
+            },
+            {
+              "number": "3.3",
+              "title": "Análisis de riesgos"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Plan financiero y presentación",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Inversión, costos y proyecciones"
+            },
+            {
+              "number": "4.2",
+              "title": "Indicadores de rentabilidad"
+            },
+            {
+              "number": "4.3",
+              "title": "Resumen ejecutivo y presentación (pitch)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144845",
+      "number": 45,
+      "name": "CREATIVIDAD E INNOVACIÓN EMPRESARIAL",
+      "semester": 8,
+      "module": 4,
+      "credits": 6.0,
+      "siglas": "CIEM",
+      "competency": "Aplica técnicas de creatividad e innovación mediante metodologías de generación de ideas para crear soluciones de valor en la PyME.",
+      "books": [
+        "Osterwalder y Pigneur (apoyo)."
+      ],
+      "suggested": [
+        "De Bono, E. El pensamiento lateral (Paidós); Christensen, C. El dilema de los innovadores; Drucker, P. La innovación y el empresario innovador; Manual de Oslo (OCDE)."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Creatividad",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Concepto, proceso y bloqueos"
+            },
+            {
+              "number": "1.2",
+              "title": "Pensamiento lateral y divergente"
+            },
+            {
+              "number": "1.3",
+              "title": "Entornos creativos"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Técnicas creativas",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Lluvia de ideas y SCAMPER"
+            },
+            {
+              "number": "2.2",
+              "title": "Design thinking"
+            },
+            {
+              "number": "2.3",
+              "title": "Mapas mentales y analogías"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Innovación empresarial",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Tipos y fuentes de innovación (Manual de Oslo)"
+            },
+            {
+              "number": "3.2",
+              "title": "Innovación abierta y colaborativa"
+            },
+            {
+              "number": "3.3",
+              "title": "Innovación disruptiva y de modelo de negocio"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Gestión de la innovación",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Cultura y liderazgo de innovación"
+            },
+            {
+              "number": "4.2",
+              "title": "Medición y protección de la innovación"
+            },
+            {
+              "number": "4.3",
+              "title": "Proyecto de innovación para una PyME"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "07144846",
+      "number": 46,
+      "name": "PROYECTO TERMINAL II",
+      "semester": 8,
+      "module": 4,
+      "credits": 5.0,
+      "siglas": "PTE2",
+      "competency": "Desarrolla, evalúa y presenta el proyecto empresarial mediante la integración de los aprendizajes de la carrera para ofrecer una solución sustentada a una PyME.",
+      "books": [
+        "Rivera (2010); Osterwalder y Pigneur."
+      ],
+      "suggested": [
+        "los mismos de Proyecto terminal I."
+      ],
+      "units": [
+        {
+          "number": 1,
+          "title": "Desarrollo del proyecto",
+          "topics": [
+            {
+              "number": "1.1",
+              "title": "Ejecución del plan de trabajo"
+            },
+            {
+              "number": "1.2",
+              "title": "Recolección y análisis de información"
+            },
+            {
+              "number": "1.3",
+              "title": "Avances y asesoría"
+            }
+          ]
+        },
+        {
+          "number": 2,
+          "title": "Resultados y análisis",
+          "topics": [
+            {
+              "number": "2.1",
+              "title": "Presentación de resultados"
+            },
+            {
+              "number": "2.2",
+              "title": "Análisis y discusión"
+            },
+            {
+              "number": "2.3",
+              "title": "Evaluación de impacto y viabilidad"
+            }
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Informe final",
+          "topics": [
+            {
+              "number": "3.1",
+              "title": "Estructura del informe"
+            },
+            {
+              "number": "3.2",
+              "title": "Conclusiones y recomendaciones"
+            },
+            {
+              "number": "3.3",
+              "title": "Referencias y anexos (APA 7)"
+            }
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Defensa y cierre",
+          "topics": [
+            {
+              "number": "4.1",
+              "title": "Preparación de la presentación"
+            },
+            {
+              "number": "4.2",
+              "title": "Defensa y retroalimentación"
+            },
+            {
+              "number": "4.3",
+              "title": "Reflexión profesional y plan de mejora"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

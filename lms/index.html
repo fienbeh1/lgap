@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LGAP · Licenciatura en Gestión y Administración de PyME</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div>
+    <p class="eyebrow">UnADM · LGAP</p>
+    <h1>Licenciatura en Gestión y Administración de PyME</h1>
+    <p class="sub">46 asignaturas · 184 unidades · 736 actividades · contenido local</p>
+  </div>
+  <div class="stats" id="stats"></div>
+</header>
+<main>
+  <section class="toolbar">
+    <input id="search" type="search" placeholder="Buscar asignatura, unidad o tema…">
+    <select id="semester"><option value="">Todos los semestres</option></select>
+    <select id="module"><option value="">Todos los módulos</option></select>
+  </section>
+  <section id="subjects" class="grid"></section>
+</main>
+<dialog id="detail"><button class="close" id="close">×</button><div id="detail-body"></div></dialog>
+<script src="app.js"></script>
+</body>
+</html>
